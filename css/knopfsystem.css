@@ -118,7 +118,22 @@ html[data-theme="dark"] .cb-seg-btn:not(.active) { color: var(--ink); border-col
 #current-meta .tier-section > h3.tier-klapp-kopf { cursor: pointer; user-select: none; }
 #current-meta .tier-section > h3.tier-klapp-kopf::after { content: " ▾"; font-size: 0.8em; opacity: 0.7; }
 #current-meta .tier-section.tier-zu > h3.tier-klapp-kopf::after { content: " ▸"; }
-#current-meta .tier-section.tier-zu > :not(h3) { display: none; }
+#current-meta .tier-section.tier-zu > :not(h3):not(.tier-sprites) { display: none; }
+/* UI-169 (29.11.2026): Sprite-Reihe im zugeklappten Tier, ein Deck einzeln aufklappen */
+#current-meta .tier-section:not(.tier-zu):not(.tier-einzeln) > .tier-sprites { display: none; }
+#current-meta .tier-section.tier-einzeln > h3.tier-klapp-kopf::after { content: " ▸"; }
+#current-meta .tier-section .tier-nicht-gewaehlt { display: none; }
+#current-meta .tier-sprites { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 4px; }
+#current-meta .tier-sprite {
+    display: inline-flex; align-items: center; justify-content: center; gap: 2px;
+    min-width: 56px; height: 56px; padding: 4px 8px; box-sizing: border-box;
+    background: var(--surface-1); color: var(--ink);
+    border: 1px solid var(--line, rgba(127, 127, 127, 0.3)); border-radius: 14px;
+    cursor: pointer; font: inherit;
+}
+#current-meta .tier-sprite[aria-pressed="true"] { border-color: var(--pokemon-blue); box-shadow: 0 0 0 2px var(--pokemon-blue) inset; }
+#current-meta .tier-sprite .tier-sprite-name { font-size: 11px; line-height: 1.2; max-width: 88px; white-space: normal; text-align: center; }
+#current-meta .tier-sprite .tcg-pokemon-icon-group--inline { display: inline-flex; gap: 2px; }
 
 /* V2-16 (07.10.2026, Hausi): die Heatmap gibt es am Handy nicht auf der Meta-Seite —
    Matchups je Deck stehen in der Deck-Analyse (Matchup-Tabelle, FE-62). */

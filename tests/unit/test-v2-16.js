@@ -57,22 +57,27 @@ describe('V2-16 — Sortierknöpfe', () => {
 
 describe('V2-16 — Tier-Listen klappbar, Heatmap am Handy weg', () => {
     it('Tipp auf die Überschrift schaltet tier-zu, CSS blendet den Inhalt aus', () => {
+        /* UI-169 (29.11.2026): jedes Tier startet jetzt zugeklappt (tier-zu
+           kommt aus app-tier-meta.js); der Tipp auf die Ueberschrift oeffnet
+           das ganze Tier und schliesst es wieder. */
         const js = lies('js/tier-klappen.js');
-        // ausführen: Umschalten an einem Attrappen-Element
-        const klassen = new Set();
-        const sek = { classList: { toggle: (k) => (klassen.has(k) ? (klassen.delete(k), false) : (klassen.add(k), true)), contains: k => klassen.has(k) } };
+        const klassen = new Set(['tier-zu']);
+        const sek = { classList: {
+            toggle: (k, f) => { const an = f === undefined ? !klassen.has(k) : f; an ? klassen.add(k) : klassen.delete(k); return an; },
+            add: k => klassen.add(k), remove: k => klassen.delete(k), contains: k => klassen.has(k) },
+            removeAttribute() {}, querySelectorAll: () => [] };
         const attrs = {};
         const h = { parentElement: sek, setAttribute: (k, v) => { attrs[k] = v; } };
         const fenster = {};
         new Function('window', 'document', 'MutationObserver', js)(fenster, undefined, undefined);
         fenster._tierKlappen.umschalten(h);
-        assert.ok(klassen.has('tier-zu'));
-        assert.strictEqual(attrs['aria-expanded'], 'false');
-        fenster._tierKlappen.umschalten(h);
         assert.ok(!klassen.has('tier-zu'));
         assert.strictEqual(attrs['aria-expanded'], 'true');
+        fenster._tierKlappen.umschalten(h);
+        assert.ok(klassen.has('tier-zu'));
+        assert.strictEqual(attrs['aria-expanded'], 'false');
         const css = lies('css/knopfsystem.css');
-        assert.match(css, /#current-meta \.tier-section\.tier-zu > :not\(h3\) \{ display: none; \}/);
+        assert.match(css, /#current-meta \.tier-section\.tier-zu > :not\(h3\):not\(\.tier-sprites\) \{ display: none; \}/);
         assert.match(lies('index.html'), /js\/tier-klappen\.js/);
     });
     it('am Handy (≤ 700 px) keine Heatmap auf der Meta-Seite', () => {

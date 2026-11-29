@@ -211,3 +211,27 @@ def test_die_probe_waehlt_das_format_mit_den_en_daten(tmp_path, monkeypatch):
     except Halt:
         pass
     assert gesehen.get("en") == MARKE, gesehen
+
+
+def _fw(tmp_path, jp):
+    d = tmp_path / "data"
+    d.mkdir(exist_ok=True)
+    (d / "format_window.json").write_text(json.dumps(
+        {"current_set": "DLR", "current_set_jp": "M7", "jp_release_date": jp}))
+    return str(tmp_path)
+
+
+def test_das_erfundene_jp_set_liegt_nach_dem_laufenden(tmp_path):
+    """WZ-53 (29.11.2026): auto_datum lag vor dem echten M7 (27.11.) — das
+    erfundene M7Z wurde nie das juengste Set, Probe 46220278454 rot."""
+    b = _fw(tmp_path, "2026-11-27")
+    assert sim.nach_dem_jp_set(b, "2026-11-20", heute="2026-11-29") == ("2026-11-28", None)
+    assert sim.nach_dem_jp_set(b, "2026-11-27", heute="2026-11-29") == ("2026-11-28", None)
+    # schon danach: unveraendert
+    assert sim.nach_dem_jp_set(b, "2026-11-29", heute="2026-11-30") == ("2026-11-29", None)
+
+
+def test_ein_heute_erschienenes_jp_set_wird_benannt_uebersprungen(tmp_path):
+    b = _fw(tmp_path, "2026-11-29")
+    datum, grund = sim.nach_dem_jp_set(b, "2026-11-20", heute="2026-11-29")
+    assert grund and "JP-Probe wieder ab 2026-11-30" in grund, grund

@@ -213,6 +213,26 @@ def auto_datum(baum, mindestens=3):
                      "wenige Online-Turniere fuer eine Probe")
 
 
+def nach_dem_jp_set(baum, datum, heute=None):
+    """WZ-53 (29.11.2026): das erfundene JP-Set muss NACH dem laufenden
+    erscheinen, sonst bleibt das laufende das juengste und die Probe misst
+    nichts. auto_datum richtet sich nur nach dem EN-Fenster; seit dem echten
+    M7 (27.11.2026) lag der Tag davor — Probe vom 29.11. rot (46220278454:
+    "NOT inserted: M7Z", current_set_jp blieb M7). Gibt (Datum, None) oder,
+    wenn das JP-Set erst heute erschien, (Datum, Grund) zurueck."""
+    import datetime as _dt
+    fw = _lies(os.path.join(baum, "data", "format_window.json"))
+    jp = str(fw.get("jp_release_date") or "")[:10]
+    if not jp or datum > jp:
+        return datum, None
+    frueh = (_dt.date.fromisoformat(jp) + _dt.timedelta(days=1)).isoformat()
+    heute = heute or _dt.date.today().isoformat()
+    if frueh > heute:
+        return datum, (f"laufendes JP-Set {fw.get('current_set_jp')} erschien {jp} — ein "
+                       f"erfundenes Set danach laege in der Zukunft; JP-Probe wieder ab {frueh}")
+    return frueh, None
+
+
 FRIST_TAGE = 28  # wie tests/unit/lib-junges-format.js (SC-51)
 
 
@@ -272,6 +292,11 @@ def main(argv=None):
             print(json.dumps({"uebersprungen": grund}, ensure_ascii=False))
             return 0
     datum = auto_datum(baum) if a.datum == "auto" else a.datum
+    if a.jp and a.datum == "auto":
+        datum, grund = nach_dem_jp_set(baum, datum)
+        if grund:
+            print(json.dumps({"uebersprungen": grund}, ensure_ascii=False))
+            return 0
     # stdout traegt NUR die Ergebniszeile: setwechsel-probe.yml liest sie
     # als JSON. Das Protokoll von update_sets.py („[Update Sets] …") ging
     # bis 30.09.2026 ebenfalls nach stdout, und die erste Probe (PR #874)

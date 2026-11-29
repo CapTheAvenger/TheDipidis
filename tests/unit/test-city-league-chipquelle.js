@@ -145,18 +145,21 @@ describe('City League: Frischechip und angezeigte Datei', () => {
             'diese Dateien des Reiters stehen in keinem Datenstand: ' + fehlen);
     });
 
-    it('die Saison-Meldung nennt ihre Quelle', () => {
-        /* Sie war wortgleich die Meldung von limitlesstcg.com/jp — aber
-           ohne Absender, also als eigene Behauptung der Seite. Am
-           10.09.2026 stand dort "starten im September", und es WAR
-           September. Wessen Aussage das ist, gehoert sichtbar dazu. */
+    it('die Meldung behauptet keine Saisonpause, die die Daten nicht hergeben', () => {
+        /* Bis 29.11.2026 stand hier: „limitlesstcg.com/jp meldet, die Saison
+           sei beendet und starte im September“ — ausgeloest wird der Hinweis
+           aber, wenn die Datei des laufenden Formats leer ist, also nach
+           JEDEM Set-Wechsel (27.11.: M7). Hausi: „Japan hat doch gar keine
+           Pause mehr“. Der Satz sagt jetzt nur, was die Daten belegen. */
         const i18n = fs.readFileSync(path.join(ROOT, 'js', 'i18n.js'), 'utf8');
-        const zeilen = i18n.split('\n').filter(z => z.includes("'cl.seasonClosed':"));
-        assert.equal(zeilen.length, 2,
-            `cl.seasonClosed steht ${zeilen.length}-mal, erwartet 2 (de + en)`);
+        const zeilen = i18n.split('\n').filter(z => z.includes("'cl.seasonClosed':") || z.includes("'cl.seasonClosedTitle':"));
+        assert.equal(zeilen.length, 4,
+            `cl.seasonClosed(Title) steht ${zeilen.length}-mal, erwartet 4 (de + en)`);
         for (const z of zeilen) {
-            assert.ok(/limitlesstcg\.com/.test(z),
-                'die Saison-Meldung nennt ihre Quelle nicht: ' + z.trim());
+            assert.ok(!/September|beendet|concluded|Pause|pause/.test(z),
+                'die Meldung behauptet wieder eine Saisonpause: ' + z.trim());
         }
+        assert.ok(zeilen.filter(z => /in den Daten|in the data/.test(z)).length === 2,
+            'die Meldung sagt nicht, dass sie aus den Daten spricht');
     });
 });

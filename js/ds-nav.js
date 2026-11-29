@@ -154,7 +154,7 @@
 
     var F = {
         de: { format: 'Format', source: 'Quelle', sample: 'Stichprobe',
-              window: 'Zeitfenster', stamp: 'Stand', pause: 'Saisonpause — keine aktuellen Daten',
+              window: 'Zeitfenster', stamp: 'Stand', pause: 'Neues Format — noch kein Turnier in den Daten',
               // Die Vergangenheit pausiert nicht. Bis zum 20.08.2026 trug der
               // Ausweis auch fuer das VERGANGENE Fenster "Saisonpause", weil
               // cityLeagueOffSeasonHtml() pause:true unbedingt setzte — auch
@@ -164,7 +164,7 @@
               luecke: 'Schnappschuss fehlt — nicht erhoben',
               entries: 'gewichtete Listen', since: 'in Person legal seit' },
         en: { format: 'Format', source: 'Source', sample: 'Sample',
-              window: 'Window', stamp: 'Updated', pause: 'Off-season — no current data',
+              window: 'Window', stamp: 'Updated', pause: 'New format — no tournament in the data yet',
               luecke: 'Snapshot missing — never collected',
               entries: 'weighted entries', since: 'in-person legal since' }
     };

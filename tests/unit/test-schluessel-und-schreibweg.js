@@ -324,7 +324,8 @@ describe('City League: zwei Faelle, zwei Meldungen', () => {
     it('das laufende Format bekommt die Pause samt Zahl der Tage', () => {
         const f = laden({ jp_release_date: '2026-07-31' });
         const html = f(false);
-        assert.match(html, /Saisonpause in Japan/);
+        // UI-170 (29.11.2026): kein „Saisonpause“ mehr — Set-Wechsel ohne erstes Turnier.
+        assert.match(html, /Noch kein Turnier im neuen Format/);
         assert.match(html, /Die Rotation liegt \d+ Tage zurück/);
     });
 
@@ -332,14 +333,14 @@ describe('City League: zwei Faelle, zwei Meldungen', () => {
         const f = laden({ jp_release_date: '2026-07-31' });
         const html = f(true);
         assert.match(html, /Kein Vergangenheits-Schnappschuss/);
-        assert.doesNotMatch(html, /Saisonpause/);
+        assert.doesNotMatch(html, /Noch kein Turnier im neuen Format/);
         assert.match(html, /Die Vergangenheit pausiert nicht/);
     });
 
     it('ohne Formatfenster wird keine Zahl erfunden', () => {
         const f = laden(null);
         const html = f(false);
-        assert.match(html, /Saisonpause in Japan/);
+        assert.match(html, /Noch kein Turnier im neuen Format/);
         assert.doesNotMatch(html, /Tage zurück/);
     });
 

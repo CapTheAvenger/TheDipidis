@@ -2910,10 +2910,21 @@
 
                 // UI-13: auch der Rogue-Block ist offen — kein <details>
                 // mehr. Eine Unterzeile steht nur, wenn es eine gibt.
+                /* UI-169 (Hausi 29.11.2026): jedes Tier startet zugeklappt und
+                   zeigt eine Reihe Sprite-Kacheln, eine je Deck. Tipp auf eine
+                   Kachel klappt nur dieses Deck auf, Tipp auf die Ueberschrift
+                   das ganze Tier (js/tier-klappen.js). */
+                const spriteKacheln = decks.map(d => {
+                    const n = String(d.archetype || '');
+                    const bild = (window.ArchetypeIcons && typeof window.ArchetypeIcons.getIconHtml === 'function')
+                        ? window.ArchetypeIcons.getIconHtml(n, { size: 'lg', layout: 'inline', alt: '' }) : '';
+                    return `<button type="button" class="tier-sprite"${bild ? '' : ' data-leer'} data-tier-deck="${escapeHtmlAttr(n)}" title="${escapeHtmlAttr(n)}" aria-label="${escapeHtmlAttr(n)}" aria-pressed="false">${bild || `<span class="tier-sprite-name">${escapeHtml(n)}</span>`}</button>`;
+                }).join('');
                 html += `
-                    <div class="tier-section ${tierKey}" id="cm-${tierKey}">
+                    <div class="tier-section ${tierKey} tier-zu" id="cm-${tierKey}">
                         <h3>${tierMeta.title}${tierMeta.subtitle ? ` <small>${tierMeta.subtitle}</small>` : ''}</h3>
-                        <div class="${gridCls}">`;
+                        <div class="tier-sprites">${spriteKacheln}</div>
+                        <div class="tier-inhalt"><div class="${gridCls}">`;
                 
                 decks.forEach(deck => {
                     const archetypeName = deck.archetype;
@@ -3040,12 +3051,12 @@
                         // Placeholder only — the card data (matchups, top-cut
                         // conversion) loads on its own schedule and must not
                         // hold up the tier ranking.
-                        html += `<div class="arc-inline" data-deck="${escapeHtml(archetypeName)}"></div>`;
+                        html += `<div class="arc-inline" data-deck="${escapeHtml(archetypeName)}" data-tier-deck="${escapeHtmlAttr(archetypeName)}"></div>`;
                         return;
                     }
 
                     html += `
-                        <div class="deck-banner-card" data-deck-name="${escapeHtmlAttr(String(archetypeName || '').toLowerCase())}" onclick="openArchetypeCard('${archetypeEscaped}')">
+                        <div class="deck-banner-card" data-deck-name="${escapeHtmlAttr(String(archetypeName || '').toLowerCase())}" data-tier-deck="${escapeHtmlAttr(archetypeName)}" onclick="openArchetypeCard('${archetypeEscaped}')">
                             ${imageUrl ? `<div class="deck-banner-bg" style="background-image: url('${imageUrl}')"></div>` : ''}
                             <div class="deck-banner-content">
                                 <div class="deck-banner-name">${archetypeName}</div>
@@ -3067,7 +3078,7 @@
                 });
                 
                 html += `
-                        </div>
+                        </div></div>
                     </div>`;
             });
             

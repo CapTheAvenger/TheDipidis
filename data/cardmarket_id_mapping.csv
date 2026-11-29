@@ -22,27 +22,27 @@
 30C,21,907628,live-verified,Greninja ex
 30C,22,907629,unique,Wishiwashi
 30C,23,907637,priced-by-date(30↔31),Pikachu
-30C,24,907658,priced-by-date(30↔31),Pikachu
+30C,24,907652,priced-by-date(30↔31),Pikachu
 30C,25,907631,priced-by-date(30↔31),Pikachu
-30C,26,907650,priced-by-date(30↔31),Pikachu
-30C,27,907652,priced-by-date(30↔31),Pikachu
-30C,28,907656,priced-by-date(30↔31),Pikachu
-30C,29,907659,priced-by-date(30↔31),Pikachu
-30C,30,907644,priced-by-date(30↔31),Pikachu
-30C,31,907645,priced-by-date(30↔31),Pikachu
-30C,32,907648,priced-by-date(30↔31),Pikachu
+30C,26,907656,priced-by-date(30↔31),Pikachu
+30C,27,907658,priced-by-date(30↔31),Pikachu
+30C,28,907644,priced-by-date(30↔31),Pikachu
+30C,29,907645,priced-by-date(30↔31),Pikachu
+30C,30,907659,priced-by-date(30↔31),Pikachu
+30C,31,907648,priced-by-date(30↔31),Pikachu
+30C,32,907650,priced-by-date(30↔31),Pikachu
 30C,33,907630,priced-by-date(30↔31),Pikachu
 30C,34,907632,priced-by-date(30↔31),Pikachu
-30C,35,907634,priced-by-date(30↔31),Pikachu
-30C,36,907640,priced-by-date(30↔31),Pikachu
-30C,37,907641,priced-by-date(30↔31),Pikachu
-30C,38,907651,priced-by-date(30↔31),Pikachu
+30C,35,907640,priced-by-date(30↔31),Pikachu
+30C,36,907646,priced-by-date(30↔31),Pikachu
+30C,37,907651,priced-by-date(30↔31),Pikachu
+30C,38,907641,priced-by-date(30↔31),Pikachu
 30C,39,907635,priced-by-date(30↔31),Pikachu
 30C,40,907643,priced-by-date(30↔31),Pikachu
 30C,41,907633,priced-by-date(30↔31),Pikachu
-30C,42,907636,priced-by-date(30↔31),Pikachu
-30C,43,907638,priced-by-date(30↔31),Pikachu
-30C,44,907653,priced-by-date(30↔31),Pikachu
+30C,42,907638,priced-by-date(30↔31),Pikachu
+30C,43,907653,priced-by-date(30↔31),Pikachu
+30C,44,907636,priced-by-date(30↔31),Pikachu
 30C,45,907649,priced-by-date(30↔31),Pikachu
 30C,46,907654,priced-by-date(30↔31),Pikachu
 30C,47,907655,priced-by-date(30↔31),Pikachu
@@ -6064,7 +6064,7 @@ FCO,53,289874,live-verified,Zygarde
 FCO,56,289877,unique,Tyranitar
 FCO,57,289878,unique,Vullaby
 FCO,58,289879,unique,Mandibuzz
-FCO,59,289880,priced-by-date(3↔3),Wormadam
+FCO,59,289829,priced-by-date(3↔3),Wormadam
 FCO,60,289881,unique,Bronzor
 FCO,61,289882,unique,Bronzong
 FCO,62,289883,unique,Bronzong BREAK
@@ -7434,7 +7434,7 @@ HL,40,276114,unique,Luvdisc
 HL,41,276115,live-verified,Machoke
 HL,42,276116,live-verified,Medicham
 HL,43,276118,live-verified,Metang
-HL,44,276117,priced-by-date(3↔3),Metang
+HL,44,276095,priced-by-date(3↔3),Metang
 HL,45,276119,unique,Nuzleaf
 HL,46,276120,unique,Rhydon
 HL,47,276121,unique,Sealeo
@@ -14197,7 +14197,7 @@ SSH,30,436314,live-verified,Scorbunny
 SSH,31,427161,live-verified,Scorbunny
 SSH,32,436319,live-verified,Raboot
 SSH,33,436324,live-verified,Raboot
-SSH,34,427226,priced-by-all(3↔4),Cinderace
+SSH,34,436329,priced-by-all(3↔4),Cinderace
 SSH,35,450573,priced-by-all(3↔4),Cinderace
 SSH,36,436334,priced-by-all(3↔4),Cinderace
 SSH,37,436339,live-verified,Sizzlipede
@@ -14417,7 +14417,7 @@ SSP,35,794299,live-verified,Ceruledge
 SSP,36,794302,unique,Ceruledge ex
 SSP,37,794303,live-verified,Scovillain ex
 SSP,38,794304,live-verified,Gouging Fire
-SSP,39,794273,priced-by-date(3↔3),Paldean Tauros
+SSP,39,794418,priced-by-date(3↔3),Paldean Tauros
 SSP,40,794306,unique,Mantine
 SSP,41,794307,manual-pin,Feebas
 SSP,42,794308,live-verified,Milotic ex
@@ -15069,8 +15069,8 @@ SVI,150,702446,unique,Staraptor
 SVI,151,702447,live-verified,Skwovet
 SVI,152,702448,unique,Greedent
 SVI,153,702449,live-verified,Indeedee
-SVI,154,702451,priced-by-date(3↔9),Lechonk
-SVI,155,702450,priced-by-date(3↔9),Lechonk
+SVI,154,702450,priced-by-date(3↔9),Lechonk
+SVI,155,702451,priced-by-date(3↔9),Lechonk
 SVI,156,702452,priced-by-date(3↔9),Lechonk
 SVI,157,702453,unique,Oinkologne
 SVI,158,702454,live-verified,Oinkologne ex
@@ -16090,8 +16090,8 @@ TWM,16,769190,unique,Rillaboom
 TWM,17,769191,manual-pin,Applin
 TWM,18,769192,manual-pin,Dipplin
 TWM,19,769193,unique,Iron Leaves
-TWM,20,769195,priced-by-date(3↔3),Poltchageist
-TWM,21,769194,priced-by-date(3↔3),Poltchageist
+TWM,20,769194,priced-by-date(3↔3),Poltchageist
+TWM,21,769195,priced-by-date(3↔3),Poltchageist
 TWM,22,769196,live-verified,Sinistcha
 TWM,23,769197,live-verified,Sinistcha ex
 TWM,24,769198,live-verified,Teal Mask Ogerpon
@@ -16343,8 +16343,8 @@ UD,43,279296,unique,Beldum
 UD,44,279297,unique,Combee
 UD,45,279298,unique,Doduo
 UD,46,279299,unique,Drifloon
-UD,47,279300,priced-by-date(2↔2),Eevee
-UD,48,279301,priced-by-date(2↔2),Eevee
+UD,47,279301,priced-by-date(2↔2),Eevee
+UD,48,279300,priced-by-date(2↔2),Eevee
 UD,49,279302,unique,Gligar
 UD,50,279303,unique,Grimer
 UD,51,279304,unique,Hitmonchan
@@ -16501,29 +16501,29 @@ UF,111,276757,unique,Tyranitar ex
 UF,112,276758,unique,Umbreon ex
 UF,116,276762,unique,Rocket's Persian ex
 UF,117,276763,unique,Celebi ex
-UF,!,276625,priced-by-date(28↔28),Unown
-UF,?,276635,priced-by-date(28↔28),Unown
-UF,A,276643,priced-by-date(28↔28),Unown
+UF,!,276635,priced-by-date(28↔28),Unown
+UF,?,276643,priced-by-date(28↔28),Unown
+UF,A,276625,priced-by-date(28↔28),Unown
 UF,B,276640,priced-by-date(28↔28),Unown
-UF,C,276644,priced-by-date(28↔28),Unown
-UF,D,276645,priced-by-date(28↔28),Unown
-UF,E,276633,priced-by-date(28↔28),Unown
+UF,C,276623,priced-by-date(28↔28),Unown
+UF,D,276633,priced-by-date(28↔28),Unown
+UF,E,276644,priced-by-date(28↔28),Unown
 UF,F,276627,priced-by-date(28↔28),Unown
-UF,G,276623,priced-by-date(28↔28),Unown
-UF,H,276621,priced-by-date(28↔28),Unown
-UF,I,276637,priced-by-date(28↔28),Unown
-UF,J,276630,priced-by-date(28↔28),Unown
-UF,K,276641,priced-by-date(28↔28),Unown
-UF,L,276632,priced-by-date(28↔28),Unown
-UF,M,276629,priced-by-date(28↔28),Unown
-UF,N,276634,priced-by-date(28↔28),Unown
-UF,O,276622,priced-by-date(28↔28),Unown
-UF,P,276619,priced-by-date(28↔28),Unown
-UF,Q,276642,priced-by-date(28↔28),Unown
-UF,R,276624,priced-by-date(28↔28),Unown
-UF,S,276636,priced-by-date(28↔28),Unown
-UF,T,276631,priced-by-date(28↔28),Unown
-UF,U,276628,priced-by-date(28↔28),Unown
+UF,G,276637,priced-by-date(28↔28),Unown
+UF,H,276630,priced-by-date(28↔28),Unown
+UF,I,276632,priced-by-date(28↔28),Unown
+UF,J,276641,priced-by-date(28↔28),Unown
+UF,K,276645,priced-by-date(28↔28),Unown
+UF,L,276634,priced-by-date(28↔28),Unown
+UF,M,276621,priced-by-date(28↔28),Unown
+UF,N,276619,priced-by-date(28↔28),Unown
+UF,O,276642,priced-by-date(28↔28),Unown
+UF,P,276629,priced-by-date(28↔28),Unown
+UF,Q,276622,priced-by-date(28↔28),Unown
+UF,R,276628,priced-by-date(28↔28),Unown
+UF,S,276624,priced-by-date(28↔28),Unown
+UF,T,276636,priced-by-date(28↔28),Unown
+UF,U,276631,priced-by-date(28↔28),Unown
 UF,V,276626,priced-by-date(28↔28),Unown
 UF,W,276639,priced-by-date(28↔28),Unown
 UF,X,276646,priced-by-date(28↔28),Unown
@@ -16685,8 +16685,8 @@ UNB,63,372351,unique,Arbok
 UNB,64,372352,unique,Zubat
 UNB,65,372353,unique,Golbat
 UNB,66,372354,unique,Crobat
-UNB,67,372355,priced-by-date(2↔2),Gastly
-UNB,68,372356,priced-by-date(2↔2),Gastly
+UNB,67,372356,priced-by-date(2↔2),Gastly
+UNB,68,372355,priced-by-date(2↔2),Gastly
 UNB,69,372357,unique,Haunter
 UNB,70,372358,unique,Gengar
 UNB,71,372359,unique,Drowzee
@@ -16903,7 +16903,7 @@ UNM,94,388277,unique,Doublade
 UNM,95,388282,unique,Aegislash
 UNM,96,388287,unique,Mareanie
 UNM,97,388292,unique,Toxapex
-UNM,98,387997,priced-by-date(2↔2),Salandit
+UNM,98,388297,priced-by-date(2↔2),Salandit
 UNM,99,388302,priced-by-date(2↔2),Salazzle
 UNM,100,388307,unique,Cosmog
 UNM,101,388312,unique,Necrozma

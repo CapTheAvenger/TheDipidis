@@ -1,25 +1,25 @@
 {
-  "version": "99db5a6b234f",
-  "generated": "2026-11-28T08:06:47.116194+00:00",
+  "version": "1089e41b22a8",
+  "generated": "2026-11-29T08:07:27.402845+00:00",
   "totalCards": 21250,
   "chunks": [
     {
       "file": "cards_chunk_standard.json",
       "era": "standard",
       "count": 4764,
-      "hash": "80511a2c"
+      "hash": "e5a13b03"
     },
     {
       "file": "cards_chunk_extended.json",
       "era": "extended",
       "count": 4664,
-      "hash": "379e7f8f"
+      "hash": "b2b5a89a"
     },
     {
       "file": "cards_chunk_legacy.json",
       "era": "legacy",
       "count": 11822,
-      "hash": "238fdff0"
+      "hash": "53f6cc66"
     }
   ]
 }

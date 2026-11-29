@@ -54,3 +54,12 @@ describe('UI-170 — Hinweis aus den Daten statt „Saisonpause“', () => {
         assert.ok(t.text.includes(fw.current_set_jp));
     });
 });
+
+describe('UI-170 — Wörterbuchtext bleibt, der Datensatz steht daneben', () => {
+    it('die data-i18n-Elemente werden ausgeblendet, nicht überschrieben (Sprachreinheit EN.1)', () => {
+        const f = schneide(CLK, 'clSaisonHinweisFuellen');
+        assert.doesNotMatch(f, /alt\.textContent\s*=/);
+        assert.match(f, /neu\.textContent = t\[feld\];\s*alt\.hidden = true;/);
+        assert.match(CLK, /addEventListener\('languageChanged', \(\) => \{\s*if \(document\.querySelector\('\.cl-season-dyn-text'\)\) clSaisonHinweisFuellen\(\);/);
+    });
+});

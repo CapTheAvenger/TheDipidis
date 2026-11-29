@@ -611,11 +611,29 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
             const de = !(typeof getLang === 'function' && getLang() === 'en');
             const t = clSaisonHinweisText(typeof _clFormatFenster !== 'undefined' ? _clFormatFenster : null, de);
             if (!t) return;
+            /* Die Elemente mit data-i18n behalten ihren Woerterbuchtext (die
+               Sprachreinheit vergleicht sie damit); der Satz aus den Daten
+               steht in eigenen Elementen daneben, die Woerterbuch-Fassung wird
+               nur ausgeblendet. */
             document.querySelectorAll('.cl-season-notice').forEach(el => {
-                const titel = el.querySelector('[data-i18n="cl.seasonClosedTitle"]');
-                const text = el.querySelector('[data-i18n="cl.seasonClosed"]');
-                if (titel) titel.textContent = t.titel;
-                if (text) text.textContent = t.text;
+                [['cl.seasonClosedTitle', 'strong', 'titel'], ['cl.seasonClosed', 'span', 'text']].forEach(([schluessel, tag, feld]) => {
+                    const alt = el.querySelector('[data-i18n="' + schluessel + '"]');
+                    if (!alt) return;
+                    let neu = el.querySelector('.cl-season-dyn-' + feld);
+                    if (!neu) {
+                        neu = document.createElement(tag);
+                        neu.className = 'cl-season-dyn-' + feld;
+                        alt.insertAdjacentElement('afterend', neu);
+                    }
+                    neu.textContent = t[feld];
+                    alt.hidden = true;
+                });
+            });
+        }
+
+        if (typeof document !== 'undefined' && document.addEventListener) {
+            document.addEventListener('languageChanged', () => {
+                if (document.querySelector('.cl-season-dyn-text')) clSaisonHinweisFuellen();
             });
         }
 

@@ -2,7 +2,7 @@
   "_meta": {
     "title": "Pokémon Champions — Current Top Doubles Teams",
     "subtitle": "Replica codes from top tournament finishes. Tap a code to copy.",
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-11-29",
     "source": "VGCPastes Champions spreadsheet (auto-discovered tabs: M-C=gid2001945654, M-B=gid1458357160, M-A=gid791705272)",
     "source_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTXHOfUSKTZyVoxF7BO-XIEqtbrsq1OSh_4bSaO0bhAMHqtsvYqM_4eZWIMqdZ--SKCb86EXuk75o1i/pub?gid=1458357160&single=true&output=csv",
     "current_regulation": "M-C",
@@ -11,7 +11,7 @@
       "M-B",
       "M-A"
     ],
-    "team_count": 72
+    "team_count": 71
   },
   "teams": [
     {
@@ -5970,105 +5970,6 @@
     },
     {
       "rank": 62,
-      "replica_code": "NTVSUWYLL4",
-      "team_name": "prespres_'s Gdańsk Regional 2027 Top 32 Team",
-      "tournament": "Gdańsk Regional 2027",
-      "trainer": "prespres_",
-      "format": "VGC Champions",
-      "regulation": "M-C",
-      "sheet_rank": "32nd",
-      "date_shared": "14 Nov 2026",
-      "pokepaste_url": "https://pokepast.es/5124e113ea6383f1",
-      "pokemon": [
-        {
-          "name": "Staraptor",
-          "item": "Staraptite",
-          "ability": "Intimidate",
-          "tera_type": "",
-          "evs": "27 HP / 11 Atk / 28 Spe",
-          "nature": "Jolly",
-          "moves": [
-            "Brave Bird",
-            "Close Combat",
-            "Tailwind",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Sylveon",
-          "item": "Fairy Feather",
-          "ability": "Pixilate",
-          "tera_type": "",
-          "evs": "17 HP / 28 Def / 21 SpA",
-          "nature": "Quiet",
-          "moves": [
-            "Hyper Voice",
-            "Hyper Beam",
-            "Quick Attack",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Arcanine-Hisui",
-          "item": "Focus Sash",
-          "ability": "Rock Head",
-          "tera_type": "",
-          "evs": "1 HP / 32 Atk / 1 SpD / 32 Spe",
-          "nature": "Jolly",
-          "moves": [
-            "Flare Blitz",
-            "Extreme Speed",
-            "Head Smash",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Farigiraf",
-          "item": "Sitrus Berry",
-          "ability": "Armor Tail",
-          "tera_type": "",
-          "evs": "29 HP / 17 Def / 20 SpD",
-          "nature": "Calm",
-          "moves": [
-            "Psychic",
-            "Helping Hand",
-            "Trick Room",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Kingambit",
-          "item": "Life Orb",
-          "ability": "Defiant",
-          "tera_type": "",
-          "evs": "24 HP / 32 Atk / 9 SpD / 1 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Kowtow Cleave",
-            "Swords Dance",
-            "Sucker Punch",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Raichu",
-          "item": "Raichunite X",
-          "ability": "Lightning Rod",
-          "tera_type": "",
-          "evs": "30 HP / 4 Def / 32 Spe",
-          "nature": "Jolly",
-          "moves": [
-            "Volt Switch",
-            "Fake Out",
-            "Charm",
-            "Volt Tackle"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 63,
       "replica_code": "0QMY93B11E",
       "team_name": "Xena's Raichu-Y Salamence Team",
       "tournament": "-",
@@ -6167,7 +6068,7 @@
       "strategy": []
     },
     {
-      "rank": 64,
+      "rank": 63,
       "replica_code": "05TLC44FYH",
       "team_name": "Gworf's Froslass Staraptor Team",
       "tournament": "-",
@@ -6266,7 +6167,7 @@
       "strategy": []
     },
     {
-      "rank": 65,
+      "rank": 64,
       "replica_code": "X10STRS1BV",
       "team_name": "DreamStan124's Dragonite Floette Team",
       "tournament": "-",
@@ -6365,7 +6266,7 @@
       "strategy": []
     },
     {
-      "rank": 66,
+      "rank": 65,
       "replica_code": "5S1R17YA5T",
       "team_name": "barudoru's Mawile Grapploct Sand Team",
       "tournament": "-",
@@ -6464,7 +6365,7 @@
       "strategy": []
     },
     {
-      "rank": 67,
+      "rank": 66,
       "replica_code": "YSC0MXW446",
       "team_name": "dodoriosiriru's Staraptor Drampa Team",
       "tournament": "-",
@@ -6561,7 +6462,7 @@
       "strategy": []
     },
     {
-      "rank": 68,
+      "rank": 67,
       "replica_code": "T4QD6NAJ42",
       "team_name": "Trick Room's Charizard-Y Skarmory Team",
       "tournament": "-",
@@ -6660,7 +6561,7 @@
       "strategy": []
     },
     {
-      "rank": 69,
+      "rank": 68,
       "replica_code": "VF1HU7VY38",
       "team_name": "45mice's Scovillain Raichu-Y Rain Team",
       "tournament": "-",
@@ -6759,7 +6660,7 @@
       "strategy": []
     },
     {
-      "rank": 70,
+      "rank": 69,
       "replica_code": "4QY3QTE82N",
       "team_name": "Darth_AaronVGC's Dragonite Raichu-Y Team",
       "tournament": "-",
@@ -6858,7 +6759,7 @@
       "strategy": []
     },
     {
-      "rank": 71,
+      "rank": 70,
       "replica_code": "DCP00GYW2F",
       "team_name": "TheGlenko's Dragon Ball Theme Team",
       "tournament": "Video",
@@ -6872,7 +6773,7 @@
       "strategy": []
     },
     {
-      "rank": 72,
+      "rank": 71,
       "replica_code": "7DCN9BSNQK",
       "team_name": "Lele_Briganti's Gengar Snorlax Perish Team",
       "tournament": "-",

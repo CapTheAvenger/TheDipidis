@@ -1,16 +1,16 @@
 {
   "_meta": {
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-11-29",
     "window_days": 14,
-    "window_start": "2026-11-14",
-    "window_end": "2026-11-28",
+    "window_start": "2026-11-15",
+    "window_end": "2026-11-29",
     "window_applies_to": "the recency pool only. The corpus is that pool UNION the rank-selected top teams, which carry no date bound — so samples outside this window are expected, not a defect. For what the file actually covers, read content_from / content_to.",
     "content_from": "2026-09-10",
     "content_to": "2026-11-26",
-    "samples_outside_window": 234,
-    "team_count": 72,
-    "teams_with_samples": 69,
-    "sample_count": 420,
+    "samples_outside_window": 240,
+    "team_count": 71,
+    "teams_with_samples": 68,
+    "sample_count": 414,
     "species_count": 75,
     "source": "VGCPastes Champions M-A spreadsheet (gid=791705272)"
   },
@@ -2534,48 +2534,6 @@
       "nature": "Adamant",
       "date": "15 Nov 2026",
       "replica": "0S6WUPH7FQ"
-    },
-    {
-      "species": "Staraptor",
-      "evs": "27 HP / 11 Atk / 28 Spe",
-      "nature": "Jolly",
-      "date": "14 Nov 2026",
-      "replica": "NTVSUWYLL4"
-    },
-    {
-      "species": "Sylveon",
-      "evs": "17 HP / 28 Def / 21 SpA",
-      "nature": "Quiet",
-      "date": "14 Nov 2026",
-      "replica": "NTVSUWYLL4"
-    },
-    {
-      "species": "Arcanine-Hisui",
-      "evs": "1 HP / 32 Atk / 1 SpD / 32 Spe",
-      "nature": "Jolly",
-      "date": "14 Nov 2026",
-      "replica": "NTVSUWYLL4"
-    },
-    {
-      "species": "Farigiraf",
-      "evs": "29 HP / 17 Def / 20 SpD",
-      "nature": "Calm",
-      "date": "14 Nov 2026",
-      "replica": "NTVSUWYLL4"
-    },
-    {
-      "species": "Kingambit",
-      "evs": "24 HP / 32 Atk / 9 SpD / 1 Spe",
-      "nature": "Adamant",
-      "date": "14 Nov 2026",
-      "replica": "NTVSUWYLL4"
-    },
-    {
-      "species": "Raichu",
-      "evs": "30 HP / 4 Def / 32 Spe",
-      "nature": "Jolly",
-      "date": "14 Nov 2026",
-      "replica": "NTVSUWYLL4"
     },
     {
       "species": "Salamence",

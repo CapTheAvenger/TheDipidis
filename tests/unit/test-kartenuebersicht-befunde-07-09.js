@@ -407,16 +407,19 @@ describe('B4/F6.5 — "Nur City League" nennt den Grund fuer 0 Karten', () => {
 
     it('der Leerzustand traegt den vorhandenen Wortlaut der Seite, in beiden Sprachen', () => {
         const de = zeichne([], { leerGrund: 'city-league-saisonpause', sprache: 'de' });
-        assert.match(de.inhalt, /Saisonpause in Japan/,
+        /* UI-170 (29.11.2026): „Saisonpause“ war falsch — der Zustand ist
+           ein Set-Wechsel ohne erstes Turnier (Hausi: „Japan hat doch gar
+           keine Pause mehr“). Derselbe Satz wie in js/app-city-league.js. */
+        assert.match(de.inhalt, /Noch kein Turnier im neuen Format/,
             'derselbe Zustand heisst in js/app-city-league.js schon so — ein Zustand, '
             + 'zwei Ansichten, ein Satz');
-        assert.match(de.inhalt, /Set-Rotationen/);
+        assert.match(de.inhalt, /Set-Wechsel/);
         assert.ok(!/adjusting your filter settings/.test(de.inhalt),
             'der nutzlose Rat steht noch da');
 
         const en = zeichne([], { leerGrund: 'city-league-saisonpause', sprache: 'en' });
-        assert.match(en.inhalt, /Off-season in Japan/);
-        assert.ok(!/Saisonpause/.test(en.inhalt), 'deutscher Satz im englischen Modus');
+        assert.match(en.inhalt, /No tournament in the new format yet/);
+        assert.ok(!/Noch kein Turnier/.test(en.inhalt), 'deutscher Satz im englischen Modus');
     });
 
     it('ein leeres Ergebnis ohne bekannten Grund bleibt beim allgemeinen Text', () => {
@@ -425,7 +428,7 @@ describe('B4/F6.5 — "Nur City League" nennt den Grund fuer 0 Karten', () => {
         const r = zeichne([], { leerGrund: '', sprache: 'de' });
         assert.match(r.inhalt, /adjusting your filter settings/,
             'wenn der Grund unbekannt ist, darf keiner behauptet werden');
-        assert.ok(!/Saisonpause/.test(r.inhalt));
+        assert.ok(!/Noch kein Turnier im neuen Format/.test(r.inhalt));
     });
 });
 

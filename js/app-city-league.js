@@ -86,11 +86,11 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                     : 'Both views are therefore empty \u2014 no number is missing, the data is.');
         }
     } else {
-        titel = de ? 'Saisonpause in Japan' : 'Off-season in Japan';
+        titel = de ? 'Noch kein Turnier im neuen Format' : 'No tournament in the new format yet';
         text = de
-            ? 'Die City League pausiert zwischen zwei Set-Rotationen. Sobald das erste Turnier '
+            ? 'Nach dem Set-Wechsel steht noch kein City-League-Turnier in den Daten. Sobald das erste Turnier '
               + 'im neuen Format gescrapt ist, stehen die Zahlen hier wieder.'
-            : 'The City League pauses between set rotations. Numbers return here as soon as the '
+            : 'After the set change no City League tournament is in the data yet. Numbers return here as soon as the '
               + 'first tournament in the new format has been scraped.';
         if (tage != null) {
             text += de
@@ -369,7 +369,7 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                     // sie baut sich aus genau diesen Optionen.
                     currentOpt.title = (typeof t === 'function')
                         ? t('cl.currentUnavailable')
-                        : 'Saisonpause — aktuelle Daten nicht verfügbar';
+                        : 'Noch kein Turnier im laufenden Format';
                 }
             };
             _disableCurrent(document.getElementById('cityLeagueFormatSelect'));
@@ -586,6 +586,57 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
             return stil;
         }
 
+        /* UI-170 (Hausi 29.11.2026, „Japan hat doch gar keine Pause mehr“):
+           der Hinweis behauptete fest, Limitless melde ein Saisonende mit
+           Neustart im September. Ausgeloest wird er aber, wenn die Datei des
+           laufenden Formats LEER ist — am 27.11. war das der Wechsel auf M7
+           (format_window.json: current_set_jp, jp_release_date), keine Pause.
+           Der Satz kommt deshalb aus den Daten: welches Set, seit wann. */
+        function clSaisonHinweisText(fenster, de, heute) {
+            const w = fenster || {};
+            const set = String(w.current_set_jp || '').trim();
+            const d = w.jp_release_date ? new Date(w.jp_release_date + 'T00:00:00Z') : null;
+            if (!set || !d || isNaN(d.getTime())) return null;
+            const tage = Math.floor(((heute || Date.now()) - d.getTime()) / 86400000);
+            if (tage < 0) return null;
+            const datum = String(d.getUTCDate()).padStart(2, '0') + '.' + String(d.getUTCMonth() + 1).padStart(2, '0') + '.' + d.getUTCFullYear();
+            const vor = tage === 0 ? (de ? 'heute' : 'today') : (de ? 'vor ' + tage + (tage === 1 ? ' Tag' : ' Tagen') : tage + (tage === 1 ? ' day ago' : ' days ago'));
+            return de
+                ? { titel: '📅 Neues Set ' + set + ':', text: set + ' ist seit ' + datum + ' in Japan erschienen (' + vor + '). Mit ' + set + ' steht noch kein City-League-Turnier in den Daten — unten steht das vorige Format; das Datum ist das jüngste Turnier, das wirklich in den Daten steht.' }
+                : { titel: '📅 New set ' + set + ':', text: set + ' was released in Japan on ' + datum + ' (' + vor + '). No City League tournament with ' + set + ' is in the data yet — below is the previous format; the date is the newest tournament actually in the data.' };
+        }
+        if (typeof window !== 'undefined') window.clSaisonHinweisText = clSaisonHinweisText;
+
+        function clSaisonHinweisFuellen() {
+            const de = !(typeof getLang === 'function' && getLang() === 'en');
+            const t = clSaisonHinweisText(typeof _clFormatFenster !== 'undefined' ? _clFormatFenster : null, de);
+            if (!t) return;
+            /* Die Elemente mit data-i18n behalten ihren Woerterbuchtext (die
+               Sprachreinheit vergleicht sie damit); der Satz aus den Daten
+               steht in eigenen Elementen daneben, die Woerterbuch-Fassung wird
+               nur ausgeblendet. */
+            document.querySelectorAll('.cl-season-notice').forEach(el => {
+                [['cl.seasonClosedTitle', 'strong', 'titel'], ['cl.seasonClosed', 'span', 'text']].forEach(([schluessel, tag, feld]) => {
+                    const alt = el.querySelector('[data-i18n="' + schluessel + '"]');
+                    if (!alt) return;
+                    let neu = el.querySelector('.cl-season-dyn-' + feld);
+                    if (!neu) {
+                        neu = document.createElement(tag);
+                        neu.className = 'cl-season-dyn-' + feld;
+                        alt.insertAdjacentElement('afterend', neu);
+                    }
+                    neu.textContent = t[feld];
+                    alt.hidden = true;
+                });
+            });
+        }
+
+        if (typeof document !== 'undefined' && document.addEventListener) {
+            document.addEventListener('languageChanged', () => {
+                if (document.querySelector('.cl-season-dyn-text')) clSaisonHinweisFuellen();
+            });
+        }
+
         function setCitySeasonNotice(show) {
             // BEFUND (Schlussabnahme 30.08.2026): hier stand
             // `el.style.display = show ? '' : 'none'`. Der Leerstring
@@ -616,6 +667,7 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                 // zu setzen) — ab hier entscheidet allein die Klasse.
                 el.style.display = '';
             });
+            if (show) clSaisonHinweisFuellen();
         }
 
         async function loadCityLeagueData(_autoFallbackDepth) {

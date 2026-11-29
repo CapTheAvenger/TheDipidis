@@ -587,7 +587,7 @@ const translations = {
     'cl.exits':                 'Exits:',
     'cl.noTop10Changes':        'No changes in top 10',
     'cl.noBaseline':            'No prior window to compare against — every archetype here is new.',
-    'cl.currentUnavailable':    'Season pause — no current City League data',
+    'cl.currentUnavailable':    'No City League tournament in the current format yet',
     'cl.dataSource':            'Data Source',
     'cl.period':                'Period:',
     'cl.tournaments':           'Tournaments:',
@@ -2163,9 +2163,9 @@ const translations = {
 
     // ── Tab 1: City League Meta ──────────────────────────────
     'cl.cityLeagueDev':         'City League Development',
-    'cl.seasonClosedTitle':     '📅 Season pause:',
-    'cl.seasonClosed':          'limitlesstcg.com/jp states that the current City League season has concluded and that events resume in September. The date below is the newest tournament actually in the data.',
-    'cl.seasonClosedHint':      'The historical filters and deck-analysis tools below still work against the last available snapshot.',
+    'cl.seasonClosedTitle':     '📅 New format:',
+    'cl.seasonClosed':          'No City League tournament in the current format is in the data yet. Below is the previous format; the date is the newest tournament actually in the data.',
+    'cl.seasonClosedHint':      'Filters and deck analysis below work with the previous format until the first tournament is in.',
     'mc.recCounterPickLabel':   'Counter-Pick',
     'mc.recCounterPickTooltip': 'Low meta share but strong matchups against the dominant decks — high reward, but tournament results vary more than for mainstream picks.',
     'filter.dateFormatHint':    'DD.MM.YYYY',
@@ -3517,7 +3517,7 @@ const translations = {
     'cl.noTop10Changes':        'Keine Veränderungen in den Top 10',
     // Ohne Vorzeitraum ist jede Veraenderungsaussage erfunden.
     'cl.noBaseline':            'Kein Vorzeitraum zum Vergleichen — jeder Archetyp hier ist neu.',
-    'cl.currentUnavailable':    'Saisonpause — keine aktuellen City-League-Daten',
+    'cl.currentUnavailable':    'Noch kein City-League-Turnier im laufenden Format',
     'cl.dataSource':            'Datenquelle',
     'cl.period':                'Zeitraum:',
     'cl.tournaments':           'Turniere:',
@@ -5117,9 +5117,9 @@ const translations = {
 
     // ── Tab 1: City League Meta ──────────────────────────────
     'cl.cityLeagueDev':         'City League Entwicklung',
-    'cl.seasonClosedTitle':     '📅 Saison-Pause:',
-    'cl.seasonClosed':          'limitlesstcg.com/jp meldet, die aktuelle City-League-Saison sei beendet und neue Events starteten im September. Das Datum unten ist das juengste Turnier, das wirklich in den Daten steht.',
-    'cl.seasonClosedHint':      'Die historischen Filter und Deck-Analyse-Tools unten arbeiten weiterhin mit dem letzten verfügbaren Snapshot.',
+    'cl.seasonClosedTitle':     '📅 Neues Format:',
+    'cl.seasonClosed':          'Im laufenden Format steht noch kein City-League-Turnier in den Daten. Unten steht das vorige Format; das Datum ist das jüngste Turnier, das wirklich in den Daten steht.',
+    'cl.seasonClosedHint':      'Filter und Deck-Analyse unten arbeiten mit dem vorigen Format, bis das erste Turnier da ist.',
     'mc.recCounterPickLabel':   'Counter-Pick',
     'mc.recCounterPickTooltip': 'Niedriger Meta-Share aber starke Matchups gegen die dominanten Decks — hohes Reward, aber Turnierergebnisse streuen mehr als bei Mainstream-Picks.',
     'filter.dateFormatHint':    'TT.MM.JJJJ',

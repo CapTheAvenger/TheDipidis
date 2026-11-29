@@ -3187,12 +3187,12 @@
                     emptyDesc = _cdbT('cdb.suchTipp', 'Try the English or German name, without the set code.');
                 }
                 if (window._cdbLeerGrund === 'city-league-saisonpause') {
-                    emptyTitle = _cdbLang === 'de' ? 'Saisonpause in Japan' : 'Off-season in Japan';
+                    emptyTitle = _cdbLang === 'de' ? 'Noch kein Turnier im neuen Format' : 'No tournament in the new format yet';
                     emptyDesc = _cdbLang === 'de'
-                        ? 'Die City League pausiert zwischen zwei Set-Rotationen. Sobald das erste '
+                        ? 'Nach dem Set-Wechsel steht noch kein City-League-Turnier in den Daten. Sobald das erste '
                           + 'Turnier im neuen Format gescrapt ist, stehen die Karten hier wieder. '
                           + 'Kein Filter fehlt \u2014 es fehlen die Daten.'
-                        : 'The City League pauses between set rotations. Cards return here as soon '
+                        : 'After the set change no City League tournament is in the data yet. Cards return here as soon '
                           + 'as the first tournament in the new format has been scraped. '
                           + 'No filter is missing \u2014 the data is.';
                 }

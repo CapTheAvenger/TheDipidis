@@ -1,6 +1,6 @@
 id_expansion,expansion_code,name,release_date,code_source,n_singles
 6381,,MEGA Start Deck 100 Battle Collection,2025-11-10,,774
-6328,,Mission Reward Vol. 1 Pack,2025-04-07,,482
+6328,,Mission Reward Vol. 1 Pack,2025-04-07,,483
 1645,,Single Strike & Rapid Strike Master Limited,0000-00-00,,432
 4388,,Start Deck 100 Deck,2021-12-22,,430
 3324,,5 Pack GET! Campaign,2020-06-10,,422
@@ -27,7 +27,7 @@ id_expansion,expansion_code,name,release_date,code_source,n_singles
 2487,UNM,Unified Minds,2019-06-13,tcg,293
 4390,,VMAX Climax,2021-10-04,,293
 6633,,CSV10C: Chasing Glory Together,2026-06-30,,287
-2644,CEC,Cosmic Eclipse,2019-09-03,tcg,285
+2644,CEC,Cosmic Eclipse,2019-09-03,tcg,286
 5879,SSP,Surging Sparks,2024-08-23,tcg,281
 2370,LOT,Lost Thunder,2018-08-28,tcg,275
 1612,,,0000-00-00,,273
@@ -91,6 +91,7 @@ id_expansion,expansion_code,name,release_date,code_source,n_singles
 6391,,,2025-11-19,,200
 6298,,CS1bC: Dynamax Clash - Flame,2024-07-24,,199
 6925,,CBB7C: Gem Pack Vol. 7,2026-10-20,,197
+5313,PPS2,Play! Pokémon Prize Pack Series Two,2023-03-20,pps,196
 6447,,CBB4C: Gem Pack Vol. 4,2026-01-13,,196
 6544,,CBB5C: Gem Pack Vol. 5,2026-03-31,,196
 6669,,CBB6C: Gem Pack Vol. 6,2026-07-22,,196
@@ -102,7 +103,6 @@ id_expansion,expansion_code,name,release_date,code_source,n_singles
 1537,E2,Aquapolis,0000-00-00,tcg,190
 6006,JTG,Journey Together,2025-01-10,tcg,190
 3984,,The Best of XY,2021-03-18,,188
-5313,PPS2,Play! Pokémon Prize Pack Series Two,2023-03-20,pps,188
 6209,MEG,Mega Evolution 24,2025-07-11,tcg,188
 6694,,,2026-08-12,,187
 1538,E3,Skyridge,0000-00-00,tcg,186
@@ -111,6 +111,7 @@ id_expansion,expansion_code,name,release_date,code_source,n_singles
 6204,,CS4aC: Nine Colors Gathering - Friends,2024-07-23,,184
 6266,,CS3aC: Primordial Arts - Overgrow,2024-07-24,,184
 6403,,CS3DC: Primordial Arts V Starter Deck,2024-07-24,,183
+3781,,Quick Starter Gift Set,2021-03-09,,182
 5944,PRE,Prismatic Evolutions,2024-11-05,tcg,180
 6267,,CS3bC: Primordial Arts - Torrent,2024-07-24,,179
 6258,,CS5bC: Brave Stars - Brave,2024-07-23,,178
@@ -128,15 +129,15 @@ id_expansion,expansion_code,name,release_date,code_source,n_singles
 6929,,CSV10.6C: White Flare S-Ch,2026-10-21,,174
 6135,WHT,White Flare,2025-05-07,tcg,173
 6134,BLK,Black Bolt,2025-05-07,tcg,172
+6232,MEP,First Partner Illustration,2025-09-25,tcg,172
 6250,,CS6bC: Azure Shadow - Pursuit,2024-09-10,,172
 6230,,Pokémon Card Gym Promo MEGA Vol. 1,2025-07-25,,171
-6232,MEP,First Partner Illustration,2025-09-25,tcg,171
+6393,,,2025-11-19,,170
 1536,E1,Expedition Base Set,0000-00-00,tcg,169
 6249,,CS6aC: Azure Shadow - Roar,2024-09-10,,169
 1582,XY,XY,0000-00-00,tcg,168
 6193,,CSV1C: Eternal Birth,2025-01-03,,167
 6198,,,2025-07-17,,167
-6393,,,2025-11-19,,167
 1564,SV,Supreme Victors,0000-00-00,tcg,166
 6110,,CSV3C: Fearless Terastal,2025-04-16,,165
 6169,,CSV4C: Bonus Round,2025-06-11,,165
@@ -208,7 +209,6 @@ id_expansion,expansion_code,name,release_date,code_source,n_singles
 4322,,,2021-05-28,,127
 4440,,Star Birth,2021-12-31,,127
 5094,,Lost Abyss,2022-06-24,,127
-3781,,Quick Starter Gift Set,2021-03-09,,125
 3916,,GX Battle Boost,2021-03-17,,125
 5156,,Paradigm Trigger,2022-09-19,,125
 6701,,,2026-09-25,,125
@@ -219,6 +219,7 @@ id_expansion,expansion_code,name,release_date,code_source,n_singles
 6517,CRI,Chaos Rising 24,2026-03-12,tcg,122
 6700,,,2026-09-18,,122
 3479,,Shocking Volt Tackle Limited,2020-09-01,,121
+1539,RS,EX Ruby & Sapphire,0000-00-00,tcg,120
 6494,,Ninja Spinner,2026-02-17,,120
 6569,PBL,Pitch Black 24,2026-04-30,tcg,120
 3274,,Infinity Zone Limited,2020-05-28,,119
@@ -226,7 +227,6 @@ id_expansion,expansion_code,name,release_date,code_source,n_singles
 6041,PPS6,Play! Pokémon Prize Pack Series Six,2025-02-10,pps,119
 6214,PPS7,Play! Pokémon Prize Pack Series Seven,2025-07-14,pps,119
 6425,PPS8,Play! Pokémon Prize Pack Series Eight,2025-12-29,pps,119
-1539,RS,EX Ruby & Sapphire,0000-00-00,tcg,118
 3851,,Tag Bolt,2021-03-15,,118
 6334,,CSVH2C: Happy Set Lucario & Greninja & Zamazenta & Mabosstiff Box Set,2025-04-24,,118
 6556,,Abyss Eye,2026-04-17,,118
@@ -248,6 +248,7 @@ id_expansion,expansion_code,name,release_date,code_source,n_singles
 1531,N1,Neo Genesis,0000-00-00,tcg,114
 1565,AR,Arceus,0000-00-00,tcg,114
 5620,PPS4,Play! Pokémon Prize Pack Series Four,2024-02-02,pps,114
+6932,,Aura Seeker,2026-10-23,,114
 1534,N4,Neo Destiny,0000-00-00,tcg,113
 1546,DX,EX Deoxys,0000-00-00,tcg,113
 1551,HP,EX Holon Phantoms,0000-00-00,tcg,113
@@ -281,6 +282,7 @@ id_expansion,expansion_code,name,release_date,code_source,n_singles
 1541,DR,EX Dragon,0000-00-00,tcg,106
 1611,BWP,,0000-00-00,tcg,106
 5711,,"Golden Sky, Silvery Ocean",2024-04-08,,106
+2107,,Worlds 2022 Blue Pikachu Coin,0000-00-00,,105
 4049,,Rising Fist,2021-03-18,,105
 1552,CG,EX Crystal Guardians,0000-00-00,tcg,104
 1572,EPO,Emerging Powers,0000-00-00,tcg,104
@@ -294,7 +296,6 @@ id_expansion,expansion_code,name,release_date,code_source,n_singles
 4786,,Pokémon GO Enhanced Expansion Pack,2022-02-04,,102
 5992,,"WCD 2024: Fernando Cifuentes """"Crushing Thorn""""",2024-12-19,,102
 1756,,WCD 2007: Flyvees Deck,2015-12-18,,101
-2107,,Worlds 2022 Blue Pikachu Coin,0000-00-00,,101
 4239,,Eevee Heroes,2021-05-14,,101
 6309,,CSVH3C: Happy Set Altaria & Latios & Infernape & Maushold Box Set,2025-09-11,,101
 4286,,Beat of the Frontier,2021-05-26,,100

@@ -27,9 +27,12 @@
    "B4",
    "C1",
    "P-A",
-   "P-B"
+   "P-B",
+   "P-C"
   ],
-  "ohne_namen": [],
+  "ohne_namen": [
+   "P-C"
+  ],
   "nicht_mehr_auf_der_quellseite": [],
   "geaendert_in_diesem_lauf": [],
   "nachgetragen": [],

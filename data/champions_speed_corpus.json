@@ -1,14 +1,14 @@
 {
   "_meta": {
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-01",
     "window_days": 14,
-    "window_start": "2026-11-16",
-    "window_end": "2026-11-30",
+    "window_start": "2026-11-17",
+    "window_end": "2026-12-01",
     "window_applies_to": "the recency pool only. The corpus is that pool UNION the rank-selected top teams, which carry no date bound — so samples outside this window are expected, not a defect. For what the file actually covers, read content_from / content_to.",
     "content_from": "2026-09-10",
     "content_to": "2026-11-26",
     "samples_outside_window": 246,
-    "team_count": 69,
+    "team_count": 68,
     "teams_with_samples": 66,
     "sample_count": 402,
     "species_count": 72,

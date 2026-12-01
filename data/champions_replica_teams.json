@@ -2,7 +2,7 @@
   "_meta": {
     "title": "Pokémon Champions — Current Top Doubles Teams",
     "subtitle": "Replica codes from top tournament finishes. Tap a code to copy.",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-01",
     "source": "VGCPastes Champions spreadsheet (auto-discovered tabs: M-C=gid2001945654, M-B=gid1458357160, M-A=gid791705272)",
     "source_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTXHOfUSKTZyVoxF7BO-XIEqtbrsq1OSh_4bSaO0bhAMHqtsvYqM_4eZWIMqdZ--SKCb86EXuk75o1i/pub?gid=1458357160&single=true&output=csv",
     "current_regulation": "M-C",
@@ -11,7 +11,7 @@
       "M-B",
       "M-A"
     ],
-    "team_count": 69
+    "team_count": 68
   },
   "teams": [
     {
@@ -6657,20 +6657,6 @@
           ]
         }
       ],
-      "strategy": []
-    },
-    {
-      "rank": 69,
-      "replica_code": "DCP00GYW2F",
-      "team_name": "TheGlenko's Dragon Ball Theme Team",
-      "tournament": "Video",
-      "trainer": "TheGlenko",
-      "format": "VGC Champions",
-      "regulation": "M-C",
-      "sheet_rank": "",
-      "date_shared": "16 Nov 2026",
-      "pokepaste_url": "https://pokepast.es/b92ea02636413c0c",
-      "pokemon": [],
       "strategy": []
     }
   ]

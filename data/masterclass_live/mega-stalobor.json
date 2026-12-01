@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "erzeugt_am": "2026-12-01T03:53:45Z",
+  "erzeugt_am": "2026-12-01T07:18:43Z",
   "id": "mega-stalobor",
   "quelle": "data/ (Turnierdaten), erzeugt von scripts/masterclass_zahlen_nachziehen.py und scripts/masterclass_listen_nachziehen.py"
  },
@@ -17,9 +17,9 @@
     ],
     "slug": "dragapult-ex",
     "vor_ort": [
-     54,
-     44,
-     23
+     141,
+     125,
+     65
     ]
    },
    {
@@ -32,9 +32,9 @@
     ],
     "slug": "mega-rayquaza-ex",
     "vor_ort": [
-     10,
-     4,
-     1
+     39,
+     30,
+     3
     ]
    },
    {
@@ -47,9 +47,9 @@
     ],
     "slug": "basic-box-m",
     "vor_ort": [
-     17,
-     16,
-     5
+     64,
+     48,
+     11
     ]
    },
    {
@@ -62,9 +62,9 @@
     ],
     "slug": "slowking-scr",
     "vor_ort": [
-     14,
-     18,
-     5
+     52,
+     57,
+     21
     ]
    },
    {
@@ -77,9 +77,9 @@
     ],
     "slug": "ogerpon-meganium-hydrapple",
     "vor_ort": [
-     10,
-     17,
-     6
+     36,
+     62,
+     20
     ]
    },
    {
@@ -92,9 +92,9 @@
     ],
     "slug": "n-zoroark",
     "vor_ort": [
-     45,
-     17,
-     5
+     88,
+     42,
+     15
     ]
    },
    {
@@ -107,9 +107,9 @@
     ],
     "slug": "talonflame-dusknoir",
     "vor_ort": [
-     2,
-     2,
-     0
+     19,
+     18,
+     2
     ]
    },
    {
@@ -122,9 +122,9 @@
     ],
     "slug": "alakazam-dudunsparce",
     "vor_ort": [
-     16,
-     6,
-     8
+     33,
+     31,
+     22
     ]
    },
    {
@@ -137,9 +137,9 @@
     ],
     "slug": "crustle-dri",
     "vor_ort": [
-     17,
-     7,
-     1
+     58,
+     18,
+     6
     ]
    },
    {
@@ -152,9 +152,9 @@
     ],
     "slug": "dhelmise-pbl",
     "vor_ort": [
-     9,
-     8,
-     5
+     27,
+     18,
+     14
     ]
    },
    {
@@ -167,8 +167,8 @@
     ],
     "slug": "mega-lucario-ex",
     "vor_ort": [
-     3,
-     2,
+     8,
+     18,
      1
     ]
    },
@@ -182,9 +182,9 @@
     ],
     "slug": "lopunny-dudunsparce",
     "vor_ort": [
-     4,
-     1,
-     1
+     21,
+     12,
+     2
     ]
    },
    {
@@ -197,9 +197,9 @@
     ],
     "slug": "festival-lead",
     "vor_ort": [
-     3,
-     2,
-     1
+     25,
+     12,
+     8
     ]
    },
    {
@@ -212,9 +212,9 @@
     ],
     "slug": "dragapult-dudunsparce",
     "vor_ort": [
-     15,
-     14,
-     8
+     29,
+     31,
+     15
     ]
    },
    {
@@ -227,9 +227,9 @@
     ],
     "slug": "rockets-honchkrow",
     "vor_ort": [
-     5,
-     7,
-     3
+     15,
+     18,
+     9
     ]
    },
    {
@@ -242,9 +242,9 @@
     ],
     "slug": "dragapult-blaziken",
     "vor_ort": [
-     6,
-     9,
-     1
+     15,
+     34,
+     8
     ]
    },
    {
@@ -257,8 +257,8 @@
     ],
     "slug": "greninja-ex",
     "vor_ort": [
-     0,
-     4,
+     11,
+     11,
      2
     ]
    },
@@ -272,9 +272,9 @@
     ],
     "slug": "sharpedo-toxtricity",
     "vor_ort": [
-     4,
-     4,
-     1
+     22,
+     18,
+     5
     ]
    },
    {
@@ -287,9 +287,9 @@
     ],
     "slug": "cynthia-garchomp-ex",
     "vor_ort": [
-     1,
-     1,
-     0
+     7,
+     9,
+     2
     ]
    },
    {
@@ -302,9 +302,9 @@
     ],
     "slug": "dragapult-dusknoir",
     "vor_ort": [
-     8,
-     3,
-     2
+     23,
+     17,
+     8
     ]
    },
    {
@@ -317,9 +317,9 @@
     ],
     "slug": "lucario-hariyama",
     "vor_ort": [
-     0,
-     5,
-     0
+     1,
+     18,
+     4
     ]
    },
    {
@@ -332,9 +332,9 @@
     ],
     "slug": "mega-golisopod-ex",
     "vor_ort": [
+     3,
      1,
-     0,
-     0
+     1
     ]
    },
    {
@@ -347,9 +347,9 @@
     ],
     "slug": "alakazam-dusknoir",
     "vor_ort": [
-     3,
-     0,
-     0
+     6,
+     9,
+     2
     ]
    },
    {
@@ -362,7 +362,7 @@
     ],
     "slug": "grimmsnarl-froslass",
     "vor_ort": [
-     2,
+     3,
      2,
      0
     ]
@@ -377,9 +377,9 @@
     ],
     "slug": "toucannon-pbl",
     "vor_ort": [
-     0,
-     1,
-     0
+     3,
+     3,
+     2
     ]
    },
    {
@@ -393,7 +393,7 @@
     "slug": "iron-thorns-ex",
     "vor_ort": [
      0,
-     0,
+     2,
      0
     ]
    },
@@ -407,9 +407,9 @@
     ],
     "slug": "mega-greninja-ex",
     "vor_ort": [
-     1,
-     0,
-     0
+     6,
+     4,
+     3
     ]
    },
    {
@@ -422,9 +422,9 @@
     ],
     "slug": "ethan-typhlosion",
     "vor_ort": [
-     0,
      3,
-     0
+     6,
+     2
     ]
    },
    {
@@ -437,9 +437,9 @@
     ],
     "slug": "manectric-eelektrik",
     "vor_ort": [
-     1,
-     1,
-     0
+     5,
+     3,
+     1
     ]
    },
    {
@@ -467,9 +467,9 @@
     ],
     "slug": "rocket-mewtwo-ex",
     "vor_ort": [
-     0,
+     10,
      2,
-     1
+     2
     ]
    },
    {
@@ -498,7 +498,7 @@
     "slug": "lopunny-dusknoir",
     "vor_ort": [
      1,
-     2,
+     4,
      0
     ]
    },
@@ -512,8 +512,8 @@
     ],
     "slug": "mega-charizard-y-ex",
     "vor_ort": [
-     0,
-     0,
+     2,
+     2,
      0
     ]
    },
@@ -527,9 +527,9 @@
     ],
     "slug": "mega-venusaur-ex",
     "vor_ort": [
-     1,
-     1,
-     1
+     3,
+     3,
+     3
     ]
    },
    {
@@ -542,8 +542,8 @@
     ],
     "slug": "beedrill-ex-cri",
     "vor_ort": [
-     1,
-     2,
+     3,
+     3,
      1
     ]
    },
@@ -557,9 +557,9 @@
     ],
     "slug": "ogerpon-meganium-arboliva",
     "vor_ort": [
-     1,
-     2,
-     1
+     4,
+     6,
+     2
     ]
    },
    {
@@ -572,9 +572,9 @@
     ],
     "slug": "mega-starmie-ex",
     "vor_ort": [
-     1,
-     0,
-     0
+     9,
+     2,
+     1
     ]
    },
    {
@@ -587,9 +587,9 @@
     ],
     "slug": "seaking-pre",
     "vor_ort": [
-     0,
-     2,
-     0
+     3,
+     13,
+     1
     ]
    },
    {
@@ -602,9 +602,9 @@
     ],
     "slug": "kangaskhan-bouffalant",
     "vor_ort": [
-     0,
-     0,
-     0
+     1,
+     1,
+     2
     ]
    },
    {
@@ -617,7 +617,7 @@
     ],
     "slug": "mew-ex-30c",
     "vor_ort": [
-     3,
+     6,
      0,
      0
     ]
@@ -632,9 +632,9 @@
     ],
     "slug": "okidogi-barbaracle",
     "vor_ort": [
-     0,
-     0,
-     0
+     4,
+     2,
+     1
     ]
    },
    {
@@ -647,8 +647,8 @@
     ],
     "slug": "raging-bolt-ogerpon",
     "vor_ort": [
-     0,
-     1,
+     4,
+     3,
      0
     ]
    },
@@ -662,8 +662,8 @@
     ],
     "slug": "starmie-froslass",
     "vor_ort": [
-     1,
-     0,
+     4,
+     2,
      1
     ]
    },
@@ -678,7 +678,7 @@
     "slug": "hops-trevenant",
     "vor_ort": [
      0,
-     1,
+     2,
      0
     ]
    },
@@ -692,7 +692,7 @@
     ],
     "slug": "mega-absol-mega-audino",
     "vor_ort": [
-     0,
+     3,
      0,
      0
     ]
@@ -723,7 +723,7 @@
     "slug": "ceruledge-ex",
     "vor_ort": [
      1,
-     0,
+     1,
      0
     ]
    },
@@ -737,8 +737,8 @@
     ],
     "slug": "mega-charizard-x-ex",
     "vor_ort": [
-     0,
-     0,
+     1,
+     1,
      0
     ]
    },
@@ -813,7 +813,7 @@
     "slug": "starmie-dusknoir",
     "vor_ort": [
      0,
-     0,
+     1,
      0
     ]
    },
@@ -827,7 +827,7 @@
     ],
     "slug": "cinccino-ex",
     "vor_ort": [
-     0,
+     1,
      1,
      0
     ]
@@ -888,7 +888,7 @@
     "slug": "mega-dragonite-ex",
     "vor_ort": [
      1,
-     0,
+     1,
      0
     ]
    },
@@ -918,8 +918,8 @@
     "slug": "stevens-metagross",
     "vor_ort": [
      0,
-     0,
-     0
+     2,
+     1
     ]
    },
    {
@@ -948,7 +948,7 @@
     "slug": "joltik-box",
     "vor_ort": [
      0,
-     0,
+     1,
      0
     ]
    },
@@ -1037,7 +1037,7 @@
     ],
     "slug": "mega-lopunny-ex",
     "vor_ort": [
-     0,
+     1,
      0,
      0
     ]
@@ -1082,7 +1082,22 @@
     ],
     "slug": "mamoswine-ex",
     "vor_ort": [
+     1,
      0,
+     0
+    ]
+   },
+   {
+    "anteil": "0,13",
+    "name": "Mega Froslass",
+    "online": [
+     0,
+     0,
+     0
+    ],
+    "slug": "mega-froslass-ex",
+    "vor_ort": [
+     2,
      0,
      0
     ]
@@ -1128,6 +1143,21 @@
     "slug": "mega-camerupt-ex",
     "vor_ort": [
      0,
+     1,
+     0
+    ]
+   },
+   {
+    "anteil": "0,12",
+    "name": "Raging Bolt",
+    "online": [
+     0,
+     0,
+     0
+    ],
+    "slug": "raging-bolt-ex",
+    "vor_ort": [
+     1,
      0,
      0
     ]
@@ -1209,6 +1239,21 @@
    },
    {
     "anteil": "0,07",
+    "name": "Eelektrik",
+    "online": [
+     0,
+     0,
+     0
+    ],
+    "slug": "eelektrik-blk",
+    "vor_ort": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "anteil": "0,07",
     "name": "Flareon",
     "online": [
      1,
@@ -1218,6 +1263,21 @@
     "slug": "flareon-ex",
     "vor_ort": [
      0,
+     1,
+     0
+    ]
+   },
+   {
+    "anteil": "0,07",
+    "name": "Rocket's Spidops",
+    "online": [
+     0,
+     0,
+     0
+    ],
+    "slug": "rocket-spidops",
+    "vor_ort": [
+     1,
      0,
      0
     ]
@@ -1233,7 +1293,7 @@
     "slug": "alakazam-meg",
     "vor_ort": [
      0,
-     0,
+     1,
      0
     ]
    },
@@ -1383,7 +1443,7 @@
     "slug": "dragapult-toucannon",
     "vor_ort": [
      0,
-     0,
+     1,
      1
     ]
    },
@@ -1398,6 +1458,51 @@
     "slug": "dragonite-eelektrik",
     "vor_ort": [
      0,
+     0,
+     0
+    ]
+   },
+   {
+    "anteil": "0,02",
+    "name": "Greninja Froslass",
+    "online": [
+     0,
+     0,
+     0
+    ],
+    "slug": "greninja-froslass",
+    "vor_ort": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "anteil": "0,02",
+    "name": "Luxray",
+    "online": [
+     0,
+     0,
+     0
+    ],
+    "slug": "luxray-ex",
+    "vor_ort": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "anteil": "0,01",
+    "name": "Diancie Dusknoir",
+    "online": [
+     0,
+     0,
+     0
+    ],
+    "slug": "diancie-dusknoir",
+    "vor_ort": [
+     1,
      0,
      0
     ]
@@ -1419,14 +1524,14 @@
    }
   ],
   "liste_online": {
-   "bilanz": "8-2-0",
-   "datum": "25.11.2026",
+   "bilanz": "6-1-0",
+   "datum": "01.12.2026",
    "karten": [
     [
      4,
      "Beldum",
-     "CRI",
-     "59"
+     "TEF",
+     "113"
     ],
     [
      4,
@@ -1460,15 +1565,21 @@
     ],
     [
      1,
+     "Mega Skarmory ex",
+     "POR",
+     "55"
+    ],
+    [
+     1,
      "Fezandipiti ex",
      "ASC",
      "142"
     ],
     [
      1,
-     "Mega Skarmory ex",
-     "POR",
-     "55"
+     "Shaymin",
+     "DRI",
+     "10"
     ],
     [
      4,
@@ -1477,22 +1588,16 @@
      "176"
     ],
     [
-     2,
+     4,
      "Brock's Scouting",
      "JTG",
      "146"
     ],
     [
-     2,
+     1,
      "Boss's Orders",
      "MEG",
      "114"
-    ],
-    [
-     2,
-     "Judge",
-     "POR",
-     "76"
     ],
     [
      1,
@@ -1501,22 +1606,16 @@
      "154"
     ],
     [
-     3,
+     4,
      "Buddy-Buddy Poffin",
      "TEF",
      "144"
     ],
     [
-     2,
+     4,
      "Pokégear 3.0",
      "SVI",
      "186"
-    ],
-    [
-     2,
-     "Team Rocket's Transceiver",
-     "DRI",
-     "178"
     ],
     [
      2,
@@ -1526,27 +1625,21 @@
     ],
     [
      1,
-     "Night Stretcher",
-     "ASC",
-     "196"
-    ],
-    [
-     1,
-     "Energy Recycler",
-     "DRI",
-     "164"
-    ],
-    [
-     1,
      "Switch",
      "MEG",
      "130"
     ],
     [
      1,
-     "Precious Trolley",
-     "SSP",
-     "185"
+     "Hero's Cape",
+     "TEF",
+     "152"
+    ],
+    [
+     1,
+     "Lumiose City",
+     "POR",
+     "77"
     ],
     [
      1,
@@ -1555,27 +1648,21 @@
      "177"
     ],
     [
-     1,
-     "Team Rocket's Watchtower",
-     "DRI",
-     "180"
-    ],
-    [
-     16,
+     17,
      "Metal Energy",
      "MEE",
      "16"
     ]
    ],
    "platz": 2,
-   "spieler": "Justin G",
-   "turnier": "ASRcristiano # 208 -Last before Stuttgart!",
-   "von": 67
+   "spieler": "Llattin",
+   "turnier": "Sunny's Weekly #284 Live from Vice City!",
+   "von": 206
   },
   "listen_vor_ort": [
    {
-    "bilanz": "10-1-3",
-    "datum": "20.11.2026",
+    "bilanz": "12-3-1",
+    "datum": "28.11.2026",
     "karten": [
      [
       4,
@@ -1615,6 +1702,148 @@
      ],
      [
       1,
+      "Fezandipiti ex",
+      "ASC",
+      "142"
+     ],
+     [
+      1,
+      "Mega Skarmory ex",
+      "POR",
+      "55"
+     ],
+     [
+      4,
+      "Judge",
+      "POR",
+      "76"
+     ],
+     [
+      4,
+      "Team Rocket's Petrel",
+      "DRI",
+      "176"
+     ],
+     [
+      2,
+      "Brock's Scouting",
+      "JTG",
+      "146"
+     ],
+     [
+      1,
+      "Kieran",
+      "TWM",
+      "154"
+     ],
+     [
+      4,
+      "Pokégear 3.0",
+      "SVI",
+      "186"
+     ],
+     [
+      4,
+      "Buddy-Buddy Poffin",
+      "TEF",
+      "144"
+     ],
+     [
+      1,
+      "Energy Recycler",
+      "DRI",
+      "164"
+     ],
+     [
+      1,
+      "Switch",
+      "MEG",
+      "130"
+     ],
+     [
+      1,
+      "Precious Trolley",
+      "SSP",
+      "185"
+     ],
+     [
+      1,
+      "Jumbo Ice Cream",
+      "PFL",
+      "91"
+     ],
+     [
+      3,
+      "Team Rocket's Watchtower",
+      "DRI",
+      "180"
+     ],
+     [
+      16,
+      "Metal Energy",
+      "MEE",
+      "16"
+     ]
+    ],
+    "platz": 7,
+    "spieler": "Dennis Glath",
+    "turnier": "Stuttgart",
+    "von": 2692
+   },
+   {
+    "bilanz": "11-2-2",
+    "datum": "28.11.2026",
+    "karten": [
+     [
+      3,
+      "Beldum",
+      "TEF",
+      "113"
+     ],
+     [
+      1,
+      "Beldum",
+      "CRI",
+      "59"
+     ],
+     [
+      4,
+      "Metang",
+      "TEF",
+      "114"
+     ],
+     [
+      1,
+      "Metagross",
+      "CRI",
+      "61"
+     ],
+     [
+      3,
+      "Drilbur",
+      "PBL",
+      "46"
+     ],
+     [
+      2,
+      "Mega Excadrill ex",
+      "PBL",
+      "65"
+     ],
+     [
+      2,
+      "Genesect ex",
+      "BLK",
+      "67"
+     ],
+     [
+      1,
+      "Shaymin",
+      "DRI",
+      "10"
+     ],
+     [
+      1,
       "Mega Skarmory ex",
       "POR",
       "55"
@@ -1624,12 +1853,6 @@
       "Fezandipiti ex",
       "ASC",
       "142"
-     ],
-     [
-      1,
-      "Shaymin",
-      "DRI",
-      "10"
      ],
      [
       4,
@@ -1710,171 +1933,23 @@
       "16"
      ]
     ],
-    "platz": 17,
-    "spieler": "Cameron Ware",
-    "turnier": "IC São Paulo",
-    "von": 2638
-   },
-   {
-    "bilanz": "9-1-4",
-    "datum": "20.11.2026",
-    "karten": [
-     [
-      4,
-      "Beldum",
-      "TEF",
-      "113"
-     ],
-     [
-      4,
-      "Metang",
-      "TEF",
-      "114"
-     ],
-     [
-      2,
-      "Metagross",
-      "CRI",
-      "61"
-     ],
-     [
-      2,
-      "Drilbur",
-      "PBL",
-      "46"
-     ],
-     [
-      1,
-      "Mega Excadrill ex",
-      "PBL",
-      "65"
-     ],
-     [
-      2,
-      "Genesect ex",
-      "BLK",
-      "67"
-     ],
-     [
-      1,
-      "Piplup",
-      "PFL",
-      "27"
-     ],
-     [
-      1,
-      "Empoleon ex",
-      "PFL",
-      "70"
-     ],
-     [
-      1,
-      "Shaymin",
-      "DRI",
-      "10"
-     ],
-     [
-      1,
-      "Fezandipiti ex",
-      "ASC",
-      "142"
-     ],
-     [
-      1,
-      "Mega Skarmory ex",
-      "POR",
-      "55"
-     ],
-     [
-      4,
-      "Team Rocket's Petrel",
-      "DRI",
-      "176"
-     ],
-     [
-      4,
-      "Brock's Scouting",
-      "JTG",
-      "146"
-     ],
-     [
-      4,
-      "Buddy-Buddy Poffin",
-      "TEF",
-      "144"
-     ],
-     [
-      4,
-      "Team Rocket's Transceiver",
-      "DRI",
-      "178"
-     ],
-     [
-      1,
-      "Precious Trolley",
-      "SSP",
-      "185"
-     ],
-     [
-      1,
-      "Jumbo Ice Cream",
-      "PFL",
-      "91"
-     ],
-     [
-      1,
-      "Energy Recycler",
-      "DRI",
-      "164"
-     ],
-     [
-      1,
-      "Rare Candy",
-      "MEG",
-      "125"
-     ],
-     [
-      1,
-      "Jamming Tower",
-      "TWM",
-      "153"
-     ],
-     [
-      1,
-      "Gravity Mountain",
-      "SSP",
-      "177"
-     ],
-     [
-      1,
-      "Community Center",
-      "TWM",
-      "146"
-     ],
-     [
-      17,
-      "Metal Energy",
-      "MEE",
-      "16"
-     ]
-    ],
-    "platz": 25,
-    "spieler": "Shinnosuke Sato",
-    "turnier": "IC São Paulo",
-    "von": 2638
+    "platz": 10,
+    "spieler": "Luke Sullivan",
+    "turnier": "Stuttgart",
+    "von": 2692
    }
   ],
   "name": "Mega Excadrill",
   "online": {
    "anteil": "3,35",
-   "anteil14": "3,5",
+   "anteil14": "3,54",
    "bilanz": [
     754,
     820,
     15
    ],
    "bis": "30.11.2026",
-   "fenster14": "13.11.–27.11.2026",
+   "fenster14": "17.11.–01.12.2026",
    "format": "TEF–DLR",
    "kurz_anteil": "5,09",
    "kurz_bilanz": [
@@ -1893,19 +1968,34 @@
   "vor_ort": {
    "format": "TEF–DLR",
    "summe": {
-    "anteil": "2,43",
+    "anteil": "4,15",
     "bilanz": [
-     277,
-     225,
-     87
+     900,
+     788,
+     285
     ],
-    "day2": 21,
-    "decks": 64,
+    "day2": 58,
+    "decks": 221,
     "sieg": 0,
-    "spieler": 2638,
-    "top8": 0
+    "spieler": 5330,
+    "top8": 1
    },
    "turniere": [
+    {
+     "anteil": "5,83",
+     "bilanz": [
+      623,
+      563,
+      198
+     ],
+     "datum": "28.11.2026",
+     "day2": 37,
+     "decks": 157,
+     "name": "Stuttgart",
+     "sieg": 0,
+     "spieler": 2692,
+     "top8": 1
+    },
     {
      "anteil": "2,43",
      "bilanz": [
@@ -1926,149 +2016,151 @@
  },
  "matchups": {
   "anteile": {
-   "absol audino": "0,45",
+   "absol audino": "0,44",
    "alakazam": "0,09",
-   "alakazam dudunsparce": "3,58",
-   "alakazam dusknoir": "1,00",
+   "alakazam dudunsparce": "3,71",
+   "alakazam dusknoir": "0,88",
    "alolan exeggutor ex": "0,01",
    "ancient box": "0,01",
-   "archaludon": "0,18",
-   "archaludon dudunsparce": "0,05",
-   "archaludon zoroark": "0,06",
-   "azumarill": "0,02",
-   "basic box": "5,57",
-   "beedrill": "0,57",
-   "blaziken": "0,14",
+   "archaludon": "0,16",
+   "archaludon dudunsparce": "0,04",
+   "archaludon zoroark": "0,05",
+   "azumarill": "0,01",
+   "basic box": "5,52",
+   "beedrill": "0,69",
+   "blaziken": "0,12",
    "blaziken zoroark": "0,02",
    "bloodmoon ursaluna": "0,02",
    "bronzong": "0,02",
    "ceruledge": "0,38",
-   "cinccino": "0,24",
+   "cinccino": "0,25",
    "cinderace": "0,02",
    "clefairy ogerpon": "0,02",
    "cornerstone mask ogerpon": "0,02",
-   "crustle": "2,37",
-   "cynthia's garchomp": "1,49",
+   "crustle": "2,46",
+   "cynthia's garchomp": "1,48",
    "decidueye": "0,11",
-   "dhelmise": "2,66",
-   "diancie dusknoir": "0,02",
+   "dhelmise": "2,72",
+   "diancie dusknoir": "0,01",
    "doublade": "0,14",
    "dragapult": "9,38",
-   "dragapult alakazam": "0,11",
-   "dragapult blaziken": "1,59",
-   "dragapult dudunsparce": "2,03",
-   "dragapult dusknoir": "1,47",
-   "dragapult iron thorns": "0,08",
+   "dragapult alakazam": "0,09",
+   "dragapult blaziken": "1,61",
+   "dragapult dudunsparce": "2,02",
+   "dragapult dusknoir": "1,51",
+   "dragapult froslass": "0,01",
+   "dragapult iron thorns": "0,07",
    "dragapult toucannon": "0,02",
-   "dragonite eelektrik": "0,02",
+   "dragonite eelektrik": "0,01",
    "dudunsparce control": "0,02",
-   "eelektrik": "0,10",
+   "eelektrik": "0,11",
    "erika's victreebel": "0,02",
-   "ethan's typhlosion": "0,79",
+   "ethan's magcargo": "0,01",
+   "ethan's typhlosion": "0,94",
    "feraligatr": "0,01",
-   "festival lead": "2,09",
-   "flareon": "0,06",
+   "festival lead": "2,02",
+   "flareon": "0,07",
    "flareon noctowl": "0,20",
-   "flygon": "0,03",
+   "flygon": "0,02",
    "froslass dudunsparce": "0,11",
-   "froslass munkidori": "0,20",
-   "future box": "0,01",
-   "galvantula": "0,02",
-   "gengar": "0,28",
-   "greninja": "1,72",
-   "greninja froslass": "0,03",
-   "grimmsnarl froslass": "1,00",
+   "froslass munkidori": "0,18",
+   "future box": "0,02",
+   "galvantula": "0,03",
+   "gengar": "0,25",
+   "greninja": "1,69",
+   "greninja froslass": "0,02",
+   "grimmsnarl froslass": "0,91",
    "heatran metang": "0,01",
-   "hop's trevenant": "0,39",
-   "hop's zacian": "0,10",
+   "hop's trevenant": "0,37",
+   "hop's zacian": "0,11",
    "hydrapple ogerpon": "0,02",
    "hydreigon": "0,22",
-   "igglybuff": "0,67",
+   "igglybuff": "0,68",
    "incineroar": "0,01",
-   "iono's bellibolt": "0,33",
-   "iron thorns": "0,88",
+   "iono's bellibolt": "0,29",
+   "iron thorns": "0,76",
    "iron thorns crustle": "0,01",
    "jellicent dusknoir": "0,01",
    "joltik box": "0,14",
-   "kangaskhan bouffalant": "0,46",
+   "kangaskhan bouffalant": "0,44",
    "koraidon": "0,01",
-   "lillie's clefairy": "0,09",
-   "lopunny dudunsparce": "2,15",
-   "lopunny dusknoir": "0,54",
-   "lucario hariyama": "1,23",
-   "luxray": "0,02",
-   "mamoswine": "0,12",
-   "manectric eelektrik": "0,56",
-   "marnie's grimmsnarl": "0,09",
-   "mega abomasnow": "0,20",
-   "mega absol box": "0,23",
-   "mega camerupt": "0,06",
-   "mega chandelure": "0,30",
-   "mega charizard x": "0,33",
-   "mega charizard y": "0,46",
-   "mega darkrai": "0,32",
-   "mega dragonite": "0,17",
-   "mega excadrill": "3,07",
-   "mega feraligatr": "0,03",
-   "mega froslass": "0,17",
-   "mega gengar": "0,11",
-   "mega golisopod": "1,26",
+   "lillie's clefairy": "0,11",
+   "lopunny dudunsparce": "2,07",
+   "lopunny dusknoir": "0,53",
+   "lucario hariyama": "1,31",
+   "luxray": "0,03",
+   "mamoswine": "0,13",
+   "manectric eelektrik": "0,58",
+   "marnie's grimmsnarl": "0,08",
+   "mega abomasnow": "0,19",
+   "mega absol box": "0,20",
+   "mega camerupt": "0,10",
+   "mega chandelure": "0,32",
+   "mega charizard x": "0,30",
+   "mega charizard y": "0,50",
+   "mega darkrai": "0,30",
+   "mega dragonite": "0,16",
+   "mega excadrill": "3,19",
+   "mega feraligatr": "0,02",
+   "mega froslass": "0,14",
+   "mega gengar": "0,12",
+   "mega golisopod": "1,23",
    "mega greninja": "0,83",
    "mega latias": "0,01",
-   "mega lopunny": "0,14",
-   "mega lucario": "2,50",
-   "mega malamar": "0,54",
-   "mega manectric": "0,26",
-   "mega rayquaza": "8,22",
+   "mega lopunny": "0,12",
+   "mega lucario": "2,54",
+   "mega malamar": "0,52",
+   "mega manectric": "0,21",
+   "mega rayquaza": "7,89",
    "mega sharpedo": "0,01",
-   "mega starmie": "0,64",
-   "mega venusaur": "0,49",
-   "mega zygarde": "0,20",
+   "mega starmie": "0,61",
+   "mega venusaur": "0,53",
+   "mega zygarde": "0,19",
    "meowscarada": "0,02",
-   "metagross": "0,15",
-   "mew box": "0,50",
+   "metagross": "0,17",
+   "mew box": "0,45",
    "milotic": "0,01",
    "miraidon": "0,04",
-   "misty's gyarados": "0,08",
-   "n's zoroark": "3,94",
-   "ogerpon meganium": "0,11",
-   "ogerpon meganium arboliva": "0,65",
-   "ogerpon meganium hydrapple": "4,12",
+   "misty's gyarados": "0,07",
+   "n's zoroark": "4,30",
+   "ogerpon meganium": "0,14",
+   "ogerpon meganium arboliva": "0,61",
+   "ogerpon meganium hydrapple": "4,17",
    "okidogi": "0,01",
-   "okidogi barbaracle": "0,48",
-   "palafin": "0,12",
+   "okidogi barbaracle": "0,45",
+   "palafin": "0,11",
    "paldean tauros": "0,04",
    "raging bolt": "0,12",
    "raging bolt bellibolt": "0,01",
-   "raging bolt ogerpon": "0,44",
+   "raging bolt ogerpon": "0,41",
    "relicanth": "0,01",
-   "rocket's honchkrow": "1,92",
-   "rocket's mewtwo": "0,71",
+   "rocket's honchkrow": "1,98",
+   "rocket's mewtwo": "0,75",
    "rocket's spidops": "0,11",
-   "scovillain": "0,05",
-   "seaking festival lead": "0,52",
-   "sharpedo toxtricity": "1,52",
+   "scovillain": "0,04",
+   "seaking festival lead": "0,50",
+   "sharpedo toxtricity": "1,53",
    "sinistcha ogerpon": "0,08",
-   "slaking": "0,07",
-   "slowking": "4,54",
-   "starmie dusknoir": "0,29",
-   "starmie froslass": "0,45",
-   "steven's metagross": "0,29",
+   "slaking": "0,06",
+   "slowking": "4,50",
+   "starmie dusknoir": "0,31",
+   "starmie froslass": "0,46",
+   "steven's metagross": "0,26",
    "sylveon": "0,02",
-   "talonflame dusknoir": "3,39",
-   "tapu koko spread": "0,08",
-   "tera box": "0,06",
-   "terapagos noctowl": "0,03",
-   "toucannon": "0,77",
-   "toxtricity": "0,21",
+   "talonflame dusknoir": "3,48",
+   "tapu koko spread": "0,07",
+   "tera box": "0,05",
+   "terapagos noctowl": "0,04",
+   "toucannon": "0,82",
+   "toxtricity": "0,20",
    "toxtricity box": "0,32",
-   "toxtricity brute bonnet": "0,04",
+   "toxtricity brute bonnet": "0,03",
    "tyranitar": "0,01",
-   "ursaluna lunatone": "0,11",
+   "ursaluna lunatone": "0,10",
    "wailord": "0,06",
-   "yanmega": "0,17",
+   "yanmega": "0,16",
    "zoroark crustle": "0,01",
-   "zygarde barbaracle": "0,05"
+   "zygarde barbaracle": "0,06"
   },
   "koepfe": {
    "davor": "TEF–30C",
@@ -2081,7 +2173,7 @@
    "—",
    ""
   ],
-  "majors_praefix": "Letzte Majors (IC São Paulo), Format TEF–DLR: ",
+  "majors_praefix": "Letzte Majors (IC São Paulo und Stuttgart), Format TEF–DLR: ",
   "mindest_partien": 30,
   "werte": {
    "datei-online-davor": "data/online_api_matchups_TEF-30C.csv",
@@ -2089,8 +2181,8 @@
    "kopf-davor": "TEF–30C",
    "kopf-jetzt": "TEF–DLR",
    "kopf-majors": "Majors (TEF–DLR)",
-   "majors-satz": "sind die letzten Majors (IC São Paulo), schon im laufenden Format.",
-   "majors-turniere": "81",
+   "majors-satz": "sind die letzten Majors (IC São Paulo und Stuttgart), schon im laufenden Format.",
+   "majors-turniere": "81 und 82",
    "stand-online-davor": "2026-11-09",
    "stand-online-jetzt": "2026-12-01"
   },
@@ -2110,9 +2202,9 @@
     ],
     "majors": [
      "mcl-wrz",
-     "62,2 % Win % nach Matchpunkten, aus 30 Matches, Bilanz 16–6–8 (W–L–T)",
-     "62,2 %",
-     "<i>(30)</i>"
+     "46,9 % Win % nach Matchpunkten, aus 86 Matches, Bilanz 33–31–22 (W–L–T)",
+     "46,9 %",
+     "<i>(86)</i>"
     ]
    },
    "alakazam-dusknoir": {
@@ -2130,9 +2222,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 3–0–0 (W–L–T) aus 3 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 33.3 Punkte.",
-     "3–0–0",
-     "<i>(3)</i>"
+     "Bilanz 6–9–2 (W–L–T) aus 17 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 5.9 Punkte.",
+     "6–9–2",
+     "<i>(17)</i>"
     ]
    },
    "alakazam-meg": {
@@ -2147,6 +2239,12 @@
      "Bilanz 3–0–0 (W–L–T) aus 3 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 33.3 Punkte.",
      "3–0–0",
      "<i>(3)</i>"
+    ],
+    "majors": [
+     "mcl-wrz mcl-wrz-duenn",
+     "Bilanz 0–1–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
+     "0–1–0",
+     "<i>(1)</i>"
     ]
    },
    "alolan-exeggutor-ex": {
@@ -2210,9 +2308,9 @@
     ],
     "majors": [
      "mcl-wrz",
-     "49,1 % Win % nach Matchpunkten, aus 38 Matches, Bilanz 17–16–5 (W–L–T)",
-     "49,1 %",
-     "<i>(38)</i>"
+     "55,0 % Win % nach Matchpunkten, aus 123 Matches, Bilanz 64–48–11 (W–L–T)",
+     "55,0 %",
+     "<i>(123)</i>"
     ]
    },
    "beedrill-ex-cri": {
@@ -2230,9 +2328,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 1–2–1 (W–L–T) aus 4 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 25.0 Punkte.",
-     "1–2–1",
-     "<i>(4)</i>"
+     "Bilanz 3–3–1 (W–L–T) aus 7 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 14.3 Punkte.",
+     "3–3–1",
+     "<i>(7)</i>"
     ]
    },
    "blaziken-ex-jtg": {
@@ -2294,9 +2392,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 1–0–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
-     "1–0–0",
-     "<i>(1)</i>"
+     "Bilanz 1–1–0 (W–L–T) aus 2 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 50.0 Punkte.",
+     "1–1–0",
+     "<i>(2)</i>"
     ]
    },
    "cinccino-ex": {
@@ -2314,9 +2412,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 0–1–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
-     "0–1–0",
-     "<i>(1)</i>"
+     "Bilanz 1–1–0 (W–L–T) aus 2 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 50.0 Punkte.",
+     "1–1–0",
+     "<i>(2)</i>"
     ]
    },
    "clefairy-ogerpon": {
@@ -2341,10 +2439,10 @@
      "<i>(47)</i>"
     ],
     "majors": [
-     "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 17–7–1 (W–L–T) aus 25 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 4.0 Punkte.",
-     "17–7–1",
-     "<i>(25)</i>"
+     "mcl-wrz",
+     "73,2 % Win % nach Matchpunkten, aus 82 Matches, Bilanz 58–18–6 (W–L–T)",
+     "73,2 %",
+     "<i>(82)</i>"
     ]
    },
    "cynthia-garchomp-ex": {
@@ -2362,9 +2460,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 1–1–0 (W–L–T) aus 2 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 50.0 Punkte.",
-     "1–1–0",
-     "<i>(2)</i>"
+     "Bilanz 7–9–2 (W–L–T) aus 18 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 5.6 Punkte.",
+     "7–9–2",
+     "<i>(18)</i>"
     ]
    },
    "decidueye-ex": {
@@ -2395,14 +2493,20 @@
      "<i>(38)</i>"
     ],
     "majors": [
-     "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 9–8–5 (W–L–T) aus 22 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 4.5 Punkte.",
-     "9–8–5",
-     "<i>(22)</i>"
+     "mcl-wrz",
+     "53,7 % Win % nach Matchpunkten, aus 59 Matches, Bilanz 27–18–14 (W–L–T)",
+     "53,7 %",
+     "<i>(59)</i>"
     ]
    },
    "diancie-dusknoir": {
     "davor": [
+     "mcl-wrz mcl-wrz-duenn",
+     "Bilanz 1–0–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
+     "1–0–0",
+     "<i>(1)</i>"
+    ],
+    "majors": [
      "mcl-wrz mcl-wrz-duenn",
      "Bilanz 1–0–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
      "1–0–0",
@@ -2445,10 +2549,10 @@
      "<i>(22)</i>"
     ],
     "majors": [
-     "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 6–9–1 (W–L–T) aus 16 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 6.2 Punkte.",
-     "6–9–1",
-     "<i>(16)</i>"
+     "mcl-wrz",
+     "31,0 % Win % nach Matchpunkten, aus 57 Matches, Bilanz 15–34–8 (W–L–T)",
+     "31,0 %",
+     "<i>(57)</i>"
     ]
    },
    "dragapult-dudunsparce": {
@@ -2466,9 +2570,9 @@
     ],
     "majors": [
      "mcl-wrz",
-     "47,7 % Win % nach Matchpunkten, aus 37 Matches, Bilanz 15–14–8 (W–L–T)",
-     "47,7 %",
-     "<i>(37)</i>"
+     "45,3 % Win % nach Matchpunkten, aus 75 Matches, Bilanz 29–31–15 (W–L–T)",
+     "45,3 %",
+     "<i>(75)</i>"
     ]
    },
    "dragapult-dusknoir": {
@@ -2485,10 +2589,10 @@
      "<i>(20)</i>"
     ],
     "majors": [
-     "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 8–3–2 (W–L–T) aus 13 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 7.7 Punkte.",
-     "8–3–2",
-     "<i>(13)</i>"
+     "mcl-wrz",
+     "53,5 % Win % nach Matchpunkten, aus 48 Matches, Bilanz 23–17–8 (W–L–T)",
+     "53,5 %",
+     "<i>(48)</i>"
     ]
    },
    "dragapult-ex": {
@@ -2506,9 +2610,9 @@
     ],
     "majors": [
      "mcl-wrz",
-     "51,0 % Win % nach Matchpunkten, aus 121 Matches, Bilanz 54–44–23 (W–L–T)",
-     "51,0 %",
-     "<i>(121)</i>"
+     "49,1 % Win % nach Matchpunkten, aus 331 Matches, Bilanz 141–125–65 (W–L–T)",
+     "49,1 %",
+     "<i>(331)</i>"
     ]
    },
    "dragapult-froslass": {
@@ -2536,9 +2640,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 0–0–1 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
-     "0–0–1",
-     "<i>(1)</i>"
+     "Bilanz 0–1–1 (W–L–T) aus 2 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 50.0 Punkte.",
+     "0–1–1",
+     "<i>(2)</i>"
     ]
    },
    "dragonite-eelektrik": {
@@ -2554,6 +2658,14 @@
      "mcl-wrz mcl-wrz-duenn",
      "Bilanz 1–0–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
      "1–0–0",
+     "<i>(1)</i>"
+    ]
+   },
+   "eelektrik-blk": {
+    "majors": [
+     "mcl-wrz mcl-wrz-duenn",
+     "Bilanz 0–1–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
+     "0–1–0",
      "<i>(1)</i>"
     ]
    },
@@ -2580,9 +2692,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 0–3–0 (W–L–T) aus 3 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 33.3 Punkte.",
-     "0–3–0",
-     "<i>(3)</i>"
+     "Bilanz 3–6–2 (W–L–T) aus 11 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 9.1 Punkte.",
+     "3–6–2",
+     "<i>(11)</i>"
     ]
    },
    "festival-lead": {
@@ -2599,10 +2711,10 @@
      "<i>(30)</i>"
     ],
     "majors": [
-     "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 3–2–1 (W–L–T) aus 6 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 16.7 Punkte.",
-     "3–2–1",
-     "<i>(6)</i>"
+     "mcl-wrz",
+     "61,5 % Win % nach Matchpunkten, aus 45 Matches, Bilanz 25–12–8 (W–L–T)",
+     "61,5 %",
+     "<i>(45)</i>"
     ]
    },
    "flareon-ex": {
@@ -2616,6 +2728,12 @@
      "mcl-wrz mcl-wrz-duenn",
      "Bilanz 1–0–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
      "1–0–0",
+     "<i>(1)</i>"
+    ],
+    "majors": [
+     "mcl-wrz mcl-wrz-duenn",
+     "Bilanz 0–1–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
+     "0–1–0",
      "<i>(1)</i>"
     ]
    },
@@ -2676,9 +2794,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 0–4–2 (W–L–T) aus 6 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 16.7 Punkte.",
-     "0–4–2",
-     "<i>(6)</i>"
+     "Bilanz 11–11–2 (W–L–T) aus 24 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 4.2 Punkte.",
+     "11–11–2",
+     "<i>(24)</i>"
     ]
    },
    "greninja-froslass": {
@@ -2687,6 +2805,12 @@
      "Bilanz 0–2–0 (W–L–T) aus 2 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 50.0 Punkte.",
      "0–2–0",
      "<i>(2)</i>"
+    ],
+    "majors": [
+     "mcl-wrz mcl-wrz-duenn",
+     "Bilanz 1–0–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
+     "1–0–0",
+     "<i>(1)</i>"
     ]
    },
    "grimmsnarl-froslass": {
@@ -2704,9 +2828,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 2–2–0 (W–L–T) aus 4 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 25.0 Punkte.",
-     "2–2–0",
-     "<i>(4)</i>"
+     "Bilanz 3–2–0 (W–L–T) aus 5 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 20.0 Punkte.",
+     "3–2–0",
+     "<i>(5)</i>"
     ]
    },
    "hop-zacian": {
@@ -2732,9 +2856,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 0–1–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
-     "0–1–0",
-     "<i>(1)</i>"
+     "Bilanz 0–2–0 (W–L–T) aus 2 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 50.0 Punkte.",
+     "0–2–0",
+     "<i>(2)</i>"
     ]
    },
    "hydreigon-ex": {
@@ -2785,6 +2909,12 @@
      "Bilanz 4–4–0 (W–L–T) aus 8 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 12.5 Punkte.",
      "4–4–0",
      "<i>(8)</i>"
+    ],
+    "majors": [
+     "mcl-wrz mcl-wrz-duenn",
+     "Bilanz 0–2–0 (W–L–T) aus 2 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 50.0 Punkte.",
+     "0–2–0",
+     "<i>(2)</i>"
     ]
    },
    "jellicent-dusknoir": {
@@ -2807,6 +2937,12 @@
      "Bilanz 0–1–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
      "0–1–0",
      "<i>(1)</i>"
+    ],
+    "majors": [
+     "mcl-wrz mcl-wrz-duenn",
+     "Bilanz 0–1–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
+     "0–1–0",
+     "<i>(1)</i>"
     ]
    },
    "kangaskhan-bouffalant": {
@@ -2821,6 +2957,12 @@
      "Bilanz 4–5–0 (W–L–T) aus 9 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 11.1 Punkte.",
      "4–5–0",
      "<i>(9)</i>"
+    ],
+    "majors": [
+     "mcl-wrz mcl-wrz-duenn",
+     "Bilanz 1–1–2 (W–L–T) aus 4 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 25.0 Punkte.",
+     "1–1–2",
+     "<i>(4)</i>"
     ]
    },
    "lillie-clefairy": {
@@ -2851,10 +2993,10 @@
      "<i>(35)</i>"
     ],
     "majors": [
-     "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 4–1–1 (W–L–T) aus 6 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 16.7 Punkte.",
-     "4–1–1",
-     "<i>(6)</i>"
+     "mcl-wrz",
+     "61,9 % Win % nach Matchpunkten, aus 35 Matches, Bilanz 21–12–2 (W–L–T)",
+     "61,9 %",
+     "<i>(35)</i>"
     ]
    },
    "lopunny-dusknoir": {
@@ -2872,9 +3014,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 1–2–0 (W–L–T) aus 3 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 33.3 Punkte.",
-     "1–2–0",
-     "<i>(3)</i>"
+     "Bilanz 1–4–0 (W–L–T) aus 5 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 20.0 Punkte.",
+     "1–4–0",
+     "<i>(5)</i>"
     ]
    },
    "lucario-hariyama": {
@@ -2892,13 +3034,19 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 0–5–0 (W–L–T) aus 5 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 20.0 Punkte.",
-     "0–5–0",
-     "<i>(5)</i>"
+     "Bilanz 1–18–4 (W–L–T) aus 23 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 4.3 Punkte.",
+     "1–18–4",
+     "<i>(23)</i>"
     ]
    },
    "luxray-ex": {
     "davor": [
+     "mcl-wrz mcl-wrz-duenn",
+     "Bilanz 1–0–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
+     "1–0–0",
+     "<i>(1)</i>"
+    ],
+    "majors": [
      "mcl-wrz mcl-wrz-duenn",
      "Bilanz 1–0–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
      "1–0–0",
@@ -2911,6 +3059,12 @@
      "Bilanz 1–1–0 (W–L–T) aus 2 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 50.0 Punkte.",
      "1–1–0",
      "<i>(2)</i>"
+    ],
+    "majors": [
+     "mcl-wrz mcl-wrz-duenn",
+     "Bilanz 1–0–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
+     "1–0–0",
+     "<i>(1)</i>"
     ]
    },
    "manectric-eelektrik": {
@@ -2928,9 +3082,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 1–1–0 (W–L–T) aus 2 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 50.0 Punkte.",
-     "1–1–0",
-     "<i>(2)</i>"
+     "Bilanz 5–3–1 (W–L–T) aus 9 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 11.1 Punkte.",
+     "5–3–1",
+     "<i>(9)</i>"
     ]
    },
    "marnie-grimmsnarl-ex": {
@@ -2993,6 +3147,12 @@
      "Bilanz 3–1–0 (W–L–T) aus 4 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 25.0 Punkte.",
      "3–1–0",
      "<i>(4)</i>"
+    ],
+    "majors": [
+     "mcl-wrz mcl-wrz-duenn",
+     "Bilanz 3–0–0 (W–L–T) aus 3 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 33.3 Punkte.",
+     "3–0–0",
+     "<i>(3)</i>"
     ]
    },
    "mega-camerupt-ex": {
@@ -3007,6 +3167,12 @@
      "Bilanz 0–3–0 (W–L–T) aus 3 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 33.3 Punkte.",
      "0–3–0",
      "<i>(3)</i>"
+    ],
+    "majors": [
+     "mcl-wrz mcl-wrz-duenn",
+     "Bilanz 0–1–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
+     "0–1–0",
+     "<i>(1)</i>"
     ]
    },
    "mega-chandelure-ex": {
@@ -3041,6 +3207,12 @@
      "Bilanz 2–2–1 (W–L–T) aus 5 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 20.0 Punkte.",
      "2–2–1",
      "<i>(5)</i>"
+    ],
+    "majors": [
+     "mcl-wrz mcl-wrz-duenn",
+     "Bilanz 1–1–0 (W–L–T) aus 2 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 50.0 Punkte.",
+     "1–1–0",
+     "<i>(2)</i>"
     ]
    },
    "mega-charizard-y-ex": {
@@ -3049,6 +3221,12 @@
      "Bilanz 4–4–0 (W–L–T) aus 8 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 12.5 Punkte.",
      "4–4–0",
      "<i>(8)</i>"
+    ],
+    "majors": [
+     "mcl-wrz mcl-wrz-duenn",
+     "Bilanz 2–2–0 (W–L–T) aus 4 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 25.0 Punkte.",
+     "2–2–0",
+     "<i>(4)</i>"
     ]
    },
    "mega-darkrai-ex": {
@@ -3088,9 +3266,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 1–0–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
-     "1–0–0",
-     "<i>(1)</i>"
+     "Bilanz 1–1–0 (W–L–T) aus 2 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 50.0 Punkte.",
+     "1–1–0",
+     "<i>(2)</i>"
     ]
    },
    "mega-excadrill-ex": {
@@ -3107,10 +3285,10 @@
      "<i>(68)</i>"
     ],
     "majors": [
-     "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 9–9–0 (W–L–T) aus 18 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 5.6 Punkte.",
-     "9–9–0",
-     "<i>(18)</i>"
+     "mcl-wrz",
+     "48,7 % Win % nach Matchpunkten, aus 100 Matches, Bilanz 46–46–8 (W–L–T)",
+     "48,7 %",
+     "<i>(100)</i>"
     ]
    },
    "mega-feraligatr-ex": {
@@ -3147,6 +3325,12 @@
      "Bilanz 4–3–0 (W–L–T) aus 7 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 14.3 Punkte.",
      "4–3–0",
      "<i>(7)</i>"
+    ],
+    "majors": [
+     "mcl-wrz mcl-wrz-duenn",
+     "Bilanz 2–0–0 (W–L–T) aus 2 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 50.0 Punkte.",
+     "2–0–0",
+     "<i>(2)</i>"
     ]
    },
    "mega-gengar-ex": {
@@ -3172,9 +3356,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 1–0–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
-     "1–0–0",
-     "<i>(1)</i>"
+     "Bilanz 3–1–1 (W–L–T) aus 5 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 20.0 Punkte.",
+     "3–1–1",
+     "<i>(5)</i>"
     ]
    },
    "mega-greninja-ex": {
@@ -3192,9 +3376,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 1–0–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
-     "1–0–0",
-     "<i>(1)</i>"
+     "Bilanz 6–4–3 (W–L–T) aus 13 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 7.7 Punkte.",
+     "6–4–3",
+     "<i>(13)</i>"
     ]
    },
    "mega-lopunny-ex": {
@@ -3209,6 +3393,12 @@
      "Bilanz 1–2–0 (W–L–T) aus 3 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 33.3 Punkte.",
      "1–2–0",
      "<i>(3)</i>"
+    ],
+    "majors": [
+     "mcl-wrz mcl-wrz-duenn",
+     "Bilanz 1–0–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
+     "1–0–0",
+     "<i>(1)</i>"
     ]
    },
    "mega-lucario-ex": {
@@ -3226,9 +3416,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 3–2–1 (W–L–T) aus 6 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 16.7 Punkte.",
-     "3–2–1",
-     "<i>(6)</i>"
+     "Bilanz 8–18–1 (W–L–T) aus 27 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 3.7 Punkte.",
+     "8–18–1",
+     "<i>(27)</i>"
     ]
    },
    "mega-malamar-ex": {
@@ -3255,10 +3445,10 @@
      "<i>(113)</i>"
     ],
     "majors": [
-     "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 10–4–1 (W–L–T) aus 15 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 6.7 Punkte.",
-     "10–4–1",
-     "<i>(15)</i>"
+     "mcl-wrz",
+     "55,6 % Win % nach Matchpunkten, aus 72 Matches, Bilanz 39–30–3 (W–L–T)",
+     "55,6 %",
+     "<i>(72)</i>"
     ]
    },
    "mega-starmie-ex": {
@@ -3276,9 +3466,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 1–0–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
-     "1–0–0",
-     "<i>(1)</i>"
+     "Bilanz 9–2–1 (W–L–T) aus 12 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 8.3 Punkte.",
+     "9–2–1",
+     "<i>(12)</i>"
     ]
    },
    "mega-venusaur-ex": {
@@ -3296,9 +3486,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 1–1–1 (W–L–T) aus 3 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 33.3 Punkte.",
-     "1–1–1",
-     "<i>(3)</i>"
+     "Bilanz 3–3–3 (W–L–T) aus 9 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 11.1 Punkte.",
+     "3–3–3",
+     "<i>(9)</i>"
     ]
    },
    "mega-zygarde-ex": {
@@ -3338,9 +3528,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 3–0–0 (W–L–T) aus 3 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 33.3 Punkte.",
-     "3–0–0",
-     "<i>(3)</i>"
+     "Bilanz 6–0–0 (W–L–T) aus 6 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 16.7 Punkte.",
+     "6–0–0",
+     "<i>(6)</i>"
     ]
    },
    "misty-gyarados": {
@@ -3366,9 +3556,9 @@
     ],
     "majors": [
      "mcl-wrz",
-     "69,7 % Win % nach Matchpunkten, aus 67 Matches, Bilanz 45–17–5 (W–L–T)",
-     "69,7 %",
-     "<i>(67)</i>"
+     "64,1 % Win % nach Matchpunkten, aus 145 Matches, Bilanz 88–42–15 (W–L–T)",
+     "64,1 %",
+     "<i>(145)</i>"
     ]
    },
    "ogerpon-meganium": {
@@ -3400,9 +3590,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 1–2–1 (W–L–T) aus 4 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 25.0 Punkte.",
-     "1–2–1",
-     "<i>(4)</i>"
+     "Bilanz 4–6–2 (W–L–T) aus 12 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 8.3 Punkte.",
+     "4–6–2",
+     "<i>(12)</i>"
     ]
    },
    "ogerpon-meganium-hydrapple": {
@@ -3420,9 +3610,9 @@
     ],
     "majors": [
      "mcl-wrz",
-     "36,4 % Win % nach Matchpunkten, aus 33 Matches, Bilanz 10–17–6 (W–L–T)",
-     "36,4 %",
-     "<i>(33)</i>"
+     "36,2 % Win % nach Matchpunkten, aus 118 Matches, Bilanz 36–62–20 (W–L–T)",
+     "36,2 %",
+     "<i>(118)</i>"
     ]
    },
    "okidogi-barbaracle": {
@@ -3437,14 +3627,20 @@
      "Bilanz 3–4–0 (W–L–T) aus 7 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 14.3 Punkte.",
      "3–4–0",
      "<i>(7)</i>"
+    ],
+    "majors": [
+     "mcl-wrz mcl-wrz-duenn",
+     "Bilanz 4–2–1 (W–L–T) aus 7 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 14.3 Punkte.",
+     "4–2–1",
+     "<i>(7)</i>"
     ]
    },
    "other": {
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 0–1–1 (W–L–T) aus 2 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 50.0 Punkte.",
-     "0–1–1",
-     "<i>(2)</i>"
+     "Bilanz 14–3–5 (W–L–T) aus 22 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 4.5 Punkte.",
+     "14–3–5",
+     "<i>(22)</i>"
     ]
    },
    "palafin-ex": {
@@ -3463,6 +3659,14 @@
      "<i>(2)</i>"
     ]
    },
+   "raging-bolt-ex": {
+    "majors": [
+     "mcl-wrz mcl-wrz-duenn",
+     "Bilanz 1–0–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
+     "1–0–0",
+     "<i>(1)</i>"
+    ]
+   },
    "raging-bolt-ogerpon": {
     "davor": [
      "mcl-wrz mcl-wrz-duenn",
@@ -3478,9 +3682,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 0–1–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
-     "0–1–0",
-     "<i>(1)</i>"
+     "Bilanz 4–3–0 (W–L–T) aus 7 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 14.3 Punkte.",
+     "4–3–0",
+     "<i>(7)</i>"
     ]
    },
    "relicanth-pbl": {
@@ -3506,9 +3710,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 0–2–1 (W–L–T) aus 3 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 33.3 Punkte.",
-     "0–2–1",
-     "<i>(3)</i>"
+     "Bilanz 10–2–2 (W–L–T) aus 14 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 7.1 Punkte.",
+     "10–2–2",
+     "<i>(14)</i>"
     ]
    },
    "rocket-spidops": {
@@ -3517,6 +3721,12 @@
      "Bilanz 1–1–0 (W–L–T) aus 2 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 50.0 Punkte.",
      "1–1–0",
      "<i>(2)</i>"
+    ],
+    "majors": [
+     "mcl-wrz mcl-wrz-duenn",
+     "Bilanz 1–0–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
+     "1–0–0",
+     "<i>(1)</i>"
     ]
    },
    "rockets-honchkrow": {
@@ -3533,10 +3743,10 @@
      "<i>(33)</i>"
     ],
     "majors": [
-     "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 5–7–3 (W–L–T) aus 15 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 6.7 Punkte.",
-     "5–7–3",
-     "<i>(15)</i>"
+     "mcl-wrz",
+     "42,9 % Win % nach Matchpunkten, aus 42 Matches, Bilanz 15–18–9 (W–L–T)",
+     "42,9 %",
+     "<i>(42)</i>"
     ]
    },
    "scovillain-ex": {
@@ -3562,9 +3772,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 0–2–0 (W–L–T) aus 2 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 50.0 Punkte.",
-     "0–2–0",
-     "<i>(2)</i>"
+     "Bilanz 3–13–1 (W–L–T) aus 17 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 5.9 Punkte.",
+     "3–13–1",
+     "<i>(17)</i>"
     ]
    },
    "sharpedo-toxtricity": {
@@ -3581,10 +3791,10 @@
      "<i>(19)</i>"
     ],
     "majors": [
-     "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 4–4–1 (W–L–T) aus 9 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 11.1 Punkte.",
-     "4–4–1",
-     "<i>(9)</i>"
+     "mcl-wrz",
+     "52,6 % Win % nach Matchpunkten, aus 45 Matches, Bilanz 22–18–5 (W–L–T)",
+     "52,6 %",
+     "<i>(45)</i>"
     ]
    },
    "sinistcha-ogerpon": {
@@ -3624,9 +3834,9 @@
     ],
     "majors": [
      "mcl-wrz",
-     "42,3 % Win % nach Matchpunkten, aus 37 Matches, Bilanz 14–18–5 (W–L–T)",
-     "42,3 %",
-     "<i>(37)</i>"
+     "45,4 % Win % nach Matchpunkten, aus 130 Matches, Bilanz 52–57–21 (W–L–T)",
+     "45,4 %",
+     "<i>(130)</i>"
     ]
    },
    "starmie-dusknoir": {
@@ -3641,6 +3851,12 @@
      "Bilanz 3–1–0 (W–L–T) aus 4 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 25.0 Punkte.",
      "3–1–0",
      "<i>(4)</i>"
+    ],
+    "majors": [
+     "mcl-wrz mcl-wrz-duenn",
+     "Bilanz 0–1–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
+     "0–1–0",
+     "<i>(1)</i>"
     ]
    },
    "starmie-froslass": {
@@ -3658,9 +3874,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 1–0–1 (W–L–T) aus 2 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 50.0 Punkte.",
-     "1–0–1",
-     "<i>(2)</i>"
+     "Bilanz 4–2–1 (W–L–T) aus 7 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 14.3 Punkte.",
+     "4–2–1",
+     "<i>(7)</i>"
     ]
    },
    "stevens-metagross": {
@@ -3675,6 +3891,12 @@
      "Bilanz 1–0–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
      "1–0–0",
      "<i>(1)</i>"
+    ],
+    "majors": [
+     "mcl-wrz mcl-wrz-duenn",
+     "Bilanz 0–2–1 (W–L–T) aus 3 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 33.3 Punkte.",
+     "0–2–1",
+     "<i>(3)</i>"
     ]
    },
    "talonflame-dusknoir": {
@@ -3685,10 +3907,10 @@
      "<i>(43)</i>"
     ],
     "majors": [
-     "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 2–2–0 (W–L–T) aus 4 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 25.0 Punkte.",
-     "2–2–0",
-     "<i>(4)</i>"
+     "mcl-wrz",
+     "50,4 % Win % nach Matchpunkten, aus 39 Matches, Bilanz 19–18–2 (W–L–T)",
+     "50,4 %",
+     "<i>(39)</i>"
     ]
    },
    "tera-box": {
@@ -3728,9 +3950,9 @@
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 0–1–0 (W–L–T) aus 1 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
-     "0–1–0",
-     "<i>(1)</i>"
+     "Bilanz 3–3–2 (W–L–T) aus 8 Matches. Unter 30 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 12.5 Punkte.",
+     "3–3–2",
+     "<i>(8)</i>"
     ]
    },
    "toxtricity-box": {
@@ -3815,6 +4037,319 @@
   "gruppe": "Online · letzte 7 Tage",
   "leer_hinweis": "<span class=\"mcl-listgruppe-leer\">Keine Online-Liste ab 100 Spielern in den letzten 7 Tagen — ältere Listen stehen unter „Worlds · Day 2“.</span>",
   "listen": [
+   {
+    "fakten": "2. Platz von 206 (6–1–0), „Sunny's Weekly #284 Live from Vice City!“, 01.12.2026.",
+    "karten": [
+     {
+      "ace": false,
+      "n": 4,
+      "name": "Beldum",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_113_R_EN_LG.png",
+       "de": "Tanhel",
+       "druck": "TEF-113",
+       "en": "Beldum",
+       "hoch": "TEF-113",
+       "karte": "beldum"
+      },
+      "schluessel": "beldum"
+     },
+     {
+      "ace": false,
+      "n": 4,
+      "name": "Metang",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_114_R_EN_LG.png",
+       "de": "Metang",
+       "druck": "TEF-114",
+       "en": "Metang",
+       "hoch": "TEF-114",
+       "karte": "metang"
+      },
+      "schluessel": "metang"
+     },
+     {
+      "ace": false,
+      "n": 1,
+      "name": "Metagross",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_061_R_EN_LG.png",
+       "de": "Metagross",
+       "druck": "CRI-61",
+       "en": "Metagross",
+       "hoch": "CRI-61",
+       "karte": "metagross"
+      },
+      "schluessel": "metagross"
+     },
+     {
+      "ace": false,
+      "n": 3,
+      "name": "Drilbur",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_046_R_EN_LG.png",
+       "de": "Rotomurf",
+       "druck": "PBL-46",
+       "en": "Drilbur",
+       "hoch": "PBL-46",
+       "karte": "drilbur"
+      },
+      "schluessel": "drilbur"
+     },
+     {
+      "ace": false,
+      "n": 2,
+      "name": "Mega Excadrill ex",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_065_R_EN_LG.png",
+       "de": "Mega-Stalobor-ex",
+       "druck": "PBL-65",
+       "en": "Mega Excadrill ex",
+       "hoch": "PBL-103",
+       "karte": "mega-excadrill-ex"
+      },
+      "schluessel": "mega excadrill ex"
+     },
+     {
+      "ace": false,
+      "n": 2,
+      "name": "Genesect ex",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/BLK/BLK_067_R_EN_LG.png",
+       "de": "Genesect-ex",
+       "druck": "BLK-67",
+       "en": "Genesect ex",
+       "hoch": "BLK-169",
+       "karte": "genesect-ex"
+      },
+      "schluessel": "genesect ex"
+     },
+     {
+      "ace": false,
+      "n": 1,
+      "name": "Mega Skarmory ex",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_055_R_EN_LG.png",
+       "de": "Mega-Panzaeron-ex",
+       "druck": "POR-55",
+       "en": "Mega Skarmory ex",
+       "hoch": "POR-106",
+       "karte": "mega-skarmory-ex"
+      },
+      "schluessel": "mega skarmory ex"
+     },
+     {
+      "ace": false,
+      "n": 1,
+      "name": "Fezandipiti ex",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_142_R_EN_LG.png",
+       "de": "Beatori-ex",
+       "druck": "ASC-142",
+       "en": "Fezandipiti ex",
+       "hoch": "ASC-288",
+       "karte": "fezandipiti-ex"
+      },
+      "schluessel": "fezandipiti ex"
+     },
+     {
+      "ace": false,
+      "n": 1,
+      "name": "Shaymin",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_010_R_EN_LG.png",
+       "de": "Shaymin",
+       "druck": "DRI-10",
+       "en": "Shaymin",
+       "hoch": "DRI-185",
+       "karte": "shaymin"
+      },
+      "schluessel": "shaymin"
+     },
+     {
+      "ace": false,
+      "n": 4,
+      "name": "Team Rocket's Petrel",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_207_R_EN_LG.png",
+       "de": "Team Rockets Lambda",
+       "druck": "ASC-207",
+       "en": "Team Rocket's Petrel",
+       "hoch": "DRI-226",
+       "karte": "team-rocket-s-petrel"
+      },
+      "schluessel": "team rocket's petrel"
+     },
+     {
+      "ace": false,
+      "n": 4,
+      "name": "Brock's Scouting",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_146_R_EN_LG.png",
+       "de": "Rockos Erkundung",
+       "druck": "JTG-146",
+       "en": "Brock's Scouting",
+       "hoch": "JTG-179",
+       "karte": "brock-s-scouting"
+      },
+      "schluessel": "brock's scouting"
+     },
+     {
+      "ace": false,
+      "n": 1,
+      "name": "Boss's Orders",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_183_R_EN_LG.png",
+       "de": "Befehl vom Boss",
+       "druck": "ASC-183",
+       "en": "Boss's Orders",
+       "hoch": "ASC-256",
+       "karte": "boss-s-orders"
+      },
+      "schluessel": "boss's orders"
+     },
+     {
+      "ace": false,
+      "n": 1,
+      "name": "Kieran",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_113_R_EN_LG.png",
+       "de": "Jo",
+       "druck": "PRE-113",
+       "en": "Kieran",
+       "hoch": "PRE-174",
+       "karte": "kieran"
+      },
+      "schluessel": "kieran"
+     },
+     {
+      "ace": false,
+      "n": 4,
+      "name": "Buddy-Buddy Poffin",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_184_R_EN_LG.png",
+       "de": "Dicke-Freunde-Knursp",
+       "druck": "ASC-184",
+       "en": "Buddy-Buddy Poffin",
+       "hoch": "TWM-223",
+       "karte": "buddy-buddy-poffin"
+      },
+      "schluessel": "buddy-buddy poffin"
+     },
+     {
+      "ace": false,
+      "n": 4,
+      "name": "Pokégear 3.0",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/BLK/BLK_084_R_EN_LG.png",
+       "de": "Pokécom 3.0",
+       "druck": "BLK-84",
+       "en": "Pokégear 3.0",
+       "hoch": "BLK-84",
+       "karte": "pok-gear-3-0"
+      },
+      "schluessel": "pokégear 3.0"
+     },
+     {
+      "ace": false,
+      "n": 2,
+      "name": "Jumbo Ice Cream",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_091_R_EN_LG.png",
+       "de": "Rieseneis",
+       "druck": "PFL-91",
+       "en": "Jumbo Ice Cream",
+       "hoch": "PFL-91",
+       "karte": "jumbo-ice-cream"
+      },
+      "schluessel": "jumbo ice cream"
+     },
+     {
+      "ace": false,
+      "n": 1,
+      "name": "Switch",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_130_R_EN_LG.png",
+       "de": "Tausch",
+       "druck": "MEG-130",
+       "en": "Switch",
+       "hoch": "PFL-123",
+       "karte": "switch"
+      },
+      "schluessel": "switch"
+     },
+     {
+      "ace": true,
+      "n": 1,
+      "name": "Hero's Cape",
+      "neu": {
+       "ace": true,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_152_R_EN_LG.png",
+       "de": "Heldenumhang",
+       "druck": "TEF-152",
+       "en": "Hero's Cape",
+       "hoch": "TEF-152",
+       "karte": "hero-s-cape"
+      },
+      "schluessel": "hero's cape"
+     },
+     {
+      "ace": false,
+      "n": 1,
+      "name": "Lumiose City",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_077_R_EN_LG.png",
+       "de": "Illumina City",
+       "druck": "POR-77",
+       "en": "Lumiose City",
+       "hoch": "POR-111",
+       "karte": "lumiose-city"
+      },
+      "schluessel": "lumiose city"
+     },
+     {
+      "ace": false,
+      "n": 1,
+      "name": "Gravity Mountain",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_177_R_EN_LG.png",
+       "de": "Erdanziehungsberg",
+       "druck": "SSP-177",
+       "en": "Gravity Mountain",
+       "hoch": "SSP-250",
+       "karte": "gravity-mountain"
+      },
+      "schluessel": "gravity mountain"
+     },
+     {
+      "ace": false,
+      "n": 17,
+      "name": "Metal Energy",
+      "neu": null,
+      "schluessel": "metal energy"
+     }
+    ],
+    "name": "Llattin · 2. von 206"
+   },
    {
     "fakten": "2. Platz von 103 (7–2–1), „SEASAC League Challenge #40 (SEASON 6) [50 CODES]“, 25.11.2026.",
     "karten": [
@@ -4457,7 +4992,7 @@
     "name": "JacoFairTCG · 5. von 193"
    },
    {
-    "fakten": "7. Platz von 135 (6–2–1), „Amyverse PTCG Live Weekly #23 💛 Cash Prize!“, 25.11.2026.",
+    "fakten": "6. Platz von 214 (8–2–1), „🪎Vault Of Games #13 🪙|REGIONAL FORMAT🏆|WEEKLY“, 29.11.2026.",
     "karten": [
      {
       "ace": false,
@@ -4552,17 +5087,17 @@
      {
       "ace": false,
       "n": 1,
-      "name": "Shaymin",
+      "name": "Mega Skarmory ex",
       "neu": {
        "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_010_R_EN_LG.png",
-       "de": "Shaymin",
-       "druck": "DRI-10",
-       "en": "Shaymin",
-       "hoch": "DRI-185",
-       "karte": "shaymin"
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_055_R_EN_LG.png",
+       "de": "Mega-Panzaeron-ex",
+       "druck": "POR-55",
+       "en": "Mega Skarmory ex",
+       "hoch": "POR-106",
+       "karte": "mega-skarmory-ex"
       },
-      "schluessel": "shaymin"
+      "schluessel": "mega skarmory ex"
      },
      {
       "ace": false,
@@ -4582,17 +5117,17 @@
      {
       "ace": false,
       "n": 1,
-      "name": "Mega Skarmory ex",
+      "name": "Shaymin",
       "neu": {
        "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_055_R_EN_LG.png",
-       "de": "Mega-Panzaeron-ex",
-       "druck": "POR-55",
-       "en": "Mega Skarmory ex",
-       "hoch": "POR-106",
-       "karte": "mega-skarmory-ex"
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_010_R_EN_LG.png",
+       "de": "Shaymin",
+       "druck": "DRI-10",
+       "en": "Shaymin",
+       "hoch": "DRI-185",
+       "karte": "shaymin"
       },
-      "schluessel": "mega skarmory ex"
+      "schluessel": "shaymin"
      },
      {
       "ace": false,
@@ -4611,7 +5146,7 @@
      },
      {
       "ace": false,
-      "n": 3,
+      "n": 4,
       "name": "Brock's Scouting",
       "neu": {
        "ace": false,
@@ -4627,21 +5162,6 @@
      {
       "ace": false,
       "n": 2,
-      "name": "Boss's Orders",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_183_R_EN_LG.png",
-       "de": "Befehl vom Boss",
-       "druck": "ASC-183",
-       "en": "Boss's Orders",
-       "hoch": "ASC-256",
-       "karte": "boss-s-orders"
-      },
-      "schluessel": "boss's orders"
-     },
-     {
-      "ace": false,
-      "n": 1,
       "name": "Judge",
       "neu": {
        "ace": false,
@@ -4653,6 +5173,21 @@
        "karte": "judge"
       },
       "schluessel": "judge"
+     },
+     {
+      "ace": false,
+      "n": 1,
+      "name": "Kieran",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_113_R_EN_LG.png",
+       "de": "Jo",
+       "druck": "PRE-113",
+       "en": "Kieran",
+       "hoch": "PRE-174",
+       "karte": "kieran"
+      },
+      "schluessel": "kieran"
      },
      {
       "ace": false,
@@ -4671,7 +5206,7 @@
      },
      {
       "ace": false,
-      "n": 3,
+      "n": 4,
       "name": "Jumbo Ice Cream",
       "neu": {
        "ace": false,
@@ -4686,33 +5221,18 @@
      },
      {
       "ace": false,
-      "n": 2,
-      "name": "Pokégear 3.0",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/BLK/BLK_084_R_EN_LG.png",
-       "de": "Pokécom 3.0",
-       "druck": "BLK-84",
-       "en": "Pokégear 3.0",
-       "hoch": "BLK-84",
-       "karte": "pok-gear-3-0"
-      },
-      "schluessel": "pokégear 3.0"
-     },
-     {
-      "ace": false,
       "n": 1,
-      "name": "Pokémon Catcher",
+      "name": "Ultra Ball",
       "neu": {
        "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_082_R_EN_LG.png",
-       "de": "Pokémon-Fänger",
-       "druck": "POR-82",
-       "en": "Pokémon Catcher",
-       "hoch": "POR-82",
-       "karte": "pok-mon-catcher"
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_213_R_EN_LG.png",
+       "de": "Hyperball",
+       "druck": "ASC-213",
+       "en": "Ultra Ball",
+       "hoch": "ASC-264",
+       "karte": "ultra-ball"
       },
-      "schluessel": "pokémon catcher"
+      "schluessel": "ultra ball"
      },
      {
       "ace": false,
@@ -4797,22 +5317,52 @@
       "schluessel": "metal energy"
      }
     ],
-    "name": "JacoFairTCG · 7. von 135"
+    "name": "BirdNerdTCG · 6. von 214"
    },
    {
-    "fakten": "13. Platz von 355 (7–2–1), „TOURNAMENT OF DOOM! Stuff.“, 21.11.2026.",
+    "fakten": "10. Platz von 299 (6–1–2), „Rare Candy Club Showdown #54 DELTA REIGN LEGAL“, 30.11.2026.",
     "karten": [
+     {
+      "ace": false,
+      "n": 4,
+      "name": "Drilbur",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_046_R_EN_LG.png",
+       "de": "Rotomurf",
+       "druck": "PBL-46",
+       "en": "Drilbur",
+       "hoch": "PBL-46",
+       "karte": "drilbur"
+      },
+      "schluessel": "drilbur"
+     },
+     {
+      "ace": false,
+      "n": 2,
+      "name": "Mega Excadrill ex",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_065_R_EN_LG.png",
+       "de": "Mega-Stalobor-ex",
+       "druck": "PBL-65",
+       "en": "Mega Excadrill ex",
+       "hoch": "PBL-103",
+       "karte": "mega-excadrill-ex"
+      },
+      "schluessel": "mega excadrill ex"
+     },
      {
       "ace": false,
       "n": 4,
       "name": "Beldum",
       "neu": {
        "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_113_R_EN_LG.png",
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_059_R_EN_LG.png",
        "de": "Tanhel",
-       "druck": "TEF-113",
+       "druck": "CRI-59",
        "en": "Beldum",
-       "hoch": "TEF-113",
+       "hoch": "CRI-59",
        "karte": "beldum"
       },
       "schluessel": "beldum"
@@ -4849,66 +5399,6 @@
      },
      {
       "ace": false,
-      "n": 3,
-      "name": "Drilbur",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_046_R_EN_LG.png",
-       "de": "Rotomurf",
-       "druck": "PBL-46",
-       "en": "Drilbur",
-       "hoch": "PBL-46",
-       "karte": "drilbur"
-      },
-      "schluessel": "drilbur"
-     },
-     {
-      "ace": false,
-      "n": 2,
-      "name": "Mega Excadrill ex",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_065_R_EN_LG.png",
-       "de": "Mega-Stalobor-ex",
-       "druck": "PBL-65",
-       "en": "Mega Excadrill ex",
-       "hoch": "PBL-103",
-       "karte": "mega-excadrill-ex"
-      },
-      "schluessel": "mega excadrill ex"
-     },
-     {
-      "ace": false,
-      "n": 2,
-      "name": "Piplup",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_027_R_EN_LG.png",
-       "de": "Plinfa",
-       "druck": "PFL-27",
-       "en": "Piplup",
-       "hoch": "PFL-98",
-       "karte": "piplup"
-      },
-      "schluessel": "piplup"
-     },
-     {
-      "ace": false,
-      "n": 1,
-      "name": "Empoleon ex",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_070_R_EN_LG.png",
-       "de": "Impoleon-ex",
-       "druck": "PFL-70",
-       "en": "Empoleon ex",
-       "hoch": "PFL-114",
-       "karte": "empoleon-ex"
-      },
-      "schluessel": "empoleon ex"
-     },
-     {
-      "ace": false,
       "n": 2,
       "name": "Genesect ex",
       "neu": {
@@ -4921,21 +5411,6 @@
        "karte": "genesect-ex"
       },
       "schluessel": "genesect ex"
-     },
-     {
-      "ace": false,
-      "n": 1,
-      "name": "Mega Skarmory ex",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_055_R_EN_LG.png",
-       "de": "Mega-Panzaeron-ex",
-       "druck": "POR-55",
-       "en": "Mega Skarmory ex",
-       "hoch": "POR-106",
-       "karte": "mega-skarmory-ex"
-      },
-      "schluessel": "mega skarmory ex"
      },
      {
       "ace": false,
@@ -4969,18 +5444,18 @@
      },
      {
       "ace": false,
-      "n": 2,
-      "name": "Brock's Scouting",
+      "n": 3,
+      "name": "Aarune",
       "neu": {
        "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_146_R_EN_LG.png",
-       "de": "Rockos Erkundung",
-       "druck": "JTG-146",
-       "en": "Brock's Scouting",
-       "hoch": "JTG-179",
-       "karte": "brock-s-scouting"
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_089_R_EN_LG.png",
+       "de": "Johnson",
+       "druck": "DLR-89",
+       "en": "Aarune",
+       "hoch": "DLR-139",
+       "karte": "aarune"
       },
-      "schluessel": "brock's scouting"
+      "schluessel": "aarune"
      },
      {
       "ace": false,
@@ -5000,21 +5475,21 @@
      {
       "ace": false,
       "n": 4,
-      "name": "Team Rocket's Transceiver",
+      "name": "Pokégear 3.0",
       "neu": {
        "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_209_R_EN_LG.png",
-       "de": "Team Rockets Transceiver",
-       "druck": "ASC-209",
-       "en": "Team Rocket's Transceiver",
-       "hoch": "ASC-263",
-       "karte": "team-rocket-s-transceiver"
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/BLK/BLK_084_R_EN_LG.png",
+       "de": "Pokécom 3.0",
+       "druck": "BLK-84",
+       "en": "Pokégear 3.0",
+       "hoch": "BLK-84",
+       "karte": "pok-gear-3-0"
       },
-      "schluessel": "team rocket's transceiver"
+      "schluessel": "pokégear 3.0"
      },
      {
       "ace": false,
-      "n": 2,
+      "n": 4,
       "name": "Jumbo Ice Cream",
       "neu": {
        "ace": false,
@@ -5026,36 +5501,6 @@
        "karte": "jumbo-ice-cream"
       },
       "schluessel": "jumbo ice cream"
-     },
-     {
-      "ace": false,
-      "n": 2,
-      "name": "Switch",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_130_R_EN_LG.png",
-       "de": "Tausch",
-       "druck": "MEG-130",
-       "en": "Switch",
-       "hoch": "PFL-123",
-       "karte": "switch"
-      },
-      "schluessel": "switch"
-     },
-     {
-      "ace": true,
-      "n": 1,
-      "name": "Precious Trolley",
-      "neu": {
-       "ace": true,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_185_R_EN_LG.png",
-       "de": "Edler Rollwagen",
-       "druck": "SSP-185",
-       "en": "Precious Trolley",
-       "hoch": "SSP-185",
-       "karte": "precious-trolley"
-      },
-      "schluessel": "precious trolley"
      },
      {
       "ace": false,
@@ -5090,72 +5535,102 @@
      {
       "ace": false,
       "n": 1,
-      "name": "Rare Candy",
+      "name": "Special Red Card",
       "neu": {
        "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_125_R_EN_LG.png",
-       "de": "Sonderbonbon",
-       "druck": "MEG-125",
-       "en": "Rare Candy",
-       "hoch": "MEG-175",
-       "karte": "rare-candy"
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_082_R_EN_LG.png",
+       "de": "Spezielle Rote Karte",
+       "druck": "CRI-82",
+       "en": "Special Red Card",
+       "hoch": "CRI-113",
+       "karte": "special-red-card"
       },
-      "schluessel": "rare candy"
+      "schluessel": "special red card"
      },
      {
       "ace": false,
       "n": 1,
-      "name": "Ultra Ball",
+      "name": "Team Rocket's Transceiver",
       "neu": {
        "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_213_R_EN_LG.png",
-       "de": "Hyperball",
-       "druck": "ASC-213",
-       "en": "Ultra Ball",
-       "hoch": "ASC-264",
-       "karte": "ultra-ball"
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_209_R_EN_LG.png",
+       "de": "Team Rockets Transceiver",
+       "druck": "ASC-209",
+       "en": "Team Rocket's Transceiver",
+       "hoch": "ASC-263",
+       "karte": "team-rocket-s-transceiver"
       },
-      "schluessel": "ultra ball"
+      "schluessel": "team rocket's transceiver"
+     },
+     {
+      "ace": true,
+      "n": 1,
+      "name": "Precious Trolley",
+      "neu": {
+       "ace": true,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_185_R_EN_LG.png",
+       "de": "Edler Rollwagen",
+       "druck": "SSP-185",
+       "en": "Precious Trolley",
+       "hoch": "SSP-185",
+       "karte": "precious-trolley"
+      },
+      "schluessel": "precious trolley"
+     },
+     {
+      "ace": false,
+      "n": 2,
+      "name": "Legendary Trench",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_098_R_EN_LG.png",
+       "de": "Legendärer Graben",
+       "druck": "DLR-98",
+       "en": "Legendary Trench",
+       "hoch": "DLR-99",
+       "karte": "legendary-trench"
+      },
+      "schluessel": "legendary trench"
+     },
+     {
+      "ace": false,
+      "n": 2,
+      "name": "Legendary Trench",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_098_R_EN_LG.png",
+       "de": "Legendärer Graben",
+       "druck": "DLR-98",
+       "en": "Legendary Trench",
+       "hoch": "DLR-99",
+       "karte": "legendary-trench"
+      },
+      "schluessel": "legendary trench"
      },
      {
       "ace": false,
       "n": 1,
-      "name": "Jamming Tower",
+      "name": "Team Rocket's Watchtower",
       "neu": {
        "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_153_R_EN_LG.png",
-       "de": "Störturm",
-       "druck": "TWM-153",
-       "en": "Jamming Tower",
-       "hoch": "DRI-243",
-       "karte": "jamming-tower"
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_210_R_EN_LG.png",
+       "de": "Team Rockets Wachturm",
+       "druck": "ASC-210",
+       "en": "Team Rocket's Watchtower",
+       "hoch": "ASC-210",
+       "karte": "team-rocket-s-watchtower"
       },
-      "schluessel": "jamming tower"
+      "schluessel": "team rocket's watchtower"
      },
      {
       "ace": false,
-      "n": 1,
-      "name": "Gravity Mountain",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_177_R_EN_LG.png",
-       "de": "Erdanziehungsberg",
-       "druck": "SSP-177",
-       "en": "Gravity Mountain",
-       "hoch": "SSP-250",
-       "karte": "gravity-mountain"
-      },
-      "schluessel": "gravity mountain"
-     },
-     {
-      "ace": false,
-      "n": 17,
+      "n": 16,
       "name": "Metal Energy",
       "neu": null,
       "schluessel": "metal energy"
      }
     ],
-    "name": "Itsjimmiebrottv · 13. von 355"
+    "name": "Twoplayergames · 10. von 299"
    }
   ],
   "max_plaetze": 5,

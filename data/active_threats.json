@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T06:42:12Z",
+  "generated_at": "2026-12-01T06:25:36Z",
   "format_window": "DLR",
   "format_label": "TEF-DLR",
   "legal_format_min_set": "TEF",
@@ -10,7 +10,7 @@
   },
   "threats": {
     "hand_disruption": {
-      "weighted_meta_share": 0.507,
+      "weighted_meta_share": 0.5202,
       "cards": [
         {
           "card_id": "POR|76",
@@ -24,87 +24,82 @@
             {
               "archetype": "Mega Rayquaza",
               "share_in_archetype": 1.0,
-              "meta_share": 0.0822
+              "meta_share": 0.0789
             },
             {
               "archetype": "Basic Box",
               "share_in_archetype": 0.6,
-              "meta_share": 0.0557
-            },
-            {
-              "archetype": "Ogerpon Meganium Hydrapple",
-              "share_in_archetype": 0.8,
-              "meta_share": 0.0412
+              "meta_share": 0.0552
             },
             {
               "archetype": "N's Zoroark",
-              "share_in_archetype": 0.85,
-              "meta_share": 0.0394
+              "share_in_archetype": 0.9,
+              "meta_share": 0.043
+            },
+            {
+              "archetype": "Ogerpon Meganium Hydrapple",
+              "share_in_archetype": 0.9,
+              "meta_share": 0.0417
             },
             {
               "archetype": "Talonflame Dusknoir",
-              "share_in_archetype": 0.85,
-              "meta_share": 0.0339
+              "share_in_archetype": 0.8,
+              "meta_share": 0.0348
             },
             {
               "archetype": "Mega Excadrill",
-              "share_in_archetype": 0.6,
-              "meta_share": 0.0307
+              "share_in_archetype": 0.5,
+              "meta_share": 0.0319
             },
             {
               "archetype": "Mega Lucario",
               "share_in_archetype": 0.65,
-              "meta_share": 0.025
+              "meta_share": 0.0254
             },
             {
               "archetype": "Dragapult Dudunsparce",
-              "share_in_archetype": 0.9,
-              "meta_share": 0.0203
+              "share_in_archetype": 0.95,
+              "meta_share": 0.0202
             },
             {
               "archetype": "Greninja",
               "share_in_archetype": 0.4,
-              "meta_share": 0.0172
+              "meta_share": 0.0169
             },
             {
               "archetype": "Dragapult Blaziken",
-              "share_in_archetype": 0.8421,
-              "meta_share": 0.0159
+              "share_in_archetype": 0.8,
+              "meta_share": 0.0161
             },
             {
               "archetype": "Sharpedo Toxtricity",
               "share_in_archetype": 1.0,
-              "meta_share": 0.0152
-            },
-            {
-              "archetype": "Cynthia's Garchomp",
-              "share_in_archetype": 0.7,
-              "meta_share": 0.0149
+              "meta_share": 0.0153
             },
             {
               "archetype": "Dragapult Dusknoir",
-              "share_in_archetype": 0.3684,
-              "meta_share": 0.0147
+              "share_in_archetype": 0.4,
+              "meta_share": 0.0151
             },
             {
-              "archetype": "Mega Golisopod",
-              "share_in_archetype": 0.65,
-              "meta_share": 0.0126
+              "archetype": "Cynthia's Garchomp",
+              "share_in_archetype": 0.8,
+              "meta_share": 0.0148
             },
             {
               "archetype": "Lucario Hariyama",
-              "share_in_archetype": 0.8947,
+              "share_in_archetype": 0.95,
+              "meta_share": 0.0131
+            },
+            {
+              "archetype": "Mega Golisopod",
+              "share_in_archetype": 0.7,
               "meta_share": 0.0123
             },
             {
               "archetype": "Grimmsnarl Froslass",
-              "share_in_archetype": 0.3,
-              "meta_share": 0.01
-            },
-            {
-              "archetype": "Iron Thorns",
-              "share_in_archetype": 1.0,
-              "meta_share": 0.0088
+              "share_in_archetype": 0.35,
+              "meta_share": 0.0091
             },
             {
               "archetype": "Mega Greninja",
@@ -112,33 +107,38 @@
               "meta_share": 0.0083
             },
             {
-              "archetype": "Ogerpon Meganium Arboliva",
-              "share_in_archetype": 0.7,
-              "meta_share": 0.0065
-            },
-            {
-              "archetype": "Mega Starmie",
-              "share_in_archetype": 0.25,
-              "meta_share": 0.0064
+              "archetype": "Iron Thorns",
+              "share_in_archetype": 1.0,
+              "meta_share": 0.0076
             },
             {
               "archetype": "Beedrill",
-              "share_in_archetype": 0.4,
-              "meta_share": 0.0057
+              "share_in_archetype": 0.55,
+              "meta_share": 0.0069
+            },
+            {
+              "archetype": "Ogerpon Meganium Arboliva",
+              "share_in_archetype": 0.75,
+              "meta_share": 0.0061
             },
             {
               "archetype": "Manectric Eelektrik",
-              "share_in_archetype": 0.75,
-              "meta_share": 0.0056
+              "share_in_archetype": 0.8,
+              "meta_share": 0.0058
+            },
+            {
+              "archetype": "Mega Venusaur",
+              "share_in_archetype": 0.9,
+              "meta_share": 0.0053
             },
             {
               "archetype": "Mega Malamar",
               "share_in_archetype": 0.7,
-              "meta_share": 0.0054
+              "meta_share": 0.0052
             },
             {
-              "archetype": "Mew Box",
-              "share_in_archetype": 0.55,
+              "archetype": "Mega Charizard Y",
+              "share_in_archetype": 0.9,
               "meta_share": 0.005
             }
           ]
@@ -150,7 +150,7 @@
             {
               "archetype": "Mega Starmie",
               "share_in_archetype": 0.35,
-              "meta_share": 0.0064
+              "meta_share": 0.0061
             }
           ]
         },
@@ -161,12 +161,12 @@
             {
               "archetype": "Rocket's Honchkrow",
               "share_in_archetype": 1.0,
-              "meta_share": 0.0192
+              "meta_share": 0.0198
             },
             {
               "archetype": "Rocket's Mewtwo",
-              "share_in_archetype": 0.7895,
-              "meta_share": 0.0071
+              "share_in_archetype": 0.7368,
+              "meta_share": 0.0075
             }
           ]
         },
@@ -181,70 +181,80 @@
             },
             {
               "archetype": "Mega Rayquaza",
-              "share_in_archetype": 0.7,
-              "meta_share": 0.0822
+              "share_in_archetype": 0.75,
+              "meta_share": 0.0789
             },
             {
               "archetype": "Basic Box",
-              "share_in_archetype": 0.4,
-              "meta_share": 0.0557
-            },
-            {
-              "archetype": "Ogerpon Meganium Hydrapple",
-              "share_in_archetype": 0.95,
-              "meta_share": 0.0412
+              "share_in_archetype": 0.35,
+              "meta_share": 0.0552
             },
             {
               "archetype": "N's Zoroark",
-              "share_in_archetype": 0.45,
-              "meta_share": 0.0394
+              "share_in_archetype": 0.5,
+              "meta_share": 0.043
+            },
+            {
+              "archetype": "Ogerpon Meganium Hydrapple",
+              "share_in_archetype": 1.0,
+              "meta_share": 0.0417
             },
             {
               "archetype": "Dragapult Dudunsparce",
-              "share_in_archetype": 0.85,
-              "meta_share": 0.0203
+              "share_in_archetype": 0.9,
+              "meta_share": 0.0202
             },
             {
               "archetype": "Dragapult Blaziken",
               "share_in_archetype": 1.0,
-              "meta_share": 0.0159
+              "meta_share": 0.0161
             },
             {
               "archetype": "Sharpedo Toxtricity",
-              "share_in_archetype": 0.9,
-              "meta_share": 0.0152
+              "share_in_archetype": 0.85,
+              "meta_share": 0.0153
             },
             {
               "archetype": "Dragapult Dusknoir",
-              "share_in_archetype": 0.8421,
-              "meta_share": 0.0147
+              "share_in_archetype": 0.85,
+              "meta_share": 0.0151
             },
             {
               "archetype": "Lucario Hariyama",
-              "share_in_archetype": 0.3158,
-              "meta_share": 0.0123
+              "share_in_archetype": 0.35,
+              "meta_share": 0.0131
+            },
+            {
+              "archetype": "Beedrill",
+              "share_in_archetype": 0.6,
+              "meta_share": 0.0069
             },
             {
               "archetype": "Ogerpon Meganium Arboliva",
               "share_in_archetype": 1.0,
-              "meta_share": 0.0065
+              "meta_share": 0.0061
             },
             {
-              "archetype": "Beedrill",
-              "share_in_archetype": 0.45,
-              "meta_share": 0.0057
+              "archetype": "Mega Venusaur",
+              "share_in_archetype": 0.4,
+              "meta_share": 0.0053
             },
             {
               "archetype": "Mega Malamar",
               "share_in_archetype": 0.55,
-              "meta_share": 0.0054
+              "meta_share": 0.0052
+            },
+            {
+              "archetype": "Mega Charizard Y",
+              "share_in_archetype": 0.7,
+              "meta_share": 0.005
             }
           ]
         }
       ]
     },
     "ability_lock": {
-      "weighted_meta_share": 0.2068,
+      "weighted_meta_share": 0.2144,
       "cards": [
         {
           "card_id": "DLR|94",
@@ -253,21 +263,21 @@
             {
               "archetype": "Mega Rayquaza",
               "share_in_archetype": 1.0,
-              "meta_share": 0.0822
+              "meta_share": 0.0789
             },
             {
               "archetype": "Mega Lucario",
               "share_in_archetype": 0.3,
-              "meta_share": 0.025
+              "meta_share": 0.0254
             },
             {
               "archetype": "Iron Thorns",
               "share_in_archetype": 1.0,
-              "meta_share": 0.0088
+              "meta_share": 0.0076
             },
             {
-              "archetype": "Mew Box",
-              "share_in_archetype": 0.25,
+              "archetype": "Mega Charizard Y",
+              "share_in_archetype": 0.4,
               "meta_share": 0.005
             }
           ]
@@ -278,65 +288,75 @@
           "archetypes": [
             {
               "archetype": "N's Zoroark",
-              "share_in_archetype": 0.9,
-              "meta_share": 0.0394
+              "share_in_archetype": 0.95,
+              "meta_share": 0.043
             },
             {
               "archetype": "Dragapult Blaziken",
               "share_in_archetype": 1.0,
-              "meta_share": 0.0159
+              "meta_share": 0.0161
             },
             {
               "archetype": "Sharpedo Toxtricity",
               "share_in_archetype": 1.0,
-              "meta_share": 0.0152
-            },
-            {
-              "archetype": "Cynthia's Garchomp",
-              "share_in_archetype": 0.75,
-              "meta_share": 0.0149
+              "meta_share": 0.0153
             },
             {
               "archetype": "Dragapult Dusknoir",
-              "share_in_archetype": 0.8947,
-              "meta_share": 0.0147
+              "share_in_archetype": 0.9,
+              "meta_share": 0.0151
+            },
+            {
+              "archetype": "Cynthia's Garchomp",
+              "share_in_archetype": 0.7,
+              "meta_share": 0.0148
+            },
+            {
+              "archetype": "Lucario Hariyama",
+              "share_in_archetype": 0.25,
+              "meta_share": 0.0131
+            },
+            {
+              "archetype": "Ethan's Typhlosion",
+              "share_in_archetype": 0.6842,
+              "meta_share": 0.0094
             },
             {
               "archetype": "Grimmsnarl Froslass",
-              "share_in_archetype": 0.45,
-              "meta_share": 0.01
+              "share_in_archetype": 0.35,
+              "meta_share": 0.0091
             },
             {
               "archetype": "Alakazam Dusknoir",
               "share_in_archetype": 0.4,
-              "meta_share": 0.01
+              "meta_share": 0.0088
             },
             {
               "archetype": "Iron Thorns",
               "share_in_archetype": 0.25,
-              "meta_share": 0.0088
+              "meta_share": 0.0076
             },
             {
-              "archetype": "Ethan's Typhlosion",
-              "share_in_archetype": 0.55,
-              "meta_share": 0.0079
+              "archetype": "Rocket's Mewtwo",
+              "share_in_archetype": 0.3158,
+              "meta_share": 0.0075
             },
             {
               "archetype": "Manectric Eelektrik",
-              "share_in_archetype": 0.35,
-              "meta_share": 0.0056
+              "share_in_archetype": 0.3,
+              "meta_share": 0.0058
             },
             {
               "archetype": "Mega Malamar",
-              "share_in_archetype": 0.25,
-              "meta_share": 0.0054
+              "share_in_archetype": 0.3,
+              "meta_share": 0.0052
             }
           ]
         }
       ]
     },
     "bench_damage": {
-      "weighted_meta_share": 0.1399,
+      "weighted_meta_share": 0.1349,
       "cards": [
         {
           "card_id": "DRI|136",
@@ -345,7 +365,7 @@
             {
               "archetype": "Grimmsnarl Froslass",
               "share_in_archetype": 1.0,
-              "meta_share": 0.01
+              "meta_share": 0.0091
             }
           ]
         },
@@ -356,12 +376,12 @@
             {
               "archetype": "Greninja",
               "share_in_archetype": 0.8,
-              "meta_share": 0.0172
+              "meta_share": 0.0169
             },
             {
               "archetype": "Mega Starmie",
               "share_in_archetype": 1.0,
-              "meta_share": 0.0064
+              "meta_share": 0.0061
             }
           ]
         },
@@ -371,8 +391,8 @@
           "archetypes": [
             {
               "archetype": "N's Zoroark",
-              "share_in_archetype": 0.3,
-              "meta_share": 0.0394
+              "share_in_archetype": 0.25,
+              "meta_share": 0.043
             }
           ]
         },
@@ -383,7 +403,7 @@
             {
               "archetype": "Rocket's Mewtwo",
               "share_in_archetype": 0.4737,
-              "meta_share": 0.0071
+              "meta_share": 0.0075
             }
           ]
         },
@@ -394,12 +414,7 @@
             {
               "archetype": "Basic Box",
               "share_in_archetype": 1.0,
-              "meta_share": 0.0557
-            },
-            {
-              "archetype": "Mew Box",
-              "share_in_archetype": 0.8,
-              "meta_share": 0.005
+              "meta_share": 0.0552
             }
           ]
         },
@@ -409,21 +424,32 @@
           "archetypes": [
             {
               "archetype": "Slowking",
-              "share_in_archetype": 0.7,
-              "meta_share": 0.0454
+              "share_in_archetype": 0.75,
+              "meta_share": 0.045
             },
             {
               "archetype": "Manectric Eelektrik",
-              "share_in_archetype": 0.55,
-              "meta_share": 0.0056
+              "share_in_archetype": 0.5,
+              "meta_share": 0.0058
             }
           ]
         }
       ]
     },
     "retreat_lock": {
-      "weighted_meta_share": 0.2063,
+      "weighted_meta_share": 0.2067,
       "cards": [
+        {
+          "card_id": "MEG|1",
+          "card_name": "Bulbasaur",
+          "archetypes": [
+            {
+              "archetype": "Mega Venusaur",
+              "share_in_archetype": 1.0,
+              "meta_share": 0.0053
+            }
+          ]
+        },
         {
           "card_id": "PRE|37",
           "card_name": "Dusknoir",
@@ -431,27 +457,27 @@
             {
               "archetype": "Talonflame Dusknoir",
               "share_in_archetype": 1.0,
-              "meta_share": 0.0339
+              "meta_share": 0.0348
             },
             {
               "archetype": "Greninja",
               "share_in_archetype": 0.95,
-              "meta_share": 0.0172
+              "meta_share": 0.0169
             },
             {
               "archetype": "Dragapult Dusknoir",
               "share_in_archetype": 1.0,
-              "meta_share": 0.0147
+              "meta_share": 0.0151
             },
             {
               "archetype": "Alakazam Dusknoir",
               "share_in_archetype": 1.0,
-              "meta_share": 0.01
+              "meta_share": 0.0088
             },
             {
               "archetype": "Lopunny Dusknoir",
               "share_in_archetype": 1.0,
-              "meta_share": 0.0054
+              "meta_share": 0.0053
             }
           ]
         },
@@ -462,7 +488,7 @@
             {
               "archetype": "Mega Golisopod",
               "share_in_archetype": 1.0,
-              "meta_share": 0.0126
+              "meta_share": 0.0123
             }
           ]
         },
@@ -472,8 +498,8 @@
           "archetypes": [
             {
               "archetype": "Manectric Eelektrik",
-              "share_in_archetype": 0.3,
-              "meta_share": 0.0056
+              "share_in_archetype": 0.25,
+              "meta_share": 0.0058
             }
           ]
         },
@@ -484,12 +510,7 @@
             {
               "archetype": "Basic Box",
               "share_in_archetype": 1.0,
-              "meta_share": 0.0557
-            },
-            {
-              "archetype": "Mew Box",
-              "share_in_archetype": 0.8,
-              "meta_share": 0.005
+              "meta_share": 0.0552
             }
           ]
         },
@@ -500,17 +521,17 @@
             {
               "archetype": "N's Zoroark",
               "share_in_archetype": 0.75,
-              "meta_share": 0.0394
+              "meta_share": 0.043
             },
             {
               "archetype": "Sharpedo Toxtricity",
-              "share_in_archetype": 0.85,
-              "meta_share": 0.0152
+              "share_in_archetype": 0.75,
+              "meta_share": 0.0153
             },
             {
               "archetype": "Grimmsnarl Froslass",
               "share_in_archetype": 0.95,
-              "meta_share": 0.01
+              "meta_share": 0.0091
             }
           ]
         }

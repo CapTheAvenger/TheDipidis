@@ -1,5 +1,13 @@
 [
   {
+    "tournament_id": "0082",
+    "tournament_name": "Regional Championship Stuttgart",
+    "tournament_date": "2026-11-28",
+    "tournament_type": "regional",
+    "country": "DE",
+    "total_players": 2692
+  },
+  {
     "tournament_id": "0081",
     "tournament_name": "International Championship São Paulo",
     "tournament_date": "2026-11-20",

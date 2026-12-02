@@ -262,3 +262,43 @@ def test_das_tor_nennt_die_meldung(tmp_path):
     zeilen = [z for z in aus.splitlines() if z.startswith("::notice::Tor-Detail ")]
     assert len(zeilen) == 2, zeilen
     assert "%" not in "".join(zeilen).replace("%25", ""), zeilen
+
+
+def test_das_tor_nennt_auch_einen_abgebrochenen_testprozess(tmp_path):
+    """WZ-54 (02.12.2026): test-r5-duenne-basis.js lief im Preislauf in den
+    Speicher ("heap out of memory"); der JS-Laeufer druckt dann nur "✗ …
+    abgebrochen" und FATAL-Zeilen, keine error:-Zeile — die Detailzeile
+    fehlte zwei Tage lang (Laeufe 46604436728, 46838700158)."""
+    if not shutil.which("node"):
+        pytest.skip("node fehlt")
+    from test_tor_vor_dem_push import SKRIPT  # noqa: PLC0415
+    b = tmp_path / "tor"
+    (b / "scripts").mkdir(parents=True)
+    (b / "tests" / "python").mkdir(parents=True)
+    (b / "data").mkdir()
+    for f in ("tor_vor_dem_push.sh", "tor_rollback.py", "schrumpf_waechter.py",
+              "tor_sperrliste.py"):
+        quelle = os.path.join(os.path.dirname(SKRIPT), f)
+        if os.path.exists(quelle):
+            shutil.copy(quelle, b / "scripts" / f)
+    (b / "scripts" / "run-js-unit-tests.sh").write_text(
+        "echo '✗ tests/unit/test-r5-duenne-basis.js — abgebrochen, Prozess gestorben (exitCode: 134)'\n"
+        "echo '# FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed"
+        " - JavaScript heap out of memory'\n"
+        "echo 'JS unit tests: 0 passed, 1 failed'\nexit 1\n")
+    (b / "tests" / "python" / "test_gruen.py").write_text("def test_a():\n    pass\n")
+    (b / "data" / "x.json").write_text("[1]")
+    git(b, "init", "-q", "-b", "main")
+    git(b, "config", "user.email", "t@t")
+    git(b, "config", "user.name", "t")
+    git(b, "add", "-A")
+    git(b, "commit", "-qm", "basis")
+    e = dict(os.environ, TOR_OHNE_INSTALL="1", RUNNER_TEMP=str(b / "tmp"),
+             TOR_OHNE_ROLLBACK="1")
+    e.pop("GITHUB_STEP_SUMMARY", None)
+    r = subprocess.run(["bash", "scripts/tor_vor_dem_push.sh", "kern"], cwd=str(b),
+                       env=e, capture_output=True, text=True, timeout=300)
+    aus = r.stdout + r.stderr
+    zeilen = [z for z in aus.splitlines() if z.startswith("::notice::Tor-Detail js-kern: ")]
+    assert len(zeilen) == 1, aus
+    assert "abgebrochen" in zeilen[0] and "heap out of memory" in zeilen[0], zeilen

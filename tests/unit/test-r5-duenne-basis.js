@@ -130,8 +130,14 @@ describe('B3 — eine fehlende Schwelle ist keine Schwelle von 0', () => {
 /* Der Listenschluessel von _loadAll, hier noch einmal gebaut — der Test
    soll die Zaehlung des Moduls gegen die DATEI pruefen, nicht gegen
    sich selbst. Deshalb wird die CSV eigenstaendig gelesen. */
-function csvZeilen(text) {
-    const rows = [];
+function csvZeilenJe(text, beiZeile) {
+    /* WZ-54 (02.12.2026): Zeile fuer Zeile an beiZeile(felder[]), statt
+       erst alle Zeilen als Objekte zu sammeln. Mit den Auszuegen vom
+       01.12. (182 MB) brach die alte Fassung — ganzer Text, jede Zeile als
+       Objekt mit allen 22 Spalten — bei 4096 MB Heap ab ("JavaScript heap
+       out of memory"); im Lauf war der Test rot, ohne dass am Modul etwas
+       falsch war (Guardian 46853348439). Gelesen wird gleich: Anfuehrungs-
+       zeichen, verdoppelte Anfuehrungszeichen, \r. */
     let i = 0, feld = '', zeile = [], inQ = false;
     while (i < text.length) {
         const c = text[i];
@@ -145,36 +151,37 @@ function csvZeilen(text) {
         if (c === '"') { inQ = true; i++; continue; }
         if (c === ',') { zeile.push(feld); feld = ''; i++; continue; }
         if (c === '\r') { i++; continue; }
-        if (c === '\n') { zeile.push(feld); rows.push(zeile); zeile = []; feld = ''; i++; continue; }
+        if (c === '\n') { zeile.push(feld); beiZeile(zeile); zeile = []; feld = ''; i++; continue; }
         feld += c; i++;
     }
-    if (feld || zeile.length) { zeile.push(feld); rows.push(zeile); }
-    const kopf = rows.shift();
-    return rows.filter(r => r.length > 1).map(r => {
-        const o = {};
-        kopf.forEach((k, j) => { o[k] = r[j]; });
-        return o;
-    });
+    if (feld || zeile.length) { zeile.push(feld); beiZeile(zeile); }
 }
 
 /** Die Listen der Datei, mit demselben Schluessel wie _loadAll. */
 function listenAusDatei() {
-    // SC-45: Auszuege je Format und Monat, als ein Text
-    const rows = csvZeilen(require(path.join(WURZEL, 'scripts', 'per-player-auszuege.js')).text(path.join(WURZEL, 'data')));
+    // SC-45: Auszuege je Format und Monat — jede Datei fuer sich (WZ-54)
+    const auszuege = require(path.join(WURZEL, 'scripts', 'per-player-auszuege.js'));
     const proListe = new Map();
-    for (const r of rows) {
-        const arch = (r.deck_archetype || '').trim();
-        if (!arch) continue;
-        const tid = (r.tournament_id || r.limitless_tournament_id || '').trim();
-        const ply = (r.player_name || '').trim();
-        const place = parseInt(r.place || '999', 10) || 999;
-        const key = `${tid}|${ply}|${place}`;
-        if (!proListe.has(key)) {
-            proListe.set(key, {
-                deck_archetype: arch,
-                tournament_date: r.tournament_date || '',
-            });
-        }
+    for (const p of auszuege.pfade(path.join(WURZEL, 'data'))) {
+        let spalte = null;
+        csvZeilenJe(fs.readFileSync(p, 'utf8').replace(/^\uFEFF/, ''), (r) => {
+            if (spalte === null) {
+                spalte = {};
+                r.forEach((k, j) => { spalte[k] = j; });
+                return;
+            }
+            if (r.length <= 1) return;
+            const wert = (k) => (spalte[k] === undefined ? '' : (r[spalte[k]] || ''));
+            const arch = wert('deck_archetype').trim();
+            if (!arch) return;
+            const tid = (wert('tournament_id') || wert('limitless_tournament_id')).trim();
+            const ply = wert('player_name').trim();
+            const place = parseInt(wert('place') || '999', 10) || 999;
+            const key = `${tid}|${ply}|${place}`;
+            if (!proListe.has(key)) {
+                proListe.set(key, { deck_archetype: arch, tournament_date: wert('tournament_date') });
+            }
+        });
     }
     return [...proListe.values()];
 }

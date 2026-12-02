@@ -254,11 +254,40 @@ describe('Pocket-Vollbild: der Kopierknopf steht da', () => {
             + 'wuerde er die Seite neu laden');
     });
 
+    it('ein Deck ohne Code bekommt keinen Knopf, sondern den Grund', async () => {
+        // Gesetzter Fall, unabhaengig davon, ob die Datei gerade so ein Deck fuehrt.
+        const daten = JSON.parse(JSON.stringify(DATEN));
+        daten.decks[0].code = null;
+        daten.decks[0].code_fehlt = 'Probe: Karte P-X-001 fehlt in der Kennungstabelle';
+        const u = laden(daten, { clipboard: null });
+        u.api.render();
+        await new Promise(r => setTimeout(r, 0));
+        u.api.oeffne(0);
+        const html = u.knoten.pocketOverlay.innerHTML;
+        assert.doesNotMatch(html, /data-pk-kopieren=/,
+            'ein Deck ohne Code traegt trotzdem einen Kopierknopf');
+        assert.ok(html.includes('Probe: Karte P-X-001 fehlt in der Kennungstabelle'),
+            'der Grund aus code_fehlt steht nicht im Vollbild');
+    });
+
     it('jedes Deck der Datei bekommt seinen eigenen Code an den Knopf', async () => {
         // Faengt einen fest verdrahteten oder aus einer Modulvariablen
         // gelesenen Code: der zweite Aufruf zeigte dann noch den ersten.
-        for (const i of [0, 1, DATEN.decks.length - 1]) {
-            const u = await mitOffenemDeck({ clipboard: null }, i);
+        /* WZ-54 (02.12.2026): nur Decks MIT Code. Am 02.12. war das letzte
+           Deck der Datei (Mega Mewtwo Y ex Mega Diancie ex) eines von drei
+           ohne Code (`code_fehlt`: Karten fehlen in pocket_karten_ids.json)
+           — der Test verlangte trotzdem einen Code am Knopf und wurde rot,
+           obwohl die Seite richtig keinen Knopf zeigt. Der Fall ohne Code
+           hat unten eine eigene Zusicherung mit gesetzten Daten. */
+        const mitCode = DATEN.decks.map((d, i) => (d.code ? i : -1)).filter(i => i >= 0);
+        assert.notEqual(mitCode.length, 0, 'kein einziges Deck der Datei hat einen Code');
+        // EINE geladene Seite, mehrere Decks nacheinander: nur so faellt ein
+        // Code auf, der in einer Modulvariablen haengen bleibt (WZ-54 — mit
+        // je einem frischen Laden pro Deck blieb diese Probe gruen).
+        const u = await mitOffenemDeck({ clipboard: null }, mitCode[0]);
+        for (const i of [...new Set([mitCode[0], mitCode[1], mitCode[mitCode.length - 1]])]
+            .filter(i => i !== undefined)) {
+            u.api.oeffne(i);
             assert.ok(u.knoten.pocketOverlay.innerHTML.includes(
                 'data-pk-kopieren="' + DATEN.decks[i].code + '"'),
                 `Deck ${i} (${DATEN.decks[i].name}) traegt einen fremden Code am Knopf`);

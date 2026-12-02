@@ -114,11 +114,14 @@ fi
 # nicht aus der Cloud-Sitzung: Blob-Speicher gesperrt). Hier die ersten
 # Fehlerzeilen als Hinweis-Annotation (notice: eigenes Kontingent von 10,
 # die Warnungen bleiben fuer Schrumpf-Waechter und Tor-Sammelzeile frei).
+# WZ-54 (02.12.2026): auch der Abbruch eines ganzen Testprozesses ("✗ …
+# abgebrochen", "FATAL ERROR … heap out of memory") — der JS-Laeufer
+# druckt dann keine error:-Zeile, und die Detailzeile fehlte ganz.
 # EINE Zeile je Suite (hoechstens 4 im Modus alle): die Sammelzeile
 # "Tor-Befunde", die zurueckgehalten.py liest (WZ-48), kommt danach und
 # darf nicht aus dem Kontingent fallen (Prueffund 20.11.).
 tor_detail() {  # $1 Suitenname, $2 Protokoll
-    { grep -E '^(ERROR|FAILED) ' "$2"
+    { grep -E '^(ERROR|FAILED) |^✗ .*(abgebrochen|gestorben)|FATAL ERROR' "$2"
       grep -E '^E +[A-Za-z]|^[[:space:]]+error: |^[[:space:]]+not ok [0-9]+ - ' "$2"
     } 2>/dev/null \
         | grep -vE "^[[:space:]]+error: 'test failed'$|^E +assert " \

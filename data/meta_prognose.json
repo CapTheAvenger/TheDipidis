@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "erzeugt_am": "2026-12-02T03:51:17Z",
+  "erzeugt_am": "2026-12-03T03:51:28Z",
   "fenster": "TEF-DLR",
   "vorlauf_tage": 14,
   "spitze": 5,
@@ -2307,8 +2307,8 @@
    "bewegung": -0.0028
   },
   {
-   "archetyp_id": "diancie-dusknoir",
-   "archetyp_name": "Diancie Dusknoir",
+   "archetyp_id": "alakazam-slowking",
+   "archetyp_name": "Alakazam Slowking",
    "online_anteil": 0.0,
    "online_listen": 0,
    "online_listen_gesamt": 4920,
@@ -2343,8 +2343,8 @@
    "bewegung": 0.0126
   },
   {
-   "archetyp_id": "alakazam-slowking",
-   "archetyp_name": "Alakazam Slowking",
+   "archetyp_id": "diancie-dusknoir",
+   "archetyp_name": "Diancie Dusknoir",
    "online_anteil": 0.0,
    "online_listen": 0,
    "online_listen_gesamt": 4920,

@@ -12,8 +12,10 @@
    "green-japan": "japanische Erstausgabe ohne eigene deutsche Fassung",
    "blue-japan": "gleicher deutscher Name wie die internationale Ausgabe"
   },
-  "arten": 231,
-  "ohne_eintrag": []
+  "arten": 247,
+  "ohne_eintrag": [
+   "None"
+  ]
  },
  "editionen": {
   "445": [
@@ -168,28 +170,6 @@
     "en": "Scarlet: The Indigo Disk"
    }
   ],
-  "998": [
-   {
-    "schluessel": "scarlet",
-    "de": "Karmesin",
-    "en": "Scarlet"
-   },
-   {
-    "schluessel": "violet",
-    "de": "Purpur",
-    "en": "Violet"
-   },
-   {
-    "schluessel": "the-teal-mask-scarlet",
-    "de": "Karmesin: Die Türkisgrüne Maske",
-    "en": "Scarlet: The Teal Mask"
-   },
-   {
-    "schluessel": "the-indigo-disk-scarlet",
-    "de": "Karmesin: Die Indigoblaue Scheibe",
-    "en": "Scarlet: The Indigo Disk"
-   }
-  ],
   "149": [
    {
     "schluessel": "red",
@@ -221,6 +201,512 @@
     "de": "Kristall",
     "en": "Crystal"
    },
+   {
+    "schluessel": "ruby",
+    "de": "Rubin",
+    "en": "Ruby"
+   },
+   {
+    "schluessel": "sapphire",
+    "de": "Saphir",
+    "en": "Sapphire"
+   },
+   {
+    "schluessel": "emerald",
+    "de": "Smaragd",
+    "en": "Emerald"
+   },
+   {
+    "schluessel": "firered",
+    "de": "Feuerrot",
+    "en": "FireRed"
+   },
+   {
+    "schluessel": "leafgreen",
+    "de": "Blattgrün",
+    "en": "LeafGreen"
+   },
+   {
+    "schluessel": "diamond",
+    "de": "Diamant",
+    "en": "Diamond"
+   },
+   {
+    "schluessel": "pearl",
+    "de": "Perl",
+    "en": "Pearl"
+   },
+   {
+    "schluessel": "platinum",
+    "de": "Platin",
+    "en": "Platinum"
+   },
+   {
+    "schluessel": "heartgold",
+    "de": "HeartGold",
+    "en": "HeartGold"
+   },
+   {
+    "schluessel": "soulsilver",
+    "de": "SoulSilver",
+    "en": "SoulSilver"
+   },
+   {
+    "schluessel": "black",
+    "de": "Schwarz",
+    "en": "Black"
+   },
+   {
+    "schluessel": "white",
+    "de": "Weiß",
+    "en": "White"
+   },
+   {
+    "schluessel": "black-2",
+    "de": "Schwarz 2",
+    "en": "Black 2"
+   },
+   {
+    "schluessel": "white-2",
+    "de": "Weiß 2",
+    "en": "White 2"
+   },
+   {
+    "schluessel": "x",
+    "de": "X",
+    "en": "X"
+   },
+   {
+    "schluessel": "y",
+    "de": "Y",
+    "en": "Y"
+   },
+   {
+    "schluessel": "omega-ruby",
+    "de": "Omega Rubin",
+    "en": "Omega Ruby"
+   },
+   {
+    "schluessel": "alpha-sapphire",
+    "de": "Alpha Saphir",
+    "en": "Alpha Sapphire"
+   },
+   {
+    "schluessel": "sun",
+    "de": "Sonne",
+    "en": "Sun"
+   },
+   {
+    "schluessel": "moon",
+    "de": "Mond",
+    "en": "Moon"
+   },
+   {
+    "schluessel": "ultra-sun",
+    "de": "Ultrasonne",
+    "en": "Ultra Sun"
+   },
+   {
+    "schluessel": "ultra-moon",
+    "de": "Ultramond",
+    "en": "Ultra Moon"
+   },
+   {
+    "schluessel": "lets-go-pikachu",
+    "de": "Let’s Go, Pikachu!",
+    "en": "Let’s Go, Pikachu!"
+   },
+   {
+    "schluessel": "lets-go-eevee",
+    "de": "Let’s Go, Evoli!",
+    "en": "Let’s Go, Eevee!"
+   },
+   {
+    "schluessel": "sword",
+    "de": "Schwert",
+    "en": "Sword"
+   },
+   {
+    "schluessel": "shield",
+    "de": "Schild",
+    "en": "Shield"
+   },
+   {
+    "schluessel": "the-isle-of-armor-sword",
+    "de": "Schwert: Die Insel der Rüstung",
+    "en": "Sword: The Isle of Armor"
+   },
+   {
+    "schluessel": "the-crown-tundra-sword",
+    "de": "Schwert: Die Schneelande der Krone",
+    "en": "Sword: The Crown Tundra"
+   },
+   {
+    "schluessel": "brilliant-diamond",
+    "de": "Strahlender Diamant",
+    "en": "Brilliant Diamond"
+   },
+   {
+    "schluessel": "shining-pearl",
+    "de": "Leuchtende Perle",
+    "en": "Shining Pearl"
+   },
+   {
+    "schluessel": "legends-arceus",
+    "de": "Legenden: Arceus",
+    "en": "Legends: Arceus"
+   },
+   {
+    "schluessel": "scarlet",
+    "de": "Karmesin",
+    "en": "Scarlet"
+   },
+   {
+    "schluessel": "violet",
+    "de": "Purpur",
+    "en": "Violet"
+   },
+   {
+    "schluessel": "the-teal-mask-scarlet",
+    "de": "Karmesin: Die Türkisgrüne Maske",
+    "en": "Scarlet: The Teal Mask"
+   },
+   {
+    "schluessel": "the-indigo-disk-scarlet",
+    "de": "Karmesin: Die Indigoblaue Scheibe",
+    "en": "Scarlet: The Indigo Disk"
+   }
+  ],
+  "485": [
+   {
+    "schluessel": "diamond",
+    "de": "Diamant",
+    "en": "Diamond"
+   },
+   {
+    "schluessel": "pearl",
+    "de": "Perl",
+    "en": "Pearl"
+   },
+   {
+    "schluessel": "platinum",
+    "de": "Platin",
+    "en": "Platinum"
+   },
+   {
+    "schluessel": "heartgold",
+    "de": "HeartGold",
+    "en": "HeartGold"
+   },
+   {
+    "schluessel": "soulsilver",
+    "de": "SoulSilver",
+    "en": "SoulSilver"
+   },
+   {
+    "schluessel": "black",
+    "de": "Schwarz",
+    "en": "Black"
+   },
+   {
+    "schluessel": "white",
+    "de": "Weiß",
+    "en": "White"
+   },
+   {
+    "schluessel": "black-2",
+    "de": "Schwarz 2",
+    "en": "Black 2"
+   },
+   {
+    "schluessel": "white-2",
+    "de": "Weiß 2",
+    "en": "White 2"
+   },
+   {
+    "schluessel": "x",
+    "de": "X",
+    "en": "X"
+   },
+   {
+    "schluessel": "y",
+    "de": "Y",
+    "en": "Y"
+   },
+   {
+    "schluessel": "omega-ruby",
+    "de": "Omega Rubin",
+    "en": "Omega Ruby"
+   },
+   {
+    "schluessel": "alpha-sapphire",
+    "de": "Alpha Saphir",
+    "en": "Alpha Sapphire"
+   },
+   {
+    "schluessel": "sun",
+    "de": "Sonne",
+    "en": "Sun"
+   },
+   {
+    "schluessel": "moon",
+    "de": "Mond",
+    "en": "Moon"
+   },
+   {
+    "schluessel": "ultra-sun",
+    "de": "Ultrasonne",
+    "en": "Ultra Sun"
+   },
+   {
+    "schluessel": "ultra-moon",
+    "de": "Ultramond",
+    "en": "Ultra Moon"
+   },
+   {
+    "schluessel": "lets-go-pikachu",
+    "de": "Let’s Go, Pikachu!",
+    "en": "Let’s Go, Pikachu!"
+   },
+   {
+    "schluessel": "lets-go-eevee",
+    "de": "Let’s Go, Evoli!",
+    "en": "Let’s Go, Eevee!"
+   },
+   {
+    "schluessel": "sword",
+    "de": "Schwert",
+    "en": "Sword"
+   },
+   {
+    "schluessel": "shield",
+    "de": "Schild",
+    "en": "Shield"
+   },
+   {
+    "schluessel": "the-isle-of-armor-sword",
+    "de": "Schwert: Die Insel der Rüstung",
+    "en": "Sword: The Isle of Armor"
+   },
+   {
+    "schluessel": "the-crown-tundra-sword",
+    "de": "Schwert: Die Schneelande der Krone",
+    "en": "Sword: The Crown Tundra"
+   },
+   {
+    "schluessel": "brilliant-diamond",
+    "de": "Strahlender Diamant",
+    "en": "Brilliant Diamond"
+   },
+   {
+    "schluessel": "shining-pearl",
+    "de": "Leuchtende Perle",
+    "en": "Shining Pearl"
+   },
+   {
+    "schluessel": "legends-arceus",
+    "de": "Legenden: Arceus",
+    "en": "Legends: Arceus"
+   },
+   {
+    "schluessel": "scarlet",
+    "de": "Karmesin",
+    "en": "Scarlet"
+   },
+   {
+    "schluessel": "violet",
+    "de": "Purpur",
+    "en": "Violet"
+   },
+   {
+    "schluessel": "the-teal-mask-scarlet",
+    "de": "Karmesin: Die Türkisgrüne Maske",
+    "en": "Scarlet: The Teal Mask"
+   },
+   {
+    "schluessel": "the-indigo-disk-scarlet",
+    "de": "Karmesin: Die Indigoblaue Scheibe",
+    "en": "Scarlet: The Indigo Disk"
+   }
+  ],
+  "380": [
+   {
+    "schluessel": "ruby",
+    "de": "Rubin",
+    "en": "Ruby"
+   },
+   {
+    "schluessel": "sapphire",
+    "de": "Saphir",
+    "en": "Sapphire"
+   },
+   {
+    "schluessel": "emerald",
+    "de": "Smaragd",
+    "en": "Emerald"
+   },
+   {
+    "schluessel": "firered",
+    "de": "Feuerrot",
+    "en": "FireRed"
+   },
+   {
+    "schluessel": "leafgreen",
+    "de": "Blattgrün",
+    "en": "LeafGreen"
+   },
+   {
+    "schluessel": "diamond",
+    "de": "Diamant",
+    "en": "Diamond"
+   },
+   {
+    "schluessel": "pearl",
+    "de": "Perl",
+    "en": "Pearl"
+   },
+   {
+    "schluessel": "platinum",
+    "de": "Platin",
+    "en": "Platinum"
+   },
+   {
+    "schluessel": "heartgold",
+    "de": "HeartGold",
+    "en": "HeartGold"
+   },
+   {
+    "schluessel": "soulsilver",
+    "de": "SoulSilver",
+    "en": "SoulSilver"
+   },
+   {
+    "schluessel": "black",
+    "de": "Schwarz",
+    "en": "Black"
+   },
+   {
+    "schluessel": "white",
+    "de": "Weiß",
+    "en": "White"
+   },
+   {
+    "schluessel": "black-2",
+    "de": "Schwarz 2",
+    "en": "Black 2"
+   },
+   {
+    "schluessel": "white-2",
+    "de": "Weiß 2",
+    "en": "White 2"
+   },
+   {
+    "schluessel": "x",
+    "de": "X",
+    "en": "X"
+   },
+   {
+    "schluessel": "y",
+    "de": "Y",
+    "en": "Y"
+   },
+   {
+    "schluessel": "omega-ruby",
+    "de": "Omega Rubin",
+    "en": "Omega Ruby"
+   },
+   {
+    "schluessel": "alpha-sapphire",
+    "de": "Alpha Saphir",
+    "en": "Alpha Sapphire"
+   },
+   {
+    "schluessel": "sun",
+    "de": "Sonne",
+    "en": "Sun"
+   },
+   {
+    "schluessel": "moon",
+    "de": "Mond",
+    "en": "Moon"
+   },
+   {
+    "schluessel": "ultra-sun",
+    "de": "Ultrasonne",
+    "en": "Ultra Sun"
+   },
+   {
+    "schluessel": "ultra-moon",
+    "de": "Ultramond",
+    "en": "Ultra Moon"
+   },
+   {
+    "schluessel": "lets-go-pikachu",
+    "de": "Let’s Go, Pikachu!",
+    "en": "Let’s Go, Pikachu!"
+   },
+   {
+    "schluessel": "lets-go-eevee",
+    "de": "Let’s Go, Evoli!",
+    "en": "Let’s Go, Eevee!"
+   },
+   {
+    "schluessel": "sword",
+    "de": "Schwert",
+    "en": "Sword"
+   },
+   {
+    "schluessel": "shield",
+    "de": "Schild",
+    "en": "Shield"
+   },
+   {
+    "schluessel": "the-isle-of-armor-sword",
+    "de": "Schwert: Die Insel der Rüstung",
+    "en": "Sword: The Isle of Armor"
+   },
+   {
+    "schluessel": "the-crown-tundra-sword",
+    "de": "Schwert: Die Schneelande der Krone",
+    "en": "Sword: The Crown Tundra"
+   },
+   {
+    "schluessel": "brilliant-diamond",
+    "de": "Strahlender Diamant",
+    "en": "Brilliant Diamond"
+   },
+   {
+    "schluessel": "shining-pearl",
+    "de": "Leuchtende Perle",
+    "en": "Shining Pearl"
+   },
+   {
+    "schluessel": "legends-arceus",
+    "de": "Legenden: Arceus",
+    "en": "Legends: Arceus"
+   },
+   {
+    "schluessel": "scarlet",
+    "de": "Karmesin",
+    "en": "Scarlet"
+   },
+   {
+    "schluessel": "violet",
+    "de": "Purpur",
+    "en": "Violet"
+   },
+   {
+    "schluessel": "the-teal-mask-scarlet",
+    "de": "Karmesin: Die Türkisgrüne Maske",
+    "en": "Scarlet: The Teal Mask"
+   },
+   {
+    "schluessel": "the-indigo-disk-scarlet",
+    "de": "Karmesin: Die Indigoblaue Scheibe",
+    "en": "Scarlet: The Indigo Disk"
+   }
+  ],
+  "381": [
    {
     "schluessel": "ruby",
     "de": "Rubin",
@@ -792,6 +1278,158 @@
     "de": "Blattgrün",
     "en": "LeafGreen"
    },
+   {
+    "schluessel": "diamond",
+    "de": "Diamant",
+    "en": "Diamond"
+   },
+   {
+    "schluessel": "pearl",
+    "de": "Perl",
+    "en": "Pearl"
+   },
+   {
+    "schluessel": "platinum",
+    "de": "Platin",
+    "en": "Platinum"
+   },
+   {
+    "schluessel": "heartgold",
+    "de": "HeartGold",
+    "en": "HeartGold"
+   },
+   {
+    "schluessel": "soulsilver",
+    "de": "SoulSilver",
+    "en": "SoulSilver"
+   },
+   {
+    "schluessel": "black",
+    "de": "Schwarz",
+    "en": "Black"
+   },
+   {
+    "schluessel": "white",
+    "de": "Weiß",
+    "en": "White"
+   },
+   {
+    "schluessel": "black-2",
+    "de": "Schwarz 2",
+    "en": "Black 2"
+   },
+   {
+    "schluessel": "white-2",
+    "de": "Weiß 2",
+    "en": "White 2"
+   },
+   {
+    "schluessel": "x",
+    "de": "X",
+    "en": "X"
+   },
+   {
+    "schluessel": "y",
+    "de": "Y",
+    "en": "Y"
+   },
+   {
+    "schluessel": "omega-ruby",
+    "de": "Omega Rubin",
+    "en": "Omega Ruby"
+   },
+   {
+    "schluessel": "alpha-sapphire",
+    "de": "Alpha Saphir",
+    "en": "Alpha Sapphire"
+   },
+   {
+    "schluessel": "sun",
+    "de": "Sonne",
+    "en": "Sun"
+   },
+   {
+    "schluessel": "moon",
+    "de": "Mond",
+    "en": "Moon"
+   },
+   {
+    "schluessel": "ultra-sun",
+    "de": "Ultrasonne",
+    "en": "Ultra Sun"
+   },
+   {
+    "schluessel": "ultra-moon",
+    "de": "Ultramond",
+    "en": "Ultra Moon"
+   },
+   {
+    "schluessel": "lets-go-pikachu",
+    "de": "Let’s Go, Pikachu!",
+    "en": "Let’s Go, Pikachu!"
+   },
+   {
+    "schluessel": "lets-go-eevee",
+    "de": "Let’s Go, Evoli!",
+    "en": "Let’s Go, Eevee!"
+   },
+   {
+    "schluessel": "sword",
+    "de": "Schwert",
+    "en": "Sword"
+   },
+   {
+    "schluessel": "shield",
+    "de": "Schild",
+    "en": "Shield"
+   },
+   {
+    "schluessel": "the-isle-of-armor-sword",
+    "de": "Schwert: Die Insel der Rüstung",
+    "en": "Sword: The Isle of Armor"
+   },
+   {
+    "schluessel": "the-crown-tundra-sword",
+    "de": "Schwert: Die Schneelande der Krone",
+    "en": "Sword: The Crown Tundra"
+   },
+   {
+    "schluessel": "brilliant-diamond",
+    "de": "Strahlender Diamant",
+    "en": "Brilliant Diamond"
+   },
+   {
+    "schluessel": "shining-pearl",
+    "de": "Leuchtende Perle",
+    "en": "Shining Pearl"
+   },
+   {
+    "schluessel": "legends-arceus",
+    "de": "Legenden: Arceus",
+    "en": "Legends: Arceus"
+   },
+   {
+    "schluessel": "scarlet",
+    "de": "Karmesin",
+    "en": "Scarlet"
+   },
+   {
+    "schluessel": "violet",
+    "de": "Purpur",
+    "en": "Violet"
+   },
+   {
+    "schluessel": "the-teal-mask-scarlet",
+    "de": "Karmesin: Die Türkisgrüne Maske",
+    "en": "Scarlet: The Teal Mask"
+   },
+   {
+    "schluessel": "the-indigo-disk-scarlet",
+    "de": "Karmesin: Die Indigoblaue Scheibe",
+    "en": "Scarlet: The Indigo Disk"
+   }
+  ],
+  "486": [
    {
     "schluessel": "diamond",
     "de": "Diamant",
@@ -2856,6 +3494,28 @@
     "en": "Scarlet: The Indigo Disk"
    }
   ],
+  "970": [
+   {
+    "schluessel": "scarlet",
+    "de": "Karmesin",
+    "en": "Scarlet"
+   },
+   {
+    "schluessel": "violet",
+    "de": "Purpur",
+    "en": "Violet"
+   },
+   {
+    "schluessel": "the-teal-mask-scarlet",
+    "de": "Karmesin: Die Türkisgrüne Maske",
+    "en": "Scarlet: The Teal Mask"
+   },
+   {
+    "schluessel": "the-indigo-disk-scarlet",
+    "de": "Karmesin: Die Indigoblaue Scheibe",
+    "en": "Scarlet: The Indigo Disk"
+   }
+  ],
   "448": [
    {
     "schluessel": "diamond",
@@ -2987,28 +3647,6 @@
     "de": "Legenden: Arceus",
     "en": "Legends: Arceus"
    },
-   {
-    "schluessel": "scarlet",
-    "de": "Karmesin",
-    "en": "Scarlet"
-   },
-   {
-    "schluessel": "violet",
-    "de": "Purpur",
-    "en": "Violet"
-   },
-   {
-    "schluessel": "the-teal-mask-scarlet",
-    "de": "Karmesin: Die Türkisgrüne Maske",
-    "en": "Scarlet: The Teal Mask"
-   },
-   {
-    "schluessel": "the-indigo-disk-scarlet",
-    "de": "Karmesin: Die Indigoblaue Scheibe",
-    "en": "Scarlet: The Indigo Disk"
-   }
-  ],
-  "970": [
    {
     "schluessel": "scarlet",
     "de": "Karmesin",
@@ -4845,6 +5483,28 @@
    }
   ],
   "1018": [
+   {
+    "schluessel": "scarlet",
+    "de": "Karmesin",
+    "en": "Scarlet"
+   },
+   {
+    "schluessel": "violet",
+    "de": "Purpur",
+    "en": "Violet"
+   },
+   {
+    "schluessel": "the-teal-mask-scarlet",
+    "de": "Karmesin: Die Türkisgrüne Maske",
+    "en": "Scarlet: The Teal Mask"
+   },
+   {
+    "schluessel": "the-indigo-disk-scarlet",
+    "de": "Karmesin: Die Indigoblaue Scheibe",
+    "en": "Scarlet: The Indigo Disk"
+   }
+  ],
+  "998": [
    {
     "schluessel": "scarlet",
     "de": "Karmesin",
@@ -8650,6 +9310,133 @@
     "en": "Scarlet: The Indigo Disk"
    }
   ],
+  "638": [
+   {
+    "schluessel": "black",
+    "de": "Schwarz",
+    "en": "Black"
+   },
+   {
+    "schluessel": "white",
+    "de": "Weiß",
+    "en": "White"
+   },
+   {
+    "schluessel": "black-2",
+    "de": "Schwarz 2",
+    "en": "Black 2"
+   },
+   {
+    "schluessel": "white-2",
+    "de": "Weiß 2",
+    "en": "White 2"
+   },
+   {
+    "schluessel": "x",
+    "de": "X",
+    "en": "X"
+   },
+   {
+    "schluessel": "y",
+    "de": "Y",
+    "en": "Y"
+   },
+   {
+    "schluessel": "omega-ruby",
+    "de": "Omega Rubin",
+    "en": "Omega Ruby"
+   },
+   {
+    "schluessel": "alpha-sapphire",
+    "de": "Alpha Saphir",
+    "en": "Alpha Sapphire"
+   },
+   {
+    "schluessel": "sun",
+    "de": "Sonne",
+    "en": "Sun"
+   },
+   {
+    "schluessel": "moon",
+    "de": "Mond",
+    "en": "Moon"
+   },
+   {
+    "schluessel": "ultra-sun",
+    "de": "Ultrasonne",
+    "en": "Ultra Sun"
+   },
+   {
+    "schluessel": "ultra-moon",
+    "de": "Ultramond",
+    "en": "Ultra Moon"
+   },
+   {
+    "schluessel": "lets-go-pikachu",
+    "de": "Let’s Go, Pikachu!",
+    "en": "Let’s Go, Pikachu!"
+   },
+   {
+    "schluessel": "lets-go-eevee",
+    "de": "Let’s Go, Evoli!",
+    "en": "Let’s Go, Eevee!"
+   },
+   {
+    "schluessel": "sword",
+    "de": "Schwert",
+    "en": "Sword"
+   },
+   {
+    "schluessel": "shield",
+    "de": "Schild",
+    "en": "Shield"
+   },
+   {
+    "schluessel": "the-isle-of-armor-sword",
+    "de": "Schwert: Die Insel der Rüstung",
+    "en": "Sword: The Isle of Armor"
+   },
+   {
+    "schluessel": "the-crown-tundra-sword",
+    "de": "Schwert: Die Schneelande der Krone",
+    "en": "Sword: The Crown Tundra"
+   },
+   {
+    "schluessel": "brilliant-diamond",
+    "de": "Strahlender Diamant",
+    "en": "Brilliant Diamond"
+   },
+   {
+    "schluessel": "shining-pearl",
+    "de": "Leuchtende Perle",
+    "en": "Shining Pearl"
+   },
+   {
+    "schluessel": "legends-arceus",
+    "de": "Legenden: Arceus",
+    "en": "Legends: Arceus"
+   },
+   {
+    "schluessel": "scarlet",
+    "de": "Karmesin",
+    "en": "Scarlet"
+   },
+   {
+    "schluessel": "violet",
+    "de": "Purpur",
+    "en": "Violet"
+   },
+   {
+    "schluessel": "the-teal-mask-scarlet",
+    "de": "Karmesin: Die Türkisgrüne Maske",
+    "en": "Scarlet: The Teal Mask"
+   },
+   {
+    "schluessel": "the-indigo-disk-scarlet",
+    "de": "Karmesin: Die Indigoblaue Scheibe",
+    "en": "Scarlet: The Indigo Disk"
+   }
+  ],
   "478": [
    {
     "schluessel": "diamond",
@@ -9111,6 +9898,728 @@
     "en": "Legends: Arceus"
    }
   ],
+  "378": [
+   {
+    "schluessel": "ruby",
+    "de": "Rubin",
+    "en": "Ruby"
+   },
+   {
+    "schluessel": "sapphire",
+    "de": "Saphir",
+    "en": "Sapphire"
+   },
+   {
+    "schluessel": "emerald",
+    "de": "Smaragd",
+    "en": "Emerald"
+   },
+   {
+    "schluessel": "firered",
+    "de": "Feuerrot",
+    "en": "FireRed"
+   },
+   {
+    "schluessel": "leafgreen",
+    "de": "Blattgrün",
+    "en": "LeafGreen"
+   },
+   {
+    "schluessel": "diamond",
+    "de": "Diamant",
+    "en": "Diamond"
+   },
+   {
+    "schluessel": "pearl",
+    "de": "Perl",
+    "en": "Pearl"
+   },
+   {
+    "schluessel": "platinum",
+    "de": "Platin",
+    "en": "Platinum"
+   },
+   {
+    "schluessel": "heartgold",
+    "de": "HeartGold",
+    "en": "HeartGold"
+   },
+   {
+    "schluessel": "soulsilver",
+    "de": "SoulSilver",
+    "en": "SoulSilver"
+   },
+   {
+    "schluessel": "black",
+    "de": "Schwarz",
+    "en": "Black"
+   },
+   {
+    "schluessel": "white",
+    "de": "Weiß",
+    "en": "White"
+   },
+   {
+    "schluessel": "black-2",
+    "de": "Schwarz 2",
+    "en": "Black 2"
+   },
+   {
+    "schluessel": "white-2",
+    "de": "Weiß 2",
+    "en": "White 2"
+   },
+   {
+    "schluessel": "x",
+    "de": "X",
+    "en": "X"
+   },
+   {
+    "schluessel": "y",
+    "de": "Y",
+    "en": "Y"
+   },
+   {
+    "schluessel": "omega-ruby",
+    "de": "Omega Rubin",
+    "en": "Omega Ruby"
+   },
+   {
+    "schluessel": "alpha-sapphire",
+    "de": "Alpha Saphir",
+    "en": "Alpha Sapphire"
+   },
+   {
+    "schluessel": "sun",
+    "de": "Sonne",
+    "en": "Sun"
+   },
+   {
+    "schluessel": "moon",
+    "de": "Mond",
+    "en": "Moon"
+   },
+   {
+    "schluessel": "ultra-sun",
+    "de": "Ultrasonne",
+    "en": "Ultra Sun"
+   },
+   {
+    "schluessel": "ultra-moon",
+    "de": "Ultramond",
+    "en": "Ultra Moon"
+   },
+   {
+    "schluessel": "lets-go-pikachu",
+    "de": "Let’s Go, Pikachu!",
+    "en": "Let’s Go, Pikachu!"
+   },
+   {
+    "schluessel": "lets-go-eevee",
+    "de": "Let’s Go, Evoli!",
+    "en": "Let’s Go, Eevee!"
+   },
+   {
+    "schluessel": "sword",
+    "de": "Schwert",
+    "en": "Sword"
+   },
+   {
+    "schluessel": "shield",
+    "de": "Schild",
+    "en": "Shield"
+   },
+   {
+    "schluessel": "the-isle-of-armor-sword",
+    "de": "Schwert: Die Insel der Rüstung",
+    "en": "Sword: The Isle of Armor"
+   },
+   {
+    "schluessel": "the-crown-tundra-sword",
+    "de": "Schwert: Die Schneelande der Krone",
+    "en": "Sword: The Crown Tundra"
+   },
+   {
+    "schluessel": "brilliant-diamond",
+    "de": "Strahlender Diamant",
+    "en": "Brilliant Diamond"
+   },
+   {
+    "schluessel": "shining-pearl",
+    "de": "Leuchtende Perle",
+    "en": "Shining Pearl"
+   },
+   {
+    "schluessel": "legends-arceus",
+    "de": "Legenden: Arceus",
+    "en": "Legends: Arceus"
+   },
+   {
+    "schluessel": "scarlet",
+    "de": "Karmesin",
+    "en": "Scarlet"
+   },
+   {
+    "schluessel": "violet",
+    "de": "Purpur",
+    "en": "Violet"
+   },
+   {
+    "schluessel": "the-teal-mask-scarlet",
+    "de": "Karmesin: Die Türkisgrüne Maske",
+    "en": "Scarlet: The Teal Mask"
+   },
+   {
+    "schluessel": "the-indigo-disk-scarlet",
+    "de": "Karmesin: Die Indigoblaue Scheibe",
+    "en": "Scarlet: The Indigo Disk"
+   }
+  ],
+  "895": [
+   {
+    "schluessel": "sword",
+    "de": "Schwert",
+    "en": "Sword"
+   },
+   {
+    "schluessel": "shield",
+    "de": "Schild",
+    "en": "Shield"
+   },
+   {
+    "schluessel": "the-isle-of-armor-sword",
+    "de": "Schwert: Die Insel der Rüstung",
+    "en": "Sword: The Isle of Armor"
+   },
+   {
+    "schluessel": "the-crown-tundra-sword",
+    "de": "Schwert: Die Schneelande der Krone",
+    "en": "Sword: The Crown Tundra"
+   },
+   {
+    "schluessel": "brilliant-diamond",
+    "de": "Strahlender Diamant",
+    "en": "Brilliant Diamond"
+   },
+   {
+    "schluessel": "shining-pearl",
+    "de": "Leuchtende Perle",
+    "en": "Shining Pearl"
+   },
+   {
+    "schluessel": "legends-arceus",
+    "de": "Legenden: Arceus",
+    "en": "Legends: Arceus"
+   },
+   {
+    "schluessel": "scarlet",
+    "de": "Karmesin",
+    "en": "Scarlet"
+   },
+   {
+    "schluessel": "violet",
+    "de": "Purpur",
+    "en": "Violet"
+   },
+   {
+    "schluessel": "the-teal-mask-scarlet",
+    "de": "Karmesin: Die Türkisgrüne Maske",
+    "en": "Scarlet: The Teal Mask"
+   },
+   {
+    "schluessel": "the-indigo-disk-scarlet",
+    "de": "Karmesin: Die Indigoblaue Scheibe",
+    "en": "Scarlet: The Indigo Disk"
+   }
+  ],
+  "894": [
+   {
+    "schluessel": "sword",
+    "de": "Schwert",
+    "en": "Sword"
+   },
+   {
+    "schluessel": "shield",
+    "de": "Schild",
+    "en": "Shield"
+   },
+   {
+    "schluessel": "the-isle-of-armor-sword",
+    "de": "Schwert: Die Insel der Rüstung",
+    "en": "Sword: The Isle of Armor"
+   },
+   {
+    "schluessel": "the-crown-tundra-sword",
+    "de": "Schwert: Die Schneelande der Krone",
+    "en": "Sword: The Crown Tundra"
+   },
+   {
+    "schluessel": "brilliant-diamond",
+    "de": "Strahlender Diamant",
+    "en": "Brilliant Diamond"
+   },
+   {
+    "schluessel": "shining-pearl",
+    "de": "Leuchtende Perle",
+    "en": "Shining Pearl"
+   },
+   {
+    "schluessel": "legends-arceus",
+    "de": "Legenden: Arceus",
+    "en": "Legends: Arceus"
+   },
+   {
+    "schluessel": "scarlet",
+    "de": "Karmesin",
+    "en": "Scarlet"
+   },
+   {
+    "schluessel": "violet",
+    "de": "Purpur",
+    "en": "Violet"
+   },
+   {
+    "schluessel": "the-teal-mask-scarlet",
+    "de": "Karmesin: Die Türkisgrüne Maske",
+    "en": "Scarlet: The Teal Mask"
+   },
+   {
+    "schluessel": "the-indigo-disk-scarlet",
+    "de": "Karmesin: Die Indigoblaue Scheibe",
+    "en": "Scarlet: The Indigo Disk"
+   }
+  ],
+  "379": [
+   {
+    "schluessel": "ruby",
+    "de": "Rubin",
+    "en": "Ruby"
+   },
+   {
+    "schluessel": "sapphire",
+    "de": "Saphir",
+    "en": "Sapphire"
+   },
+   {
+    "schluessel": "emerald",
+    "de": "Smaragd",
+    "en": "Emerald"
+   },
+   {
+    "schluessel": "firered",
+    "de": "Feuerrot",
+    "en": "FireRed"
+   },
+   {
+    "schluessel": "leafgreen",
+    "de": "Blattgrün",
+    "en": "LeafGreen"
+   },
+   {
+    "schluessel": "diamond",
+    "de": "Diamant",
+    "en": "Diamond"
+   },
+   {
+    "schluessel": "pearl",
+    "de": "Perl",
+    "en": "Pearl"
+   },
+   {
+    "schluessel": "platinum",
+    "de": "Platin",
+    "en": "Platinum"
+   },
+   {
+    "schluessel": "heartgold",
+    "de": "HeartGold",
+    "en": "HeartGold"
+   },
+   {
+    "schluessel": "soulsilver",
+    "de": "SoulSilver",
+    "en": "SoulSilver"
+   },
+   {
+    "schluessel": "black",
+    "de": "Schwarz",
+    "en": "Black"
+   },
+   {
+    "schluessel": "white",
+    "de": "Weiß",
+    "en": "White"
+   },
+   {
+    "schluessel": "black-2",
+    "de": "Schwarz 2",
+    "en": "Black 2"
+   },
+   {
+    "schluessel": "white-2",
+    "de": "Weiß 2",
+    "en": "White 2"
+   },
+   {
+    "schluessel": "x",
+    "de": "X",
+    "en": "X"
+   },
+   {
+    "schluessel": "y",
+    "de": "Y",
+    "en": "Y"
+   },
+   {
+    "schluessel": "omega-ruby",
+    "de": "Omega Rubin",
+    "en": "Omega Ruby"
+   },
+   {
+    "schluessel": "alpha-sapphire",
+    "de": "Alpha Saphir",
+    "en": "Alpha Sapphire"
+   },
+   {
+    "schluessel": "sun",
+    "de": "Sonne",
+    "en": "Sun"
+   },
+   {
+    "schluessel": "moon",
+    "de": "Mond",
+    "en": "Moon"
+   },
+   {
+    "schluessel": "ultra-sun",
+    "de": "Ultrasonne",
+    "en": "Ultra Sun"
+   },
+   {
+    "schluessel": "ultra-moon",
+    "de": "Ultramond",
+    "en": "Ultra Moon"
+   },
+   {
+    "schluessel": "lets-go-pikachu",
+    "de": "Let’s Go, Pikachu!",
+    "en": "Let’s Go, Pikachu!"
+   },
+   {
+    "schluessel": "lets-go-eevee",
+    "de": "Let’s Go, Evoli!",
+    "en": "Let’s Go, Eevee!"
+   },
+   {
+    "schluessel": "sword",
+    "de": "Schwert",
+    "en": "Sword"
+   },
+   {
+    "schluessel": "shield",
+    "de": "Schild",
+    "en": "Shield"
+   },
+   {
+    "schluessel": "the-isle-of-armor-sword",
+    "de": "Schwert: Die Insel der Rüstung",
+    "en": "Sword: The Isle of Armor"
+   },
+   {
+    "schluessel": "the-crown-tundra-sword",
+    "de": "Schwert: Die Schneelande der Krone",
+    "en": "Sword: The Crown Tundra"
+   },
+   {
+    "schluessel": "brilliant-diamond",
+    "de": "Strahlender Diamant",
+    "en": "Brilliant Diamond"
+   },
+   {
+    "schluessel": "shining-pearl",
+    "de": "Leuchtende Perle",
+    "en": "Shining Pearl"
+   },
+   {
+    "schluessel": "legends-arceus",
+    "de": "Legenden: Arceus",
+    "en": "Legends: Arceus"
+   },
+   {
+    "schluessel": "scarlet",
+    "de": "Karmesin",
+    "en": "Scarlet"
+   },
+   {
+    "schluessel": "violet",
+    "de": "Purpur",
+    "en": "Violet"
+   },
+   {
+    "schluessel": "the-teal-mask-scarlet",
+    "de": "Karmesin: Die Türkisgrüne Maske",
+    "en": "Scarlet: The Teal Mask"
+   },
+   {
+    "schluessel": "the-indigo-disk-scarlet",
+    "de": "Karmesin: Die Indigoblaue Scheibe",
+    "en": "Scarlet: The Indigo Disk"
+   }
+  ],
+  "639": [
+   {
+    "schluessel": "black",
+    "de": "Schwarz",
+    "en": "Black"
+   },
+   {
+    "schluessel": "white",
+    "de": "Weiß",
+    "en": "White"
+   },
+   {
+    "schluessel": "black-2",
+    "de": "Schwarz 2",
+    "en": "Black 2"
+   },
+   {
+    "schluessel": "white-2",
+    "de": "Weiß 2",
+    "en": "White 2"
+   },
+   {
+    "schluessel": "x",
+    "de": "X",
+    "en": "X"
+   },
+   {
+    "schluessel": "y",
+    "de": "Y",
+    "en": "Y"
+   },
+   {
+    "schluessel": "omega-ruby",
+    "de": "Omega Rubin",
+    "en": "Omega Ruby"
+   },
+   {
+    "schluessel": "alpha-sapphire",
+    "de": "Alpha Saphir",
+    "en": "Alpha Sapphire"
+   },
+   {
+    "schluessel": "sun",
+    "de": "Sonne",
+    "en": "Sun"
+   },
+   {
+    "schluessel": "moon",
+    "de": "Mond",
+    "en": "Moon"
+   },
+   {
+    "schluessel": "ultra-sun",
+    "de": "Ultrasonne",
+    "en": "Ultra Sun"
+   },
+   {
+    "schluessel": "ultra-moon",
+    "de": "Ultramond",
+    "en": "Ultra Moon"
+   },
+   {
+    "schluessel": "lets-go-pikachu",
+    "de": "Let’s Go, Pikachu!",
+    "en": "Let’s Go, Pikachu!"
+   },
+   {
+    "schluessel": "lets-go-eevee",
+    "de": "Let’s Go, Evoli!",
+    "en": "Let’s Go, Eevee!"
+   },
+   {
+    "schluessel": "sword",
+    "de": "Schwert",
+    "en": "Sword"
+   },
+   {
+    "schluessel": "shield",
+    "de": "Schild",
+    "en": "Shield"
+   },
+   {
+    "schluessel": "the-isle-of-armor-sword",
+    "de": "Schwert: Die Insel der Rüstung",
+    "en": "Sword: The Isle of Armor"
+   },
+   {
+    "schluessel": "the-crown-tundra-sword",
+    "de": "Schwert: Die Schneelande der Krone",
+    "en": "Sword: The Crown Tundra"
+   },
+   {
+    "schluessel": "brilliant-diamond",
+    "de": "Strahlender Diamant",
+    "en": "Brilliant Diamond"
+   },
+   {
+    "schluessel": "shining-pearl",
+    "de": "Leuchtende Perle",
+    "en": "Shining Pearl"
+   },
+   {
+    "schluessel": "legends-arceus",
+    "de": "Legenden: Arceus",
+    "en": "Legends: Arceus"
+   },
+   {
+    "schluessel": "scarlet",
+    "de": "Karmesin",
+    "en": "Scarlet"
+   },
+   {
+    "schluessel": "violet",
+    "de": "Purpur",
+    "en": "Violet"
+   },
+   {
+    "schluessel": "the-teal-mask-scarlet",
+    "de": "Karmesin: Die Türkisgrüne Maske",
+    "en": "Scarlet: The Teal Mask"
+   },
+   {
+    "schluessel": "the-indigo-disk-scarlet",
+    "de": "Karmesin: Die Indigoblaue Scheibe",
+    "en": "Scarlet: The Indigo Disk"
+   }
+  ],
+  "640": [
+   {
+    "schluessel": "black",
+    "de": "Schwarz",
+    "en": "Black"
+   },
+   {
+    "schluessel": "white",
+    "de": "Weiß",
+    "en": "White"
+   },
+   {
+    "schluessel": "black-2",
+    "de": "Schwarz 2",
+    "en": "Black 2"
+   },
+   {
+    "schluessel": "white-2",
+    "de": "Weiß 2",
+    "en": "White 2"
+   },
+   {
+    "schluessel": "x",
+    "de": "X",
+    "en": "X"
+   },
+   {
+    "schluessel": "y",
+    "de": "Y",
+    "en": "Y"
+   },
+   {
+    "schluessel": "omega-ruby",
+    "de": "Omega Rubin",
+    "en": "Omega Ruby"
+   },
+   {
+    "schluessel": "alpha-sapphire",
+    "de": "Alpha Saphir",
+    "en": "Alpha Sapphire"
+   },
+   {
+    "schluessel": "sun",
+    "de": "Sonne",
+    "en": "Sun"
+   },
+   {
+    "schluessel": "moon",
+    "de": "Mond",
+    "en": "Moon"
+   },
+   {
+    "schluessel": "ultra-sun",
+    "de": "Ultrasonne",
+    "en": "Ultra Sun"
+   },
+   {
+    "schluessel": "ultra-moon",
+    "de": "Ultramond",
+    "en": "Ultra Moon"
+   },
+   {
+    "schluessel": "lets-go-pikachu",
+    "de": "Let’s Go, Pikachu!",
+    "en": "Let’s Go, Pikachu!"
+   },
+   {
+    "schluessel": "lets-go-eevee",
+    "de": "Let’s Go, Evoli!",
+    "en": "Let’s Go, Eevee!"
+   },
+   {
+    "schluessel": "sword",
+    "de": "Schwert",
+    "en": "Sword"
+   },
+   {
+    "schluessel": "shield",
+    "de": "Schild",
+    "en": "Shield"
+   },
+   {
+    "schluessel": "the-isle-of-armor-sword",
+    "de": "Schwert: Die Insel der Rüstung",
+    "en": "Sword: The Isle of Armor"
+   },
+   {
+    "schluessel": "the-crown-tundra-sword",
+    "de": "Schwert: Die Schneelande der Krone",
+    "en": "Sword: The Crown Tundra"
+   },
+   {
+    "schluessel": "brilliant-diamond",
+    "de": "Strahlender Diamant",
+    "en": "Brilliant Diamond"
+   },
+   {
+    "schluessel": "shining-pearl",
+    "de": "Leuchtende Perle",
+    "en": "Shining Pearl"
+   },
+   {
+    "schluessel": "legends-arceus",
+    "de": "Legenden: Arceus",
+    "en": "Legends: Arceus"
+   },
+   {
+    "schluessel": "scarlet",
+    "de": "Karmesin",
+    "en": "Scarlet"
+   },
+   {
+    "schluessel": "violet",
+    "de": "Purpur",
+    "en": "Violet"
+   },
+   {
+    "schluessel": "the-teal-mask-scarlet",
+    "de": "Karmesin: Die Türkisgrüne Maske",
+    "en": "Scarlet: The Teal Mask"
+   },
+   {
+    "schluessel": "the-indigo-disk-scarlet",
+    "de": "Karmesin: Die Indigoblaue Scheibe",
+    "en": "Scarlet: The Indigo Disk"
+   }
+  ],
   "18": [
    {
     "schluessel": "red",
@@ -9472,6 +10981,7 @@
     "en": "Legends: Arceus"
    }
   ],
+  "None": [],
   "870": [
    {
     "schluessel": "sword",
@@ -12410,6 +13920,28 @@
     "de": "Legenden: Arceus",
     "en": "Legends: Arceus"
    },
+   {
+    "schluessel": "scarlet",
+    "de": "Karmesin",
+    "en": "Scarlet"
+   },
+   {
+    "schluessel": "violet",
+    "de": "Purpur",
+    "en": "Violet"
+   },
+   {
+    "schluessel": "the-teal-mask-scarlet",
+    "de": "Karmesin: Die Türkisgrüne Maske",
+    "en": "Scarlet: The Teal Mask"
+   },
+   {
+    "schluessel": "the-indigo-disk-scarlet",
+    "de": "Karmesin: Die Indigoblaue Scheibe",
+    "en": "Scarlet: The Indigo Disk"
+   }
+  ],
+  "977": [
    {
     "schluessel": "scarlet",
     "de": "Karmesin",
@@ -17813,6 +19345,28 @@
     "en": "Scarlet: The Indigo Disk"
    }
   ],
+  "973": [
+   {
+    "schluessel": "scarlet",
+    "de": "Karmesin",
+    "en": "Scarlet"
+   },
+   {
+    "schluessel": "violet",
+    "de": "Purpur",
+    "en": "Violet"
+   },
+   {
+    "schluessel": "the-teal-mask-scarlet",
+    "de": "Karmesin: Die Türkisgrüne Maske",
+    "en": "Scarlet: The Teal Mask"
+   },
+   {
+    "schluessel": "the-indigo-disk-scarlet",
+    "de": "Karmesin: Die Indigoblaue Scheibe",
+    "en": "Scarlet: The Indigo Disk"
+   }
+  ],
   "934": [
    {
     "schluessel": "scarlet",
@@ -21948,6 +23502,28 @@
     "en": "Scarlet: The Indigo Disk"
    }
   ],
+  "978": [
+   {
+    "schluessel": "scarlet",
+    "de": "Karmesin",
+    "en": "Scarlet"
+   },
+   {
+    "schluessel": "violet",
+    "de": "Purpur",
+    "en": "Violet"
+   },
+   {
+    "schluessel": "the-teal-mask-scarlet",
+    "de": "Karmesin: Die Türkisgrüne Maske",
+    "en": "Scarlet: The Teal Mask"
+   },
+   {
+    "schluessel": "the-indigo-disk-scarlet",
+    "de": "Karmesin: Die Indigoblaue Scheibe",
+    "en": "Scarlet: The Indigo Disk"
+   }
+  ],
   "569": [
    {
     "schluessel": "black",
@@ -23198,6 +24774,148 @@
     "schluessel": "legends-arceus",
     "de": "Legenden: Arceus",
     "en": "Legends: Arceus"
+   }
+  ],
+  "335": [
+   {
+    "schluessel": "ruby",
+    "de": "Rubin",
+    "en": "Ruby"
+   },
+   {
+    "schluessel": "sapphire",
+    "de": "Saphir",
+    "en": "Sapphire"
+   },
+   {
+    "schluessel": "emerald",
+    "de": "Smaragd",
+    "en": "Emerald"
+   },
+   {
+    "schluessel": "firered",
+    "de": "Feuerrot",
+    "en": "FireRed"
+   },
+   {
+    "schluessel": "leafgreen",
+    "de": "Blattgrün",
+    "en": "LeafGreen"
+   },
+   {
+    "schluessel": "diamond",
+    "de": "Diamant",
+    "en": "Diamond"
+   },
+   {
+    "schluessel": "pearl",
+    "de": "Perl",
+    "en": "Pearl"
+   },
+   {
+    "schluessel": "platinum",
+    "de": "Platin",
+    "en": "Platinum"
+   },
+   {
+    "schluessel": "heartgold",
+    "de": "HeartGold",
+    "en": "HeartGold"
+   },
+   {
+    "schluessel": "soulsilver",
+    "de": "SoulSilver",
+    "en": "SoulSilver"
+   },
+   {
+    "schluessel": "black",
+    "de": "Schwarz",
+    "en": "Black"
+   },
+   {
+    "schluessel": "white",
+    "de": "Weiß",
+    "en": "White"
+   },
+   {
+    "schluessel": "black-2",
+    "de": "Schwarz 2",
+    "en": "Black 2"
+   },
+   {
+    "schluessel": "white-2",
+    "de": "Weiß 2",
+    "en": "White 2"
+   },
+   {
+    "schluessel": "x",
+    "de": "X",
+    "en": "X"
+   },
+   {
+    "schluessel": "y",
+    "de": "Y",
+    "en": "Y"
+   },
+   {
+    "schluessel": "omega-ruby",
+    "de": "Omega Rubin",
+    "en": "Omega Ruby"
+   },
+   {
+    "schluessel": "alpha-sapphire",
+    "de": "Alpha Saphir",
+    "en": "Alpha Sapphire"
+   },
+   {
+    "schluessel": "sun",
+    "de": "Sonne",
+    "en": "Sun"
+   },
+   {
+    "schluessel": "moon",
+    "de": "Mond",
+    "en": "Moon"
+   },
+   {
+    "schluessel": "ultra-sun",
+    "de": "Ultrasonne",
+    "en": "Ultra Sun"
+   },
+   {
+    "schluessel": "ultra-moon",
+    "de": "Ultramond",
+    "en": "Ultra Moon"
+   },
+   {
+    "schluessel": "lets-go-pikachu",
+    "de": "Let’s Go, Pikachu!",
+    "en": "Let’s Go, Pikachu!"
+   },
+   {
+    "schluessel": "lets-go-eevee",
+    "de": "Let’s Go, Evoli!",
+    "en": "Let’s Go, Eevee!"
+   },
+   {
+    "schluessel": "scarlet",
+    "de": "Karmesin",
+    "en": "Scarlet"
+   },
+   {
+    "schluessel": "violet",
+    "de": "Purpur",
+    "en": "Violet"
+   },
+   {
+    "schluessel": "the-teal-mask-scarlet",
+    "de": "Karmesin: Die Türkisgrüne Maske",
+    "en": "Scarlet: The Teal Mask"
+   },
+   {
+    "schluessel": "the-indigo-disk-scarlet",
+    "de": "Karmesin: Die Indigoblaue Scheibe",
+    "en": "Scarlet: The Indigo Disk"
    }
   ],
   "964": [

@@ -6,7 +6,29 @@
   "erzeuger": "scripts/build_champions_sprites.py",
   "anzahl": 344,
   "bytes": 4982955,
-  "ohne_bild": {}
+  "ohne_bild": {
+   "Cobalion": "2026-12-03",
+   "Dondozo": "2026-12-03",
+   "Flamigo": "2026-12-03",
+   "Heatran": "2026-12-03",
+   "Latias": "2026-12-03",
+   "Latios": "2026-12-03",
+   "Mega Heatran": "2026-12-03",
+   "Mega Latias": "2026-12-03",
+   "Mega Latios": "2026-12-03",
+   "Mega Tatsugiri-Curly": "2026-12-03",
+   "Mega Tatsugiri-Droopy": "2026-12-03",
+   "Regice": "2026-12-03",
+   "Regidrago": "2026-12-03",
+   "Regieleki": "2026-12-03",
+   "Regigigas": "2026-12-03",
+   "Registeel": "2026-12-03",
+   "Tatsugiri (Droopy)": "2026-12-03",
+   "Tatsugiri (Stretchy)": "2026-12-03",
+   "Terrakion": "2026-12-03",
+   "Virizion": "2026-12-03",
+   "Zangoose": "2026-12-03"
+  }
  },
  "sprites": {
   "Garchomp (Mega-Z)": {

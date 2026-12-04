@@ -376,6 +376,43 @@ def nicht_im_spiel_eintrag(key, name, opgg, genutzt, bisher, heute, mindest):
     return None
 
 
+
+KORREKTUR_PFAD = os.path.join(DATA, "champions_regelsatz_korrekturen.json")
+UEBERSCHREIBBAR = ("accuracy", "power", "pp", "en_effect", "de_effect", "de")
+
+
+def regelsatz_anwenden(entries, korrekturen, faehigkeit_texte):
+    """Champions-Aenderungen eines Regelsatzes (data/champions_regelsatz_korrekturen.json)
+    auf die gebauten Eintraege legen. Fehlt eine Faehigkeit ganz und ist sie mit
+    `neu` markiert, wird sie aus `faehigkeit_texte` (champions_ability_overrides.json)
+    angelegt. Rueckgabe: (geaendert, angelegt, schon_in_quelle) — `schon_in_quelle`
+    nennt Korrekturen, die die Quelle inzwischen selbst fuehrt (dann gehoert die
+    Zeile aus der Datei, nicht still stehen gelassen)."""
+    nach = {(e.get("cat"), e.get("en")): e for e in entries}
+    geaendert, angelegt, schon = [], [], []
+    for cat, schluessel in (("move", "attacken"), ("ability", "faehigkeiten")):
+        for en, k in (korrekturen.get(schluessel) or {}).items():
+            e = nach.get((cat, en))
+            if e is None:
+                if cat != "ability" or not k.get("neu"):
+                    continue
+                t = faehigkeit_texte.get(en) or {}
+                e = {"cat": "ability", "en": en, "de": t.get("de") or "", "type": "",
+                     "en_effect": t.get("en_effect") or "", "de_effect": t.get("de_effect") or "",
+                     "field": False, "verified": False, "champ": True}
+                entries.append(e)
+                nach[(cat, en)] = e
+                angelegt.append(en)
+            felder = {f: k[f] for f in UEBERSCHREIBBAR if f in k}
+            unterschied = {f: v for f, v in felder.items() if e.get(f) != v}
+            if felder and not unterschied and en not in angelegt:
+                schon.append(en)
+            e.update(unterschied)
+            if unterschied or en in angelegt:
+                e["regelsatz_korrektur"] = (korrekturen.get("_meta") or {}).get("regelsatz", "")
+                geaendert.append(en)
+    return geaendert, angelegt, schon
+
 def main():
     print("Fetching Champions dataset (otterlyclueless/pokemon-champions-data) …")
     champ_items = fetch_json(f"{CHAMP_BASE}/items/items.json")
@@ -840,6 +877,40 @@ def main():
     except Exception as ex:  # noqa: BLE001
         print(f"WARN: Entscheidungsdatei nicht lesbar ({ex}) — "
               f"Namen bleiben wie erzeugt")
+
+    # ── Champions-Regelsatz, ganz zuletzt (Hausi 04.12.2026, M-D) ────
+    # Die Grunddaten fuehren die Balance-Aenderungen vom 02.12.2026 noch
+    # nicht (Steinhagel 90 % / 30 % Zurueckschrecken, Giftwahn x1,5) und
+    # 13 neue Faehigkeiten gar nicht. Eine Korrektur, die ein Neubau
+    # ueberschreibt, ist keine Korrektur — deshalb hier und nicht von Hand.
+    if os.path.exists(KORREKTUR_PFAD):
+        try:
+            with open(KORREKTUR_PFAD, encoding="utf-8") as fh:
+                korr = json.load(fh)
+            texte = {}
+            ab_pfad = os.path.join(DATA, "champions_ability_overrides.json")
+            if os.path.exists(ab_pfad):
+                with open(ab_pfad, encoding="utf-8") as fh:
+                    texte = json.load(fh).get("abilities") or {}
+            # Auf einer Kopie anwenden: bricht die Schleife mittendrin ab,
+            # bleiben Eintraege und Zaehler unveraendert zusammen.
+            import copy
+            kopie = copy.deepcopy(entries)
+            geaendert, angelegt, schon = regelsatz_anwenden(kopie, korr, texte)
+            entries[:] = kopie
+            counts["ability"] = counts.get("ability", 0) + len(angelegt)
+            neu_mit_text = [e for e in entries if e.get("cat") == "ability" and e.get("en") in angelegt
+                            and (e.get("de_effect") or "").strip()]
+            counts["de_effect"] = counts.get("de_effect", 0) + len(neu_mit_text)
+            # Angelegte Faehigkeiten gehoeren alphabetisch zwischen die anderen.
+            entries.sort(key=lambda e: (e["cat"], (e.get("de") or "").lower()))
+            print(f"Regelsatz {korr.get('_meta', {}).get('regelsatz')}: {len(geaendert)} korrigiert, "
+                  f"{len(angelegt)} Faehigkeiten angelegt")
+            if schon:
+                print("::notice::Die Quelle fuehrt diese Regelsatz-Korrekturen inzwischen selbst "
+                      "— Zeile aus data/champions_regelsatz_korrekturen.json nehmen: " + ", ".join(sorted(schon)))
+        except Exception as ex:  # noqa: BLE001 — kaputte Korrekturdatei haelt den Bau nicht an
+            print(f"::warning::Regelsatz-Korrekturen nicht lesbar ({ex}) — Bau ohne Korrekturen")
 
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))

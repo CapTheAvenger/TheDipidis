@@ -1,0 +1,109 @@
+{
+  "_meta": {
+    "zweck": "Champions-Aenderungen, die die Grunddaten (otterlyclueless/pokemon-champions-data, PokeAPI) noch nicht fuehren. Angewandt von scripts/build_champions_resources.py nach dem Bau — ein Neubau ueberschreibt sie nicht. Jede Zeile mit Quelle und Datum; faellt eine Korrektur mit der Quelle zusammen, meldet der Bau sie als erledigt.",
+    "regelsatz": "M-D",
+    "gilt_ab": "2026-12-02",
+    "gelesen_am": "2026-12-04",
+    "quellen": [
+      "https://www.serebii.net/pokemonchampions/rankedbattle/regulationm-d.shtml",
+      "https://pokebase.app/pokemon-champions/p/regulation-set-m-d",
+      "https://gamewith.ai/pokemon-champions/en/articles/regulation-md",
+      "https://www.serebii.net/pokedex-champions/tatsugiri/"
+    ],
+    "anlass": "Hausi 04.12.2026: alle Aenderungen von M-D recherchieren und pruefen, ob die Seite sie wiedergibt"
+  },
+  "attacken": {
+    "Rock Slide": {
+      "accuracy": 95,
+      "en_effect": "Hits both opponents. Has a 20% chance to make the target flinch.",
+      "de_effect": "Trifft beide Gegner; 20 % Chance, sie zurückschrecken zu lassen.",
+      "aenderung": "Genauigkeit 90 → 95 %, Zurückschrecken 30 → 20 % (Balance 02.12.2026)"
+    },
+    "Screech": {
+      "accuracy": 100,
+      "aenderung": "Genauigkeit 85 → 100 % (Balance 02.12.2026)"
+    },
+    "Metal Sound": {
+      "accuracy": 100,
+      "aenderung": "Genauigkeit 85 → 100 % (Balance 02.12.2026)"
+    },
+    "Steel Wing": {
+      "accuracy": 100,
+      "aenderung": "Genauigkeit 90 → 100 % (Balance 02.12.2026)"
+    },
+    "Frost Breath": {
+      "accuracy": 100,
+      "aenderung": "Genauigkeit 90 → 100 % (Balance 02.12.2026)"
+    }
+  },
+  "faehigkeiten": {
+    "Toxic Boost": {
+      "de": "Giftwahn",
+      "en_effect": "Doubles the power of physical moves while the Pokémon is poisoned or badly poisoned (Champions: ×2 instead of ×1.5).",
+      "de_effect": "Ist das Pokémon vergiftet oder schwer vergiftet, verdoppelt sich die Stärke seiner physischen Attacken (Champions: ×2 statt ×1,5).",
+      "aenderung": "+50 % → +100 % (Balance 02.12.2026)",
+      "neu": true
+    },
+    "Flash Fire": {
+      "en_effect": "Immune to Fire-type moves. When hit by one, the Pokémon gains the Fire Boost status: its Fire-type moves deal 1.5× damage. The status persists through Mega Evolution.",
+      "de_effect": "Immun gegen Feuer-Attacken. Nach einem Feuer-Treffer erhält das Pokémon den Status „Feuerkraft“: eigene Feuer-Attacken ×1,5. Der Status bleibt auch nach der Mega-Entwicklung erhalten.",
+      "aenderung": "Status bleibt über die Mega-Entwicklung (Balance 02.12.2026)"
+    },
+    "Stalwart": {
+      "en_effect": "The Pokémon's moves cannot be redirected and also ignore the target's Substitute.",
+      "de_effect": "Attacken des Pokémon lassen sich nicht umlenken und ignorieren zusätzlich einen Delegator des Ziels.",
+      "aenderung": "ignoriert jetzt auch Delegator (Balance 02.12.2026)"
+    },
+    "Commander": {
+      "de": "Kommandant",
+      "en_effect": "When the Pokémon enters a battle with an ally Dondozo, it goes inside Dondozo's mouth: it can no longer act or be hit. Dondozo's Attack, Defense, Sp. Atk, Sp. Def and Speed each rise by 2 stages, and Dondozo can no longer switch out.",
+      "de_effect": "Ist ein verbündetes Heerashai im Kampf, springt das Pokémon bei Kampfantritt in dessen Maul: es handelt nicht mehr und kann nicht getroffen werden. Angriff, Verteidigung, Sp.-Angriff, Sp.-Verteidigung und Initiative von Heerashai steigen um je 2 Stufen; Heerashai kann nicht mehr ausgewechselt werden.",
+      "aenderung": "neu in M-D",
+      "neu": true
+    },
+    "Special Order": {
+      "neu": true,
+      "aenderung": "neu in M-D (Mega-Nigiragi)"
+    },
+    "Water Compaction": {
+      "neu": true,
+      "aenderung": "neu in M-D (Mega-Heatran)"
+    },
+    "Storm Drain": {
+      "neu": true,
+      "aenderung": "neu in M-D (Nigiragi)"
+    },
+    "Costar": {
+      "neu": true,
+      "aenderung": "neu in M-D (Flamigo)"
+    },
+    "Transistor": {
+      "neu": true,
+      "en_effect": "Powers up Electric-type moves by 30%.",
+      "de_effect": "Elektro-Attacken des Pokémon werden um 30 % stärker.",
+      "aenderung": "neu in M-D (Regieleki)"
+    },
+    "Dragon's Maw": {
+      "neu": true,
+      "en_effect": "Powers up Dragon-type moves by 50%.",
+      "de_effect": "Drachen-Attacken des Pokémon werden um 50 % stärker.",
+      "aenderung": "neu in M-D (Regidrago)"
+    },
+    "Slow Start": {
+      "neu": true,
+      "aenderung": "neu in M-D (Regigigas)"
+    },
+    "Download": {
+      "neu": true,
+      "aenderung": "neu in M-D (Porygon-Z)"
+    },
+    "Color Change": {
+      "neu": true,
+      "aenderung": "neu in M-D (Kecleon)"
+    },
+    "Water Veil": {
+      "neu": true,
+      "aenderung": "neu in M-D (Heerashai)"
+    }
+  }
+}

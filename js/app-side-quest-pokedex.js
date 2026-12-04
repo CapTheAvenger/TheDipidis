@@ -1441,11 +1441,16 @@
             </div>`;
     }
 
-    function usageRow(nameHtml, pct, extra, approx) {
+    /* UI-175: `info` = "move|Endure" bzw. "item|…" macht die Zeile antippbar;
+       js/champions-info.js oeffnet dann die Kurzinfo an Ort und Stelle. */
+    function infoAttr(info) {
+        return info ? ` data-sq-info="${escapeHtml(info)}" role="button" tabindex="0"` : '';
+    }
+    function usageRow(nameHtml, pct, extra, approx, info) {
         const width = pct != null ? Math.max(2, Math.min(100, pct)) : 0;
         const pctTxt = pct != null ? escapeHtml(fmtPct(pct)) : '';
         const title = approx ? ` title="${escapeHtml(l_approxItem())}"` : '';
-        return `<div class="sqp-d-row"${title}>
+        return `<div class="sqp-d-row${info ? ' sqp-d-info' : ''}"${title}${infoAttr(info)}>
                 <div class="sqp-d-bar" style="width:${width}%"></div>
                 <span class="sqp-d-name">${nameHtml}${extra ? ` <span class="sqp-d-extra">${escapeHtml(extra)}</span>` : ''}</span>
                 <span class="sqp-d-pct">${pctTxt}</span>
@@ -1509,7 +1514,7 @@
         const width = a.pct != null ? Math.max(2, Math.min(100, a.pct)) : 0;
         const pctTxt = a.pct != null ? escapeHtml(fmtPct(a.pct)) : '';
         const fx = abilityFxText(a.name);
-        return `<div class="sqp-d-row sqp-d-ability">
+        return `<div class="sqp-d-row sqp-d-ability sqp-d-info"${infoAttr('ability|' + a.name)}>
                 <div class="sqp-d-bar" style="width:${width}%"></div>
                 <div class="sqp-d-ab-top">
                     <span class="sqp-d-name">${nmHtml(a.name, 'abilities')}</span>
@@ -1662,8 +1667,8 @@
             .map(s => spreadRow(s)).join('');
 
         const moveRows = (block.move || []).map(m =>
-            usageRow(nmHtml(m.name, 'moves') + wirksamkeitHtml(m.name), m.pct)).join('');
-        const itemRows = (block.held_item || []).map(i => usageRow(nmHtml(i.name, 'items'), i.pct, null, i.derived)).join('');
+            usageRow(nmHtml(m.name, 'moves') + wirksamkeitHtml(m.name), m.pct, null, false, 'move|' + m.name)).join('');
+        const itemRows = (block.held_item || []).map(i => usageRow(nmHtml(i.name, 'items'), i.pct, null, i.derived, 'item|' + i.name)).join('');
         const abilRows = (block.ability || []).map(a => abilityRow(a)).join('');
         // Teammates have no percentage in-game — just a ranked list. Render
         // them as a clean numbered list (no empty %-column / bar).

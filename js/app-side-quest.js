@@ -559,10 +559,12 @@
         return en + ' \u2013 ' + de;
     }
 
+    const infoAttr = (art, en) => (window.ChampionsInfo && typeof window.ChampionsInfo.attr === 'function') ? window.ChampionsInfo.attr(art, en) : '';
+
     function renderPokemon(p) {
         const moves = (p.moves || []).slice(0, 4);
         const movesHtml = moves.map(m =>
-            `<li class="side-quest-move">${escapeHtml(nm(m, 'moves'))}</li>`
+            `<li class="side-quest-move"${infoAttr('moves', m)}>${escapeHtml(nm(m, 'moves'))}</li>`
         ).join('');
         const tera = p.tera_type ? `<span class="side-quest-tera">Tera: ${escapeHtml(p.tera_type)}</span>` : '';
         const icon = pokemonIcon(p.name);
@@ -592,8 +594,8 @@
                     ${tera}
                 </div>
                 <div class="side-quest-mon-meta">
-                    ${p.ability ? `<span class="side-quest-ability">${escapeHtml(nm(p.ability, 'abilities'))}</span>` : ''}
-                    ${p.item ? `<span class="side-quest-item">@ ${escapeHtml(nm(p.item, 'items'))}</span>` : ''}
+                    ${p.ability ? `<span class="side-quest-ability"${infoAttr('abilities', p.ability)}>${escapeHtml(nm(p.ability, 'abilities'))}</span>` : ''}
+                    ${p.item ? `<span class="side-quest-item"${infoAttr('items', p.item)}>@ ${escapeHtml(nm(p.item, 'items'))}</span>` : ''}
                 </div>
                 ${evs}
                 ${nature}

@@ -125,7 +125,7 @@
    "PLS 130"
   ]
  },
- "champions_teams": 84,
+ "champions_teams": 82,
  "champions_ueber_grenze": 0,
  "empty_files": {
   "city_league_analysis.csv": true,
@@ -145,17 +145,17 @@
   "champions_type_chart.json": 183,
   "cm_expansions.csv": 794,
   "japanese_cards_database.csv": 1192,
-  "online_api_archetypes.csv": 27328,
-  "online_api_cards_TEF-DLR.csv": 85195,
-  "online_api_matchups_TEF-DLR.csv": 26295,
-  "online_api_tournaments.csv": 620,
+  "online_api_archetypes.csv": 27550,
+  "online_api_cards_TEF-DLR.csv": 91997,
+  "online_api_matchups_TEF-DLR.csv": 28472,
+  "online_api_tournaments.csv": 625,
   "opgg_champions_moves.json": 2072,
   "pokemon_go_liste.json": 981,
-  "pokemon_go_shiny.json": 1008,
+  "pokemon_go_shiny.json": 1013,
   "price_data.csv": 20759,
   "prizepack_official_images.csv": 266
  },
- "generated": "2026-12-03 09:42 UTC",
+ "generated": "2026-12-04 09:35 UTC",
  "jp_set_rows": {
   "HSP": 9,
   "M4": 83,
@@ -175,8 +175,8 @@
    "live-verified": 6032,
    "manual-pin": 91,
    "priced-by-all": 78,
-   "priced-by-date": 390,
-   "unique": 11134
+   "priced-by-date": 391,
+   "unique": 11133
   },
   "nonempty_eur_price": 20748,
   "verified_collision_owners": {},

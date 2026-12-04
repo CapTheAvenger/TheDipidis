@@ -24,6 +24,16 @@ Ein hartes Nein waere aus dieser Datei nicht belegbar, und deshalb darf
 die Oberflaeche keines anzeigen. Der Test
 tests/unit/test-champions-raster.js haelt genau das fest.
 
+NACHTRAG UI-171 (04.12.2026, Hausi: "dass musst du bitte automatisch
+machen"): die Liste vereinigt jetzt DREI Quellen, jede fail-soft fuer
+sich — PokeWiki, pogoapi.net/released_pokemon.json und LeekDuck
+(shiny/pms.json, jede Art und Regionalform mit veroeffentlichtem Shiny
+ist in GO). Gemessen 04.12.2026: pogoapi 937 Arten, fehlen dort aber
+u. a. Toxel (Shiny seit 11/2024); PokeWiki 903, als veraltet markiert.
+Keine Quelle allein ist aktuell, die Vereinigung schon eher. Der
+Warnkasten der PokeWiki wird nicht mehr abgelegt und nicht angezeigt;
+welche Quelle was beitraegt, steht in _meta.quellen.
+
 Netz: pokewiki blockt allgemeine Bots; hier laeuft es wie beim
 Sprite-Scraper mit Browser-Kennung in CI. Fail-soft — schlaegt der Lauf
 fehl, bleibt die eingecheckte Datei stehen.
@@ -58,6 +68,18 @@ REGIONEN = {
 }
 
 MINDESTZEILEN = 800  # gemessen 09.09.2026: 1068
+
+POGOAPI_URL = "https://pogoapi.net/api/v1/released_pokemon.json"
+LEEKDUCK_URL = "https://leekduck.com/shiny/pms.json"
+POGOAPI_MINDEST = 800   # gemessen 04.12.2026: 937
+LEEKDUCK_MINDEST = 800  # gemessen 04.12.2026: 1513 Eintraege
+
+# LeekDuck-Formkennung (aa_fn ".fALOLA" usw.) -> unser Regionsschluessel
+LEEK_REGION = {
+    "ALOLA": "alola", "GALARIAN": "galar", "HISUIAN": "hisui",
+    "PALDEA": "paldea", "PALDEA_AQUA": "paldea", "PALDEA_BLAZE": "paldea",
+    "PALDEA_COMBAT": "paldea",
+}
 
 
 def _hole(url):
@@ -110,23 +132,103 @@ def zerlege(html):
     return basis, formen, warnung
 
 
-def baue():
-    basis, formen, warnung = zerlege(_hole(URL))
+def lies_pogoapi(daten):
+    """pogoapi released_pokemon.json -> Menge der Dex-Nummern."""
+    if not isinstance(daten, dict):
+        raise ValueError("pogoapi: Wurzel ist kein Objekt")
+    out = set()
+    for k, v in daten.items():
+        nr = (v or {}).get("id", k) if isinstance(v, dict) else k
+        try:
+            out.add(int(nr))
+        except (TypeError, ValueError):
+            continue
+    return out
+
+
+def lies_leekduck(daten, heute):
+    """LeekDuck shiny/pms.json -> (Grundformen, {region: Dex}).
+
+    Nur Eintraege mit released_date <= heute: die Liste fuehrt auch
+    angekuendigte Termine (gemessen 04.12.2026: bis 2027/02/13)."""
+    if not isinstance(daten, list):
+        raise ValueError("LeekDuck: Wurzel ist keine Liste")
+    basis, formen = set(), {}
+    for e in daten:
+        if not isinstance(e, dict):
+            continue
+        tag = str(e.get("released_date") or "").replace("/", "-")[:10]
+        if not tag or tag > heute:
+            continue
+        try:
+            dex = int(e.get("dex"))
+        except (TypeError, ValueError):
+            continue
+        basis.add(dex)
+        fn = str(e.get("aa_fn") or "")
+        m = re.search(r"\.f([A-Z_]+?)(?:_STANDARD)?(?:\.|$)", fn)
+        if m and m.group(1) in LEEK_REGION:
+            formen.setdefault(LEEK_REGION[m.group(1)], set()).add(dex)
+    return basis, formen
+
+
+def vereinige(teile):
+    """teile: {name: (basis, formen)} -> (basis, formen, je Quelle Zahlen)."""
+    basis, formen, je = set(), {}, {}
+    for name, (b, f) in teile.items():
+        basis |= b
+        for k, v in f.items():
+            formen.setdefault(k, set()).update(v)
+        je[name] = len(b)
+    return basis, formen, je
+
+
+def baue(holen=_hole, heute=None):
+    from datetime import datetime, timezone
+    heute = heute or datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    teile, fehler = {}, {}
+    try:
+        b, f, _ = zerlege(holen(URL))
+        if len(b) < MINDESTZEILEN:
+            raise ValueError(f"nur {len(b)} Grundformen (mind. {MINDESTZEILEN})")
+        teile["pokewiki"] = (b, f)
+    except Exception as e:  # noqa: BLE001 — jede Quelle fail-soft
+        fehler["pokewiki"] = str(e)
+    try:
+        b = lies_pogoapi(json.loads(holen(POGOAPI_URL)))
+        if len(b) < POGOAPI_MINDEST:
+            raise ValueError(f"nur {len(b)} Arten (mind. {POGOAPI_MINDEST})")
+        teile["pogoapi"] = (b, {})
+    except Exception as e:  # noqa: BLE001
+        fehler["pogoapi"] = str(e)
+    try:
+        roh = json.loads(holen(LEEKDUCK_URL))
+        if not isinstance(roh, list) or len(roh) < LEEKDUCK_MINDEST:
+            raise ValueError("zu wenige Eintraege")
+        teile["leekduck"] = lies_leekduck(roh, heute)
+    except Exception as e:  # noqa: BLE001
+        fehler["leekduck"] = str(e)
+    if not teile:
+        raise ValueError("keine Quelle lieferbar: " + "; ".join(
+            f"{k}: {v}" for k, v in fehler.items()))
+    basis, formen, je = vereinige(teile)
     if len(basis) < MINDESTZEILEN:
-        raise ValueError(
-            f"nur {len(basis)} Grundformen gelesen, erwartet mindestens "
-            f"{MINDESTZEILEN} — die Seite hat sich geaendert oder der Abruf "
-            f"war unvollstaendig")
+        raise ValueError(f"nur {len(basis)} Grundformen vereinigt")
     return {
         "_meta": {
-            "zweck": "Arten, die laut PokeWiki in Pokemon GO verfuegbar sind.",
-            "quelle": URL,
-            "warnung": warnung,
-            "lesart_treffer": "war zum Stand der Quelle in GO verfuegbar",
-            "lesart_kein_treffer": "steht NICHT in dieser Liste — das ist kein "
-                                   "Beleg dafuer, dass es die Art in GO nicht "
-                                   "gibt. Die Quelle ist selbst als veraltet "
-                                   "markiert; alles ab 2026 fehlt hier.",
+            "zweck": "Arten, die in Pokemon GO verfuegbar sind — Vereinigung "
+                     "mehrerer Quellen, taeglich neu.",
+            "quellen": {
+                "pokewiki": URL, "pogoapi": POGOAPI_URL,
+                "leekduck": LEEKDUCK_URL,
+            },
+            "je_quelle": je,
+            "ausgefallen": fehler,
+            "stand": heute,
+            "lesart_treffer": "mindestens eine Quelle fuehrt die Art in GO",
+            "lesart_kein_treffer": "keine der Quellen fuehrt sie — kein "
+                                   "sicherer Beleg, dass es sie in GO nicht "
+                                   "gibt",
             "grundformen": len(basis),
             "regionalformen": {k: len(v) for k, v in sorted(formen.items())},
         },
@@ -146,9 +248,10 @@ def main():
         json.dump(daten, f, ensure_ascii=False, indent=1)
         f.write("\n")
     m = daten["_meta"]
+    for name, grund in m["ausgefallen"].items():
+        print(f"::warning::GO-Liste: Quelle {name} ausgefallen ({grund})")
     print(f"pokemon_go_liste.json: {m['grundformen']} Grundformen, "
-          f"Regionalformen {m['regionalformen']}, "
-          f"Warnung der Quelle: {'ja' if m['warnung'] else 'nein'}")
+          f"Regionalformen {m['regionalformen']}, je Quelle {m['je_quelle']}")
     return 0
 
 

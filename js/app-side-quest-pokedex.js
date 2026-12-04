@@ -106,9 +106,9 @@
             editionenLeer: 'Keine Editionsangabe in der Quelle.',
             editionenHint: 'Die Quelle sagt, in welchen Editionen die Art vorkommt — nicht, ob sie dort auch fangbar ist. Manche sind nur über Tausch oder Entwicklung zu bekommen.',
             goTitel: 'Pokémon GO',
-            goJa: 'In der GO-Liste geführt',
-            goUnklar: 'Steht nicht in dieser Liste',
-            goUnklarHint: 'Das ist kein Nein: die Liste ist von der Quelle selbst als veraltet markiert, alles ab 2026 fehlt dort.',
+            goJa: 'In Pokémon GO',
+            goUnklar: 'In keiner GO-Liste geführt',
+            goUnklarHint: 'Keine unserer GO-Quellen führt die Art — ein sicheres Nein ist das nicht.',
             goMega: 'Mega-Entwicklung — die Liste führt nur Grundformen',
             goMegaHint: 'Für Mega-Formen macht diese Quelle keine Aussage. Unten steht, ob die Grundform geführt ist.',
             goGrundform: (n) => `Grundform ${n}:`,
@@ -142,7 +142,7 @@
             legendUsed: '= meistgenutzter Endwert',
             legendRange: '= mögliche Spanne (Lv. 50, IS fix 31, 0–32 SP, Wesen ±10 %)',
             legendTail: 'Die Spalte „Ges“ ist die Basiswertsumme. Tipp auf ein Pokémon → alle In-Game-Infos (Wesen, SP, Attacken, Item, Team) für Doppel und Einzel.',
-            legendSprite: 'Die Bilder sind die Icons aus Pokémon Champions (Quelle: PokeWiki). Ein gestrichelt umrandetes Bild zeigt ausnahmsweise die Grundform, wenn für eine Form kein eigenes Bild vorliegt.',
+            legendSprite: 'Die Bilder sind die Icons aus Pokémon Champions. Ein gestrichelt umrandetes Bild zeigt ausnahmsweise die Grundform, wenn für eine Form kein eigenes Bild vorliegt.',
             metaTitle: 'Meist genutzt:',
             metaStats: 'Endwerte Lv. 50:',
             baseStatsLabel: 'Basiswerte:',
@@ -173,7 +173,7 @@
             megaAbilityUnknown: 'Keine belegte Angabe. Was dazu offen ist, steht im Admin-Bereich — geraten wird nichts.',
             viaBase: (basis, stein, pct) =>
                 `Nutzungsdaten von ${basis} — ${pct}\u00a0% der ${basis}-Builds halten ${stein}.`,
-            usageSeasonLbl: (s) => `Saison: ${s} · Quelle: championsbattledata.com · Stand unbekannt`,
+            usageSeasonLbl: (s) => `Saison: ${s}`,
             colBaseTrue: 'Basis', colLv50: 'Lv50', colUsed: 'Genutzt', colRange: 'Range',
             tblFormatLabel: 'Genutzte Werte:',
         },
@@ -207,9 +207,9 @@
             editionenLeer: 'No game listed in the source.',
             editionenHint: 'The source says which games the species appears in — not whether it can be caught there. Some are trade- or evolution-only.',
             goTitel: 'Pokémon GO',
-            goJa: 'Listed in the GO list',
-            goUnklar: 'Not in this list',
-            goUnklarHint: 'That is not a no: the source marks its own list as outdated, and everything from 2026 on is missing.',
+            goJa: 'In Pokémon GO',
+            goUnklar: 'Not listed in any GO source',
+            goUnklarHint: 'None of our GO sources lists it — that is not a definite no.',
             goMega: 'Mega evolution — the list only covers base forms',
             goMegaHint: 'This source says nothing about Mega forms. Below is whether the base form is listed.',
             goGrundform: (n) => `Base form ${n}:`,
@@ -241,7 +241,7 @@
             legendUsed: '= most-used final value',
             legendRange: '= possible range (Lv. 50, IV fixed 31, 0–32 SP, nature ±10%)',
             legendTail: 'The “Tot” column is the base stat total. Tap a Pokémon → full in-game info (nature, SP, moves, item, team) for Doubles and Singles.',
-            legendSprite: 'The artwork is the in-game Pokémon Champions icon set (source: PokeWiki). A dashed border means the picture falls back to the base form because that form has no artwork of its own.',
+            legendSprite: 'The artwork is the in-game Pokémon Champions icon set. A dashed border means the picture falls back to the base form because that form has no artwork of its own.',
             metaTitle: 'Most used:',
             metaStats: 'Final stats Lv. 50:',
             baseStatsLabel: 'Base stats:',
@@ -272,7 +272,7 @@
             megaAbilityUnknown: 'No sourced value. What is open on this is listed in the admin area \u2014 we don\u2019t guess.',
             viaBase: (basis, stein, pct) =>
                 `Usage data from ${basis} — ${pct}\u00a0% of ${basis} builds hold ${stein}.`,
-            usageSeasonLbl: (s) => `Season: ${s} · Source: championsbattledata.com · date unknown`,
+            usageSeasonLbl: (s) => `Season: ${s}`,
             colBaseTrue: 'Base', colLv50: 'Lv50', colUsed: 'Used', colRange: 'Range',
             tblFormatLabel: 'Used values:',
         },
@@ -1047,16 +1047,10 @@
                 <div class="sqp-go-zeile">${sh === 'ja'
                     ? `<span class="sqp-go is-ja">✨ ${escapeHtml(l.shinyJa)}</span>`
                     : `<span class="sqp-go is-nein">${escapeHtml(l.shinyNein)}</span>`}</div>
-                ${(_shiny && _shiny._meta && _shiny._meta.quelle)
-                    ? `<p class="sqp-herkunft-quelle">${escapeHtml(l.quelleLabel)} ${escapeHtml(_shiny._meta.quelle)}${
-                        standLesbar(_shiny._meta.stand)
-                            ? ` \u00b7 ${escapeHtml(l.standLabel)} ${escapeHtml(standLesbar(_shiny._meta.stand))}`
-                            : ''}</p>`
-                    : ''}
             </div>`;
 
-        const warn = (_go && _go._meta && _go._meta.warnung) ? _go._meta.warnung : '';
-        const quelle = (_go && _go._meta && _go._meta.quelle) ? _go._meta.quelle : '';
+        /* UI-171 (Hausi 04.12.2026): keine Quellen- und Warnzeilen in der
+           Einzelansicht — die Quellen stehen in „Quellen & Methodik“. */
         return `
             <section class="sqp-herkunft">
                 <h4 class="sqp-herkunft-titel">${escapeHtml(l.herkunftTitel)}</h4>
@@ -1067,8 +1061,6 @@
                 <div class="sqp-herkunft-block">
                     <span class="sqp-herkunft-label">${escapeHtml(l.goTitel)}</span>
                     <div class="sqp-go-zeile">${goZeile}</div>
-                    ${(warn && !belegtDurchShiny) ? `<p class="sqp-herkunft-warnung">${escapeHtml(warn)}</p>` : ''}
-                    ${quelle ? `<p class="sqp-herkunft-quelle">${escapeHtml(l.quelleLabel)} ${escapeHtml(quelle)}</p>` : ''}
                 </div>
                 ${shinyZeile}
             </section>`;

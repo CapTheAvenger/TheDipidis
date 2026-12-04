@@ -363,7 +363,6 @@
                 <div class="sqi-liste">${
                     liste.length ? liste.map(itemHtml).join('')
                                  : `<p class="sqi-status">${esc(l.leer)}</p>`}</div>
-                <p class="sqi-quelle">${esc(l.quelle)}</p>
             </div>`;
         verdrahte(host);
     }

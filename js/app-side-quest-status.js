@@ -251,10 +251,6 @@
                  + (wort ? esc(wort) : '<span class="sz-stufe-leer">' + esc(c.grund) + '</span>')
                  + '</td></tr>';
         }).join('');
-        var quellen = (m.quellen || []).map(function (q) {
-            return '<a href="' + esc(q.url) + '" target="_blank" rel="noopener noreferrer">'
-                 + esc(q.name) + '</a>';
-        }).join(' · ');
         return '<section class="sz-stufen" aria-labelledby="szStufenTitel">'
              + '<h3 class="sz-stufen-titel" id="szStufenTitel">' + esc(c.stufenTitel) + '</h3>'
              + '<p class="sz-lead">' + esc(c.stufenLead) + '</p>'
@@ -267,7 +263,6 @@
              + '<p class="sz-stufen-hinweis">' + esc(c.stufenGilt) + ' ' + esc(c.stufenGrenze) + '</p>'
              + '<p class="sz-stufen-hinweis">' + esc(c.stufenMeldung) + '</p>'
              + '<p class="sz-stufen-hinweis">' + esc(c.stufenAusnahme) + '</p>'
-             + (quellen ? '<p class="sz-quelle">' + esc(c.quelleLabel) + ' ' + quellen + '</p>' : '')
              + '</section>';
     }
 
@@ -286,16 +281,10 @@
             return true;
         }
 
-        var q = (_daten._meta && _daten._meta.quelle) || {};
         var liste = (_daten.zustaende || []).map(zustandHtml);
 
         host.innerHTML =
             '<p class="sz-lead">' + esc(c.lead) + '</p>'
-          + '<p class="sz-quelle">' + esc(c.quelleLabel) + ' '
-          + '<a href="' + esc(q.url || '#') + '" target="_blank" rel="noopener noreferrer">'
-          + esc(q.name || 'PokéWiki') + '</a>'
-          + (q.gelesen_am ? ' <span class="sz-stand">(' + esc(q.gelesen_am) + ')</span>' : '')
-          + '</p>'
           + '<p class="sz-geltung">' + esc(c.geltung) + '</p>'
           + '<div class="sz-werkzeuge">'
           + '<button type="button" class="sz-alle" data-sz-alle="'

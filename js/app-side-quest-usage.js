@@ -604,7 +604,6 @@
                 <div class="sq-top">
                     <span class="sq-brand">Champions <span>${esc(L().brand)}</span></span>
                     <span class="sq-meta">${_teams.length} ${esc(L().pokemonCount)} \u00b7 ${esc(L().formatRangliste)}</span>
-                    <span class="sq-meta sq-source" title="${esc(quellHinweis())}">${esc(quellHinweis())}</span>
                     <span class="sq-spacer"></span>
                     <span class="sq-seg" title="${esc(L().formatWirkung)}">
                         ${seg('doubles', L().doubles)}

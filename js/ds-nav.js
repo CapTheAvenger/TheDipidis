@@ -330,7 +330,8 @@
         // formatFor() bleibt — die Ueberschrift der Meta-Ansicht holt
         // sich das Kuerzel von dort (formatMarke weiter unten).
 
-        bits.push('<span><b>' + f.source + '</b> ' + esc(t.source) + '</span>');
+        /* UI-171 (Hausi 04.12.2026): die Quelle steht nur noch in
+           „Quellen & Methodik“, nicht im Ausweis der Ansicht. */
 
         // Stichprobe und Stand liefert die jeweilige Ansicht über
         // DsNav.setSpaceFacts(). Fehlt eine Angabe, bleibt sie weg — eine

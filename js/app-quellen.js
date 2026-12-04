@@ -96,8 +96,7 @@
                 {
                     id: 'quellen', auf: true,
                     h: 'Woher die Zahlen kommen',
-                    p: ['Jede Ansicht nennt ihre Quelle im Ausweis über der Tabelle. ' +
-                        'Hier stehen sie vollständig.'],
+                    p: ['Die Ansichten selbst nennen keine Quellen — hier stehen sie vollständig.'],
                     src: [
                         ['🌐 Global · Online + Majors',
                          'Limitless Online (limitlesstcg.com) — gemeldete Online-Turniere und ' +
@@ -115,7 +114,14 @@
                         ['Pokémon Champions',
                          'Roster und Basiswerte: otterlyclueless/pokemon-champions-data ' +
                          '(CC BY 4.0). Nutzungsdaten aus dem Spiel: championsbattledata.com. ' +
-                         'Deutsche Namen: PokéAPI. Ergänzungen: Serebii, Smogon.'],
+                         'Deutsche Namen: PokéAPI. Ergänzungen: Serebii, Smogon, op.gg, pokebase.app. ' +
+                         'Icons und Statusregeln: PokéWiki. Teams: VGCPastes und Victory Road.'],
+                        ['Pokémon GO (im Champions-Pokédex)',
+                         'Verfügbarkeit: PokéWiki, pogoapi.net und LeekDuck zusammen, täglich neu — ' +
+                         'eine Art gilt als „in GO“, sobald eine dieser Quellen sie führt. ' +
+                         'Shinys: LeekDuck Shiny Checklist.'],
+                        ['Pokémon TCG Pocket',
+                         'Limitless (Pocket-Standardturniere), täglich neu.'],
                     ],
                 },
                 /* ── 10.09.2026: die langen Erklaerungen sind umgezogen ──
@@ -317,8 +323,7 @@
                 {
                     id: 'quellen', auf: true,
                     h: 'Where the numbers come from',
-                    p: ['Every view names its source in the badge above the table. ' +
-                        'Here they are in full.'],
+                    p: ['The views themselves name no sources — here they are in full.'],
                     src: [
                         ['🌐 Global · Online + Majors',
                          'Limitless Online (limitlesstcg.com) — reported online tournaments ' +
@@ -335,7 +340,14 @@
                         ['Pokémon Champions',
                          'Roster and base stats: otterlyclueless/pokemon-champions-data ' +
                          '(CC BY 4.0). In-game usage: championsbattledata.com. German names: ' +
-                         'PokéAPI. Supplements: Serebii, Smogon.'],
+                         'PokéAPI. Supplements: Serebii, Smogon, op.gg, pokebase.app. ' +
+                         'Icons and status rules: PokéWiki. Teams: VGCPastes and Victory Road.'],
+                        ['Pokémon GO (in the Champions Pokédex)',
+                         'Availability: PokéWiki, pogoapi.net and LeekDuck combined, refreshed daily — ' +
+                         'a species counts as "in GO" as soon as one of them lists it. ' +
+                         'Shinies: LeekDuck Shiny Checklist.'],
+                        ['Pokémon TCG Pocket',
+                         'Limitless (Pocket standard tournaments), refreshed daily.'],
                     ],
                 },
                 {

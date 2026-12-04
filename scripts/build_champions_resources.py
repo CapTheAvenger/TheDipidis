@@ -26,6 +26,7 @@ import json
 import os
 import re
 import urllib.request
+from datetime import datetime, timezone
 
 CHAMP_BASE = "https://raw.githubusercontent.com/otterlyclueless/pokemon-champions-data/main"
 CSV_BASE = "https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv"
@@ -311,6 +312,70 @@ def waehle_de_name(key, cat, en, ov, vf, pa, korrektur, ergaenzung, bisher, konf
     return pa or ov or vf or ergaenzung.get(key) or en
 
 
+def nutzungs_attacken(nutzung):
+    """norm(EN) -> Anzeigename, aus den Nutzungsdaten.
+
+    Defensiv, weil die Datei von einem Scraper kommt: jede Ebene
+    wird auf ihren Typ geprueft, statt sich auf .get() zu
+    verlassen. Vorher warf eine Liste statt eines Dicts einen
+    AttributeError mitten im Lauf — in CI fail-soft abgefangen,
+    aber die Meldung war ein Stacktrace statt eines Befunds.
+    """
+    if not isinstance(nutzung, dict):
+        raise ValueError("champions_usage.json: Wurzel ist kein Objekt")
+    pokemon = nutzung.get("pokemon")
+    if not isinstance(pokemon, dict):
+        raise ValueError("champions_usage.json: 'pokemon' ist kein Objekt")
+    out = {}
+    for eintrag in pokemon.values():
+        if not isinstance(eintrag, dict):
+            continue
+        for modus in ("doubles", "singles"):
+            block = eintrag.get(modus)
+            if not isinstance(block, dict):
+                continue
+            for m in (block.get("move") or []):
+                if isinstance(m, dict) and m.get("name"):
+                    out[norm(m["name"])] = m["name"]
+    return out
+
+
+def opgg_mindestzahl():
+    """Mindestzahl, ab der die op.gg-Liste als vollstaendig gilt — dieselbe
+    Zahl wie im Scraper (MINDEST_ATTACKEN), nicht ein zweites Mal gepflegt."""
+    import importlib.util
+    pfad = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                        "scrape_opgg_champions_moves.py")
+    spec = importlib.util.spec_from_file_location("_opgg_scraper", pfad)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.MINDEST_ATTACKEN
+
+
+def nicht_im_spiel_eintrag(key, name, opgg, genutzt, bisher, heute, mindest):
+    """Entscheidung WZ-57 (Hausi, 04.12.2026): None = Attacke anzeigen,
+    sonst der Eintrag fuer _meta.nicht_im_spiel.
+
+    * genutzt (Nutzungsdaten) -> im Spiel, anzeigen, egal was op.gg sagt;
+    * op.gg vollstaendig gelesen und fuehrt sie nicht -> ausblenden;
+    * op.gg NICHT verwendbar (fehlt / zu kurz) -> der bisherige Stand
+      gilt weiter: was schon ausgeblendet war, bleibt es (mit altem
+      Datum). Ein Verlust wird nie stillschweigend geloescht.
+    """
+    if key in genutzt:
+        return None
+    alt = bisher.get(key)
+    if len(opgg) >= mindest:
+        if key in opgg:
+            return None
+        return {"en": name, "seit": (alt or {}).get("seit") or heute,
+                "grund": "inChampions in pokemon-champions-data, aber nicht "
+                         "in der op.gg-Liste und in keinen Nutzungsdaten"}
+    if alt:
+        return dict(alt)
+    return None
+
+
 def main():
     print("Fetching Champions dataset (otterlyclueless/pokemon-champions-data) …")
     champ_items = fetch_json(f"{CHAMP_BASE}/items/items.json")
@@ -512,11 +577,51 @@ def main():
                 "priority": prio_move.get(norm(mv["name"])),
                 "target": ziel_move.get(norm(mv["name"]))}
 
+    # ── Nicht im Spiel (WZ-57, Entscheidung Hausi 04.12.2026) ────────
+    # Die Hauptquelle markiert Attacken als inChampions, die das Spiel
+    # nicht (mehr) anbietet. Gemessen 04.12.2026: Spore, Soft-Boiled und
+    # Power Shift fehlen in der op.gg-Liste (529 Attacken), Serebii
+    # schreibt bei Spore "currently not available in the game". Solche
+    # Attacken erscheinen nicht im Nachschlagewerk, stehen aber BENANNT
+    # und DATIERT in _meta.nicht_im_spiel — die Liste wird in beiden
+    # Richtungen geprueft (tests/nebenbereiche/python/test_opgg_zweitquelle.py).
+    # Bedingungen: die Zweitquelle ist vollstaendig gelesen (Mindestzahl
+    # wie im op.gg-Scraper) UND kein Pokémon setzt die Attacke laut
+    # Nutzungsdaten ein — eine genutzte Attacke ist im Spiel, egal was
+    # op.gg fuehrt.
+    OPGG_VOLLSTAENDIG = opgg_mindestzahl()
+    nutzung_pfad = os.path.join(DATA, "champions_usage.json")
+    genutzt = None
+    if os.path.exists(nutzung_pfad):
+        genutzt = nutzungs_attacken(
+            json.load(open(nutzung_pfad, encoding="utf-8")))
+    bisher_nicht_im_spiel = {}
+    try:
+        for z in json.load(open(OUT, encoding="utf-8")).get("_meta", {}).get("nicht_im_spiel", []):
+            bisher_nicht_im_spiel[norm(z["en"])] = z
+    except Exception:  # noqa: BLE001 — Altdatei fehlt: keine bisherigen Daten
+        bisher_nicht_im_spiel = {}
+    if bisher_nicht_im_spiel and len(opgg) < OPGG_VOLLSTAENDIG:
+        print(f"::warning::op.gg-Liste nicht verwendbar ({len(opgg)} < "
+              f"{OPGG_VOLLSTAENDIG}) - nicht_im_spiel bleibt auf dem "
+              f"bisherigen Stand: " + ", ".join(sorted(
+                  z["en"] for z in bisher_nicht_im_spiel.values())))
+    heute = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    nicht_im_spiel = []
+
     gebaute_attacken = set()
     for mv in champ_moves:
         if not mv.get("inChampions"):
             continue  # restrict to the actual Champions movepool
-        gebaute_attacken.add(norm(mv["name"]))
+        key = norm(mv["name"])
+        eintrag = nicht_im_spiel_eintrag(
+            key, mv["name"], opgg, genutzt or {}, bisher_nicht_im_spiel,
+            heute, OPGG_VOLLSTAENDIG)
+        if eintrag:
+            nicht_im_spiel.append(eintrag)
+            print(f"  - nicht im Spiel (nicht bei op.gg, nicht genutzt): {mv['name']}")
+            continue
+        gebaute_attacken.add(key)
         build("move", mv["name"], mv.get("description", ""), de_move,
               mtype=mv.get("type", ""), stats=move_stats(mv))
 
@@ -553,39 +658,9 @@ def main():
     # "Typ unbekannt" als eine erfundene Champions-Attacke.
     NACHTRAG_OBERGRENZE = 20
 
-    def nutzungs_attacken(nutzung):
-        """norm(EN) -> Anzeigename, aus den Nutzungsdaten.
 
-        Defensiv, weil die Datei von einem Scraper kommt: jede Ebene
-        wird auf ihren Typ geprueft, statt sich auf .get() zu
-        verlassen. Vorher warf eine Liste statt eines Dicts einen
-        AttributeError mitten im Lauf — in CI fail-soft abgefangen,
-        aber die Meldung war ein Stacktrace statt eines Befunds.
-        """
-        if not isinstance(nutzung, dict):
-            raise ValueError("champions_usage.json: Wurzel ist kein Objekt")
-        pokemon = nutzung.get("pokemon")
-        if not isinstance(pokemon, dict):
-            raise ValueError("champions_usage.json: 'pokemon' ist kein Objekt")
-        out = {}
-        for eintrag in pokemon.values():
-            if not isinstance(eintrag, dict):
-                continue
-            for modus in ("doubles", "singles"):
-                block = eintrag.get(modus)
-                if not isinstance(block, dict):
-                    continue
-                for m in (block.get("move") or []):
-                    if isinstance(m, dict) and m.get("name"):
-                        out[norm(m["name"])] = m["name"]
-        return out
-
-    nutzung_pfad = os.path.join(DATA, "champions_usage.json")
     nachgetragen_n, ohne_quelle = 0, []
-    if os.path.exists(nutzung_pfad):
-        genutzt = nutzungs_attacken(
-            json.load(open(nutzung_pfad, encoding="utf-8")))
-
+    if genutzt is not None:
         # Eine syntaktisch gueltige, aber leere Nutzungsdatei sah vorher
         # aus wie ein normaler Lauf: keine Meldung, 494 Attacken, rc 0,
         # committet — und die Nachtraege still wieder weg. Das ist ein
@@ -730,6 +805,7 @@ def main():
                 "German localisation: PokéAPI (github.com/PokeAPI/pokeapi)."
             ),
             "counts": counts,
+            "nicht_im_spiel": sorted(nicht_im_spiel, key=lambda z: z["en"]),
         },
         "entries": entries,
     }

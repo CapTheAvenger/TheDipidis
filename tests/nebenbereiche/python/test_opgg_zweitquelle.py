@@ -217,3 +217,44 @@ def test_die_ausgelieferte_datei_passt_zur_zweitquelle():
         "diese Attacken stehen in unserer Datei, aber nicht bei op.gg — "
         "entweder ist der Pool falsch oder die Zweitquelle unvollstaendig: "
         + ", ".join(sorted(fehlend)[:10]))
+
+
+def _nicht_im_spiel():
+    res = json.load(open(os.path.join(DATEN, "champions_resources.json"),
+                         encoding="utf-8"))
+    return res, res["_meta"].get("nicht_im_spiel", [])
+
+
+def test_nicht_im_spiel_ist_benannt_und_datiert():
+    """WZ-57 (Entscheidung Hausi 04.12.2026): ausgeblendete Attacken stehen
+    mit Datum in den Daten und NICHT mehr im Nachschlagewerk."""
+    import re
+    res, liste = _nicht_im_spiel()
+    angezeigt = {e["en"] for e in res["entries"] if e.get("cat") == "move"}
+    for z in liste:
+        assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", z.get("seit", "")), z
+        assert z["en"] not in angezeigt, (
+            f"{z['en']} steht in nicht_im_spiel UND im Nachschlagewerk")
+
+
+def test_nicht_im_spiel_kommt_zurueck_sobald_belegt():
+    """Gegenrichtung: fuehrt op.gg eine ausgeblendete Attacke wieder oder
+    setzt sie ein Pokémon ein, gehoert sie zurueck — die Liste ist kein
+    Friedhof."""
+    import re
+    def norm(s):
+        return re.sub(r"[^a-z0-9]", "", str(s or "").lower())
+    _, liste = _nicht_im_spiel()
+    op = {norm(k) for k in (json.load(open(os.path.join(
+        DATEN, "opgg_champions_moves.json"), encoding="utf-8")).get("attacken") or {})}
+    nutzung = json.load(open(os.path.join(DATEN, "champions_usage.json"),
+                             encoding="utf-8"))
+    genutzt = set()
+    for p in (nutzung.get("pokemon") or {}).values():
+        for modus in ("doubles", "singles"):
+            for m in ((p or {}).get(modus) or {}).get("move") or []:
+                genutzt.add(norm(m.get("name")))
+    zurueck = [z["en"] for z in liste if norm(z["en"]) in op | genutzt]
+    assert not zurueck, (
+        "wieder belegt, gehoert zurueck ins Nachschlagewerk "
+        "(build_champions_resources.py neu laufen lassen): " + ", ".join(zurueck))

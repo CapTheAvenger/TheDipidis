@@ -26,6 +26,7 @@ import json
 import os
 import re
 import urllib.request
+from datetime import datetime, timezone
 
 CHAMP_BASE = "https://raw.githubusercontent.com/otterlyclueless/pokemon-champions-data/main"
 CSV_BASE = "https://raw.githubusercontent.com/PokeAPI/pokeapi/master/data/v2/csv"
@@ -311,6 +312,21 @@ def waehle_de_name(key, cat, en, ov, vf, pa, korrektur, ergaenzung, bisher, konf
     return pa or ov or vf or ergaenzung.get(key) or en
 
 
+def nutzungs_attacken_roh(nutzung):
+    """norm(EN) aller Attacken in champions_usage.json (ohne Pruefung)."""
+    out = set()
+    for eintrag in ((nutzung or {}).get("pokemon") or {}).values():
+        if not isinstance(eintrag, dict):
+            continue
+        for modus in ("doubles", "singles"):
+            block = eintrag.get(modus)
+            if isinstance(block, dict):
+                for m in (block.get("move") or []):
+                    if isinstance(m, dict) and m.get("name"):
+                        out.add(norm(m["name"]))
+    return out
+
+
 def main():
     print("Fetching Champions dataset (otterlyclueless/pokemon-champions-data) …")
     champ_items = fetch_json(f"{CHAMP_BASE}/items/items.json")
@@ -512,11 +528,53 @@ def main():
                 "priority": prio_move.get(norm(mv["name"])),
                 "target": ziel_move.get(norm(mv["name"]))}
 
+    # ── Nicht im Spiel (WZ-57, Entscheidung Hausi 04.12.2026) ────────
+    # Die Hauptquelle markiert Attacken als inChampions, die das Spiel
+    # nicht (mehr) anbietet. Gemessen 04.12.2026: Spore, Soft-Boiled und
+    # Power Shift fehlen in der op.gg-Liste (529 Attacken), Serebii
+    # schreibt bei Spore "currently not available in the game". Solche
+    # Attacken erscheinen nicht im Nachschlagewerk, stehen aber BENANNT
+    # und DATIERT in _meta.nicht_im_spiel — die Liste wird in beiden
+    # Richtungen geprueft (tests/nebenbereiche/python/test_opgg_zweitquelle.py).
+    # Bedingungen: die Zweitquelle ist vollstaendig gelesen (Mindestzahl
+    # wie im op.gg-Scraper) UND kein Pokémon setzt die Attacke laut
+    # Nutzungsdaten ein — eine genutzte Attacke ist im Spiel, egal was
+    # op.gg fuehrt.
+    OPGG_VOLLSTAENDIG = 400
+    nutzung_pfad = os.path.join(DATA, "champions_usage.json")
+    genutzt_vorab = set()
+    if os.path.exists(nutzung_pfad):
+        try:
+            genutzt_vorab = set(nutzungs_attacken_roh(
+                json.load(open(nutzung_pfad, encoding="utf-8"))))
+        except (ValueError, OSError):
+            genutzt_vorab = set()
+    bisher_nicht_im_spiel = {}
+    try:
+        for z in json.load(open(OUT, encoding="utf-8")).get("_meta", {}).get("nicht_im_spiel", []):
+            bisher_nicht_im_spiel[norm(z["en"])] = z
+    except Exception:  # noqa: BLE001 — Altdatei fehlt: keine bisherigen Daten
+        bisher_nicht_im_spiel = {}
+    heute = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    nicht_im_spiel = []
+
     gebaute_attacken = set()
     for mv in champ_moves:
         if not mv.get("inChampions"):
             continue  # restrict to the actual Champions movepool
-        gebaute_attacken.add(norm(mv["name"]))
+        key = norm(mv["name"])
+        if (len(opgg) >= OPGG_VOLLSTAENDIG and key not in opgg
+                and key not in genutzt_vorab):
+            alt_z = bisher_nicht_im_spiel.get(key) or {}
+            nicht_im_spiel.append({
+                "en": mv["name"],
+                "seit": alt_z.get("seit") or heute,
+                "grund": "inChampions in pokemon-champions-data, aber nicht "
+                         "in der op.gg-Liste und in keinen Nutzungsdaten",
+            })
+            print(f"  - nicht im Spiel (nicht bei op.gg, nicht genutzt): {mv['name']}")
+            continue
+        gebaute_attacken.add(key)
         build("move", mv["name"], mv.get("description", ""), de_move,
               mtype=mv.get("type", ""), stats=move_stats(mv))
 
@@ -580,7 +638,6 @@ def main():
                         out[norm(m["name"])] = m["name"]
         return out
 
-    nutzung_pfad = os.path.join(DATA, "champions_usage.json")
     nachgetragen_n, ohne_quelle = 0, []
     if os.path.exists(nutzung_pfad):
         genutzt = nutzungs_attacken(
@@ -730,6 +787,7 @@ def main():
                 "German localisation: PokéAPI (github.com/PokeAPI/pokeapi)."
             ),
             "counts": counts,
+            "nicht_im_spiel": sorted(nicht_im_spiel, key=lambda z: z["en"]),
         },
         "entries": entries,
     }

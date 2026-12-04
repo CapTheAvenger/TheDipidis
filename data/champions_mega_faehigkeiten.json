@@ -373,6 +373,12 @@
       "zweitbeleg": {
         "quelle": "https://www.pokewiki.de/Latias",
         "wortlaut": "Fähigkeit: Schwebe (keine Angabe '(Mega)')"
+      },
+      "bestaetigt": {
+        "von": "Betreiber",
+        "am": "2026-12-04",
+        "wortlaut": "Ja, übernehmen (Rückfrage: Schwebe für Mega-Latias und Mega-Latios als bestätigt übernehmen)",
+        "wirkung": "Zweiter Beleg neben pokebase (Kasten der Mega-Seite); pokewiki führt für Latias/Latios nur Schwebe, ohne eigene Mega-Fähigkeit. Die Einstufung bleibt „mehrdeutig“."
       }
     },
     "Mega Latios": {
@@ -389,6 +395,12 @@
       "zweitbeleg": {
         "quelle": "https://www.pokewiki.de/Latios",
         "wortlaut": "Fähigkeit: Schwebe (keine Angabe '(Mega)')"
+      },
+      "bestaetigt": {
+        "von": "Betreiber",
+        "am": "2026-12-04",
+        "wortlaut": "Ja, übernehmen (Rückfrage: Schwebe für Mega-Latias und Mega-Latios als bestätigt übernehmen)",
+        "wirkung": "Zweiter Beleg neben pokebase (Kasten der Mega-Seite); pokewiki führt für Latias/Latios nur Schwebe, ohne eigene Mega-Fähigkeit. Die Einstufung bleibt „mehrdeutig“."
       }
     },
     "Mega Tatsugiri": {

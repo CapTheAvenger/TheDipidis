@@ -24,7 +24,6 @@
     let _entries = null;
     let _loading = null;
     let _usage = null;               // { slug: rec } — full per-Pokémon usage
-    let _usageSeason = null;
     let _usageLoading = null;
     let _namesDe = null;             // { moves, items, abilities, pokemon } EN→DE
     let _namesDeLoading = null;
@@ -116,8 +115,6 @@
             shinyTitel: 'Shiny in GO',
             shinyJa: 'Shiny ist veröffentlicht',
             shinyNein: 'Kein veröffentlichtes Shiny',
-            quelleLabel: 'Quelle:',
-            standLabel: 'Stand:',
             gegenTypLabel: 'Effektiv gegen:',
             gegenTypAus: 'kein Typ gewählt',
             gegenTypHint: 'Wählt einen Verteidiger-Typ. Die Attackenliste zeigt dann je Attacke, wie sie gegen diesen Typ wirkt.',
@@ -165,7 +162,7 @@
             secFinal: 'Endwerte (meistgenutzter Build)',
             secSpeedTiers: 'Speed-Tiers:',
             stPlain: 'ohne', stScarf: 'Wahlschal ×1,5', stTailwind: 'Rückenwind ×2',
-            stNote: 'Auf Basis des meistgenutzten Builds. Wahlschal und Rückenwind kombiniert fehlt bewusst — die Rundung dafür ist für Champions nicht belegt.',
+            stNote: 'Auf Basis des meistgenutzten Builds.',
             noUsage: 'Für dieses Pokémon gibt es noch keine In-Game-Nutzungsdaten.',
             closeLabel: 'Schließen',
             megaAbility: 'Mega-Fähigkeit',
@@ -173,7 +170,6 @@
             megaAbilityUnknown: 'Keine belegte Angabe. Was dazu offen ist, steht im Admin-Bereich — geraten wird nichts.',
             viaBase: (basis, stein, pct) =>
                 `Nutzungsdaten von ${basis} — ${pct}\u00a0% der ${basis}-Builds halten ${stein}.`,
-            usageSeasonLbl: (s) => `Saison: ${s} · Quelle: championsbattledata.com · Stand unbekannt`,
             colBaseTrue: 'Basis', colLv50: 'Lv50', colUsed: 'Genutzt', colRange: 'Range',
             tblFormatLabel: 'Genutzte Werte:',
         },
@@ -217,8 +213,6 @@
             shinyTitel: 'Shiny in GO',
             shinyJa: 'Shiny is released',
             shinyNein: 'No released shiny',
-            quelleLabel: 'Source:',
-            standLabel: 'As of:',
             gegenTypLabel: 'Effective against:',
             gegenTypAus: 'no type chosen',
             gegenTypHint: 'Pick a defending type. The move list then shows how each move fares against it.',
@@ -264,7 +258,7 @@
             secFinal: 'Final stats (most-used build)',
             secSpeedTiers: 'Speed tiers:',
             stPlain: 'plain', stScarf: 'Choice Scarf ×1.5', stTailwind: 'Tailwind ×2',
-            stNote: 'Based on the most-used build. Scarf and Tailwind combined is left out on purpose — the rounding for that is not established for Champions.',
+            stNote: 'Based on the most-used build.',
             noUsage: 'No in-game usage data for this Pokémon yet.',
             closeLabel: 'Close',
             megaAbility: 'Mega ability',
@@ -272,7 +266,6 @@
             megaAbilityUnknown: 'No sourced value. What is open on this is listed in the admin area \u2014 we don\u2019t guess.',
             viaBase: (basis, stein, pct) =>
                 `Usage data from ${basis} — ${pct}\u00a0% of ${basis} builds hold ${stein}.`,
-            usageSeasonLbl: (s) => `Season: ${s} · Source: championsbattledata.com · date unknown`,
             colBaseTrue: 'Base', colLv50: 'Lv50', colUsed: 'Used', colRange: 'Range',
             tblFormatLabel: 'Used values:',
         },
@@ -597,7 +590,6 @@
             .then(r => r.ok ? r.json() : null)
             .then(json => {
                 _usage = (json && json.pokemon) ? json.pokemon : {};
-                _usageSeason = json && json._meta ? json._meta.season : null;
                 return _usage;
             })
             .catch(() => { _usage = {}; return _usage; });
@@ -773,24 +765,9 @@
         return menge.indexOf(e.dex) !== -1 ? 'ja' : 'nein';
     }
 
-    /* Das Standdatum der Shiny-Liste, lesbar.
-     *
-     * BEFUND 10.09.2026: die Zeile "Kein veroeffentlichtes Shiny" stand
-     * ohne Datum da. Die Datei selbst schreibt in
-     * `_meta.lesart_kein_treffer` ausdruecklich "zum Stand der Quelle" —
-     * genau dieser Vorbehalt fehlte auf dem Schirm. Eine Verneinung ohne
-     * Datum liest sich als Aussage ueber heute, und die Datei altert:
-     * scripts/scrape_pokemon_go_shiny.py laeuft nicht taeglich.
-     *
-     * `_meta.stand` steht als "2026/09/10" in der Datei (Schraegstriche,
-     * nicht ISO), deshalb werden beide Schreibweisen gelesen. Ohne
-     * brauchbares Datum wird NICHTS geschrieben — ein erfundenes oder
-     * halbes Datum waere schlimmer als keines. */
-    function standLesbar(roh) {
-        const m = /^(\d{4})[-/](\d{2})[-/](\d{2})$/.exec(String(roh || '').trim());
-        if (!m) return '';
-        return `${m[3]}.${m[2]}.${m[1]}`;
-    }
+    /* UI-173 (Hausi 04.12.2026): Quelle und Stand der GO- und Shiny-Liste
+       stehen nicht mehr im Detail, sondern unter „Quellen & Methodik“
+       (js/app-quellen.js, Abschnitt Pokémon Champions). */
 
     function editionenFuer(e) {
         if (!_editionen || !e) return [];
@@ -1047,16 +1024,8 @@
                 <div class="sqp-go-zeile">${sh === 'ja'
                     ? `<span class="sqp-go is-ja">✨ ${escapeHtml(l.shinyJa)}</span>`
                     : `<span class="sqp-go is-nein">${escapeHtml(l.shinyNein)}</span>`}</div>
-                ${(_shiny && _shiny._meta && _shiny._meta.quelle)
-                    ? `<p class="sqp-herkunft-quelle">${escapeHtml(l.quelleLabel)} ${escapeHtml(_shiny._meta.quelle)}${
-                        standLesbar(_shiny._meta.stand)
-                            ? ` \u00b7 ${escapeHtml(l.standLabel)} ${escapeHtml(standLesbar(_shiny._meta.stand))}`
-                            : ''}</p>`
-                    : ''}
             </div>`;
 
-        const warn = (_go && _go._meta && _go._meta.warnung) ? _go._meta.warnung : '';
-        const quelle = (_go && _go._meta && _go._meta.quelle) ? _go._meta.quelle : '';
         return `
             <section class="sqp-herkunft">
                 <h4 class="sqp-herkunft-titel">${escapeHtml(l.herkunftTitel)}</h4>
@@ -1067,8 +1036,6 @@
                 <div class="sqp-herkunft-block">
                     <span class="sqp-herkunft-label">${escapeHtml(l.goTitel)}</span>
                     <div class="sqp-go-zeile">${goZeile}</div>
-                    ${(warn && !belegtDurchShiny) ? `<p class="sqp-herkunft-warnung">${escapeHtml(warn)}</p>` : ''}
-                    ${quelle ? `<p class="sqp-herkunft-quelle">${escapeHtml(l.quelleLabel)} ${escapeHtml(quelle)}</p>` : ''}
                 </div>
                 ${shinyZeile}
             </section>`;
@@ -1784,7 +1751,6 @@
                         data-fmt="${key}"${has ? '' : ' disabled'}>${escapeHtml(label)}</button>`;
         };
 
-        const season = _usageSeason ? `<span class="sqp-d-season">${escapeHtml(l.usageSeasonLbl(_usageSeason))}</span>` : '';
 
         return `
             <div class="sqp-d-card" role="dialog" aria-modal="true" aria-label="${escapeHtml(primary)}">
@@ -1807,7 +1773,6 @@
                 <div class="sqp-d-fmts">
                     ${fmtBtn('doubles', l.fmtDoubles)}
                     ${fmtBtn('singles', l.fmtSingles)}
-                    ${season}
                 </div>
                 <div class="sqp-d-sec">
                     <h4 class="sqp-d-sec-title">${escapeHtml(l.secStats)}</h4>

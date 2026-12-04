@@ -116,6 +116,20 @@
                          'Roster und Basiswerte: otterlyclueless/pokemon-champions-data ' +
                          '(CC BY 4.0). Nutzungsdaten aus dem Spiel: championsbattledata.com. ' +
                          'Deutsche Namen: PokéAPI. Ergänzungen: Serebii, Smogon.'],
+                        /* UI-173 (Hausi 04.12.2026): diese Hinweise standen im
+                           Pokémon-Detail und gehoeren hierher. */
+                        ['Champions · Nutzungsdaten',
+                         'championsbattledata.com, Saison „Current“. Die Quelle nennt kein ' +
+                         'Datum für ihre Zahlen — wann wir sie geholt haben, steht im Nutzung-Reiter.'],
+                        ['Champions · Initiative-Stufen',
+                         'Gerechnet auf dem meistgenutzten Build: ohne Item, mit Wahlschal ×1,5 ' +
+                         'und mit Rückenwind ×2. Wahlschal und Rückenwind zusammen fehlen bewusst — ' +
+                         'die Rundung dafür ist für Champions nicht belegt.'],
+                        ['Champions · Pokémon GO',
+                         'Artenliste: PokéWiki, „Liste der Pokémon in Pokémon GO“ — der Artikel ' +
+                         'ist dort selbst als veraltet markiert; „nicht in der Liste“ ist daher kein ' +
+                         'Beleg, dass es die Art in GO nicht gibt. Shinys: leekduck.com/shiny/pms.json, ' +
+                         'Stand der letzten Abholung.'],
                     ],
                 },
                 /* ── 10.09.2026: die langen Erklaerungen sind umgezogen ──
@@ -336,6 +350,18 @@
                          'Roster and base stats: otterlyclueless/pokemon-champions-data ' +
                          '(CC BY 4.0). In-game usage: championsbattledata.com. German names: ' +
                          'PokéAPI. Supplements: Serebii, Smogon.'],
+                        ['Champions · usage data',
+                         'championsbattledata.com, season "Current". The source gives no date ' +
+                         'for its numbers — when we fetched them is shown in the Usage tab.'],
+                        ['Champions · speed tiers',
+                         'Computed on the most-used build: no item, Choice Scarf ×1.5 and ' +
+                         'Tailwind ×2. Scarf and Tailwind combined is left out on purpose — ' +
+                         'the rounding for that is not established for Champions.'],
+                        ['Champions · Pokémon GO',
+                         'Species list: PokéWiki, "Liste der Pokémon in Pokémon GO" — the article ' +
+                         'is marked as outdated there; "not in the list" is therefore no proof ' +
+                         'that the species is missing from GO. Shinies: leekduck.com/shiny/pms.json, ' +
+                         'as of the last fetch.'],
                     ],
                 },
                 {

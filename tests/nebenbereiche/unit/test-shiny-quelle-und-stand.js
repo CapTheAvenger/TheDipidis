@@ -56,19 +56,8 @@ const lies = (...p) => fs.readFileSync(path.join(WURZEL, ...p), 'utf8');
 const DEX   = lies('js', 'app-side-quest-pokedex.js');
 const SHINY = JSON.parse(lies('data', 'pokemon_go_shiny.json'));
 
-/** standLesbar() aus der ausgelieferten Datei, an der Klammer gezaehlt. */
-function funktion(quelle, kopf) {
-    const a = quelle.indexOf(kopf);
-    assert.ok(a >= 0, `nicht gefunden: ${kopf}`);
-    let tiefe = 0;
-    for (let j = quelle.indexOf('{', a); j < quelle.length; j++) {
-        if (quelle[j] === '{') tiefe++;
-        else if (quelle[j] === '}') { tiefe--; if (tiefe === 0) return quelle.slice(a, j + 1); }
-    }
-    throw new Error('unbalancierte Klammern');
-}
-const standLesbar = new Function(
-    funktion(DEX, 'function standLesbar(') + '; return standLesbar;')();
+/* UI-173 (04.12.2026): standLesbar() ist mit der Quell-/Standzeile aus dem
+   Detail entfernt — Quelle und Stand stehen unter Quellen & Methodik. */
 
 describe('die Shiny-Angabe traegt ihre Herkunft in der Datei', () => {
 
@@ -101,54 +90,28 @@ describe('die Shiny-Angabe traegt ihre Herkunft in der Datei', () => {
     });
 });
 
-describe('die Herkunft erreicht auch den Bildschirm — Quelle UND Stand', () => {
+describe('die Herkunft steht unter Quellen & Methodik (UI-173, Hausi 04.12.2026)', () => {
 
-    it('der Quell-URL wird an die Shiny-Zeile geschrieben', () => {
-        assert.match(DEX, /sqp-herkunft-quelle[\s\S]{0,200}_shiny\._meta\.quelle/,
-            'die Shiny-Zeile nennt ihre Quelle nicht mehr');
+    it('Quellen & Methodik nennt die Shiny-Quelle und die GO-Liste samt Vorbehalt', () => {
+        const Q = fs.readFileSync(path.join(WURZEL, 'js', 'app-quellen.js'), 'utf8');
+        assert.ok(Q.includes(SHINY._meta.quelle.replace('https://', '')),
+            'die Shiny-Quelle steht nicht in Quellen & Methodik');
+        assert.match(Q, /„nicht in der Liste“ ist daher kein ' \+\s*'Beleg/);
     });
 
-    it('das Standdatum steht daneben — sonst ist die Verneinung undatiert', () => {
-        assert.ok(/_shiny\._meta\.stand/.test(DEX),
-            'BEFUND 10.09.2026 ist zurueck: "Kein veröffentlichtes Shiny" steht '
-            + 'wieder ohne Datum da, obwohl _meta.stand in der Datei liegt. Eine '
-            + 'undatierte Verneinung liest sich als Aussage ueber heute.');
-        assert.ok(/standLabel/.test(DEX), 'es gibt keine Beschriftung fuer das Datum');
-        assert.match(DEX, /standLabel: 'Stand:'/, 'die deutsche Beschriftung fehlt');
-        assert.match(DEX, /standLabel: 'As of:'/, 'die englische Beschriftung fehlt');
+    it('der Satz „als veraltet markiert“ hält sich an die Daten', () => {
+        const GO = JSON.parse(fs.readFileSync(path.join(WURZEL, 'data', 'pokemon_go_liste.json'), 'utf8'));
+        assert.ok(/veraltet/.test(GO._meta.warnung || ''),
+            'PokéWiki markiert die Liste nicht mehr als veraltet — den Satz in js/app-quellen.js anpassen');
+    });
+
+    it('das Detail zeigt keine Quell- und Standzeile mehr', () => {
+        assert.doesNotMatch(DEX, /sqp-herkunft-quelle|sqp-herkunft-warnung/);
     });
 
     it('beide Saetze der Behauptung stehen weiter woertlich da', () => {
         assert.match(DEX, /shinyJa: 'Shiny ist veröffentlicht'/);
         assert.match(DEX, /shinyNein: 'Kein veröffentlichtes Shiny'/);
-    });
-});
-
-describe('das Datum wird gelesen, nicht geraten', () => {
-
-    it('beide Schreibweisen der Datei ergeben dasselbe deutsche Datum', () => {
-        /* Die Datei schreibt "2026/09/10" mit Schraegstrichen, andere
-           Datenstaende im Projekt ISO mit Bindestrich. Beide muessen
-           gehen, sonst haengt die Anzeige an einer Schreibweise. */
-        assert.equal(standLesbar('2026/09/10'), '10.09.2026');
-        assert.equal(standLesbar('2026-09-10'), '10.09.2026');
-    });
-
-    it('der echte Stand der Datei laesst sich lesen', () => {
-        assert.match(standLesbar(SHINY._meta.stand), /^\d{2}\.\d{2}\.\d{4}$/,
-            `_meta.stand ${JSON.stringify(SHINY._meta.stand)} ergibt kein Datum — `
-            + 'dann faellt die Zeile stillschweigend auf "nur Quelle" zurueck');
-    });
-
-    it('unlesbares oder fehlendes ergibt NICHTS, kein halbes Datum', () => {
-        /* CLAUDE.md: report, don't silently repair. Lieber gar kein
-           Datum als ein zurechtgebogenes. */
-        for (const murks of ['', null, undefined, 'Mai 2026', '2026/9/1',
-                             '10.09.2026', '2026/13/40x', 42]) {
-            assert.equal(standLesbar(murks), '',
-                `${JSON.stringify(murks)} haette nichts ergeben muessen, `
-                + `ergab aber "${standLesbar(murks)}"`);
-        }
     });
 });
 

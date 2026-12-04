@@ -36,33 +36,17 @@ function cutBalanced(src, sig) {
   throw new Error('Ende ' + sig + ' nicht gefunden');
 }
 
-// Beide usageSeasonLbl-Arrowfunktionen (de + en) aus dem Pokédex ziehen.
-function seasonLbls() {
-  const re = /usageSeasonLbl:\s*(\(s\) => `[^`]*`)/g;
-  const out = [];
-  let m;
-  while ((m = re.exec(POKEDEX))) {
-    // eslint-disable-next-line no-new-func
-    out.push(new Function('return ' + m[1] + ';')());
-  }
-  assert.equal(out.length, 2, 'erwartete 2 usageSeasonLbl (de+en), fand ' + out.length);
-  return out;
-}
-
-describe('F03 (Pokédex) — Saison-Label traegt Quelle + Stand-unbekannt', () => {
-  it('de: nicht mehr nur "Saison: Current", sondern mit Quelle und Stand unbekannt', () => {
-    const [de] = seasonLbls();
-    const out = de('Current');
-    assert.ok(out.includes('championsbattledata.com'), 'Quelle fehlt: ' + out);
-    assert.match(out, /Stand unbekannt/, 'Stand-unbekannt-Hinweis fehlt: ' + out);
-    assert.notEqual(out, 'Saison: Current', 'Label suggeriert weiter implizit Frische');
+/* UI-173 (Hausi 04.12.2026): die Zeile „Saison · Quelle · Stand unbekannt“
+   stand im Pokémon-Detail; sie gehoert nach Quellen & Methodik. Das Detail
+   zeigt sie nicht mehr, die Quellenseite nennt Quelle UND fehlendes Datum. */
+describe('F03 (Pokédex) — Quelle und Stand stehen unter Quellen & Methodik', () => {
+  it('das Detail zeigt keine Saison-/Quellzeile mehr', () => {
+    assert.doesNotMatch(POKEDEX, /usageSeasonLbl|sqp-d-season/);
   });
-
-  it('en: mit Quelle und "date unknown"', () => {
-    const en = seasonLbls()[1];
-    const out = en('Current');
-    assert.ok(out.includes('championsbattledata.com'), 'Quelle fehlt: ' + out);
-    assert.match(out, /date unknown/, 'date-unknown-Hinweis fehlt: ' + out);
+  it('Quellen & Methodik nennt die Quelle und dass sie kein Datum fuehrt (de+en)', () => {
+    const Q = fs.readFileSync(path.join(ROOT, 'js', 'app-quellen.js'), 'utf8');
+    assert.match(Q, /championsbattledata\.com, Saison „Current“\. Die Quelle nennt kein ' \+\s*'Datum/);
+    assert.match(Q, /championsbattledata\.com, season "Current"\. The source gives no date/);
   });
 });
 

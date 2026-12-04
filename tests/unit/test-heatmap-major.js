@@ -323,8 +323,24 @@ describe('Die Zelle zeigt beide Zahlen mit ihrer Herkunft', () => {
 describe('Die Zahlen hinter der Anzeige', () => {
 
     const norm = (s) => String(s || '').toLowerCase().replace(/[’‘‛'`´\s-]/g, '');
-    const mj = csv(path.join('data', 'labs_tournament_matchups_TEF-PBL.csv'), ',')
-        .filter(r => r.day_filter === 'overall');
+    /* WZ-55 (04.12.2026): hier stand fest 'TEF-PBL' — ein Format, das
+       seit zwei Setwechseln nicht mehr laeuft. Gegen die Top 10 von HEUTE
+       gehalten deckte es nur 56 von 90 Zellen und machte den Kern rot, als
+       die SC-51-Frist endete, obwohl die Seite laengst das laufende Format
+       TEF-DLR (2 Majors, 90 von 90 Zellen) zeigte. Jetzt dieselbe Wahl wie
+       ladeMajorMatchupsMitRueckfall(): das laufende Format, wenn das
+       Verzeichnis es fuehrt, sonst previous_format_key. */
+    const fw = JSON.parse(lies(path.join('data', 'format_window.json')));
+    const verz = JSON.parse(lies(path.join('data', 'labs_tournament_matchups_verzeichnis.json')));
+    const laufend = `${fw.oldest_legal_set}-${fw.current_set}`.toUpperCase();
+    const vorher = String(fw.previous_format_key || '').toUpperCase();
+    const fmtKey = verz.meta_keys.includes(laufend) ? laufend
+        : (verz.meta_keys.includes(vorher) ? vorher : '');
+    const mj = fmtKey
+        ? csv(path.join('data', `labs_tournament_matchups_${fmtKey}.csv`), ',')
+            .filter(r => r.day_filter === 'overall')
+        : [];
+    const majors = mj.length ? (parseInt(mj[0].tournament_count || '0', 10) || 0) : 0;
     const decks = csv(path.join('data', 'limitless_online_decks.csv'), ';')
         .map(r => r.deck_name).slice(0, 10);
 
@@ -341,12 +357,22 @@ describe('Die Zahlen hinter der Anzeige', () => {
             if ((M[norm(a)] || {})[norm(b)]) mit++;
         }
         assert.ok(zellen >= 80, `nur ${zellen} Zellen im Top-10-Gitter`);
+        /* REGEL (Hausi, 04.12.2026): "Sobald wir von einem Major Daten
+           haben ist das genug Daten." Ein Major im angezeigten Format
+           reicht — eine Mindestabdeckung gibt es nicht mehr. Geprueft wird,
+           dass die Daten da sind und die Zuordnung der Decknamen greift:
+           mit einem Major und KEINER getroffenen Zelle ist der Abgleich
+           kaputt, nicht die Datenlage. */
         const jf = jungesFormat(path.join(__dirname, '..', '..'));
-        if (!(mit / zellen > 0.8) && jf.jung) return t.skip(`${mit}/${zellen} Zellen — ${jf.grund}`);
-        assert.ok(mit / zellen > 0.8,
-            `nur ${mit} von ${zellen} Zellen haben einen Major-Wert — unter `
-            + '80 % waere die zweite Zeile mehr Luecke als Aussage, und die '
-            + 'Anzeige gehoert neu bewertet');
+        if (majors < 1 && jf.jung) return t.skip(`noch kein Major — ${jf.grund}`);
+        assert.ok(majors >= 1,
+            `fuer ${fmtKey || laufend} liegt kein Major vor — die zweite Zeile `
+            + 'der Heatmap bleibt leer');
+        t.diagnostic(`${fmtKey}: ${majors} Major(s), ${mit} von ${zellen} Zellen mit Major-Wert`);
+        assert.ok(mit > 0,
+            `${majors} Major(s) in ${fmtKey}, aber keine Zelle des Top-10-Gitters `
+            + 'trifft — die Decknamen von Labs und Limitless passen nicht mehr '
+            + 'zusammen');
     });
 
     it('vs_win_pct sind wirklich Matchpunkte', () => {

@@ -203,7 +203,40 @@ FORM_DE = {
     ("Gourgeist", "Large"):     ("label", "Größe L"),
     ("Gourgeist", "Super"):     ("label", "Größe XL"),
     ("Squawkabilly", "Yellow"): ("label", "Gelbgefiedert"),
+    # WZ-55, gelesen auf pokewiki.de am 04.12.2026: Formenliste der Seiten
+    # "Nigiragi" ("#0978 Nigiragi (Gebogene Form)", "... (Haengende Form)",
+    # "... (Gestreckte Form)", je mit "Mega-Nigiragi (...)") und "Quajutsu"
+    # ("#0658 Quajutsu (Freundschaftsakt)").
+    ("Tatsugiri", "Curly"):     ("label", "Gebogene Form"),
+    ("Tatsugiri", "Droopy"):    ("label", "Hängende Form"),
+    ("Tatsugiri", "Stretchy"):  ("label", "Gestreckte Form"),
+    ("Greninja", "Bond"):       ("label", "Freundschaftsakt"),
 }
+
+
+# Smogon-Grundform, deren Mega-Schluessel die Form ausschreibt.
+MEGA_GRUNDFORM_EN = {"Tatsugiri-Curly": "Tatsugiri"}
+
+
+def mega_einer_form(base, names_de):
+    """Mega-Form einer FORM ('Tatsugiri-Droopy' aus 'Tatsugiri-Droopy-Mega',
+    'Meowstic-F'): (Art, deutsche Formbeschriftung) oder None.
+
+    WZ-55 (04.12.2026): die drei Mega-Nigiragi kamen mit dex=None und
+    deutschem Namen "Tatsugiri-Curly (Mega)" herein — die Nummer und der
+    deutsche Name wurden unter "Tatsugiri-Curly" gesucht, den es als Art
+    nicht gibt."""
+    if base in names_de or "-" not in base or base in HYPHEN_BASE:
+        return None
+    _en, art, lab, _kind = parse_smogon(base)
+    if art == base or art not in names_de:
+        return None
+    pruef, wert = FORM_DE.get((art, lab), ("label", lab))
+    if pruef != "label":
+        # Ganzer Formname (Rotom: "Hitze-Rotom") passt nicht in die
+        # Klammer "(Mega, ...)" — dann lieber der allgemeine Weg.
+        return None
+    return art, wert
 
 
 def name_de_mit_form(base_en, base_de, label):
@@ -850,11 +883,24 @@ def main():
         en, base, label, kind = parse_smogon(key)
         if norm_en(en) in have:
             continue
-        base_de = names_de.get(base)
-        if not base_de:
-            missing_de.append(base)
-            base_de = base
-        name_de = name_de_mit_form(base, base_de, label)
+        form_mega = mega_einer_form(base, names_de) if label.startswith("Mega") else None
+        if form_mega:
+            art, form_de = form_mega
+            name_de = f"{names_de[art]} ({label}, {form_de})"
+            # Englisch wie die Grundform-Eintraege: "Mega Tatsugiri (Droopy)"
+            # zu "Tatsugiri (Droopy)". Die Curly-Form IST bei Smogon die
+            # Grundform "Tatsugiri" — ihre Mega heisst "Mega Tatsugiri".
+            grund_en = MEGA_GRUNDFORM_EN.get(base) or parse_smogon(base)[0]
+            en = f"Mega {grund_en}"
+            if norm_en(en) in have:
+                continue
+            base = art          # Nummer der Art, nicht der Form
+        else:
+            base_de = names_de.get(base)
+            if not base_de:
+                missing_de.append(base)
+                base_de = base
+            name_de = name_de_mit_form(base, base_de, label)
         types = sm.get("types") or []
         t1 = types[0] if types else ""
         t2 = types[1] if len(types) > 1 else ""

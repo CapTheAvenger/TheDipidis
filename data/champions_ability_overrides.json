@@ -138,6 +138,78 @@
       "de_effect": "Das Pokémon ist so munter, dass es nicht einschlafen kann.",
       "en_effect": "The Pokémon is full of vitality, and that prevents it from falling asleep.",
       "_source": "Deutscher Name aus PokeAPI data/v2/csv/ability_names.csv, ability_id 72, local_language_id 6 -> Munterkeit. Unabhaengig bestaetigt am 15.09.2026 ueber https://www.pokewiki.de/Vital_Spirit (Artikeltitel Munterkeit, Name_en Vital Spirit). Wirkungstext aus ability_flavor_text.csv, ability_id 72, language_id 6, language_id 9."
+    },
+    "Water Veil": {
+      "de": "Aquahülle",
+      "de_effect": "Dank einer Hülle aus Wasser kann das Pokémon keine Verbrennungen erleiden.",
+      "en_effect": "The Pokémon’s water veil prevents it from being burned.",
+      "_source": "PokéAPI ability_names.csv / ability_flavor_text.csv (local_language_id 6 bzw. 9, juengste Version), gelesen 04.12.2026 (WZ-55: in den Nutzungsdaten gefuehrt, im Ressourcenpool nicht)"
+    },
+    "Costar": {
+      "de": "Synchronauftritt",
+      "de_effect": "Das Pokémon kopiert bei Kampfantritt die Statusveränderungen eines Mitstreiters.",
+      "en_effect": "When the Pokémon enters a battle, it copies an ally’s stat changes.",
+      "_source": "PokéAPI ability_names.csv / ability_flavor_text.csv (local_language_id 6 bzw. 9, juengste Version), gelesen 04.12.2026 (WZ-55: in den Nutzungsdaten gefuehrt, im Ressourcenpool nicht)"
+    },
+    "Color Change": {
+      "de": "Farbwechsel",
+      "de_effect": "Wird das Pokémon von einer Attacke getroffen, ändert sich sein Typ zu dem der Attacke.",
+      "en_effect": "The Pokémon’s type becomes the type of the move used on it.",
+      "_source": "PokéAPI ability_names.csv / ability_flavor_text.csv (local_language_id 6 bzw. 9, juengste Version), gelesen 04.12.2026 (WZ-55: in den Nutzungsdaten gefuehrt, im Ressourcenpool nicht)"
+    },
+    "Download": {
+      "de": "Download",
+      "de_effect": "Ist die Spezial-Verteidigung des Gegners niedriger als seine Verteidigung, wird der eigene Spezial-Angriff erhöht. Ist die Verteidigung niedriger, steigt der Angriff.",
+      "en_effect": "The Pokémon compares an opposing Pokémon's Defense and Sp. Def stats before raising its own Attack or Sp. Atk stat—whichever will be more effective.",
+      "_source": "PokéAPI ability_names.csv / ability_flavor_text.csv (local_language_id 6 bzw. 9, juengste Version), gelesen 04.12.2026 (WZ-55: in den Nutzungsdaten gefuehrt, im Ressourcenpool nicht)"
+    },
+    "Dragon's Maw": {
+      "de": "Drachenkiefer",
+      "de_effect": "Die Stärke von Drachen-Attacken des Pokémon steigt.",
+      "en_effect": "Powers up Dragon-type moves.",
+      "_source": "PokéAPI ability_names.csv / ability_flavor_text.csv (local_language_id 6 bzw. 9, juengste Version), gelesen 04.12.2026 (WZ-55: in den Nutzungsdaten gefuehrt, im Ressourcenpool nicht)"
+    },
+    "Transistor": {
+      "de": "Transistor",
+      "de_effect": "Die Stärke von Elektro-Attacken des Pokémon steigt.",
+      "en_effect": "Powers up Electric-type moves.",
+      "_source": "PokéAPI ability_names.csv / ability_flavor_text.csv (local_language_id 6 bzw. 9, juengste Version), gelesen 04.12.2026 (WZ-55: in den Nutzungsdaten gefuehrt, im Ressourcenpool nicht)"
+    },
+    "Slow Start": {
+      "de": "Saumselig",
+      "de_effect": "Der Angriff und die Initiative des Pokémon werden fünf Runden lang halbiert.",
+      "en_effect": "For five turns, the Pokémon’s Attack and Speed stats are halved.",
+      "_source": "PokéAPI ability_names.csv / ability_flavor_text.csv (local_language_id 6 bzw. 9, juengste Version), gelesen 04.12.2026 (WZ-55: in den Nutzungsdaten gefuehrt, im Ressourcenpool nicht)"
+    },
+    "Commander": {
+      "de": "Kommandant",
+      "de_effect": "Befindet sich ein Heerashai auf der Mitstreiterseite, springt das Pokémon bei Kampfantritt in dessen Maul und gibt von dort aus Befehle.",
+      "en_effect": "When the Pokémon enters a battle, it goes inside the mouth of an ally Dondozo if one is on the field. The Pokémon then issues commands from there.",
+      "_source": "PokéAPI ability_names.csv / ability_flavor_text.csv (local_language_id 6 bzw. 9, juengste Version), gelesen 04.12.2026 (WZ-55: in den Nutzungsdaten gefuehrt, im Ressourcenpool nicht)"
+    },
+    "Storm Drain": {
+      "de": "Sturmsog",
+      "de_effect": "Das Pokémon zieht Wasser-Attacken an, erleidet dadurch aber keinen Schaden. Stattdessen steigt sein Spezial-Angriff.",
+      "en_effect": "The Pokémon draws in all Water-type moves. Instead of taking damage from them, its Sp. Atk stat is boosted.",
+      "_source": "PokéAPI ability_names.csv / ability_flavor_text.csv (local_language_id 6 bzw. 9, juengste Version), gelesen 04.12.2026 (WZ-55: in den Nutzungsdaten gefuehrt, im Ressourcenpool nicht)"
+    },
+    "Toxic Boost": {
+      "de": "Giftwahn",
+      "de_effect": "Die Stärke seiner physischen Attacken steigt, wenn das Pokémon vergiftet wurde.",
+      "en_effect": "Powers up physical moves when the Pokémon is poisoned.",
+      "_source": "PokéAPI ability_names.csv / ability_flavor_text.csv (local_language_id 6 bzw. 9, juengste Version), gelesen 04.12.2026 (WZ-55: in den Nutzungsdaten gefuehrt, im Ressourcenpool nicht)"
+    },
+    "Water Compaction": {
+      "de": "Verklumpen",
+      "de_effect": "Wird das Pokémon von einer Wasser-Attacke getroffen, steigt seine Verteidigung stark.",
+      "en_effect": "Boosts the Defense stat sharply when the Pokémon is hit by a Water-type move.",
+      "_source": "PokéAPI ability_names.csv / ability_flavor_text.csv (local_language_id 6 bzw. 9, juengste Version), gelesen 04.12.2026 (WZ-55: in den Nutzungsdaten gefuehrt, im Ressourcenpool nicht)"
+    },
+    "Special Order": {
+      "de": "Spezialqualität",
+      "de_effect": "Wird das Pokémon zum ersten Mal in den Kampf geschickt, steigt sein Spezial-Angriff um eine Stufe.",
+      "en_effect": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+      "_source": "Mega-Nigiragi, Champions-Originalfähigkeit. PokéWiki 'Spezialqualität' (Effekt, gelesen 04.12.2026); englischer Text: pokebase.app tatsugiri-curly-mega."
     }
   }
 }

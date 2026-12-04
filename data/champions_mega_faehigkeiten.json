@@ -341,6 +341,118 @@
         "wirkung": "Damit ist der zweite Beleg da, der dem Einzelfund gefehlt hat. Die Einstufung bleibt „mehrdeutig“ — sie beschreibt, was der Einzelbeleg hergibt, und daran ändert eine Bestätigung nichts.",
         "gegenprobe": "Der deutsche Name fehlte in champions_resources.json (191 Fähigkeiten von PokéAPI, Thermal Exchange nicht darunter). Ohne ihn stünde im Modal ein englischer Begriff. Nachgetragen in champions_ability_overrides.json aus PokéAPI ability_names.csv, ability_id 270, local_language_id 6 → Thermowandel."
       }
+    },
+    "Mega Heatran": {
+      "wert": "Water Compaction",
+      "slug": "heatran-mega",
+      "grundform": "Heatran",
+      "basisFaehigkeiten": [
+        "Flash Fire",
+        "Flame Body"
+      ],
+      "einstufung": "eindeutig",
+      "uebernommen": true,
+      "begruendung": "Water Compaction steht in keiner Fähigkeitenliste von Heatran (pokebase heatran: Flash Fire, Flame Body). Beleg: pokebase.app-Seite heatran-mega, Kasten 'Abilities' ohne Prozentwert.",
+      "gelesen_am": "2026-12-04",
+      "zweitbeleg": {
+        "quelle": "https://www.pokewiki.de/Heatran",
+        "wortlaut": "Fähigkeiten: Feuerfänger, Flammkörper (VF), Verklumpen (Mega)"
+      }
+    },
+    "Mega Latias": {
+      "wert": "Levitate",
+      "slug": "latias-mega",
+      "grundform": "Latias",
+      "basisFaehigkeiten": [
+        "Levitate"
+      ],
+      "einstufung": "mehrdeutig",
+      "uebernommen": true,
+      "begruendung": "Levitate ist zugleich die einzige Fähigkeit von Latias; der pokebase-Kasten allein lässt deshalb offen, ob er die Mega-Form oder die Grundform zeigt. Der zweite Beleg schließt das: pokewiki führt eine abweichende Mega-Fähigkeit stets mit dem Zusatz '(Mega)' (Heatran, Nigiragi am selben Tag gelesen) und nennt für Latias — mit Mega-Größe und -Gewicht auf derselben Seite — genau eine Fähigkeit.",
+      "gelesen_am": "2026-12-04",
+      "zweitbeleg": {
+        "quelle": "https://www.pokewiki.de/Latias",
+        "wortlaut": "Fähigkeit: Schwebe (keine Angabe '(Mega)')"
+      },
+      "bestaetigt": {
+        "von": "Betreiber",
+        "am": "2026-12-04",
+        "wortlaut": "Ja, übernehmen (Rückfrage: Schwebe für Mega-Latias und Mega-Latios als bestätigt übernehmen)",
+        "wirkung": "Zweiter Beleg neben pokebase (Kasten der Mega-Seite); pokewiki führt für Latias/Latios nur Schwebe, ohne eigene Mega-Fähigkeit. Die Einstufung bleibt „mehrdeutig“."
+      }
+    },
+    "Mega Latios": {
+      "wert": "Levitate",
+      "slug": "latios-mega",
+      "grundform": "Latios",
+      "basisFaehigkeiten": [
+        "Levitate"
+      ],
+      "einstufung": "mehrdeutig",
+      "uebernommen": true,
+      "begruendung": "Levitate ist zugleich die einzige Fähigkeit von Latios; der pokebase-Kasten allein lässt deshalb offen, ob er die Mega-Form oder die Grundform zeigt. Der zweite Beleg schließt das: pokewiki führt eine abweichende Mega-Fähigkeit stets mit dem Zusatz '(Mega)' (Heatran, Nigiragi am selben Tag gelesen) und nennt für Latios — mit Mega-Größe und -Gewicht auf derselben Seite — genau eine Fähigkeit.",
+      "gelesen_am": "2026-12-04",
+      "zweitbeleg": {
+        "quelle": "https://www.pokewiki.de/Latios",
+        "wortlaut": "Fähigkeit: Schwebe (keine Angabe '(Mega)')"
+      },
+      "bestaetigt": {
+        "von": "Betreiber",
+        "am": "2026-12-04",
+        "wortlaut": "Ja, übernehmen (Rückfrage: Schwebe für Mega-Latias und Mega-Latios als bestätigt übernehmen)",
+        "wirkung": "Zweiter Beleg neben pokebase (Kasten der Mega-Seite); pokewiki führt für Latias/Latios nur Schwebe, ohne eigene Mega-Fähigkeit. Die Einstufung bleibt „mehrdeutig“."
+      }
+    },
+    "Mega Tatsugiri": {
+      "wert": "Special Order",
+      "slug": "tatsugiri-curly-mega",
+      "grundform": "Tatsugiri",
+      "basisFaehigkeiten": [
+        "Commander",
+        "Storm Drain"
+      ],
+      "einstufung": "eindeutig",
+      "uebernommen": true,
+      "begruendung": "Special Order steht in keiner Fähigkeitenliste von Tatsugiri (Commander, Storm Drain). Beleg: pokebase.app-Seite tatsugiri-curly-mega, Kasten 'Abilities'; alle drei Formen gleich.",
+      "gelesen_am": "2026-12-04",
+      "zweitbeleg": {
+        "quelle": "https://www.pokewiki.de/Nigiragi",
+        "wortlaut": "Fähigkeiten: Kommandant, Sturmsog (VF), Spezialqualität (Mega); Formenliste Mega-Nigiragi (Gebogene Form)"
+      }
+    },
+    "Mega Tatsugiri (Droopy)": {
+      "wert": "Special Order",
+      "slug": "tatsugiri-droopy-mega",
+      "grundform": "Tatsugiri",
+      "basisFaehigkeiten": [
+        "Commander",
+        "Storm Drain"
+      ],
+      "einstufung": "eindeutig",
+      "uebernommen": true,
+      "begruendung": "Special Order steht in keiner Fähigkeitenliste von Tatsugiri (Commander, Storm Drain). Beleg: pokebase.app-Seite tatsugiri-droopy-mega, Kasten 'Abilities'; alle drei Formen gleich.",
+      "gelesen_am": "2026-12-04",
+      "zweitbeleg": {
+        "quelle": "https://www.pokewiki.de/Nigiragi",
+        "wortlaut": "Fähigkeiten: Kommandant, Sturmsog (VF), Spezialqualität (Mega); Formenliste Mega-Nigiragi (Hängende Form)"
+      }
+    },
+    "Mega Tatsugiri (Stretchy)": {
+      "wert": "Special Order",
+      "slug": "tatsugiri-stretchy-mega",
+      "grundform": "Tatsugiri",
+      "basisFaehigkeiten": [
+        "Commander",
+        "Storm Drain"
+      ],
+      "einstufung": "eindeutig",
+      "uebernommen": true,
+      "begruendung": "Special Order steht in keiner Fähigkeitenliste von Tatsugiri (Commander, Storm Drain). Beleg: pokebase.app-Seite tatsugiri-stretchy-mega, Kasten 'Abilities'; alle drei Formen gleich.",
+      "gelesen_am": "2026-12-04",
+      "zweitbeleg": {
+        "quelle": "https://www.pokewiki.de/Nigiragi",
+        "wortlaut": "Fähigkeiten: Kommandant, Sturmsog (VF), Spezialqualität (Mega); Formenliste Mega-Nigiragi (Gestreckte Form)"
+      }
     }
   }
 }

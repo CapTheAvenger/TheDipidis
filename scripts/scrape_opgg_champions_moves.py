@@ -91,8 +91,77 @@ def hole(url):
         return r.read().decode("utf-8", "replace")
 
 
+def _zahl(text):
+    """'100' -> 100, '75%' -> 75, '+3' -> 3, '-' oder leer -> None."""
+    m = re.fullmatch(r"\s*([+-]?\d+)\s*%?\s*", text or "")
+    return int(m.group(1)) if m else None
+
+
+def parse_tabelle(suppe):
+    """Seit spaetestens 18.09.2026 rendert op.gg die Attacken als TABELLE
+    (gemessen in Chrome am 04.12.2026: 529 Zeilen, Kopf Name | Typ |
+    Kategorie | Eigenschaften | Staerke | Gen | AP | Prio | Ziel | Effekte).
+    Der alte Kartenleser fand darin 0 Attacken; der Lauf schrieb deshalb
+    zweieinhalb Monate nichts, und neue Champions-Attacken (Lavasturm,
+    Abpausen, …) fehlten der Zweitquelle (WZ-55).
+
+    Die Spalten werden ueber die KOPFZEILE zugeordnet, nicht ueber feste
+    Positionen — eine umgestellte Spalte faellt so als fehlendes Feld auf,
+    nicht als falscher Wert. Die Kampfwerte stehen jetzt im
+    server-gerenderten HTML; ein '-' (Statusattacke ohne Staerke) wird
+    nicht geschrieben, nicht als null."""
+    aus = {}
+    for tabelle in suppe.find_all("table"):
+        kopf = [th.get_text(" ", strip=True) for th in tabelle.select("thead th")]
+        if "Name" not in kopf or "AP" not in kopf:
+            continue
+        spalte = {name: i for i, name in enumerate(kopf)}
+        for tr in tabelle.select("tbody tr"):
+            zellen = tr.find_all("td", recursive=False)
+            if len(zellen) != len(kopf):
+                continue
+            a = zellen[spalte["Name"]].find(
+                "a", href=re.compile(r"/pokemon-champions/moves/[^/]+/?$"))
+            if not a:
+                continue
+            slug = a["href"].rstrip("/").split("/")[-1]
+            teile = a.find_all("span", recursive=False)
+            if not slug or slug in aus or not teile:
+                continue
+            de = teile[0].get_text(" ", strip=True)
+            if not de:
+                continue
+            eintrag = {"de": de,
+                       "text": " ".join(teile[1].get_text(" ", strip=True).split())
+                       if len(teile) > 1 else ""}
+
+            def zelle(name):
+                i = spalte.get(name)
+                return zellen[i].get_text(" ", strip=True) if i is not None else ""
+
+            for feld, kopfname in (("power", "Stärke"), ("accuracy", "Gen"),
+                                   ("pp", "AP"), ("prio", "Prio")):
+                wert = _zahl(zelle(kopfname))
+                if wert is not None:
+                    eintrag[feld] = wert
+            if zelle("Typ"):
+                eintrag["typ"] = zelle("Typ")
+            i = spalte.get("Kategorie")
+            if i is not None:
+                bild = zellen[i].find("img", alt=True)
+                if bild and bild["alt"].strip():
+                    eintrag["kategorie"] = bild["alt"].strip()
+            ziel = zelle("Ziel")
+            if ziel and ziel != "-":
+                eintrag["ziel"] = ziel
+            aus[slug] = eintrag
+    return aus
+
+
 def parse(html):
-    """slug -> {de, text, power, accuracy, pp, ziel, kategorie, typ}.
+    """slug -> {de, text, power, accuracy, pp, ziel, …}.
+
+    Erst die Tabelle (Aufbau seit Herbst 2026), dann die alten Karten.
 
     Die Seite rendert je Attacke eine Karte:
         <a href="/de/pokemon-champions/moves/<slug>"> … <h3>Name</h3>
@@ -105,7 +174,9 @@ def parse(html):
     """
     from bs4 import BeautifulSoup
     suppe = BeautifulSoup(html, "lxml")
-    aus = {}
+    aus = parse_tabelle(suppe)
+    if aus:
+        return aus
     for a in suppe.select('a[href*="/pokemon-champions/moves/"]'):
         h3 = a.find("h3")
         if not h3:

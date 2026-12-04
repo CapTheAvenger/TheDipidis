@@ -326,3 +326,58 @@ def test_ein_team_eintrag_pendelt_nicht(roster_modul):
     # Und wer heute noch in den Teams steht (vorhanden), wird nicht doppelt angelegt
     neu2, _ = roster_modul.nutzungsformen({"Cinderace"}, smogon, usage, dex, eigene=eigene)
     assert neu2 == []
+
+
+# ── WZ-55: dasselbe Pendel ueber die pokebase-Liste (04.12.2026) ──────
+
+def test_ein_pokebase_eintrag_pendelt_nicht(roster_modul):
+    """Vileplume stand gestern nur ueber pokebase im Kader (smogonKeys, in
+    keiner aus_*-Liste). Heute fuehrt pokebase es nicht mehr, es hat aber
+    eine eigene Nutzungszeile: es muss ueber die Nutzung zurueckkommen."""
+    smogon = {"Vileplume": {"baseStats": {"hp": 75}}}
+    usage = {"pokemon": {"vileplume": {}}}
+    dex = {"entries": [{"en": "Vileplume", "meta": {"slug": "vileplume"}}]}
+    letzte = {"_meta": {"aus_nutzung": []}, "smogonKeys": ["Vileplume"]}
+    eigene = roster_modul.frueher_ergaenzt(letzte)
+    assert "Vileplume" in eigene
+    neu, _ = roster_modul.nutzungsformen(set(), smogon, usage, dex, eigene=eigene)
+    assert neu == ["Vileplume"]
+
+
+# ── WZ-55: Mega-Formen ueber den getragenen Stein (04.12.2026) ─────────
+
+def _stein_usage(**traeger):
+    return {"pokemon": {k: {"doubles": {"held_item": [{"name": n, "pct": p}]}}
+                        for k, (n, p) in traeger.items()}}
+
+
+def test_der_getragene_stein_bringt_die_mega_form(roster_modul):
+    smogon = {k: {"baseStats": {"hp": 1}} for k in
+              ("Baxcalibur-Mega", "Absol-Mega-Z", "Absol-Mega", "Meowstic-F-Mega")}
+    usage = _stein_usage(baxcalibur=("Baxcalibrite", 43.6),
+                         absol=("Absolite Z", 99.5))
+    neu = roster_modul.megas_aus_steinen(set(), smogon, usage, {"entries": []})
+    assert neu == ["Absol-Mega-Z", "Baxcalibur-Mega"], neu
+
+
+def test_ohne_traeger_kein_eintrag(roster_modul):
+    smogon = {"Baxcalibur-Mega": {"baseStats": {"hp": 1}}}
+    usage = _stein_usage(baxcalibur=("Baxcalibrite", 0))
+    assert roster_modul.megas_aus_steinen(set(), smogon, usage, {"entries": []}) == []
+    # Ein fremder Stein (Glurak traegt Absolnit) ist kein Beleg fuer Mega-Glurak
+    smogon = {"Charizard-Mega": {"baseStats": {"hp": 1}}}
+    usage = _stein_usage(charizard=("Absolite", 5))
+    assert roster_modul.megas_aus_steinen(set(), smogon, usage, {"entries": []}) == []
+
+
+def test_was_der_pokedex_schon_fuehrt_kommt_nicht_doppelt(roster_modul):
+    smogon = {"Absol-Mega": {"baseStats": {"hp": 1}},
+              "Meowstic-F-Mega": {"baseStats": {"hp": 1}}}
+    usage = _stein_usage(absol=("Absolite", 40), **{"meowstic-f": ("Meowsticite", 80)})
+    dex = {"entries": [{"en": "Mega Absol", "meta": {"slug": "absol"}},
+                       {"en": "Mega Meowstic", "meta": {"slug": "meowstic"}}]}
+    assert roster_modul.megas_aus_steinen(set(), smogon, usage, dex) == []
+    # ... ausser die Eintraege stammen aus dem eigenen letzten Lauf (Pendel)
+    assert roster_modul.megas_aus_steinen(
+        set(), smogon, _stein_usage(absol=("Absolite", 40)), dex,
+        eigene=["Absol-Mega"]) == ["Absol-Mega"]

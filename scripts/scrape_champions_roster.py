@@ -222,7 +222,14 @@ SLUG_SONDERFALL = {
     "mr-mime-galar": "Mr. Mime-Galar",
     "mime-jr": "Mime Jr.",
     "sirfetch-d": "Sirfetch’d",
+    # Smogon fuehrt die Curly-Form als Grundform "Tatsugiri" (Droopy und
+    # Stretchy mit Zusatz). pokebase schreibt sie aus (04.12.2026).
+    "tatsugiri-curly": "Tatsugiri",
 }
+
+# Grundform einer Mega-Form, wenn Smogon sie anders nennt als der Teil vor
+# "-Mega" (Tatsugiri-Curly-Mega -> Tatsugiri, s. SLUG_SONDERFALL).
+MEGA_GRUNDFORM = {"Tatsugiri-Curly": "Tatsugiri"}
 
 
 def als_schluessel(name):
@@ -280,8 +287,16 @@ def frueher_ergaenzt(letzte):
     """
     meta = ((letzte or {}).get("_meta") or {})
     raus = []
-    for schluessel in ("aus_nutzung", "aus_teams", "aus_mega"):
+    for schluessel in ("aus_nutzung", "aus_teams", "aus_mega", "aus_stein"):
         raus.extend(meta.get(schluessel) or [])
+    # WZ-55 (04.12.2026): dasselbe Pendel ueber die pokebase-Liste.
+    # Vileplume und Virizion standen am 03.12. nur ueber pokebase im Kader;
+    # am 04.12. fuehrte pokebase sie nicht mehr. Beide haben eine eigene
+    # Nutzungszeile — galten aber als "schon im Pokedex", weil der Pokedex
+    # des Vortags sie aus DIESER Datei kannte. Jeder Schluessel, den diese
+    # Datei geschrieben hat, ist ihr Echo; mitzaehlen darf beim Abgleich
+    # nur, was der Pokedex aus einer anderen Quelle hat.
+    raus.extend((letzte or {}).get("smogonKeys") or [])
     return sorted(set(raus))
 
 
@@ -400,6 +415,88 @@ def kader_aus_slugs(slugs, smogon):
     return base
 
 
+STEIN = re.compile(r"^(?P<stamm>.+?)\s*(?P<form>[XYZ])?$")
+
+
+def megas_aus_steinen(vorhanden, smogon, usage, pokedex=None, eigene=()):
+    """MEGA-FORMEN, DEREN STEIN GETRAGEN WIRD (WZ-55, 04.12.2026).
+
+    ANLASS: Am 03.12.2026 fielen Mega-Baxcalibur, Absol (Mega-Z) und
+    Lucario (Mega-Z) aus dem Pokedex — sie kamen nur ueber die pokebase-
+    Liste herein, und die hatte sich geaendert. Im Spiel waren sie weiter:
+    data/champions_usage.json vom 04.12. fuehrt Baxcalibrite bei 43,6 %
+    der Baxcalibur im Doppel, Absolite Z bei 99,5 % der Absol, Lucarionite Z
+    bei 75,4 % der Lucario.
+
+    In Champions meldet man die Grundform an; die Mega-Form entsteht aus
+    dem getragenen Stein. Ein getragener Stein BELEGT die Mega-Form. Die
+    Regel haengt an diesem Beleg, nicht an einer Liste (CLAUDE.md, „Eine
+    Regel gehoert an ihre Bedingung"):
+
+      * der Stein endet auf -ite / -nite, optional mit X, Y oder Z
+        ("Charizardite X" -> -Mega-X, "Absolite Z" -> -Mega-Z);
+      * er gehoert zur Art: sein Name beginnt mit denselben vier
+        Buchstaben wie die Art (faengt Fremdgegenstaende wie "Eviolite");
+      * Smogon fuehrt die Mega-Form mit Basiswerten — sonst nichts.
+    """
+    # Der Pokedex fuehrt Mega-Formen als "Mega Absol", die eigene Datei
+    # als "Absol-Mega" — ohne die Uebersetzung wuerde das Echo des letzten
+    # Laufs nicht erkannt und die Form pendeln.
+    eigene = list(eigene or ()) + [mega_anzeigename(k) for k in (eigene or ())
+                                   if "-Mega" in k]
+    da = pokedex_schluessel(pokedex, ohne=eigene)
+    neu = []
+    for schluessel, rec in sorted(((usage or {}).get("pokemon") or {}).items()):
+        if not isinstance(rec, dict):
+            continue
+        art = slug_to_smogon(schluessel)
+        stamm_art = re.sub(r"[^a-z]", "", art.lower())[:4]
+        for fmt in ("doubles", "singles"):
+            for it in ((rec.get(fmt) or {}).get("held_item") or []):
+                name = str((it or {}).get("name") or "").strip()
+                m = STEIN.match(name)
+                if not m or not (it.get("pct") or 0) > 0:
+                    continue
+                stamm = re.sub(r"[^a-z]", "", m.group("stamm").lower())
+                if not stamm.endswith("ite") or not stamm.startswith(stamm_art):
+                    continue
+                kandidat = art + "-Mega" + ("-" + m.group("form") if m.group("form") else "")
+                if kandidat in vorhanden or kandidat in neu:
+                    continue
+                # Fuehrt der Pokedex die Form schon aus einer ANDEREN Quelle
+                # (der otterlyclueless-Grundbestand traegt die meisten
+                # Mega-Formen), wird nichts doppelt angelegt. Die eigenen
+                # Ergaenzungen des letzten Laufs zaehlen dabei nicht mit —
+                # sonst pendelt die Form wie bei SC-1/SC-14.
+                if als_schluessel(mega_anzeigename(kandidat)) in da:
+                    continue
+                # Geschlechtsform: die Mega-Form ist EINE fuer beide
+                # Geschlechter (pokewiki "Psiaugon", 04.12.2026: eine
+                # "Mega-Psiaugon", halb Weibchen, halb Maennchen). Fuehrt
+                # der Pokedex die Mega der Art schon, kommt keine zweite.
+                if re.search(r"-[FM]$", art) and (
+                        als_schluessel("Mega " + art[:-2]) in da
+                        or any(v.startswith(art[:-2] + "-") and "-Mega" in v
+                               for v in vorhanden)):
+                    continue
+                if "baseStats" not in (smogon.get(kandidat) or {}):
+                    # Benannt, nicht verschwiegen: ein getragener Stein ohne
+                    # Basiswerte fuer seine Mega-Form.
+                    print(f"WARN: {name} wird von {schluessel} getragen, "
+                          f"aber {kandidat} hat keine Smogon-Werte", file=sys.stderr)
+                    continue
+                neu.append(kandidat)
+    return neu
+
+
+def mega_anzeigename(schluessel):
+    """'Charizard-Mega-X' -> 'Mega Charizard X', 'Meowstic-F-Mega' ->
+    'Mega Meowstic-F' — so fuehrt der Pokedex Mega-Formen unter `en`."""
+    grund, _, rest = schluessel.partition("-Mega")
+    rest = rest.strip("-")
+    return "Mega " + grund + (" " + rest if rest else "")
+
+
 def grundformen_aus_megas(schluessel, vorhanden, smogon):
     """OHNE GRUNDFORM KEINE MEGA-FORM — die Ergaenzung (siehe main()).
 
@@ -413,6 +510,7 @@ def grundformen_aus_megas(schluessel, vorhanden, smogon):
         if "-Mega" not in k:
             continue
         grundform = k.split("-Mega")[0]
+        grundform = MEGA_GRUNDFORM.get(grundform, grundform)
         if grundform in vorhanden or grundform in aus_mega:
             continue
         if grundform in smogon and "baseStats" in smogon[grundform]:
@@ -503,8 +601,21 @@ def main():
         print("Geschlechtsformen mit eigener Nutzungszeile (%d): %s"
               % (len(geschlecht), ", ".join(sorted(geschlecht))))
 
-    # Formen mit eigener Nutzungszeile, die der Pokedex nicht fuehrt.
+    # Mega-Formen, deren Stein die Grundform nachweislich traegt (WZ-55).
     vorhanden = vorhanden | set(geschlecht)
+    # Echo nur die eigenen Stein-Ergaenzungen: die uebrigen smogonKeys
+    # tragen den Slug der Grundform, ueber den der Pokedex auch seine
+    # Mega-Eintraege fuehrt — mit ihnen fiele jede Mega aus dem Abgleich
+    # und wuerde "ergaenzt", obwohl sie laengst da ist (Pruefung 04.12.).
+    aus_stein = megas_aus_steinen(
+        vorhanden, smogon, _lade(USAGE_PATH), _lade(POKEDEX_PATH),
+        eigene=((_lade(OUT) or {}).get("_meta") or {}).get("aus_stein") or [])
+    if aus_stein:
+        print("Mega-Formen ueber den getragenen Stein ergaenzt (%d): %s"
+              % (len(aus_stein), ", ".join(sorted(aus_stein))))
+
+    # Formen mit eigener Nutzungszeile, die der Pokedex nicht fuehrt.
+    vorhanden = vorhanden | set(aus_stein)
     # Was diese Datei beim letzten Lauf selbst ergaenzt hat — gegen das
     # Pendel, siehe nutzungsformen().
     frueher = frueher_ergaenzt(_lade(OUT))
@@ -522,7 +633,7 @@ def main():
 
     # Stable, de-duplicated key list (base first, then megas, then forms).
     seen, keys = set(), []
-    for k in base + aus_mega + teams_neu + geschlecht + nutzung_neu + megas + formen:
+    for k in base + aus_mega + teams_neu + geschlecht + aus_stein + nutzung_neu + megas + formen:
         if k not in seen:
             seen.add(k)
             keys.append(k)
@@ -550,6 +661,8 @@ def main():
             "aus_nutzung": sorted(nutzung_neu),
             "aus_nutzung_count": len(nutzung_neu),
             "aus_nutzung_ohne_werte": sorted(nutzung_ohne),
+            "aus_stein": sorted(aus_stein),
+            "aus_stein_count": len(aus_stein),
         },
         "smogonKeys": keys,
     }

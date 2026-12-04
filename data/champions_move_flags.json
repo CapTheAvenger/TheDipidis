@@ -2,20 +2,20 @@
  "_meta": {
   "quelle": "https://raw.githubusercontent.com/smogon/pokemon-showdown/master/data/moves.ts",
   "lizenz": "Pokemon Showdown, MIT",
-  "erzeugt_am": "2026-12-04T04:04:17+00:00",
+  "erzeugt_am": "2026-12-04T12:01:57+00:00",
   "erzeuger": "scripts/build_champions_move_flags.py",
-  "attacken_im_bestand": 513,
-  "davon_belegt": 513,
+  "attacken_im_bestand": 494,
+  "davon_belegt": 494,
   "zaehlung": {
-   "contact": 169,
-   "punch": 15,
-   "bite": 8,
-   "slicing": 18,
-   "sound": 24,
+   "contact": 163,
+   "punch": 14,
+   "bite": 7,
+   "slicing": 17,
+   "sound": 23,
    "pulse": 6,
-   "bullet": 18,
+   "bullet": 17,
    "recoil": 12,
-   "zusatzeffekt": 123
+   "zusatzeffekt": 119
   },
   "uebernommene_merkmale": [
    "contact",
@@ -217,11 +217,6 @@
    "flags": [],
    "recoil": false,
    "zusatzeffekt": false
-  },
-  "Barb Barrage": {
-   "flags": [],
-   "recoil": false,
-   "zusatzeffekt": true
   },
   "Baton Pass": {
    "flags": [],
@@ -535,11 +530,6 @@
    "recoil": false,
    "zusatzeffekt": false
   },
-  "Court Change": {
-   "flags": [],
-   "recoil": false,
-   "zusatzeffekt": false
-  },
   "Covet": {
    "flags": [
     "contact"
@@ -666,13 +656,6 @@
    "recoil": false,
    "zusatzeffekt": false
   },
-  "Double Shock": {
-   "flags": [
-    "contact"
-   ],
-   "recoil": false,
-   "zusatzeffekt": false
-  },
   "Double Team": {
    "flags": [],
    "recoil": false,
@@ -761,11 +744,6 @@
    ],
    "recoil": false,
    "zusatzeffekt": false
-  },
-  "Drum Beating": {
-   "flags": [],
-   "recoil": false,
-   "zusatzeffekt": true
   },
   "Dual Wingbeat": {
    "flags": [
@@ -1134,13 +1112,6 @@
    "recoil": false,
    "zusatzeffekt": false
   },
-  "Glaive Rush": {
-   "flags": [
-    "contact"
-   ],
-   "recoil": false,
-   "zusatzeffekt": false
-  },
   "Glare": {
    "flags": [],
    "recoil": false,
@@ -1467,14 +1438,6 @@
    "recoil": false,
    "zusatzeffekt": true
   },
-  "Jaw Lock": {
-   "flags": [
-    "bite",
-    "contact"
-   ],
-   "recoil": false,
-   "zusatzeffekt": false
-  },
   "Jet Punch": {
    "flags": [
     "contact",
@@ -1633,11 +1596,6 @@
    "recoil": false,
    "zusatzeffekt": false
   },
-  "Make It Rain": {
-   "flags": [],
-   "recoil": false,
-   "zusatzeffekt": false
-  },
   "Matcha Gotcha": {
    "flags": [],
    "recoil": false,
@@ -1676,11 +1634,6 @@
    "flags": [
     "sound"
    ],
-   "recoil": false,
-   "zusatzeffekt": false
-  },
-  "Meteor Assault": {
-   "flags": [],
    "recoil": false,
    "zusatzeffekt": false
   },
@@ -1792,11 +1745,6 @@
    "recoil": false,
    "zusatzeffekt": false
   },
-  "No Retreat": {
-   "flags": [],
-   "recoil": false,
-   "zusatzeffekt": false
-  },
   "Noble Roar": {
    "flags": [
     "sound"
@@ -1811,21 +1759,9 @@
    "recoil": false,
    "zusatzeffekt": true
   },
-  "Octolock": {
-   "flags": [],
-   "recoil": false,
-   "zusatzeffekt": false
-  },
   "Outrage": {
    "flags": [
     "contact"
-   ],
-   "recoil": false,
-   "zusatzeffekt": false
-  },
-  "Overdrive": {
-   "flags": [
-    "sound"
    ],
    "recoil": false,
    "zusatzeffekt": false
@@ -2044,13 +1980,6 @@
    "recoil": false,
    "zusatzeffekt": false
   },
-  "Pyro Ball": {
-   "flags": [
-    "bullet"
-   ],
-   "recoil": false,
-   "zusatzeffekt": true
-  },
   "Quash": {
    "flags": [],
    "recoil": false,
@@ -2070,14 +1999,6 @@
   },
   "Quiver Dance": {
    "flags": [],
-   "recoil": false,
-   "zusatzeffekt": false
-  },
-  "Rage Fist": {
-   "flags": [
-    "contact",
-    "punch"
-   ],
    "recoil": false,
    "zusatzeffekt": false
   },
@@ -2147,11 +2068,6 @@
    "flags": [
     "contact"
    ],
-   "recoil": false,
-   "zusatzeffekt": false
-  },
-  "Revival Blessing": {
-   "flags": [],
    "recoil": false,
    "zusatzeffekt": false
   },
@@ -2341,11 +2257,6 @@
    "recoil": false,
    "zusatzeffekt": false
   },
-  "Shift Gear": {
-   "flags": [],
-   "recoil": false,
-   "zusatzeffekt": false
-  },
   "Simple Beam": {
    "flags": [],
    "recoil": false,
@@ -2377,14 +2288,6 @@
   },
   "Slack Off": {
    "flags": [],
-   "recoil": false,
-   "zusatzeffekt": false
-  },
-  "Slash": {
-   "flags": [
-    "contact",
-    "slicing"
-   ],
    "recoil": false,
    "zusatzeffekt": false
   },
@@ -2435,11 +2338,6 @@
    ],
    "recoil": false,
    "zusatzeffekt": true
-  },
-  "Snipe Shot": {
-   "flags": [],
-   "recoil": false,
-   "zusatzeffekt": false
   },
   "Snore": {
    "flags": [
@@ -2502,13 +2400,6 @@
    "flags": [],
    "recoil": false,
    "zusatzeffekt": false
-  },
-  "Spirit Break": {
-   "flags": [
-    "contact"
-   ],
-   "recoil": false,
-   "zusatzeffekt": true
   },
   "Spirit Shackle": {
    "flags": [],
@@ -2817,11 +2708,6 @@
    "zusatzeffekt": false
   },
   "Tidy Up": {
-   "flags": [],
-   "recoil": false,
-   "zusatzeffekt": false
-  },
-  "Topsy-Turvy": {
    "flags": [],
    "recoil": false,
    "zusatzeffekt": false

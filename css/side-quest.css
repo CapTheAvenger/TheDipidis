@@ -2254,6 +2254,8 @@
 .sqp-st-lab { color: var(--ink-2); font-size: 12px; margin-right: 4px; }
 .sqp-st-item b { color: var(--brand-ink); font-weight: 800; }
 .sqp-st-note { flex-basis: 100%; color: var(--ink-2); font-size: 11px; line-height: 1.35; }
+/* UI-174: Kasten „Mit Nigiragi“ — Titel je auf eigener Zeile */
+.sqp-nigiragi .sqp-st-title { flex-basis: 100%; }
 
 .sqp-d-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 18px; margin-top: 4px; }
 @media (max-width: 520px) { .sqp-d-grid { grid-template-columns: 1fr; } }

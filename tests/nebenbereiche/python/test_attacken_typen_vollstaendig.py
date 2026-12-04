@@ -289,3 +289,17 @@ def test_das_nachschlagewerk_wird_nach_den_nutzungsdaten_gebaut():
         "champions-usage-refresh.yml nimmt champions_resources.json nicht "
         "in den Commit auf — der Neubau bliebe im Runner liegen."
     )
+
+
+def test_die_obergrenze_gilt_nur_ohne_zweitbeleg():
+    """WZ-56 (04.12.2026): mit op.gg als zweitem Beleg warf die Grenze von
+    20 alle 27 belegten Kandidaten weg, darunter die acht neuen
+    Champions-Attacken. Die Grenze schuetzt gegen EINEN verrutschten
+    Scraper — sie gilt nur, wenn keine Zweitquelle vorliegt."""
+    pfad = os.path.join(ROOT, "scripts", "build_champions_resources.py")
+    roh = open(pfad, encoding="utf-8").read()
+    quelle = _ohne_kommentar(roh)
+    assert len(quelle) > len(roh) * 0.3, "das Ausschneiden hat zu viel entfernt"
+    assert "if not opgg and len(kandidaten) > NACHTRAG_OBERGRENZE:" in quelle, (
+        "die Obergrenze greift wieder auch dann, wenn op.gg jeden Kandidaten "
+        "bestaetigt")

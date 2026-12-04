@@ -619,7 +619,14 @@ def main():
             print("  ! in den Nutzungsdaten, aber NICHT bei op.gg gelistet "
                   "(nicht nachgetragen): " + ", ".join(sorted(ohne_zweitbeleg)))
 
-        if len(kandidaten) > NACHTRAG_OBERGRENZE:
+        # WZ-56 (04.12.2026): die Grenze gehoert an ihre Bedingung — EINEN
+        # Beleg. Mit op.gg traegt jeder Kandidat zwei unabhaengige Belege;
+        # ein verrutschter Nutzungs-Scraper erzeugt dann keine Treffer,
+        # sondern ohne_zweitbeleg. Gemessen: nach dem Reparieren des
+        # op.gg-Lesers (WZ-55) waren es 27 belegte Kandidaten (u. a. die
+        # acht neuen Champions-Attacken), und die Grenze von 20 warf alle
+        # weg — "Typ unbekannt" fuer Attacken mit zwei Quellen.
+        if not opgg and len(kandidaten) > NACHTRAG_OBERGRENZE:
             print(f"  ! {len(kandidaten)} Nachtragskandidaten - ueber der "
                   f"Grenze von {NACHTRAG_OBERGRENZE}. Das sieht nach einem "
                   f"Fehler in den Nutzungsdaten aus, nicht nach einer "

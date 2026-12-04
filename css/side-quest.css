@@ -2138,7 +2138,13 @@
     position: fixed; inset: 0; z-index: 1000;
     background: rgba(0, 0, 0, 0.5);
     display: flex; align-items: flex-start; justify-content: center;
-    padding: 4vh 12px; overflow-y: auto;
+    /* UI-171 (Hausi 04.12.2026, iPhone): „oben unscharf, weil es am oberen
+       Rand verschwimmt“ — 4vh (34 px bei 844) liegt unter der Statusleiste
+       (Safe Area ~59 px), iOS weichzeichnet dort, was darunter liegt. Der
+       Abstand oben beginnt deshalb erst unter der Safe Area. */
+    padding: max(4vh, calc(env(safe-area-inset-top, 0px) + 16px)) max(12px, env(safe-area-inset-right, 0px))
+             max(4vh, calc(env(safe-area-inset-bottom, 0px) + 16px)) max(12px, env(safe-area-inset-left, 0px));
+    overflow-y: auto;
     -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px);
     /* Der Bildlauf bleibt in diesem Fenster. Ohne das reicht eine Geste
        ueber das Ende des Inhalts hinaus an die Seite dahinter weiter
@@ -2461,13 +2467,16 @@
 .sqp-ev {
     display: flex; flex-direction: column; align-items: center;
     min-width: 34px; padding: 1px 3px;
-    border: 1px solid #d8dee7; border-radius: 6px;
-    background: rgba(255, 255, 255, 0.75);
+    /* UI-172 (Hausi 04.12.2026): feste helle Flaeche (#d8dee7 /
+       rgba(255,255,255,.75)) mit weisser Schrift im dunklen Modus —
+       „nicht gut lesbar“. Jetzt Tokens, die mit dem Modus drehen. */
+    border: 1px solid var(--line-strong); border-radius: 6px;
+    background: var(--surface-2);
     line-height: 1.1;
 }
 .sqp-ev b { font-size: 12px; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; }
 .sqp-ev small { font-size: var(--fs-xs); color: var(--ink-2); text-transform: uppercase; letter-spacing: 0.02em; }
-.sqp-ev.is-zero { border-color: #eef2f7; background: transparent; }
+.sqp-ev.is-zero { border-color: var(--line); background: transparent; }
 .sqp-ev.is-zero b, .sqp-ev.is-zero small { color: var(--ink-3); }
 .sqp-d-evrow { align-items: center; }
 

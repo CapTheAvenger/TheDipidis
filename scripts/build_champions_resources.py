@@ -892,7 +892,12 @@ def main():
             if os.path.exists(ab_pfad):
                 with open(ab_pfad, encoding="utf-8") as fh:
                     texte = json.load(fh).get("abilities") or {}
-            geaendert, angelegt, schon = regelsatz_anwenden(entries, korr, texte)
+            # Auf einer Kopie anwenden: bricht die Schleife mittendrin ab,
+            # bleiben Eintraege und Zaehler unveraendert zusammen.
+            import copy
+            kopie = copy.deepcopy(entries)
+            geaendert, angelegt, schon = regelsatz_anwenden(kopie, korr, texte)
+            entries[:] = kopie
             counts["ability"] = counts.get("ability", 0) + len(angelegt)
             neu_mit_text = [e for e in entries if e.get("cat") == "ability" and e.get("en") in angelegt
                             and (e.get("de_effect") or "").strip()]

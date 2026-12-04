@@ -173,7 +173,7 @@ const REGISTER = {
     'test-admin-datenluecken.js': 'WZ-17, 01.10.2026 eingetragen: liest data/datenluecken.json nur als Inventar (Schluessel und Kennungen), keine Zahl daraus. Die Grenze `n < 63` an Zeile 268 betrifft eine gekuerzte Liste aus der Quelle des Tests, nicht Wochenwerte.',
     'test-bild-online-major.js': 'WZ-17, 01.10.2026 eingetragen: liest data/online_tournament_top8_decks.csv; die einzige Zahl an Live-Daten ist die UNTERE Richtung `summe > 1000` (Spalte traegt ueberhaupt Antritte, Deckel am 22.09. entfernt, heute rund 6.300). Der Rest prueft den Quelltext des Bildes.',
     'test-familie-sammelbox.js': 'WZ-17, 01.10.2026 eingetragen: liest data/archetype_icons.json. Zwei weite Baender: `geprueft >= 400` (die Datei ist nicht geschrumpft) und `quote > 0.97` (Familienkopf und Icon stimmen fast immer ueberein). Beide gemessen am 03.09.2026, die Datei wuchs seitdem, die Probe wurde nie rot.',
-    'test-heatmap-major.js': 'WZ-17, 01.10.2026 eingetragen: liest die eingefrorenen Dateien labs_tournament_matchups_TEF-PBL.csv (Worlds, Format abgeschlossen, aendert sich nicht) und limitless_online_decks.csv nur fuer Struktur und Skalen. Der Rest prueft Quelltext und Sprachpaare.',
+    'test-heatmap-major.js': 'WZ-17, 01.10.2026 eingetragen; WZ-55 (04.12.2026): liest die Major-Paarungen des Formats, das die Seite zeigt (format_window.json + Verzeichnis, Rueckfall previous_format_key), und limitless_online_decks.csv. Keine Abdeckungsschwelle mehr (ein Major reicht, Regel des Betreibers) — nur zwei Vorpruefungen gegen EINS: ein Major im Format, eine getroffene Zelle. Die Skalenpruefung liest weiter das abgeschlossene TEF-PBL. Der Rest prueft Quelltext und Sprachpaare.',
     'test-matchup-major-spalte.js': 'WZ-17, 01.10.2026 eingetragen: liest die eingefrorenen Dateien labs_tournament_*_TEF-PBL.csv (abgeschlossenes Format). Zusicherungen sind Quelltext und je zwei Sprachen; keine Wochenwerte.',
     'test-online-major-kacheln.js': 'WZ-17, 01.10.2026 eingetragen: liest labs_tournament_decks_TEF-PBL.csv (eingefroren) und limitless_online_decks.csv (woechentlich). Zahlen an Live-Daten sind weite Baender: Day-2-Quote 5-60 % (faengt verrutschte Spalten), mindestens 25 Namenstreffer, mindestens 5 Decks mit 2 pp Abstand und 10 Zeilen mit Komma in Anfuehrungszeichen — Untergrenzen, die sich bewegen duerfen. NICHT GEPRUEFT, ob 25 Treffer nach der Rotation noch halten; dann ist es ein Wochenwert und gehoert in den Guardian.',
     'test-win-rate-konvention-durchgesetzt.js': 'WZ-17, 01.10.2026 eingetragen: prueft, WELCHE FORMEL die Quelle benutzt (S/(S+N+U) bzw. Matchpunkte) ueber die 20 groessten Online-Bilanzen und die Labs-Zeilen ab 50 Partien. Grenzen `mit < 0.05`, `mp < 0.05`, `halb > 1.0`, `zeilen >= 500`: Struktur der Konvention, nicht Hoehe der Werte; reisst sie, hat die Quelle die Konvention gewechselt (das ist die Absicht).',
@@ -679,7 +679,12 @@ const REGISTER = {
 /* +1 am 10.11.2026: test-ui161-neues-set-haelften.js — eine Ungleichung gegen die Liste der Legendary-Nummern
  * (assert.ok auf die LISTE aus app-utils.js, keine Zahl aus data/); die Datei liest aus data/ nur die sechs
  * Zeilen DLR 94 bis 99, eine feste Tatsache des Kartendrucks. */
-const OBERGRENZE = 393 + 1 + 2 + 13 + 2 + 92 + 1 + 1;
+/* +1 am 04.12.2026 (WZ-55): test-heatmap-major.js liest jetzt das LAUFENDE
+ * Major-Format wie das Frontend statt fest TEF-PBL. Die 80-%-Schwelle ist weg
+ * (Regel des Betreibers: ein Major reicht); dafuer zwei Vorpruefungen gegen
+ * EINS — mindestens ein Major im Format und mindestens eine getroffene Zelle.
+ * Beides keine Wochenwerte: faellt eins, ist die Zuordnung kaputt. */
+const OBERGRENZE = 393 + 1 + 2 + 13 + 2 + 92 + 1 + 1 + 1;
 
 /* Die zweite Sperrklinke, eingezogen am 22.09.2026: so viele
    Gleichheiten gegen eine zweistellige Zahl stehen heute in Dateien,

@@ -232,6 +232,10 @@ def mega_einer_form(base, names_de):
     if art == base or art not in names_de:
         return None
     pruef, wert = FORM_DE.get((art, lab), ("label", lab))
+    if pruef != "label":
+        # Ganzer Formname (Rotom: "Hitze-Rotom") passt nicht in die
+        # Klammer "(Mega, ...)" — dann lieber der allgemeine Weg.
+        return None
     return art, wert
 
 

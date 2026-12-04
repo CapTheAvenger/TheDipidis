@@ -46,6 +46,8 @@ NAMEN_DE = os.path.join(ROOT, "data", "champions_names_de.json")
 # Schreibweise dazu (op.gg "scolipedite", Serebii und die Nutzungsdaten
 # "Scolipite") — derselbe Gegenstand zweimal.
 OPGG_URL = "https://op.gg/de/pokemon-champions/items"
+# Gemessen 04.12.2026: 213 Items. Darunter gilt die Seite als nicht gelesen.
+OPGG_MINDEST = 150
 
 
 def fetch(url):
@@ -125,6 +127,11 @@ def main():
     try:
         namen_de = json.load(open(NAMEN_DE, encoding="utf-8")).get("items") or {}
         opgg = parse_opgg(fetch(OPGG_URL))
+        if len(opgg) < OPGG_MINDEST:
+            # Umgebaute oder halb geladene Seite (Cloudflare, Layout):
+            # wie ein Netzfehler behandeln, sonst fallen getragene Steine
+            # still aus der Liste.
+            raise RuntimeError(f"nur {len(opgg)} Items gelesen (< {OPGG_MINDEST})")
         zweit = ergaenze_aus_opgg(items, opgg, namen_de)
         print(f"op.gg: {len(opgg)} Items, {len(zweit)} ergaenzt: "
               + ", ".join(z["en"] for z in zweit))

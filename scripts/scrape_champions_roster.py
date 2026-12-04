@@ -480,6 +480,10 @@ def megas_aus_steinen(vorhanden, smogon, usage, pokedex=None, eigene=()):
                                for v in vorhanden)):
                     continue
                 if "baseStats" not in (smogon.get(kandidat) or {}):
+                    # Benannt, nicht verschwiegen: ein getragener Stein ohne
+                    # Basiswerte fuer seine Mega-Form.
+                    print(f"WARN: {name} wird von {schluessel} getragen, "
+                          f"aber {kandidat} hat keine Smogon-Werte", file=sys.stderr)
                     continue
                 neu.append(kandidat)
     return neu
@@ -599,8 +603,13 @@ def main():
 
     # Mega-Formen, deren Stein die Grundform nachweislich traegt (WZ-55).
     vorhanden = vorhanden | set(geschlecht)
-    aus_stein = megas_aus_steinen(vorhanden, smogon, _lade(USAGE_PATH),
-                                  _lade(POKEDEX_PATH), eigene=frueher_ergaenzt(_lade(OUT)))
+    # Echo nur die eigenen Stein-Ergaenzungen: die uebrigen smogonKeys
+    # tragen den Slug der Grundform, ueber den der Pokedex auch seine
+    # Mega-Eintraege fuehrt — mit ihnen fiele jede Mega aus dem Abgleich
+    # und wuerde "ergaenzt", obwohl sie laengst da ist (Pruefung 04.12.).
+    aus_stein = megas_aus_steinen(
+        vorhanden, smogon, _lade(USAGE_PATH), _lade(POKEDEX_PATH),
+        eigene=((_lade(OUT) or {}).get("_meta") or {}).get("aus_stein") or [])
     if aus_stein:
         print("Mega-Formen ueber den getragenen Stein ergaenzt (%d): %s"
               % (len(aus_stein), ", ".join(sorted(aus_stein))))

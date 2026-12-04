@@ -211,12 +211,27 @@ def test_die_ausgelieferte_datei_passt_zur_zweitquelle():
     def norm(s):
         return re.sub(r"[^a-z0-9]", "", str(s or "").lower())
     op = {norm(k) for k in attacken}
+    # WZ-57: eine Attacke, die laut Nutzungsdaten eingesetzt wird, ist im
+    # Spiel, auch wenn op.gg sie nicht fuehrt (dieselbe Regel wie im Bauer).
+    genutzt = _genutzt(norm)
     unsere = [e for e in res["entries"] if e.get("cat") == "move"]
-    fehlend = [e["en"] for e in unsere if norm(e["en"]) not in op]
+    fehlend = [e["en"] for e in unsere
+               if norm(e["en"]) not in op and norm(e["en"]) not in genutzt]
     assert not fehlend, (
         "diese Attacken stehen in unserer Datei, aber nicht bei op.gg — "
         "entweder ist der Pool falsch oder die Zweitquelle unvollstaendig: "
         + ", ".join(sorted(fehlend)[:10]))
+
+
+def _genutzt(norm):
+    nutzung = json.load(open(os.path.join(DATEN, "champions_usage.json"),
+                             encoding="utf-8"))
+    genutzt = set()
+    for p in (nutzung.get("pokemon") or {}).values():
+        for modus in ("doubles", "singles"):
+            for m in ((p or {}).get(modus) or {}).get("move") or []:
+                genutzt.add(norm(m.get("name")))
+    return genutzt
 
 
 def _nicht_im_spiel():
@@ -247,14 +262,42 @@ def test_nicht_im_spiel_kommt_zurueck_sobald_belegt():
     _, liste = _nicht_im_spiel()
     op = {norm(k) for k in (json.load(open(os.path.join(
         DATEN, "opgg_champions_moves.json"), encoding="utf-8")).get("attacken") or {})}
-    nutzung = json.load(open(os.path.join(DATEN, "champions_usage.json"),
-                             encoding="utf-8"))
-    genutzt = set()
-    for p in (nutzung.get("pokemon") or {}).values():
-        for modus in ("doubles", "singles"):
-            for m in ((p or {}).get(modus) or {}).get("move") or []:
-                genutzt.add(norm(m.get("name")))
+    genutzt = _genutzt(norm)
     zurueck = [z["en"] for z in liste if norm(z["en"]) in op | genutzt]
     assert not zurueck, (
         "wieder belegt, gehoert zurueck ins Nachschlagewerk "
         "(build_champions_resources.py neu laufen lassen): " + ", ".join(zurueck))
+
+
+def _bauer():
+    spec = importlib.util.spec_from_file_location("bauer_res", BAUER)
+    modul = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(modul)
+    return modul
+
+
+def test_die_regel_im_bauer_wird_ausgefuehrt():
+    """WZ-57: die Entscheidung selbst, nicht nur ihr Ergebnis in den Daten."""
+    b = _bauer()
+    voll = {f"m{i}": {} for i in range(500)}
+    alt = {"spore": {"en": "Spore", "seit": "2026-12-04", "grund": "x"}}
+    # fehlt bei op.gg, nicht genutzt -> ausblenden, altes Datum bleibt
+    e = b.nicht_im_spiel_eintrag("spore", "Spore", voll, set(), alt, "2027-01-01", 400)
+    assert e and e["seit"] == "2026-12-04", e
+    # neu ausgeblendet -> heutiges Datum
+    e = b.nicht_im_spiel_eintrag("softboiled", "Soft-Boiled", voll, set(), {}, "2027-01-01", 400)
+    assert e and e["seit"] == "2027-01-01", e
+    # genutzt -> im Spiel, auch ohne op.gg
+    assert b.nicht_im_spiel_eintrag("spore", "Spore", voll, {"spore"}, alt, "2027-01-01", 400) is None
+    # bei op.gg gefuehrt -> zurueck
+    voll2 = dict(voll, spore={})
+    assert b.nicht_im_spiel_eintrag("spore", "Spore", voll2, set(), alt, "2027-01-01", 400) is None
+    # op.gg nicht verwendbar -> bisheriger Stand bleibt, nichts Neues
+    kurz = {f"m{i}": {} for i in range(10)}
+    e = b.nicht_im_spiel_eintrag("spore", "Spore", kurz, set(), alt, "2027-01-01", 400)
+    assert e and e["seit"] == "2026-12-04", e
+    assert b.nicht_im_spiel_eintrag("powershift", "Power Shift", kurz, set(), {}, "2027-01-01", 400) is None
+
+
+def test_die_mindestzahl_kommt_aus_dem_scraper():
+    assert _bauer().opgg_mindestzahl() == _lade_skript().MINDEST_ATTACKEN

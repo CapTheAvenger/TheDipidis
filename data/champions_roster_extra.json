@@ -40,12 +40,10 @@
    "Pikachu",
    "Rhyperior",
    "Scovillain",
-   "Scovillain-Mega",
    "Sirfetch’d",
-   "Skarmory",
    "Skeledirge"
   ],
-  "aus_teams_count": 21,
+  "aus_teams_count": 19,
   "aus_teams_ohne_werte": [],
   "geschlechtsformen": [
    "Basculegion-F",
@@ -88,6 +86,7 @@
    "Rotom-Mow",
    "Rotom-Wash",
    "Seviper",
+   "Skarmory",
    "Slowking",
    "Squawkabilly",
    "Squawkabilly-Yellow",
@@ -99,7 +98,7 @@
    "Weavile",
    "Wigglytuff"
   ],
-  "aus_nutzung_count": 45,
+  "aus_nutzung_count": 46,
   "aus_nutzung_ohne_werte": []
  },
  "smogonKeys": [
@@ -229,8 +228,6 @@
   "Kommo-o",
   "Indeedee",
   "Drampa",
-  "Skarmory",
-  "Scovillain-Mega",
   "Basculegion-F",
   "Meowstic-F",
   "Arboliva",
@@ -268,6 +265,7 @@
   "Rotom-Mow",
   "Rotom-Wash",
   "Seviper",
+  "Skarmory",
   "Slowking",
   "Squawkabilly",
   "Squawkabilly-Yellow",

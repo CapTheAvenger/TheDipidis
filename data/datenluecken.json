@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "erzeugt": "2026-12-03T05:09:06Z",
+  "erzeugt": "2026-12-04T04:04:48Z",
   "erzeuger": "scripts/datenluecken.py",
   "anzahl": 15,
   "jeKlasse": {
@@ -48,8 +48,8 @@
   {
    "id": "deutscher-name/abilities",
    "klasse": "deutscher-name",
-   "titel": "9 Fähigkeiten aus den Nutzungsdaten haben keinen deutschen Namen: Commander, Costar, Download, Dragon's Maw, Slow Start, Storm Drain, Toxic Boost, Transistor …",
-   "titelEn": "9 abilities used in the usage data have no German name: Commander, Costar, Download, Dragon's Maw, Slow Start, Storm Drain, Toxic Boost, Transistor …",
+   "titel": "10 Fähigkeiten aus den Nutzungsdaten haben keinen deutschen Namen: Color Change, Commander, Costar, Download, Dragon's Maw, Slow Start, Storm Drain, Toxic Boost …",
+   "titelEn": "10 abilities used in the usage data have no German name: Color Change, Commander, Costar, Download, Dragon's Maw, Slow Start, Storm Drain, Toxic Boost …",
    "wo": "data/champions_usage.json → pokemon[*][*].ability[].name  fehlt in  data/champions_names_de.json → abilities",
    "ansicht": "side-quest",
    "vorschlag": null

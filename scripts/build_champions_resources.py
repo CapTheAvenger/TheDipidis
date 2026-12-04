@@ -884,21 +884,28 @@ def main():
     # 13 neue Faehigkeiten gar nicht. Eine Korrektur, die ein Neubau
     # ueberschreibt, ist keine Korrektur — deshalb hier und nicht von Hand.
     if os.path.exists(KORREKTUR_PFAD):
-        korr = json.load(open(KORREKTUR_PFAD, encoding="utf-8"))
-        texte = {}
-        ab_pfad = os.path.join(DATA, "champions_ability_overrides.json")
-        if os.path.exists(ab_pfad):
-            texte = json.load(open(ab_pfad, encoding="utf-8")).get("abilities") or {}
-        geaendert, angelegt, schon = regelsatz_anwenden(entries, korr, texte)
-        counts["ability"] = counts.get("ability", 0) + len(angelegt)
-        neu_mit_text = [e for e in entries if e.get("cat") == "ability" and e.get("en") in angelegt
-                        and (e.get("de_effect") or "").strip()]
-        counts["de_effect"] = counts.get("de_effect", 0) + len(neu_mit_text)
-        print(f"Regelsatz {korr.get('_meta', {}).get('regelsatz')}: {len(geaendert)} korrigiert, "
-              f"{len(angelegt)} Faehigkeiten angelegt")
-        if schon:
-            print("::notice::Die Quelle fuehrt diese Regelsatz-Korrekturen inzwischen selbst "
-                  "— Zeile aus data/champions_regelsatz_korrekturen.json nehmen: " + ", ".join(sorted(schon)))
+        try:
+            with open(KORREKTUR_PFAD, encoding="utf-8") as fh:
+                korr = json.load(fh)
+            texte = {}
+            ab_pfad = os.path.join(DATA, "champions_ability_overrides.json")
+            if os.path.exists(ab_pfad):
+                with open(ab_pfad, encoding="utf-8") as fh:
+                    texte = json.load(fh).get("abilities") or {}
+            geaendert, angelegt, schon = regelsatz_anwenden(entries, korr, texte)
+            counts["ability"] = counts.get("ability", 0) + len(angelegt)
+            neu_mit_text = [e for e in entries if e.get("cat") == "ability" and e.get("en") in angelegt
+                            and (e.get("de_effect") or "").strip()]
+            counts["de_effect"] = counts.get("de_effect", 0) + len(neu_mit_text)
+            # Angelegte Faehigkeiten gehoeren alphabetisch zwischen die anderen.
+            entries.sort(key=lambda e: (e["cat"], (e.get("de") or "").lower()))
+            print(f"Regelsatz {korr.get('_meta', {}).get('regelsatz')}: {len(geaendert)} korrigiert, "
+                  f"{len(angelegt)} Faehigkeiten angelegt")
+            if schon:
+                print("::notice::Die Quelle fuehrt diese Regelsatz-Korrekturen inzwischen selbst "
+                      "— Zeile aus data/champions_regelsatz_korrekturen.json nehmen: " + ", ".join(sorted(schon)))
+        except Exception as ex:  # noqa: BLE001 — kaputte Korrekturdatei haelt den Bau nicht an
+            print(f"::warning::Regelsatz-Korrekturen nicht lesbar ({ex}) — Bau ohne Korrekturen")
 
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))

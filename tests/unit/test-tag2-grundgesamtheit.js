@@ -53,15 +53,41 @@ const WURZEL = path.join(__dirname, '..', '..');
 const D = (n) => path.join(WURZEL, 'data', n);
 // SC-45 (04.11.2026): die Decklisten je Spieler liegen als Auszuege je Format
 // und Monat; der Monolith ist weg. Der Motor liest das Verzeichnis und laedt
-// die Auszuege des laufenden Formats; hier wird der ganze Bestand als ein
-// Text gelesen.
+// die Auszuege des laufenden Formats; hier wird der ganze Bestand gelesen —
+// je Auszug, nicht als ein Text (WZ-56, s. liesPerPlayer).
 const ppa = require(path.join(WURZEL, 'scripts', 'per-player-auszuege.js'));
-const PER_PLAYER_TEXT = () => ppa.text(path.join(WURZEL, 'data'));
 
 // ── CSV-Leser fuer die Nachzaehlung ─────────────────────────────────
+/* WZ-56 (04.12.2026): die Decklisten je Spieler NICHT als ein Text und
+   nicht als volle Zeilenobjekte. Der Bestand hatte 199 MB und 894.000
+   Kartenzeilen; als ein String plus Papa-Objekte mit 23 Feldern lief die
+   Setwechsel-Probe (der Motor laedt dort ALLE Auszuege dazu) bei 4096 MB
+   aus dem Speicher (PR #1062, beide Durchlaeufe). Die Nachzaehlung braucht
+   je Spieler genau drei Felder — eine Zeile je (Turnier, Platz, Archetyp). */
+const PER_FELDER = ['tournament_id', 'place', 'deck_archetype'];
+function liesPerPlayer() {
+    const aus = [];
+    const gesehen = new Set();
+    for (const p of ppa.pfade(path.join(WURZEL, 'data'))) {
+        Papa.parse(fs.readFileSync(p, 'utf8').replace(/^\ufeff/, ''), {
+            header: true, skipEmptyLines: true,
+            step: (r) => {
+                const z = r.data;
+                const k = PER_FELDER.map((f) => z[f]).join('\u0001');
+                if (gesehen.has(k)) return;
+                gesehen.add(k);
+                const o = {};
+                for (const f of PER_FELDER) o[f] = z[f];
+                aus.push(o);
+            },
+        });
+    }
+    return aus;
+}
+
 function liesCsv(datei, trenner) {
-    const txt = (datei === 'tournament_decklists_per_player.csv' ? PER_PLAYER_TEXT()
-        : fs.readFileSync(D(datei), 'utf8')).replace(/^﻿/, '');
+    if (datei === 'tournament_decklists_per_player.csv') return liesPerPlayer();
+    const txt = fs.readFileSync(D(datei), 'utf8').replace(/^﻿/, '');
     const res = Papa.parse(txt, {
         header: true, skipEmptyLines: true,
         delimiter: trenner || ',',
@@ -142,19 +168,22 @@ const ERHEBUNG = TURNIERE.map(erhebe);
 const ONLINE_FELD_AUS_ZEILE = (() => {
     const m = new Map();
     try {
-        const zeilen = PER_PLAYER_TEXT().split('\n');
-        const kopf = zeilen[0].replace(/^﻿/, '').split(',');
-        const iQ = kopf.indexOf('quelle');
-        const iL = kopf.indexOf('limitless_tournament_id');
-        const iS = kopf.indexOf('spielerzahl');
-        if (iQ < 0 || iL < 0 || iS < 0) return m;
-        for (const z of zeilen.slice(1)) {
-            if (!z) continue;
-            const f = z.split(',');
-            if (f[iQ] !== 'online') continue;
-            const n = parseInt((f[iS] || '').trim(), 10);
-            const tid = (f[iL] || '').trim();
-            if (tid && Number.isFinite(n) && n > 0 && !m.has(tid)) m.set(tid, n);
+        // WZ-56: je Auszug, nicht als ein Text (Speicher, s. liesPerPlayer)
+        for (const p of ppa.pfade(path.join(WURZEL, 'data'))) {
+            const zeilen = fs.readFileSync(p, 'utf8').split('\n');
+            const kopf = zeilen[0].replace(/^﻿/, '').split(',');
+            const iQ = kopf.indexOf('quelle');
+            const iL = kopf.indexOf('limitless_tournament_id');
+            const iS = kopf.indexOf('spielerzahl');
+            if (iQ < 0 || iL < 0 || iS < 0) continue;
+            for (const z of zeilen.slice(1)) {
+                if (!z) continue;
+                const f = z.split(',');
+                if (f[iQ] !== 'online') continue;
+                const n = parseInt((f[iS] || '').trim(), 10);
+                const tid = (f[iL] || '').trim();
+                if (tid && Number.isFinite(n) && n > 0 && !m.has(tid)) m.set(tid, n);
+            }
         }
     } catch (_) { /* Datei fehlt: dann bleibt die Karte leer */ }
     return m;

@@ -143,10 +143,17 @@ async function aufbauen() {
   await M.loadData();
 
   const Papa = require(path.join(WURZEL, 'node_modules', 'papaparse'));
-  const rows = Papa.parse(ppa.text(DATA),
-                          { header: true, skipEmptyLines: true }).data;
-  const archetypen = [...new Set(rows.map(r => (r.deck_archetype || '').trim())
-                                     .filter(Boolean))].sort();
+  // WZ-56 (04.12.2026): je Auszug und nur die eine Spalte — als ein Text mit
+  // vollen Zeilenobjekten lief die Setwechsel-Probe bei 4096 MB aus dem
+  // Speicher, weil der Motor dort zusaetzlich ALLE Auszuege laedt.
+  const menge = new Set();
+  for (const p of ppa.pfade(DATA)) {
+    Papa.parse(fs.readFileSync(p, 'utf8').replace(/^\ufeff/, ''), {
+      header: true, skipEmptyLines: true,
+      step: (r) => { const a = (r.data.deck_archetype || '').trim(); if (a) menge.add(a); },
+    });
+  }
+  const archetypen = [...menge].sort();
   let gebaut = 0;
   for (const a of archetypen) {
     let res = null;

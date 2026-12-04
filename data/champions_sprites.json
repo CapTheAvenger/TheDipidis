@@ -4,41 +4,12 @@
   "quelle": "https://www.pokewiki.de/Liste_der_Pok%C3%A9mon_in_Pok%C3%A9mon_Champions",
   "rechte": "Die Icons sind Spiel-Screenshots. Rechteinhaber: The Pokémon Company / Nintendo / GAME FREAK. PokeWiki fuehrt sie als Bildzitat nach § 51 UrhG; die dortige CC-BY-SA-Lizenz gilt nur fuer den Wiki-Text, nicht fuer diese Bilder.",
   "erzeuger": "scripts/build_champions_sprites.py",
-  "anzahl": 344,
-  "bytes": 4982955,
+  "anzahl": 372,
+  "bytes": 5364048,
   "ohne_bild": {
-   "Cobalion": "2026-12-03",
-   "Cryogonal": "2026-12-03",
-   "Dondozo": "2026-12-03",
-   "Flamigo": "2026-12-03",
-   "Flygon": "2026-12-03",
-   "Grafaiai": "2026-12-03",
    "Greninja (Bond)": "2026-12-03",
-   "Grumpig": "2026-12-03",
-   "Heatran": "2026-12-03",
-   "Kecleon": "2026-12-03",
-   "Latias": "2026-12-03",
-   "Latios": "2026-12-03",
-   "Mega Heatran": "2026-12-03",
-   "Mega Latias": "2026-12-03",
-   "Mega Latios": "2026-12-03",
-   "Mega Tatsugiri": "2026-12-04",
    "Mega Tatsugiri (Droopy)": "2026-12-04",
-   "Mega Tatsugiri (Stretchy)": "2026-12-04",
-   "Porygon-Z": "2026-12-03",
-   "Regice": "2026-12-03",
-   "Regidrago": "2026-12-03",
-   "Regieleki": "2026-12-03",
-   "Regigigas": "2026-12-03",
-   "Regirock": "2026-12-03",
-   "Registeel": "2026-12-03",
-   "Seviper": "2026-12-03",
-   "Tatsugiri": "2026-12-03",
-   "Tatsugiri (Droopy)": "2026-12-03",
-   "Tatsugiri (Stretchy)": "2026-12-03",
-   "Terrakion": "2026-12-03",
-   "Virizion": "2026-12-03",
-   "Zangoose": "2026-12-03"
+   "Mega Tatsugiri (Stretchy)": "2026-12-04"
   }
  },
  "sprites": {
@@ -74,6 +45,30 @@
    "hoehe": 128,
    "bytes": 19548
   },
+  "Mega Heatran": {
+   "datei": "images/champions/mega-heatran.png",
+   "formschluessel": "485m1",
+   "quelle": "https://www.pokewiki.de/images/b/b0/Pok%C3%A9mon-Icon_485m1_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 19039
+  },
+  "Mega Latias": {
+   "datei": "images/champions/mega-latias.png",
+   "formschluessel": "380m1",
+   "quelle": "https://www.pokewiki.de/images/9/98/Pok%C3%A9mon-Icon_380m1_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 9591
+  },
+  "Mega Latios": {
+   "datei": "images/champions/mega-latios.png",
+   "formschluessel": "381m1",
+   "quelle": "https://www.pokewiki.de/images/e/ef/Pok%C3%A9mon-Icon_381m1_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 9591
+  },
   "Mega Metagross": {
    "datei": "images/champions/mega-metagross.png",
    "formschluessel": "376m1",
@@ -97,6 +92,14 @@
    "breite": 128,
    "hoehe": 128,
    "bytes": 18019
+  },
+  "Regigigas": {
+   "datei": "images/champions/regigigas.png",
+   "formschluessel": "486",
+   "quelle": "https://www.pokewiki.de/images/3/37/Pok%C3%A9mon-Icon_486_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 18591
   },
   "Mega Floette": {
    "datei": "images/champions/mega-floette.png",
@@ -386,6 +389,14 @@
    "hoehe": 128,
    "bytes": 12230
   },
+  "Heatran": {
+   "datei": "images/champions/heatran.png",
+   "formschluessel": "485",
+   "quelle": "https://www.pokewiki.de/images/1/1b/Pok%C3%A9mon-Icon_485_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 15899
+  },
   "Hisuian Goodra": {
    "datei": "images/champions/hisuian-goodra.png",
    "formschluessel": "706a",
@@ -409,6 +420,22 @@
    "breite": 128,
    "hoehe": 128,
    "bytes": 19815
+  },
+  "Latias": {
+   "datei": "images/champions/latias.png",
+   "formschluessel": "380",
+   "quelle": "https://www.pokewiki.de/images/d/df/Pok%C3%A9mon-Icon_380_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 11502
+  },
+  "Latios": {
+   "datei": "images/champions/latios.png",
+   "formschluessel": "381",
+   "quelle": "https://www.pokewiki.de/images/e/e2/Pok%C3%A9mon-Icon_381_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 14507
   },
   "Mega Alakazam": {
    "datei": "images/champions/mega-alakazam.png",
@@ -626,6 +653,14 @@
    "hoehe": 128,
    "bytes": 15621
   },
+  "Cobalion": {
+   "datei": "images/champions/cobalion.png",
+   "formschluessel": "638",
+   "quelle": "https://www.pokewiki.de/images/7/7e/Pok%C3%A9mon-Icon_638_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 12367
+  },
   "Mega Froslass": {
    "datei": "images/champions/mega-froslass.png",
    "formschluessel": "478m1",
@@ -650,6 +685,62 @@
    "hoehe": 128,
    "bytes": 17055
   },
+  "Regice": {
+   "datei": "images/champions/regice.png",
+   "formschluessel": "378",
+   "quelle": "https://www.pokewiki.de/images/f/f4/Pok%C3%A9mon-Icon_378_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 15026
+  },
+  "Regidrago": {
+   "datei": "images/champions/regidrago.png",
+   "formschluessel": "895",
+   "quelle": "https://www.pokewiki.de/images/4/4b/Pok%C3%A9mon-Icon_895_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 12026
+  },
+  "Regieleki": {
+   "datei": "images/champions/regieleki.png",
+   "formschluessel": "894",
+   "quelle": "https://www.pokewiki.de/images/c/c2/Pok%C3%A9mon-Icon_894_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 12803
+  },
+  "Regirock": {
+   "datei": "images/champions/regirock.png",
+   "formschluessel": "377",
+   "quelle": "https://www.pokewiki.de/images/0/08/Pok%C3%A9mon-Icon_377_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 18915
+  },
+  "Registeel": {
+   "datei": "images/champions/registeel.png",
+   "formschluessel": "379",
+   "quelle": "https://www.pokewiki.de/images/c/c2/Pok%C3%A9mon-Icon_379_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 14721
+  },
+  "Terrakion": {
+   "datei": "images/champions/terrakion.png",
+   "formschluessel": "639",
+   "quelle": "https://www.pokewiki.de/images/0/08/Pok%C3%A9mon-Icon_639_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 17262
+  },
+  "Virizion": {
+   "datei": "images/champions/virizion.png",
+   "formschluessel": "640",
+   "quelle": "https://www.pokewiki.de/images/2/24/Pok%C3%A9mon-Icon_640_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 13528
+  },
   "Mega Pidgeot": {
    "datei": "images/champions/mega-pidgeot.png",
    "formschluessel": "018m1",
@@ -673,6 +764,14 @@
    "breite": 128,
    "hoehe": 128,
    "bytes": 16136
+  },
+  "Mega Tatsugiri": {
+   "datei": "images/champions/mega-tatsugiri.png",
+   "formschluessel": "978m1",
+   "quelle": "https://www.pokewiki.de/images/9/9e/Pok%C3%A9mon-Icon_978m1_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 18202
   },
   "Mega Falinks": {
    "datei": "images/champions/mega-falinks.png",
@@ -858,6 +957,14 @@
    "hoehe": 128,
    "bytes": 12620
   },
+  "Porygon-Z": {
+   "datei": "images/champions/porygon-z.png",
+   "formschluessel": "474",
+   "quelle": "https://www.pokewiki.de/images/b/b4/Pok%C3%A9mon-Icon_474_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 9916
+  },
   "Rhyperior": {
    "datei": "images/champions/rhyperior.png",
    "formschluessel": "464",
@@ -993,6 +1100,14 @@
    "breite": 128,
    "hoehe": 128,
    "bytes": 13594
+  },
+  "Dondozo": {
+   "datei": "images/champions/dondozo.png",
+   "formschluessel": "977",
+   "quelle": "https://www.pokewiki.de/images/3/3d/Pok%C3%A9mon-Icon_977_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 14848
   },
   "Empoleon": {
    "datei": "images/champions/empoleon.png",
@@ -1314,6 +1429,14 @@
    "hoehe": 128,
    "bytes": 11062
   },
+  "Flygon": {
+   "datei": "images/champions/flygon.png",
+   "formschluessel": "330",
+   "quelle": "https://www.pokewiki.de/images/c/cb/Pok%C3%A9mon-Icon_330_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 17345
+  },
   "Mr. Rime": {
    "datei": "images/champions/mr-rime.png",
    "formschluessel": "866",
@@ -1401,6 +1524,14 @@
    "breite": 128,
    "hoehe": 128,
    "bytes": 14533
+  },
+  "Cryogonal": {
+   "datei": "images/champions/cryogonal.png",
+   "formschluessel": "615",
+   "quelle": "https://www.pokewiki.de/images/7/70/Pok%C3%A9mon-Icon_615_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 16718
   },
   "Eelektross": {
    "datei": "images/champions/eelektross.png",
@@ -1666,14 +1797,6 @@
    "hoehe": 128,
    "bytes": 14631
   },
-  "Aegislash (Blade)": {
-   "datei": "images/champions/aegislash-blade.png",
-   "formschluessel": "681a",
-   "quelle": "https://www.pokewiki.de/images/c/c3/Pok%C3%A9mon-Icon_681a_CMP.png",
-   "breite": 128,
-   "hoehe": 128,
-   "bytes": 13877
-  },
   "Alakazam": {
    "datei": "images/champions/alakazam.png",
    "formschluessel": "065",
@@ -1697,6 +1820,14 @@
    "breite": 128,
    "hoehe": 128,
    "bytes": 13327
+  },
+  "Flamigo": {
+   "datei": "images/champions/flamigo.png",
+   "formschluessel": "973",
+   "quelle": "https://www.pokewiki.de/images/4/4e/Pok%C3%A9mon-Icon_973_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 7392
   },
   "Garganacl": {
    "datei": "images/champions/garganacl.png",
@@ -2146,6 +2277,14 @@
    "hoehe": 128,
    "bytes": 10678
   },
+  "Grafaiai": {
+   "datei": "images/champions/grafaiai.png",
+   "formschluessel": "945",
+   "quelle": "https://www.pokewiki.de/images/0/06/Pok%C3%A9mon-Icon_945_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 13325
+  },
   "Raichu": {
    "datei": "images/champions/raichu.png",
    "formschluessel": "026",
@@ -2370,6 +2509,30 @@
    "hoehe": 128,
    "bytes": 13343
   },
+  "Tatsugiri": {
+   "datei": "images/champions/tatsugiri.png",
+   "formschluessel": "978",
+   "quelle": "https://www.pokewiki.de/images/7/74/Pok%C3%A9mon-Icon_978_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 9741
+  },
+  "Tatsugiri (Droopy)": {
+   "datei": "images/champions/tatsugiri-droopy.png",
+   "formschluessel": "978a",
+   "quelle": "https://www.pokewiki.de/images/a/ae/Pok%C3%A9mon-Icon_978a_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 9311
+  },
+  "Tatsugiri (Stretchy)": {
+   "datei": "images/champions/tatsugiri-stretchy.png",
+   "formschluessel": "978b",
+   "quelle": "https://www.pokewiki.de/images/3/31/Pok%C3%A9mon-Icon_978b_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 9009
+  },
   "Garbodor": {
    "datei": "images/champions/garbodor.png",
    "formschluessel": "569",
@@ -2417,6 +2580,14 @@
    "breite": 128,
    "hoehe": 128,
    "bytes": 13607
+  },
+  "Grumpig": {
+   "datei": "images/champions/grumpig.png",
+   "formschluessel": "326",
+   "quelle": "https://www.pokewiki.de/images/7/7d/Pok%C3%A9mon-Icon_326_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 14282
   },
   "Klefki": {
    "datei": "images/champions/klefki.png",
@@ -2522,6 +2693,22 @@
    "hoehe": 128,
    "bytes": 9946
   },
+  "Seviper": {
+   "datei": "images/champions/seviper.png",
+   "formschluessel": "336",
+   "quelle": "https://www.pokewiki.de/images/3/37/Pok%C3%A9mon-Icon_336_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 13120
+  },
+  "Zangoose": {
+   "datei": "images/champions/zangoose.png",
+   "formschluessel": "335",
+   "quelle": "https://www.pokewiki.de/images/f/fc/Pok%C3%A9mon-Icon_335_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 13923
+  },
   "Palafin": {
    "datei": "images/champions/palafin.png",
    "formschluessel": "964",
@@ -2593,6 +2780,14 @@
    "breite": 128,
    "hoehe": 128,
    "bytes": 16279
+  },
+  "Kecleon": {
+   "datei": "images/champions/kecleon.png",
+   "formschluessel": "352",
+   "quelle": "https://www.pokewiki.de/images/d/d5/Pok%C3%A9mon-Icon_352_CMP.png",
+   "breite": 128,
+   "hoehe": 128,
+   "bytes": 12470
   },
   "Pelipper": {
    "datei": "images/champions/pelipper.png",

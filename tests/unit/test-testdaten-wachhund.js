@@ -287,6 +287,7 @@ const REGISTER = {
     'test-sprachbefunde-2026-08-30.js': 'Dreizehn Sprachbefunde vom 30.08.2026. Liest zwei Dateien aus data/, beide NUR auf Struktur: dass champions_replica_teams.json in _meta ueberhaupt noch einen Untertitel fuehrt (der deutsche Rueckfall liegt seit dem 30.08.2026 bewusst im Code, weil der Scraper ein subtitle_de am selben Tag wortlos wieder entfernt hatte), und dass die Kopfzeile von all_cards_database.csv weiter name_en und set fuehrt. Keine Zahl, keine Ungleichung, kein Wochenwert.',
     'test-tech-beleg-kennzeichnung.js': 'FEHLALARM des weiten Blicks: die Datei liest KEINE Datei aus data/. Alle data/-Zeichenketten sind entweder Quelltext, der in einen vm- oder Function-Sandkasten gereicht wird, oder Pfade, auf die eine Attrappe von fetch() antwortet — mit KARTEN_CSV, MATCHUP_CSV und REGELN, die der Test selbst setzt. Geoeffnet werden nur js/app-anti-tech.js, js/app-deck-builder.js und js/tech-ideen.js; auch die 358 Partien stammen aus dem gesetzten Matchup-CSV.',
     'test-tech-beleg-lab-und-interaktionen.js': 'FEHLALARM des weiten Blicks, dieselbe Bauart: liest nur js/app-tech-lab.js, js/app-current-meta-analysis.js und js/i18n.js. Die Zeichenkette data/card_capability_interactions.json ist Quelltext, der ins Sandkasten-Modul gereicht wird, und einmal der erwartete Aufrufparameter einer Attrappe; die Datei wird nie geoeffnet.',
+    'test-regelsatz-md.js': 'Regelsatz M-D (04.12.2026): liest champions_regelsatz_korrekturen.json und haelt champions_resources.json GEGEN diese Datei (jede Korrektur angekommen, jede Faehigkeit mit Text, Zaehler = Eintraege); Pokedex/Typtabelle nur fuer Basiswerte beim Schadensvergleich mit/ohne Item. Kein Wochenwert: die Zahlen sind Spielregeln.',
     'test-ui170-jp-neues-set.js': 'UI-170 (29.11.2026): liest format_window.json und city_league_archetypes.csv nur als Bedingung — ist die Datei des laufenden Formats leer, muss der Hinweis das Set aus format_window.json nennen; hat sie Turniere, endet die Pruefung ohne Aussage. Kein Wochenwert, keine Zahl.',
     'test-ui-tippziele-kontrast.js': 'Drei UI-Befunde vom 30.08.2026 (Kontrast, Tippziele, Proxy-Kopf). Aus data/ kommt genau eine Datei, all_cards_merged.csv, und zwar fuer eine reine EXISTENZPRUEFUNG: der Druck, den der Beispieltext im Proxy-Drucker nennt (heute Buddy-Buddy Poffin TEF 144, einer von sieben Drucken dieser Karte), muss es in den Kartendaten wirklich geben. Keine Zahl und keine Ungleichung: die Kartendatenbank waechst nur, ein einmal gedruckter Druck verschwindet nicht.',
     'test-win-rate-konvention.js': 'Eine Bilanz, vier Win Rates (20.08.2026). Liest labs_tournament_decks.csv, limitless_online_decks_matchups.csv und limitless_online_decks.csv und prueft an jeder eine GLEICHUNG: die Prozentspalte der Datei gegen die Formel, die js/win-rate-konvention.js fuer diese Quelle auffuehrt. Die Untergrenzen sind Vorpruefungen gegen ein leeres Bestehen und haben Luft. Die Ausnahmeliste Wailord ist am 22.09.2026 aus der Gleichheit genommen worden und traegt jetzt einen ANTEIL (hoechstens 3 %, gemessen 0,7 %); die Gegenrichtung — ein eingetragener Ausreisser, der sich wieder an die Konvention haelt — meldet seither, statt anzuhalten, denn eine veraltete Notiz deckt hier nichts zu.',
@@ -684,7 +685,12 @@ const REGISTER = {
  * (Regel des Betreibers: ein Major reicht); dafuer zwei Vorpruefungen gegen
  * EINS — mindestens ein Major im Format und mindestens eine getroffene Zelle.
  * Beides keine Wochenwerte: faellt eins, ist die Zuordnung kaputt. */
-const OBERGRENZE = 393 + 1 + 2 + 13 + 2 + 92 + 1 + 1 + 1;
+/* +6 am 04.12.2026 (Regelsatz M-D): test-regelsatz-md.js vergleicht
+ * Schadenswerte MIT und OHNE ein Item/eine Faehigkeit (Verhaeltnis ×1,5,
+ * ×1,3, ×2 bzw. „Weste senkt“) plus eine Untergrenze „mindestens 5
+ * Korrekturen“ gegen die Korrekturdatei. Alle Zahlen kommen aus der
+ * Spielregel bzw. aus dem Test selbst, keine aus den Daten der Woche. */
+const OBERGRENZE = 393 + 1 + 2 + 13 + 2 + 92 + 1 + 1 + 1 + 6;
 
 /* Die zweite Sperrklinke, eingezogen am 22.09.2026: so viele
    Gleichheiten gegen eine zweistellige Zahl stehen heute in Dateien,

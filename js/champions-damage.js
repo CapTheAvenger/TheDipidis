@@ -334,6 +334,11 @@
            Sie gehoert der ANGREIFERSEITE: ein Partner hilft dem, der
            schlaegt, nicht dem, der getroffen wird. */
         if (f.helpingHand) { bpMods.push(0x1800); merke('Helping Hand'); }
+        /* REGELSATZ M-D (02.12.2026, data/champions_regelsatz_korrekturen.json):
+           Giftwahn verdoppelt in Champions die Staerke physischer Attacken
+           bei Vergiftung (Hauptreihe ×1,5). Showdown fuehrt Giftwahn in den
+           Staerke-Modifikatoren; der Faktor ist Champions. */
+        if (a.ability === 'Toxic Boost' && physical && (a.status === 'psn' || a.status === 'tox')) { bpMods.push(0x2000); merke('Toxic Boost'); }
         const gelaende = String(f.terrain || '');
         if (gelaende === 'Grassy' && move.type === 'Grass') { bpMods.push(0x14CD); merke('Grassy Terrain'); }
         if (gelaende === 'Electric' && move.type === 'Electric') { bpMods.push(0x14CD); merke('Electric Terrain'); }
@@ -350,6 +355,13 @@
         if (a.ability === 'Guts' && physical && a.status) { atMods.push(0x1800); merke('Guts'); }
         if (a.ability === 'Solar Power' && !physical && String(f.weather || '') === 'Sun') { atMods.push(0x1800); merke('Solar Power'); }
         if (a.ability === 'Water Bubble' && move.type === 'Water') { atMods.push(0x2000); merke('Water Bubble'); }
+        /* M-D: Transistor ×1,3 (0x14CD) und Drachenkiefer ×1,5 auf den
+           Angriffswert der eigenen Typ-Attacken (Showdown calculateAtModsSMSSSV);
+           Wahlband/Wahlglas ×1,5 auf Angriff bzw. Sp.-Angriff. */
+        if (a.ability === 'Transistor' && move.type === 'Electric') { atMods.push(0x14CD); merke('Transistor'); }
+        if (a.ability === "Dragon's Maw" && move.type === 'Dragon') { atMods.push(0x1800); merke("Dragon's Maw"); }
+        if (a.item === 'Choice Band' && physical) { atMods.push(0x1800); merke('Choice Band'); }
+        if (a.item === 'Choice Specs' && !physical) { atMods.push(0x1800); merke('Choice Specs'); }
         /* Scharfkantig liegt auf dem ANGRIFF, nicht auf der Staerke —
            NCP damage_MASTER.js Zeile 1960, atMods. */
         if (a.ability === 'Sharpness' && hatMerkmal(move, 'slicing')) { atMods.push(0x1800); merke('Sharpness'); }
@@ -366,6 +378,8 @@
         if (d.ability === 'Fur Coat' && physical) { dfMods.push(0x2000); merke('Fur Coat'); }
         if (d.ability === 'Marvel Scale' && physical && d.status) { dfMods.push(0x1800); merke('Marvel Scale'); }
         if (d.ability === 'Grass Pelt' && physical && gelaende === 'Grassy') { dfMods.push(0x1800); merke('Grass Pelt'); }
+        /* M-D: Offensivweste ×1,5 auf die Sp.-Verteidigung. */
+        if (d.item === 'Assault Vest' && !physical) { dfMods.push(0x1800); merke('Assault Vest'); }
         def = Math.max(1, pokeRound(def * chainMods(dfMods) / M));
 
         const hp = opts.defenderStats.hp;

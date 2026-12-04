@@ -4,7 +4,7 @@
   "quelle": "play.limitlesstcg.com",
   "quelle_url": "https://play.limitlesstcg.com/tournaments?game=POCKET&format=STANDARD",
   "quelle_hinweis": "Anteil und Siegquote sind gezählt, aus den Standings der Standardturniere auf Limitless. Die Stufe ist UNSERE Regel über diese beiden Zahlen (stufenregel), keine Einschätzung von Limitless. Die Oberfläche muss das anschreiben.",
-  "abgerufen": "2026-12-04T05:25:57+00:00",
+  "abgerufen": "2026-12-04T16:10:12+00:00",
   "fenster": {
    "von": "2026-11-20",
    "bis": "2026-12-04",
@@ -12,8 +12,8 @@
   },
   "min_spieler": 16,
   "min_listen": 10,
-  "turniere": 34,
-  "spieler": 3738,
+  "turniere": 35,
+  "spieler": 3775,
   "listen": 2670,
   "listen_hinweis": "Nenner des Anteils: alle Listen mit Archetyp in den Turnieren des Fensters. Limitless führt nicht zu jedem Spieler eine Liste, deshalb ist die Zahl kleiner als die Spielerzahl.",
   "stufenregel": [

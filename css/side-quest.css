@@ -2256,6 +2256,34 @@
 .sqp-st-note { flex-basis: 100%; color: var(--ink-2); font-size: 11px; line-height: 1.35; }
 /* UI-174: Kasten „Mit Nigiragi“ — Titel je auf eigener Zeile */
 .sqp-nigiragi .sqp-st-title { flex-basis: 100%; }
+/* UI-175: Kurzinfo an Ort und Stelle (js/champions-info.js) */
+.sqp-d-info { cursor: pointer; }
+.sqp-d-info:hover, .sqp-d-info:focus-visible { outline: 1px solid var(--line-strong); outline-offset: -1px; }
+.sq-info-overlay {
+    position: fixed; inset: 0; z-index: 1100;
+    background: rgba(0, 0, 0, 0.45);
+    display: flex; align-items: flex-end; justify-content: center;
+    padding: max(16px, calc(env(safe-area-inset-top, 0px) + 16px)) max(12px, env(safe-area-inset-right, 0px))
+             max(16px, calc(env(safe-area-inset-bottom, 0px) + 16px)) max(12px, env(safe-area-inset-left, 0px));
+}
+.sq-info-overlay[hidden] { display: none; }
+.sq-info-karte {
+    position: relative; width: 100%; max-width: 520px; max-height: 70vh; overflow-y: auto;
+    background: var(--surface-1); color: var(--ink);
+    border: 1px solid var(--line-strong); border-radius: 14px;
+    padding: 16px 18px 14px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+@media (min-width: 700px) { .sq-info-overlay { align-items: center; } }
+.sq-info-zu { position: absolute; top: 6px; right: 8px; background: none; border: none;
+    color: var(--ink-2); font-size: 21px; line-height: 1; padding: 6px 10px; border-radius: 10px; cursor: pointer; }
+.sq-info-kopf { display: flex; align-items: center; gap: 8px; padding-right: 32px; }
+.sq-info-art { color: var(--ink-2); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; }
+.sq-info-titel { margin: 6px 0 8px; font-size: 21px; font-weight: 800; color: var(--ink); }
+.sq-info-alt { display: block; font-size: 14px; font-weight: 500; color: var(--ink-2); }
+.sq-info-flaeche { display: inline-block; margin-top: 6px; font-size: 12px; color: var(--ink-2); }
+.sq-info-fx { margin: 10px 0 0; font-size: 14px; line-height: 1.45; color: var(--ink); }
+.sq-info-fehlt { color: var(--ink-2); }
 
 .sqp-d-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 18px; margin-top: 4px; }
 @media (max-width: 520px) { .sqp-d-grid { grid-template-columns: 1fr; } }

@@ -4534,3 +4534,6 @@
     margin-left: auto; font-style: normal; color: var(--sq-dim2);
     font-variant-numeric: tabular-nums; font-weight: 400;
 }
+/* UI-174: Kasten „Mit Nigiragi“ — Titel je auf eigener Zeile */
+.sqp-nigiragi .sqp-st-title { flex-basis: 100%; }
+.sqp-nigiragi .sqp-st-title + .sqp-st-item { margin-left: 0; }

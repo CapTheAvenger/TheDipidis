@@ -1587,6 +1587,38 @@
             </div>`;
     }
 
+    /* UI-174 (Hausi 04.12.2026): „bei Heerashai ändern sich die Statuswerte
+       je nach Nigiragi-Form … ergänzen, welche Werte sich verändern“.
+       Kommandant (Nigiragi im Maul): Ang, Vert, SpAng, SpVert, Init je +2
+       Stufen (×2), Heerashai kann nicht mehr ausgewechselt werden. Auftischen
+       hebt danach je Form einen Wert um eine weitere Stufe (+3 = ×2,5).
+       Quellen: Serebii Champions-Dex Tatsugiri/Dondozo, gamewith/pokebase M-D
+       (gelesen 04.12.2026). Gerechnet auf dem meistgenutzten Build. */
+    const NIGIRAGI_FORMEN = [
+        ['atk', 'Gebogene Form', 'Curly Form'],
+        ['def', 'Hängende Form', 'Droopy Form'],
+        ['spe', 'Gestreckte Form', 'Stretchy Form'],
+    ];
+    function stufenWert(wert, stufen) {
+        return Math.floor(wert * (2 + stufen) / 2);
+    }
+    function nigiragiKasten(e, final) {
+        if (!e || e.en !== 'Dondozo' || !final) return '';
+        const de = uiLang() === 'de';
+        const lab = Object.fromEntries(_FINAL_ORDER.map(([k, d, en]) => [k, de ? d : en]));
+        const plus2 = ['atk', 'def', 'spa', 'spd', 'spe'].filter(k => final[k]).map(k =>
+            `<span class="sqp-st-item"><span class="sqp-st-lab">${escapeHtml(lab[k])}</span>${final[k]} → <b>${stufenWert(final[k], 2)}</b></span>`).join('');
+        const formen = NIGIRAGI_FORMEN.filter(([k]) => final[k]).map(([k, fde, fen]) =>
+            `<span class="sqp-st-item"><span class="sqp-st-lab">${escapeHtml(de ? fde : fen)}</span>${escapeHtml(lab[k])} <b>${stufenWert(final[k], 3)}</b></span>`).join('');
+        return `<div class="sqp-st sqp-nigiragi">
+                <span class="sqp-st-title">${de ? 'Mit Nigiragi (Kommandant): +2 Stufen' : 'With Tatsugiri (Commander): +2 stages'}</span>
+                ${plus2}
+                <span class="sqp-st-title">${de ? 'Danach Auftischen, +1 Stufe je Form' : 'Then Order Up, +1 stage by form'}</span>
+                ${formen}
+                <small class="sqp-st-note">${de ? 'Heerashai kann nicht mehr ausgewechselt werden, solange Nigiragi im Maul sitzt.' : 'Dondozo can no longer switch out while Tatsugiri is inside.'}</small>
+            </div>`;
+    }
+
     // Stats table for the detail view: species base · Lv50 · used (top build
     // of the selected format) · range.
     function detailStatsTable(e, block) {
@@ -1778,6 +1810,7 @@
                     <h4 class="sqp-d-sec-title">${escapeHtml(l.secStats)}</h4>
                     ${detailStatsTable(e, block)}
                     ${speedTierRow(e, topBuildFinal(e, block))}
+                    ${nigiragiKasten(e, topBuildFinal(e, block))}
                 </div>
                 ${viaBaseNote(e)}
                 ${herkunftHtml(e)}

@@ -13733,7 +13733,7 @@ SLG,24,302162,unique,Palkia
 SLG,25,302163,unique,Manaphy
 SLG,26,302164,unique,Keldeo
 SLG,27,302165,unique,Shining Volcanion
-SLG,28,302166,unique,Pikachu
+SLG,28,302166,priced-by-date(1↔2),Pikachu
 SLG,30,302168,unique,Voltorb
 SLG,31,302169,unique,Electrode
 SLG,32,302170,live-verified,Raikou

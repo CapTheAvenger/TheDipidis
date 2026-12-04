@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "erzeugt_am": "2026-12-04T03:45:09Z",
+  "erzeugt_am": "2026-12-04T07:00:37Z",
   "id": "hide-n-sneak",
   "quelle": "data/ (Turnierdaten), erzeugt von scripts/masterclass_zahlen_nachziehen.py und scripts/masterclass_listen_nachziehen.py"
  },
@@ -1539,20 +1539,20 @@
    }
   ],
   "liste_online": {
-   "bilanz": "5-0-0",
-   "datum": "27.11.2026",
+   "bilanz": "8-2-0",
+   "datum": "01.12.2026",
    "karten": [
     [
      4,
-     "Poltchageist",
+     "Shuppet",
      "PBL",
-     "5"
+     "33"
     ],
     [
-     2,
-     "Sinistcha",
+     3,
+     "Banette",
      "PBL",
-     "6"
+     "34"
     ],
     [
      4,
@@ -1562,18 +1562,6 @@
     ],
     [
      3,
-     "Shuppet",
-     "PBL",
-     "33"
-    ],
-    [
-     4,
-     "Banette",
-     "PBL",
-     "34"
-    ],
-    [
-     2,
      "Dunsparce",
      "JTG",
      "120"
@@ -1591,22 +1579,34 @@
      "121"
     ],
     [
+     3,
+     "Poltchageist",
+     "PBL",
+     "5"
+    ],
+    [
      2,
+     "Sinistcha",
+     "PBL",
+     "6"
+    ],
+    [
+     1,
      "Lillie's Clefairy ex",
      "JTG",
      "56"
     ],
     [
      1,
-     "Bloodmoon Ursaluna ex",
-     "TWM",
-     "141"
-    ],
-    [
-     1,
      "Latias ex",
      "SSP",
      "76"
+    ],
+    [
+     1,
+     "Bloodmoon Ursaluna ex",
+     "TWM",
+     "141"
     ],
     [
      4,
@@ -1627,16 +1627,10 @@
      "114"
     ],
     [
-     2,
-     "Explorer's Guidance",
-     "TEF",
-     "147"
-    ],
-    [
-     4,
-     "Ultra Ball",
-     "MEG",
-     "131"
+     1,
+     "Naveen",
+     "POR",
+     "79"
     ],
     [
      4,
@@ -1645,10 +1639,22 @@
      "81"
     ],
     [
+     4,
+     "Ultra Ball",
+     "MEG",
+     "131"
+    ],
+    [
      3,
      "Night Stretcher",
      "ASC",
      "196"
+    ],
+    [
+     2,
+     "Buddy-Buddy Poffin",
+     "TEF",
+     "144"
     ],
     [
      3,
@@ -1676,9 +1682,9 @@
     ]
    ],
    "platz": 1,
-   "spieler": "Ethan Schott",
-   "turnier": "Torneo Relámpago ⚡ #94 PTCG Live (25 CODES)",
-   "von": 97
+   "spieler": "pepitojr2",
+   "turnier": "Nightshades Monday Cup 8 (75 Codes)",
+   "von": 83
   },
   "listen_vor_ort": [
    {
@@ -1987,14 +1993,14 @@
   "name": "Dhelmise",
   "online": {
    "anteil": "2,62",
-   "anteil14": "2,69",
+   "anteil14": "2,62",
    "bilanz": [
     611,
     740,
     6
    ],
    "bis": "04.12.2026",
-   "fenster14": "17.11.–01.12.2026",
+   "fenster14": "20.11.–04.12.2026",
    "format": "TEF–DLR",
    "kurz_anteil": "2,54",
    "kurz_bilanz": [

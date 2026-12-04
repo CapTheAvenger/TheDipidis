@@ -1,7 +1,7 @@
 {
  "_meta": {
   "title": "Letztes Major — Teams zum Nachbauen",
-  "erzeugt_am": "2026-12-01",
+  "erzeugt_am": "2026-12-04",
   "quelle": "https://victoryroad.pro/2027-season-calendar/",
   "quelle_pastes": "https://www.vrpastes.com/",
   "tiefe": 32,
@@ -12,10 +12,10 @@
     "beginn": "2026-11-28",
     "ende": "2026-11-29",
     "format": "M-C OTS",
-    "sieger": "Sign-ups are closed ! All info here !",
-    "platzierungen_gesamt": 141,
+    "sieger": "Koen van Cann",
+    "platzierungen_gesamt": 161,
     "mit_replica_code": 0,
-    "mit_ots": 141,
+    "mit_ots": 161,
     "gezogen": 32
    }
   ],
@@ -264,6 +264,480 @@
    "turnier": "Stuttgart Regional",
    "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
    "turnier_datum": "2026-11-29",
+   "platz": 1,
+   "swiss": "7-0",
+   "trainer": "Matteo B.",
+   "trainer_tag": "",
+   "preis": "2027 Worlds $1,000 350 CP",
+   "replica_code": "",
+   "ots_url": "https://vrpastes.com/vzI4cecf",
+   "paste_id": "vzI4cecf",
+   "team_name": "Matteo B.'s Stuttgart Regional Championships Open Team List",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Delphox Mega",
+    "Garchomp Mega Z",
+    "Torkoal",
+    "Farigiraf",
+    "Sylveon",
+    "Venusaur"
+   ],
+   "pokemon": [
+    {
+     "name": "Delphox",
+     "name_de": "Fennexis",
+     "item": "Delphoxite",
+     "item_de": "Fennexisnit",
+     "ability": "Blaze",
+     "ability_de": "Großbrand",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Heat Wave",
+      "Psychic",
+      "Encore",
+      "Protect"
+     ],
+     "moves_de": [
+      "Hitzewelle",
+      "Psychokinese",
+      "Zugabe",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fire",
+      "Psychic"
+     ],
+     "base_stats": {
+      "hp": 75,
+      "atk": 69,
+      "def": 72,
+      "spa": 114,
+      "spd": 100,
+      "spe": 104
+     },
+     "evs": ""
+    },
+    {
+     "name": "Sylveon",
+     "name_de": "Feelinara",
+     "item": "Fairy Feather",
+     "item_de": "Feendaune",
+     "ability": "Pixilate",
+     "ability_de": "Feenschicht",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Hyper Voice",
+      "Quick Attack",
+      "Yawn",
+      "Protect"
+     ],
+     "moves_de": [
+      "Schallwelle",
+      "Ruckzuckhieb",
+      "Gähner",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 65,
+      "def": 65,
+      "spa": 110,
+      "spd": 130,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Farigiraf",
+     "name_de": "Farigiraf",
+     "item": "Sitrus Berry",
+     "item_de": "Tsitrubeere",
+     "ability": "Armor Tail",
+     "ability_de": "Schweifrüstung",
+     "nature": "Calm",
+     "nature_de": "Still",
+     "moves": [
+      "Psychic",
+      "Helping Hand",
+      "Trick Room",
+      "Protect"
+     ],
+     "moves_de": [
+      "Psychokinese",
+      "Rechte Hand",
+      "Bizarroraum",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Normal",
+      "Psychic"
+     ],
+     "base_stats": {
+      "hp": 120,
+      "atk": 90,
+      "def": 70,
+      "spa": 110,
+      "spd": 70,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Garchomp",
+     "name_de": "Knakrack",
+     "item": "Garchompite Z",
+     "item_de": "Knakracknit Z",
+     "ability": "Rough Skin",
+     "ability_de": "Rauhaut",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Draco Meteor",
+      "Earth Power",
+      "Power Gem",
+      "Protect"
+     ],
+     "moves_de": [
+      "Draco Meteor",
+      "Erdkräfte",
+      "Juwelenkraft",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Dragon",
+      "Ground"
+     ],
+     "base_stats": {
+      "hp": 108,
+      "atk": 130,
+      "def": 95,
+      "spa": 80,
+      "spd": 85,
+      "spe": 102
+     },
+     "evs": ""
+    },
+    {
+     "name": "Torkoal",
+     "name_de": "Qurtel",
+     "item": "Charcoal",
+     "item_de": "Holzkohle",
+     "ability": "Drought",
+     "ability_de": "Dürre",
+     "nature": "Quiet",
+     "nature_de": "Ruhig",
+     "moves": [
+      "Eruption",
+      "Weather Ball",
+      "Helping Hand",
+      "Protect"
+     ],
+     "moves_de": [
+      "Eruption",
+      "Meteorologe",
+      "Rechte Hand",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fire"
+     ],
+     "base_stats": {
+      "hp": 70,
+      "atk": 85,
+      "def": 140,
+      "spa": 85,
+      "spd": 70,
+      "spe": 20
+     },
+     "evs": ""
+    },
+    {
+     "name": "Venusaur",
+     "name_de": "Bisaflor",
+     "item": "Focus Sash",
+     "item_de": "Fokusgurt",
+     "ability": "Chlorophyll",
+     "ability_de": "Chlorophyll",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Leaf Storm",
+      "Sludge Bomb",
+      "Sleep Powder",
+      "Protect"
+     ],
+     "moves_de": [
+      "Blättersturm",
+      "Matschbombe",
+      "Schlafpuder",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Grass",
+      "Poison"
+     ],
+     "base_stats": {
+      "hp": 80,
+      "atk": 82,
+      "def": 83,
+      "spa": 100,
+      "spd": 100,
+      "spe": 80
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 2
+  },
+  {
+   "turnier": "Stuttgart Regional",
+   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
+   "turnier_datum": "2026-11-29",
+   "platz": 1,
+   "swiss": "5-0",
+   "trainer": "Magnus K.",
+   "trainer_tag": "",
+   "preis": "2027 Worlds $1,000 350 CP",
+   "replica_code": "",
+   "ots_url": "https://vrpastes.com/cTmtIRBB",
+   "paste_id": "cTmtIRBB",
+   "team_name": "Magnus K.'s Stuttgart Regional Championships Open Team List",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Charizard Mega Y",
+    "Glimmora Mega",
+    "Basculegion",
+    "Kingambit",
+    "Whimsicott",
+    "Garchomp"
+   ],
+   "pokemon": [
+    {
+     "name": "Garchomp",
+     "name_de": "Knakrack",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Rough Skin",
+     "ability_de": "Rauhaut",
+     "nature": "Jolly",
+     "nature_de": "Froh",
+     "moves": [
+      "Protect",
+      "Earthquake",
+      "Dragon Claw",
+      "Rock Slide"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Erdbeben",
+      "Drachenklaue",
+      "Steinhagel"
+     ],
+     "typen": [
+      "Dragon",
+      "Ground"
+     ],
+     "base_stats": {
+      "hp": 108,
+      "atk": 130,
+      "def": 95,
+      "spa": 80,
+      "spd": 85,
+      "spe": 102
+     },
+     "evs": ""
+    },
+    {
+     "name": "Charizard",
+     "name_de": "Glurak",
+     "item": "Charizardite Y",
+     "item_de": "Gluraknit Y",
+     "ability": "Blaze",
+     "ability_de": "Großbrand",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Heat Wave",
+      "Weather Ball",
+      "Solar Beam",
+      "Protect"
+     ],
+     "moves_de": [
+      "Hitzewelle",
+      "Meteorologe",
+      "Solarstrahl",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fire",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 78,
+      "atk": 84,
+      "def": 78,
+      "spa": 109,
+      "spd": 85,
+      "spe": 100
+     },
+     "evs": ""
+    },
+    {
+     "name": "Basculegion",
+     "name_de": "Salmagnis",
+     "item": "Mystic Water",
+     "item_de": "Zauberwasser",
+     "ability": "Adaptability",
+     "ability_de": "Anpassung",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Protect",
+      "Wave Crash",
+      "Last Respects",
+      "Aqua Jet"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Wellentackle",
+      "Letzte Ehre",
+      "Wasserdüse"
+     ],
+     "typen": [
+      "Water",
+      "Ghost"
+     ],
+     "base_stats": {
+      "hp": 120,
+      "atk": 112,
+      "def": 65,
+      "spa": 80,
+      "spd": 75,
+      "spe": 78
+     },
+     "evs": ""
+    },
+    {
+     "name": "Glimmora",
+     "name_de": "Lumiflora",
+     "item": "Glimmoranite",
+     "item_de": "Lumifloranit",
+     "ability": "Toxic Debris",
+     "ability_de": "Giftbelag",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Sludge Bomb",
+      "Power Gem",
+      "Earth Power",
+      "Spiky Shield"
+     ],
+     "moves_de": [
+      "Matschbombe",
+      "Juwelenkraft",
+      "Erdkräfte",
+      "Schutzstacheln"
+     ],
+     "typen": [
+      "Rock",
+      "Poison"
+     ],
+     "base_stats": {
+      "hp": 83,
+      "atk": 55,
+      "def": 90,
+      "spa": 130,
+      "spd": 81,
+      "spe": 86
+     },
+     "evs": ""
+    },
+    {
+     "name": "Kingambit",
+     "name_de": "Gladimperio",
+     "item": "Occa Berry",
+     "item_de": "Koakobeere",
+     "ability": "Defiant",
+     "ability_de": "Siegeswille",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Kowtow Cleave",
+      "Sucker Punch",
+      "Low Kick",
+      "Iron Head"
+     ],
+     "moves_de": [
+      "Kniefallspalter",
+      "Tiefschlag",
+      "Fußkick",
+      "Eisenschädel"
+     ],
+     "typen": [
+      "Dark",
+      "Steel"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 135,
+      "def": 120,
+      "spa": 60,
+      "spd": 85,
+      "spe": 50
+     },
+     "evs": ""
+    },
+    {
+     "name": "Whimsicott",
+     "name_de": "Elfun",
+     "item": "Focus Sash",
+     "item_de": "Fokusgurt",
+     "ability": "Prankster",
+     "ability_de": "Strolch",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Encore",
+      "Tailwind",
+      "Moonblast",
+      "Protect"
+     ],
+     "moves_de": [
+      "Zugabe",
+      "Rückenwind",
+      "Mondgewalt",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Grass",
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 60,
+      "atk": 67,
+      "def": 85,
+      "spa": 77,
+      "spd": 75,
+      "spe": 116
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 3
+  },
+  {
+   "turnier": "Stuttgart Regional",
+   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
+   "turnier_datum": "2026-11-29",
    "platz": 2,
    "swiss": "10-2",
    "trainer": "Frederik Høj Nielsen",
@@ -496,7 +970,480 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 2
+   "rank": 4
+  },
+  {
+   "turnier": "Stuttgart Regional",
+   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
+   "turnier_datum": "2026-11-29",
+   "platz": 2,
+   "swiss": "5-2",
+   "trainer": "Emery P.",
+   "trainer_tag": "",
+   "preis": "$750 325 CP",
+   "replica_code": "",
+   "ots_url": "https://vrpastes.com/stTZHToC",
+   "paste_id": "stTZHToC",
+   "team_name": "Emery P.'s Stuttgart Regional Championships Open Team List",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Charizard Mega Y",
+    "Floette Mega",
+    "Incineroar",
+    "Annihilape",
+    "Espathra",
+    "Rillaboom"
+   ],
+   "pokemon": [
+    {
+     "name": "Rillaboom",
+     "name_de": "Gortrom",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Grassy Surge",
+     "ability_de": "Gras-Erzeuger",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Wood Hammer",
+      "Grassy Glide",
+      "High Horsepower",
+      "Fake Out"
+     ],
+     "moves_de": [
+      "Holzhammer",
+      "Grasrutsche",
+      "Pferdestärke",
+      "Mogelhieb"
+     ],
+     "typen": [
+      "Grass"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 125,
+      "def": 90,
+      "spa": 60,
+      "spd": 70,
+      "spe": 85
+     },
+     "evs": ""
+    },
+    {
+     "name": "Floette-Eternal",
+     "name_de": "Floette [Ewigblütler]",
+     "item": "Floettite",
+     "item_de": "Floetteonit",
+     "ability": "Flower Veil",
+     "ability_de": "Blütenhülle",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Draining Kiss",
+      "Dazzling Gleam",
+      "Calm Mind",
+      "Protect"
+     ],
+     "moves_de": [
+      "Diebeskuss",
+      "Zauberschein",
+      "Gedankengut",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 74,
+      "atk": 65,
+      "def": 67,
+      "spa": 125,
+      "spd": 128,
+      "spe": 92
+     },
+     "evs": ""
+    },
+    {
+     "name": "Incineroar",
+     "name_de": "Fuegro",
+     "item": "Sitrus Berry",
+     "item_de": "Tsitrubeere",
+     "ability": "Intimidate",
+     "ability_de": "Bedroher",
+     "nature": "Impish",
+     "nature_de": "Pfiffig",
+     "moves": [
+      "Flare Blitz",
+      "Roar",
+      "Parting Shot",
+      "Fake Out"
+     ],
+     "moves_de": [
+      "Flammenblitz",
+      "Brüller",
+      "Abgangstirade",
+      "Mogelhieb"
+     ],
+     "typen": [
+      "Fire",
+      "Dark"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 115,
+      "def": 90,
+      "spa": 80,
+      "spd": 90,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Espathra",
+     "name_de": "Psiopatra",
+     "item": "Grassy Seed",
+     "item_de": "Gras-Samen",
+     "ability": "Speed Boost",
+     "ability_de": "Temposchub",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Lumina Crash",
+      "Baton Pass",
+      "Calm Mind",
+      "Protect"
+     ],
+     "moves_de": [
+      "Lichteinschlag",
+      "Stafette",
+      "Gedankengut",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Psychic"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 60,
+      "def": 60,
+      "spa": 101,
+      "spd": 60,
+      "spe": 105
+     },
+     "evs": ""
+    },
+    {
+     "name": "Annihilape",
+     "name_de": "Epitaff",
+     "item": "Choice Scarf",
+     "item_de": "Wahlschal",
+     "ability": "Defiant",
+     "ability_de": "Siegeswille",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Close Combat",
+      "Phantom Force",
+      "Ice Punch",
+      "Rock Slide"
+     ],
+     "moves_de": [
+      "Nahkampf",
+      "Phantomkraft",
+      "Eishieb",
+      "Steinhagel"
+     ],
+     "typen": [
+      "Fighting",
+      "Ghost"
+     ],
+     "base_stats": {
+      "hp": 110,
+      "atk": 115,
+      "def": 80,
+      "spa": 50,
+      "spd": 90,
+      "spe": 90
+     },
+     "evs": ""
+    },
+    {
+     "name": "Charizard",
+     "name_de": "Glurak",
+     "item": "Charizardite Y",
+     "item_de": "Gluraknit Y",
+     "ability": "Blaze",
+     "ability_de": "Großbrand",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Heat Wave",
+      "Weather Ball",
+      "Roost",
+      "Protect"
+     ],
+     "moves_de": [
+      "Hitzewelle",
+      "Meteorologe",
+      "Ruheort",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fire",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 78,
+      "atk": 84,
+      "def": 78,
+      "spa": 109,
+      "spd": 85,
+      "spe": 100
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 5
+  },
+  {
+   "turnier": "Stuttgart Regional",
+   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
+   "turnier_datum": "2026-11-29",
+   "platz": 2,
+   "swiss": "4-1",
+   "trainer": "Maximilian S.",
+   "trainer_tag": "",
+   "preis": "$750 325 CP",
+   "replica_code": "",
+   "ots_url": "https://vrpastes.com/sK1EQ4w9",
+   "paste_id": "sK1EQ4w9",
+   "team_name": "Maximilian S.'s Stuttgart Regional Championships Open Team List",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Gardevoir Mega",
+    "Basculegion",
+    "Arcanine Hisui",
+    "Whimsicott",
+    "Kommo O",
+    "Indeedee F"
+   ],
+   "pokemon": [
+    {
+     "name": "Basculegion",
+     "name_de": "Salmagnis",
+     "item": "Mystic Water",
+     "item_de": "Zauberwasser",
+     "ability": "Adaptability",
+     "ability_de": "Anpassung",
+     "nature": "Jolly",
+     "nature_de": "Froh",
+     "moves": [
+      "Last Respects",
+      "Wave Crash",
+      "Aqua Jet",
+      "Protect"
+     ],
+     "moves_de": [
+      "Letzte Ehre",
+      "Wellentackle",
+      "Wasserdüse",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Water",
+      "Ghost"
+     ],
+     "base_stats": {
+      "hp": 120,
+      "atk": 112,
+      "def": 65,
+      "spa": 80,
+      "spd": 75,
+      "spe": 78
+     },
+     "evs": ""
+    },
+    {
+     "name": "Kommo-o",
+     "name_de": "Grandiras",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Soundproof",
+     "ability_de": "Lärmschutz",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Clanging Scales",
+      "Flamethrower",
+      "Aura Sphere",
+      "Protect"
+     ],
+     "moves_de": [
+      "Schuppenrasseln",
+      "Flammenwurf",
+      "Aurasphäre",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Dragon",
+      "Fighting"
+     ],
+     "base_stats": {
+      "hp": 75,
+      "atk": 110,
+      "def": 125,
+      "spa": 100,
+      "spd": 105,
+      "spe": 85
+     },
+     "evs": ""
+    },
+    {
+     "name": "Whimsicott",
+     "name_de": "Elfun",
+     "item": "Occa Berry",
+     "item_de": "Koakobeere",
+     "ability": "Prankster",
+     "ability_de": "Strolch",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Tailwind",
+      "Protect",
+      "Encore",
+      "Moonblast"
+     ],
+     "moves_de": [
+      "Rückenwind",
+      "Schutzschild",
+      "Zugabe",
+      "Mondgewalt"
+     ],
+     "typen": [
+      "Grass",
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 60,
+      "atk": 67,
+      "def": 85,
+      "spa": 77,
+      "spd": 75,
+      "spe": 116
+     },
+     "evs": ""
+    },
+    {
+     "name": "Arcanine-Hisui",
+     "name_de": "Arkani [Hisui-Form]",
+     "item": "Focus Sash",
+     "item_de": "Fokusgurt",
+     "ability": "Rock Head",
+     "ability_de": "Steinhaupt",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Flare Blitz",
+      "Head Smash",
+      "Extreme Speed",
+      "Protect"
+     ],
+     "moves_de": [
+      "Flammenblitz",
+      "Kopfstoß",
+      "Turbotempo",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fire",
+      "Rock"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 115,
+      "def": 80,
+      "spa": 95,
+      "spd": 80,
+      "spe": 90
+     },
+     "evs": ""
+    },
+    {
+     "name": "Indeedee-F",
+     "name_de": "Servol [Weiblich]",
+     "item": "Psychic Seed",
+     "item_de": "Psycho-Samen",
+     "ability": "Psychic Surge",
+     "ability_de": "Psycho-Erzeuger",
+     "nature": "Bold",
+     "nature_de": "Kühn",
+     "moves": [
+      "Follow Me",
+      "Helping Hand",
+      "Trick Room",
+      "Psychic"
+     ],
+     "moves_de": [
+      "Spotlight",
+      "Rechte Hand",
+      "Bizarroraum",
+      "Psychokinese"
+     ],
+     "typen": [
+      "Psychic",
+      "Normal"
+     ],
+     "base_stats": {
+      "hp": 70,
+      "atk": 55,
+      "def": 65,
+      "spa": 95,
+      "spd": 105,
+      "spe": 85
+     },
+     "evs": ""
+    },
+    {
+     "name": "Gardevoir",
+     "name_de": "Guardevoir",
+     "item": "Gardevoirite",
+     "item_de": "Guardevoirnit",
+     "ability": "Trace",
+     "ability_de": "Erfassen",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Protect",
+      "Hyper Voice",
+      "Expanding Force",
+      "Thunderbolt"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Schallwelle",
+      "Flächenmacht",
+      "Donnerblitz"
+     ],
+     "typen": [
+      "Psychic",
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 68,
+      "atk": 65,
+      "def": 65,
+      "spa": 125,
+      "spd": 115,
+      "spe": 80
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 6
   },
   {
    "turnier": "Stuttgart Regional",
@@ -732,7 +1679,481 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 3
+   "rank": 7
+  },
+  {
+   "turnier": "Stuttgart Regional",
+   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
+   "turnier_datum": "2026-11-29",
+   "platz": 3,
+   "swiss": "6-1",
+   "trainer": "Léo F.",
+   "trainer_tag": "",
+   "preis": "$500 300 CP",
+   "replica_code": "",
+   "ots_url": "https://vrpastes.com/rAjwZjbs",
+   "paste_id": "rAjwZjbs",
+   "team_name": "Leo F.'s Stuttgart Regional Championships Open Team List",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Froslass Mega",
+    "Garchomp Mega Z",
+    "Kingambit",
+    "Sneasler",
+    "Toxapex",
+    "Rillaboom"
+   ],
+   "pokemon": [
+    {
+     "name": "Toxapex",
+     "name_de": "Aggrostella",
+     "item": "Leftovers",
+     "item_de": "Überreste",
+     "ability": "Regenerator",
+     "ability_de": "Belebekraft",
+     "nature": "Relaxed",
+     "nature_de": "Locker",
+     "moves": [
+      "Infestation",
+      "Toxic",
+      "Wide Guard",
+      "Baneful Bunker"
+     ],
+     "moves_de": [
+      "Plage",
+      "Toxin",
+      "Rundumschutz",
+      "Bunker"
+     ],
+     "typen": [
+      "Poison",
+      "Water"
+     ],
+     "base_stats": {
+      "hp": 50,
+      "atk": 63,
+      "def": 152,
+      "spa": 53,
+      "spd": 142,
+      "spe": 35
+     },
+     "evs": ""
+    },
+    {
+     "name": "Kingambit",
+     "name_de": "Gladimperio",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Defiant",
+     "ability_de": "Siegeswille",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Kowtow Cleave",
+      "Sucker Punch",
+      "Swords Dance",
+      "Protect"
+     ],
+     "moves_de": [
+      "Kniefallspalter",
+      "Tiefschlag",
+      "Schwerttanz",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Dark",
+      "Steel"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 135,
+      "def": 120,
+      "spa": 60,
+      "spd": 85,
+      "spe": 50
+     },
+     "evs": ""
+    },
+    {
+     "name": "Rillaboom",
+     "name_de": "Gortrom",
+     "item": "Miracle Seed",
+     "item_de": "Wundersaat",
+     "ability": "Grassy Surge",
+     "ability_de": "Gras-Erzeuger",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Wood Hammer",
+      "Grassy Glide",
+      "High Horsepower",
+      "Fake Out"
+     ],
+     "moves_de": [
+      "Holzhammer",
+      "Grasrutsche",
+      "Pferdestärke",
+      "Mogelhieb"
+     ],
+     "typen": [
+      "Grass"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 125,
+      "def": 90,
+      "spa": 60,
+      "spd": 70,
+      "spe": 85
+     },
+     "evs": ""
+    },
+    {
+     "name": "Froslass",
+     "name_de": "Frosdedje",
+     "item": "Froslassite",
+     "item_de": "Frosdedjenit",
+     "ability": "Cursed Body",
+     "ability_de": "Tastfluch",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Blizzard",
+      "Shadow Ball",
+      "Aurora Veil",
+      "Protect"
+     ],
+     "moves_de": [
+      "Blizzard",
+      "Spukball",
+      "Auroraschleier",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Ice",
+      "Ghost"
+     ],
+     "base_stats": {
+      "hp": 70,
+      "atk": 80,
+      "def": 70,
+      "spa": 80,
+      "spd": 70,
+      "spe": 110
+     },
+     "evs": ""
+    },
+    {
+     "name": "Sneasler",
+     "name_de": "Snieboss",
+     "item": "White Herb",
+     "item_de": "Schlohkraut",
+     "ability": "Unburden",
+     "ability_de": "Entlastung",
+     "nature": "Jolly",
+     "nature_de": "Froh",
+     "moves": [
+      "Dire Claw",
+      "Close Combat",
+      "Fake Out",
+      "Protect"
+     ],
+     "moves_de": [
+      "Unheilsklauen",
+      "Nahkampf",
+      "Mogelhieb",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fighting",
+      "Poison"
+     ],
+     "base_stats": {
+      "hp": 80,
+      "atk": 130,
+      "def": 60,
+      "spa": 40,
+      "spd": 80,
+      "spe": 120
+     },
+     "evs": ""
+    },
+    {
+     "name": "Garchomp",
+     "name_de": "Knakrack",
+     "item": "Garchompite Z",
+     "item_de": "Knakracknit Z",
+     "ability": "Rough Skin",
+     "ability_de": "Rauhaut",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Draco Meteor",
+      "Power Gem",
+      "Earth Power",
+      "Protect"
+     ],
+     "moves_de": [
+      "Draco Meteor",
+      "Juwelenkraft",
+      "Erdkräfte",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Dragon",
+      "Ground"
+     ],
+     "base_stats": {
+      "hp": 108,
+      "atk": 130,
+      "def": 95,
+      "spa": 80,
+      "spd": 85,
+      "spe": 102
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 8
+  },
+  {
+   "turnier": "Stuttgart Regional",
+   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
+   "turnier_datum": "2026-11-29",
+   "platz": 3,
+   "swiss": "3-2",
+   "trainer": "Zachary B.",
+   "trainer_tag": "",
+   "preis": "$500 300 CP",
+   "replica_code": "",
+   "ots_url": "https://vrpastes.com/q6NjvVIs",
+   "paste_id": "q6NjvVIs",
+   "team_name": "Zachary B.'s Stuttgart Regional Championships Open Team List",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Froslass Mega",
+    "Scovillain Mega",
+    "Basculegion",
+    "Kingambit",
+    "Sneasler",
+    "Lycanroc Dusk"
+   ],
+   "pokemon": [
+    {
+     "name": "Scovillain",
+     "name_de": "Halupenjo",
+     "item": "Scovillainite",
+     "item_de": "Halupenjonit",
+     "ability": "Moody",
+     "ability_de": "Gefühlswippe",
+     "nature": "Bold",
+     "nature_de": "Kühn",
+     "moves": [
+      "Overheat",
+      "Rage Powder",
+      "Giga Drain",
+      "Protect"
+     ],
+     "moves_de": [
+      "Hitzekoller",
+      "Wutpulver",
+      "Gigasauger",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Grass",
+      "Fire"
+     ],
+     "base_stats": {
+      "hp": 65,
+      "atk": 108,
+      "def": 65,
+      "spa": 108,
+      "spd": 65,
+      "spe": 75
+     },
+     "evs": ""
+    },
+    {
+     "name": "Froslass",
+     "name_de": "Frosdedje",
+     "item": "Froslassite",
+     "item_de": "Frosdedjenit",
+     "ability": "Cursed Body",
+     "ability_de": "Tastfluch",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Blizzard",
+      "Shadow Ball",
+      "Aurora Veil",
+      "Protect"
+     ],
+     "moves_de": [
+      "Blizzard",
+      "Spukball",
+      "Auroraschleier",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Ice",
+      "Ghost"
+     ],
+     "base_stats": {
+      "hp": 70,
+      "atk": 80,
+      "def": 70,
+      "spa": 80,
+      "spd": 70,
+      "spe": 110
+     },
+     "evs": ""
+    },
+    {
+     "name": "Lycanroc-Dusk",
+     "name_de": "Wolwerock [Zwielichtform]",
+     "item": "Focus Sash",
+     "item_de": "Fokusgurt",
+     "ability": "Tough Claws",
+     "ability_de": "Krallenwucht",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Rock Slide",
+      "Close Combat",
+      "Accelerock",
+      "Protect"
+     ],
+     "moves_de": [
+      "Steinhagel",
+      "Nahkampf",
+      "Turbofelsen",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Rock"
+     ],
+     "base_stats": {
+      "hp": 75,
+      "atk": 117,
+      "def": 65,
+      "spa": 55,
+      "spd": 65,
+      "spe": 110
+     },
+     "evs": ""
+    },
+    {
+     "name": "Sneasler",
+     "name_de": "Snieboss",
+     "item": "White Herb",
+     "item_de": "Schlohkraut",
+     "ability": "Unburden",
+     "ability_de": "Entlastung",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Dire Claw",
+      "Close Combat",
+      "Fake Out",
+      "Protect"
+     ],
+     "moves_de": [
+      "Unheilsklauen",
+      "Nahkampf",
+      "Mogelhieb",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fighting",
+      "Poison"
+     ],
+     "base_stats": {
+      "hp": 80,
+      "atk": 130,
+      "def": 60,
+      "spa": 40,
+      "spd": 80,
+      "spe": 120
+     },
+     "evs": ""
+    },
+    {
+     "name": "Basculegion",
+     "name_de": "Salmagnis",
+     "item": "Sitrus Berry",
+     "item_de": "Tsitrubeere",
+     "ability": "Adaptability",
+     "ability_de": "Anpassung",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Wave Crash",
+      "Last Respects",
+      "Aqua Jet",
+      "Protect"
+     ],
+     "moves_de": [
+      "Wellentackle",
+      "Letzte Ehre",
+      "Wasserdüse",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Water",
+      "Ghost"
+     ],
+     "base_stats": {
+      "hp": 120,
+      "atk": 112,
+      "def": 65,
+      "spa": 80,
+      "spd": 75,
+      "spe": 78
+     },
+     "evs": ""
+    },
+    {
+     "name": "Kingambit",
+     "name_de": "Gladimperio",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Defiant",
+     "ability_de": "Siegeswille",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Kowtow Cleave",
+      "Swords Dance",
+      "Sucker Punch",
+      "Protect"
+     ],
+     "moves_de": [
+      "Kniefallspalter",
+      "Schwerttanz",
+      "Tiefschlag",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Dark",
+      "Steel"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 135,
+      "def": 120,
+      "spa": 60,
+      "spd": 85,
+      "spe": 50
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 9
   },
   {
    "turnier": "Stuttgart Regional",
@@ -969,7 +2390,481 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 4
+   "rank": 10
+  },
+  {
+   "turnier": "Stuttgart Regional",
+   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
+   "turnier_datum": "2026-11-29",
+   "platz": 4,
+   "swiss": "5-2",
+   "trainer": "Leon M.",
+   "trainer_tag": "",
+   "preis": "$500 300 CP",
+   "replica_code": "",
+   "ots_url": "https://vrpastes.com/rEfP9CCa",
+   "paste_id": "rEfP9CCa",
+   "team_name": "Leon M.'s Stuttgart Regional Championships Open Team List",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Charizard Mega Y",
+    "Salamence Mega",
+    "Basculegion",
+    "Kingambit",
+    "Sneasler",
+    "Whimsicott"
+   ],
+   "pokemon": [
+    {
+     "name": "Whimsicott",
+     "name_de": "Elfun",
+     "item": "Focus Sash",
+     "item_de": "Fokusgurt",
+     "ability": "Prankster",
+     "ability_de": "Strolch",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Protect",
+      "Encore",
+      "Moonblast",
+      "Tailwind"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Zugabe",
+      "Mondgewalt",
+      "Rückenwind"
+     ],
+     "typen": [
+      "Grass",
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 60,
+      "atk": 67,
+      "def": 85,
+      "spa": 77,
+      "spd": 75,
+      "spe": 116
+     },
+     "evs": ""
+    },
+    {
+     "name": "Kingambit",
+     "name_de": "Gladimperio",
+     "item": "Chople Berry",
+     "item_de": "Rospelbeere",
+     "ability": "Defiant",
+     "ability_de": "Siegeswille",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Sucker Punch",
+      "Iron Head",
+      "Kowtow Cleave",
+      "Low Kick"
+     ],
+     "moves_de": [
+      "Tiefschlag",
+      "Eisenschädel",
+      "Kniefallspalter",
+      "Fußkick"
+     ],
+     "typen": [
+      "Dark",
+      "Steel"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 135,
+      "def": 120,
+      "spa": 60,
+      "spd": 85,
+      "spe": 50
+     },
+     "evs": ""
+    },
+    {
+     "name": "Charizard",
+     "name_de": "Glurak",
+     "item": "Charizardite Y",
+     "item_de": "Gluraknit Y",
+     "ability": "Blaze",
+     "ability_de": "Großbrand",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Heat Wave",
+      "Solar Beam",
+      "Weather Ball",
+      "Protect"
+     ],
+     "moves_de": [
+      "Hitzewelle",
+      "Solarstrahl",
+      "Meteorologe",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fire",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 78,
+      "atk": 84,
+      "def": 78,
+      "spa": 109,
+      "spd": 85,
+      "spe": 100
+     },
+     "evs": ""
+    },
+    {
+     "name": "Sneasler",
+     "name_de": "Snieboss",
+     "item": "White Herb",
+     "item_de": "Schlohkraut",
+     "ability": "Unburden",
+     "ability_de": "Entlastung",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Close Combat",
+      "Gunk Shot",
+      "Rock Slide",
+      "Protect"
+     ],
+     "moves_de": [
+      "Nahkampf",
+      "Mülltreffer",
+      "Steinhagel",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fighting",
+      "Poison"
+     ],
+     "base_stats": {
+      "hp": 80,
+      "atk": 130,
+      "def": 60,
+      "spa": 40,
+      "spd": 80,
+      "spe": 120
+     },
+     "evs": ""
+    },
+    {
+     "name": "Salamence",
+     "name_de": "Brutalanda",
+     "item": "Salamencite",
+     "item_de": "Brutalandanit",
+     "ability": "Intimidate",
+     "ability_de": "Bedroher",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Fire Blast",
+      "Hyper Voice",
+      "Draco Meteor",
+      "Protect"
+     ],
+     "moves_de": [
+      "Feuersturm",
+      "Schallwelle",
+      "Draco Meteor",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Dragon",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 135,
+      "def": 80,
+      "spa": 110,
+      "spd": 80,
+      "spe": 100
+     },
+     "evs": ""
+    },
+    {
+     "name": "Basculegion",
+     "name_de": "Salmagnis",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Adaptability",
+     "ability_de": "Anpassung",
+     "nature": "Jolly",
+     "nature_de": "Froh",
+     "moves": [
+      "Wave Crash",
+      "Last Respects",
+      "Aqua Jet",
+      "Protect"
+     ],
+     "moves_de": [
+      "Wellentackle",
+      "Letzte Ehre",
+      "Wasserdüse",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Water",
+      "Ghost"
+     ],
+     "base_stats": {
+      "hp": 120,
+      "atk": 112,
+      "def": 65,
+      "spa": 80,
+      "spd": 75,
+      "spe": 78
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 11
+  },
+  {
+   "turnier": "Stuttgart Regional",
+   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
+   "turnier_datum": "2026-11-29",
+   "platz": 4,
+   "swiss": "3-2",
+   "trainer": "Èric A.",
+   "trainer_tag": "",
+   "preis": "$500 300 CP",
+   "replica_code": "",
+   "ots_url": "https://vrpastes.com/NwcerVT6",
+   "paste_id": "NwcerVT6",
+   "team_name": "Èric A.'s Stuttgart Regional Championships Open Team List",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Floette Mega",
+    "Salamence Mega",
+    "Basculegion",
+    "Incineroar",
+    "Sneasler",
+    "Rillaboom"
+   ],
+   "pokemon": [
+    {
+     "name": "Floette-Eternal",
+     "name_de": "Floette [Ewigblütler]",
+     "item": "Floettite",
+     "item_de": "Floetteonit",
+     "ability": "Flower Veil",
+     "ability_de": "Blütenhülle",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Moonblast",
+      "Draining Kiss",
+      "Calm Mind",
+      "Protect"
+     ],
+     "moves_de": [
+      "Mondgewalt",
+      "Diebeskuss",
+      "Gedankengut",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 74,
+      "atk": 65,
+      "def": 67,
+      "spa": 125,
+      "spd": 128,
+      "spe": 92
+     },
+     "evs": ""
+    },
+    {
+     "name": "Rillaboom",
+     "name_de": "Gortrom",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Grassy Surge",
+     "ability_de": "Gras-Erzeuger",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Wood Hammer",
+      "Grassy Glide",
+      "Fake Out",
+      "High Horsepower"
+     ],
+     "moves_de": [
+      "Holzhammer",
+      "Grasrutsche",
+      "Mogelhieb",
+      "Pferdestärke"
+     ],
+     "typen": [
+      "Grass"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 125,
+      "def": 90,
+      "spa": 60,
+      "spd": 70,
+      "spe": 85
+     },
+     "evs": ""
+    },
+    {
+     "name": "Salamence",
+     "name_de": "Brutalanda",
+     "item": "Salamencite",
+     "item_de": "Brutalandanit",
+     "ability": "Intimidate",
+     "ability_de": "Bedroher",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Hyper Voice",
+      "Protect",
+      "Draco Meteor",
+      "Tailwind"
+     ],
+     "moves_de": [
+      "Schallwelle",
+      "Schutzschild",
+      "Draco Meteor",
+      "Rückenwind"
+     ],
+     "typen": [
+      "Dragon",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 135,
+      "def": 80,
+      "spa": 110,
+      "spd": 80,
+      "spe": 100
+     },
+     "evs": ""
+    },
+    {
+     "name": "Sneasler",
+     "name_de": "Snieboss",
+     "item": "White Herb",
+     "item_de": "Schlohkraut",
+     "ability": "Unburden",
+     "ability_de": "Entlastung",
+     "nature": "Jolly",
+     "nature_de": "Froh",
+     "moves": [
+      "Close Combat",
+      "Dire Claw",
+      "Fake Out",
+      "Protect"
+     ],
+     "moves_de": [
+      "Nahkampf",
+      "Unheilsklauen",
+      "Mogelhieb",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fighting",
+      "Poison"
+     ],
+     "base_stats": {
+      "hp": 80,
+      "atk": 130,
+      "def": 60,
+      "spa": 40,
+      "spd": 80,
+      "spe": 120
+     },
+     "evs": ""
+    },
+    {
+     "name": "Basculegion",
+     "name_de": "Salmagnis",
+     "item": "Focus Sash",
+     "item_de": "Fokusgurt",
+     "ability": "Adaptability",
+     "ability_de": "Anpassung",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Last Respects",
+      "Liquidation",
+      "Aqua Jet",
+      "Protect"
+     ],
+     "moves_de": [
+      "Letzte Ehre",
+      "Aquadurchstoß",
+      "Wasserdüse",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Water",
+      "Ghost"
+     ],
+     "base_stats": {
+      "hp": 120,
+      "atk": 112,
+      "def": 65,
+      "spa": 80,
+      "spd": 75,
+      "spe": 78
+     },
+     "evs": ""
+    },
+    {
+     "name": "Incineroar",
+     "name_de": "Fuegro",
+     "item": "Sitrus Berry",
+     "item_de": "Tsitrubeere",
+     "ability": "Intimidate",
+     "ability_de": "Bedroher",
+     "nature": "Careful",
+     "nature_de": "Sacht",
+     "moves": [
+      "Flare Blitz",
+      "Taunt",
+      "Fake Out",
+      "Parting Shot"
+     ],
+     "moves_de": [
+      "Flammenblitz",
+      "Verhöhner",
+      "Mogelhieb",
+      "Abgangstirade"
+     ],
+     "typen": [
+      "Fire",
+      "Dark"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 115,
+      "def": 90,
+      "spa": 80,
+      "spd": 90,
+      "spe": 60
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 12
   },
   {
    "turnier": "Stuttgart Regional",
@@ -1206,7 +3101,244 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 5
+   "rank": 13
+  },
+  {
+   "turnier": "Stuttgart Regional",
+   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
+   "turnier_datum": "2026-11-29",
+   "platz": 5,
+   "swiss": "5-2",
+   "trainer": "Dylan W.",
+   "trainer_tag": "",
+   "preis": "280 CP",
+   "replica_code": "",
+   "ots_url": "https://vrpastes.com/pPwIg2ol",
+   "paste_id": "pPwIg2ol",
+   "team_name": "Dylan W.'s Stuttgart Regional Championships Open Team List",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Tyranitar Mega",
+    "Staraptor Mega",
+    "Gholdengo",
+    "Milotic",
+    "Sinistcha",
+    "Excadrill"
+   ],
+   "pokemon": [
+    {
+     "name": "Staraptor",
+     "name_de": "Staraptor",
+     "item": "Staraptite",
+     "item_de": "Staraptornit",
+     "ability": "Intimidate",
+     "ability_de": "Bedroher",
+     "nature": "Jolly",
+     "nature_de": "Froh",
+     "moves": [
+      "Close Combat",
+      "Protect",
+      "Tailwind",
+      "Brave Bird"
+     ],
+     "moves_de": [
+      "Nahkampf",
+      "Schutzschild",
+      "Rückenwind",
+      "Sturzflug"
+     ],
+     "typen": [
+      "Normal",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 85,
+      "atk": 120,
+      "def": 70,
+      "spa": 50,
+      "spd": 60,
+      "spe": 100
+     },
+     "evs": ""
+    },
+    {
+     "name": "Gholdengo",
+     "name_de": "Monetigo",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Good as Gold",
+     "ability_de": "Goldkörper",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Make It Rain",
+      "Shadow Ball",
+      "Protect",
+      "Nasty Plot"
+     ],
+     "moves_de": [
+      "Goldrausch",
+      "Spukball",
+      "Schutzschild",
+      "Ränkeschmied"
+     ],
+     "typen": [
+      "Steel",
+      "Ghost"
+     ],
+     "base_stats": {
+      "hp": 87,
+      "atk": 60,
+      "def": 95,
+      "spa": 133,
+      "spd": 91,
+      "spe": 84
+     },
+     "evs": ""
+    },
+    {
+     "name": "Sinistcha",
+     "name_de": "Fatalitcha",
+     "item": "Rocky Helmet",
+     "item_de": "Beulenhelm",
+     "ability": "Hospitality",
+     "ability_de": "Gastlichkeit",
+     "nature": "Bold",
+     "nature_de": "Kühn",
+     "moves": [
+      "Rage Powder",
+      "Protect",
+      "Matcha Gotcha",
+      "Strength Sap"
+     ],
+     "moves_de": [
+      "Wutpulver",
+      "Schutzschild",
+      "Quirlschuss",
+      "Kraftabsorber"
+     ],
+     "typen": [
+      "Grass",
+      "Ghost"
+     ],
+     "base_stats": {
+      "hp": 71,
+      "atk": 60,
+      "def": 106,
+      "spa": 121,
+      "spd": 80,
+      "spe": 70
+     },
+     "evs": ""
+    },
+    {
+     "name": "Milotic",
+     "name_de": "Milotic",
+     "item": "Rindo Berry",
+     "item_de": "Grindobeere",
+     "ability": "Competitive",
+     "ability_de": "Unbeugsamkeit",
+     "nature": "Calm",
+     "nature_de": "Still",
+     "moves": [
+      "Scald",
+      "Ice Beam",
+      "Icy Wind",
+      "Protect"
+     ],
+     "moves_de": [
+      "Siedewasser",
+      "Eisstrahl",
+      "Eissturm",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Water"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 60,
+      "def": 79,
+      "spa": 100,
+      "spd": 125,
+      "spe": 81
+     },
+     "evs": ""
+    },
+    {
+     "name": "Tyranitar",
+     "name_de": "Despotar",
+     "item": "Tyranitarite",
+     "item_de": "Despotarnit",
+     "ability": "Sand Stream",
+     "ability_de": "Sandsturm",
+     "nature": "Jolly",
+     "nature_de": "Froh",
+     "moves": [
+      "Rock Slide",
+      "Protect",
+      "Dragon Dance",
+      "Knock Off"
+     ],
+     "moves_de": [
+      "Steinhagel",
+      "Schutzschild",
+      "Drachentanz",
+      "Abschlag"
+     ],
+     "typen": [
+      "Rock",
+      "Dark"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 134,
+      "def": 110,
+      "spa": 95,
+      "spd": 100,
+      "spe": 61
+     },
+     "evs": ""
+    },
+    {
+     "name": "Excadrill",
+     "name_de": "Stalobor",
+     "item": "Focus Sash",
+     "item_de": "Fokusgurt",
+     "ability": "Sand Rush",
+     "ability_de": "Sandscharrer",
+     "nature": "Jolly",
+     "nature_de": "Froh",
+     "moves": [
+      "Rock Slide",
+      "High Horsepower",
+      "Protect",
+      "Iron Head"
+     ],
+     "moves_de": [
+      "Steinhagel",
+      "Pferdestärke",
+      "Schutzschild",
+      "Eisenschädel"
+     ],
+     "typen": [
+      "Ground",
+      "Steel"
+     ],
+     "base_stats": {
+      "hp": 110,
+      "atk": 135,
+      "def": 60,
+      "spa": 50,
+      "spd": 65,
+      "spe": 88
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 14
   },
   {
    "turnier": "Stuttgart Regional",
@@ -1443,7 +3575,243 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 6
+   "rank": 15
+  },
+  {
+   "turnier": "Stuttgart Regional",
+   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
+   "turnier_datum": "2026-11-29",
+   "platz": 6,
+   "swiss": "5-2",
+   "trainer": "Jeremi A.",
+   "trainer_tag": "",
+   "preis": "280 CP",
+   "replica_code": "",
+   "ots_url": "https://vrpastes.com/0z7sYHjd",
+   "paste_id": "0z7sYHjd",
+   "team_name": "Jeremi A.'s Stuttgart Regional Championships Open Team List",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Camerupt Mega",
+    "Raichu Mega Y",
+    "Primarina",
+    "Incineroar",
+    "Farigiraf",
+    "Rillaboom"
+   ],
+   "pokemon": [
+    {
+     "name": "Raichu",
+     "name_de": "Raichu",
+     "item": "Raichunite Y",
+     "item_de": "Raichunit Y",
+     "ability": "Lightning Rod",
+     "ability_de": "Blitzfänger",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Protect",
+      "Zap Cannon",
+      "Focus Blast",
+      "Fake Out"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Blitzkanone",
+      "Fokusstoß",
+      "Mogelhieb"
+     ],
+     "typen": [
+      "Electric"
+     ],
+     "base_stats": {
+      "hp": 60,
+      "atk": 90,
+      "def": 55,
+      "spa": 90,
+      "spd": 80,
+      "spe": 110
+     },
+     "evs": ""
+    },
+    {
+     "name": "Farigiraf",
+     "name_de": "Farigiraf",
+     "item": "Sitrus Berry",
+     "item_de": "Tsitrubeere",
+     "ability": "Armor Tail",
+     "ability_de": "Schweifrüstung",
+     "nature": "Calm",
+     "nature_de": "Still",
+     "moves": [
+      "Protect",
+      "Psychic",
+      "Helping Hand",
+      "Trick Room"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Psychokinese",
+      "Rechte Hand",
+      "Bizarroraum"
+     ],
+     "typen": [
+      "Normal",
+      "Psychic"
+     ],
+     "base_stats": {
+      "hp": 120,
+      "atk": 90,
+      "def": 70,
+      "spa": 110,
+      "spd": 70,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Primarina",
+     "name_de": "Primarene",
+     "item": "Leftovers",
+     "item_de": "Überreste",
+     "ability": "Liquid Voice",
+     "ability_de": "Plätscherstimme",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Protect",
+      "Moonblast",
+      "Hyper Voice",
+      "Calm Mind"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Mondgewalt",
+      "Schallwelle",
+      "Gedankengut"
+     ],
+     "typen": [
+      "Water",
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 80,
+      "atk": 74,
+      "def": 74,
+      "spa": 126,
+      "spd": 116,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Rillaboom",
+     "name_de": "Gortrom",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Grassy Surge",
+     "ability_de": "Gras-Erzeuger",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Wood Hammer",
+      "U-turn",
+      "Grassy Glide",
+      "Fake Out"
+     ],
+     "moves_de": [
+      "Holzhammer",
+      "Kehrtwende",
+      "Grasrutsche",
+      "Mogelhieb"
+     ],
+     "typen": [
+      "Grass"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 125,
+      "def": 90,
+      "spa": 60,
+      "spd": 70,
+      "spe": 85
+     },
+     "evs": ""
+    },
+    {
+     "name": "Camerupt",
+     "name_de": "Camerupt",
+     "item": "Cameruptite",
+     "item_de": "Cameruptnit",
+     "ability": "Solid Rock",
+     "ability_de": "Felskern",
+     "nature": "Quiet",
+     "nature_de": "Ruhig",
+     "moves": [
+      "Protect",
+      "Heat Wave",
+      "Earth Power",
+      "Ancient Power"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Hitzewelle",
+      "Erdkräfte",
+      "Antik-Kraft"
+     ],
+     "typen": [
+      "Fire",
+      "Ground"
+     ],
+     "base_stats": {
+      "hp": 70,
+      "atk": 100,
+      "def": 70,
+      "spa": 105,
+      "spd": 75,
+      "spe": 40
+     },
+     "evs": ""
+    },
+    {
+     "name": "Incineroar",
+     "name_de": "Fuegro",
+     "item": "Charcoal",
+     "item_de": "Holzkohle",
+     "ability": "Intimidate",
+     "ability_de": "Bedroher",
+     "nature": "Brave",
+     "nature_de": "Mutig",
+     "moves": [
+      "Flare Blitz",
+      "Darkest Lariat",
+      "Parting Shot",
+      "Fake Out"
+     ],
+     "moves_de": [
+      "Flammenblitz",
+      "Dark Lariat",
+      "Abgangstirade",
+      "Mogelhieb"
+     ],
+     "typen": [
+      "Fire",
+      "Dark"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 115,
+      "def": 90,
+      "spa": 80,
+      "spd": 90,
+      "spe": 60
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 16
   },
   {
    "turnier": "Stuttgart Regional",
@@ -1680,7 +4048,244 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 7
+   "rank": 17
+  },
+  {
+   "turnier": "Stuttgart Regional",
+   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
+   "turnier_datum": "2026-11-29",
+   "platz": 7,
+   "swiss": "5-2",
+   "trainer": "Pietro N. K.",
+   "trainer_tag": "",
+   "preis": "280 CP",
+   "replica_code": "",
+   "ots_url": "https://vrpastes.com/CW3nUIRj",
+   "paste_id": "CW3nUIRj",
+   "team_name": "Pietro Nihal K.'s Stuttgart Regional Championships Open Team List",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Charizard Mega Y",
+    "Floette Mega",
+    "Whimsicott",
+    "Glimmora",
+    "Garchomp",
+    "Indeedee"
+   ],
+   "pokemon": [
+    {
+     "name": "Charizard",
+     "name_de": "Glurak",
+     "item": "Charizardite Y",
+     "item_de": "Gluraknit Y",
+     "ability": "Blaze",
+     "ability_de": "Großbrand",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Protect",
+      "Heat Wave",
+      "Solar Beam",
+      "Weather Ball"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Hitzewelle",
+      "Solarstrahl",
+      "Meteorologe"
+     ],
+     "typen": [
+      "Fire",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 78,
+      "atk": 84,
+      "def": 78,
+      "spa": 109,
+      "spd": 85,
+      "spe": 100
+     },
+     "evs": ""
+    },
+    {
+     "name": "Glimmora",
+     "name_de": "Lumiflora",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Toxic Debris",
+     "ability_de": "Giftbelag",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Spiky Shield",
+      "Sludge Bomb",
+      "Power Gem",
+      "Earth Power"
+     ],
+     "moves_de": [
+      "Schutzstacheln",
+      "Matschbombe",
+      "Juwelenkraft",
+      "Erdkräfte"
+     ],
+     "typen": [
+      "Rock",
+      "Poison"
+     ],
+     "base_stats": {
+      "hp": 83,
+      "atk": 55,
+      "def": 90,
+      "spa": 130,
+      "spd": 81,
+      "spe": 86
+     },
+     "evs": ""
+    },
+    {
+     "name": "Whimsicott",
+     "name_de": "Elfun",
+     "item": "Occa Berry",
+     "item_de": "Koakobeere",
+     "ability": "Prankster",
+     "ability_de": "Strolch",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Protect",
+      "Moonblast",
+      "Tailwind",
+      "Encore"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Mondgewalt",
+      "Rückenwind",
+      "Zugabe"
+     ],
+     "typen": [
+      "Grass",
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 60,
+      "atk": 67,
+      "def": 85,
+      "spa": 77,
+      "spd": 75,
+      "spe": 116
+     },
+     "evs": ""
+    },
+    {
+     "name": "Indeedee",
+     "name_de": "Servol",
+     "item": "Focus Sash",
+     "item_de": "Fokusgurt",
+     "ability": "Psychic Surge",
+     "ability_de": "Psycho-Erzeuger",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Expanding Force",
+      "Hyper Voice",
+      "Imprison",
+      "Trick Room"
+     ],
+     "moves_de": [
+      "Flächenmacht",
+      "Schallwelle",
+      "Begrenzer",
+      "Bizarroraum"
+     ],
+     "typen": [
+      "Psychic",
+      "Normal"
+     ],
+     "base_stats": {
+      "hp": 60,
+      "atk": 65,
+      "def": 55,
+      "spa": 105,
+      "spd": 95,
+      "spe": 95
+     },
+     "evs": ""
+    },
+    {
+     "name": "Floette-Eternal",
+     "name_de": "Floette [Ewigblütler]",
+     "item": "Floettite",
+     "item_de": "Floetteonit",
+     "ability": "Flower Veil",
+     "ability_de": "Blütenhülle",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Protect",
+      "Moonblast",
+      "Dazzling Gleam",
+      "Light of Ruin"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Mondgewalt",
+      "Zauberschein",
+      "Lux Calamitatis"
+     ],
+     "typen": [
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 74,
+      "atk": 65,
+      "def": 67,
+      "spa": 125,
+      "spd": 128,
+      "spe": 92
+     },
+     "evs": ""
+    },
+    {
+     "name": "Garchomp",
+     "name_de": "Knakrack",
+     "item": "Choice Scarf",
+     "item_de": "Wahlschal",
+     "ability": "Rough Skin",
+     "ability_de": "Rauhaut",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Dragon Claw",
+      "Earthquake",
+      "Rock Slide",
+      "Stomping Tantrum"
+     ],
+     "moves_de": [
+      "Drachenklaue",
+      "Erdbeben",
+      "Steinhagel",
+      "Fruststampfer"
+     ],
+     "typen": [
+      "Dragon",
+      "Ground"
+     ],
+     "base_stats": {
+      "hp": 108,
+      "atk": 130,
+      "def": 95,
+      "spa": 80,
+      "spd": 85,
+      "spe": 102
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 18
   },
   {
    "turnier": "Stuttgart Regional",
@@ -1917,7 +4522,245 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 8
+   "rank": 19
+  },
+  {
+   "turnier": "Stuttgart Regional",
+   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
+   "turnier_datum": "2026-11-29",
+   "platz": 8,
+   "swiss": "5-2",
+   "trainer": "Ido Z.",
+   "trainer_tag": "",
+   "preis": "280 CP",
+   "replica_code": "",
+   "ots_url": "https://vrpastes.com/UFu0syub",
+   "paste_id": "UFu0syub",
+   "team_name": "Ido Z.'s Stuttgart Regional Championships Open Team List",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Charizard Mega Y",
+    "Salamence Mega",
+    "Basculegion",
+    "Kingambit",
+    "Sneasler",
+    "Whimsicott"
+   ],
+   "pokemon": [
+    {
+     "name": "Whimsicott",
+     "name_de": "Elfun",
+     "item": "Focus Sash",
+     "item_de": "Fokusgurt",
+     "ability": "Prankster",
+     "ability_de": "Strolch",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Protect",
+      "Encore",
+      "Moonblast",
+      "Tailwind"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Zugabe",
+      "Mondgewalt",
+      "Rückenwind"
+     ],
+     "typen": [
+      "Grass",
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 60,
+      "atk": 67,
+      "def": 85,
+      "spa": 77,
+      "spd": 75,
+      "spe": 116
+     },
+     "evs": ""
+    },
+    {
+     "name": "Salamence",
+     "name_de": "Brutalanda",
+     "item": "Salamencite",
+     "item_de": "Brutalandanit",
+     "ability": "Intimidate",
+     "ability_de": "Bedroher",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Fire Blast",
+      "Hyper Voice",
+      "Draco Meteor",
+      "Protect"
+     ],
+     "moves_de": [
+      "Feuersturm",
+      "Schallwelle",
+      "Draco Meteor",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Dragon",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 135,
+      "def": 80,
+      "spa": 110,
+      "spd": 80,
+      "spe": 100
+     },
+     "evs": ""
+    },
+    {
+     "name": "Charizard",
+     "name_de": "Glurak",
+     "item": "Charizardite Y",
+     "item_de": "Gluraknit Y",
+     "ability": "Blaze",
+     "ability_de": "Großbrand",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Heat Wave",
+      "Solar Beam",
+      "Weather Ball",
+      "Protect"
+     ],
+     "moves_de": [
+      "Hitzewelle",
+      "Solarstrahl",
+      "Meteorologe",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fire",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 78,
+      "atk": 84,
+      "def": 78,
+      "spa": 109,
+      "spd": 85,
+      "spe": 100
+     },
+     "evs": ""
+    },
+    {
+     "name": "Sneasler",
+     "name_de": "Snieboss",
+     "item": "White Herb",
+     "item_de": "Schlohkraut",
+     "ability": "Unburden",
+     "ability_de": "Entlastung",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Close Combat",
+      "Gunk Shot",
+      "Rock Slide",
+      "Protect"
+     ],
+     "moves_de": [
+      "Nahkampf",
+      "Mülltreffer",
+      "Steinhagel",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fighting",
+      "Poison"
+     ],
+     "base_stats": {
+      "hp": 80,
+      "atk": 130,
+      "def": 60,
+      "spa": 40,
+      "spd": 80,
+      "spe": 120
+     },
+     "evs": ""
+    },
+    {
+     "name": "Basculegion",
+     "name_de": "Salmagnis",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Adaptability",
+     "ability_de": "Anpassung",
+     "nature": "Jolly",
+     "nature_de": "Froh",
+     "moves": [
+      "Wave Crash",
+      "Last Respects",
+      "Aqua Jet",
+      "Protect"
+     ],
+     "moves_de": [
+      "Wellentackle",
+      "Letzte Ehre",
+      "Wasserdüse",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Water",
+      "Ghost"
+     ],
+     "base_stats": {
+      "hp": 120,
+      "atk": 112,
+      "def": 65,
+      "spa": 80,
+      "spd": 75,
+      "spe": 78
+     },
+     "evs": ""
+    },
+    {
+     "name": "Kingambit",
+     "name_de": "Gladimperio",
+     "item": "Chople Berry",
+     "item_de": "Rospelbeere",
+     "ability": "Defiant",
+     "ability_de": "Siegeswille",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Sucker Punch",
+      "Iron Head",
+      "Kowtow Cleave",
+      "Low Kick"
+     ],
+     "moves_de": [
+      "Tiefschlag",
+      "Eisenschädel",
+      "Kniefallspalter",
+      "Fußkick"
+     ],
+     "typen": [
+      "Dark",
+      "Steel"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 135,
+      "def": 120,
+      "spa": 60,
+      "spd": 85,
+      "spe": 50
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 20
   },
   {
    "turnier": "Stuttgart Regional",
@@ -2154,7 +4997,243 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 9
+   "rank": 21
+  },
+  {
+   "turnier": "Stuttgart Regional",
+   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
+   "turnier_datum": "2026-11-29",
+   "platz": 9,
+   "swiss": "4-3",
+   "trainer": "Valerio S.",
+   "trainer_tag": "",
+   "preis": "200 CP",
+   "replica_code": "",
+   "ots_url": "https://vrpastes.com/Y1zulsUN",
+   "paste_id": "Y1zulsUN",
+   "team_name": "Valerio S.'s Stuttgart Regional Championships Open Team List",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Raichu Mega Y",
+    "Staraptor Mega",
+    "Primarina",
+    "Gholdengo",
+    "Arcanine Hisui",
+    "Rillaboom"
+   ],
+   "pokemon": [
+    {
+     "name": "Raichu",
+     "name_de": "Raichu",
+     "item": "Raichunite Y",
+     "item_de": "Raichunit Y",
+     "ability": "Lightning Rod",
+     "ability_de": "Blitzfänger",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Zap Cannon",
+      "Fake Out",
+      "Focus Blast",
+      "Protect"
+     ],
+     "moves_de": [
+      "Blitzkanone",
+      "Mogelhieb",
+      "Fokusstoß",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Electric"
+     ],
+     "base_stats": {
+      "hp": 60,
+      "atk": 90,
+      "def": 55,
+      "spa": 90,
+      "spd": 80,
+      "spe": 110
+     },
+     "evs": ""
+    },
+    {
+     "name": "Primarina",
+     "name_de": "Primarene",
+     "item": "Leftovers",
+     "item_de": "Überreste",
+     "ability": "Liquid Voice",
+     "ability_de": "Plätscherstimme",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Protect",
+      "Calm Mind",
+      "Hyper Voice",
+      "Moonblast"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Gedankengut",
+      "Schallwelle",
+      "Mondgewalt"
+     ],
+     "typen": [
+      "Water",
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 80,
+      "atk": 74,
+      "def": 74,
+      "spa": 126,
+      "spd": 116,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Staraptor",
+     "name_de": "Staraptor",
+     "item": "Staraptite",
+     "item_de": "Staraptornit",
+     "ability": "Intimidate",
+     "ability_de": "Bedroher",
+     "nature": "Jolly",
+     "nature_de": "Froh",
+     "moves": [
+      "Brave Bird",
+      "Protect",
+      "Tailwind",
+      "Close Combat"
+     ],
+     "moves_de": [
+      "Sturzflug",
+      "Schutzschild",
+      "Rückenwind",
+      "Nahkampf"
+     ],
+     "typen": [
+      "Normal",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 85,
+      "atk": 120,
+      "def": 70,
+      "spa": 50,
+      "spd": 60,
+      "spe": 100
+     },
+     "evs": ""
+    },
+    {
+     "name": "Gholdengo",
+     "name_de": "Monetigo",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Good as Gold",
+     "ability_de": "Goldkörper",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Make It Rain",
+      "Shadow Ball",
+      "Nasty Plot",
+      "Protect"
+     ],
+     "moves_de": [
+      "Goldrausch",
+      "Spukball",
+      "Ränkeschmied",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Steel",
+      "Ghost"
+     ],
+     "base_stats": {
+      "hp": 87,
+      "atk": 60,
+      "def": 95,
+      "spa": 133,
+      "spd": 91,
+      "spe": 84
+     },
+     "evs": ""
+    },
+    {
+     "name": "Arcanine-Hisui",
+     "name_de": "Arkani [Hisui-Form]",
+     "item": "Focus Sash",
+     "item_de": "Fokusgurt",
+     "ability": "Rock Head",
+     "ability_de": "Steinhaupt",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Flare Blitz",
+      "Extreme Speed",
+      "Head Smash",
+      "Protect"
+     ],
+     "moves_de": [
+      "Flammenblitz",
+      "Turbotempo",
+      "Kopfstoß",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fire",
+      "Rock"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 115,
+      "def": 80,
+      "spa": 95,
+      "spd": 80,
+      "spe": 90
+     },
+     "evs": ""
+    },
+    {
+     "name": "Rillaboom",
+     "name_de": "Gortrom",
+     "item": "Miracle Seed",
+     "item_de": "Wundersaat",
+     "ability": "Grassy Surge",
+     "ability_de": "Gras-Erzeuger",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Wood Hammer",
+      "Grassy Glide",
+      "Fake Out",
+      "High Horsepower"
+     ],
+     "moves_de": [
+      "Holzhammer",
+      "Grasrutsche",
+      "Mogelhieb",
+      "Pferdestärke"
+     ],
+     "typen": [
+      "Grass"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 125,
+      "def": 90,
+      "spa": 60,
+      "spd": 70,
+      "spe": 85
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 22
   },
   {
    "turnier": "Stuttgart Regional",
@@ -2390,7 +5469,243 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 10
+   "rank": 23
+  },
+  {
+   "turnier": "Stuttgart Regional",
+   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
+   "turnier_datum": "2026-11-29",
+   "platz": 10,
+   "swiss": "4-3",
+   "trainer": "Ismael H.",
+   "trainer_tag": "",
+   "preis": "200 CP",
+   "replica_code": "",
+   "ots_url": "https://vrpastes.com/7Ql0OSNR",
+   "paste_id": "7Ql0OSNR",
+   "team_name": "ISMAEL H.'s Stuttgart Regional Championships Open Team List",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Swampert Mega",
+    "Gengar Mega",
+    "Incineroar",
+    "Politoed",
+    "Archaludon",
+    "Rillaboom"
+   ],
+   "pokemon": [
+    {
+     "name": "Gengar",
+     "name_de": "Gengar",
+     "item": "Gengarite",
+     "item_de": "Gengarnit",
+     "ability": "Cursed Body",
+     "ability_de": "Tastfluch",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Shadow Ball",
+      "Sludge Bomb",
+      "Perish Song",
+      "Protect"
+     ],
+     "moves_de": [
+      "Spukball",
+      "Matschbombe",
+      "Abgesang",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Ghost",
+      "Poison"
+     ],
+     "base_stats": {
+      "hp": 60,
+      "atk": 65,
+      "def": 60,
+      "spa": 130,
+      "spd": 75,
+      "spe": 110
+     },
+     "evs": ""
+    },
+    {
+     "name": "Swampert",
+     "name_de": "Sumpex",
+     "item": "Swampertite",
+     "item_de": "Sumpexnit",
+     "ability": "Torrent",
+     "ability_de": "Sturzbach",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Wave Crash",
+      "Protect",
+      "High Horsepower",
+      "Ice Punch"
+     ],
+     "moves_de": [
+      "Wellentackle",
+      "Schutzschild",
+      "Pferdestärke",
+      "Eishieb"
+     ],
+     "typen": [
+      "Water",
+      "Ground"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 110,
+      "def": 90,
+      "spa": 85,
+      "spd": 90,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Archaludon",
+     "name_de": "Briduradon",
+     "item": "Leftovers",
+     "item_de": "Überreste",
+     "ability": "Stamina",
+     "ability_de": "Zähigkeit",
+     "nature": "Bold",
+     "nature_de": "Kühn",
+     "moves": [
+      "Electro Shot",
+      "Snarl",
+      "Draco Meteor",
+      "Protect"
+     ],
+     "moves_de": [
+      "Stromstrahl",
+      "Standpauke",
+      "Draco Meteor",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Steel",
+      "Dragon"
+     ],
+     "base_stats": {
+      "hp": 90,
+      "atk": 105,
+      "def": 130,
+      "spa": 125,
+      "spd": 65,
+      "spe": 85
+     },
+     "evs": ""
+    },
+    {
+     "name": "Incineroar",
+     "name_de": "Fuegro",
+     "item": "Chople Berry",
+     "item_de": "Rospelbeere",
+     "ability": "Intimidate",
+     "ability_de": "Bedroher",
+     "nature": "Relaxed",
+     "nature_de": "Locker",
+     "moves": [
+      "Protect",
+      "Fake Out",
+      "Parting Shot",
+      "Flare Blitz"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Mogelhieb",
+      "Abgangstirade",
+      "Flammenblitz"
+     ],
+     "typen": [
+      "Fire",
+      "Dark"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 115,
+      "def": 90,
+      "spa": 80,
+      "spd": 90,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Rillaboom",
+     "name_de": "Gortrom",
+     "item": "Occa Berry",
+     "item_de": "Koakobeere",
+     "ability": "Grassy Surge",
+     "ability_de": "Gras-Erzeuger",
+     "nature": "Sassy",
+     "nature_de": "Forsch",
+     "moves": [
+      "Fake Out",
+      "Grassy Glide",
+      "U-turn",
+      "Protect"
+     ],
+     "moves_de": [
+      "Mogelhieb",
+      "Grasrutsche",
+      "Kehrtwende",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Grass"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 125,
+      "def": 90,
+      "spa": 60,
+      "spd": 70,
+      "spe": 85
+     },
+     "evs": ""
+    },
+    {
+     "name": "Politoed",
+     "name_de": "Quaxo",
+     "item": "Sitrus Berry",
+     "item_de": "Tsitrubeere",
+     "ability": "Drizzle",
+     "ability_de": "Niesel",
+     "nature": "Sassy",
+     "nature_de": "Forsch",
+     "moves": [
+      "Weather Ball",
+      "Hypnosis",
+      "Perish Song",
+      "Protect"
+     ],
+     "moves_de": [
+      "Meteorologe",
+      "Hypnose",
+      "Abgesang",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Water"
+     ],
+     "base_stats": {
+      "hp": 90,
+      "atk": 75,
+      "def": 75,
+      "spa": 90,
+      "spd": 100,
+      "spe": 70
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 24
   },
   {
    "turnier": "Stuttgart Regional",
@@ -2625,7 +5940,244 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 11
+   "rank": 25
+  },
+  {
+   "turnier": "Stuttgart Regional",
+   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
+   "turnier_datum": "2026-11-29",
+   "platz": 11,
+   "swiss": "4-3",
+   "trainer": "Matti R.",
+   "trainer_tag": "",
+   "preis": "200 CP",
+   "replica_code": "",
+   "ots_url": "https://vrpastes.com/1MNBOpHW",
+   "paste_id": "1MNBOpHW",
+   "team_name": "Matti R.'s Stuttgart Regional Championships Open Team List",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Raichu Mega Y",
+    "Garchomp Mega Z",
+    "Kingambit",
+    "Sneasler",
+    "Armarouge",
+    "Indeedee F"
+   ],
+   "pokemon": [
+    {
+     "name": "Armarouge",
+     "name_de": "Crimanzo",
+     "item": "Passho Berry",
+     "item_de": "Foepasbeere",
+     "ability": "Flash Fire",
+     "ability_de": "Feuerfänger",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Protect",
+      "Trick Room",
+      "Expanding Force",
+      "Armor Cannon"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Bizarroraum",
+      "Flächenmacht",
+      "Rüstungskanone"
+     ],
+     "typen": [
+      "Fire",
+      "Psychic"
+     ],
+     "base_stats": {
+      "hp": 85,
+      "atk": 60,
+      "def": 100,
+      "spa": 125,
+      "spd": 80,
+      "spe": 75
+     },
+     "evs": ""
+    },
+    {
+     "name": "Indeedee-F",
+     "name_de": "Servol [Weiblich]",
+     "item": "Colbur Berry",
+     "item_de": "Burleobeere",
+     "ability": "Psychic Surge",
+     "ability_de": "Psycho-Erzeuger",
+     "nature": "Relaxed",
+     "nature_de": "Locker",
+     "moves": [
+      "Helping Hand",
+      "Follow Me",
+      "Trick Room",
+      "Psychic"
+     ],
+     "moves_de": [
+      "Rechte Hand",
+      "Spotlight",
+      "Bizarroraum",
+      "Psychokinese"
+     ],
+     "typen": [
+      "Psychic",
+      "Normal"
+     ],
+     "base_stats": {
+      "hp": 70,
+      "atk": 55,
+      "def": 65,
+      "spa": 95,
+      "spd": 105,
+      "spe": 85
+     },
+     "evs": ""
+    },
+    {
+     "name": "Garchomp",
+     "name_de": "Knakrack",
+     "item": "Garchompite Z",
+     "item_de": "Knakracknit Z",
+     "ability": "Rough Skin",
+     "ability_de": "Rauhaut",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Protect",
+      "Power Gem",
+      "Earth Power",
+      "Dragon Pulse"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Juwelenkraft",
+      "Erdkräfte",
+      "Drachenpuls"
+     ],
+     "typen": [
+      "Dragon",
+      "Ground"
+     ],
+     "base_stats": {
+      "hp": 108,
+      "atk": 130,
+      "def": 95,
+      "spa": 80,
+      "spd": 85,
+      "spe": 102
+     },
+     "evs": ""
+    },
+    {
+     "name": "Sneasler",
+     "name_de": "Snieboss",
+     "item": "Psychic Seed",
+     "item_de": "Psycho-Samen",
+     "ability": "Unburden",
+     "ability_de": "Entlastung",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Protect",
+      "Throat Chop",
+      "Dire Claw",
+      "Close Combat"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Neck Strike",
+      "Unheilsklauen",
+      "Nahkampf"
+     ],
+     "typen": [
+      "Fighting",
+      "Poison"
+     ],
+     "base_stats": {
+      "hp": 80,
+      "atk": 130,
+      "def": 60,
+      "spa": 40,
+      "spd": 80,
+      "spe": 120
+     },
+     "evs": ""
+    },
+    {
+     "name": "Raichu",
+     "name_de": "Raichu",
+     "item": "Raichunite Y",
+     "item_de": "Raichunit Y",
+     "ability": "Lightning Rod",
+     "ability_de": "Blitzfänger",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Protect",
+      "Fake Out",
+      "Focus Blast",
+      "Zap Cannon"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Mogelhieb",
+      "Fokusstoß",
+      "Blitzkanone"
+     ],
+     "typen": [
+      "Electric"
+     ],
+     "base_stats": {
+      "hp": 60,
+      "atk": 90,
+      "def": 55,
+      "spa": 90,
+      "spd": 80,
+      "spe": 110
+     },
+     "evs": ""
+    },
+    {
+     "name": "Kingambit",
+     "name_de": "Gladimperio",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Defiant",
+     "ability_de": "Siegeswille",
+     "nature": "Brave",
+     "nature_de": "Mutig",
+     "moves": [
+      "Sucker Punch",
+      "Low Kick",
+      "Iron Head",
+      "Kowtow Cleave"
+     ],
+     "moves_de": [
+      "Tiefschlag",
+      "Fußkick",
+      "Eisenschädel",
+      "Kniefallspalter"
+     ],
+     "typen": [
+      "Dark",
+      "Steel"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 135,
+      "def": 120,
+      "spa": 60,
+      "spd": 85,
+      "spe": 50
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 26
   },
   {
    "turnier": "Stuttgart Regional",
@@ -2863,7 +6415,244 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 12
+   "rank": 27
+  },
+  {
+   "turnier": "Stuttgart Regional",
+   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
+   "turnier_datum": "2026-11-29",
+   "platz": 12,
+   "swiss": "4-3",
+   "trainer": "Advaith A.",
+   "trainer_tag": "",
+   "preis": "200 CP",
+   "replica_code": "",
+   "ots_url": "https://vrpastes.com/Sd3NLg6z",
+   "paste_id": "Sd3NLg6z",
+   "team_name": "Advaith A.'s Stuttgart Regional Championships Open Team List",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Charizard Mega Y",
+    "Incineroar",
+    "Sylveon",
+    "Toxapex",
+    "Venusaur",
+    "Garchomp"
+   ],
+   "pokemon": [
+    {
+     "name": "Venusaur",
+     "name_de": "Bisaflor",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Chlorophyll",
+     "ability_de": "Chlorophyll",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Leaf Storm",
+      "Sludge Bomb",
+      "Earth Power",
+      "Protect"
+     ],
+     "moves_de": [
+      "Blättersturm",
+      "Matschbombe",
+      "Erdkräfte",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Grass",
+      "Poison"
+     ],
+     "base_stats": {
+      "hp": 80,
+      "atk": 82,
+      "def": 83,
+      "spa": 100,
+      "spd": 100,
+      "spe": 80
+     },
+     "evs": ""
+    },
+    {
+     "name": "Incineroar",
+     "name_de": "Fuegro",
+     "item": "Sitrus Berry",
+     "item_de": "Tsitrubeere",
+     "ability": "Intimidate",
+     "ability_de": "Bedroher",
+     "nature": "Impish",
+     "nature_de": "Pfiffig",
+     "moves": [
+      "Fake Out",
+      "Flare Blitz",
+      "Throat Chop",
+      "Parting Shot"
+     ],
+     "moves_de": [
+      "Mogelhieb",
+      "Flammenblitz",
+      "Neck Strike",
+      "Abgangstirade"
+     ],
+     "typen": [
+      "Fire",
+      "Dark"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 115,
+      "def": 90,
+      "spa": 80,
+      "spd": 90,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Garchomp",
+     "name_de": "Knakrack",
+     "item": "Choice Scarf",
+     "item_de": "Wahlschal",
+     "ability": "Rough Skin",
+     "ability_de": "Rauhaut",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Dragon Claw",
+      "Earthquake",
+      "Stomping Tantrum",
+      "Rock Slide"
+     ],
+     "moves_de": [
+      "Drachenklaue",
+      "Erdbeben",
+      "Fruststampfer",
+      "Steinhagel"
+     ],
+     "typen": [
+      "Dragon",
+      "Ground"
+     ],
+     "base_stats": {
+      "hp": 108,
+      "atk": 130,
+      "def": 95,
+      "spa": 80,
+      "spd": 85,
+      "spe": 102
+     },
+     "evs": ""
+    },
+    {
+     "name": "Toxapex",
+     "name_de": "Aggrostella",
+     "item": "Leftovers",
+     "item_de": "Überreste",
+     "ability": "Regenerator",
+     "ability_de": "Belebekraft",
+     "nature": "Relaxed",
+     "nature_de": "Locker",
+     "moves": [
+      "Toxic",
+      "Infestation",
+      "Wide Guard",
+      "Baneful Bunker"
+     ],
+     "moves_de": [
+      "Toxin",
+      "Plage",
+      "Rundumschutz",
+      "Bunker"
+     ],
+     "typen": [
+      "Poison",
+      "Water"
+     ],
+     "base_stats": {
+      "hp": 50,
+      "atk": 63,
+      "def": 152,
+      "spa": 53,
+      "spd": 142,
+      "spe": 35
+     },
+     "evs": ""
+    },
+    {
+     "name": "Charizard",
+     "name_de": "Glurak",
+     "item": "Charizardite Y",
+     "item_de": "Gluraknit Y",
+     "ability": "Blaze",
+     "ability_de": "Großbrand",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Heat Wave",
+      "Weather Ball",
+      "Ancient Power",
+      "Protect"
+     ],
+     "moves_de": [
+      "Hitzewelle",
+      "Meteorologe",
+      "Antik-Kraft",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fire",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 78,
+      "atk": 84,
+      "def": 78,
+      "spa": 109,
+      "spd": 85,
+      "spe": 100
+     },
+     "evs": ""
+    },
+    {
+     "name": "Sylveon",
+     "name_de": "Feelinara",
+     "item": "Fairy Feather",
+     "item_de": "Feendaune",
+     "ability": "Pixilate",
+     "ability_de": "Feenschicht",
+     "nature": "Quiet",
+     "nature_de": "Ruhig",
+     "moves": [
+      "Hyper Voice",
+      "Quick Attack",
+      "Yawn",
+      "Detect"
+     ],
+     "moves_de": [
+      "Schallwelle",
+      "Ruckzuckhieb",
+      "Gähner",
+      "Scanner"
+     ],
+     "typen": [
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 65,
+      "def": 65,
+      "spa": 110,
+      "spd": 130,
+      "spe": 60
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 28
   },
   {
    "turnier": "Stuttgart Regional",
@@ -3098,7 +6887,244 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 13
+   "rank": 29
+  },
+  {
+   "turnier": "Stuttgart Regional",
+   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
+   "turnier_datum": "2026-11-29",
+   "platz": 13,
+   "swiss": "4-3",
+   "trainer": "Anni M.",
+   "trainer_tag": "",
+   "preis": "200 CP",
+   "replica_code": "",
+   "ots_url": "https://vrpastes.com/jcXIXEbp",
+   "paste_id": "jcXIXEbp",
+   "team_name": "Anni M.'s Stuttgart Regional Championships Open Team List",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Swampert Mega",
+    "Staraptor Mega",
+    "Rotom Wash",
+    "Pelipper",
+    "Maushold Four",
+    "Archaludon"
+   ],
+   "pokemon": [
+    {
+     "name": "Maushold-Four",
+     "name_de": "Famieps [Viererfamilie]",
+     "item": "Wide Lens",
+     "item_de": "Großlinse",
+     "ability": "Technician",
+     "ability_de": "Techniker",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Population Bomb",
+      "Follow Me",
+      "Feint",
+      "Protect"
+     ],
+     "moves_de": [
+      "Mäuseplage",
+      "Spotlight",
+      "Offenlegung",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Normal"
+     ],
+     "base_stats": {
+      "hp": 74,
+      "atk": 75,
+      "def": 70,
+      "spa": 65,
+      "spd": 75,
+      "spe": 111
+     },
+     "evs": ""
+    },
+    {
+     "name": "Archaludon",
+     "name_de": "Briduradon",
+     "item": "Leftovers",
+     "item_de": "Überreste",
+     "ability": "Stamina",
+     "ability_de": "Zähigkeit",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Electro Shot",
+      "Flash Cannon",
+      "Dragon Pulse",
+      "Protect"
+     ],
+     "moves_de": [
+      "Stromstrahl",
+      "Lichtkanone",
+      "Drachenpuls",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Steel",
+      "Dragon"
+     ],
+     "base_stats": {
+      "hp": 90,
+      "atk": 105,
+      "def": 130,
+      "spa": 125,
+      "spd": 65,
+      "spe": 85
+     },
+     "evs": ""
+    },
+    {
+     "name": "Rotom-Wash",
+     "name_de": "Rotom [Wasch-Rotom]",
+     "item": "Sitrus Berry",
+     "item_de": "Tsitrubeere",
+     "ability": "Levitate",
+     "ability_de": "Schwebe",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Electric Terrain",
+      "Volt Switch",
+      "Electroweb",
+      "Hydro Pump"
+     ],
+     "moves_de": [
+      "Elektrofeld",
+      "Voltwechsel",
+      "Elektronetz",
+      "Hydropumpe"
+     ],
+     "typen": [
+      "Electric",
+      "Water"
+     ],
+     "base_stats": {
+      "hp": 50,
+      "atk": 65,
+      "def": 107,
+      "spa": 105,
+      "spd": 107,
+      "spe": 86
+     },
+     "evs": ""
+    },
+    {
+     "name": "Pelipper",
+     "name_de": "Pelipper",
+     "item": "Focus Sash",
+     "item_de": "Fokusgurt",
+     "ability": "Drizzle",
+     "ability_de": "Niesel",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Tailwind",
+      "Hurricane",
+      "Weather Ball",
+      "Protect"
+     ],
+     "moves_de": [
+      "Rückenwind",
+      "Orkan",
+      "Meteorologe",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Water",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 60,
+      "atk": 50,
+      "def": 100,
+      "spa": 95,
+      "spd": 70,
+      "spe": 65
+     },
+     "evs": ""
+    },
+    {
+     "name": "Staraptor",
+     "name_de": "Staraptor",
+     "item": "Staraptite",
+     "item_de": "Staraptornit",
+     "ability": "Intimidate",
+     "ability_de": "Bedroher",
+     "nature": "Jolly",
+     "nature_de": "Froh",
+     "moves": [
+      "Close Combat",
+      "Brave Bird",
+      "Roost",
+      "Protect"
+     ],
+     "moves_de": [
+      "Nahkampf",
+      "Sturzflug",
+      "Ruheort",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Normal",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 85,
+      "atk": 120,
+      "def": 70,
+      "spa": 50,
+      "spd": 60,
+      "spe": 100
+     },
+     "evs": ""
+    },
+    {
+     "name": "Swampert",
+     "name_de": "Sumpex",
+     "item": "Swampertite",
+     "item_de": "Sumpexnit",
+     "ability": "Torrent",
+     "ability_de": "Sturzbach",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Wave Crash",
+      "Earthquake",
+      "Ice Punch",
+      "Protect"
+     ],
+     "moves_de": [
+      "Wellentackle",
+      "Erdbeben",
+      "Eishieb",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Water",
+      "Ground"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 110,
+      "def": 90,
+      "spa": 85,
+      "spd": 90,
+      "spe": 60
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 30
   },
   {
    "turnier": "Stuttgart Regional",
@@ -3336,2772 +7362,31 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 14
+   "rank": 31
   },
   {
    "turnier": "Stuttgart Regional",
    "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
    "turnier_datum": "2026-11-29",
-   "platz": 15,
-   "swiss": "10-2",
-   "trainer": "Samuele Quaranta",
-   "trainer_tag": "Xamer",
-   "preis": "$750 200 CP",
-   "replica_code": "",
-   "ots_url": "https://vrpastes.com/sMgkc4d0",
-   "paste_id": "sMgkc4d0",
-   "team_name": "Antonio Samuele Quaranta's Stuttgart Regional Championships Open Team List",
-   "format": "VGC Regulation Set M-C",
-   "team_vorschau": [
-    "Delphox Mega",
-    "Dragonite Mega",
-    "Basculegion",
-    "Kingambit",
-    "Sneasler",
-    "Rillaboom"
-   ],
-   "pokemon": [
-    {
-     "name": "Kingambit",
-     "name_de": "Gladimperio",
-     "item": "Occa Berry",
-     "item_de": "Koakobeere",
-     "ability": "Defiant",
-     "ability_de": "Siegeswille",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Kowtow Cleave",
-      "Sucker Punch",
-      "Iron Head",
-      "Low Kick"
-     ],
-     "moves_de": [
-      "Kniefallspalter",
-      "Tiefschlag",
-      "Eisenschädel",
-      "Fußkick"
-     ],
-     "typen": [
-      "Dark",
-      "Steel"
-     ],
-     "base_stats": {
-      "hp": 100,
-      "atk": 135,
-      "def": 120,
-      "spa": 60,
-      "spd": 85,
-      "spe": 50
-     },
-     "evs": ""
-    },
-    {
-     "name": "Sneasler",
-     "name_de": "Snieboss",
-     "item": "Grassy Seed",
-     "item_de": "Gras-Samen",
-     "ability": "Unburden",
-     "ability_de": "Entlastung",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Close Combat",
-      "Dire Claw",
-      "Swords Dance",
-      "Protect"
-     ],
-     "moves_de": [
-      "Nahkampf",
-      "Unheilsklauen",
-      "Schwerttanz",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Fighting",
-      "Poison"
-     ],
-     "base_stats": {
-      "hp": 80,
-      "atk": 130,
-      "def": 60,
-      "spa": 40,
-      "spd": 80,
-      "spe": 120
-     },
-     "evs": ""
-    },
-    {
-     "name": "Rillaboom",
-     "name_de": "Gortrom",
-     "item": "Life Orb",
-     "item_de": "Leben-Orb",
-     "ability": "Grassy Surge",
-     "ability_de": "Gras-Erzeuger",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Wood Hammer",
-      "Grassy Glide",
-      "High Horsepower",
-      "Fake Out"
-     ],
-     "moves_de": [
-      "Holzhammer",
-      "Grasrutsche",
-      "Pferdestärke",
-      "Mogelhieb"
-     ],
-     "typen": [
-      "Grass"
-     ],
-     "base_stats": {
-      "hp": 100,
-      "atk": 125,
-      "def": 90,
-      "spa": 60,
-      "spd": 70,
-      "spe": 85
-     },
-     "evs": ""
-    },
-    {
-     "name": "Delphox",
-     "name_de": "Fennexis",
-     "item": "Delphoxite",
-     "item_de": "Fennexisnit",
-     "ability": "Blaze",
-     "ability_de": "Großbrand",
-     "nature": "Timid",
-     "nature_de": "Scheu",
-     "moves": [
-      "Heat Wave",
-      "Psychic",
-      "Encore",
-      "Protect"
-     ],
-     "moves_de": [
-      "Hitzewelle",
-      "Psychokinese",
-      "Zugabe",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Fire",
-      "Psychic"
-     ],
-     "base_stats": {
-      "hp": 75,
-      "atk": 69,
-      "def": 72,
-      "spa": 114,
-      "spd": 100,
-      "spe": 104
-     },
-     "evs": ""
-    },
-    {
-     "name": "Basculegion",
-     "name_de": "Salmagnis",
-     "item": "Focus Sash",
-     "item_de": "Fokusgurt",
-     "ability": "Adaptability",
-     "ability_de": "Anpassung",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Liquidation",
-      "Last Respects",
-      "Aqua Jet",
-      "Protect"
-     ],
-     "moves_de": [
-      "Aquadurchstoß",
-      "Letzte Ehre",
-      "Wasserdüse",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Water",
-      "Ghost"
-     ],
-     "base_stats": {
-      "hp": 120,
-      "atk": 112,
-      "def": 65,
-      "spa": 80,
-      "spd": 75,
-      "spe": 78
-     },
-     "evs": ""
-    },
-    {
-     "name": "Dragonite",
-     "name_de": "Dragoran",
-     "item": "Dragoninite",
-     "item_de": "Dragoranit",
-     "ability": "Inner Focus",
-     "ability_de": "Konzentrator",
-     "nature": "Modest",
-     "nature_de": "Mäßig",
-     "moves": [
-      "Dragon Pulse",
-      "Heat Wave",
-      "Tailwind",
-      "Protect"
-     ],
-     "moves_de": [
-      "Drachenpuls",
-      "Hitzewelle",
-      "Rückenwind",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Dragon",
-      "Flying"
-     ],
-     "base_stats": {
-      "hp": 91,
-      "atk": 134,
-      "def": 95,
-      "spa": 100,
-      "spd": 100,
-      "spe": 80
-     },
-     "evs": ""
-    }
-   ],
-   "hat_ev": false,
-   "quelle": "victory-road-major",
-   "rank": 15
-  },
-  {
-   "turnier": "Stuttgart Regional",
-   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
-   "turnier_datum": "2026-11-29",
-   "platz": 16,
-   "swiss": "10-2",
-   "trainer": "Sebastian Ernst",
-   "trainer_tag": "Sebixxl",
-   "preis": "$750 200 CP",
-   "replica_code": "",
-   "ots_url": "https://vrpastes.com/fQ8uAxNH",
-   "paste_id": "fQ8uAxNH",
-   "team_name": "Sebastian Ernst's Stuttgart Regional Championships Open Team List",
-   "format": "VGC Regulation Set M-C",
-   "team_vorschau": [
-    "Blastoise Mega",
-    "Gardevoir Mega",
-    "Sneasler",
-    "Whimsicott",
-    "Armarouge",
-    "Indeedee F"
-   ],
-   "pokemon": [
-    {
-     "name": "Blastoise",
-     "name_de": "Turtok",
-     "item": "Blastoisinite",
-     "item_de": "Turtoknit",
-     "ability": "Rain Dish",
-     "ability_de": "Regengenuss",
-     "nature": "Timid",
-     "nature_de": "Scheu",
-     "moves": [
-      "Water Spout",
-      "Dark Pulse",
-      "Shell Smash",
-      "Protect"
-     ],
-     "moves_de": [
-      "Fontränen",
-      "Finsteraura",
-      "Hausbruch",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Water"
-     ],
-     "base_stats": {
-      "hp": 79,
-      "atk": 83,
-      "def": 100,
-      "spa": 85,
-      "spd": 105,
-      "spe": 78
-     },
-     "evs": ""
-    },
-    {
-     "name": "Gardevoir",
-     "name_de": "Guardevoir",
-     "item": "Gardevoirite",
-     "item_de": "Guardevoirnit",
-     "ability": "Trace",
-     "ability_de": "Erfassen",
-     "nature": "Timid",
-     "nature_de": "Scheu",
-     "moves": [
-      "Hyper Voice",
-      "Expanding Force",
-      "Calm Mind",
-      "Protect"
-     ],
-     "moves_de": [
-      "Schallwelle",
-      "Flächenmacht",
-      "Gedankengut",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Psychic",
-      "Fairy"
-     ],
-     "base_stats": {
-      "hp": 68,
-      "atk": 65,
-      "def": 65,
-      "spa": 125,
-      "spd": 115,
-      "spe": 80
-     },
-     "evs": ""
-    },
-    {
-     "name": "Sneasler",
-     "name_de": "Snieboss",
-     "item": "Psychic Seed",
-     "item_de": "Psycho-Samen",
-     "ability": "Unburden",
-     "ability_de": "Entlastung",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Dire Claw",
-      "Close Combat",
-      "Rock Slide",
-      "Fake Out"
-     ],
-     "moves_de": [
-      "Unheilsklauen",
-      "Nahkampf",
-      "Steinhagel",
-      "Mogelhieb"
-     ],
-     "typen": [
-      "Fighting",
-      "Poison"
-     ],
-     "base_stats": {
-      "hp": 80,
-      "atk": 130,
-      "def": 60,
-      "spa": 40,
-      "spd": 80,
-      "spe": 120
-     },
-     "evs": ""
-    },
-    {
-     "name": "Whimsicott",
-     "name_de": "Elfun",
-     "item": "King's Rock",
-     "item_de": "King-Stein",
-     "ability": "Prankster",
-     "ability_de": "Strolch",
-     "nature": "Timid",
-     "nature_de": "Scheu",
-     "moves": [
-      "Moonblast",
-      "Fling",
-      "Encore",
-      "Tailwind"
-     ],
-     "moves_de": [
-      "Mondgewalt",
-      "Schleuder",
-      "Zugabe",
-      "Rückenwind"
-     ],
-     "typen": [
-      "Grass",
-      "Fairy"
-     ],
-     "base_stats": {
-      "hp": 60,
-      "atk": 67,
-      "def": 85,
-      "spa": 77,
-      "spd": 75,
-      "spe": 116
-     },
-     "evs": ""
-    },
-    {
-     "name": "Armarouge",
-     "name_de": "Crimanzo",
-     "item": "Focus Sash",
-     "item_de": "Fokusgurt",
-     "ability": "Weak Armor",
-     "ability_de": "Bruchrüstung",
-     "nature": "Modest",
-     "nature_de": "Mäßig",
-     "moves": [
-      "Armor Cannon",
-      "Expanding Force",
-      "Wide Guard",
-      "Endure"
-     ],
-     "moves_de": [
-      "Rüstungskanone",
-      "Flächenmacht",
-      "Rundumschutz",
-      "Ausdauer"
-     ],
-     "typen": [
-      "Fire",
-      "Psychic"
-     ],
-     "base_stats": {
-      "hp": 85,
-      "atk": 60,
-      "def": 100,
-      "spa": 125,
-      "spd": 80,
-      "spe": 75
-     },
-     "evs": ""
-    },
-    {
-     "name": "Indeedee-F",
-     "name_de": "Servol [Weiblich]",
-     "item": "Rocky Helmet",
-     "item_de": "Beulenhelm",
-     "ability": "Psychic Surge",
-     "ability_de": "Psycho-Erzeuger",
-     "nature": "Relaxed",
-     "nature_de": "Locker",
-     "moves": [
-      "Follow Me",
-      "Psyshock",
-      "Helping Hand",
-      "Trick Room"
-     ],
-     "moves_de": [
-      "Spotlight",
-      "Psychoschock",
-      "Rechte Hand",
-      "Bizarroraum"
-     ],
-     "typen": [
-      "Psychic",
-      "Normal"
-     ],
-     "base_stats": {
-      "hp": 70,
-      "atk": 55,
-      "def": 65,
-      "spa": 95,
-      "spd": 105,
-      "spe": 85
-     },
-     "evs": ""
-    }
-   ],
-   "hat_ev": false,
-   "quelle": "victory-road-major",
-   "rank": 16
-  },
-  {
-   "turnier": "Stuttgart Regional",
-   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
-   "turnier_datum": "2026-11-29",
-   "platz": 17,
-   "swiss": "10-2",
-   "trainer": "Santiago Molina",
-   "trainer_tag": "Santi",
-   "preis": "160 CP",
-   "replica_code": "",
-   "ots_url": "https://vrpastes.com/FXAqQjc7",
-   "paste_id": "FXAqQjc7",
-   "team_name": "Santiago Molina's Stuttgart Regional Championships Open Team List",
-   "format": "VGC Regulation Set M-C",
-   "team_vorschau": [
-    "Golisopod Mega",
-    "Raichu Mega X",
-    "Basculegion F",
-    "Sneasler",
-    "Pelipper",
-    "Archaludon"
-   ],
-   "pokemon": [
-    {
-     "name": "Sneasler",
-     "name_de": "Snieboss",
-     "item": "Electric Seed",
-     "item_de": "Elektro-Samen",
-     "ability": "Unburden",
-     "ability_de": "Entlastung",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Poison Jab",
-      "Close Combat",
-      "Swords Dance",
-      "Protect"
-     ],
-     "moves_de": [
-      "Gifthieb",
-      "Nahkampf",
-      "Schwerttanz",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Fighting",
-      "Poison"
-     ],
-     "base_stats": {
-      "hp": 80,
-      "atk": 130,
-      "def": 60,
-      "spa": 40,
-      "spd": 80,
-      "spe": 120
-     },
-     "evs": ""
-    },
-    {
-     "name": "Basculegion-F",
-     "name_de": "Salmagnis [Weiblich]",
-     "item": "Focus Sash",
-     "item_de": "Fokusgurt",
-     "ability": "Swift Swim",
-     "ability_de": "Wassertempo",
-     "nature": "Modest",
-     "nature_de": "Mäßig",
-     "moves": [
-      "Muddy Water",
-      "Shadow Ball",
-      "Ice Beam",
-      "Protect"
-     ],
-     "moves_de": [
-      "Lehmbrühe",
-      "Spukball",
-      "Eisstrahl",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Water",
-      "Ghost"
-     ],
-     "base_stats": {
-      "hp": 120,
-      "atk": 92,
-      "def": 65,
-      "spa": 100,
-      "spd": 75,
-      "spe": 78
-     },
-     "evs": ""
-    },
-    {
-     "name": "Pelipper",
-     "name_de": "Pelipper",
-     "item": "Damp Rock",
-     "item_de": "Nassbrocken",
-     "ability": "Drizzle",
-     "ability_de": "Niesel",
-     "nature": "Bold",
-     "nature_de": "Kühn",
-     "moves": [
-      "Weather Ball",
-      "Hurricane",
-      "Helping Hand",
-      "Wide Guard"
-     ],
-     "moves_de": [
-      "Meteorologe",
-      "Orkan",
-      "Rechte Hand",
-      "Rundumschutz"
-     ],
-     "typen": [
-      "Water",
-      "Flying"
-     ],
-     "base_stats": {
-      "hp": 60,
-      "atk": 50,
-      "def": 100,
-      "spa": 95,
-      "spd": 70,
-      "spe": 65
-     },
-     "evs": ""
-    },
-    {
-     "name": "Archaludon",
-     "name_de": "Briduradon",
-     "item": "Leftovers",
-     "item_de": "Überreste",
-     "ability": "Stamina",
-     "ability_de": "Zähigkeit",
-     "nature": "Bold",
-     "nature_de": "Kühn",
-     "moves": [
-      "Draco Meteor",
-      "Snarl",
-      "Electro Shot",
-      "Protect"
-     ],
-     "moves_de": [
-      "Draco Meteor",
-      "Standpauke",
-      "Stromstrahl",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Steel",
-      "Dragon"
-     ],
-     "base_stats": {
-      "hp": 90,
-      "atk": 105,
-      "def": 130,
-      "spa": 125,
-      "spd": 65,
-      "spe": 85
-     },
-     "evs": ""
-    },
-    {
-     "name": "Golisopod",
-     "name_de": "Tectass",
-     "item": "Golisopite",
-     "item_de": "Tectassnit",
-     "ability": "Emergency Exit",
-     "ability_de": "Rückzug",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Leech Life",
-      "Iron Head",
-      "Sucker Punch",
-      "Protect"
-     ],
-     "moves_de": [
-      "Blutsauger",
-      "Eisenschädel",
-      "Tiefschlag",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Bug",
-      "Water"
-     ],
-     "base_stats": {
-      "hp": 75,
-      "atk": 125,
-      "def": 140,
-      "spa": 60,
-      "spd": 90,
-      "spe": 40
-     },
-     "evs": ""
-    },
-    {
-     "name": "Raichu",
-     "name_de": "Raichu",
-     "item": "Raichunite X",
-     "item_de": "Raichunit X",
-     "ability": "Lightning Rod",
-     "ability_de": "Blitzfänger",
-     "nature": "Jolly",
-     "nature_de": "Froh",
-     "moves": [
-      "Fake Out",
-      "Volt Tackle",
-      "Volt Switch",
-      "Feint"
-     ],
-     "moves_de": [
-      "Mogelhieb",
-      "Volttackle",
-      "Voltwechsel",
-      "Offenlegung"
-     ],
-     "typen": [
-      "Electric"
-     ],
-     "base_stats": {
-      "hp": 60,
-      "atk": 90,
-      "def": 55,
-      "spa": 90,
-      "spd": 80,
-      "spe": 110
-     },
-     "evs": ""
-    }
-   ],
-   "hat_ev": false,
-   "quelle": "victory-road-major",
-   "rank": 17
-  },
-  {
-   "turnier": "Stuttgart Regional",
-   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
-   "turnier_datum": "2026-11-29",
-   "platz": 18,
-   "swiss": "10-2",
-   "trainer": "Giovanni Candigliota",
-   "trainer_tag": "CALAMELLA",
-   "preis": "160 CP",
-   "replica_code": "",
-   "ots_url": "https://vrpastes.com/NPYmYN4j",
-   "paste_id": "NPYmYN4j",
-   "team_name": "Giovanni Candigliota's Stuttgart Regional Championships Open Team List",
-   "format": "VGC Regulation Set M-C",
-   "team_vorschau": [
-    "Charizard Mega Y",
-    "Swampert Mega",
-    "Pelipper",
-    "Farigiraf",
-    "Grimmsnarl",
-    "Archaludon"
-   ],
-   "pokemon": [
-    {
-     "name": "Pelipper",
-     "name_de": "Pelipper",
-     "item": "Focus Sash",
-     "item_de": "Fokusgurt",
-     "ability": "Drizzle",
-     "ability_de": "Niesel",
-     "nature": "Timid",
-     "nature_de": "Scheu",
-     "moves": [
-      "Weather Ball",
-      "Hurricane",
-      "Tailwind",
-      "Protect"
-     ],
-     "moves_de": [
-      "Meteorologe",
-      "Orkan",
-      "Rückenwind",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Water",
-      "Flying"
-     ],
-     "base_stats": {
-      "hp": 60,
-      "atk": 50,
-      "def": 100,
-      "spa": 95,
-      "spd": 70,
-      "spe": 65
-     },
-     "evs": ""
-    },
-    {
-     "name": "Swampert",
-     "name_de": "Sumpex",
-     "item": "Swampertite",
-     "item_de": "Sumpexnit",
-     "ability": "Torrent",
-     "ability_de": "Sturzbach",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Wave Crash",
-      "High Horsepower",
-      "Ice Punch",
-      "Protect"
-     ],
-     "moves_de": [
-      "Wellentackle",
-      "Pferdestärke",
-      "Eishieb",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Water",
-      "Ground"
-     ],
-     "base_stats": {
-      "hp": 100,
-      "atk": 110,
-      "def": 90,
-      "spa": 85,
-      "spd": 90,
-      "spe": 60
-     },
-     "evs": ""
-    },
-    {
-     "name": "Charizard",
-     "name_de": "Glurak",
-     "item": "Charizardite Y",
-     "item_de": "Gluraknit Y",
-     "ability": "Blaze",
-     "ability_de": "Großbrand",
-     "nature": "Modest",
-     "nature_de": "Mäßig",
-     "moves": [
-      "Weather Ball",
-      "Heat Wave",
-      "Hurricane",
-      "Protect"
-     ],
-     "moves_de": [
-      "Meteorologe",
-      "Hitzewelle",
-      "Orkan",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Fire",
-      "Flying"
-     ],
-     "base_stats": {
-      "hp": 78,
-      "atk": 84,
-      "def": 78,
-      "spa": 109,
-      "spd": 85,
-      "spe": 100
-     },
-     "evs": ""
-    },
-    {
-     "name": "Grimmsnarl",
-     "name_de": "Olangaar",
-     "item": "Light Clay",
-     "item_de": "Lichtlehm",
-     "ability": "Prankster",
-     "ability_de": "Strolch",
-     "nature": "Careful",
-     "nature_de": "Sacht",
-     "moves": [
-      "Spirit Break",
-      "Light Screen",
-      "Reflect",
-      "Parting Shot"
-     ],
-     "moves_de": [
-      "Seelenbruch",
-      "Lichtschild",
-      "Reflektor",
-      "Abgangstirade"
-     ],
-     "typen": [
-      "Dark",
-      "Fairy"
-     ],
-     "base_stats": {
-      "hp": 95,
-      "atk": 120,
-      "def": 65,
-      "spa": 95,
-      "spd": 75,
-      "spe": 60
-     },
-     "evs": ""
-    },
-    {
-     "name": "Farigiraf",
-     "name_de": "Farigiraf",
-     "item": "Sitrus Berry",
-     "item_de": "Tsitrubeere",
-     "ability": "Armor Tail",
-     "ability_de": "Schweifrüstung",
-     "nature": "Bold",
-     "nature_de": "Kühn",
-     "moves": [
-      "Psychic",
-      "Trick Room",
-      "Roar",
-      "Helping Hand"
-     ],
-     "moves_de": [
-      "Psychokinese",
-      "Bizarroraum",
-      "Brüller",
-      "Rechte Hand"
-     ],
-     "typen": [
-      "Normal",
-      "Psychic"
-     ],
-     "base_stats": {
-      "hp": 120,
-      "atk": 90,
-      "def": 70,
-      "spa": 110,
-      "spd": 70,
-      "spe": 60
-     },
-     "evs": ""
-    },
-    {
-     "name": "Archaludon",
-     "name_de": "Briduradon",
-     "item": "Leftovers",
-     "item_de": "Überreste",
-     "ability": "Stamina",
-     "ability_de": "Zähigkeit",
-     "nature": "Calm",
-     "nature_de": "Still",
-     "moves": [
-      "Dragon Pulse",
-      "Electro Shot",
-      "Snarl",
-      "Protect"
-     ],
-     "moves_de": [
-      "Drachenpuls",
-      "Stromstrahl",
-      "Standpauke",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Steel",
-      "Dragon"
-     ],
-     "base_stats": {
-      "hp": 90,
-      "atk": 105,
-      "def": 130,
-      "spa": 125,
-      "spd": 65,
-      "spe": 85
-     },
-     "evs": ""
-    }
-   ],
-   "hat_ev": false,
-   "quelle": "victory-road-major",
-   "rank": 18
-  },
-  {
-   "turnier": "Stuttgart Regional",
-   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
-   "turnier_datum": "2026-11-29",
-   "platz": 19,
-   "swiss": "10-2",
-   "trainer": "Karim Salem",
-   "trainer_tag": "Riot",
-   "preis": "160 CP",
-   "replica_code": "",
-   "ots_url": "https://vrpastes.com/IlaUZNeU",
-   "paste_id": "IlaUZNeU",
-   "team_name": "Karim Salem's Stuttgart Regional Championships Open Team List",
-   "format": "VGC Regulation Set M-C",
-   "team_vorschau": [
-    "Floette Mega",
-    "Salamence Mega",
-    "Basculegion",
-    "Incineroar",
-    "Sneasler",
-    "Rillaboom"
-   ],
-   "pokemon": [
-    {
-     "name": "Basculegion",
-     "name_de": "Salmagnis",
-     "item": "Focus Sash",
-     "item_de": "Fokusgurt",
-     "ability": "Adaptability",
-     "ability_de": "Anpassung",
-     "nature": "Jolly",
-     "nature_de": "Froh",
-     "moves": [
-      "Liquidation",
-      "Last Respects",
-      "Aqua Jet",
-      "Protect"
-     ],
-     "moves_de": [
-      "Aquadurchstoß",
-      "Letzte Ehre",
-      "Wasserdüse",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Water",
-      "Ghost"
-     ],
-     "base_stats": {
-      "hp": 120,
-      "atk": 112,
-      "def": 65,
-      "spa": 80,
-      "spd": 75,
-      "spe": 78
-     },
-     "evs": ""
-    },
-    {
-     "name": "Rillaboom",
-     "name_de": "Gortrom",
-     "item": "Life Orb",
-     "item_de": "Leben-Orb",
-     "ability": "Grassy Surge",
-     "ability_de": "Gras-Erzeuger",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Wood Hammer",
-      "Grassy Glide",
-      "High Horsepower",
-      "Fake Out"
-     ],
-     "moves_de": [
-      "Holzhammer",
-      "Grasrutsche",
-      "Pferdestärke",
-      "Mogelhieb"
-     ],
-     "typen": [
-      "Grass"
-     ],
-     "base_stats": {
-      "hp": 100,
-      "atk": 125,
-      "def": 90,
-      "spa": 60,
-      "spd": 70,
-      "spe": 85
-     },
-     "evs": ""
-    },
-    {
-     "name": "Incineroar",
-     "name_de": "Fuegro",
-     "item": "Sitrus Berry",
-     "item_de": "Tsitrubeere",
-     "ability": "Intimidate",
-     "ability_de": "Bedroher",
-     "nature": "Careful",
-     "nature_de": "Sacht",
-     "moves": [
-      "Flare Blitz",
-      "Parting Shot",
-      "Fake Out",
-      "Helping Hand"
-     ],
-     "moves_de": [
-      "Flammenblitz",
-      "Abgangstirade",
-      "Mogelhieb",
-      "Rechte Hand"
-     ],
-     "typen": [
-      "Fire",
-      "Dark"
-     ],
-     "base_stats": {
-      "hp": 95,
-      "atk": 115,
-      "def": 90,
-      "spa": 80,
-      "spd": 90,
-      "spe": 60
-     },
-     "evs": ""
-    },
-    {
-     "name": "Floette-Eternal",
-     "name_de": "Floette [Ewigblütler]",
-     "item": "Floettite",
-     "item_de": "Floetteonit",
-     "ability": "Flower Veil",
-     "ability_de": "Blütenhülle",
-     "nature": "Modest",
-     "nature_de": "Mäßig",
-     "moves": [
-      "Moonblast",
-      "Draining Kiss",
-      "Calm Mind",
-      "Protect"
-     ],
-     "moves_de": [
-      "Mondgewalt",
-      "Diebeskuss",
-      "Gedankengut",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Fairy"
-     ],
-     "base_stats": {
-      "hp": 74,
-      "atk": 65,
-      "def": 67,
-      "spa": 125,
-      "spd": 128,
-      "spe": 92
-     },
-     "evs": ""
-    },
-    {
-     "name": "Salamence",
-     "name_de": "Brutalanda",
-     "item": "Salamencite",
-     "item_de": "Brutalandanit",
-     "ability": "Intimidate",
-     "ability_de": "Bedroher",
-     "nature": "Timid",
-     "nature_de": "Scheu",
-     "moves": [
-      "Protect",
-      "Hyper Voice",
-      "Draco Meteor",
-      "Tailwind"
-     ],
-     "moves_de": [
-      "Schutzschild",
-      "Schallwelle",
-      "Draco Meteor",
-      "Rückenwind"
-     ],
-     "typen": [
-      "Dragon",
-      "Flying"
-     ],
-     "base_stats": {
-      "hp": 95,
-      "atk": 135,
-      "def": 80,
-      "spa": 110,
-      "spd": 80,
-      "spe": 100
-     },
-     "evs": ""
-    },
-    {
-     "name": "Sneasler",
-     "name_de": "Snieboss",
-     "item": "White Herb",
-     "item_de": "Schlohkraut",
-     "ability": "Unburden",
-     "ability_de": "Entlastung",
-     "nature": "Jolly",
-     "nature_de": "Froh",
-     "moves": [
-      "Gunk Shot",
-      "Close Combat",
-      "Fake Out",
-      "Protect"
-     ],
-     "moves_de": [
-      "Mülltreffer",
-      "Nahkampf",
-      "Mogelhieb",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Fighting",
-      "Poison"
-     ],
-     "base_stats": {
-      "hp": 80,
-      "atk": 130,
-      "def": 60,
-      "spa": 40,
-      "spd": 80,
-      "spe": 120
-     },
-     "evs": ""
-    }
-   ],
-   "hat_ev": false,
-   "quelle": "victory-road-major",
-   "rank": 19
-  },
-  {
-   "turnier": "Stuttgart Regional",
-   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
-   "turnier_datum": "2026-11-29",
-   "platz": 20,
-   "swiss": "9-3",
-   "trainer": "Mark Mullender",
-   "trainer_tag": "qstnmark",
-   "preis": "160 CP",
-   "replica_code": "",
-   "ots_url": "https://vrpastes.com/kqCzjpER",
-   "paste_id": "kqCzjpER",
-   "team_name": "Mark Mullender's Stuttgart Regional Championships Open Team List",
-   "format": "VGC Regulation Set M-C",
-   "team_vorschau": [
-    "Raichu Mega Y",
-    "Salamence Mega",
-    "Kingambit",
-    "Arcanine Hisui",
-    "Sneasler",
-    "Rillaboom"
-   ],
-   "pokemon": [
-    {
-     "name": "Raichu",
-     "name_de": "Raichu",
-     "item": "Raichunite Y",
-     "item_de": "Raichunit Y",
-     "ability": "Lightning Rod",
-     "ability_de": "Blitzfänger",
-     "nature": "Timid",
-     "nature_de": "Scheu",
-     "moves": [
-      "Zap Cannon",
-      "Fake Out",
-      "Protect",
-      "Focus Blast"
-     ],
-     "moves_de": [
-      "Blitzkanone",
-      "Mogelhieb",
-      "Schutzschild",
-      "Fokusstoß"
-     ],
-     "typen": [
-      "Electric"
-     ],
-     "base_stats": {
-      "hp": 60,
-      "atk": 90,
-      "def": 55,
-      "spa": 90,
-      "spd": 80,
-      "spe": 110
-     },
-     "evs": ""
-    },
-    {
-     "name": "Sneasler",
-     "name_de": "Snieboss",
-     "item": "Grassy Seed",
-     "item_de": "Gras-Samen",
-     "ability": "Unburden",
-     "ability_de": "Entlastung",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Dire Claw",
-      "Protect",
-      "Acrobatics",
-      "Close Combat"
-     ],
-     "moves_de": [
-      "Unheilsklauen",
-      "Schutzschild",
-      "Akrobatik",
-      "Nahkampf"
-     ],
-     "typen": [
-      "Fighting",
-      "Poison"
-     ],
-     "base_stats": {
-      "hp": 80,
-      "atk": 130,
-      "def": 60,
-      "spa": 40,
-      "spd": 80,
-      "spe": 120
-     },
-     "evs": ""
-    },
-    {
-     "name": "Rillaboom",
-     "name_de": "Gortrom",
-     "item": "Miracle Seed",
-     "item_de": "Wundersaat",
-     "ability": "Grassy Surge",
-     "ability_de": "Gras-Erzeuger",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Wood Hammer",
-      "Fake Out",
-      "U-turn",
-      "Grassy Glide"
-     ],
-     "moves_de": [
-      "Holzhammer",
-      "Mogelhieb",
-      "Kehrtwende",
-      "Grasrutsche"
-     ],
-     "typen": [
-      "Grass"
-     ],
-     "base_stats": {
-      "hp": 100,
-      "atk": 125,
-      "def": 90,
-      "spa": 60,
-      "spd": 70,
-      "spe": 85
-     },
-     "evs": ""
-    },
-    {
-     "name": "Kingambit",
-     "name_de": "Gladimperio",
-     "item": "Life Orb",
-     "item_de": "Leben-Orb",
-     "ability": "Defiant",
-     "ability_de": "Siegeswille",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Protect",
-      "Kowtow Cleave",
-      "Swords Dance",
-      "Sucker Punch"
-     ],
-     "moves_de": [
-      "Schutzschild",
-      "Kniefallspalter",
-      "Schwerttanz",
-      "Tiefschlag"
-     ],
-     "typen": [
-      "Dark",
-      "Steel"
-     ],
-     "base_stats": {
-      "hp": 100,
-      "atk": 135,
-      "def": 120,
-      "spa": 60,
-      "spd": 85,
-      "spe": 50
-     },
-     "evs": ""
-    },
-    {
-     "name": "Arcanine-Hisui",
-     "name_de": "Arkani [Hisui-Form]",
-     "item": "Focus Sash",
-     "item_de": "Fokusgurt",
-     "ability": "Rock Head",
-     "ability_de": "Steinhaupt",
-     "nature": "Jolly",
-     "nature_de": "Froh",
-     "moves": [
-      "Flare Blitz",
-      "Head Smash",
-      "Extreme Speed",
-      "Protect"
-     ],
-     "moves_de": [
-      "Flammenblitz",
-      "Kopfstoß",
-      "Turbotempo",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Fire",
-      "Rock"
-     ],
-     "base_stats": {
-      "hp": 95,
-      "atk": 115,
-      "def": 80,
-      "spa": 95,
-      "spd": 80,
-      "spe": 90
-     },
-     "evs": ""
-    },
-    {
-     "name": "Salamence",
-     "name_de": "Brutalanda",
-     "item": "Salamencite",
-     "item_de": "Brutalandanit",
-     "ability": "Intimidate",
-     "ability_de": "Bedroher",
-     "nature": "Timid",
-     "nature_de": "Scheu",
-     "moves": [
-      "Hyper Voice",
-      "Protect",
-      "Draco Meteor",
-      "Tailwind"
-     ],
-     "moves_de": [
-      "Schallwelle",
-      "Schutzschild",
-      "Draco Meteor",
-      "Rückenwind"
-     ],
-     "typen": [
-      "Dragon",
-      "Flying"
-     ],
-     "base_stats": {
-      "hp": 95,
-      "atk": 135,
-      "def": 80,
-      "spa": 110,
-      "spd": 80,
-      "spe": 100
-     },
-     "evs": ""
-    }
-   ],
-   "hat_ev": false,
-   "quelle": "victory-road-major",
-   "rank": 20
-  },
-  {
-   "turnier": "Stuttgart Regional",
-   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
-   "turnier_datum": "2026-11-29",
-   "platz": 21,
-   "swiss": "9-3",
-   "trainer": "Roberto Parente",
-   "trainer_tag": "Bobby",
-   "preis": "160 CP",
-   "replica_code": "",
-   "ots_url": "https://vrpastes.com/PqJjzJJW",
-   "paste_id": "PqJjzJJW",
-   "team_name": "Roberto Parente's Stuttgart Regional Championships Open Team List",
-   "format": "VGC Regulation Set M-C",
-   "team_vorschau": [
-    "Raichu Mega Y",
-    "Staraptor Mega",
-    "Gholdengo",
-    "Arcanine Hisui",
-    "Milotic",
-    "Rillaboom"
-   ],
-   "pokemon": [
-    {
-     "name": "Arcanine-Hisui",
-     "name_de": "Arkani [Hisui-Form]",
-     "item": "Focus Sash",
-     "item_de": "Fokusgurt",
-     "ability": "Rock Head",
-     "ability_de": "Steinhaupt",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Flare Blitz",
-      "Head Smash",
-      "Extreme Speed",
-      "Protect"
-     ],
-     "moves_de": [
-      "Flammenblitz",
-      "Kopfstoß",
-      "Turbotempo",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Fire",
-      "Rock"
-     ],
-     "base_stats": {
-      "hp": 95,
-      "atk": 115,
-      "def": 80,
-      "spa": 95,
-      "spd": 80,
-      "spe": 90
-     },
-     "evs": ""
-    },
-    {
-     "name": "Rillaboom",
-     "name_de": "Gortrom",
-     "item": "Miracle Seed",
-     "item_de": "Wundersaat",
-     "ability": "Grassy Surge",
-     "ability_de": "Gras-Erzeuger",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Wood Hammer",
-      "Grassy Glide",
-      "High Horsepower",
-      "Fake Out"
-     ],
-     "moves_de": [
-      "Holzhammer",
-      "Grasrutsche",
-      "Pferdestärke",
-      "Mogelhieb"
-     ],
-     "typen": [
-      "Grass"
-     ],
-     "base_stats": {
-      "hp": 100,
-      "atk": 125,
-      "def": 90,
-      "spa": 60,
-      "spd": 70,
-      "spe": 85
-     },
-     "evs": ""
-    },
-    {
-     "name": "Milotic",
-     "name_de": "Milotic",
-     "item": "Leftovers",
-     "item_de": "Überreste",
-     "ability": "Competitive",
-     "ability_de": "Unbeugsamkeit",
-     "nature": "Calm",
-     "nature_de": "Still",
-     "moves": [
-      "Muddy Water",
-      "Hypnosis",
-      "Coil",
-      "Protect"
-     ],
-     "moves_de": [
-      "Lehmbrühe",
-      "Hypnose",
-      "Einrollen",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Water"
-     ],
-     "base_stats": {
-      "hp": 95,
-      "atk": 60,
-      "def": 79,
-      "spa": 100,
-      "spd": 125,
-      "spe": 81
-     },
-     "evs": ""
-    },
-    {
-     "name": "Staraptor",
-     "name_de": "Staraptor",
-     "item": "Staraptite",
-     "item_de": "Staraptornit",
-     "ability": "Intimidate",
-     "ability_de": "Bedroher",
-     "nature": "Jolly",
-     "nature_de": "Froh",
-     "moves": [
-      "Brave Bird",
-      "Close Combat",
-      "Tailwind",
-      "Protect"
-     ],
-     "moves_de": [
-      "Sturzflug",
-      "Nahkampf",
-      "Rückenwind",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Normal",
-      "Flying"
-     ],
-     "base_stats": {
-      "hp": 85,
-      "atk": 120,
-      "def": 70,
-      "spa": 50,
-      "spd": 60,
-      "spe": 100
-     },
-     "evs": ""
-    },
-    {
-     "name": "Gholdengo",
-     "name_de": "Monetigo",
-     "item": "Life Orb",
-     "item_de": "Leben-Orb",
-     "ability": "Good as Gold",
-     "ability_de": "Goldkörper",
-     "nature": "Modest",
-     "nature_de": "Mäßig",
-     "moves": [
-      "Make It Rain",
-      "Shadow Ball",
-      "Nasty Plot",
-      "Protect"
-     ],
-     "moves_de": [
-      "Goldrausch",
-      "Spukball",
-      "Ränkeschmied",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Steel",
-      "Ghost"
-     ],
-     "base_stats": {
-      "hp": 87,
-      "atk": 60,
-      "def": 95,
-      "spa": 133,
-      "spd": 91,
-      "spe": 84
-     },
-     "evs": ""
-    },
-    {
-     "name": "Raichu",
-     "name_de": "Raichu",
-     "item": "Raichunite Y",
-     "item_de": "Raichunit Y",
-     "ability": "Lightning Rod",
-     "ability_de": "Blitzfänger",
-     "nature": "Timid",
-     "nature_de": "Scheu",
-     "moves": [
-      "Zap Cannon",
-      "Focus Blast",
-      "Fake Out",
-      "Protect"
-     ],
-     "moves_de": [
-      "Blitzkanone",
-      "Fokusstoß",
-      "Mogelhieb",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Electric"
-     ],
-     "base_stats": {
-      "hp": 60,
-      "atk": 90,
-      "def": 55,
-      "spa": 90,
-      "spd": 80,
-      "spe": 110
-     },
-     "evs": ""
-    }
-   ],
-   "hat_ev": false,
-   "quelle": "victory-road-major",
-   "rank": 21
-  },
-  {
-   "turnier": "Stuttgart Regional",
-   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
-   "turnier_datum": "2026-11-29",
-   "platz": 22,
-   "swiss": "9-3",
-   "trainer": "Paschalis Dermentzis",
-   "trainer_tag": "PasDer",
-   "preis": "160 CP",
-   "replica_code": "",
-   "ots_url": "https://vrpastes.com/7liJBf8p",
-   "paste_id": "7liJBf8p",
-   "team_name": "Paschalis Dermentzis's Stuttgart Regional Championships Open Team List",
-   "format": "VGC Regulation Set M-C",
-   "team_vorschau": [
-    "Swampert Mega",
-    "Gengar Mega",
-    "Incineroar",
-    "Politoed",
-    "Archaludon",
-    "Rillaboom"
-   ],
-   "pokemon": [
-    {
-     "name": "Gengar",
-     "name_de": "Gengar",
-     "item": "Gengarite",
-     "item_de": "Gengarnit",
-     "ability": "Cursed Body",
-     "ability_de": "Tastfluch",
-     "nature": "Modest",
-     "nature_de": "Mäßig",
-     "moves": [
-      "Protect",
-      "Perish Song",
-      "Shadow Ball",
-      "Sludge Bomb"
-     ],
-     "moves_de": [
-      "Schutzschild",
-      "Abgesang",
-      "Spukball",
-      "Matschbombe"
-     ],
-     "typen": [
-      "Ghost",
-      "Poison"
-     ],
-     "base_stats": {
-      "hp": 60,
-      "atk": 65,
-      "def": 60,
-      "spa": 130,
-      "spd": 75,
-      "spe": 110
-     },
-     "evs": ""
-    },
-    {
-     "name": "Swampert",
-     "name_de": "Sumpex",
-     "item": "Swampertite",
-     "item_de": "Sumpexnit",
-     "ability": "Torrent",
-     "ability_de": "Sturzbach",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Protect",
-      "Ice Punch",
-      "Wave Crash",
-      "High Horsepower"
-     ],
-     "moves_de": [
-      "Schutzschild",
-      "Eishieb",
-      "Wellentackle",
-      "Pferdestärke"
-     ],
-     "typen": [
-      "Water",
-      "Ground"
-     ],
-     "base_stats": {
-      "hp": 100,
-      "atk": 110,
-      "def": 90,
-      "spa": 85,
-      "spd": 90,
-      "spe": 60
-     },
-     "evs": ""
-    },
-    {
-     "name": "Incineroar",
-     "name_de": "Fuegro",
-     "item": "Chople Berry",
-     "item_de": "Rospelbeere",
-     "ability": "Intimidate",
-     "ability_de": "Bedroher",
-     "nature": "Sassy",
-     "nature_de": "Forsch",
-     "moves": [
-      "Protect",
-      "Fake Out",
-      "Flare Blitz",
-      "Parting Shot"
-     ],
-     "moves_de": [
-      "Schutzschild",
-      "Mogelhieb",
-      "Flammenblitz",
-      "Abgangstirade"
-     ],
-     "typen": [
-      "Fire",
-      "Dark"
-     ],
-     "base_stats": {
-      "hp": 95,
-      "atk": 115,
-      "def": 90,
-      "spa": 80,
-      "spd": 90,
-      "spe": 60
-     },
-     "evs": ""
-    },
-    {
-     "name": "Politoed",
-     "name_de": "Quaxo",
-     "item": "Sitrus Berry",
-     "item_de": "Tsitrubeere",
-     "ability": "Drizzle",
-     "ability_de": "Niesel",
-     "nature": "Bold",
-     "nature_de": "Kühn",
-     "moves": [
-      "Protect",
-      "Hypnosis",
-      "Perish Song",
-      "Weather Ball"
-     ],
-     "moves_de": [
-      "Schutzschild",
-      "Hypnose",
-      "Abgesang",
-      "Meteorologe"
-     ],
-     "typen": [
-      "Water"
-     ],
-     "base_stats": {
-      "hp": 90,
-      "atk": 75,
-      "def": 75,
-      "spa": 90,
-      "spd": 100,
-      "spe": 70
-     },
-     "evs": ""
-    },
-    {
-     "name": "Rillaboom",
-     "name_de": "Gortrom",
-     "item": "Eject Button",
-     "item_de": "Fluchtknopf",
-     "ability": "Grassy Surge",
-     "ability_de": "Gras-Erzeuger",
-     "nature": "Careful",
-     "nature_de": "Sacht",
-     "moves": [
-      "U-turn",
-      "Protect",
-      "Fake Out",
-      "Grassy Glide"
-     ],
-     "moves_de": [
-      "Kehrtwende",
-      "Schutzschild",
-      "Mogelhieb",
-      "Grasrutsche"
-     ],
-     "typen": [
-      "Grass"
-     ],
-     "base_stats": {
-      "hp": 100,
-      "atk": 125,
-      "def": 90,
-      "spa": 60,
-      "spd": 70,
-      "spe": 85
-     },
-     "evs": ""
-    },
-    {
-     "name": "Archaludon",
-     "name_de": "Briduradon",
-     "item": "Leftovers",
-     "item_de": "Überreste",
-     "ability": "Stamina",
-     "ability_de": "Zähigkeit",
-     "nature": "Timid",
-     "nature_de": "Scheu",
-     "moves": [
-      "Snarl",
-      "Protect",
-      "Electro Shot",
-      "Draco Meteor"
-     ],
-     "moves_de": [
-      "Standpauke",
-      "Schutzschild",
-      "Stromstrahl",
-      "Draco Meteor"
-     ],
-     "typen": [
-      "Steel",
-      "Dragon"
-     ],
-     "base_stats": {
-      "hp": 90,
-      "atk": 105,
-      "def": 130,
-      "spa": 125,
-      "spd": 65,
-      "spe": 85
-     },
-     "evs": ""
-    }
-   ],
-   "hat_ev": false,
-   "quelle": "victory-road-major",
-   "rank": 22
-  },
-  {
-   "turnier": "Stuttgart Regional",
-   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
-   "turnier_datum": "2026-11-29",
-   "platz": 23,
-   "swiss": "9-3",
-   "trainer": "Armin Kämpf",
-   "trainer_tag": "Cyberman",
-   "preis": "160 CP",
-   "replica_code": "",
-   "ots_url": "https://vrpastes.com/9jucq8hE",
-   "paste_id": "9jucq8hE",
-   "team_name": "Armin Kämpf's Stuttgart Regional Championships Open Team List",
-   "format": "VGC Regulation Set M-C",
-   "team_vorschau": [
-    "Floette Mega",
-    "Salamence Mega",
-    "Basculegion",
-    "Kingambit",
-    "Sneasler",
-    "Rillaboom"
-   ],
-   "pokemon": [
-    {
-     "name": "Basculegion",
-     "name_de": "Salmagnis",
-     "item": "Life Orb",
-     "item_de": "Leben-Orb",
-     "ability": "Adaptability",
-     "ability_de": "Anpassung",
-     "nature": "Jolly",
-     "nature_de": "Froh",
-     "moves": [
-      "Aqua Jet",
-      "Last Respects",
-      "Protect",
-      "Wave Crash"
-     ],
-     "moves_de": [
-      "Wasserdüse",
-      "Letzte Ehre",
-      "Schutzschild",
-      "Wellentackle"
-     ],
-     "typen": [
-      "Water",
-      "Ghost"
-     ],
-     "base_stats": {
-      "hp": 120,
-      "atk": 112,
-      "def": 65,
-      "spa": 80,
-      "spd": 75,
-      "spe": 78
-     },
-     "evs": ""
-    },
-    {
-     "name": "Floette-Eternal",
-     "name_de": "Floette [Ewigblütler]",
-     "item": "Floettite",
-     "item_de": "Floetteonit",
-     "ability": "Flower Veil",
-     "ability_de": "Blütenhülle",
-     "nature": "Modest",
-     "nature_de": "Mäßig",
-     "moves": [
-      "Dazzling Gleam",
-      "Calm Mind",
-      "Protect",
-      "Moonblast"
-     ],
-     "moves_de": [
-      "Zauberschein",
-      "Gedankengut",
-      "Schutzschild",
-      "Mondgewalt"
-     ],
-     "typen": [
-      "Fairy"
-     ],
-     "base_stats": {
-      "hp": 74,
-      "atk": 65,
-      "def": 67,
-      "spa": 125,
-      "spd": 128,
-      "spe": 92
-     },
-     "evs": ""
-    },
-    {
-     "name": "Salamence",
-     "name_de": "Brutalanda",
-     "item": "Salamencite",
-     "item_de": "Brutalandanit",
-     "ability": "Intimidate",
-     "ability_de": "Bedroher",
-     "nature": "Timid",
-     "nature_de": "Scheu",
-     "moves": [
-      "Hyper Voice",
-      "Protect",
-      "Draco Meteor",
-      "Tailwind"
-     ],
-     "moves_de": [
-      "Schallwelle",
-      "Schutzschild",
-      "Draco Meteor",
-      "Rückenwind"
-     ],
-     "typen": [
-      "Dragon",
-      "Flying"
-     ],
-     "base_stats": {
-      "hp": 95,
-      "atk": 135,
-      "def": 80,
-      "spa": 110,
-      "spd": 80,
-      "spe": 100
-     },
-     "evs": ""
-    },
-    {
-     "name": "Sneasler",
-     "name_de": "Snieboss",
-     "item": "Focus Sash",
-     "item_de": "Fokusgurt",
-     "ability": "Poison Touch",
-     "ability_de": "Giftgriff",
-     "nature": "Jolly",
-     "nature_de": "Froh",
-     "moves": [
-      "Protect",
-      "Close Combat",
-      "Fake Out",
-      "Dire Claw"
-     ],
-     "moves_de": [
-      "Schutzschild",
-      "Nahkampf",
-      "Mogelhieb",
-      "Unheilsklauen"
-     ],
-     "typen": [
-      "Fighting",
-      "Poison"
-     ],
-     "base_stats": {
-      "hp": 80,
-      "atk": 130,
-      "def": 60,
-      "spa": 40,
-      "spd": 80,
-      "spe": 120
-     },
-     "evs": ""
-    },
-    {
-     "name": "Kingambit",
-     "name_de": "Gladimperio",
-     "item": "Chople Berry",
-     "item_de": "Rospelbeere",
-     "ability": "Defiant",
-     "ability_de": "Siegeswille",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Sucker Punch",
-      "Kowtow Cleave",
-      "Iron Head",
-      "Protect"
-     ],
-     "moves_de": [
-      "Tiefschlag",
-      "Kniefallspalter",
-      "Eisenschädel",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Dark",
-      "Steel"
-     ],
-     "base_stats": {
-      "hp": 100,
-      "atk": 135,
-      "def": 120,
-      "spa": 60,
-      "spd": 85,
-      "spe": 50
-     },
-     "evs": ""
-    },
-    {
-     "name": "Rillaboom",
-     "name_de": "Gortrom",
-     "item": "Miracle Seed",
-     "item_de": "Wundersaat",
-     "ability": "Grassy Surge",
-     "ability_de": "Gras-Erzeuger",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Grassy Glide",
-      "Fake Out",
-      "U-turn",
-      "Wood Hammer"
-     ],
-     "moves_de": [
-      "Grasrutsche",
-      "Mogelhieb",
-      "Kehrtwende",
-      "Holzhammer"
-     ],
-     "typen": [
-      "Grass"
-     ],
-     "base_stats": {
-      "hp": 100,
-      "atk": 125,
-      "def": 90,
-      "spa": 60,
-      "spd": 70,
-      "spe": 85
-     },
-     "evs": ""
-    }
-   ],
-   "hat_ev": false,
-   "quelle": "victory-road-major",
-   "rank": 23
-  },
-  {
-   "turnier": "Stuttgart Regional",
-   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
-   "turnier_datum": "2026-11-29",
-   "platz": 24,
-   "swiss": "9-3",
-   "trainer": "Federico Masu",
-   "trainer_tag": "FedeMitra9",
-   "preis": "160 CP",
-   "replica_code": "",
-   "ots_url": "https://vrpastes.com/cJ9wgL0T",
-   "paste_id": "cJ9wgL0T",
-   "team_name": "Federico Masu's Stuttgart Regional Championships Open Team List",
-   "format": "VGC Regulation Set M-C",
-   "team_vorschau": [
-    "Charizard Mega Y",
-    "Swampert Mega",
-    "Pelipper",
-    "Farigiraf",
-    "Grimmsnarl",
-    "Archaludon"
-   ],
-   "pokemon": [
-    {
-     "name": "Pelipper",
-     "name_de": "Pelipper",
-     "item": "Focus Sash",
-     "item_de": "Fokusgurt",
-     "ability": "Drizzle",
-     "ability_de": "Niesel",
-     "nature": "Timid",
-     "nature_de": "Scheu",
-     "moves": [
-      "Weather Ball",
-      "Hurricane",
-      "Tailwind",
-      "Protect"
-     ],
-     "moves_de": [
-      "Meteorologe",
-      "Orkan",
-      "Rückenwind",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Water",
-      "Flying"
-     ],
-     "base_stats": {
-      "hp": 60,
-      "atk": 50,
-      "def": 100,
-      "spa": 95,
-      "spd": 70,
-      "spe": 65
-     },
-     "evs": ""
-    },
-    {
-     "name": "Grimmsnarl",
-     "name_de": "Olangaar",
-     "item": "Light Clay",
-     "item_de": "Lichtlehm",
-     "ability": "Prankster",
-     "ability_de": "Strolch",
-     "nature": "Careful",
-     "nature_de": "Sacht",
-     "moves": [
-      "Spirit Break",
-      "Reflect",
-      "Light Screen",
-      "Parting Shot"
-     ],
-     "moves_de": [
-      "Seelenbruch",
-      "Reflektor",
-      "Lichtschild",
-      "Abgangstirade"
-     ],
-     "typen": [
-      "Dark",
-      "Fairy"
-     ],
-     "base_stats": {
-      "hp": 95,
-      "atk": 120,
-      "def": 65,
-      "spa": 95,
-      "spd": 75,
-      "spe": 60
-     },
-     "evs": ""
-    },
-    {
-     "name": "Farigiraf",
-     "name_de": "Farigiraf",
-     "item": "Sitrus Berry",
-     "item_de": "Tsitrubeere",
-     "ability": "Armor Tail",
-     "ability_de": "Schweifrüstung",
-     "nature": "Bold",
-     "nature_de": "Kühn",
-     "moves": [
-      "Psychic",
-      "Roar",
-      "Trick Room",
-      "Helping Hand"
-     ],
-     "moves_de": [
-      "Psychokinese",
-      "Brüller",
-      "Bizarroraum",
-      "Rechte Hand"
-     ],
-     "typen": [
-      "Normal",
-      "Psychic"
-     ],
-     "base_stats": {
-      "hp": 120,
-      "atk": 90,
-      "def": 70,
-      "spa": 110,
-      "spd": 70,
-      "spe": 60
-     },
-     "evs": ""
-    },
-    {
-     "name": "Charizard",
-     "name_de": "Glurak",
-     "item": "Charizardite Y",
-     "item_de": "Gluraknit Y",
-     "ability": "Blaze",
-     "ability_de": "Großbrand",
-     "nature": "Modest",
-     "nature_de": "Mäßig",
-     "moves": [
-      "Heat Wave",
-      "Weather Ball",
-      "Hurricane",
-      "Protect"
-     ],
-     "moves_de": [
-      "Hitzewelle",
-      "Meteorologe",
-      "Orkan",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Fire",
-      "Flying"
-     ],
-     "base_stats": {
-      "hp": 78,
-      "atk": 84,
-      "def": 78,
-      "spa": 109,
-      "spd": 85,
-      "spe": 100
-     },
-     "evs": ""
-    },
-    {
-     "name": "Archaludon",
-     "name_de": "Briduradon",
-     "item": "Leftovers",
-     "item_de": "Überreste",
-     "ability": "Stamina",
-     "ability_de": "Zähigkeit",
-     "nature": "Calm",
-     "nature_de": "Still",
-     "moves": [
-      "Electro Shot",
-      "Dragon Pulse",
-      "Snarl",
-      "Protect"
-     ],
-     "moves_de": [
-      "Stromstrahl",
-      "Drachenpuls",
-      "Standpauke",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Steel",
-      "Dragon"
-     ],
-     "base_stats": {
-      "hp": 90,
-      "atk": 105,
-      "def": 130,
-      "spa": 125,
-      "spd": 65,
-      "spe": 85
-     },
-     "evs": ""
-    },
-    {
-     "name": "Swampert",
-     "name_de": "Sumpex",
-     "item": "Swampertite",
-     "item_de": "Sumpexnit",
-     "ability": "Torrent",
-     "ability_de": "Sturzbach",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Wave Crash",
-      "High Horsepower",
-      "Ice Punch",
-      "Protect"
-     ],
-     "moves_de": [
-      "Wellentackle",
-      "Pferdestärke",
-      "Eishieb",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Water",
-      "Ground"
-     ],
-     "base_stats": {
-      "hp": 100,
-      "atk": 110,
-      "def": 90,
-      "spa": 85,
-      "spd": 90,
-      "spe": 60
-     },
-     "evs": ""
-    }
-   ],
-   "hat_ev": false,
-   "quelle": "victory-road-major",
-   "rank": 24
-  },
-  {
-   "turnier": "Stuttgart Regional",
-   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
-   "turnier_datum": "2026-11-29",
-   "platz": 25,
-   "swiss": "9-3",
-   "trainer": "Hermann Krumrey",
+   "platz": 14,
+   "swiss": "4-3",
+   "trainer": "Gael S.",
    "trainer_tag": "",
-   "preis": "160 CP",
+   "preis": "200 CP",
    "replica_code": "",
-   "ots_url": "https://vrpastes.com/VjGbfcpH",
-   "paste_id": "VjGbfcpH",
-   "team_name": "Hermann Krumrey's Stuttgart Regional Championships Open Team List",
-   "format": "VGC Regulation Set M-C",
-   "team_vorschau": [
-    "Sceptile Mega",
-    "Tyranitar Mega",
-    "Rotom Wash",
-    "Armarouge",
-    "Excadrill",
-    "Indeedee F"
-   ],
-   "pokemon": [
-    {
-     "name": "Armarouge",
-     "name_de": "Crimanzo",
-     "item": "Life Orb",
-     "item_de": "Leben-Orb",
-     "ability": "Flash Fire",
-     "ability_de": "Feuerfänger",
-     "nature": "Modest",
-     "nature_de": "Mäßig",
-     "moves": [
-      "Protect",
-      "Expanding Force",
-      "Aura Sphere",
-      "Armor Cannon"
-     ],
-     "moves_de": [
-      "Schutzschild",
-      "Flächenmacht",
-      "Aurasphäre",
-      "Rüstungskanone"
-     ],
-     "typen": [
-      "Fire",
-      "Psychic"
-     ],
-     "base_stats": {
-      "hp": 85,
-      "atk": 60,
-      "def": 100,
-      "spa": 125,
-      "spd": 80,
-      "spe": 75
-     },
-     "evs": ""
-    },
-    {
-     "name": "Tyranitar",
-     "name_de": "Despotar",
-     "item": "Tyranitarite",
-     "item_de": "Despotarnit",
-     "ability": "Sand Stream",
-     "ability_de": "Sandsturm",
-     "nature": "Jolly",
-     "nature_de": "Froh",
-     "moves": [
-      "Protect",
-      "Knock Off",
-      "Rock Slide",
-      "Dragon Dance"
-     ],
-     "moves_de": [
-      "Schutzschild",
-      "Abschlag",
-      "Steinhagel",
-      "Drachentanz"
-     ],
-     "typen": [
-      "Rock",
-      "Dark"
-     ],
-     "base_stats": {
-      "hp": 100,
-      "atk": 134,
-      "def": 110,
-      "spa": 95,
-      "spd": 100,
-      "spe": 61
-     },
-     "evs": ""
-    },
-    {
-     "name": "Rotom-Wash",
-     "name_de": "Rotom [Wasch-Rotom]",
-     "item": "Choice Scarf",
-     "item_de": "Wahlschal",
-     "ability": "Levitate",
-     "ability_de": "Schwebe",
-     "nature": "Timid",
-     "nature_de": "Scheu",
-     "moves": [
-      "Volt Switch",
-      "Discharge",
-      "Will-O-Wisp",
-      "Hydro Pump"
-     ],
-     "moves_de": [
-      "Voltwechsel",
-      "Ladungsstoß",
-      "Irrlicht",
-      "Hydropumpe"
-     ],
-     "typen": [
-      "Electric",
-      "Water"
-     ],
-     "base_stats": {
-      "hp": 50,
-      "atk": 65,
-      "def": 107,
-      "spa": 105,
-      "spd": 107,
-      "spe": 86
-     },
-     "evs": ""
-    },
-    {
-     "name": "Excadrill",
-     "name_de": "Stalobor",
-     "item": "Focus Sash",
-     "item_de": "Fokusgurt",
-     "ability": "Sand Rush",
-     "ability_de": "Sandscharrer",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Protect",
-      "Iron Head",
-      "Earthquake",
-      "High Horsepower"
-     ],
-     "moves_de": [
-      "Schutzschild",
-      "Eisenschädel",
-      "Erdbeben",
-      "Pferdestärke"
-     ],
-     "typen": [
-      "Ground",
-      "Steel"
-     ],
-     "base_stats": {
-      "hp": 110,
-      "atk": 135,
-      "def": 60,
-      "spa": 50,
-      "spd": 65,
-      "spe": 88
-     },
-     "evs": ""
-    },
-    {
-     "name": "Sceptile",
-     "name_de": "Gewaldro",
-     "item": "Sceptilite",
-     "item_de": "Gewaldronit",
-     "ability": "Overgrow",
-     "ability_de": "Notdünger",
-     "nature": "Timid",
-     "nature_de": "Scheu",
-     "moves": [
-      "Detect",
-      "Dragon Pulse",
-      "Earth Power",
-      "Energy Ball"
-     ],
-     "moves_de": [
-      "Scanner",
-      "Drachenpuls",
-      "Erdkräfte",
-      "Energieball"
-     ],
-     "typen": [
-      "Grass"
-     ],
-     "base_stats": {
-      "hp": 70,
-      "atk": 85,
-      "def": 65,
-      "spa": 105,
-      "spd": 85,
-      "spe": 120
-     },
-     "evs": ""
-    },
-    {
-     "name": "Indeedee-F",
-     "name_de": "Servol [Weiblich]",
-     "item": "Rocky Helmet",
-     "item_de": "Beulenhelm",
-     "ability": "Psychic Surge",
-     "ability_de": "Psycho-Erzeuger",
-     "nature": "Relaxed",
-     "nature_de": "Locker",
-     "moves": [
-      "Follow Me",
-      "Trick Room",
-      "Psychic",
-      "Helping Hand"
-     ],
-     "moves_de": [
-      "Spotlight",
-      "Bizarroraum",
-      "Psychokinese",
-      "Rechte Hand"
-     ],
-     "typen": [
-      "Psychic",
-      "Normal"
-     ],
-     "base_stats": {
-      "hp": 70,
-      "atk": 55,
-      "def": 65,
-      "spa": 95,
-      "spd": 105,
-      "spe": 85
-     },
-     "evs": ""
-    }
-   ],
-   "hat_ev": false,
-   "quelle": "victory-road-major",
-   "rank": 25
-  },
-  {
-   "turnier": "Stuttgart Regional",
-   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
-   "turnier_datum": "2026-11-29",
-   "platz": 26,
-   "swiss": "9-3",
-   "trainer": "Jonathan Marston",
-   "trainer_tag": "JonoTv",
-   "preis": "160 CP",
-   "replica_code": "",
-   "ots_url": "https://vrpastes.com/yt0k2mX2",
-   "paste_id": "yt0k2mX2",
-   "team_name": "Jonathan Marston's Stuttgart Regional Championships Open Team List",
+   "ots_url": "https://vrpastes.com/Kt9TpNlA",
+   "paste_id": "Kt9TpNlA",
+   "team_name": "Gael S.'s Stuttgart Regional Championships Open Team List",
    "format": "VGC Regulation Set M-C",
    "team_vorschau": [
     "Charizard Mega Y",
-    "Floette Mega",
     "Incineroar",
-    "Espathra",
-    "Garchomp",
-    "Rillaboom"
+    "Aegislash",
+    "Sylveon",
+    "Venusaur",
+    "Garchomp"
    ],
    "pokemon": [
-    {
-     "name": "Floette-Eternal",
-     "name_de": "Floette [Ewigblütler]",
-     "item": "Floettite",
-     "item_de": "Floetteonit",
-     "ability": "Flower Veil",
-     "ability_de": "Blütenhülle",
-     "nature": "Modest",
-     "nature_de": "Mäßig",
-     "moves": [
-      "Dazzling Gleam",
-      "Draining Kiss",
-      "Calm Mind",
-      "Protect"
-     ],
-     "moves_de": [
-      "Zauberschein",
-      "Diebeskuss",
-      "Gedankengut",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Fairy"
-     ],
-     "base_stats": {
-      "hp": 74,
-      "atk": 65,
-      "def": 67,
-      "spa": 125,
-      "spd": 128,
-      "spe": 92
-     },
-     "evs": ""
-    },
-    {
-     "name": "Incineroar",
-     "name_de": "Fuegro",
-     "item": "Sitrus Berry",
-     "item_de": "Tsitrubeere",
-     "ability": "Intimidate",
-     "ability_de": "Bedroher",
-     "nature": "Careful",
-     "nature_de": "Sacht",
-     "moves": [
-      "Flare Blitz",
-      "Throat Chop",
-      "Parting Shot",
-      "Fake Out"
-     ],
-     "moves_de": [
-      "Flammenblitz",
-      "Neck Strike",
-      "Abgangstirade",
-      "Mogelhieb"
-     ],
-     "typen": [
-      "Fire",
-      "Dark"
-     ],
-     "base_stats": {
-      "hp": 95,
-      "atk": 115,
-      "def": 90,
-      "spa": 80,
-      "spd": 90,
-      "spe": 60
-     },
-     "evs": ""
-    },
-    {
-     "name": "Charizard",
-     "name_de": "Glurak",
-     "item": "Charizardite Y",
-     "item_de": "Gluraknit Y",
-     "ability": "Blaze",
-     "ability_de": "Großbrand",
-     "nature": "Modest",
-     "nature_de": "Mäßig",
-     "moves": [
-      "Heat Wave",
-      "Dragon Pulse",
-      "Weather Ball",
-      "Protect"
-     ],
-     "moves_de": [
-      "Hitzewelle",
-      "Drachenpuls",
-      "Meteorologe",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Fire",
-      "Flying"
-     ],
-     "base_stats": {
-      "hp": 78,
-      "atk": 84,
-      "def": 78,
-      "spa": 109,
-      "spd": 85,
-      "spe": 100
-     },
-     "evs": ""
-    },
-    {
-     "name": "Rillaboom",
-     "name_de": "Gortrom",
-     "item": "Miracle Seed",
-     "item_de": "Wundersaat",
-     "ability": "Grassy Surge",
-     "ability_de": "Gras-Erzeuger",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Wood Hammer",
-      "Grassy Glide",
-      "High Horsepower",
-      "Fake Out"
-     ],
-     "moves_de": [
-      "Holzhammer",
-      "Grasrutsche",
-      "Pferdestärke",
-      "Mogelhieb"
-     ],
-     "typen": [
-      "Grass"
-     ],
-     "base_stats": {
-      "hp": 100,
-      "atk": 125,
-      "def": 90,
-      "spa": 60,
-      "spd": 70,
-      "spe": 85
-     },
-     "evs": ""
-    },
     {
      "name": "Garchomp",
      "name_de": "Knakrack",
@@ -6112,14 +7397,14 @@
      "nature": "Adamant",
      "nature_de": "Hart",
      "moves": [
-      "Earthquake",
       "Dragon Claw",
+      "Earthquake",
       "Stomping Tantrum",
       "Rock Slide"
      ],
      "moves_de": [
-      "Erdbeben",
       "Drachenklaue",
+      "Erdbeben",
       "Fruststampfer",
       "Steinhagel"
      ],
@@ -6138,1373 +7423,25 @@
      "evs": ""
     },
     {
-     "name": "Espathra",
-     "name_de": "Psiopatra",
-     "item": "Grassy Seed",
-     "item_de": "Gras-Samen",
-     "ability": "Speed Boost",
-     "ability_de": "Temposchub",
-     "nature": "Timid",
-     "nature_de": "Scheu",
-     "moves": [
-      "Lumina Crash",
-      "Protect",
-      "Baton Pass",
-      "Calm Mind"
-     ],
-     "moves_de": [
-      "Lichteinschlag",
-      "Schutzschild",
-      "Stafette",
-      "Gedankengut"
-     ],
-     "typen": [
-      "Psychic"
-     ],
-     "base_stats": {
-      "hp": 95,
-      "atk": 60,
-      "def": 60,
-      "spa": 101,
-      "spd": 60,
-      "spe": 105
-     },
-     "evs": ""
-    }
-   ],
-   "hat_ev": false,
-   "quelle": "victory-road-major",
-   "rank": 26
-  },
-  {
-   "turnier": "Stuttgart Regional",
-   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
-   "turnier_datum": "2026-11-29",
-   "platz": 27,
-   "swiss": "9-3",
-   "trainer": "Francesco Iozzia",
-   "trainer_tag": "Nokia",
-   "preis": "160 CP",
-   "replica_code": "",
-   "ots_url": "https://vrpastes.com/JUHsUy8q",
-   "paste_id": "JUHsUy8q",
-   "team_name": "Francesco Iozzia's Stuttgart Regional Championships Open Team List",
-   "format": "VGC Regulation Set M-C",
-   "team_vorschau": [
-    "Dragonite Mega",
-    "Floette Mega",
-    "Basculegion",
-    "Kingambit",
-    "Arcanine",
-    "Sneasler"
-   ],
-   "pokemon": [
-    {
-     "name": "Arcanine",
-     "name_de": "Arkani",
-     "item": "Sitrus Berry",
-     "item_de": "Tsitrubeere",
-     "ability": "Intimidate",
-     "ability_de": "Bedroher",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Flare Blitz",
-      "Extreme Speed",
-      "Will-O-Wisp",
-      "Snarl"
-     ],
-     "moves_de": [
-      "Flammenblitz",
-      "Turbotempo",
-      "Irrlicht",
-      "Standpauke"
-     ],
-     "typen": [
-      "Fire"
-     ],
-     "base_stats": {
-      "hp": 90,
-      "atk": 110,
-      "def": 80,
-      "spa": 100,
-      "spd": 80,
-      "spe": 95
-     },
-     "evs": ""
-    },
-    {
-     "name": "Floette-Eternal",
-     "name_de": "Floette [Ewigblütler]",
-     "item": "Floettite",
-     "item_de": "Floetteonit",
-     "ability": "Symbiosis",
-     "ability_de": "Symbiose",
-     "nature": "Modest",
-     "nature_de": "Mäßig",
-     "moves": [
-      "Dazzling Gleam",
-      "Moonblast",
-      "Light of Ruin",
-      "Protect"
-     ],
-     "moves_de": [
-      "Zauberschein",
-      "Mondgewalt",
-      "Lux Calamitatis",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Fairy"
-     ],
-     "base_stats": {
-      "hp": 74,
-      "atk": 65,
-      "def": 67,
-      "spa": 125,
-      "spd": 128,
-      "spe": 92
-     },
-     "evs": ""
-    },
-    {
-     "name": "Kingambit",
-     "name_de": "Gladimperio",
-     "item": "Chople Berry",
-     "item_de": "Rospelbeere",
-     "ability": "Defiant",
-     "ability_de": "Siegeswille",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Kowtow Cleave",
-      "Iron Head",
-      "Sucker Punch",
-      "Protect"
-     ],
-     "moves_de": [
-      "Kniefallspalter",
-      "Eisenschädel",
-      "Tiefschlag",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Dark",
-      "Steel"
-     ],
-     "base_stats": {
-      "hp": 100,
-      "atk": 135,
-      "def": 120,
-      "spa": 60,
-      "spd": 85,
-      "spe": 50
-     },
-     "evs": ""
-    },
-    {
-     "name": "Dragonite",
-     "name_de": "Dragoran",
-     "item": "Dragoninite",
-     "item_de": "Dragoranit",
-     "ability": "Multiscale",
-     "ability_de": "Multischuppe",
-     "nature": "Modest",
-     "nature_de": "Mäßig",
-     "moves": [
-      "Dragon Pulse",
-      "Heat Wave",
-      "Tailwind",
-      "Protect"
-     ],
-     "moves_de": [
-      "Drachenpuls",
-      "Hitzewelle",
-      "Rückenwind",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Dragon",
-      "Flying"
-     ],
-     "base_stats": {
-      "hp": 91,
-      "atk": 134,
-      "def": 95,
-      "spa": 100,
-      "spd": 100,
-      "spe": 80
-     },
-     "evs": ""
-    },
-    {
-     "name": "Sneasler",
-     "name_de": "Snieboss",
-     "item": "Focus Sash",
-     "item_de": "Fokusgurt",
-     "ability": "Poison Touch",
-     "ability_de": "Giftgriff",
-     "nature": "Jolly",
-     "nature_de": "Froh",
-     "moves": [
-      "Poison Jab",
-      "Close Combat",
-      "Feint",
-      "Fake Out"
-     ],
-     "moves_de": [
-      "Gifthieb",
-      "Nahkampf",
-      "Offenlegung",
-      "Mogelhieb"
-     ],
-     "typen": [
-      "Fighting",
-      "Poison"
-     ],
-     "base_stats": {
-      "hp": 80,
-      "atk": 130,
-      "def": 60,
-      "spa": 40,
-      "spd": 80,
-      "spe": 120
-     },
-     "evs": ""
-    },
-    {
-     "name": "Basculegion",
-     "name_de": "Salmagnis",
-     "item": "Choice Scarf",
-     "item_de": "Wahlschal",
-     "ability": "Adaptability",
-     "ability_de": "Anpassung",
-     "nature": "Jolly",
-     "nature_de": "Froh",
-     "moves": [
-      "Wave Crash",
-      "Flip Turn",
-      "Last Respects",
-      "Aqua Jet"
-     ],
-     "moves_de": [
-      "Wellentackle",
-      "Rollwende",
-      "Letzte Ehre",
-      "Wasserdüse"
-     ],
-     "typen": [
-      "Water",
-      "Ghost"
-     ],
-     "base_stats": {
-      "hp": 120,
-      "atk": 112,
-      "def": 65,
-      "spa": 80,
-      "spd": 75,
-      "spe": 78
-     },
-     "evs": ""
-    }
-   ],
-   "hat_ev": false,
-   "quelle": "victory-road-major",
-   "rank": 27
-  },
-  {
-   "turnier": "Stuttgart Regional",
-   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
-   "turnier_datum": "2026-11-29",
-   "platz": 28,
-   "swiss": "9-3",
-   "trainer": "Pablo Delso",
-   "trainer_tag": "Pablo",
-   "preis": "160 CP",
-   "replica_code": "",
-   "ots_url": "https://vrpastes.com/i5qUG8tD",
-   "paste_id": "i5qUG8tD",
-   "team_name": "Pablo Delso's Stuttgart Regional Championships Open Team List",
-   "format": "VGC Regulation Set M-C",
-   "team_vorschau": [
-    "Floette Mega",
-    "Salamence Mega",
-    "Basculegion",
-    "Incineroar",
-    "Sneasler",
-    "Rillaboom"
-   ],
-   "pokemon": [
-    {
-     "name": "Incineroar",
-     "name_de": "Fuegro",
-     "item": "Sitrus Berry",
-     "item_de": "Tsitrubeere",
-     "ability": "Intimidate",
-     "ability_de": "Bedroher",
-     "nature": "Careful",
-     "nature_de": "Sacht",
-     "moves": [
-      "Parting Shot",
-      "Flare Blitz",
-      "Helping Hand",
-      "Fake Out"
-     ],
-     "moves_de": [
-      "Abgangstirade",
-      "Flammenblitz",
-      "Rechte Hand",
-      "Mogelhieb"
-     ],
-     "typen": [
-      "Fire",
-      "Dark"
-     ],
-     "base_stats": {
-      "hp": 95,
-      "atk": 115,
-      "def": 90,
-      "spa": 80,
-      "spd": 90,
-      "spe": 60
-     },
-     "evs": ""
-    },
-    {
-     "name": "Floette-Eternal",
-     "name_de": "Floette [Ewigblütler]",
-     "item": "Floettite",
-     "item_de": "Floetteonit",
-     "ability": "Flower Veil",
-     "ability_de": "Blütenhülle",
-     "nature": "Modest",
-     "nature_de": "Mäßig",
-     "moves": [
-      "Moonblast",
-      "Draining Kiss",
-      "Calm Mind",
-      "Protect"
-     ],
-     "moves_de": [
-      "Mondgewalt",
-      "Diebeskuss",
-      "Gedankengut",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Fairy"
-     ],
-     "base_stats": {
-      "hp": 74,
-      "atk": 65,
-      "def": 67,
-      "spa": 125,
-      "spd": 128,
-      "spe": 92
-     },
-     "evs": ""
-    },
-    {
-     "name": "Salamence",
-     "name_de": "Brutalanda",
-     "item": "Salamencite",
-     "item_de": "Brutalandanit",
-     "ability": "Intimidate",
-     "ability_de": "Bedroher",
-     "nature": "Timid",
-     "nature_de": "Scheu",
-     "moves": [
-      "Hyper Voice",
-      "Draco Meteor",
-      "Tailwind",
-      "Protect"
-     ],
-     "moves_de": [
-      "Schallwelle",
-      "Draco Meteor",
-      "Rückenwind",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Dragon",
-      "Flying"
-     ],
-     "base_stats": {
-      "hp": 95,
-      "atk": 135,
-      "def": 80,
-      "spa": 110,
-      "spd": 80,
-      "spe": 100
-     },
-     "evs": ""
-    },
-    {
-     "name": "Basculegion",
-     "name_de": "Salmagnis",
-     "item": "Focus Sash",
-     "item_de": "Fokusgurt",
-     "ability": "Adaptability",
-     "ability_de": "Anpassung",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Liquidation",
-      "Last Respects",
-      "Aqua Jet",
-      "Protect"
-     ],
-     "moves_de": [
-      "Aquadurchstoß",
-      "Letzte Ehre",
-      "Wasserdüse",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Water",
-      "Ghost"
-     ],
-     "base_stats": {
-      "hp": 120,
-      "atk": 112,
-      "def": 65,
-      "spa": 80,
-      "spd": 75,
-      "spe": 78
-     },
-     "evs": ""
-    },
-    {
-     "name": "Sneasler",
-     "name_de": "Snieboss",
-     "item": "White Herb",
-     "item_de": "Schlohkraut",
-     "ability": "Unburden",
-     "ability_de": "Entlastung",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Close Combat",
-      "Dire Claw",
-      "Fake Out",
-      "Protect"
-     ],
-     "moves_de": [
-      "Nahkampf",
-      "Unheilsklauen",
-      "Mogelhieb",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Fighting",
-      "Poison"
-     ],
-     "base_stats": {
-      "hp": 80,
-      "atk": 130,
-      "def": 60,
-      "spa": 40,
-      "spd": 80,
-      "spe": 120
-     },
-     "evs": ""
-    },
-    {
-     "name": "Rillaboom",
-     "name_de": "Gortrom",
-     "item": "Life Orb",
-     "item_de": "Leben-Orb",
-     "ability": "Grassy Surge",
-     "ability_de": "Gras-Erzeuger",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Wood Hammer",
-      "Grassy Glide",
-      "High Horsepower",
-      "Fake Out"
-     ],
-     "moves_de": [
-      "Holzhammer",
-      "Grasrutsche",
-      "Pferdestärke",
-      "Mogelhieb"
-     ],
-     "typen": [
-      "Grass"
-     ],
-     "base_stats": {
-      "hp": 100,
-      "atk": 125,
-      "def": 90,
-      "spa": 60,
-      "spd": 70,
-      "spe": 85
-     },
-     "evs": ""
-    }
-   ],
-   "hat_ev": false,
-   "quelle": "victory-road-major",
-   "rank": 28
-  },
-  {
-   "turnier": "Stuttgart Regional",
-   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
-   "turnier_datum": "2026-11-29",
-   "platz": 29,
-   "swiss": "9-3",
-   "trainer": "Andrea Nesti",
-   "trainer_tag": "Nes7a",
-   "preis": "160 CP",
-   "replica_code": "",
-   "ots_url": "https://vrpastes.com/qMS9r0gx",
-   "paste_id": "qMS9r0gx",
-   "team_name": "Andrea Nesti's Stuttgart Regional Championships Open Team List",
-   "format": "VGC Regulation Set M-C",
-   "team_vorschau": [
-    "Delphox Mega",
-    "Dragonite Mega",
-    "Basculegion",
-    "Kingambit",
-    "Sneasler",
-    "Rillaboom"
-   ],
-   "pokemon": [
-    {
-     "name": "Basculegion",
-     "name_de": "Salmagnis",
-     "item": "Focus Sash",
-     "item_de": "Fokusgurt",
-     "ability": "Adaptability",
-     "ability_de": "Anpassung",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Liquidation",
-      "Last Respects",
-      "Aqua Jet",
-      "Protect"
-     ],
-     "moves_de": [
-      "Aquadurchstoß",
-      "Letzte Ehre",
-      "Wasserdüse",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Water",
-      "Ghost"
-     ],
-     "base_stats": {
-      "hp": 120,
-      "atk": 112,
-      "def": 65,
-      "spa": 80,
-      "spd": 75,
-      "spe": 78
-     },
-     "evs": ""
-    },
-    {
-     "name": "Delphox",
-     "name_de": "Fennexis",
-     "item": "Delphoxite",
-     "item_de": "Fennexisnit",
-     "ability": "Blaze",
-     "ability_de": "Großbrand",
-     "nature": "Timid",
-     "nature_de": "Scheu",
-     "moves": [
-      "Heat Wave",
-      "Psychic",
-      "Encore",
-      "Protect"
-     ],
-     "moves_de": [
-      "Hitzewelle",
-      "Psychokinese",
-      "Zugabe",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Fire",
-      "Psychic"
-     ],
-     "base_stats": {
-      "hp": 75,
-      "atk": 69,
-      "def": 72,
-      "spa": 114,
-      "spd": 100,
-      "spe": 104
-     },
-     "evs": ""
-    },
-    {
-     "name": "Rillaboom",
-     "name_de": "Gortrom",
-     "item": "Life Orb",
-     "item_de": "Leben-Orb",
-     "ability": "Grassy Surge",
-     "ability_de": "Gras-Erzeuger",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Wood Hammer",
-      "Grassy Glide",
-      "High Horsepower",
-      "Fake Out"
-     ],
-     "moves_de": [
-      "Holzhammer",
-      "Grasrutsche",
-      "Pferdestärke",
-      "Mogelhieb"
-     ],
-     "typen": [
-      "Grass"
-     ],
-     "base_stats": {
-      "hp": 100,
-      "atk": 125,
-      "def": 90,
-      "spa": 60,
-      "spd": 70,
-      "spe": 85
-     },
-     "evs": ""
-    },
-    {
-     "name": "Dragonite",
-     "name_de": "Dragoran",
-     "item": "Dragoninite",
-     "item_de": "Dragoranit",
-     "ability": "Multiscale",
-     "ability_de": "Multischuppe",
-     "nature": "Modest",
-     "nature_de": "Mäßig",
-     "moves": [
-      "Dragon Pulse",
-      "Heat Wave",
-      "Tailwind",
-      "Protect"
-     ],
-     "moves_de": [
-      "Drachenpuls",
-      "Hitzewelle",
-      "Rückenwind",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Dragon",
-      "Flying"
-     ],
-     "base_stats": {
-      "hp": 91,
-      "atk": 134,
-      "def": 95,
-      "spa": 100,
-      "spd": 100,
-      "spe": 80
-     },
-     "evs": ""
-    },
-    {
-     "name": "Sneasler",
-     "name_de": "Snieboss",
-     "item": "Grassy Seed",
-     "item_de": "Gras-Samen",
-     "ability": "Unburden",
-     "ability_de": "Entlastung",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Close Combat",
-      "Dire Claw",
-      "Swords Dance",
-      "Protect"
-     ],
-     "moves_de": [
-      "Nahkampf",
-      "Unheilsklauen",
-      "Schwerttanz",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Fighting",
-      "Poison"
-     ],
-     "base_stats": {
-      "hp": 80,
-      "atk": 130,
-      "def": 60,
-      "spa": 40,
-      "spd": 80,
-      "spe": 120
-     },
-     "evs": ""
-    },
-    {
-     "name": "Kingambit",
-     "name_de": "Gladimperio",
-     "item": "Chople Berry",
-     "item_de": "Rospelbeere",
-     "ability": "Defiant",
-     "ability_de": "Siegeswille",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Kowtow Cleave",
-      "Iron Head",
-      "Sucker Punch",
-      "Low Kick"
-     ],
-     "moves_de": [
-      "Kniefallspalter",
-      "Eisenschädel",
-      "Tiefschlag",
-      "Fußkick"
-     ],
-     "typen": [
-      "Dark",
-      "Steel"
-     ],
-     "base_stats": {
-      "hp": 100,
-      "atk": 135,
-      "def": 120,
-      "spa": 60,
-      "spd": 85,
-      "spe": 50
-     },
-     "evs": ""
-    }
-   ],
-   "hat_ev": false,
-   "quelle": "victory-road-major",
-   "rank": 29
-  },
-  {
-   "turnier": "Stuttgart Regional",
-   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
-   "turnier_datum": "2026-11-29",
-   "platz": 30,
-   "swiss": "9-3",
-   "trainer": "Audric David",
-   "trainer_tag": "DricsVG",
-   "preis": "160 CP",
-   "replica_code": "",
-   "ots_url": "https://vrpastes.com/JTrLI8ig",
-   "paste_id": "JTrLI8ig",
-   "team_name": "Audric David's Stuttgart Regional Championships Open Team List",
-   "format": "VGC Regulation Set M-C",
-   "team_vorschau": [
-    "Floette Mega",
-    "Salamence Mega",
-    "Basculegion",
-    "Incineroar",
-    "Sneasler",
-    "Rillaboom"
-   ],
-   "pokemon": [
-    {
-     "name": "Basculegion",
-     "name_de": "Salmagnis",
-     "item": "Focus Sash",
-     "item_de": "Fokusgurt",
-     "ability": "Adaptability",
-     "ability_de": "Anpassung",
-     "nature": "Jolly",
-     "nature_de": "Froh",
-     "moves": [
-      "Liquidation",
-      "Last Respects",
-      "Protect",
-      "Aqua Jet"
-     ],
-     "moves_de": [
-      "Aquadurchstoß",
-      "Letzte Ehre",
-      "Schutzschild",
-      "Wasserdüse"
-     ],
-     "typen": [
-      "Water",
-      "Ghost"
-     ],
-     "base_stats": {
-      "hp": 120,
-      "atk": 112,
-      "def": 65,
-      "spa": 80,
-      "spd": 75,
-      "spe": 78
-     },
-     "evs": ""
-    },
-    {
-     "name": "Incineroar",
-     "name_de": "Fuegro",
-     "item": "Sitrus Berry",
-     "item_de": "Tsitrubeere",
-     "ability": "Intimidate",
-     "ability_de": "Bedroher",
-     "nature": "Careful",
-     "nature_de": "Sacht",
-     "moves": [
-      "Flare Blitz",
-      "Parting Shot",
-      "Fake Out",
-      "Helping Hand"
-     ],
-     "moves_de": [
-      "Flammenblitz",
-      "Abgangstirade",
-      "Mogelhieb",
-      "Rechte Hand"
-     ],
-     "typen": [
-      "Fire",
-      "Dark"
-     ],
-     "base_stats": {
-      "hp": 95,
-      "atk": 115,
-      "def": 90,
-      "spa": 80,
-      "spd": 90,
-      "spe": 60
-     },
-     "evs": ""
-    },
-    {
-     "name": "Rillaboom",
-     "name_de": "Gortrom",
-     "item": "Life Orb",
-     "item_de": "Leben-Orb",
-     "ability": "Grassy Surge",
-     "ability_de": "Gras-Erzeuger",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Wood Hammer",
-      "Grassy Glide",
-      "High Horsepower",
-      "Fake Out"
-     ],
-     "moves_de": [
-      "Holzhammer",
-      "Grasrutsche",
-      "Pferdestärke",
-      "Mogelhieb"
-     ],
-     "typen": [
-      "Grass"
-     ],
-     "base_stats": {
-      "hp": 100,
-      "atk": 125,
-      "def": 90,
-      "spa": 60,
-      "spd": 70,
-      "spe": 85
-     },
-     "evs": ""
-    },
-    {
-     "name": "Salamence",
-     "name_de": "Brutalanda",
-     "item": "Salamencite",
-     "item_de": "Brutalandanit",
-     "ability": "Intimidate",
-     "ability_de": "Bedroher",
-     "nature": "Timid",
-     "nature_de": "Scheu",
-     "moves": [
-      "Hyper Voice",
-      "Draco Meteor",
-      "Tailwind",
-      "Protect"
-     ],
-     "moves_de": [
-      "Schallwelle",
-      "Draco Meteor",
-      "Rückenwind",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Dragon",
-      "Flying"
-     ],
-     "base_stats": {
-      "hp": 95,
-      "atk": 135,
-      "def": 80,
-      "spa": 110,
-      "spd": 80,
-      "spe": 100
-     },
-     "evs": ""
-    },
-    {
-     "name": "Sneasler",
-     "name_de": "Snieboss",
-     "item": "White Herb",
-     "item_de": "Schlohkraut",
-     "ability": "Unburden",
-     "ability_de": "Entlastung",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Dire Claw",
-      "Close Combat",
-      "Fake Out",
-      "Protect"
-     ],
-     "moves_de": [
-      "Unheilsklauen",
-      "Nahkampf",
-      "Mogelhieb",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Fighting",
-      "Poison"
-     ],
-     "base_stats": {
-      "hp": 80,
-      "atk": 130,
-      "def": 60,
-      "spa": 40,
-      "spd": 80,
-      "spe": 120
-     },
-     "evs": ""
-    },
-    {
-     "name": "Floette-Eternal",
-     "name_de": "Floette [Ewigblütler]",
-     "item": "Floettite",
-     "item_de": "Floetteonit",
-     "ability": "Flower Veil",
-     "ability_de": "Blütenhülle",
-     "nature": "Modest",
-     "nature_de": "Mäßig",
-     "moves": [
-      "Draining Kiss",
-      "Moonblast",
-      "Calm Mind",
-      "Protect"
-     ],
-     "moves_de": [
-      "Diebeskuss",
-      "Mondgewalt",
-      "Gedankengut",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Fairy"
-     ],
-     "base_stats": {
-      "hp": 74,
-      "atk": 65,
-      "def": 67,
-      "spa": 125,
-      "spd": 128,
-      "spe": 92
-     },
-     "evs": ""
-    }
-   ],
-   "hat_ev": false,
-   "quelle": "victory-road-major",
-   "rank": 30
-  },
-  {
-   "turnier": "Stuttgart Regional",
-   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
-   "turnier_datum": "2026-11-29",
-   "platz": 31,
-   "swiss": "9-3",
-   "trainer": "Kevin Salvetto",
-   "trainer_tag": "Lil Bo Peep",
-   "preis": "160 CP",
-   "replica_code": "",
-   "ots_url": "https://vrpastes.com/2W1ikC7O",
-   "paste_id": "2W1ikC7O",
-   "team_name": "Kevin Salvetto's Stuttgart Regional Championships Open Team List",
-   "format": "VGC Regulation Set M-C",
-   "team_vorschau": [
-    "Floette Mega",
-    "Salamence Mega",
-    "Basculegion",
-    "Kingambit",
-    "Sneasler",
-    "Rillaboom"
-   ],
-   "pokemon": [
-    {
-     "name": "Floette-Eternal",
-     "name_de": "Floette [Ewigblütler]",
-     "item": "Floettite",
-     "item_de": "Floetteonit",
-     "ability": "Flower Veil",
-     "ability_de": "Blütenhülle",
-     "nature": "Modest",
-     "nature_de": "Mäßig",
-     "moves": [
-      "Moonblast",
-      "Dazzling Gleam",
-      "Calm Mind",
-      "Protect"
-     ],
-     "moves_de": [
-      "Mondgewalt",
-      "Zauberschein",
-      "Gedankengut",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Fairy"
-     ],
-     "base_stats": {
-      "hp": 74,
-      "atk": 65,
-      "def": 67,
-      "spa": 125,
-      "spd": 128,
-      "spe": 92
-     },
-     "evs": ""
-    },
-    {
-     "name": "Sneasler",
-     "name_de": "Snieboss",
-     "item": "Focus Sash",
-     "item_de": "Fokusgurt",
-     "ability": "Poison Touch",
-     "ability_de": "Giftgriff",
-     "nature": "Jolly",
-     "nature_de": "Froh",
-     "moves": [
-      "Close Combat",
-      "Dire Claw",
-      "Fake Out",
-      "Protect"
-     ],
-     "moves_de": [
-      "Nahkampf",
-      "Unheilsklauen",
-      "Mogelhieb",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Fighting",
-      "Poison"
-     ],
-     "base_stats": {
-      "hp": 80,
-      "atk": 130,
-      "def": 60,
-      "spa": 40,
-      "spd": 80,
-      "spe": 120
-     },
-     "evs": ""
-    },
-    {
-     "name": "Rillaboom",
-     "name_de": "Gortrom",
-     "item": "Life Orb",
-     "item_de": "Leben-Orb",
-     "ability": "Grassy Surge",
-     "ability_de": "Gras-Erzeuger",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Wood Hammer",
-      "Grassy Glide",
-      "High Horsepower",
-      "Fake Out"
-     ],
-     "moves_de": [
-      "Holzhammer",
-      "Grasrutsche",
-      "Pferdestärke",
-      "Mogelhieb"
-     ],
-     "typen": [
-      "Grass"
-     ],
-     "base_stats": {
-      "hp": 100,
-      "atk": 125,
-      "def": 90,
-      "spa": 60,
-      "spd": 70,
-      "spe": 85
-     },
-     "evs": ""
-    },
-    {
-     "name": "Kingambit",
-     "name_de": "Gladimperio",
-     "item": "Chople Berry",
-     "item_de": "Rospelbeere",
-     "ability": "Defiant",
-     "ability_de": "Siegeswille",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Kowtow Cleave",
-      "Sucker Punch",
-      "Iron Head",
-      "Protect"
-     ],
-     "moves_de": [
-      "Kniefallspalter",
-      "Tiefschlag",
-      "Eisenschädel",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Dark",
-      "Steel"
-     ],
-     "base_stats": {
-      "hp": 100,
-      "atk": 135,
-      "def": 120,
-      "spa": 60,
-      "spd": 85,
-      "spe": 50
-     },
-     "evs": ""
-    },
-    {
-     "name": "Basculegion",
-     "name_de": "Salmagnis",
-     "item": "Mystic Water",
-     "item_de": "Zauberwasser",
-     "ability": "Adaptability",
-     "ability_de": "Anpassung",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Wave Crash",
-      "Aqua Jet",
-      "Last Respects",
-      "Protect"
-     ],
-     "moves_de": [
-      "Wellentackle",
-      "Wasserdüse",
-      "Letzte Ehre",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Water",
-      "Ghost"
-     ],
-     "base_stats": {
-      "hp": 120,
-      "atk": 112,
-      "def": 65,
-      "spa": 80,
-      "spd": 75,
-      "spe": 78
-     },
-     "evs": ""
-    },
-    {
-     "name": "Salamence",
-     "name_de": "Brutalanda",
-     "item": "Salamencite",
-     "item_de": "Brutalandanit",
-     "ability": "Intimidate",
-     "ability_de": "Bedroher",
-     "nature": "Timid",
-     "nature_de": "Scheu",
-     "moves": [
-      "Hyper Voice",
-      "Flamethrower",
-      "Tailwind",
-      "Protect"
-     ],
-     "moves_de": [
-      "Schallwelle",
-      "Flammenwurf",
-      "Rückenwind",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Dragon",
-      "Flying"
-     ],
-     "base_stats": {
-      "hp": 95,
-      "atk": 135,
-      "def": 80,
-      "spa": 110,
-      "spd": 80,
-      "spe": 100
-     },
-     "evs": ""
-    }
-   ],
-   "hat_ev": false,
-   "quelle": "victory-road-major",
-   "rank": 31
-  },
-  {
-   "turnier": "Stuttgart Regional",
-   "turnier_url": "https://victoryroad.pro/2027-stuttgart/",
-   "turnier_datum": "2026-11-29",
-   "platz": 32,
-   "swiss": "9-3",
-   "trainer": "Lorenzo Silvestrini",
-   "trainer_tag": "Lore",
-   "preis": "160 CP",
-   "replica_code": "",
-   "ots_url": "https://vrpastes.com/NRsjTrhu",
-   "paste_id": "NRsjTrhu",
-   "team_name": "Lorenzo Silvestrini's Stuttgart Regional Championships Open Team List",
-   "format": "VGC Regulation Set M-C",
-   "team_vorschau": [
-    "Charizard Mega Y",
-    "Salamence Mega",
-    "Basculegion",
-    "Kingambit",
-    "Sneasler",
-    "Whimsicott"
-   ],
-   "pokemon": [
-    {
-     "name": "Sneasler",
-     "name_de": "Snieboss",
-     "item": "White Herb",
-     "item_de": "Schlohkraut",
-     "ability": "Unburden",
-     "ability_de": "Entlastung",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Protect",
-      "Rock Slide",
-      "Close Combat",
-      "Gunk Shot"
-     ],
-     "moves_de": [
-      "Schutzschild",
-      "Steinhagel",
-      "Nahkampf",
-      "Mülltreffer"
-     ],
-     "typen": [
-      "Fighting",
-      "Poison"
-     ],
-     "base_stats": {
-      "hp": 80,
-      "atk": 130,
-      "def": 60,
-      "spa": 40,
-      "spd": 80,
-      "spe": 120
-     },
-     "evs": ""
-    },
-    {
-     "name": "Basculegion",
-     "name_de": "Salmagnis",
-     "item": "Life Orb",
-     "item_de": "Leben-Orb",
-     "ability": "Adaptability",
-     "ability_de": "Anpassung",
-     "nature": "Jolly",
-     "nature_de": "Froh",
-     "moves": [
-      "Wave Crash",
-      "Aqua Jet",
-      "Last Respects",
-      "Protect"
-     ],
-     "moves_de": [
-      "Wellentackle",
-      "Wasserdüse",
-      "Letzte Ehre",
-      "Schutzschild"
-     ],
-     "typen": [
-      "Water",
-      "Ghost"
-     ],
-     "base_stats": {
-      "hp": 120,
-      "atk": 112,
-      "def": 65,
-      "spa": 80,
-      "spd": 75,
-      "spe": 78
-     },
-     "evs": ""
-    },
-    {
-     "name": "Kingambit",
-     "name_de": "Gladimperio",
-     "item": "Chople Berry",
-     "item_de": "Rospelbeere",
-     "ability": "Defiant",
-     "ability_de": "Siegeswille",
-     "nature": "Adamant",
-     "nature_de": "Hart",
-     "moves": [
-      "Kowtow Cleave",
-      "Iron Head",
-      "Sucker Punch",
-      "Low Kick"
-     ],
-     "moves_de": [
-      "Kniefallspalter",
-      "Eisenschädel",
-      "Tiefschlag",
-      "Fußkick"
-     ],
-     "typen": [
-      "Dark",
-      "Steel"
-     ],
-     "base_stats": {
-      "hp": 100,
-      "atk": 135,
-      "def": 120,
-      "spa": 60,
-      "spd": 85,
-      "spe": 50
-     },
-     "evs": ""
-    },
-    {
      "name": "Charizard",
      "name_de": "Glurak",
      "item": "Charizardite Y",
      "item_de": "Gluraknit Y",
      "ability": "Blaze",
      "ability_de": "Großbrand",
-     "nature": "Modest",
-     "nature_de": "Mäßig",
+     "nature": "Timid",
+     "nature_de": "Scheu",
      "moves": [
-      "Protect",
       "Heat Wave",
       "Weather Ball",
-      "Solar Beam"
+      "Ancient Power",
+      "Protect"
      ],
      "moves_de": [
-      "Schutzschild",
       "Hitzewelle",
       "Meteorologe",
-      "Solarstrahl"
+      "Antik-Kraft",
+      "Schutzschild"
      ],
      "typen": [
       "Fire",
@@ -7521,72 +7458,141 @@
      "evs": ""
     },
     {
-     "name": "Whimsicott",
-     "name_de": "Elfun",
-     "item": "Focus Sash",
-     "item_de": "Fokusgurt",
-     "ability": "Prankster",
-     "ability_de": "Strolch",
-     "nature": "Timid",
-     "nature_de": "Scheu",
+     "name": "Incineroar",
+     "name_de": "Fuegro",
+     "item": "Sitrus Berry",
+     "item_de": "Tsitrubeere",
+     "ability": "Intimidate",
+     "ability_de": "Bedroher",
+     "nature": "Impish",
+     "nature_de": "Pfiffig",
      "moves": [
-      "Protect",
-      "Moonblast",
-      "Tailwind",
-      "Encore"
+      "Fake Out",
+      "Flare Blitz",
+      "Throat Chop",
+      "Parting Shot"
      ],
      "moves_de": [
-      "Schutzschild",
-      "Mondgewalt",
-      "Rückenwind",
-      "Zugabe"
+      "Mogelhieb",
+      "Flammenblitz",
+      "Neck Strike",
+      "Abgangstirade"
      ],
      "typen": [
-      "Grass",
-      "Fairy"
+      "Fire",
+      "Dark"
      ],
      "base_stats": {
-      "hp": 60,
-      "atk": 67,
-      "def": 85,
-      "spa": 77,
-      "spd": 75,
-      "spe": 116
+      "hp": 95,
+      "atk": 115,
+      "def": 90,
+      "spa": 80,
+      "spd": 90,
+      "spe": 60
      },
      "evs": ""
     },
     {
-     "name": "Salamence",
-     "name_de": "Brutalanda",
-     "item": "Salamencite",
-     "item_de": "Brutalandanit",
-     "ability": "Intimidate",
-     "ability_de": "Bedroher",
-     "nature": "Timid",
-     "nature_de": "Scheu",
+     "name": "Venusaur",
+     "name_de": "Bisaflor",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Chlorophyll",
+     "ability_de": "Chlorophyll",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
      "moves": [
-      "Protect",
-      "Hyper Voice",
-      "Draco Meteor",
-      "Fire Blast"
+      "Sludge Bomb",
+      "Leaf Storm",
+      "Earth Power",
+      "Protect"
      ],
      "moves_de": [
-      "Schutzschild",
-      "Schallwelle",
-      "Draco Meteor",
-      "Feuersturm"
+      "Matschbombe",
+      "Blättersturm",
+      "Erdkräfte",
+      "Schutzschild"
      ],
      "typen": [
-      "Dragon",
-      "Flying"
+      "Grass",
+      "Poison"
+     ],
+     "base_stats": {
+      "hp": 80,
+      "atk": 82,
+      "def": 83,
+      "spa": 100,
+      "spd": 100,
+      "spe": 80
+     },
+     "evs": ""
+    },
+    {
+     "name": "Sylveon",
+     "name_de": "Feelinara",
+     "item": "Fairy Feather",
+     "item_de": "Feendaune",
+     "ability": "Pixilate",
+     "ability_de": "Feenschicht",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Hyper Voice",
+      "Quick Attack",
+      "Moonblast",
+      "Detect"
+     ],
+     "moves_de": [
+      "Schallwelle",
+      "Ruckzuckhieb",
+      "Mondgewalt",
+      "Scanner"
+     ],
+     "typen": [
+      "Fairy"
      ],
      "base_stats": {
       "hp": 95,
-      "atk": 135,
-      "def": 80,
+      "atk": 65,
+      "def": 65,
       "spa": 110,
-      "spd": 80,
-      "spe": 100
+      "spd": 130,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Aegislash",
+     "name_de": "Durengard",
+     "item": "Focus Sash",
+     "item_de": "Fokusgurt",
+     "ability": "Stance Change",
+     "ability_de": "Taktikwechsel",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Poltergeist",
+      "Shadow Sneak",
+      "Close Combat",
+      "King's Shield"
+     ],
+     "moves_de": [
+      "Poltergeist",
+      "Schattenstoß",
+      "Nahkampf",
+      "Königsschild"
+     ],
+     "typen": [
+      "Steel",
+      "Ghost"
+     ],
+     "base_stats": {
+      "hp": 60,
+      "atk": 50,
+      "def": 140,
+      "spa": 50,
+      "spd": 140,
+      "spe": 60
      },
      "evs": ""
     }

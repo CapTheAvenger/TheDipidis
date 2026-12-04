@@ -1,5 +1,5 @@
 {
- "erzeugt": "2026-12-01 07:18:08+00:00",
+ "erzeugt": "2026-12-04 06:59:55+00:00",
  "format": "TEF-DLR",
  "betriebsart": "A",
  "betriebsart_klartext": "Anker aus dem laufenden Format",
@@ -21,27 +21,27 @@
  ],
  "ankerspieler_gesamt": 5330,
  "online_abdeckung": {
-  "schnappschuss": "2026-12-01",
-  "anteil_unbekannt": 2.39,
+  "schnappschuss": "2026-12-04",
+  "anteil_unbekannt": 2.34,
   "groesste_unbekannte": [
    {
     "deck": "Mega Darkrai",
-    "anteil": 0.3
+    "anteil": 0.26
    },
    {
     "deck": "Hydreigon",
-    "anteil": 0.22
+    "anteil": 0.21
    },
    {
     "deck": "Mega Zygarde",
-    "anteil": 0.19
+    "anteil": 0.17
    },
    {
     "deck": "Yanmega",
-    "anteil": 0.16
+    "anteil": 0.14
    },
    {
-    "deck": "Lillie's Clefairy",
+    "deck": "Hop's Zacian",
     "anteil": 0.11
    }
   ]

@@ -2258,9 +2258,12 @@
 .sqp-nigiragi .sqp-st-title { flex-basis: 100%; }
 /* UI-175: Kurzinfo an Ort und Stelle (js/champions-info.js) */
 .sqp-d-info { cursor: pointer; }
+[data-sq-info]:not(.sqp-d-info) { cursor: pointer; text-decoration: underline dotted; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+[data-sq-info]:not(.sqp-d-info):focus-visible { outline: 2px solid var(--line-strong); outline-offset: 2px; border-radius: 3px; }
 .sqp-d-info:hover, .sqp-d-info:focus-visible { outline: 1px solid var(--line-strong); outline-offset: -1px; }
 .sq-info-overlay {
     position: fixed; inset: 0; z-index: 1100;
+    overflow-y: auto; overscroll-behavior: contain;
     background: rgba(0, 0, 0, 0.45);
     display: flex; align-items: flex-end; justify-content: center;
     padding: max(16px, calc(env(safe-area-inset-top, 0px) + 16px)) max(12px, env(safe-area-inset-right, 0px))

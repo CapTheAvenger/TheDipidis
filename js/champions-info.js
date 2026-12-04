@@ -15,6 +15,9 @@
 (function () {
     'use strict';
     const URL_RES = 'data/champions_resources.json';
+    /* Faehigkeiten, die die Standarddatei nicht fuehrt (z. B. Grassy Surge),
+     * stehen geprueft in dieser Datei — derselbe Nachtrag wie im Pokedex. */
+    const URL_FAEH = 'data/champions_ability_overrides.json';
     let _index = null;
     let _laedt = null;
 
@@ -27,15 +30,27 @@
     function laden() {
         if (_index) return Promise.resolve(_index);
         if (_laedt) return _laedt;
-        _laedt = fetch(URL_RES).then(r => (r.ok ? r.json() : null)).catch(() => null).then(j => {
-            _index = baueIndex(j);
+        const holen = (u) => fetch(u).then(r => (r.ok ? r.json() : null)).catch(() => null);
+        _laedt = Promise.all([holen(URL_RES), holen(URL_FAEH)]).then(([j, f]) => {
+            _index = baueIndex(j, f);
             return _index;
         });
         return _laedt;
     }
-    function baueIndex(j) {
+    function baueIndex(j, nachtrag) {
         const m = new Map();
         ((j && j.entries) || []).forEach(e => { if (e && e.cat && e.en) m.set(e.cat + '|' + e.en, e); });
+        const faeh = (nachtrag && nachtrag.abilities) || {};
+        Object.keys(faeh).forEach(en => {
+            const k = 'ability|' + en;
+            const o = faeh[en] || {};
+            const da = m.get(k);
+            if (!da) {
+                m.set(k, { cat: 'ability', en, de: o.de || '', de_effect: o.de_effect || '', en_effect: o.en_effect || '' });
+            } else if (!(da.de_effect || '').trim() && (o.de_effect || '').trim()) {
+                m.set(k, Object.assign({}, da, { de_effect: o.de_effect, de: da.de || o.de || '' }));
+            }
+        });
         return m;
     }
 
@@ -119,5 +134,14 @@
         }
     });
 
-    window.ChampionsInfo = { oeffnen, schliessen, inhaltHtml, baueIndex };
+    /* Die Markierung fuer jede Ansicht — EINE Stelle, damit Teams, Usage,
+     * Rechner, Team-Builder und Pokémon-Detail dieselbe tragen. */
+    const ART = { moves: 'move', items: 'item', abilities: 'ability', move: 'move', item: 'item', ability: 'ability' };
+    function attr(art, en) {
+        const cat = ART[art];
+        if (!cat || !en || /^Unknown Item/i.test(String(en))) return '';
+        return ` data-sq-info="${esc(cat + '|' + en)}" role="button" tabindex="0"`;
+    }
+
+    window.ChampionsInfo = { oeffnen, schliessen, inhaltHtml, baueIndex, attr };
 })();

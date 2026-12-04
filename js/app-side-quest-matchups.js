@@ -1020,6 +1020,8 @@
         return (d && d !== en) ? d : '';
     }
 
+    const infoAttr = (art, en) => (window.ChampionsInfo && typeof window.ChampionsInfo.attr === 'function') ? window.ChampionsInfo.attr(art, en) : '';
+
     function nameHtml(en, kind) {
         const d = nurDeutsch(en, kind);
         return d ? `${esc(en)}<small>${esc(d)}</small>` : esc(en);
@@ -1614,7 +1616,7 @@
                           esc(L().zielUnbekannt)}</span>`
                     : '');
             return `<div class="sq-calc-row">
-                    <span class="sq-calc-mv">${nameHtml(r.name, 'moves')}
+                    <span class="sq-calc-mv"${infoAttr('moves', r.name)}>${nameHtml(r.name, 'moves')}
                         <i class="sq-calc-meta">${esc(tName(r.move.type))} · ${
                             esc(r.move.power)}${staerkeVariabel(r.move)
                                 ? ` <span class="sq-calc-variabel" title="${esc(L().grundstaerkeTitel)}">(${esc(L().grundstaerke)})</span>`

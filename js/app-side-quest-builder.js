@@ -884,6 +884,8 @@
         return raus.join('');
     }
 
+    const infoAttr = (art, en) => (window.ChampionsInfo && typeof window.ChampionsInfo.attr === 'function') ? window.ChampionsInfo.attr(art, en) : '';
+
     function setKarte(slug, l) {
         const st = _sets[slug] || standardSet(slug);
         const CSx = CS();
@@ -893,15 +895,15 @@
                 ${icon(slug)}
                 <div class="sqb-set-title">
                     <strong>${escapeHtml(displayName(slug))}</strong>
-                    <span class="sqb-set-item">${escapeHtml(st.item ? nm(st.item, 'items') : '—')}</span>
+                    <span class="sqb-set-item"${st.item ? infoAttr('items', st.item) : ''}>${escapeHtml(st.item ? nm(st.item, 'items') : '—')}</span>
                 </div>
                 <button type="button" class="sqb-edit" data-edit="${escapeHtml(slug)}">${escapeHtml(l.bearbeiten)}</button>
             </div>
             <dl class="sqb-set-grid">
-                <dt>${escapeHtml(l.faehigkeit)}</dt><dd>${escapeHtml(st.ability ? nm(st.ability, 'abilities') : '—')}</dd>
+                <dt>${escapeHtml(l.faehigkeit)}</dt><dd>${st.ability ? `<span${infoAttr('abilities', st.ability)}>${escapeHtml(nm(st.ability, 'abilities'))}</span>` : '—'}</dd>
                 <dt>${escapeHtml(l.wesen)}</dt><dd>${escapeHtml(st.nature ? nm(st.nature, 'nature') : '—')}</dd>
                 <dt>${escapeHtml(l.punkte)}</dt><dd class="sqb-set-sp">${escapeHtml(CSx.toChampionsText(st.sp) || '—')}</dd>
-                <dt>${escapeHtml(l.attacken)}</dt><dd>${moves.length ? escapeHtml(moves.map(m => nm(m, 'moves')).join(' · ')) : '—'}</dd>
+                <dt>${escapeHtml(l.attacken)}</dt><dd>${moves.length ? moves.map(m => `<span${infoAttr('moves', m)}>${escapeHtml(nm(m, 'moves'))}</span>`).join(' · ') : '—'}</dd>
             </dl>
             ${st.sicher ? '' : `<p class="sqb-warn">${escapeHtml(l.nameUnklar)}</p>`}
         </div>`;

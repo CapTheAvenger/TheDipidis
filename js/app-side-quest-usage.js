@@ -367,6 +367,8 @@
         return L().more(hidden);
     }
 
+    const infoAttr = (art, en) => (window.ChampionsInfo && typeof window.ChampionsInfo.attr === 'function') ? window.ChampionsInfo.attr(art, en) : '';
+
     function barRow(label, value, sub) {
         const w = Math.max(1.5, Math.min(100, Number(value) || 0));
         return `<div class="sq-item">
@@ -553,7 +555,7 @@
         const zeigName = (x, art) => (window.ChampionsNamen
             && typeof window.ChampionsNamen.anzeige === 'function')
             ? window.ChampionsNamen.anzeige(x, art) : String(x || '');
-        const zeile = (art) => (m) => barRow(esc(zeigName(m.name, art)), m.pct);
+        const zeile = (art) => (m) => barRow(`<span${infoAttr(art, m.name)}>${esc(zeigName(m.name, art))}</span>`, m.pct);
         const moveRow = zeile('moves');
         const itemRow = zeile('items');
         const abilityRow = zeile('abilities');

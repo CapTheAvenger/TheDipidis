@@ -12,10 +12,8 @@
    "green-japan": "japanische Erstausgabe ohne eigene deutsche Fassung",
    "blue-japan": "gleicher deutscher Name wie die internationale Ausgabe"
   },
-  "arten": 255,
-  "ohne_eintrag": [
-   "None"
-  ]
+  "arten": 254,
+  "ohne_eintrag": []
  },
  "editionen": {
   "445": [
@@ -149,6 +147,28 @@
     "de": "Legenden: Arceus",
     "en": "Legends: Arceus"
    },
+   {
+    "schluessel": "scarlet",
+    "de": "Karmesin",
+    "en": "Scarlet"
+   },
+   {
+    "schluessel": "violet",
+    "de": "Purpur",
+    "en": "Violet"
+   },
+   {
+    "schluessel": "the-teal-mask-scarlet",
+    "de": "Karmesin: Die Türkisgrüne Maske",
+    "en": "Scarlet: The Teal Mask"
+   },
+   {
+    "schluessel": "the-indigo-disk-scarlet",
+    "de": "Karmesin: Die Indigoblaue Scheibe",
+    "en": "Scarlet: The Indigo Disk"
+   }
+  ],
+  "998": [
    {
     "schluessel": "scarlet",
     "de": "Karmesin",
@@ -3494,28 +3514,6 @@
     "en": "Scarlet: The Indigo Disk"
    }
   ],
-  "970": [
-   {
-    "schluessel": "scarlet",
-    "de": "Karmesin",
-    "en": "Scarlet"
-   },
-   {
-    "schluessel": "violet",
-    "de": "Purpur",
-    "en": "Violet"
-   },
-   {
-    "schluessel": "the-teal-mask-scarlet",
-    "de": "Karmesin: Die Türkisgrüne Maske",
-    "en": "Scarlet: The Teal Mask"
-   },
-   {
-    "schluessel": "the-indigo-disk-scarlet",
-    "de": "Karmesin: Die Indigoblaue Scheibe",
-    "en": "Scarlet: The Indigo Disk"
-   }
-  ],
   "448": [
    {
     "schluessel": "diamond",
@@ -3647,6 +3645,28 @@
     "de": "Legenden: Arceus",
     "en": "Legends: Arceus"
    },
+   {
+    "schluessel": "scarlet",
+    "de": "Karmesin",
+    "en": "Scarlet"
+   },
+   {
+    "schluessel": "violet",
+    "de": "Purpur",
+    "en": "Violet"
+   },
+   {
+    "schluessel": "the-teal-mask-scarlet",
+    "de": "Karmesin: Die Türkisgrüne Maske",
+    "en": "Scarlet: The Teal Mask"
+   },
+   {
+    "schluessel": "the-indigo-disk-scarlet",
+    "de": "Karmesin: Die Indigoblaue Scheibe",
+    "en": "Scarlet: The Indigo Disk"
+   }
+  ],
+  "970": [
    {
     "schluessel": "scarlet",
     "de": "Karmesin",
@@ -5483,28 +5503,6 @@
    }
   ],
   "1018": [
-   {
-    "schluessel": "scarlet",
-    "de": "Karmesin",
-    "en": "Scarlet"
-   },
-   {
-    "schluessel": "violet",
-    "de": "Purpur",
-    "en": "Violet"
-   },
-   {
-    "schluessel": "the-teal-mask-scarlet",
-    "de": "Karmesin: Die Türkisgrüne Maske",
-    "en": "Scarlet: The Teal Mask"
-   },
-   {
-    "schluessel": "the-indigo-disk-scarlet",
-    "de": "Karmesin: Die Indigoblaue Scheibe",
-    "en": "Scarlet: The Indigo Disk"
-   }
-  ],
-  "998": [
    {
     "schluessel": "scarlet",
     "de": "Karmesin",
@@ -11158,7 +11156,28 @@
     "en": "Legends: Arceus"
    }
   ],
-  "None": [],
+  "978": [
+   {
+    "schluessel": "scarlet",
+    "de": "Karmesin",
+    "en": "Scarlet"
+   },
+   {
+    "schluessel": "violet",
+    "de": "Purpur",
+    "en": "Violet"
+   },
+   {
+    "schluessel": "the-teal-mask-scarlet",
+    "de": "Karmesin: Die Türkisgrüne Maske",
+    "en": "Scarlet: The Teal Mask"
+   },
+   {
+    "schluessel": "the-indigo-disk-scarlet",
+    "de": "Karmesin: Die Indigoblaue Scheibe",
+    "en": "Scarlet: The Indigo Disk"
+   }
+  ],
   "870": [
    {
     "schluessel": "sword",
@@ -24136,28 +24155,6 @@
     "de": "Legenden: Arceus",
     "en": "Legends: Arceus"
    },
-   {
-    "schluessel": "scarlet",
-    "de": "Karmesin",
-    "en": "Scarlet"
-   },
-   {
-    "schluessel": "violet",
-    "de": "Purpur",
-    "en": "Violet"
-   },
-   {
-    "schluessel": "the-teal-mask-scarlet",
-    "de": "Karmesin: Die Türkisgrüne Maske",
-    "en": "Scarlet: The Teal Mask"
-   },
-   {
-    "schluessel": "the-indigo-disk-scarlet",
-    "de": "Karmesin: Die Indigoblaue Scheibe",
-    "en": "Scarlet: The Indigo Disk"
-   }
-  ],
-  "978": [
    {
     "schluessel": "scarlet",
     "de": "Karmesin",

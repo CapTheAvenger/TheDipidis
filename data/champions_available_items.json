@@ -1,8 +1,31 @@
 {
  "_meta": {
   "source": "https://www.serebii.net/pokemonchampions/items.shtml",
-  "description": "Items available in Pokémon Champions (English names, exactly as listed by Serebii's Champions items page).",
-  "count": 209
+  "description": "Items available in Pokémon Champions (English names, as listed by Serebii's Champions items page; aus_zweitquelle: added from op.gg, spelling confirmed by pokemonexperte.de).",
+  "count": 213,
+  "zweitquelle": "https://op.gg/de/pokemon-champions/items",
+  "aus_zweitquelle": [
+   {
+    "en": "Heatranite",
+    "de": "Heatranit",
+    "slug": "heatranite"
+   },
+   {
+    "en": "Latiasite",
+    "de": "Latiasnit",
+    "slug": "latiasite"
+   },
+   {
+    "en": "Latiosite",
+    "de": "Latiosnit",
+    "slug": "latiosite"
+   },
+   {
+    "en": "Tatsugirinite",
+    "de": "Nigiraginit",
+    "slug": "tatsugirinite"
+   }
+  ]
  },
  "items": [
   "Air Balloon",
@@ -213,6 +236,10 @@
   "Teammate Ticket",
   "Timer Ball Guaranteed Ticket",
   "Training Ticket",
-  "Water-Type Affinity Ticket"
+  "Water-Type Affinity Ticket",
+  "Heatranite",
+  "Latiasite",
+  "Latiosite",
+  "Tatsugirinite"
  ]
 }

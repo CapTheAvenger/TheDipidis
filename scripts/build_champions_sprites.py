@@ -174,6 +174,23 @@ FORM_UEBERSTEUERUNG = {
     # („es sind nicht alle Rotoms waehlbar beim Gegner gerade gesehen").
     # Ohne Eintrag hier haette schluessel() fuer jede None geliefert und
     # der Spiegel haette abgebrochen.
+    # ── NIGIRAGI und QUAJUTSU (WZ-55, 04.12.2026) ──────────────────────
+    # pokewiki.de/Nigiragi/Sprites_und_3D-Modelle, alt-Text der CMP-Icons:
+    #   978 (Gebogene Form)  978a (Haengende Form)  978b (Gestreckte Form)
+    #   978m1 "Mega-Nigiragi (Gebogene Form)" — UND dieselbe Datei 978m1
+    #   noch einmal mit alt "Mega-Nigiragi (Haengende Form)"; fuer die
+    #   Gestreckte Mega-Form fuehrt die Seite kein Icon. Zwei Formen, eine
+    #   Datei: die Haengende und die Gestreckte Mega-Form bekommen deshalb
+    #   KEIN Bild (None -> _meta.ohne_bild), statt das der Gebogenen zu
+    #   zeigen. Dasselbe fuer Quajutsu (Freundschaftsakt): pokewiki.de/
+    #   Quajutsu/Sprites_und_3D-Modelle zeigt dafuer die Datei 658 der
+    #   Grundform.
+    "Tatsugiri (Droopy)":      "978a",
+    "Tatsugiri (Stretchy)":    "978b",
+    "Mega Tatsugiri":          "978m1",
+    "Mega Tatsugiri (Droopy)": None,
+    "Mega Tatsugiri (Stretchy)": None,
+    "Greninja (Bond)":         None,
     "Rotom (Heat)":  "479a",                   # Hitze-Rotom
     "Rotom (Wash)":  "479b",                   # Wasch-Rotom
     "Rotom (Mow)":   "479e",                   # Schneid-Rotom

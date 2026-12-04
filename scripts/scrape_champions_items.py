@@ -30,6 +30,22 @@ UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 OUT = os.path.join(ROOT, "data", "champions_available_items.json")
+NAMEN_DE = os.path.join(ROOT, "data", "champions_names_de.json")
+
+# ── ZWEITE QUELLE: op.gg (WZ-55, 04.12.2026) ─────────────────────────
+#
+# BEFUND: Mega-Heatran, -Latias, -Latios und -Tatsugiri kamen ins Spiel,
+# ihre Steine wurden in den Nutzungsdaten getragen — Serebiis Liste
+# fuehrte sie nicht. Im Browser gemessen: op.gg fuehrt 213 Items, darunter
+# die vier Steine (markiert "Neu"); Serebii 209.
+#
+# op.gg darf NUR ergaenzen, nie ersetzen, und nur mit einem zweiten
+# Beleg fuer die Schreibweise: der englische Name muss in der deutschen
+# Namensliste (pokemonexperte.de, data/champions_names_de.json) stehen.
+# Gemessen: ohne diese Bedingung kaemen vier Steine in einer ZWEITEN
+# Schreibweise dazu (op.gg "scolipedite", Serebii und die Nutzungsdaten
+# "Scolipite") — derselbe Gegenstand zweimal.
+OPGG_URL = "https://op.gg/de/pokemon-champions/items"
 
 
 def fetch(url):
@@ -57,6 +73,43 @@ def parse_items(html):
     return out
 
 
+def parse_opgg(html):
+    """{slug: deutscher Name} aus der op.gg-Itemtabelle. Jede Zeile hat zwei
+    Links auf dieselbe Strecke: das Bild (Name im alt-Text) und den Namen
+    als Linktext."""
+    rx = re.compile(
+        r'href="[^"]*/pokemon-champions/items/([a-z0-9-]+)[^"]*"[^>]*>(.*?)</a>',
+        re.I | re.S)
+    out = {}
+    for slug, inhalt in rx.findall(html):
+        text = re.sub(r"<[^>]+>", "", inhalt).strip()
+        if not text:
+            m = re.search(r'alt="([^"]+)"', inhalt)
+            text = m.group(1).strip() if m else ""
+        if text or slug not in out:
+            out[slug] = text
+    return out
+
+
+def _norm(s):
+    return re.sub(r"[^a-z0-9]", "", str(s).lower())
+
+
+def ergaenze_aus_opgg(items, opgg, namen_de):
+    """Items, die op.gg fuehrt und Serebii nicht — nur mit belegter
+    englischer Schreibweise (Schluessel der deutschen Namensliste)."""
+    vorhanden = {_norm(x) for x in items}
+    belegt = {_norm(en): en for en in (namen_de or {})}
+    neu = []
+    for slug, de in sorted(opgg.items()):
+        k = _norm(slug)
+        if k in vorhanden or k not in belegt:
+            continue
+        vorhanden.add(k)
+        neu.append({"en": belegt[k], "de": de, "slug": slug})
+    return neu
+
+
 def main():
     try:
         html = fetch(URL)
@@ -68,12 +121,37 @@ def main():
         print(f"ERROR: only {len(items)} items parsed — refusing to overwrite",
               file=sys.stderr)
         return 1
+    zweit = []
+    try:
+        namen_de = json.load(open(NAMEN_DE, encoding="utf-8")).get("items") or {}
+        opgg = parse_opgg(fetch(OPGG_URL))
+        zweit = ergaenze_aus_opgg(items, opgg, namen_de)
+        print(f"op.gg: {len(opgg)} Items, {len(zweit)} ergaenzt: "
+              + ", ".join(z["en"] for z in zweit))
+    except Exception as e:  # noqa: BLE001 — Zweitquelle ist fail-soft
+        print(f"::warning::op.gg-Items nicht gelesen ({e}) — nur Serebii",
+              file=sys.stderr)
+        # Was ein frueherer Lauf von op.gg belegt hat, bleibt stehen, bis
+        # Serebii es selbst fuehrt — sonst faellt ein getragener Stein
+        # wegen eines einzigen Netzfehlers wieder aus der Liste.
+        try:
+            alt = json.load(open(OUT, encoding="utf-8"))
+            vorhanden = {_norm(x) for x in items}
+            zweit = [z for z in (alt.get("_meta") or {}).get("aus_zweitquelle") or []
+                     if _norm(z.get("en")) not in vorhanden]
+        except Exception:  # noqa: BLE001
+            zweit = []
+    items = items + [z["en"] for z in zweit]
     out = {
         "_meta": {
             "source": URL,
             "description": "Items available in Pokémon Champions (English names, "
-                           "exactly as listed by Serebii's Champions items page).",
+                           "as listed by Serebii's Champions items page; "
+                           "aus_zweitquelle: added from op.gg, spelling "
+                           "confirmed by pokemonexperte.de).",
             "count": len(items),
+            "zweitquelle": OPGG_URL,
+            "aus_zweitquelle": zweit,
         },
         "items": items,
     }

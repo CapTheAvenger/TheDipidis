@@ -1,13 +1,10 @@
 {
  "_meta": {
-  "erzeugt": "2026-12-04T06:59:55Z",
+  "erzeugt": "2026-12-04T10:53:14Z",
   "erzeuger": "scripts/datenluecken.py",
-  "anzahl": 15,
+  "anzahl": 8,
   "jeKlasse": {
-   "deutscher-name": 1,
-   "kartentyp": 8,
-   "mega-faehigkeit": 5,
-   "nutzungsdaten": 1
+   "kartentyp": 8
   },
   "klassen": {
    "mega-faehigkeit": {
@@ -43,15 +40,6 @@
   "nichtGemessen": []
  },
  "luecken": [
-  {
-   "id": "deutscher-name/abilities",
-   "klasse": "deutscher-name",
-   "titel": "10 Fähigkeiten aus den Nutzungsdaten haben keinen deutschen Namen: Color Change, Commander, Costar, Download, Dragon's Maw, Slow Start, Storm Drain, Toxic Boost …",
-   "titelEn": "10 abilities used in the usage data have no German name: Color Change, Commander, Costar, Download, Dragon's Maw, Slow Start, Storm Drain, Toxic Boost …",
-   "wo": "data/champions_usage.json → pokemon[*][*].ability[].name  fehlt in  data/champions_names_de.json → abilities",
-   "ansicht": "side-quest",
-   "vorschlag": null
-  },
   {
    "id": "kartentyp/mee-10",
    "klasse": "kartentyp",
@@ -122,60 +110,6 @@
    "titelEn": "Grass Energy (MEE 9) — no card type in the database (5650x)",
    "wo": "data/tournament_decklists_per_player_<META>_<JJJJ-MM>.csv → Spalte type",
    "ansicht": "deck-builder",
-   "vorschlag": null
-  },
-  {
-   "id": "mega-faehigkeit/mega-heatran",
-   "klasse": "mega-faehigkeit",
-   "titel": "Heatran (Mega) — Mega-Fähigkeit fehlt",
-   "titelEn": "Mega Heatran — mega ability missing",
-   "wo": "data/champions_pokedex.json → entries[en=Mega Heatran].megaAbility",
-   "ansicht": "side-quest",
-   "vorschlag": null
-  },
-  {
-   "id": "mega-faehigkeit/mega-latias",
-   "klasse": "mega-faehigkeit",
-   "titel": "Latias (Mega) — Mega-Fähigkeit fehlt",
-   "titelEn": "Mega Latias — mega ability missing",
-   "wo": "data/champions_pokedex.json → entries[en=Mega Latias].megaAbility",
-   "ansicht": "side-quest",
-   "vorschlag": null
-  },
-  {
-   "id": "mega-faehigkeit/mega-latios",
-   "klasse": "mega-faehigkeit",
-   "titel": "Latios (Mega) — Mega-Fähigkeit fehlt",
-   "titelEn": "Mega Latios — mega ability missing",
-   "wo": "data/champions_pokedex.json → entries[en=Mega Latios].megaAbility",
-   "ansicht": "side-quest",
-   "vorschlag": null
-  },
-  {
-   "id": "mega-faehigkeit/mega-tatsugiri-curly",
-   "klasse": "mega-faehigkeit",
-   "titel": "Tatsugiri-Curly (Mega) — Mega-Fähigkeit fehlt",
-   "titelEn": "Mega Tatsugiri-Curly — mega ability missing",
-   "wo": "data/champions_pokedex.json → entries[en=Mega Tatsugiri-Curly].megaAbility",
-   "ansicht": "side-quest",
-   "vorschlag": null
-  },
-  {
-   "id": "mega-faehigkeit/mega-tatsugiri-droopy",
-   "klasse": "mega-faehigkeit",
-   "titel": "Tatsugiri-Droopy (Mega) — Mega-Fähigkeit fehlt",
-   "titelEn": "Mega Tatsugiri-Droopy — mega ability missing",
-   "wo": "data/champions_pokedex.json → entries[en=Mega Tatsugiri-Droopy].megaAbility",
-   "ansicht": "side-quest",
-   "vorschlag": null
-  },
-  {
-   "id": "nutzungsdaten/mega-tatsugiri-curly",
-   "klasse": "nutzungsdaten",
-   "titel": "Tatsugiri-Curly (Mega) — kein Nutzungsdatensatz",
-   "titelEn": "Mega Tatsugiri-Curly — no usage record",
-   "wo": "data/champions_usage.json → pokemon[Mega Tatsugiri-Curly]",
-   "ansicht": "side-quest",
    "vorschlag": null
   }
  ]

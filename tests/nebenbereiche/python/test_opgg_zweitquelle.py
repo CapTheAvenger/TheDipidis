@@ -73,6 +73,35 @@ def test_der_parser_liest_die_karten():
     assert nr["pp"] == 8
 
 
+TABELLE = os.path.join(WURZEL, "tests", "python", "fixtures", "opgg_moves_tabelle.html")
+
+
+def test_der_parser_liest_die_tabelle():
+    """WZ-55 (04.12.2026): op.gg rendert seit Herbst 2026 eine Tabelle; der
+    Kartenleser fand darin 0 Attacken, die Datei stand seit 18.09.2026 still
+    und neue Champions-Attacken fehlten der Zweitquelle."""
+    modul = _lade_skript()
+    aus = modul.parse(open(TABELLE, encoding="utf-8").read())
+    assert set(aus) == {"magma-storm", "doodle", "fake-out"}, sorted(aus)
+    lava = aus["magma-storm"]
+    assert lava["de"] == "Lavasturm" and "Feuerwirbel" in lava["text"]
+    assert (lava["power"], lava["accuracy"], lava["pp"], lava["prio"]) == (100, 75, 8, 0)
+    assert lava["typ"] == "Feuer" and lava["kategorie"] == "Spezial"
+    assert lava["ziel"] == "Ausgewähltes Pokémon"
+    # Statusattacke: '-' bei der Staerke wird nicht geschrieben, nicht null.
+    assert "power" not in aus["doodle"] and aus["doodle"]["pp"] == 12
+    assert aus["fake-out"]["prio"] == 3
+
+
+def test_die_tabelle_wird_ueber_die_kopfzeile_gelesen():
+    """Getauschte Spalten duerfen keine falschen Werte liefern."""
+    modul = _lade_skript()
+    html = open(TABELLE, encoding="utf-8").read()
+    html = html.replace("<th>Stärke</th><th>Gen</th>", "<th>Gen</th><th>Stärke</th>")
+    aus = modul.parse(html)
+    assert aus["magma-storm"]["power"] == 75 and aus["magma-storm"]["accuracy"] == 100
+
+
 def test_der_parser_ignoriert_links_ohne_karte():
     """Das Fixture enthaelt einen Navigationslink auf dieselbe Strecke.
 

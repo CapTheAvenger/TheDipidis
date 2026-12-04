@@ -102,12 +102,14 @@ describe('speedTierRow', () => {
         assert.equal(nums(html).length, 3, 'exactly plain / scarf / tailwind');
     });
 
-    it('says why the combination is missing', () => {
+    it('says why the combination is missing — under Quellen & Methodik (UI-173, 04.12.2026)', () => {
         for (const lang of ['de', 'en']) {
             const { speedTierRow: row, t } = build(lang);
             assert.ok(row({}, { spe: 100 }).includes(t().stNote.slice(0, 20)));
-            assert.match(t().stNote, /nicht belegt|not established/);
         }
+        const q = require('fs').readFileSync(require('path').join(__dirname, '..', '..', '..', 'js', 'app-quellen.js'), 'utf8');
+        assert.match(q, /Wahlschal und Rückenwind zusammen fehlen bewusst/);
+        assert.match(q, /Scarf and Tailwind combined is left out on purpose/);
     });
 
     it('escapes its labels', () => {

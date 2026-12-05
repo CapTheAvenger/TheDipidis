@@ -1562,7 +1562,7 @@ function updateCollectionUI(searchFilter = '', filterMode = '') {
     // Update search results display
     const searchResults = document.getElementById('collection-search-results');
     if (searchResults && searchFilter) {
-      searchResults.textContent = `Showing ${matchingCards} of ${totalCards} cards`;
+      searchResults.textContent = (getLang() === 'de') ? `${matchingCards} von ${totalCards} Karten` : `Showing ${matchingCards} of ${totalCards} cards`;
     } else if (searchResults) {
       searchResults.textContent = '';
     }
@@ -1570,7 +1570,7 @@ function updateCollectionUI(searchFilter = '', filterMode = '') {
     if (collectionHtml.length > 0) {
       collectionGrid.innerHTML = collectionHtml.join('');
     } else if (searchFilter) {
-      collectionGrid.innerHTML = getEmptyStateBoxHtml({ title: 'No cards found', description: 'No cards match your current search filter.', icon: 'cards' });
+      collectionGrid.innerHTML = getEmptyStateBoxHtml({ title: getLang() === 'de' ? 'Keine Karten gefunden' : 'No cards found', description: getLang() === 'de' ? 'Keine Karte passt zum Suchbegriff.' : 'No cards match your current search filter.', icon: 'cards' });
     } else {
       collectionGrid.innerHTML = getEmptyStateBoxHtml({ title: t('leer.collectionTitle'), description: t('leer.collectionDesc'), icon: 'professor', buttonText: t('leer.collectionCta'), buttonOnclick: "switchTab('cards')" });
     }
@@ -2129,8 +2129,8 @@ function updateWishlistUI(searchFilter = '', setFilter = '') {
     const isFiltered = searchFilter || setFilter || window.wunschNurMeta;
     const valueStr = totalValue > 0 ? ` · ~${totalValue.toFixed(2).replace('.', ',')} €` : '';
     searchResults.textContent = isFiltered
-      ? `Showing ${matchingCards} of ${totalCards} cards${valueStr}`
-      : (totalCards > 0 ? `${totalCards} cards${valueStr}` : '');
+      ? ((getLang() === 'de') ? `${matchingCards} von ${totalCards} Karten${valueStr}` : `Showing ${matchingCards} of ${totalCards} cards${valueStr}`)
+      : (totalCards > 0 ? ((getLang() === 'de') ? `${totalCards} ${totalCards === 1 ? 'Karte' : 'Karten'}${valueStr}` : `${totalCards} ${totalCards === 1 ? 'card' : 'cards'}${valueStr}`) : '');
   }
 
   if (wishlistHtml.length > 0) {

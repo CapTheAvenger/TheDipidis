@@ -130,6 +130,17 @@
                          'ist dort selbst als veraltet markiert; „nicht in der Liste“ ist daher kein ' +
                          'Beleg, dass es die Art in GO nicht gibt. Shinys: leekduck.com/shiny/pms.json, ' +
                          'Stand der letzten Abholung.'],
+                        ['Pocket · Tier-Liste',
+                         'play.limitlesstcg.com, Standardturniere für Pokémon TCG Pocket ab 16 Spielern ' +
+                         'in den letzten 14 Tagen, täglich abgeholt. Anteil und Quote je Deck (W / (W + L + T)) ' +
+                         'sind gezählt; die Stufe S–C ist unsere Regel über diese beiden Zahlen, keine ' +
+                         'Einschätzung von Limitless. Der Scan-Code stammt aus der gespielten Liste mit ' +
+                         'der besten Bilanz.'],
+                        ['Masterclasses · aktuelle Daten',
+                         'Die Zahlen im Block „Aktuelle Daten“ kommen aus unseren Turnierdaten (Online ' +
+                         'und Majors), nachgezogen im Wochenlauf und im täglichen Limitless-Lauf. ' +
+                         '„Mittel“ ist der Durchschnitt der Quoten mit mindestens 20 Matches. Der ' +
+                         'Masterclass-Text selbst stammt vom jeweiligen Autor.'],
                     ],
                 },
                 /* ── 10.09.2026: die langen Erklaerungen sind umgezogen ──
@@ -362,6 +373,16 @@
                          'is marked as outdated there; "not in the list" is therefore no proof ' +
                          'that the species is missing from GO. Shinies: leekduck.com/shiny/pms.json, ' +
                          'as of the last fetch.'],
+                        ['Pocket · Tier list',
+                         'play.limitlesstcg.com, Pokémon TCG Pocket standard tournaments with 16+ ' +
+                         'players in the last 14 days, fetched daily. Share and rate per deck (W / (W + L + T)) ' +
+                         'are counted; the tier S–C is our rule over those two numbers, not a Limitless ' +
+                         'rating. The scan code comes from the played list with the best record.'],
+                        ['Masterclasses · current data',
+                         'The figures in the "Current data" block come from our tournament data (online ' +
+                         'and Majors), refreshed in the weekly run and the daily Limitless run. "Average" ' +
+                         'is the mean of the rates with at least 20 matches. The masterclass text ' +
+                         'itself is by its author.'],
                     ],
                 },
                 {

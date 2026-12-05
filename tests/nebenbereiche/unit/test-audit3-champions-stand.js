@@ -46,7 +46,7 @@ function baueHinweis(lang, meta, jetzt) {
   const de = {
     sourceNote: 'Quelle: championsbattledata.com · Stand unbekannt',
     sourceStand: (d) => `Quelle: championsbattledata.com · Stand ${d}`,
-    sourceAlt: (t) => `seit ${t} Tagen unveraendert`,
+    sourceAlt: (t) => `seit ${t} Tagen unverändert`,
   };
   const en = {
     sourceNote: 'Source: championsbattledata.com · date unknown',
@@ -84,7 +84,7 @@ describe('Audit 3 — Champions-Nutzung weist ihren Stand aus', () => {
   it('ab einer Woche ohne frischen Scrape steht das Alter dabei', () => {
     // Genau der Fall vom 21.08.2026: letzter echter Scrape 17.07., also 35 Tage.
     const h = baueHinweis('de', { scraped_at: '2026-07-17T05:10:00+00:00' }, JETZT);
-    assert.match(h, /35 Tagen unveraendert/,
+    assert.match(h, /35 Tagen unverändert/,
       'das Alter muss sichtbar sein, sonst liest sich ein altes Datum wie ein frisches: ' + h);
   });
 

@@ -103,7 +103,7 @@
 .menu-item:last-child { border-bottom: none; }
 .menu-item:hover,
 .menu-item:focus-visible { background: var(--bg-light); color: var(--pokemon-blue); padding-left: 26px; outline: 2px solid var(--pokemon-blue); outline-offset: -2px; }
-.menu-item.active { background: var(--surface-2); color: var(--pokemon-blue); border-left: 5px solid var(--pokemon-red); }
+.menu-item.active { background: var(--surface-2); color: var(--brand-ink); /* VP-23: --pokemon-blue im Dunkeln nur 3,4:1 */ border-left: 5px solid var(--pokemon-red); }
 
 .menu-icon {
     width: 18px;

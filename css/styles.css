@@ -7319,7 +7319,7 @@ details[open] > .tier-trending-summary::after {
 .ma-modal-shell {
     width: min(96vw, 900px);
     background: var(--surface-1);
-    border-radius: 999px;
+    border-radius: 24px;   /* VP-08: 999px machte ab 641 px eine Ellipse */
     box-shadow: 0 24px 80px rgba(0,0,0,.35);
     overflow: hidden;
     margin: auto;

@@ -2108,7 +2108,7 @@
                 </button>`;
         const goto = `<div class="arc-actions">${moreBtn}${metaBtn}<button type="button" class="arc-goto" data-deck="${esc(name)}">
                     ${esc(L('arc.gotoAnalysis', de
-                        ? 'Volle Analyse →' : 'Full analysis →'))}
+                        ? 'Deck-Analyse →' : 'Deck analysis →'))}
                 </button></div>`;
         const attrs = v === 'overlay'
             ? ` role="dialog" aria-modal="true" aria-label="${esc(name)}"` : '';

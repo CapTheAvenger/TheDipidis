@@ -75,7 +75,7 @@
             // Quelle + 'Stand unbekannt' (Audit 2, F03).
             sourceNote: 'Quelle: championsbattledata.com · Stand unbekannt',
             sourceStand: (d) => `Quelle: championsbattledata.com · Stand ${d}`,
-            sourceAlt: (t) => `seit ${t} Tagen unveraendert`,
+            sourceAlt: (t) => `seit ${t} Tagen unverändert`,
             evs: ['KP', 'ANG', 'VER', 'SPA', 'SPV', 'INI'],
         },
         en: {

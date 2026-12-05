@@ -855,6 +855,21 @@ jobs:
           fi
           exit 0
 
+      - name: labs_tournament_id der Turnieruebersicht nachziehen
+        # DA-58 (13.10.2026, gemessen 05.12.2026: 11 Regionals 577-586 und
+        # LAIC 574 ohne Kennung): der JH-Scraper laeuft VOR dem Labs-Scraper,
+        # die Spalte labs_tournament_id blieb fuer neue Turniere leer. Der
+        # Nachzug schreibt NUR in leere Zellen und nie einen Override.
+        working-directory: ${{ github.workspace }}
+        run: |
+          set +e
+          python3 backend/scrapers/backfill_labs_tournament_id.py --apply
+          rc=$?
+          if [ "$rc" -ne 0 ]; then
+              echo "::warning::backfill_labs_tournament_id exited with $rc"
+          fi
+          exit 0
+
       - name: Labs-Verzeichnis aus data/ neu bauen
         # BEFUND 01.09.2026: der Scraper schreibt das Verzeichnis in seinen
         # eigenen Arbeitsordner (backend/core/data/), die Ruecksicherung

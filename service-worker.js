@@ -1,12 +1,20 @@
 // Service Worker for Pokemon TCG Analysis PWA
-// v202612051607
+<<<<<<< HEAD
+// v202612051646
+=======
+// v202612051646
+>>>>>>> 37d4c51 (VP-27: leere Suche in Meine Decks und Journal-Autovervollständigung sagt, dass nichts passt)
 // Strategies:
 //   HTML / navigation → Network-first  (users always see latest version)
 //   JS / CSS          → Network-first  (always serve fresh; fall back to cache offline)
 //   Images            → Cache-first    (rarely change)
 //   Data files        → Network-first  (fresh scraper output; fall back to cache offline)
 
-const CACHE_NAME = 'tcg-analysis-v202612051607';
+<<<<<<< HEAD
+const CACHE_NAME = 'tcg-analysis-v202612051646';
+=======
+const CACHE_NAME = 'tcg-analysis-v202612051646';
+>>>>>>> 37d4c51 (VP-27: leere Suche in Meine Decks und Journal-Autovervollständigung sagt, dass nichts passt)
 
 // Static shell — cached on install.
 //

@@ -370,7 +370,7 @@ def _fenster_dateien():
 ONLINE_JETZT, ONLINE_DAVOR = _fenster_dateien()
 LABS_MU = os.path.join(WURZEL, "data", "labs_tournament_matchups.csv")
 ARCHETYPEN = os.path.join(WURZEL, "data", "online_api_archetypes.csv")
-MINDEST_PARTIEN = 30
+MINDEST_PARTIEN = 20   # DA-60, wie scripts/masterclass_zahlen_nachziehen.py
 EIGEN = "mega-excadrill-ex"
 
 

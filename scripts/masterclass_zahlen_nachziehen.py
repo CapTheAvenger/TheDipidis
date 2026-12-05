@@ -76,7 +76,7 @@ ONLINE_DAVOR = os.path.join(DATEN, f"online_api_matchups_{_DAVOR}.csv")
 LABS_MU = os.path.join(DATEN, "labs_tournament_matchups.csv")
 ARCHETYPEN = os.path.join(DATEN, "online_api_archetypes.csv")
 
-MINDEST_PARTIEN = 30
+MINDEST_PARTIEN = 20   # DA-60 (05.12.2026): wie Festlegung B (DA-50) und der Block „Aktuelle Daten“
 EIGEN = "mega-excadrill-ex"
 
 # Der Block je Matchup: englischer Name aus der Kachel, dann die Zellen.

@@ -82,11 +82,10 @@ def test_er_erfindet_nichts():
     assert wert == "\u2014" and nenner == ""
     assert klasse.endswith("mcl-wrz-leer")
     assert titel.endswith("keine Matches in den Daten")
-    # Unter 30 Partien bleibt es eine Bilanz — die Regel, die das Stueck
-    # selbst ausspricht.
+    # Unter 20 Partien bleibt es eine Bilanz (DA-60, 05.12.2026).
     assert m.soll_zelle([5, 6, 0], "mcl-wrz", kopf)[2] == "5\u20136\u20130"
-    assert m.soll_zelle([14, 14, 0], "mcl-wrz", kopf)[2] == "14\u201314\u20130"
-    # Ab 30 eine Quote, und zwar (3S+U)/(3n).
+    assert m.soll_zelle([9, 9, 0], "mcl-wrz", kopf)[2] == "9\u20139\u20130"
+    # Ab 20 eine Quote, und zwar (3S+U)/(3n).
     klasse, titel, wert, nenner = m.soll_zelle([17, 17, 0], "mcl-wrz", kopf)
     assert wert == "50,0 %", wert
     assert nenner == "<i>(34)</i>", nenner
@@ -111,13 +110,13 @@ def test_die_sprechblase_wird_mitgezogen():
 
 
 def test_die_verschiebung_wird_gerechnet_nicht_gesetzt():
-    """Unter 30 Partien nennt die Sprechblase, wie stark eine einzelne
+    """Unter 20 Partien nennt die Sprechblase, wie stark eine einzelne
     Partie die Quote verschiebt: 100/n Prozentpunkte, eine Nachkommastelle."""
     m = _modul()
-    _k, titel, _w, _n = m.soll_zelle([14, 14, 0], "mcl-wrz", "X: alt")
-    assert "3.6 Punkte" in titel, titel
-    _k, titel, _w, _n = m.soll_zelle([12, 4, 5], "mcl-wrz", "X: alt")
-    assert "4.8 Punkte" in titel, titel
+    _k, titel, _w, _n = m.soll_zelle([7, 7, 0], "mcl-wrz", "X: alt")
+    assert "7.1 Punkte" in titel, titel
+    _k, titel, _w, _n = m.soll_zelle([8, 6, 5], "mcl-wrz", "X: alt")
+    assert "5.3 Punkte" in titel, titel
 
 
 def test_die_spaltenkoepfe_kommen_aus_den_daten():
@@ -132,13 +131,14 @@ def test_die_spaltenkoepfe_kommen_aus_den_daten():
     assert "Jetzt" not in k.values() and "Davor" not in k.values()
 
 
-def test_die_grenze_liegt_bei_dreissig_und_zwar_beidseitig():
-    """29 ist eine Bilanz, 30 ist eine Quote. Eine Grenze, die nur von
-    einer Seite geprueft ist, ist nicht geprueft."""
+def test_die_grenze_liegt_bei_zwanzig_und_zwar_beidseitig():
+    """19 ist eine Bilanz, 20 ist eine Quote (DA-60, 05.12.2026: dieselbe
+    Grenze wie Festlegung B und der Block „Aktuelle Daten“). Eine Grenze,
+    die nur von einer Seite geprueft ist, ist nicht geprueft."""
     m = _modul()
-    assert m.MINDEST_PARTIEN == 30
-    assert "\u2013" in m.soll_zelle([15, 14, 0], "mcl-wrz", "X: alt")[2]   # 29 Partien
-    assert "%" in m.soll_zelle([15, 15, 0], "mcl-wrz", "X: alt")[2]        # 30 Partien
+    assert m.MINDEST_PARTIEN == 20
+    assert "\u2013" in m.soll_zelle([10, 9, 0], "mcl-wrz", "X: alt")[2]    # 19 Partien
+    assert "%" in m.soll_zelle([10, 10, 0], "mcl-wrz", "X: alt")[2]        # 20 Partien
 
 
 def test_die_konvention_ist_die_des_hauses():

@@ -2114,6 +2114,14 @@
             // match somewhere in the card's haystack (name EN/DE, set,
             // number, dex). Single-token still works: "Pad" → ['pad'].
             const searchTokens = rawSearch ? rawSearch.split(/\s+/).filter(Boolean) : [];
+            /* VP-11: alle Set-Kuerzel des Datenbestands, klein geschrieben —
+             * nur fuer die Mehrwortsuche gebraucht. */
+            const setKuerzelSuche = new Set();
+            if (searchTokens.length > 1) {
+                (window.allCardsData || []).forEach(c => {
+                    if (c && c.set) setKuerzelSuche.add(String(c.set).toLowerCase());
+                });
+            }
 
             // If any print of a card name matches EN/DE search, include all prints of that name.
             // Built from the SHORTEST matching token (longest meaningful) so
@@ -2297,7 +2305,7 @@
                         // N2-11 (07.10.2026): „Pikachu 25" fand 213 Karten — die 25 traf
                         // jede Nummer mit 25 und Pikachus Pokédex-Nummer. Neben einem
                         // Namen ist eine reine Zahl die KARTENNUMMER.
-                        matchesSearch = searchTokens.every(t => kartenSucheTokenPasst(t, haystack, cardNum, dexNum));
+                        matchesSearch = searchTokens.every(t => kartenSucheTokenPasst(t, haystack, cardNum, dexNum, setCode, setKuerzelSuche));
                     }
                     if (!matchesSearch) {
                         failedSearch++;
@@ -3295,7 +3303,10 @@
                 totalPages = 1;
                 startIndex = 0;
                 endIndex = cards.length;
-                const allShownTpl = _cdbT('cdb.cardsFoundAllShown', '{n} cards found (all shown)');
+                /* VP-26: „1 Karten gefunden“ — Einzahl eigener Schluessel. */
+                const allShownTpl = realCardsCount === 1
+                    ? _cdbT('cdb.cardFoundOne', '1 card found')
+                    : _cdbT('cdb.cardsFoundAllShown', '{n} cards found (all shown)');
                 resultsInfo.textContent = allShownTpl.replace('{n}', realCardsCount.toLocaleString(_cdbLocale))
                     + kachelSatz;
             } else {
@@ -3303,7 +3314,9 @@
                 startIndex = (currentCardsPage - 1) * cardsPerPage;
                 endIndex = Math.min(startIndex + cardsPerPage, cards.length);
                 cardsToShow = cards.slice(startIndex, endIndex);
-                const pageTpl = _cdbT('cdb.cardsFoundPage', '{n} cards found (page {page} of {total})');
+                const pageTpl = (realCardsCount === 1 && totalPages <= 1)
+                    ? _cdbT('cdb.cardFoundOne', '1 card found')
+                    : _cdbT('cdb.cardsFoundPage', '{n} cards found (page {page} of {total})');
                 resultsInfo.textContent = pageTpl
                     .replace('{n}', realCardsCount.toLocaleString(_cdbLocale))
                     .replace('{page}', String(currentCardsPage))
@@ -4332,7 +4345,14 @@
 
 /** Ein Suchwort der Mehrwort-Suche: Zahl = Kartennummer (ohne fuehrende
            Nullen), sonst Teilstring im Heuhaufen bzw. Pokédex-Nummer. */
-        function kartenSucheTokenPasst(t, haystack, cardNum, dexNum) {
+        function kartenSucheTokenPasst(t, haystack, cardNum, dexNum, setCode, setKuerzel) {
+            /* VP-11 (05.11.2026): „30C 6“ fand 0 Karten — „30c“ sah aus wie eine
+             * Kartennummer mit Buchstabe; „PFL 86“ fand POR 86, weil „pfl“ in
+             * „Wachsende Pflanzen-Energie“ steckt. Ein Wort, das genau ein
+             * bekanntes Set-Kuerzel ist, meint in der Mehrwortsuche das SET. */
+            if (setKuerzel && setKuerzel.has(t)) {
+                return String(setCode || '').toLowerCase() === t;
+            }
             if (/^\d+[a-z]?$/.test(t)) {
                 return String(cardNum || '').replace(/^0+/, '') === t.replace(/^0+/, '');
             }
@@ -5069,7 +5089,7 @@
                 optionsList.insertAdjacentHTML('afterend', controlsHtml);
             }
 
-            document.getElementById('raritySwitcherTitle').textContent = `${actualCardName} - Rarity Switcher`;
+            document.getElementById('raritySwitcherTitle').textContent = `${actualCardName} – ${(typeof getLang === 'function' && getLang() === 'en') ? 'Rarity Switcher' : 'Print wählen'}`;
             const modal = document.getElementById('raritySwitcherModal');
             if (!modal) {
                 console.error('[openRaritySwitcher] #raritySwitcherModal not found in DOM');

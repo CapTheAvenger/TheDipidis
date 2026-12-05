@@ -1009,6 +1009,21 @@ def _leer_erlaubt() -> set:
         return set()
 
 
+def _soll_leer() -> set:
+    """SC-58 (10.11.2026): Dateien, deren NORMALZUSTAND leer ist
+    (sanity_check_data.ANOMALY_WATCH, z. B. labs_tournament_decks__unsorted.csv:
+    leer heisst „nichts unsortiert“). Fuer sie ist „seit N Tagen nur Kopfzeile“
+    die gute Nachricht, kein Befund — der Waechter meldete es seit dem
+    23.09. taeglich als failure. Zeilen DARIN meldet das Sanity-Tor."""
+    try:
+        import sys as _sys
+        _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from sanity_check_data import ANOMALY_WATCH as _A   # type: ignore
+        return set(_A)
+    except Exception:
+        return set()
+
+
 def check_emptiness(findings, empties, base_empties):
     """Flag the TRANSITION to header-only, plus refills that never arrived.
 
@@ -1026,7 +1041,10 @@ def check_emptiness(findings, empties, base_empties):
     # been empty too long?"), so we do that and record the state for next time.
     known = base_empties is not None
     base_empties = base_empties or {}
+    soll_leer = _soll_leer()
     for fn in sorted(empties):
+        if fn in soll_leer:
+            continue
         if known and not base_empties.get(fn):
             findings.append(("CRITICAL",
                              f"data/{fn} is now header-only — it had data at the last "

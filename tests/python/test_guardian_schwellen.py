@@ -316,3 +316,20 @@ def test_bestaetigte_zuordnung_schweigt(g, tmp_path, monkeypatch):
     findings = []
     g.report_unverified_prices(findings)
     assert findings == []
+
+
+# ── check_emptiness: SC-58 (10.11.2026) ─────────────────────────────────
+
+def test_eine_datei_die_leer_sein_soll_ist_kein_befund(g, monkeypatch):
+    """labs_tournament_decks__unsorted.csv: leer heisst „nichts unsortiert“.
+    Der Waechter meldete sie ab dem 44. Tag als Befund. Eine andere,
+    nicht als „soll leer“ gefuehrte Datei bleibt beim Befund."""
+    alt = dt.date.today() - dt.timedelta(days=g.EMPTY_STALE_DAYS + 30)
+    monkeypatch.setattr(g, '_last_commit_date', lambda pfad: alt)
+    monkeypatch.setattr(g, '_leer_erlaubt', lambda: set())
+    f = []
+    g.check_emptiness(f, {'labs_tournament_decks__unsorted.csv': True,
+                          'irgendwas.csv': True}, None)
+    assert 'unsorted' not in texte(f), texte(f)
+    assert 'irgendwas.csv' in texte(f), 'die Gegenprobe meldet nichts mehr'
+    assert 'labs_tournament_decks__unsorted.csv' in g._soll_leer()

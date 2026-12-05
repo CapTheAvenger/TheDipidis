@@ -29,6 +29,7 @@ import json
 import os
 import re
 import subprocess
+import time
 import sys
 from urllib.parse import quote
 
@@ -199,11 +200,25 @@ def als_markdown(funde):
     return "\n".join(zeilen)
 
 
-def _gh(pfad):
-    r = subprocess.run(["gh", "api", pfad], capture_output=True, text=True)
-    if r.returncode != 0:
-        raise RuntimeError(f"gh api {pfad}: {r.stderr.strip()[:200]}")
-    return json.loads(r.stdout)
+VORUEBERGEHEND = ("HTTP 500", "HTTP 502", "HTTP 503", "HTTP 504", "timed out", "timeout",
+                  "connection reset", "EOF")
+
+
+def _gh(pfad, versuche=3, warte=5.0, lauf=None):
+    """SC-67 (04.12.2026): ein GitHub-API-502 machte den Guardian als
+    „Pruefung ausgefallen“ rot (Lauf 47375619119). Ein voruebergehender
+    Serverfehler wird bis zu zweimal wiederholt; erst dann ist es ein Befund."""
+    lauf = lauf or subprocess.run
+    letzter = ""
+    for i in range(versuche):
+        r = lauf(["gh", "api", pfad], capture_output=True, text=True)
+        if r.returncode == 0:
+            return json.loads(r.stdout)
+        letzter = (r.stderr or "").strip()[:200]
+        if not any(k.lower() in letzter.lower() for k in VORUEBERGEHEND) or i == versuche - 1:
+            break
+        time.sleep(warte * (i + 1))
+    raise RuntimeError(f"gh api {pfad}: {letzter}")
 
 
 def hole(ablaeufe, anzahl):

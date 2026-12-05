@@ -572,7 +572,31 @@ def _pick_current_jp_set(release_dates: dict) -> str:
     M-Sets), bleibt es beim alten Verhalten — lieber ein Format als keins."""
     nur = {c: d for c, d in (release_dates or {}).items()
            if JP_ERWEITERUNG.fullmatch(str(c or ''))}
-    return _pick_current_set(nur) or _pick_current_set(release_dates)
+    gewaehlt = _pick_current_set(nur) or _pick_current_set(release_dates)
+    _warne_fremdes_jp_set(release_dates, gewaehlt)
+    return gewaehlt
+
+
+# SC-62 (20.11.2026): Bringt Japan eine neue Serie mit anderem Kuerzel
+# (z. B. "N1"), bliebe current_set_jp STILL auf dem letzten M-Set stehen.
+# Die bekannten Nicht-Erweiterungen (Decksets, Starter, Sammelpakete) sind
+# benannt; jedes andere juengere Kuerzel wird laut gemeldet.
+JP_KEINE_ERWEITERUNG = re.compile(r"(MC|MP\d*|MEE|MEM|MEZ|MF|MG)")
+
+
+def _warne_fremdes_jp_set(release_dates: dict, gewaehlt: str) -> list:
+    today = datetime.date.today().isoformat()
+    stand = (release_dates or {}).get(gewaehlt) or ""
+    fremd = sorted(c for c, d in (release_dates or {}).items()
+                   if d and stand and stand < d <= today
+                   and not JP_ERWEITERUNG.fullmatch(str(c or ''))
+                   and not JP_KEINE_ERWEITERUNG.fullmatch(str(c or '')))
+    for c in fremd:
+        print(f"::warning::update_sets: JP-Set {c} ({release_dates[c]}) ist juenger als "
+              f"{gewaehlt}, passt aber nicht zum Muster M<n>[Buchstabe] — neue Serie? "
+              f"Dann JP_ERWEITERUNG in backend/core/update_sets.py erweitern (SC-62).",
+              flush=True)
+    return fremd
 
 
 def _pick_current_set(release_dates: dict) -> str:

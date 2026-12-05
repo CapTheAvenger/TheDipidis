@@ -437,7 +437,11 @@ def lies_standings(html: str) -> list:
     """
     suppe = _suppe(html)
     zeilen = []
-    for tr in suppe.select("tr[data-placing]"):
+    # SC-48 (Hausi 05.12.2026: „Aufnehmen, Platz leer“): bei manchen
+    # Turnieren traegt Limitless fuer Aussteiger kein data-placing, nur
+    # data-name (Moujii's Dojo 05.11.: 80 von 117 Listen). Diese Listen
+    # zaehlen fuer Karten und Konsistenz, aber fuer keine Platzierung.
+    for tr in suppe.select("tr[data-placing], tr[data-name]"):
         listen_a = None
         for a in tr.select("a[href]"):
             if a["href"].rstrip("/").endswith("/decklist"):
@@ -475,10 +479,14 @@ def lies_standings(html: str) -> list:
                 wins, losses, ties = w, l, t
                 break
 
-        try:
-            platz = int((tr.get("data-placing") or "").strip())
-        except ValueError:
-            continue
+        roh_platz = (tr.get("data-placing") or "").strip()
+        if roh_platz:
+            try:
+                platz = int(roh_platz)
+            except ValueError:
+                continue
+        else:
+            platz = ""          # Drop ohne Endplatz — Platz bleibt leer
 
         zeilen.append({
             "platz": platz,

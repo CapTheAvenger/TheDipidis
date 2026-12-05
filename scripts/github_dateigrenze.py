@@ -56,6 +56,15 @@ def ist_verfolgt(pfad: str) -> bool:
     return r.returncode == 0
 
 
+def ist_ignoriert(pfad: str) -> bool:
+    """SC-58 (10.11.2026): eine Datei, die .gitignore sperrt, wird nie
+    gepusht (z. B. der zusammengesetzte Monolith tournament_decklists_per_player.csv
+    und die Zwischendatei tournament_cards_data_cards.csv). Fuer sie gibt es
+    nichts zurueckzusetzen — sie war in jedem Lauf ein Fehlalarm."""
+    r = subprocess.run(["git", "check-ignore", "-q", pfad], capture_output=True, text=True)
+    return r.returncode == 0
+
+
 def zuruecksetzen(pfad: str) -> str:
     """Stand von HEAD wiederherstellen; eine neue Datei wird entfernt."""
     if ist_verfolgt(pfad):
@@ -73,6 +82,11 @@ def main(argv) -> int:
         print("github_dateigrenze: keine Datei ueber %d Byte unter %s" % (limit, ordner))
         return 0
     for pfad, groesse in treffer:
+        if ist_ignoriert(pfad):
+            print("::notice::github_dateigrenze: %s ist %.2f MiB, steht aber in .gitignore "
+                  "und wird nie gepusht — bleibt liegen (SC-58)"
+                  % (pfad, groesse / 2**20), flush=True)
+            continue
         was = zuruecksetzen(pfad)
         print("::error::github_dateigrenze: %s ist %.2f MiB (Grenze %.2f MiB) — %s; "
               "der Rest des Laufs wird gepusht, diese Datei bleibt auf dem alten Stand "

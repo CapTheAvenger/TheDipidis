@@ -59,6 +59,16 @@ class TestJapanischeSetwahl:
         assert us._pick_current_jp_set(dict(JP_DATEN, M7="2026-11-14")) == "M7"
         assert us._pick_current_jp_set(dict(JP_DATEN, M7a="2026-11-14")) == "M7a"
 
+    def test_eine_neue_jp_serie_wird_laut_gemeldet(self, capsys):
+        """SC-62: ein juengeres Kuerzel ausserhalb des M-Musters (neue Serie)
+        bleibt nicht still — Decksets wie MG melden nichts."""
+        us = _update_sets()
+        assert us._pick_current_jp_set(dict(JP_DATEN, N1="2026-11-20")) == "M6A"
+        out = capsys.readouterr().out
+        assert "::warning::" in out and "N1" in out
+        us._pick_current_jp_set(JP_DATEN)
+        assert "::warning::" not in capsys.readouterr().out, "MG ist ein Deckset, kein Befund"
+
     def test_ohne_erweiterung_bleibt_das_alte_verhalten(self):
         us = _update_sets()
         assert us._pick_current_jp_set({"MC": "2025-12-19", "SV9": "2025-01-01"}) == "MC"

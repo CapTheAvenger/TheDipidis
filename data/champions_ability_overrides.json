@@ -210,6 +210,18 @@
       "de_effect": "Wird das Pokémon zum ersten Mal in den Kampf geschickt, steigt sein Spezial-Angriff um eine Stufe.",
       "en_effect": "When the Pokémon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
       "_source": "Mega-Nigiragi, Champions-Originalfähigkeit. PokéWiki 'Spezialqualität' (Effekt, gelesen 04.12.2026); englischer Text: pokebase.app tatsugiri-curly-mega."
+    },
+    "Aura Guard": {
+      "de": "Aura-Abwehr",
+      "de_effect": "Der Schaden, den das Pokémon durch Kontaktattacken erleidet, wird halbiert.",
+      "en_effect": "Reduces the amount of damage received by moves that make physical contact by 50%.",
+      "_source": "Champions-eigene Fähigkeit (Mega-Lucario Z). DE: pokewiki.de/Aura-Abwehr (Beschreibung CMP), EN: serebii.net/abilitydex/auraguard.shtml, gelesen 05.12.2026"
+    },
+    "Good as Gold": {
+      "de": "Goldkörper",
+      "de_effect": "Status-Attacken anderer Pokémon haben keine Wirkung auf das Pokémon.",
+      "en_effect": "Gives the Pokémon immunity from the status moves of other Pokémon.",
+      "_source": "DE: pokewiki.de/Goldkörper (Spieltext CMP), gelesen 05.12.2026; EN: Bulbapedia/Spieltext SV. In den Replika-Teams 19× genannt (Gholdengo), im Ressourcenpool nicht (Nebenbefund UI-175)"
     }
   }
 }

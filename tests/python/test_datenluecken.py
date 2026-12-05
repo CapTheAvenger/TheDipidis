@@ -192,7 +192,8 @@ def test_uebernommene_werte_stehen_im_pokedex(quellen, pokedex):
                 f"{name}: Pokedex fuehrt {e.get('megaAbility')!r}, "
                 f"Quelldatei {q['wert']!r}"
             )
-            assert e.get("megaAbilityQuelle") == "pokebase"
+            # Die Quelle steht in der Datei (quelle_kurz); ohne Angabe pokebase.
+            assert e.get("megaAbilityQuelle") == (q.get("quelle_kurz") or "pokebase")
         else:
             assert not (e.get("megaAbility") or "").strip(), (
                 f"{name}: nicht uebernommen, steht aber trotzdem im Pokedex"

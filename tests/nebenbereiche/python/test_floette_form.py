@@ -39,6 +39,8 @@ def dex():
 
 
 def grundform(en):
+    # "Garchomp (Mega-Z)" ist seit 05.12.2026 (DA-66) eine Mega-Form.
+    en = re.sub(r"\s*\(Mega-[XYZ]\)$", "", en)
     return re.sub(r"\s+[XY]$", "", re.sub(r"^Mega\s+", "", en)).strip()
 
 

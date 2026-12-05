@@ -100,6 +100,7 @@
             sternAus: 'Als Shiny im Besitz markieren',
             auftritte: (n) => n === 1 ? '1 Team-Auftritt' : `${n} Team-Auftritte`,
             keineAuftritte: 'in keinem der Top-Teams',
+            kwBasis: 'Basis', kwGespielt: 'gespielt', kwSumme: 'Summe', kwWert: 'Wert', kwSchal: 'mit Wahlschal',
             herkunftTitel: 'Wo gibt es das?',
             editionenTitel: 'Kommt vor in',
             editionenLeer: 'Keine Editionsangabe in der Quelle.',
@@ -198,6 +199,7 @@
             sternAus: 'Mark as owned shiny',
             auftritte: (n) => n === 1 ? '1 team appearance' : `${n} team appearances`,
             keineAuftritte: 'in none of the top teams',
+            kwBasis: 'base', kwGespielt: 'played', kwSumme: 'total', kwWert: 'value', kwSchal: 'with Scarf',
             herkunftTitel: 'Where do I get it?',
             editionenTitel: 'Appears in',
             editionenLeer: 'No game listed in the source.',
@@ -951,6 +953,55 @@
                     title="${escapeHtml(titel)}" aria-label="${escapeHtml(titel)}">★</button>`;
     }
 
+    /* UI-176 (Hausi 05.12.2026): „den leeren Freiraum nutzen, um dort die
+     * Speed-Werte hinzuschreiben, dass man in der Sortierung gleich noch
+     * sieht, wie die Daten sind". Die Kachel zeigt den Wert, nach dem
+     * sortiert ist: Basiswert plus der gespielte Wert des meistgenutzten
+     * Builds im gewaehlten Format („Genutzte Werte"). Ohne gespielten Build
+     * steht nur der Basiswert — geschaetzt wird nichts. */
+    const KW_STATS = ['hp', 'atk', 'def', 'spa', 'spd', 'spe'];
+    /* Hausi 05.12.2026: die Schal-Zeile nur, „wenn ein Band/Schal, was die
+     * Geschwindigkeit veraendert, unter den Top 3 used items ist". Das
+     * einzige Item mit Initiative-Faktor in data/champions_items_reference.json
+     * ist der Wahlschal (×1,5). Rueckenwind ist eine Attacke, kein Item —
+     * die Zeile steht weiter im Detail. Eine Mega-Form traegt ihren
+     * Mega-Stein; die Nutzungsdaten teilt sie aber mit der Grundform
+     * (gleicher slug) — deshalb nie eine Schal-Zeile an einer Mega-Form. */
+    const INIT_ITEMS = ['Choice Scarf'];
+    function istMegaForm(e) {
+        return !!e && (e.form === 'Mega' || /\bMega\b/.test(String(e.en || '')));
+    }
+    function schalUnterTop3(e, fmt) {
+        if (istMegaForm(e)) return false;
+        const rec = usageRecFor(e);
+        const items = (rec && rec[fmt] && rec[fmt].held_item) || [];
+        return items.slice(0, 3).some(i => i && INIT_ITEMS.indexOf(i.name) >= 0);
+    }
+    function kachelWertHtml(e) {
+        const l = t();
+        const zahl = (v) => `<b>${escapeHtml(String(v))}</b>`;
+        if (_sortKey === 'total') {
+            return e.total ? `<span class="sqp-kachel-wert">${escapeHtml(l.kwSumme)} ${zahl(e.total)}</span>` : '';
+        }
+        if (_sortKey === 'bulkPhys' || _sortKey === 'bulkSpec') {
+            const v = e[_sortKey];
+            return v ? `<span class="sqp-kachel-wert">${escapeHtml(l.kwWert)} ${zahl(Math.round(v))}</span>` : '';
+        }
+        if (KW_STATS.indexOf(_sortKey) < 0) return '';
+        const basis = e[_sortKey] && e[_sortKey].base;
+        if (!basis) return '';
+        const f = usedFinalFor(e, _tableFormat);
+        const gespielt = f && f[_sortKey];
+        const zeile1 = `<span class="sqp-kw-z"><span class="sqp-kw-l">${escapeHtml(l.kwBasis)}</span> ${zahl(basis)}</span>`;
+        const zeile2 = gespielt
+            ? `<span class="sqp-kw-z"><span class="sqp-kw-l">${escapeHtml(l.kwGespielt)}</span> ${zahl(gespielt)}</span>`
+            : '';
+        const zeile3 = (_sortKey === 'spe' && gespielt && schalUnterTop3(e, _tableFormat))
+            ? `<span class="sqp-kw-z sqp-kw-klein"><span class="sqp-kw-l">${escapeHtml(l.kwSchal)}</span> ${zahl(Math.floor(gespielt * 1.5))}</span>`
+            : '';
+        return `<span class="sqp-kachel-wert">${zeile1}${zeile2}${zeile3}</span>`;
+    }
+
     function kachelHtml(e) {
         const l = t();
         const name = uiLang() === 'de' ? e.de : e.en;
@@ -963,12 +1014,15 @@
                 <span class="sqp-kachel-nr">#${escapeHtml(String(e.dex))}</span>
                 <span class="sqp-kachel-name">${escapeHtml(name)}</span>
                 <span class="sqp-kachel-typen">${typeBadge(e.t1, e.t1de)}${e.t2 ? typeBadge(e.t2, e.t2de) : ''}</span>
-                ${rang}
+                ${rang}${kachelWertHtml(e)}
             </button>`;
     }
 
     function rasterHtml(results) {
         const l = t();
+        /* Die Schal-Zeile braucht die Item-Nutzung; die Datei laedt sonst
+         * erst mit dem Detail. Einmal nachladen, dann neu zeichnen. */
+        if (_sortKey === 'spe' && !_usage) loadUsage().then(() => render());
         if (!results.length) return `<p class="sqp-status">${escapeHtml(l.none)}</p>`;
         return `<div class="sqp-raster">${results.map(e =>
             `<div class="sqp-kachel-huelle">${kachelHtml(e)}${sternHtml(e)}</div>`).join('')}</div>`;

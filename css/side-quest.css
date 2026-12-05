@@ -2983,6 +2983,14 @@
     overflow: hidden;
 }
 .sqp-kachel-typen { display: flex; flex-wrap: wrap; gap: 0.2rem; justify-content: center; }
+.sqp-kachel-wert {
+    display: flex; flex-direction: column; align-items: center; gap: 1px;
+    font-size: 12px; line-height: 1.25; color: var(--ink-2);
+    font-variant-numeric: tabular-nums;
+}
+.sqp-kachel-wert b { color: var(--ink); font-weight: 800; }
+.sqp-kw-l { font-size: 11px; }
+.sqp-kw-klein { font-size: 11px; }
 .sqp-kachel-rang {
     font-size: 11px;
     font-weight: 600;

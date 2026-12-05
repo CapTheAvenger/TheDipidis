@@ -1411,7 +1411,15 @@
         });
 
         document.addEventListener('keydown', event => {
-            if (event.key === 'Escape' && els.overlay.classList.contains('is-open')) closeBattleJournalSheet();
+            if (event.key !== 'Escape') return;
+            /* VP-08: die Matchup-Auswertung liegt UEBER dem Journal — Escape
+             * schliesst zuerst sie, nicht beide auf einmal. */
+            const ma = document.getElementById('matchupAnalysisModal');
+            if (ma && ma.style.display !== 'none' && ma.style.display !== '') {
+                closeMatchupAnalysisModal();
+                return;
+            }
+            if (els.overlay.classList.contains('is-open')) closeBattleJournalSheet();
         });
 
         document.addEventListener('languageChanged', () => {
@@ -2104,7 +2112,13 @@
 
         // Subtitle
         const sub = document.getElementById('maSubtitle');
-        if (sub) sub.textContent = entries.length + ' ' + battleJournalText('ma.matches', 'Matches') + (fDeck ? ' ' + battleJournalText('ma.mit', 'with') + ' ' + fDeck : '');
+        /* VP-05: der Kopf zaehlt wie die Kachel nur gespielte Matches;
+         * No-Shows stehen getrennt dahinter. */
+        const _gespielt = nurGespielte(entries).length;
+        const _noShows = entries.length - _gespielt;
+        if (sub) sub.textContent = _gespielt + ' ' + battleJournalText('ma.matches', 'Matches')
+            + (fDeck ? ' ' + battleJournalText('ma.mit', 'with') + ' ' + fDeck : '')
+            + (_noShows > 0 ? ` \u00b7 ${_noShows}\u00d7 No-Show` : '');
 
         // Summary stats
         _renderMASummary(entries);
@@ -2205,9 +2219,12 @@
                 if (!cell || cell.total === 0) {
                     html += `<td class="ma-heatmap-cell ma-heatmap-empty" style="min-width:${COL_W}px">–</td>`;
                 } else {
-                    const wr = Math.round((cell.w / cell.total) * 100);
-                    const cls = wr >= 60 ? 'ma-heatmap-good' : (wr >= 40 ? 'ma-heatmap-mid' : 'ma-heatmap-bad');
-                    html += `<td class="ma-heatmap-cell ${cls}" style="min-width:${COL_W}px" title="${escapeHtml(my)} vs ${escapeHtml(opp)}: ${cell.w}-${cell.l}-${cell.t} (${wr}%)">${wr}<span class="ma-heatmap-pct">%</span><div class="ma-heatmap-sub">${cell.w}-${cell.l}-${cell.t}</div></td>`;
+                    /* VP-05: dieselbe Quote wie ueberall, W/(W+L) — Unentschieden
+                     * stehen daneben, in keinem Bruch (2-0-2 ist 100 %, nicht 50 %). */
+                    const wr = bjQuote(cell.w, cell.l);
+                    const cls = wr == null ? 'ma-heatmap-mid' : (wr >= 60 ? 'ma-heatmap-good' : (wr >= 40 ? 'ma-heatmap-mid' : 'ma-heatmap-bad'));
+                    const wrTxt = wr == null ? '\u2014' : `${wr}<span class="ma-heatmap-pct">%</span>`;
+                    html += `<td class="ma-heatmap-cell ${cls}" style="min-width:${COL_W}px" title="${escapeHtml(my)} vs ${escapeHtml(opp)}: ${cell.w}-${cell.l}-${cell.t} (${wr == null ? '\u2014' : wr + '%'})">${wrTxt}<div class="ma-heatmap-sub">${cell.w}-${cell.l}-${cell.t}</div></td>`;
                 }
             });
             html += '</tr>';
@@ -2241,8 +2258,8 @@
             : '';
 
         const rowsHtml = pairs.map(({ name, cell }) => {
-            const wr  = Math.round((cell.w / cell.total) * 100);
-            const cls = wr >= 60 ? 'ma-wr-good' : (wr >= 40 ? 'ma-wr-mid' : 'ma-wr-bad');
+            const wr  = bjQuote(cell.w, cell.l);   /* VP-05: W/(W+L) */
+            const cls = wr == null ? 'ma-wr-mid' : (wr >= 60 ? 'ma-wr-good' : (wr >= 40 ? 'ma-wr-mid' : 'ma-wr-bad'));
             const record = `${cell.w}W-${cell.l}L${cell.t > 0 ? '-' + cell.t + 'T' : ''}`;
             const ic = window.ArchetypeIcons
                 ? window.ArchetypeIcons.getIconHtml(name, { size: 'sm', layout: 'inline' })
@@ -2251,7 +2268,7 @@
                 <div class="ma-matchup-row">
                     <div class="ma-matchup-name" title="${escapeHtml(name)}">${ic}${escapeHtml(name)}</div>
                     <div class="ma-matchup-record">${record}<span class="ma-matchup-total">${cell.total}</span></div>
-                    <div class="ma-matchup-wr ${cls}">${wr}%</div>
+                    <div class="ma-matchup-wr ${cls}">${wr == null ? '\u2014' : wr + '%'}</div>
                 </div>`;
         }).join('');
 

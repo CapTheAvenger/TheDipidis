@@ -117,7 +117,37 @@
 
         var zuerst = modal.querySelector('.help-modal-close') || modal;
         if (zuerst && typeof zuerst.focus === 'function') zuerst.focus();
+
+        /* VP-09: openTabHelp() haengt einen Escape-Hoerer an, dieser Weg
+         * nicht — Escape schloss den Eich-Dialog nicht. Ein Hoerer je
+         * Oeffnen, der sich beim Schliessen selbst entfernt. */
+        if (_escHoerer) document.removeEventListener('keydown', _escHoerer, true);
+        _escHoerer = function (e) {
+            if (e.key !== 'Escape' && e.key !== 'Esc') return;
+            if (!modal.classList.contains('active')) {
+                document.removeEventListener('keydown', _escHoerer, true);
+                _escHoerer = null;
+                return;
+            }
+            e.preventDefault();
+            schliesse(modal);
+        };
+        document.addEventListener('keydown', _escHoerer, true);
         return true;
+    }
+
+    var _escHoerer = null;
+    function schliesse(modal) {
+        if (typeof global.closeHelpModal === 'function') {
+            global.closeHelpModal();
+        } else {
+            modal.classList.remove('active');
+            if (global.HintergrundSperre) global.HintergrundSperre.freigeben('hilfe');
+        }
+        if (_escHoerer) {
+            document.removeEventListener('keydown', _escHoerer, true);
+            _escHoerer = null;
+        }
     }
 
     /**

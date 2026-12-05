@@ -34,7 +34,15 @@ describe('N2-11: eine Zahl neben dem Namen ist die Kartennummer', () => {
         assert.equal(f('por', hay('lapras ex', 'por', '22', ''), '22', ''), true);
     });
     it('die Mehrwortsuche nutzt die Regel', () => {
-        assert.match(ohneKommentare(lies('js/app-cards-db.js')), /matchesSearch = searchTokens\.every\(t => kartenSucheTokenPasst\(t, haystack, cardNum, dexNum\)\);/);
+        assert.match(ohneKommentare(lies('js/app-cards-db.js')), /matchesSearch = searchTokens\.every\(t => kartenSucheTokenPasst\(t, haystack, cardNum, dexNum, setCode, setKuerzelSuche\)\);/);
+    });
+    it('VP-11: ein bekanntes Set-Kürzel meint das Set — „30C 6“, „PFL 86“', () => {
+        const sets = new Set(['30c', 'pfl', 'por']);
+        assert.equal(f('30c', hay('mew', '30c', '6', ''), '6', '', '30C', sets), true);
+        assert.equal(f('6', hay('mew', '30c', '6', ''), '6', '', '30C', sets), true);
+        assert.equal(f('pfl', hay('wachsende pflanzen-energie', 'por', '86', ''), '86', '', 'POR', sets), false);
+        assert.equal(f('pfl', hay('blowtorch', 'pfl', '86', ''), '86', '', 'PFL', sets), true);
+        assert.equal(f('30c', hay('x', 'mew', '30c', ''), '30c', '', 'MEW'), true, 'ohne Set-Liste wie bisher');
     });
 });
 

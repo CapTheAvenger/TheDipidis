@@ -148,6 +148,25 @@ def test_standings_traegt_platz_archetyp_und_slug(standings_html):
     assert erster["listen_url"].endswith("/player/telly37/decklist")
 
 
+def test_ein_aussteiger_ohne_endplatz_zaehlt_mit_leerem_platz(standings_html):
+    """SC-48 (Hausi 05.12.2026: „Aufnehmen, Platz leer“). Moujii's Dojo
+    05.11.: 80 von 117 Listen gehoerten Aussteigern, deren Zeile nur
+    data-name traegt. Sie zaehlen jetzt mit, ohne Platz."""
+    drop = ('<tr data-name="Dropper" data-country="DE"><td></td><td><a href="/tournament/t/player/dropper">Dropper</a></td>'
+            '<td></td><td class="secondary">12</td><td class="secondary">4 - 4 - 0 <span class="drop">drop</span></td>'
+            '<td class="secondary"></td><td class="secondary"></td>'
+            '<td><a href="/tournament/t/metagame/dragapult"><span data-tooltip="Dragapult"></span></a></td>'
+            '<td><a href="/tournament/t/player/dropper/decklist">List</a></td></tr>')
+    html = standings_html.replace("</tbody>", drop + "</tbody>")
+    assert drop in html, "Fixture hat kein </tbody> — Fall nicht gesetzt"
+    zeilen = LO.lies_standings(html)
+    d = [z for z in zeilen if z["spieler"] == "Dropper"]
+    assert len(d) == 1, [z["spieler"] for z in zeilen]
+    assert d[0]["platz"] == "" and (d[0]["wins"], d[0]["losses"]) == (4, 4)
+    assert len(zeilen) == 5
+    assert [z["platz"] for z in zeilen][:4] == [1, 2, 3, 4], "Plaetze der anderen unveraendert"
+
+
 def test_archetyp_kommt_nicht_von_der_landesflagge(standings_html):
     """Die Flagge traegt ebenfalls ein data-tooltip. Wer das erste
     data-tooltip der ZEILE nimmt, schreibt in jede Zeile den

@@ -176,3 +176,46 @@ def test_jeder_ablauf_mit_tor_wird_abgefragt():
     alle = m.ablaeufe_mit_tor(os.path.join(WURZEL, ".github", "workflows"))
     assert "champions-usage-refresh.yml" in alle and "champions-replica-scrape.yml" in alle
     assert len(alle) >= 15, f"nur {len(alle)} Ablaeufe mit Tor gefunden"
+
+
+# ── SC-67 (04.12.2026): ein voruebergehender API-Fehler ist kein Ausfall ──
+
+class _Antwort:
+    def __init__(self, rc, out="", err=""):
+        self.returncode, self.stdout, self.stderr = rc, out, err
+
+
+def test_ein_502_wird_wiederholt_bevor_es_ein_befund_ist():
+    z = _modul()
+    folge = [_Antwort(1, err="gh: HTTP 502: Bad Gateway"), _Antwort(0, out='{"ok": 1}')]
+    aufrufe = []
+    def lauf(*a, **k):
+        aufrufe.append(a)
+        return folge.pop(0)
+    assert z._gh("x", warte=0, lauf=lauf) == {"ok": 1}
+    assert len(aufrufe) == 2
+
+
+def test_ein_echter_fehler_wird_nicht_wiederholt():
+    z = _modul()
+    aufrufe = []
+    def lauf(*a, **k):
+        aufrufe.append(a)
+        return _Antwort(1, err="gh: Not Found (HTTP 404)")
+    try:
+        z._gh("x", warte=0, lauf=lauf)
+        raise AssertionError("404 haette als Fehler durchkommen muessen")
+    except RuntimeError as e:
+        assert "404" in str(e)
+    assert len(aufrufe) == 1
+
+
+def test_ein_dauerhafter_502_bleibt_ein_befund():
+    z = _modul()
+    def lauf(*a, **k):
+        return _Antwort(1, err="gh: HTTP 502: Bad Gateway")
+    try:
+        z._gh("x", warte=0, lauf=lauf)
+        raise AssertionError("ein dauerhafter 502 darf nicht verschwinden")
+    except RuntimeError as e:
+        assert "502" in str(e)

@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "erzeugt_am": "2026-12-04T03:44:37Z",
+  "erzeugt_am": "2026-12-05T03:44:08Z",
   "fenster": "TEF-DLR",
   "vorlauf_tage": 14,
   "spitze": 5,
@@ -2319,18 +2319,6 @@
    "bewegung": -0.0018
   },
   {
-   "archetyp_id": "diancie-dusknoir",
-   "archetyp_name": "Diancie Dusknoir",
-   "online_anteil": 0.0,
-   "online_listen": 0,
-   "online_listen_gesamt": 5275,
-   "in_der_spitze": false,
-   "prognose": 0.0127,
-   "prognose_von": 0.0072,
-   "prognose_bis": 0.0181,
-   "bewegung": 0.0127
-  },
-  {
    "archetyp_id": "mega-sharpedo-ex",
    "archetyp_name": "Mega Sharpedo",
    "online_anteil": 0.0,
@@ -2345,6 +2333,18 @@
   {
    "archetyp_id": "meowscarada-ex",
    "archetyp_name": "Meowscarada",
+   "online_anteil": 0.0,
+   "online_listen": 0,
+   "online_listen_gesamt": 5275,
+   "in_der_spitze": false,
+   "prognose": 0.0127,
+   "prognose_von": 0.0072,
+   "prognose_bis": 0.0181,
+   "bewegung": 0.0127
+  },
+  {
+   "archetyp_id": "diancie-dusknoir",
+   "archetyp_name": "Diancie Dusknoir",
    "online_anteil": 0.0,
    "online_listen": 0,
    "online_listen_gesamt": 5275,

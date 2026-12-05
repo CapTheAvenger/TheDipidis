@@ -1,8 +1,8 @@
 // Service Worker for Pokemon TCG Analysis PWA
 <<<<<<< HEAD
-// v202612051646
+// v202612052323
 =======
-// v202612051646
+// v202612052323
 >>>>>>> 37d4c51 (VP-27: leere Suche in Meine Decks und Journal-Autovervollständigung sagt, dass nichts passt)
 // Strategies:
 //   HTML / navigation → Network-first  (users always see latest version)
@@ -11,9 +11,9 @@
 //   Data files        → Network-first  (fresh scraper output; fall back to cache offline)
 
 <<<<<<< HEAD
-const CACHE_NAME = 'tcg-analysis-v202612051646';
+const CACHE_NAME = 'tcg-analysis-v202612052323';
 =======
-const CACHE_NAME = 'tcg-analysis-v202612051646';
+const CACHE_NAME = 'tcg-analysis-v202612052323';
 >>>>>>> 37d4c51 (VP-27: leere Suche in Meine Decks und Journal-Autovervollständigung sagt, dass nichts passt)
 
 // Static shell — cached on install.
@@ -188,6 +188,7 @@ const SHELL_ASSETS = [
   './js/app-side-quest-builder.js',
   './js/app-side-quest-resources.js',
   './js/champions-info.js',
+  './js/karten-korrelation.js',
   './js/champions-damage.js',
   './js/champions-schwaechen.js',
   './js/app-side-quest-usage.js',

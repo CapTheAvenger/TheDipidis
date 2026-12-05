@@ -151,3 +151,5 @@ data/post_decklists.json
 
 # Auch ein Verweis (Symlink) namens node_modules gehoert nicht ins Repo (07.10.2026: hielt die Setwechsel-Probe an)
 /node_modules
+data/karten_korrelation.json
+data/karten_korrelation_listen.json

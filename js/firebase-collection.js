@@ -4168,7 +4168,32 @@ function filterMyDecks() {
     const matchesBuilt = !builtOnly || isActive;
     item.style.display = (matchesSearch && matchesBuilt) ? '' : 'none';
   });
+  meineDeckSucheLeerHinweis(searchInput, query, builtOnly);
 }
+
+/* VP-27 (05.11.2026): fand die Suche in Meine Decks nichts, verschwand
+   die Liste ohne ein Wort. Jetzt steht unter dem Suchfeld, dass und
+   warum nichts da ist. */
+function meineDeckSucheLeerHinweis(searchInput, query, builtOnly) {
+  const alle = document.querySelectorAll('.saved-deck-item');
+  const sichtbar = Array.prototype.filter.call(alle, el => el.style.display !== 'none').length;
+  let hinweis = document.getElementById('decks-search-leer');
+  const zeigen = alle.length > 0 && sichtbar === 0 && (query || builtOnly);
+  if (!zeigen) { if (hinweis) hinweis.hidden = true; return; }
+  if (!hinweis) {
+    hinweis = document.createElement('p');
+    hinweis.id = 'decks-search-leer';
+    hinweis.className = 'decks-search-leer';
+    hinweis.setAttribute('role', 'status');
+    searchInput.insertAdjacentElement('afterend', hinweis);
+  }
+  const de = (typeof getLang !== 'function') || getLang() === 'de';
+  hinweis.textContent = query
+    ? (de ? `Kein Deck passt zu „${searchInput.value.trim()}“.` : `No deck matches “${searchInput.value.trim()}”.`)
+    : (de ? 'Kein gebautes Deck in dieser Ansicht.' : 'No built deck in this view.');
+  hinweis.hidden = false;
+}
+window.meineDeckSucheLeerHinweis = meineDeckSucheLeerHinweis;
 
 // ============================================================
 // My Decks: Folders

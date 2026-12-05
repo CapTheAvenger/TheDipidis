@@ -352,7 +352,14 @@
         }
         matches = matches.slice(0, 12);
         if (matches.length === 0) {
-            dropdown.classList.add('d-none');
+            /* VP-27: statt still zu verschwinden sagt die Liste, dass der
+             * eingegebene Name kein bekanntes Deck ist — gespeichert wird
+             * er trotzdem so, wie er dasteht. */
+            const de = (typeof getLang !== 'function') || getLang() === 'de';
+            dropdown.innerHTML = `<div class="bj-autocomplete-leer" role="status">${escapeHtml(de
+                ? 'Kein bekanntes Deck — wird so gespeichert, wie du es schreibst.'
+                : 'No known deck — it will be saved as you typed it.')}</div>`;
+            dropdown.classList.remove('d-none');
             return;
         }
         /* Keine Handler im Markup mehr — die Auswahl haengt unten an

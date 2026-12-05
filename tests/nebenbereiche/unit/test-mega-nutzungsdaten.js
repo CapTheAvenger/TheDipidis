@@ -284,8 +284,10 @@ describe('Die fehlenden Mega-Faehigkeiten werden benannt', () => {
             if (!belegt.has(e.en)) continue;
             assert.ok((e.megaAbility || '').trim(),
                 `${e.en} gilt als belegt, fuehrt aber keine Faehigkeit`);
-            assert.equal(e.megaAbilityQuelle, 'pokebase',
-                `${e.en}: Herkunft fehlt oder ist unerwartet`);
+            // pokebase fuer die M-B-Formen, serebii fuer die Mega-Z-Formen
+            // (DA-66, 05.12.2026) — beides benannte Quellen.
+            assert.ok(['pokebase', 'serebii'].includes(e.megaAbilityQuelle),
+                `${e.en}: Herkunft fehlt oder ist unerwartet (${e.megaAbilityQuelle})`);
         }
         // Und umgekehrt: kein Eintrag darf eine Herkunft behaupten,
         // ohne in der Liste zu stehen.

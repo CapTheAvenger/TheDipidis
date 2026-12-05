@@ -253,6 +253,11 @@ def parse_smogon(nm):
     'Eelektross-Mega' → ('Mega Eelektross','Eelektross','Mega','Mega');
     'Ninetales-Alola' → ('Alolan Ninetales','Ninetales','Alola','Regional');
     'Rotom-Heat' → ('Rotom (Heat)','Rotom','Heat','Base')."""
+    if nm.endswith("-Mega-Z"):
+        # DA-66/SC-66 (05.12.2026): Mega-Z ist eine Mega-Form. Der englische
+        # Anzeigename bleibt "<Art> (Mega-Z)" — an ihm haengen Sprite und
+        # Nutzungs-Slug; nur die FORMART war falsch ("Base").
+        b = nm[:-7]; return (f"{b} (Mega-Z)", b, "Mega-Z", "Mega")
     if nm.endswith("-Mega-X"):
         b = nm[:-7]; return (f"Mega {b} X", b, "Mega X", "Mega")
     if nm.endswith("-Mega-Y"):
@@ -580,17 +585,21 @@ def _stein_im_block(blk, en_name):
     # "Mega Raichu Y" -> Kennung "y"; "Mega Tyranitar" -> keine Kennung.
     m = re.match(r"^Mega\s+(.+?)(?:\s+([XY]))?$", en_name or "")
     kennung = (m.group(2) or "").lower() if m else ""
+    # DA-66 (05.12.2026): "Garchomp (Mega-Z)" traegt "Garchompite Z".
+    mz = re.search(r"\(Mega-([XYZ])\)$", en_name or "")
+    if mz:
+        kennung = mz.group(1).lower()
     treffer = []
     for it in (blk.get("held_item") or []):
         name = (it.get("name") or "")
         knapp = re.sub(r"[^a-z]", "", name.lower())
-        if not (knapp.endswith("ite") or knapp.endswith("itex") or knapp.endswith("itey")):
+        if not (knapp.endswith("ite") or knapp.endswith("itex") or knapp.endswith("itey") or knapp.endswith("itez")):
             continue
         if kennung:
-            # X/Y-Formen brauchen den passenden Stein, sonst nichts.
+            # X/Y/Z-Formen brauchen den passenden Stein, sonst nichts.
             if not knapp.endswith("ite" + kennung):
                 continue
-        elif knapp.endswith("itex") or knapp.endswith("itey"):
+        elif knapp.endswith("itex") or knapp.endswith("itey") or knapp.endswith("itez"):
             # Eine formlose Mega-Form erbt keinen X/Y-Stein.
             continue
         treffer.append((it.get("pct") or 0, name))
@@ -1055,7 +1064,7 @@ def main():
         if not q or not q.get("uebernommen") or not (q.get("wert") or "").strip():
             continue
         e["megaAbility"] = q["wert"]
-        e["megaAbilityQuelle"] = "pokebase"
+        e["megaAbilityQuelle"] = q.get("quelle_kurz") or "pokebase"
         mega_belegt.append(e["en"])
 
     mega_ohne_ability = sorted(

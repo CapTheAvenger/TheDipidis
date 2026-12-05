@@ -482,6 +482,9 @@
      * Bildquelle eines der neun, verschwindet der Rueckfall von selbst.
      */
     function grundformSlug(en) {
+        /* DA-66: „Garchomp (Mega-Z)“ ist seit 05.12.2026 eine Mega-Form. */
+        const mz = /^(.+?)\s*\(Mega-[XYZ]\)$/.exec(String(en || '').trim());
+        if (mz) return spriteSlug(mz[1]);
         const teile = String(en || '').trim().split(/\s+/);
         if (!teile.length || teile[0].toLowerCase() !== 'mega') return '';
         const rest = teile.slice(1);

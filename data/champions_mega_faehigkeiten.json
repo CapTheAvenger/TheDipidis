@@ -453,6 +453,54 @@
         "quelle": "https://www.pokewiki.de/Nigiragi",
         "wortlaut": "Fähigkeiten: Kommandant, Sturmsog (VF), Spezialqualität (Mega); Formenliste Mega-Nigiragi (Gestreckte Form)"
       }
+    },
+    "Absol (Mega-Z)": {
+      "wert": "Sharpness",
+      "slug": "absol-mega-z",
+      "grundform": "Absol",
+      "basisFaehigkeiten": [
+        "Pressure",
+        "Super Luck",
+        "Justified"
+      ],
+      "einstufung": "eindeutig",
+      "uebernommen": true,
+      "begruendung": "Sharpness steht in keiner Fähigkeitenliste von Absol. Beleg: Serebii, „Pokémon Champions - Mega Evolution Abilities“ (https://www.serebii.net/pokemonchampions/megaabilities.shtml).",
+      "gelesen_am": "2026-12-05",
+      "quelle_kurz": "serebii"
+    },
+    "Garchomp (Mega-Z)": {
+      "wert": "Levitate",
+      "slug": "garchomp-mega-z",
+      "grundform": "Garchomp",
+      "basisFaehigkeiten": [
+        "Sand Veil",
+        "Rough Skin"
+      ],
+      "einstufung": "eindeutig",
+      "uebernommen": true,
+      "begruendung": "Levitate steht in keiner Fähigkeitenliste von Knakrack. Beleg: Serebii, „Pokémon Champions - Mega Evolution Abilities“ (https://www.serebii.net/pokemonchampions/megaabilities.shtml).",
+      "gelesen_am": "2026-12-05",
+      "quelle_kurz": "serebii"
+    },
+    "Lucario (Mega-Z)": {
+      "wert": "Aura Guard",
+      "slug": "lucario-mega-z",
+      "grundform": "Lucario",
+      "basisFaehigkeiten": [
+        "Steadfast",
+        "Inner Focus",
+        "Justified"
+      ],
+      "einstufung": "eindeutig",
+      "uebernommen": true,
+      "begruendung": "Aura Guard steht in keiner Fähigkeitenliste von Lucario. Beleg: Serebii, „Pokémon Champions - Mega Evolution Abilities“ (https://www.serebii.net/pokemonchampions/megaabilities.shtml).",
+      "gelesen_am": "2026-12-05",
+      "zweitbeleg": {
+        "quelle": "https://www.pokewiki.de/Mega-Lucario_Z",
+        "wortlaut": "Fähigkeit: Aura-Abwehr"
+      },
+      "quelle_kurz": "serebii"
     }
   }
 }

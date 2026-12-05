@@ -285,11 +285,18 @@ def test_parse_smogon_bleibt_fuer_alle_smogon_schluessel_stabil():
     # ("basculegion-f"). Neu sind nur die deutsche Beschriftung
     # ("weiblich" statt "F") und die Formart ("Geschlecht" statt "Base").
     # Die Gegenprobe darunter haelt genau das fest.
-    assert anders == ["Basculegion-F", "Indeedee-F", "Meowstic-F",
+    # DA-66 (05.12.2026): die drei Mega-Z-Schluessel aendern NUR die
+    # Formart ("Mega" statt "Base") und die deutsche Beschriftung; der
+    # englische Name "<Art> (Mega-Z)" bleibt — Gegenprobe unten.
+    assert anders == ["Absol-Mega-Z", "Basculegion-F", "Garchomp-Mega-Z",
+                      "Indeedee-F", "Lucario-Mega-Z", "Meowstic-F",
                       "Nidoran-F", "Nidoran-M", "Oinkologne-F",
                       "Tauros-Paldea-Aqua", "Tauros-Paldea-Blaze",
                       "Tauros-Paldea-Combat"], (
         f"unerwartete Aenderungen: {anders}")
+    for k in ("Absol-Mega-Z", "Garchomp-Mega-Z", "Lucario-Mega-Z"):
+        assert mod.parse_smogon(k)[0] == alt(k)[0], f"{k}: englischer Name geaendert"
+        assert mod.parse_smogon(k)[3] == "Mega", f"{k}: Formart"
 
 
 def test_geschlechtsformen_behalten_ihren_englischen_namen():

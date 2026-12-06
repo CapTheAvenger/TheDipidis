@@ -854,6 +854,36 @@
     return [];
   }
 
+  /* Listen eines Archetyps PLUS die Listen, die die Decklisten-Datei
+     unter einem anderen, per data/archetype_aliases.json (decklisten_zu_labs)
+     belegten Namen fuehrt (Hausi 06.12.2026, 21:05: „Aktuelles Major“ sagte
+     bei Ogerpon Meganium Hydrapple „keine Liste von einem Major“, obwohl
+     Regional Stuttgart (0082) 174 Piloten und Tag-2-Listen hat — die
+     Limitless-Hauptseite nennt das Deck dort 'Hydrapple').
+     Dieselbe Regel wie in turnierFeld und im Kopf der Bruecke: eine Liste
+     unter dem anderen Namen zaehlt nur in einem Turnier, in dem labs den
+     ZIELNAMEN fuehrt und den anderen Namen NICHT (in TEF-CRI gibt es
+     'Hydrapple' in beiden Dateien und meint dort ein eigenes Deck). */
+  function brueckenListen(ziel, bruecke, piloten, listenVon) {
+    const dazu = [];
+    if (!ziel || !bruecke || !piloten) return dazu;
+    for (const [von, labs] of bruecke) {
+      if (labs !== ziel || von === ziel) continue;
+      for (const l of listenVon(von)) {
+        const tid = String(l.tournament_id || '').trim();
+        if (piloten.has(tid + '|' + von)) continue;
+        if (!piloten.has(tid + '|' + ziel)) continue;
+        dazu.push(l);
+      }
+    }
+    return dazu;
+  }
+  function listsForArchetypeMitBruecke(archetype) {
+    const eigene = listsForArchetype(archetype);
+    const dazu = brueckenListen(_norm(archetype), _archetypBruecke, _archetypPiloten, listsForArchetype);
+    return dazu.length ? eigene.concat(dazu) : eigene;
+  }
+
   // ── Card-DB enrichment (type + ACE-SPEC flag) ─────────────────────
   // The CSV's type column is populated for ~30 % of rows depending on
   // which limitless decklist page format we hit, and is_ace_spec is
@@ -2322,6 +2352,7 @@
     geladeneAuszuege:   () => _geladeneAuszuege.slice(),
     isAvailable,
     listsForArchetype,
+    listsForArchetypeMitBruecke,
     datenbasisSatz,
     datenbasisHinweis,
     turnierFeld,

@@ -75,6 +75,21 @@ pruefe('fensterHtml: Kopf, Zeilen, Einzahl „1 Liste“, Paare und Basis', () =
     assert.ok(h.includes('Format AAA-BBB'));
 });
 
+pruefe('tauschHtml: Tauschkarten je Kopienzahl mit Listen und WR (FE-76)', () => {
+    const e = { v: [[1, 121, 0, 0], [2, 664, 0, 0], [3, 200, 0, 0]],
+        t: { modus: 2, g: { '1': [['Chi-Yu', 0.4, 50, 276, 469], ['Klein', 0.2, 6, 3, 40]], '3': [['Weg', 0.5, 9, 60, 120]] } } };
+    const h = KK.tauschHtml(e, 'de').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+    assert.ok(h.includes('1× statt 2× (121 Listen) — dafür mehr gespielt'), h);
+    assert.ok(h.includes('Chi-Yu 50 Listen · 58,8 % 469 Spiele'), h);
+    assert.ok(h.includes('Klein 6 Listen · – 40 Spiele, zu wenig'), h);
+    assert.ok(h.includes('3× statt 2× (200 Listen) — dafür weggelassen'), h);
+    // groessere Gruppe zuerst (3× hat hier 200 Listen, 1× 121)
+    assert.ok(h.indexOf('3× statt') < h.indexOf('1× statt'));
+    assert.strictEqual(KK.tauschHtml({ v: [] }, 'de'), '');
+    const f = KK.fensterHtml({ n: 797, s: 1, sp: 2, k: {} }, e, 'Budew', 'D', 'de', 'F');
+    assert.ok(f.indexOf('dafür mehr gespielt') > f.indexOf('kk-tabelle'), 'Tauschkarten stehen unter der Tabelle');
+});
+
 pruefe('fensterHtml sagt ehrlich, wenn Deck oder Karte fehlen', () => {
     assert.ok(KK.fensterHtml(null, null, 'X', 'Leer', 'de', 'F').includes('keine Einzellisten'));
     assert.ok(KK.fensterHtml(deck, null, 'Y', 'Testdeck', 'de', 'F').includes('höchstens einer Einzelliste'));

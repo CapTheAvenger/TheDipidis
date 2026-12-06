@@ -5146,6 +5146,14 @@
          */
         function _currentMetaFilterNachziehen(renderGen) {
             if (renderGen !== _currentMetaRenderGen) return false;
+            /* FE-73/74: Band antippbar, Rahmen fuer situative Karten — nach dem
+               letzten Schub, wenn alle Kacheln stehen (js/karten-korrelation.js). */
+            if (window.KartenKorrelation && typeof window.KartenKorrelation.markiere === 'function') {
+                const _kkArch = String(window.currentMetaArchetype || '').trim();
+                if (_kkArch && _kkArch !== 'all') {
+                    window.KartenKorrelation.markiere(document.getElementById('currentMetaDeckGrid'), _kkArch);
+                }
+            }
             if (typeof filterCurrentMetaOverviewCards !== 'function') return false;
             filterCurrentMetaOverviewCards();
             return true;

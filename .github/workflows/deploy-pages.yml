@@ -422,6 +422,15 @@ jobs:
           python3 scripts/build_post_decklists.py --aus _site/data/post_decklists.json
           ls -l _site/data/post_decklists.json
 
+      # FE-73 bis FE-75 (06.12.2026): Kartenkorrelation fuer die Deck-Analyse —
+      # wie die Post-Decklisten bei jedem Deploy aus den Einzellisten des
+      # ausgelieferten Stands, also nie aelter oder neuer als die Quelle.
+      # Endet auch ohne Quelle mit 0 und schreibt gueltige leere Dateien.
+      - name: Kartenkorrelation ableiten
+        run: |
+          python3 scripts/build_karten_korrelation.py --aus _site/data/karten_korrelation.json --listen _site/data/karten_korrelation_listen.json
+          ls -l _site/data/karten_korrelation.json _site/data/karten_korrelation_listen.json
+
       # Restore previously-optimized images. The key tracks the source
       # image content (hashFiles over images/**), so it only misses when
       # an image is added/changed/removed — in which case the Optimize

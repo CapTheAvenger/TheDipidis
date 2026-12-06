@@ -102,6 +102,9 @@ pruefe('kombiErgebnisHtml: „x von n Listen“ und ehrliches „niemand“', ()
     assert.ok(KK.kombiErgebnisHtml(kurz, ['A'], 'de').includes('mindestens zwei'));
     const h = KK.kombiErgebnisHtml(kurz, ['A', 'B'], 'de');
     assert.ok(h.includes('2 von 4 Listen') && h.includes('50,0 % spielen diese Karten zusammen'));
+    // Hausi 06.12., 01:43: die gewaehlten Karten stehen ueber dem Ergebnis
+    assert.ok(h.includes('<div class="kk-auswahl">A + B</div>'), 'Auswahl fehlt im Ergebnis');
+    assert.ok(KK.kombiErgebnisHtml(kurz, ['B', 'Unbekannt'], 'de').includes('B + Unbekannt'));
     assert.ok(KK.kombiErgebnisHtml(kurz, ['B', 'Unbekannt'], 'de').includes('niemand'));
 });
 

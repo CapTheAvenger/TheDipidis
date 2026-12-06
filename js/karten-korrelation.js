@@ -290,6 +290,11 @@
                     band.setAttribute('data-kk', '1');
                     band.setAttribute('role', 'button');
                     band.setAttribute('tabindex', '0');
+                    /* css/tippziele.css zieht am Telefon jedes [role=button]
+                       auf 44 px — das Band ist 17 px hoch und lag dann
+                       zweizeilig (Hausi 06.12.2026, 01:32). data-klein ist
+                       die vorgesehene Ausnahme dort. */
+                    band.setAttribute('data-klein', '');
                 }
                 item.classList.remove('kk-rahmen-gut', 'kk-rahmen-schlecht');
                 const alt = item.querySelector('.kk-marke');
@@ -353,6 +358,7 @@
                 ov2.querySelectorAll('[data-kk-kombi]').forEach(x => {
                     const an = _kombiWahl.has(x.getAttribute('data-kk-kombi'));
                     x.classList.toggle('kk-chip-an', an);
+                    x.textContent = (an ? '✓ ' : '') + x.getAttribute('data-kk-kombi');
                     x.setAttribute('aria-pressed', an ? 'true' : 'false');
                 });
                 ov2.querySelector('.kk-ergebnis').innerHTML = kombiErgebnisHtml(kurz, [..._kombiWahl], lang);
@@ -365,7 +371,8 @@
         const e = kombiZaehlen(kurz, namen);
         if (!e) return esc(L.ohneDaten);
         const fremd = namen.filter(n => !(kurz.immer || []).includes(n) && !(kurz.karten || []).includes(n));
-        const groß = `<div class="kk-gross${e.treffer ? '' : ' kk-neg'}">${esc(fuell(L.kombiVon, { t: tausend(e.treffer, lang), n: tausend(e.n, lang) }))}</div>`;
+        const auswahl = `<div class="kk-auswahl">${namen.map(esc).join(' + ')}</div>`;
+        const groß = auswahl + `<div class="kk-gross${e.treffer ? '' : ' kk-neg'}">${esc(fuell(L.kombiVon, { t: tausend(e.treffer, lang), n: tausend(e.n, lang) }))}</div>`;
         if (!e.treffer) {
             return groß + `<div>${esc(L.kombiNie)}</div>`
                 + (fremd.length ? `<div class="kk-fuss">${fremd.map(esc).join(', ')}: ${esc(L.kombiNichtInListen)}</div>` : '');

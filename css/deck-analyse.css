@@ -524,7 +524,15 @@
 .kk-fuss { color: var(--ink-2); font-size: 12px; margin: 10px 0 0; }
 .kk-chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .kk-chip { background: var(--surface-2); color: var(--ink); border: 1px solid var(--line-strong); border-radius: 999px;
-    padding: 6px 12px; font-size: 13px; cursor: pointer; min-height: 36px; }
-.kk-chip-an { background: var(--brand); color: var(--on-dark); border-color: var(--brand); }
+    padding: 6px 12px; font-family: inherit; font-size: 13px; cursor: pointer; min-height: 36px; }
+/* Hausi 06.12.2026, 01:43: „Man sieht nicht direkt, welche Karten man
+   ausgewaehlt hat." --on-dark ist im dunklen Schema #b9c1e0 auf #5566e0
+   (zu wenig Kontrast), und am iPhone bleibt :hover nach dem Tippen haengen.
+   Gewaehlt: weisse, fette Schrift mit Haken; nicht gewaehlt bleibt auch
+   unter :hover unveraendert. */
+.kk-overlay .kk-chip:not(.kk-chip-an):hover { background: var(--surface-2); color: var(--ink); border-color: var(--line-strong); }
+.kk-overlay .kk-chip.kk-chip-an,
+.kk-overlay .kk-chip.kk-chip-an:hover { background: var(--brand); color: white; border-color: var(--brand); font-weight: 700; }
+.kk-auswahl { font-size: 13px; color: var(--ink-2); margin-bottom: 4px; overflow-wrap: anywhere; }
 .kk-ergebnis { margin-top: 12px; padding: 12px; border-radius: 12px; background: var(--surface-2); font-size: 14px; }
 .kk-gross { font-size: 22px; font-weight: 800; }

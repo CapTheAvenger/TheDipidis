@@ -601,6 +601,37 @@
      gereicht. */
   let _quickRefLastArchetype = null;
 
+  /* Die beiden Quellen der Kacheln — als Objekt, damit ein Test sie
+     ersetzen und renderQuickRefPanels AUSFUEHREN kann (Hausi 06.12.2026,
+     18:17: beide Kacheln hingen bei „Lade Referenz-Listen…“). */
+  const _quellen = {
+    major: (a) => findBestMajorList(a),
+    online: (a) => findBestOnlineBuild(a),
+  };
+
+  /* Was liefert die Major-Suche? {nurOnline:true} ist KEINE Liste —
+     bis 06.12.2026 fiel es in den Zweig „Liste zeichnen“, las
+     undefined.cards und warf; die Kacheln blieben auf „Lade…“ stehen
+     (jedes Deck ohne Major-Liste, seit 18.11.2026). */
+  function _majorArt(res) {
+    if (!res || res.status !== 'fulfilled') return 'fehler';
+    const v = res.value;
+    if (!v) return 'leer';
+    if (v.previousFormat) return 'vorformat';
+    if (v.nurOnline) return 'nurOnline';
+    return Array.isArray(v.cards) ? 'liste' : 'leer';
+  }
+
+  /* Ein Fehler beim Zeichnen einer Kachel darf die andere nicht
+     mitreissen und nie „Lade…“ stehen lassen. */
+  function _sicherZeichnen(body, zeichne) {
+    try { zeichne(); }
+    catch (e) {
+      try { console.error('[QuickRef]', e); } catch (_) {}
+      body.innerHTML = `<p class="past-meta-section-hint past-meta-empty-state">${_escHtml(_tt('cm.quickRefLoadError', 'Could not load reference data.'))}</p>`;
+    }
+  }
+
   async function renderQuickRefPanels(archetype) {
     _quickRefLastArchetype = archetype || null;
     const section    = document.getElementById('currentMetaQuickRefSection');
@@ -624,11 +655,16 @@
     // memory via MostConsistencyBuilder), Online comes from a
     // separate CSV; no point sequencing them.
     const [majorRes, onlineRes] = await Promise.allSettled([
-      findBestMajorList(archetype),
-      findBestOnlineBuild(archetype),
+      Promise.resolve().then(() => _quellen.major(archetype)),
+      Promise.resolve().then(() => _quellen.online(archetype)),
     ]);
+    /* Ein neuerer Aufruf (anderer Archetyp) hat die Kacheln inzwischen
+       uebernommen — dann nichts mehr ueberschreiben. */
+    if (_quickRefLastArchetype !== (archetype || null)) return;
 
-    if (majorRes.status === 'fulfilled' && majorRes.value && majorRes.value.previousFormat) {
+    const art = _majorArt(majorRes);
+    _sicherZeichnen(majorBody, () => {
+    if (art === 'vorformat') {
       // No major in the current format yet. Say so — and name the last
       // previous-format major so nobody thinks the data is missing.
       global.currentMetaBestMajor = null;
@@ -643,14 +679,13 @@
             : `Last major of the previous format: ${v.tournament_name} (${v.tournament_date}) — see Past Meta.`)
         : '';
       majorBody.innerHTML = `<p class="past-meta-section-hint past-meta-empty-state">${_escHtml(head)}${tail ? `<br><small>${_escHtml(tail)}</small>` : ''}</p>`;
-    } else if (majorRes.status === 'fulfilled' && majorRes.value) {
+    } else if (art === 'liste') {
       global.currentMetaBestMajor = majorRes.value;
       majorBody.innerHTML = _renderRefHeader(majorRes.value, 'major') + _renderCardGrid(majorRes.value.cards) + _kopierKnopf('major');
     } else {
       global.currentMetaBestMajor = null;
       const deM2 = (typeof getLang === 'function') ? getLang() === 'de' : true;
-      const nurOnline = majorRes.status === 'fulfilled'
-        && majorRes.value && majorRes.value.nurOnline;
+      const nurOnline = art === 'nurOnline';
       const msg = majorRes.status === 'rejected'
         ? _tt('cm.quickRefLoadError', 'Could not load reference data.')
         : nurOnline
@@ -660,7 +695,9 @@
           : _tt('cm.quickRefNoMajor', 'No per-decklist data for this archetype yet.');
       majorBody.innerHTML = `<p class="past-meta-section-hint past-meta-empty-state">${_escHtml(msg)}</p>`;
     }
+    });
 
+    _sicherZeichnen(onlineBody, () => {
     if (onlineRes.status === 'fulfilled' && onlineRes.value) {
       global.currentMetaBestOnline = onlineRes.value;
       onlineBody.innerHTML = _renderRefHeader(onlineRes.value, 'online') + _renderCardGrid(onlineRes.value.cards) + _kopierKnopf('online');
@@ -671,6 +708,7 @@
         : _tt('cm.quickRefNoOnline', 'No online tournament card data for this archetype yet.');
       onlineBody.innerHTML = `<p class="past-meta-section-hint past-meta-empty-state">${_escHtml(msg)}</p>`;
     }
+    });
   }
 
   function _renderRefHeader(ref, kind) {
@@ -1118,6 +1156,8 @@
   global.closeThreeWayCompare      = closeThreeWayCompare;
   // Exposed for debugging / unit tests:
   global._currentMetaQuickRefInternals = {
+    _quellen,
+    _majorArt,
     findBestMajorList,
     findBestOnlineBuild,
     // Seit 07.09.2026 zusaetzlich: die Kopfzeile beider Kacheln traegt

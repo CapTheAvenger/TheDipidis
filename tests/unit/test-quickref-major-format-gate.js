@@ -51,10 +51,16 @@ describe('quickref major format gate', () => {
             'findBestMajorList no longer gates its result');
         assert.ok(SRC.includes('previousFormat: true'),
             'the previous-format marker is gone');
-        assert.ok(SRC.includes('majorRes.value.previousFormat'),
+        // Seit 06.12.2026 entscheidet _majorArt() ueber die Art des
+        // Ergebnisses (der Zweig „Liste zeichnen“ nahm {nurOnline} fuer
+        // eine Liste und warf); der Vorformat-Marker landet dort als
+        // 'vorformat' und der Renderer verzweigt darauf.
+        assert.ok(SRC.includes("if (v.previousFormat) return 'vorformat';"),
+            'the marker is no longer classified');
+        assert.ok(SRC.includes("if (art === 'vorformat') {"),
             'the renderer no longer handles the marker');
         // The 3-way compare must not silently consume old-format data.
-        const idx = SRC.indexOf('majorRes.value.previousFormat');
+        const idx = SRC.indexOf("if (art === 'vorformat') {");
         const nullAssign = SRC.indexOf('global.currentMetaBestMajor = null', idx);
         const grid = SRC.indexOf('_renderCardGrid(majorRes.value.cards)', idx);
         assert.ok(nullAssign !== -1 && (grid === -1 || nullAssign < grid),

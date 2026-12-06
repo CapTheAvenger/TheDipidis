@@ -1862,12 +1862,25 @@
        (Turnier x Archetyp) und `total_players` je Turnier. Fehlt eine
        davon fuer auch nur EIN beteiligtes Turnier, bleibt sie null —
        eine halb summierte Feldgroesse waere eine erfundene Zahl. */
+    /* Der Archetyp-Name JE TURNIER: seit der Namensbruecke (07.12.2026)
+       koennen Listen eines Turniers 'Hydrapple' heissen, die eines
+       anderen 'Ogerpon Meganium Hydrapple'. Gesucht wird wie in
+       turnierFeld: erst der eigene Name, dann die Bruecke. */
+    const _archJeTurnier = new Map();
+    for (const l of lists) {
+      const t = String((l && l.tournament_id) || '').trim();
+      if (t && !_archJeTurnier.has(t)) _archJeTurnier.set(t, _norm(l.deck_archetype || ''));
+    }
     const _arch = _norm((lists[0] && lists[0].deck_archetype) || '');
     let _piloten = 0, _feld = 0;
     const _online = lists.filter(l => (l.quelle || '') === 'online').length;
     let _pilotenVollstaendig = !!_arch, _feldVollstaendig = _turnierIds.size > 0;
     for (const tid of _turnierIds) {
-      const pc = _archetypPiloten ? _archetypPiloten.get(tid + '|' + _arch) : undefined;
+      const a = _archJeTurnier.get(tid) || _arch;
+      let pc = _archetypPiloten ? _archetypPiloten.get(tid + '|' + a) : undefined;
+      if (pc === undefined && _archetypBruecke && _archetypBruecke.has(a)) {
+        pc = _archetypPiloten.get(tid + '|' + _archetypBruecke.get(a));
+      }
       if (Number.isFinite(pc) && pc > 0) _piloten += pc; else _pilotenVollstaendig = false;
       const tp = _tournamentSizes ? _tournamentSizes.get(tid) : undefined;
       if (Number.isFinite(tp) && tp > 0) _feld += tp; else _feldVollstaendig = false;
@@ -1949,7 +1962,11 @@
     await _loadAll();
 
     const trace = [];
-    let lists = listsForArchetype(archetype);
+    /* Mit Namensbruecke (Hausi 07.12.2026, „Ja bitte Bruecke nutzen“):
+       die Major-Listen der Limitless-Hauptseite heissen teils anders als
+       bei labs ('Hydrapple' fuer Ogerpon Meganium Hydrapple in Regional
+       Stuttgart). Regel siehe brueckenListen. */
+    let lists = listsForArchetypeMitBruecke(archetype);
     if (!lists.length) {
       return {
         deck: [], trace: [{ phase: 0, decision: 'no_lists_for_archetype',

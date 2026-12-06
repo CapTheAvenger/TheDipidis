@@ -124,3 +124,41 @@ def test_deploy_baut_die_dateien():
     zeilen = [z for z in yml.splitlines() if not z.strip().startswith('#')]
     assert any('scripts/build_karten_korrelation.py' in z and '_site/data/karten_korrelation.json' in z
                and '_site/data/karten_korrelation_listen.json' in z for z in zeilen)
+
+
+def test_tauschkarten_der_selteneren_kopienzahl(bestand, monkeypatch):
+    """FE-76 (Hausi 06.12.2026, 02:43): wogegen tauschen die 1×-Listen die
+    zweite Budew? Kunstbestand: Listen 0–2 spielen 1× Budew (eine Energie
+    mehr, dazu Cee und Eee), die übliche Gruppe 2× sind die Listen 3–11
+    (Cee in 3 von 9, Eee in 3 von 9)."""
+    monkeypatch.setattr(bkk, 'TAUSCH_MIN_GRUPPE', 3)
+    monkeypatch.setattr(bkk, 'TAUSCH_MIN_LISTEN', 3)
+    t = bkk.bauen(str(bestand))[0]['decks']['Testdeck']['k']['Budew']['t']
+    assert t['modus'] == 2
+    # Cee/Eee: 1 je 1×-Liste gegen 3/9 = 0,33 → Δ 0,67; alle drei Listen
+    # spielen sie öfter als üblich (round(0,33) = 0), je 40 von 50.
+    # Die Energie zählt NICHT: 1×-Listen 53, übliche Gruppe (3·52 + 6·53)/9
+    # = 52,67 → Δ 0,33, aber keine Liste spielt mehr als üblich (53).
+    assert t['g']['1'] == [['Cee', 0.67, 3, 120, 150],
+                           ['Eee', 0.67, 3, 120, 150]]
+
+
+def test_tauschkarten_brauchen_eine_grosse_gruppe(bestand, monkeypatch):
+    """Mit der echten Gruppenschwelle (10 Listen) hat die 1×-Gruppe aus drei
+    Listen keine Tauschkarten — drei Listen sind kein Muster."""
+    monkeypatch.setattr(bkk, 'TAUSCH_MIN_LISTEN', 3)
+    assert 't' not in bkk.bauen(str(bestand))[0]['decks']['Testdeck']['k']['Budew']
+
+
+def test_tauschkarte_zaehlt_nur_die_listen_die_sie_spielen(monkeypatch):
+    """Vier 1×-Listen, nur EINE spielt dafür Ypsi (10 aus 10); die drei
+    anderen 5 aus 10. Sechs 2×-Listen ohne Ypsi. Die WR der Tauschkarte ist
+    die der einen Liste, nicht die der Gruppe."""
+    monkeypatch.setattr(bkk, 'TAUSCH_MIN_GRUPPE', 3)
+    monkeypatch.setattr(bkk, 'TAUSCH_MIN_LISTEN', 1)
+    liste = [{'karten': {'X': 1, 'Ypsi': 1}, 's': 10, 'sp': 10}]
+    liste += [{'karten': {'X': 1}, 's': 5, 'sp': 10} for _ in range(3)]
+    liste += [{'karten': {'X': 2}, 's': 5, 'sp': 10} for _ in range(6)]
+    t = bkk.deck_auswerten(liste)['k']['X']['t']
+    assert t['modus'] == 2
+    assert t['g']['1'] == [['Ypsi', 0.25, 1, 10, 10]]

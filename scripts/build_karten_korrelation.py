@@ -78,6 +78,10 @@ RAHMEN_MIN_Z = 2.0
 PAAR_MIN_PHI = 0.3
 PAAR_ANTEIL = (8.0, 92.0)
 PAARE_JE_KARTE = 6        # die Oberfläche zeigt höchstens drei je Richtung
+TAUSCH_MIN_GRUPPE = 10    # Kopienzahl-Gruppe braucht so viele Listen
+TAUSCH_MIN_LISTEN = 5     # Tauschkarte: in mindestens so vielen Listen der Gruppe
+TAUSCH_MIN_DELTA = 0.1    # Unterschied im Ø der Kopien gegen die übliche Gruppe
+TAUSCH_JE_GRUPPE = 3
 
 
 def _zahl(x, vorgabe=0):
@@ -187,6 +191,46 @@ def deck_auswerten(liste):
             'o': [s_ohne, sp_ohne],
             'r': r,
         }
+    # Tauschkarten (FE-76, Hausi 06.12.2026, 02:43): „die nur 1 Knospi
+    # gespielt haben, gegen was haben sie das zweite getauscht — und je
+    # Karte die WR". Verglichen wird jede Kopienzahl-Gruppe mit der
+    # üblichen (der häufigsten). Spielt die Gruppe WENIGER Kopien, zählen
+    # Karten, von denen sie im Schnitt mehr spielt; spielt sie MEHR,
+    # Karten, von denen sie weniger spielt. WR = die Listen der Gruppe, die
+    # diese Karte über (bzw. unter) der üblichen Zahl spielen.
+    for name, e in karten.items():
+        gruppen = {}
+        for d in liste:
+            gruppen.setdefault(d['karten'].get(name, 0), []).append(d)
+        if len(gruppen) < 2:
+            continue
+        modus = max(gruppen, key=lambda k: (len(gruppen[k]), -k))
+        M = gruppen[modus]
+        tausch = {}
+        for k, G in gruppen.items():
+            if k == modus or len(G) < TAUSCH_MIN_GRUPPE:
+                continue
+            weniger = k < modus
+            andere = set().union(*[set(d['karten']) for d in G], *[set(d['karten']) for d in M]) - {name}
+            res = []
+            for x in andere:
+                ak = sum(d['karten'].get(x, 0) for d in G) / len(G)
+                am = sum(d['karten'].get(x, 0) for d in M) / len(M)
+                delta = (ak - am) if weniger else (am - ak)
+                if delta < TAUSCH_MIN_DELTA:
+                    continue
+                ueblich = round(am)
+                betr = [d for d in G if (d['karten'].get(x, 0) > ueblich if weniger
+                                         else d['karten'].get(x, 0) < ueblich)]
+                if len(betr) < TAUSCH_MIN_LISTEN:
+                    continue
+                res.append([x, round(delta, 2), len(betr),
+                            sum(d['s'] for d in betr), sum(d['sp'] for d in betr)])
+            res.sort(key=lambda r: (-r[2], -r[1], r[0]))
+            if res:
+                tausch[str(k)] = res[:TAUSCH_JE_GRUPPE]
+        if tausch:
+            e['t'] = {'modus': modus, 'g': tausch}
     # Paare
     sit = [k for k, a in zaehl.items()
            if PAAR_ANTEIL[0] <= a / n * 100 <= PAAR_ANTEIL[1]]

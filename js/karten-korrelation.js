@@ -66,6 +66,10 @@
             kombiZusammen: '{p} spielen diese Karten zusammen',
             kombiNie: 'Diese Kombination hat bisher niemand gespielt.',
             kombiNichtInListen: 'nie in einer Liste dieses Decks',
+            tauschWeniger: '{k}× statt {m}× ({n} {l}) — dafür mehr gespielt',
+            tauschMehr: '{k}× statt {m}× ({n} {l}) — dafür weggelassen',
+            tauschZeile: '{n} {l}',
+            tauschFuss: 'Verglichen mit den Listen, die die übliche Zahl ({m}×) spielen. WR = die Listen, die diese Karte öfter (bzw. seltener) spielen als üblich.',
         },
         en: {
             in: 'in', liste: 'list', listen: 'lists', deckWr: 'deck WR', spiele: 'games', kopien: 'Copies',
@@ -88,6 +92,10 @@
             kombiZusammen: '{p} play these cards together',
             kombiNie: 'Nobody has played this combination so far.',
             kombiNichtInListen: 'never in a list of this deck',
+            tauschWeniger: '{k}× instead of {m}× ({n} {l}) — played more of',
+            tauschMehr: '{k}× instead of {m}× ({n} {l}) — left out',
+            tauschZeile: '{n} {l}',
+            tauschFuss: 'Compared with the lists playing the usual count ({m}×). WR = the lists playing this card more (or less) often than usual.',
         },
     };
     function T(lang) { return TEXT[lang] || TEXT.de; }
@@ -144,6 +152,31 @@
         };
     }
 
+    /* FE-76 (Hausi 06.12.2026, 02:43): „die nur 1 Knospi gespielt haben,
+     * gegen was haben sie das zweite getauscht — je Karte die WR". Eintrag
+     * 't' = { modus, g: { '<kopien>': [[karte, delta, listen, siege, spiele], …] } }. */
+    function tauschHtml(eintrag, lang) {
+        const L = T(lang);
+        const t = eintrag && eintrag.t;
+        if (!t || !t.g) return '';
+        const groesse = {};
+        (eintrag.v || []).forEach(([k, l]) => { groesse[k] = l; });
+        const ks = Object.keys(t.g).map(Number).sort((a, b) => (groesse[b] || 0) - (groesse[a] || 0) || a - b);
+        if (!ks.length) return '';
+        const bloecke = ks.map(k => {
+            const n = groesse[k] || 0;
+            const kopf = fuell(k < t.modus ? L.tauschWeniger : L.tauschMehr,
+                { k, m: t.modus, n: tausend(n, lang), l: n === 1 ? L.liste : L.listen });
+            const zeilen = t.g[String(k)].map(([x, , l, s, sp]) => {
+                const wr = quote(s, sp);
+                return `<div class="kk-paar"><b>${esc(x)}</b><span class="kk-r">${esc(fuell(L.tauschZeile,
+                    { n: tausend(l, lang), l: l === 1 ? L.liste : L.listen }))} · ${wr == null ? '–' : prozent(wr, lang)}<span class="kk-spiele">${tausend(sp, lang)} ${esc(L.spiele)}${wr == null ? ', ' + esc(L.zuWenig) : ''}</span></span></div>`;
+            }).join('');
+            return `<div class="kk-abschnitt">${esc(kopf)}</div>${zeilen}`;
+        }).join('');
+        return bloecke + `<p class="kk-fuss">${esc(fuell(L.tauschFuss, { m: t.modus }))}</p>`;
+    }
+
     function fensterHtml(deck, eintrag, karte, arch, lang, format) {
         const L = T(lang);
         const kopf = `<h3 class="kk-titel">${esc(karte)} <span class="kk-titel-deck">· ${esc(L.in)} ${esc(arch)}</span></h3>`;
@@ -171,7 +204,7 @@
             ? (mit.length ? `<div class="kk-abschnitt">${esc(L.mit)}</div>${mit.map(paar).join('')}` : '')
               + (statt.length ? `<div class="kk-abschnitt">${esc(L.statt)}</div>${statt.map(paar).join('')}` : '')
             : `<div class="kk-abschnitt">${esc(L.mit)} / ${esc(L.statt)}</div><div class="kk-paar"><span>${esc(L.keine)}</span></div>`;
-        return kopf + sub + tabelle + paare
+        return kopf + sub + tabelle + tauschHtml(eintrag, lang) + paare
             + `<p class="kk-fuss">${esc(fuell(L.fuss, { n: MIN_SPIELE }))}</p>`
             + `<p class="kk-fuss">${esc(fuell(L.basis, { f: format || '—' }))}</p>`;
     }
@@ -403,6 +436,6 @@
 
     window.KartenKorrelation = {
         laden, listenLaden, markiere, fensterOeffnen, kombiOeffnen, schliessen,
-        quote, zeilen, paareTeilen, fensterHtml, rahmen, kombiZaehlen, kombiErgebnisHtml, deckNamen,
+        quote, zeilen, paareTeilen, tauschHtml, fensterHtml, rahmen, kombiZaehlen, kombiErgebnisHtml, deckNamen,
     };
 })();

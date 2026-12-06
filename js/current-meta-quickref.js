@@ -199,7 +199,12 @@
       throw new Error('builder-not-loaded');
     }
     await builder.loadData();
-    let lists = (builder.listsForArchetype(archetype) || []).slice();
+    /* Mit Namensbruecke (06.12.2026): die Major-Listen der
+       Limitless-Hauptseite heissen teils anders als bei labs
+       („Hydrapple“ statt „Ogerpon Meganium Hydrapple“). */
+    const holen = typeof builder.listsForArchetypeMitBruecke === 'function'
+      ? builder.listsForArchetypeMitBruecke : builder.listsForArchetype;
+    let lists = (holen(archetype) || []).slice();
     if (lists.length === 0) return null;
 
     /* NUR PRAESENZTURNIERE. EIN MAJOR IST EIN MAJOR (15.09.2026).

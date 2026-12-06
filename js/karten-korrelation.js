@@ -290,6 +290,11 @@
                     band.setAttribute('data-kk', '1');
                     band.setAttribute('role', 'button');
                     band.setAttribute('tabindex', '0');
+                    /* css/tippziele.css zieht am Telefon jedes [role=button]
+                       auf 44 px — das Band ist 17 px hoch und lag dann
+                       zweizeilig (Hausi 06.12.2026, 01:32). data-klein ist
+                       die vorgesehene Ausnahme dort. */
+                    band.setAttribute('data-klein', '');
                 }
                 item.classList.remove('kk-rahmen-gut', 'kk-rahmen-schlecht');
                 const alt = item.querySelector('.kk-marke');

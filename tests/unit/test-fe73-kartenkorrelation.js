@@ -127,4 +127,26 @@ pruefe('Knopf „Kombi prüfen“ in „Dein Deck“, Skript eingebunden, Texte 
     assert.ok(i18n.includes("'kk.kombiBtn':              'Check combo'"));
 });
 
-console.log(`test-fe73-kartenkorrelation: ${ok} Zusicherungen grün`);
+/* Hausi 06.12.2026, 01:32: „Warum geht das Usage-Feld jetzt über 2 Zeilen?"
+ * css/tippziele.css zieht am Telefon jedes [role=button] auf 44 px; das Band
+ * muss die dort vorgesehene Ausnahme data-klein tragen. markiere() wird
+ * dafuer AUSGEFUEHRT, an einer nachgebauten Kachel. */
+async function bandProbe() {
+    const attrs = {};
+    const band = {
+        hasAttribute: (k) => k in attrs, setAttribute: (k, v) => { attrs[k] = v; },
+    };
+    const item = {
+        querySelector: (sel) => (sel === '.city-league-card-info-text' ? band : null),
+        getAttribute: () => 'budew', classList: { remove() {}, add() {} },
+    };
+    const grid = { querySelectorAll: () => [item], querySelector: () => null };
+    await KK.markiere(grid, 'Testdeck');
+    assert.strictEqual(attrs.role, 'button');
+    assert.ok('data-klein' in attrs, 'Band ohne data-klein — tippziele.css macht es am Telefon 44 px hoch');
+    const css = ohneKommentare(lies('css/tippziele.css'));
+    assert.ok(/\[role="button"\]:not\(\.card-badge\):not\(\[data-klein\]\)/.test(css), 'Ausnahme data-klein fehlt in tippziele.css');
+    ok++; console.log('  ✓ das antippbare Band traegt data-klein und bleibt einzeilig');
+}
+bandProbe().then(() => console.log(`test-fe73-kartenkorrelation: ${ok} Zusicherungen grün`))
+    .catch((e) => { console.error(e); process.exit(1); });

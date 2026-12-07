@@ -223,6 +223,8 @@ pruefe('kopfzahlen: Kachel zählt nur Online-Listen, Bezug darunter, Marken an K
     const css = ohneKommentare(lies('css/deck-analyse.css'));
     assert.ok(/#currentMetaArchetypeCard\[data-cmv-ganz\]::before \{ content: attr\(data-cmv-ganz\)/.test(css));
     assert.ok(/\.current-meta-stats-title\[data-cmv-variante\]::after \{ content: attr\(data-cmv-variante\)/.test(css));
+    // 390 px: die Kachel ist dort ein Raster aus drei Spalten — der Bezug braucht eine eigene Zeile
+    assert.ok(/\.cmv-wr-bezug \{[^}]*grid-column: 1 \/ -1;/.test(css), 'Bezug quetscht sich am Telefon in eine Spalte');
 });
 
 console.log(`test-fe77-variante: ${ok} Zusicherungen grün`);

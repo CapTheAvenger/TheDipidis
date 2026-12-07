@@ -161,4 +161,68 @@ pruefe('Anschlüsse: Kartenübersicht, Bau-Aufruf ohne stillen Rückfall, Refere
     assert.ok(/<script src="js\/deck-variante\.js\?v=\d[\w-]*" defer><\/script>/.test(html));
 });
 
+/* Hausi 07.12.2026 (Ethan's Typhlosion: Kopf 50,7 %, „mit Drakloak“
+ * 52,85 %, „ohne“ 51,38 %): die Kachel „Win Rate — Limitless Online
+ * Turniere“ zählte unter einer Variante die Major-Listen mit. Ausgeführt
+ * mit einem DOM-Stummel: die Kachel nimmt NUR Online-Listen, darunter der
+ * Bezug aus allen Online-Listen; Kopf und Überschrift bekommen Marken. */
+function domKontext(listen) {
+    const els = {};
+    const mk = (id) => {
+        const e = { id, textContent: '', dataset: {}, attrs: {},
+            setAttribute(k, v) { this.attrs[k] = String(v); }, removeAttribute(k) { delete this.attrs[k]; },
+            insertAdjacentElement(_, n) { els[n.id] = n; n.remove = () => { delete els[n.id]; }; } };
+        return e;
+    };
+    els.currentMetaStatWinrate = mk('currentMetaStatWinrate');
+    els.currentMetaStatWinrate.textContent = '50,70 %';
+    els.currentMetaArchetypeCard = mk('currentMetaArchetypeCard');
+    const titel = mk('t');
+    els.currentMetaStatsSection = Object.assign(mk('currentMetaStatsSection'), { querySelector: () => titel });
+    const c = {
+        document: { addEventListener() {}, getElementById: (id) => els[id] || null, querySelector: () => null,
+            createElement: () => mk('') },
+        MostConsistencyBuilder: { listsForArchetype: () => listen },
+        console,
+    };
+    c.window = c;
+    vm.createContext(c);
+    vm.runInContext(lies('js/deck-variante.js'), c);
+    return { V: c.DeckVariante, els, titel };
+}
+const LW = [
+    // online, mit X: 60-40-0
+    { cards: [{ name: 'X', count: 1 }], wins: 60, losses: 40, ties: 0, quelle: 'online' },
+    // online, ohne X: 50-50-0
+    { cards: [{ name: 'Y', count: 1 }], wins: 50, losses: 50, ties: 0, quelle: 'online' },
+    // Major, mit X: 90-10-0 — darf die Online-Kachel NICHT heben
+    { cards: [{ name: 'X', count: 1 }], wins: 90, losses: 10, ties: 0, quelle: 'papier' },
+];
+
+pruefe('vergleich: Variante nur online, Bezug = alle Online-Listen, Major getrennt', () => {
+    const { V } = domKontext(LW);
+    const g = V.vergleich(LW, [{ name: 'X', art: 'mit' }]);
+    assert.deepStrictEqual([g.v.length, g.vOn.length, g.aOn.length, g.vMa.length], [2, 1, 2, 1]);
+    assert.deepStrictEqual([g.bVar.s, g.bVar.sp, g.bAlle.s, g.bAlle.sp], [60, 100, 110, 200]);
+    assert.deepStrictEqual([g.bMajor.s, g.bMajor.n, g.bMajor.u], [90, 10, 0]);
+});
+
+pruefe('kopfzahlen: Kachel zählt nur Online-Listen, Bezug darunter, Marken an Kopf und Statistik', () => {
+    const { V, els, titel } = domKontext(LW);
+    V.setzen('Deck', [{ name: 'X', art: 'mit' }]).catch(() => {});
+    V.kopfzahlen('Deck');
+    assert.strictEqual(els.currentMetaStatWinrate.textContent, '60,00 %', 'Major-Liste mitgezählt (wäre 75,00 %)');
+    assert.ok(els.cmvWrBezug && /alle Online-Listen: 55,00 %/.test(els.cmvWrBezug.textContent), 'Bezug fehlt');
+    assert.strictEqual(els.currentMetaArchetypeCard.attrs['data-cmv-ganz'], 'Ganzes Deck · alle Ergebnisse');
+    assert.strictEqual(titel.attrs['data-cmv-variante'], 'Variante: ✓ X · 2 Listen');
+    V.setzen('Deck', []).catch(() => {});
+    V.kopfzahlen('Deck');
+    assert.strictEqual(els.currentMetaStatWinrate.textContent, '50,70 %', 'Originalwert nicht zurück');
+    assert.ok(!els.cmvWrBezug, 'Bezug bleibt ohne Variante stehen');
+    assert.ok(!('data-cmv-ganz' in els.currentMetaArchetypeCard.attrs) && !('data-cmv-variante' in titel.attrs), 'Marken bleiben stehen');
+    const css = ohneKommentare(lies('css/deck-analyse.css'));
+    assert.ok(/#currentMetaArchetypeCard\[data-cmv-ganz\]::before \{ content: attr\(data-cmv-ganz\)/.test(css));
+    assert.ok(/\.current-meta-stats-title\[data-cmv-variante\]::after \{ content: attr\(data-cmv-variante\)/.test(css));
+});
+
 console.log(`test-fe77-variante: ${ok} Zusicherungen grün`);

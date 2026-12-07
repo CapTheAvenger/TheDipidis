@@ -363,9 +363,19 @@
         if (ov) return ov;
         ov = document.createElement('div');
         ov.id = 'cmvOverlay';
-        ov.className = 'kk-overlay';
+        /* Hausi 07.12.2026 (iPhone, Bildschirmfoto): das Suchfeld saß als
+           Blatt am unteren Rand und rutschte unter die Tastatur. Die Auswahl
+           steht deshalb OBEN und folgt dem sichtbaren Bereich
+           (visualViewport), der beim Öffnen der Tastatur schrumpft. */
+        ov.className = 'kk-overlay kk-overlay--oben';
         ov.hidden = true;
         document.body.appendChild(ov);
+        const vv = window.visualViewport;
+        if (vv && typeof vv.addEventListener === 'function') {
+            const folgen = () => { if (!ov.hidden) sichtbarFolgen(ov); };
+            vv.addEventListener('resize', folgen);
+            vv.addEventListener('scroll', folgen);
+        }
         ov.addEventListener('click', ev => {
             if (ev.target === ov || (ev.target.closest && ev.target.closest('.kk-zu'))) schliessen();
         });
@@ -373,6 +383,15 @@
             if (ev.key === 'Escape' && !ov.hidden) { ev.stopPropagation(); schliessen(); }
         }, true);
         return ov;
+    }
+    /* Overlay auf den sichtbaren Bereich legen: Höhe = sichtbare Höhe,
+       oben = dessen Versatz (iOS schiebt beim Tippen die Seite). */
+    function sichtbarFolgen(ov) {
+        const vv = window.visualViewport;
+        if (!vv || !ov || !ov.style) return;
+        ov.style.top = Math.round(vv.offsetTop) + 'px';
+        ov.style.bottom = 'auto';
+        ov.style.height = Math.round(vv.height) + 'px';
     }
     function schliessen() { const ov = document.getElementById('cmvOverlay'); if (ov) { ov.hidden = true; ov.innerHTML = ''; } }
 
@@ -387,6 +406,7 @@
             <input type="search" class="cmv-suche" placeholder="${esc(L.suche)}" aria-label="${esc(L.suche)}">
             <div class="cmv-liste"><p class="kk-leer">${esc(L.laedt)}</p></div></div>`;
         ov.hidden = false;
+        sichtbarFolgen(ov);
         const B = builder();
         if (B && typeof B.loadData === 'function') { try { await B.loadData(); } catch (e) { /* unten ehrlich */ } }
         const basis = filtere(alleListen(_zustand.arch), _zustand.karten);
@@ -443,7 +463,7 @@
         aktiv, zustand, listenDerVariante, zuruecksetzen,
         setzen(arch, karten) { _zustand = { arch: arch || '', karten: (karten || []).slice(0, MAX_KARTEN) }; return anwenden(); },
         // Oberfläche
-        zeichnen, anwenden, auswahlOeffnen, schliessen, kopfzahlen, matchupHinweis, vergleich, nurOnline, variantenName,
+        zeichnen, anwenden, auswahlOeffnen, schliessen, sichtbarFolgen, kopfzahlen, matchupHinweis, vergleich, nurOnline, variantenName,
         texte: T,
     };
 })();

@@ -559,9 +559,9 @@
 .cmv-leiste b { font-size: 15px; }
 .cmv-gilt { display: block; margin-top: 4px; font-size: 12px; color: var(--ink-2); }
 .cmv-zeile-wr { display: block; margin-top: 2px; }
-.cmv-wr-bezug { margin-top: 4px; font-size: 12px; color: var(--ink-2); }
+.cmv-wr-bezug { margin-top: 4px; font-size: 12px; color: var(--ink-2); grid-column: 1 / -1; }
 /* Marken: Deckkopf = ganzes Deck, Deck-Statistiken = Variante (Hausi 07.12.2026) */
-#currentMetaArchetypeCard[data-cmv-ganz]::before { content: attr(data-cmv-ganz); display: inline-block; margin: 0 0 6px;
+#currentMetaArchetypeCard[data-cmv-ganz]::before { content: attr(data-cmv-ganz); display: inline-block; margin: 10px 0 6px 12px;
     font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-2);
     border: 1px solid var(--line, currentColor); border-radius: 4px; padding: 1px 7px; }
 .current-meta-stats-title[data-cmv-variante]::after { content: attr(data-cmv-variante); display: inline-block; margin-left: 10px;

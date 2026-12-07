@@ -497,6 +497,10 @@
              max(16px, calc(env(safe-area-inset-bottom, 0px) + 16px)) max(12px, env(safe-area-inset-left, 0px)); }
 .kk-overlay[hidden] { display: none; }
 @media (min-width: 700px) { .kk-overlay { align-items: center; } }
+/* Auswahl mit Suchfeld: oben, damit die Tastatur sie nicht verdeckt (Hausi 07.12.2026, iPhone) */
+.kk-overlay.kk-overlay--oben { align-items: flex-start; }
+.kk-overlay--oben .kk-karte { max-height: 100%; display: flex; flex-direction: column; }
+.kk-overlay--oben .cmv-liste { flex: 1 1 auto; min-height: 0; max-height: none; }
 .kk-karte { position: relative; width: 100%; max-width: 480px; max-height: 80vh; overflow-y: auto; box-sizing: border-box;
     background: var(--surface-1); color: var(--ink); border: 1px solid var(--line-strong); border-radius: 14px;
     padding: 16px 18px 14px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35); }

@@ -227,4 +227,21 @@ pruefe('kopfzahlen: Kachel zählt nur Online-Listen, Bezug darunter, Marken an K
     assert.ok(/\.cmv-wr-bezug \{[^}]*grid-column: 1 \/ -1;/.test(css), 'Bezug quetscht sich am Telefon in eine Spalte');
 });
 
+pruefe('Kartenauswahl: oben und auf dem sichtbaren Bereich (iPhone-Tastatur, Hausi 07.12.2026)', () => {
+    const c = { document: { addEventListener() {}, getElementById() { return null; }, querySelector() { return null; } },
+        visualViewport: { offsetTop: 120, height: 430 }, console };
+    c.window = c;
+    vm.createContext(c);
+    vm.runInContext(lies('js/deck-variante.js'), c);
+    const ov = { style: {} };
+    c.DeckVariante.sichtbarFolgen(ov);
+    assert.deepStrictEqual([ov.style.top, ov.style.height, ov.style.bottom], ['120px', '430px', 'auto']);
+    const q = ohneKommentare(lies('js/deck-variante.js'));
+    assert.ok(/ov\.className = 'kk-overlay kk-overlay--oben';/.test(q), 'Auswahl nicht oben');
+    assert.ok(/ov\.hidden = false;\s*sichtbarFolgen\(ov\);/.test(q), 'beim Öffnen nicht angepasst');
+    assert.ok(/vv\.addEventListener\('resize', folgen\)/.test(q), 'folgt der Tastatur nicht');
+    const css = ohneKommentare(lies('css/deck-analyse.css'));
+    assert.ok(/\.kk-overlay\.kk-overlay--oben \{ align-items: flex-start; \}/.test(css));
+});
+
 console.log(`test-fe77-variante: ${ok} Zusicherungen grün`);

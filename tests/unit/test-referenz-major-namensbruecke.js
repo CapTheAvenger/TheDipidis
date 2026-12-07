@@ -80,4 +80,13 @@ pruefe('die Major-Kachel sucht mit Brücke', () => {
     assert.ok(/listsForArchetypeMitBruecke,/.test(Q), 'nicht exportiert');
 });
 
+pruefe('der Consistency-Bau holt seine Listen mit Brücke (Hausi 07.12.2026)', () => {
+    const f = schneide('build');
+    assert.ok(/let lists = listsForArchetypeMitBruecke\(archetype\);/.test(f), 'build() sucht ohne Brücke');
+    // Pilotenzahl je Turnier: erst eigener Name, dann Brücke (wie turnierFeld)
+    const dq = schneide('_assessDataQuality');
+    assert.ok(/_archJeTurnier\.get\(tid\)/.test(dq) && /_archetypBruecke\.get\(a\)/.test(dq),
+        'Pilotenzahl nimmt nicht den Namen je Turnier');
+});
+
 console.log(`test-referenz-major-namensbruecke: ${ok} Zusicherungen grün`);

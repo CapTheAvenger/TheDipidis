@@ -98,6 +98,13 @@ function liesCsv(datei, trenner) {
 const PER   = liesCsv('tournament_decklists_per_player.csv');
 const CONT  = liesCsv('player_continuity.csv');
 const LABS  = liesCsv('labs_tournament_decks.csv');
+/* Namensbruecke Decklisten -> labs (data/archetype_aliases.json),
+   dieselbe, die der Motor liest. */
+const BRUECKE = new Map(Object.entries(
+    (JSON.parse(fs.readFileSync(D('archetype_aliases.json'), 'utf8'))
+        .decklisten_zu_labs) || {})
+    .filter(([k, v]) => !k.startsWith('_') && v && v.labs)
+    .map(([k, v]) => [String(k).trim().toLowerCase(), String(v.labs).trim().toLowerCase()]));
 const PBL   = liesCsv('labs_tournament_decks_TEF-PBL.csv');
 
 const norm = (s) => String(s || '').trim().toLowerCase();
@@ -547,7 +554,10 @@ describe('dataQuality traegt Spieler und Feldgroesse aus den Labs-Dateien', () =
             assert.equal(dq.nur_tag2, Number(dq.n_online || 0) === 0,
                 `${arch}: nur_tag2=${dq.nur_tag2} passt nicht zu `
                 + `n_online=${dq.n_online}`);
-            const listen = MCB.listsForArchetype(arch);
+            /* Seit 07.12.2026 baut der Motor mit Namensbruecke
+               (listsForArchetypeMitBruecke) — der Sollwert muss dieselben
+               Listen sehen, sonst vergleicht er zwei Grundgesamtheiten. */
+            const listen = MCB.listsForArchetypeMitBruecke(arch);
             const sollOnline = listen.filter(
                 l => String(l.quelle || '') === 'online').length;
             assert.equal(Number(dq.n_online || 0), sollOnline,
@@ -555,8 +565,16 @@ describe('dataQuality traegt Spieler und Feldgroesse aus den Labs-Dateien', () =
 
             // Sollwerte aus denselben Dateien rechnen.
             const tids = [...new Set(
-                MCB.listsForArchetype(arch).map(l => String(l.tournament_id || '').trim()))]
+                listen.map(l => String(l.tournament_id || '').trim()))]
                 .filter(Boolean);
+            /* Archetyp-Name je Turnier (erste Liste), Pilotenzahl erst
+               unter dem eigenen Namen, dann ueber die Bruecke aus
+               data/archetype_aliases.json — wie turnierFeld im Motor. */
+            const nameJeTurnier = new Map();
+            for (const l of listen) {
+                const t = String(l.tournament_id || '').trim();
+                if (t && !nameJeTurnier.has(t)) nameJeTurnier.set(t, norm(l.deck_archetype));
+            }
             /* Die Feldgroesse eines ONLINE-Turniers steht nicht in den
                Labs-Dateien, sondern in data/online_api_tournaments.csv
                (Spalte `players`, Semikolon-getrennt) bzw. in der Spalte
@@ -566,8 +584,11 @@ describe('dataQuality traegt Spieler und Feldgroesse aus den Labs-Dateien', () =
             let sollPiloten = 0, sollFeld = 0, pOk = true, fOk = tids.length > 0;
             const ohneFeld = [];
             for (const tid of tids) {
+                const eigenName = nameJeTurnier.get(tid) || norm(arch);
                 const zeile = LABS.find(r => String(r.tournament_id || '').trim() === tid
-                    && norm(r.deck_name) === norm(arch));
+                    && norm(r.deck_name) === eigenName)
+                    || (BRUECKE.has(eigenName) && LABS.find(r => String(r.tournament_id || '').trim() === tid
+                    && norm(r.deck_name) === BRUECKE.get(eigenName)));
                 if (zeile && zahl(zeile.player_count) > 0) sollPiloten += zahl(zeile.player_count);
                 else pOk = false;
                 const e = ERHEBUNG.find(x => x.tid === tid);
@@ -664,7 +685,15 @@ describe('dataQuality traegt Spieler und Feldgroesse aus den Labs-Dateien', () =
         // (labs fuehrt andere deck_name-Schreibweisen).
         const ohne = [...new Set(PER.map(r => String(r.deck_archetype || '').trim()))]
             .filter(Boolean)
-            .filter(a => !LABS.some(r => norm(r.deck_name) === norm(a)));
+            .filter(a => !LABS.some(r => norm(r.deck_name) === norm(a)))
+            /* Seit 07.12.2026 nimmt der Motor die geprüfte Namensbrücke
+               (data/archetype_aliases.json) auch für die Pilotenzahl je
+               Turnier: 'Ogerpon Box' → 'Basic Box' ist dann eine GEMESSENE
+               Zahl aus labs, nicht geraten. Ohne Labs-Zeile im Sinne
+               dieser Zusicherung ist nur, wer auch über die Brücke keine
+               hat. */
+            .filter(a => !(BRUECKE.has(norm(a))
+                && LABS.some(r => norm(r.deck_name) === BRUECKE.get(norm(a)))));
         if (ohne.length === 0) return;   // waere eine Verbesserung der Daten
         for (const arch of ohne) {
             const res = await MCB.build(arch);

@@ -2,7 +2,7 @@
   "_meta": {
     "title": "Pokémon Champions — Current Top Doubles Teams",
     "subtitle": "Replica codes from top tournament finishes. Tap a code to copy.",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-07",
     "source": "VGCPastes Champions spreadsheet (auto-discovered tabs: M-C=gid2001945654, M-B=gid1458357160, M-A=gid791705272)",
     "source_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTXHOfUSKTZyVoxF7BO-XIEqtbrsq1OSh_4bSaO0bhAMHqtsvYqM_4eZWIMqdZ--SKCb86EXuk75o1i/pub?gid=1458357160&single=true&output=csv",
     "current_regulation": "M-C",
@@ -11,7 +11,7 @@
       "M-B",
       "M-A"
     ],
-    "team_count": 82
+    "team_count": 75
   },
   "teams": [
     {
@@ -6239,105 +6239,6 @@
     },
     {
       "rank": 64,
-      "replica_code": "PTM8CUKRJX",
-      "team_name": "Samuel Pereira's LAIC 2027 Top 4 Team",
-      "tournament": "LAIC 2027",
-      "trainer": "Samuel Pereira",
-      "format": "VGC Champions",
-      "regulation": "M-C",
-      "sheet_rank": "4th",
-      "date_shared": "22 Nov 2026",
-      "pokepaste_url": "https://pokepast.es/9dd11c10ad931fc9",
-      "pokemon": [
-        {
-          "name": "Staraptor",
-          "item": "Staraptite",
-          "ability": "Intimidate",
-          "tera_type": "Flying",
-          "evs": "29 HP / 2 Atk / 1 Def / 2 SpD / 32 Spe",
-          "nature": "Jolly",
-          "moves": [
-            "Close Combat",
-            "Brave Bird",
-            "Tailwind",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Raichu",
-          "item": "Raichunite Y",
-          "ability": "Lightning Rod",
-          "tera_type": "",
-          "evs": "28 HP / 14 Def / 24 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Zap Cannon",
-            "Focus Blast",
-            "Fake Out",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Arcanine-Hisui",
-          "item": "Focus Sash",
-          "ability": "Rock Head",
-          "tera_type": "",
-          "evs": "1 HP / 32 Atk / 1 SpD / 32 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Flare Blitz",
-            "Extreme Speed",
-            "Head Smash",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Rillaboom",
-          "item": "Miracle Seed",
-          "ability": "Grassy Surge",
-          "tera_type": "",
-          "evs": "31 HP / 25 Atk / 2 SpD / 8 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Wood Hammer",
-            "Grassy Glide",
-            "High Horsepower",
-            "Fake Out"
-          ]
-        },
-        {
-          "name": "Milotic",
-          "item": "Leftovers",
-          "ability": "Competitive",
-          "tera_type": "",
-          "evs": "32 HP / 32 Def / 2 Spe",
-          "nature": "Calm",
-          "moves": [
-            "Muddy Water",
-            "Coil",
-            "Hypnosis",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Gholdengo",
-          "item": "Life Orb",
-          "ability": "Good as Gold",
-          "tera_type": "",
-          "evs": "2 HP / 32 SpA / 32 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Shadow Ball",
-            "Make It Rain",
-            "Nasty Plot",
-            "Protect"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 65,
       "replica_code": "GL4HFM9DY3",
       "team_name": "Fairteew's LAIC 2027 Top 8 Team (Seniors)",
       "tournament": "LAIC 2027",
@@ -6436,7 +6337,7 @@
       "strategy": []
     },
     {
-      "rank": 66,
+      "rank": 65,
       "replica_code": "1C8V81W5BK",
       "team_name": "CoachFiivee's LAIC 2027 Top 16 Team",
       "tournament": "LAIC 2027",
@@ -6535,205 +6436,7 @@
       "strategy": []
     },
     {
-      "rank": 67,
-      "replica_code": "45H57YBJG5",
-      "team_name": "SNOW's LAIC 2027 Top 32 Team",
-      "tournament": "LAIC 2027",
-      "trainer": "Tomoyuki Yoshimura",
-      "format": "VGC Champions",
-      "regulation": "M-C",
-      "sheet_rank": "19th",
-      "date_shared": "22 Nov 2026",
-      "pokepaste_url": "https://pokepast.es/1278e0087728ea9c",
-      "pokemon": [
-        {
-          "name": "Floette-Eternal",
-          "item": "Floettite",
-          "ability": "Flower Veil",
-          "tera_type": "",
-          "evs": "28 HP / 15 Def / 11 SpA / 12 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Moonblast",
-            "Draining Kiss",
-            "Calm Mind",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Salamence",
-          "item": "Salamencite",
-          "ability": "Intimidate",
-          "tera_type": "",
-          "evs": "21 HP / 32 SpA / 3 SpD / 10 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Hyper Voice",
-            "Draco Meteor",
-            "Tailwind",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Basculegion",
-          "item": "Focus Sash",
-          "ability": "Adaptability",
-          "tera_type": "",
-          "evs": "32 Atk / 1 Def / 1 SpD / 32 Spe",
-          "nature": "Jolly",
-          "moves": [
-            "Liquidation",
-            "Last Respects",
-            "Aqua Jet",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Rillaboom",
-          "item": "Life Orb",
-          "ability": "Grassy Surge",
-          "tera_type": "",
-          "evs": "14 HP / 29 Atk / 1 Def / 19 SpD / 3 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Wood Hammer",
-            "Grassy Glide",
-            "High Horsepower",
-            "Fake Out"
-          ]
-        },
-        {
-          "name": "Incineroar",
-          "item": "Chople Berry",
-          "ability": "Intimidate",
-          "tera_type": "",
-          "evs": "32 HP / 13 Def / 20 SpD / 1 Spe",
-          "nature": "Careful",
-          "moves": [
-            "Flare Blitz",
-            "Fake Out",
-            "Parting Shot",
-            "Helping Hand"
-          ]
-        },
-        {
-          "name": "Sneasler",
-          "item": "White Herb",
-          "ability": "Unburden",
-          "tera_type": "",
-          "evs": "32 HP / 3 Atk / 3 Def / 11 SpD / 17 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Close Combat",
-            "Dire Claw",
-            "Fake Out",
-            "Protect"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 68,
-      "replica_code": "6BQ3E2XBL6",
-      "team_name": "YT's LAIC 2027 Top 32 Team",
-      "tournament": "LAIC 2027",
-      "trainer": "Yuya Tada",
-      "format": "VGC Champions",
-      "regulation": "M-C",
-      "sheet_rank": "21st",
-      "date_shared": "22 Nov 2026",
-      "pokepaste_url": "https://pokepast.es/9a77c06c381b4b15",
-      "pokemon": [
-        {
-          "name": "Whimsicott",
-          "item": "Focus Sash",
-          "ability": "Prankster",
-          "tera_type": "",
-          "evs": "2 HP / 32 SpA / 32 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Moonblast",
-            "Tailwind",
-            "Encore",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Salamence",
-          "item": "Salamencite",
-          "ability": "Intimidate",
-          "tera_type": "",
-          "evs": "1 HP / 1 Def / 32 SpA / 32 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Draco Meteor",
-            "Hyper Voice",
-            "Fire Blast",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Charizard",
-          "item": "Charizardite Y",
-          "ability": "Blaze",
-          "tera_type": "",
-          "evs": "12 HP / 17 Def / 13 SpA / 24 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Heat Wave",
-            "Weather Ball",
-            "Solar Beam",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Sneasler",
-          "item": "White Herb",
-          "ability": "Unburden",
-          "tera_type": "",
-          "evs": "3 HP / 31 Atk / 3 Def / 29 Spe",
-          "nature": "Jolly",
-          "moves": [
-            "Close Combat",
-            "Gunk Shot",
-            "Rock Slide",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Kingambit",
-          "item": "Chople Berry",
-          "ability": "Defiant",
-          "tera_type": "",
-          "evs": "32 HP / 19 Atk / 4 Def / 9 SpD / 2 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Kowtow Cleave",
-            "Iron Head",
-            "Sucker Punch",
-            "Low Kick"
-          ]
-        },
-        {
-          "name": "Basculegion",
-          "item": "Life Orb",
-          "ability": "Adaptability",
-          "tera_type": "",
-          "evs": "20 Atk / 14 Def / 32 Spe",
-          "nature": "Jolly",
-          "moves": [
-            "Wave Crash",
-            "Last Respects",
-            "Aqua Jet",
-            "Protect"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 69,
+      "rank": 66,
       "replica_code": "BG19GGJF5Y",
       "team_name": "Riopaser's LAIC 2027 Top 32 Team",
       "tournament": "LAIC 2027",
@@ -6832,106 +6535,7 @@
       "strategy": []
     },
     {
-      "rank": 70,
-      "replica_code": "W67JFRFJ9N",
-      "team_name": "Juampi's LAIC 2027 Top 64 Team",
-      "tournament": "LAIC 2027",
-      "trainer": "Juan Pablo Cambón",
-      "format": "VGC Champions",
-      "regulation": "M-C",
-      "sheet_rank": "34th",
-      "date_shared": "22 Nov 2026",
-      "pokepaste_url": "https://pokepast.es/0c52f9272ecbd6e4",
-      "pokemon": [
-        {
-          "name": "Incineroar",
-          "item": "Charcoal",
-          "ability": "Intimidate",
-          "tera_type": "",
-          "evs": "32 HP / 25 Atk / 5 Def / 4 SpD",
-          "nature": "Brave",
-          "moves": [
-            "Fake Out",
-            "Flare Blitz",
-            "Darkest Lariat",
-            "Parting Shot"
-          ]
-        },
-        {
-          "name": "Raichu",
-          "item": "Raichunite Y",
-          "ability": "Lightning Rod",
-          "tera_type": "",
-          "evs": "32 HP / 11 Def / 23 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Fake Out",
-            "Zap Cannon",
-            "Focus Blast",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Sylveon",
-          "item": "Fairy Feather",
-          "ability": "Pixilate",
-          "tera_type": "",
-          "evs": "7 HP / 32 Def / 20 SpA / 7 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Hyper Voice",
-            "Moonblast",
-            "Calm Mind",
-            "Detect"
-          ]
-        },
-        {
-          "name": "Farigiraf",
-          "item": "Sitrus Berry",
-          "ability": "Armor Tail",
-          "tera_type": "",
-          "evs": "31 HP / 22 Def / 13 SpD",
-          "nature": "Bold",
-          "moves": [
-            "Psychic",
-            "Helping Hand",
-            "Protect",
-            "Trick Room"
-          ]
-        },
-        {
-          "name": "Rillaboom",
-          "item": "Life Orb",
-          "ability": "Grassy Surge",
-          "tera_type": "",
-          "evs": "32 HP / 28 Atk / 3 Def / 3 SpD",
-          "nature": "Adamant",
-          "moves": [
-            "Fake Out",
-            "Grassy Glide",
-            "Wood Hammer",
-            "U-turn"
-          ]
-        },
-        {
-          "name": "Camerupt",
-          "item": "Cameruptite",
-          "ability": "Solid Rock",
-          "tera_type": "",
-          "evs": "32 HP / 2 Def / 32 SpA",
-          "nature": "Quiet",
-          "moves": [
-            "Heat Wave",
-            "Earth Power",
-            "Ancient Power",
-            "Protect"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 71,
+      "rank": 67,
       "replica_code": "MLR9YJLAPH",
       "team_name": "Avatar Fede's LAIC 2027 Top 64 Team",
       "tournament": "LAIC 2027",
@@ -7030,106 +6634,7 @@
       "strategy": []
     },
     {
-      "rank": 72,
-      "replica_code": "VLLLD1RXQM",
-      "team_name": "RoiRehh's LAIC 2027 Top 128 Team",
-      "tournament": "LAIC 2027",
-      "trainer": "RoiRehh",
-      "format": "VGC Champions",
-      "regulation": "M-C",
-      "sheet_rank": "66th",
-      "date_shared": "22 Nov 2026",
-      "pokepaste_url": "https://pokepast.es/34af25ca0c456c6a",
-      "pokemon": [
-        {
-          "name": "Basculegion",
-          "item": "Choice Scarf",
-          "ability": "Adaptability",
-          "tera_type": "",
-          "evs": "20 Atk / 14 Def / 32 Spe",
-          "nature": "Jolly",
-          "moves": [
-            "Flip Turn",
-            "Wave Crash",
-            "Last Respects",
-            "Aqua Jet"
-          ]
-        },
-        {
-          "name": "Floette-Eternal",
-          "item": "Floettite",
-          "ability": "Flower Veil",
-          "tera_type": "",
-          "evs": "20 HP / 22 Def / 5 SpA / 19 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Protect",
-            "Dazzling Gleam",
-            "Calm Mind",
-            "Moonblast"
-          ]
-        },
-        {
-          "name": "Incineroar",
-          "item": "Sitrus Berry",
-          "ability": "Intimidate",
-          "tera_type": "",
-          "evs": "32 HP / 18 Def / 10 SpD / 6 Spe",
-          "nature": "Careful",
-          "moves": [
-            "Fake Out",
-            "Flare Blitz",
-            "Parting Shot",
-            "Throat Chop"
-          ]
-        },
-        {
-          "name": "Raichu",
-          "item": "Raichunite Y",
-          "ability": "Lightning Rod",
-          "tera_type": "",
-          "evs": "28 HP / 13 Def / 25 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Protect",
-            "Focus Blast",
-            "Zap Cannon",
-            "Fake Out"
-          ]
-        },
-        {
-          "name": "Rillaboom",
-          "item": "Life Orb",
-          "ability": "Grassy Surge",
-          "tera_type": "",
-          "evs": "24 HP / 15 Atk / 1 Def / 16 SpD / 10 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Fake Out",
-            "Grassy Glide",
-            "Wood Hammer",
-            "High Horsepower"
-          ]
-        },
-        {
-          "name": "Volcarona",
-          "item": "Leftovers",
-          "ability": "Flame Body",
-          "tera_type": "",
-          "evs": "17 HP / 25 Def / 5 SpA / 1 SpD / 18 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Protect",
-            "Flamethrower",
-            "Quiver Dance",
-            "Struggle Bug"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 73,
+      "rank": 68,
       "replica_code": "C2SHCSN7QM",
       "team_name": "GodKohl's LAIC 2027 Top 128 Team",
       "tournament": "LAIC 2027",
@@ -7143,106 +6648,7 @@
       "strategy": []
     },
     {
-      "rank": 74,
-      "replica_code": "ETARQ3BLP1",
-      "team_name": "nivaldogmelo's LAIC 2027 Top 128 Team",
-      "tournament": "LAIC 2027",
-      "trainer": "nivaldogmelo",
-      "format": "VGC Champions",
-      "regulation": "M-C",
-      "sheet_rank": "87th",
-      "date_shared": "22 Nov 2026",
-      "pokepaste_url": "https://pokepast.es/3dfe83dc3284ad79",
-      "pokemon": [
-        {
-          "name": "Tyranitar",
-          "item": "Tyranitarite",
-          "ability": "Sand Stream",
-          "tera_type": "",
-          "evs": "27 HP / 14 Atk / 25 Spe",
-          "nature": "Jolly",
-          "moves": [
-            "Rock Slide",
-            "Knock Off",
-            "Dragon Dance",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Excadrill",
-          "item": "Focus Sash",
-          "ability": "Sand Rush",
-          "tera_type": "",
-          "evs": "2 HP / 32 Atk / 32 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Iron Head",
-            "High Horsepower",
-            "Rock Tomb",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Sinistcha",
-          "item": "Rocky Helmet",
-          "ability": "Hospitality",
-          "tera_type": "",
-          "evs": "30 HP / 16 Def / 20 SpD",
-          "nature": "Bold",
-          "moves": [
-            "Rage Powder",
-            "Matcha Gotcha",
-            "Trick Room",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Meganium",
-          "item": "Meganiumite",
-          "ability": "Overgrow",
-          "tera_type": "",
-          "evs": "10 HP / 31 SpA / 25 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Weather Ball",
-            "Dazzling Gleam",
-            "Solar Beam",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Incineroar",
-          "item": "Black Belt",
-          "ability": "Intimidate",
-          "tera_type": "",
-          "evs": "29 HP / 8 Atk / 11 Def / 18 SpD",
-          "nature": "Impish",
-          "moves": [
-            "Flare Blitz",
-            "Darkest Lariat",
-            "Fake Out",
-            "Parting Shot"
-          ]
-        },
-        {
-          "name": "Milotic",
-          "item": "Leftovers",
-          "ability": "Competitive",
-          "tera_type": "",
-          "evs": "26 HP / 18 Def / 10 SpA / 12 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Scald",
-            "Ice Beam",
-            "Icy Wind",
-            "Protect"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 75,
+      "rank": 69,
       "replica_code": "53VJDNLCLS",
       "team_name": "Peters' LAIC 2027 Top 128 Team",
       "tournament": "LAIC 2027",
@@ -7341,106 +6747,7 @@
       "strategy": []
     },
     {
-      "rank": 76,
-      "replica_code": "PFV04A04BP",
-      "team_name": "SLeong111's Malaysia PBL 2027 Top 16 Team",
-      "tournament": "Malaysia PBL 2027",
-      "trainer": "SLeong111",
-      "format": "VGC Champions",
-      "regulation": "M-C",
-      "sheet_rank": "12th",
-      "date_shared": "22 Nov 2026",
-      "pokepaste_url": "https://pokepast.es/19f7a92ab92585cd",
-      "pokemon": [
-        {
-          "name": "Raichu",
-          "item": "Raichunite Y",
-          "ability": "Lightning Rod",
-          "tera_type": "",
-          "evs": "32 HP / 14 Def / 6 SpD / 14 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Zap Cannon",
-            "Focus Blast",
-            "Fake Out",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Floette-Eternal",
-          "item": "Floettite",
-          "ability": "Flower Veil",
-          "tera_type": "",
-          "evs": "12 HP / 27 Def / 5 SpA / 22 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Dazzling Gleam",
-            "Draining Kiss",
-            "Calm Mind",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Incineroar",
-          "item": "Sitrus Berry",
-          "ability": "Intimidate",
-          "tera_type": "",
-          "evs": "32 HP / 18 Def / 10 SpD / 6 Spe",
-          "nature": "Careful",
-          "moves": [
-            "Flare Blitz",
-            "Parting Shot",
-            "Helping Hand",
-            "Fake Out"
-          ]
-        },
-        {
-          "name": "Rillaboom",
-          "item": "Life Orb",
-          "ability": "Grassy Surge",
-          "tera_type": "",
-          "evs": "18 HP / 16 Atk / 2 SpD / 30 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Wood Hammer",
-            "Grassy Glide",
-            "High Horsepower",
-            "Fake Out"
-          ]
-        },
-        {
-          "name": "Sneasler",
-          "item": "White Herb",
-          "ability": "Unburden",
-          "tera_type": "",
-          "evs": "16 HP / 20 Atk / 30 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Dire Claw",
-            "Close Combat",
-            "Rock Slide",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Basculegion",
-          "item": "Focus Sash",
-          "ability": "Adaptability",
-          "tera_type": "",
-          "evs": "2 HP / 32 Atk / 32 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Liquidation",
-            "Last Respects",
-            "Aqua Jet",
-            "Protect"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 77,
+      "rank": 70,
       "replica_code": "6NDGA4CTCQ",
       "team_name": "WestGleen's Garchomp-Z Floette Team",
       "tournament": "-",
@@ -7539,7 +6846,7 @@
       "strategy": []
     },
     {
-      "rank": 78,
+      "rank": 71,
       "replica_code": "0QMY93B11E",
       "team_name": "Xena's Raichu-Y Salamence Team",
       "tournament": "-",
@@ -7638,7 +6945,7 @@
       "strategy": []
     },
     {
-      "rank": 79,
+      "rank": 72,
       "replica_code": "05TLC44FYH",
       "team_name": "Gworf's Froslass Staraptor Team",
       "tournament": "-",
@@ -7737,7 +7044,7 @@
       "strategy": []
     },
     {
-      "rank": 80,
+      "rank": 73,
       "replica_code": "X10STRS1BV",
       "team_name": "DreamStan124's Dragonite Floette Team",
       "tournament": "-",
@@ -7836,7 +7143,7 @@
       "strategy": []
     },
     {
-      "rank": 81,
+      "rank": 74,
       "replica_code": "5S1R17YA5T",
       "team_name": "barudoru's Mawile Grapploct Sand Team",
       "tournament": "-",
@@ -7935,7 +7242,7 @@
       "strategy": []
     },
     {
-      "rank": 82,
+      "rank": 75,
       "replica_code": "YSC0MXW446",
       "team_name": "dodoriosiriru's Staraptor Drampa Team",
       "tournament": "-",

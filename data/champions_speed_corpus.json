@@ -1,17 +1,17 @@
 {
   "_meta": {
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-07",
     "window_days": 14,
-    "window_start": "2026-11-22",
-    "window_end": "2026-12-06",
+    "window_start": "2026-11-23",
+    "window_end": "2026-12-07",
     "window_applies_to": "the recency pool only. The corpus is that pool UNION the rank-selected top teams, which carry no date bound — so samples outside this window are expected, not a defect. For what the file actually covers, read content_from / content_to.",
     "content_from": "2026-09-10",
     "content_to": "2026-11-30",
-    "samples_outside_window": 258,
-    "team_count": 82,
-    "teams_with_samples": 79,
-    "sample_count": 485,
-    "species_count": 75,
+    "samples_outside_window": 276,
+    "team_count": 75,
+    "teams_with_samples": 72,
+    "sample_count": 443,
+    "species_count": 73,
     "source": "VGCPastes Champions M-A spreadsheet (gid=791705272)"
   },
   "samples": [
@@ -2655,48 +2655,6 @@
       "replica": "1PFCA3TT7R"
     },
     {
-      "species": "Staraptor",
-      "evs": "29 HP / 2 Atk / 1 Def / 2 SpD / 32 Spe",
-      "nature": "Jolly",
-      "date": "22 Nov 2026",
-      "replica": "PTM8CUKRJX"
-    },
-    {
-      "species": "Raichu",
-      "evs": "28 HP / 14 Def / 24 Spe",
-      "nature": "Timid",
-      "date": "22 Nov 2026",
-      "replica": "PTM8CUKRJX"
-    },
-    {
-      "species": "Arcanine-Hisui",
-      "evs": "1 HP / 32 Atk / 1 SpD / 32 Spe",
-      "nature": "Adamant",
-      "date": "22 Nov 2026",
-      "replica": "PTM8CUKRJX"
-    },
-    {
-      "species": "Rillaboom",
-      "evs": "31 HP / 25 Atk / 2 SpD / 8 Spe",
-      "nature": "Adamant",
-      "date": "22 Nov 2026",
-      "replica": "PTM8CUKRJX"
-    },
-    {
-      "species": "Milotic",
-      "evs": "32 HP / 32 Def / 2 Spe",
-      "nature": "Calm",
-      "date": "22 Nov 2026",
-      "replica": "PTM8CUKRJX"
-    },
-    {
-      "species": "Gholdengo",
-      "evs": "2 HP / 32 SpA / 32 Spe",
-      "nature": "Modest",
-      "date": "22 Nov 2026",
-      "replica": "PTM8CUKRJX"
-    },
-    {
       "species": "Gengar",
       "evs": "29 SpA / 5 SpD / 32 Spe",
       "nature": "Timid",
@@ -2781,90 +2739,6 @@
       "replica": "1C8V81W5BK"
     },
     {
-      "species": "Floette-Eternal",
-      "evs": "28 HP / 15 Def / 11 SpA / 12 Spe",
-      "nature": "Modest",
-      "date": "22 Nov 2026",
-      "replica": "45H57YBJG5"
-    },
-    {
-      "species": "Salamence",
-      "evs": "21 HP / 32 SpA / 3 SpD / 10 Spe",
-      "nature": "Timid",
-      "date": "22 Nov 2026",
-      "replica": "45H57YBJG5"
-    },
-    {
-      "species": "Basculegion",
-      "evs": "32 Atk / 1 Def / 1 SpD / 32 Spe",
-      "nature": "Jolly",
-      "date": "22 Nov 2026",
-      "replica": "45H57YBJG5"
-    },
-    {
-      "species": "Rillaboom",
-      "evs": "14 HP / 29 Atk / 1 Def / 19 SpD / 3 Spe",
-      "nature": "Adamant",
-      "date": "22 Nov 2026",
-      "replica": "45H57YBJG5"
-    },
-    {
-      "species": "Incineroar",
-      "evs": "32 HP / 13 Def / 20 SpD / 1 Spe",
-      "nature": "Careful",
-      "date": "22 Nov 2026",
-      "replica": "45H57YBJG5"
-    },
-    {
-      "species": "Sneasler",
-      "evs": "32 HP / 3 Atk / 3 Def / 11 SpD / 17 Spe",
-      "nature": "Adamant",
-      "date": "22 Nov 2026",
-      "replica": "45H57YBJG5"
-    },
-    {
-      "species": "Whimsicott",
-      "evs": "2 HP / 32 SpA / 32 Spe",
-      "nature": "Timid",
-      "date": "22 Nov 2026",
-      "replica": "6BQ3E2XBL6"
-    },
-    {
-      "species": "Salamence",
-      "evs": "1 HP / 1 Def / 32 SpA / 32 Spe",
-      "nature": "Timid",
-      "date": "22 Nov 2026",
-      "replica": "6BQ3E2XBL6"
-    },
-    {
-      "species": "Charizard",
-      "evs": "12 HP / 17 Def / 13 SpA / 24 Spe",
-      "nature": "Modest",
-      "date": "22 Nov 2026",
-      "replica": "6BQ3E2XBL6"
-    },
-    {
-      "species": "Sneasler",
-      "evs": "3 HP / 31 Atk / 3 Def / 29 Spe",
-      "nature": "Jolly",
-      "date": "22 Nov 2026",
-      "replica": "6BQ3E2XBL6"
-    },
-    {
-      "species": "Kingambit",
-      "evs": "32 HP / 19 Atk / 4 Def / 9 SpD / 2 Spe",
-      "nature": "Adamant",
-      "date": "22 Nov 2026",
-      "replica": "6BQ3E2XBL6"
-    },
-    {
-      "species": "Basculegion",
-      "evs": "20 Atk / 14 Def / 32 Spe",
-      "nature": "Jolly",
-      "date": "22 Nov 2026",
-      "replica": "6BQ3E2XBL6"
-    },
-    {
       "species": "Basculegion",
       "evs": "4 HP / 10 Atk / 23 Def / 14 SpD / 15 Spe",
       "nature": "Adamant",
@@ -2905,48 +2779,6 @@
       "nature": "Adamant",
       "date": "25 Nov 2026",
       "replica": "BG19GGJF5Y"
-    },
-    {
-      "species": "Incineroar",
-      "evs": "32 HP / 25 Atk / 5 Def / 4 SpD",
-      "nature": "Brave",
-      "date": "22 Nov 2026",
-      "replica": "W67JFRFJ9N"
-    },
-    {
-      "species": "Raichu",
-      "evs": "32 HP / 11 Def / 23 Spe",
-      "nature": "Timid",
-      "date": "22 Nov 2026",
-      "replica": "W67JFRFJ9N"
-    },
-    {
-      "species": "Sylveon",
-      "evs": "7 HP / 32 Def / 20 SpA / 7 Spe",
-      "nature": "Modest",
-      "date": "22 Nov 2026",
-      "replica": "W67JFRFJ9N"
-    },
-    {
-      "species": "Farigiraf",
-      "evs": "31 HP / 22 Def / 13 SpD",
-      "nature": "Bold",
-      "date": "22 Nov 2026",
-      "replica": "W67JFRFJ9N"
-    },
-    {
-      "species": "Rillaboom",
-      "evs": "32 HP / 28 Atk / 3 Def / 3 SpD",
-      "nature": "Adamant",
-      "date": "22 Nov 2026",
-      "replica": "W67JFRFJ9N"
-    },
-    {
-      "species": "Camerupt",
-      "evs": "32 HP / 2 Def / 32 SpA",
-      "nature": "Quiet",
-      "date": "22 Nov 2026",
-      "replica": "W67JFRFJ9N"
     },
     {
       "species": "Salamence",
@@ -2991,90 +2823,6 @@
       "replica": "MLR9YJLAPH"
     },
     {
-      "species": "Basculegion",
-      "evs": "20 Atk / 14 Def / 32 Spe",
-      "nature": "Jolly",
-      "date": "22 Nov 2026",
-      "replica": "VLLLD1RXQM"
-    },
-    {
-      "species": "Floette-Eternal",
-      "evs": "20 HP / 22 Def / 5 SpA / 19 Spe",
-      "nature": "Modest",
-      "date": "22 Nov 2026",
-      "replica": "VLLLD1RXQM"
-    },
-    {
-      "species": "Incineroar",
-      "evs": "32 HP / 18 Def / 10 SpD / 6 Spe",
-      "nature": "Careful",
-      "date": "22 Nov 2026",
-      "replica": "VLLLD1RXQM"
-    },
-    {
-      "species": "Raichu",
-      "evs": "28 HP / 13 Def / 25 Spe",
-      "nature": "Timid",
-      "date": "22 Nov 2026",
-      "replica": "VLLLD1RXQM"
-    },
-    {
-      "species": "Rillaboom",
-      "evs": "24 HP / 15 Atk / 1 Def / 16 SpD / 10 Spe",
-      "nature": "Adamant",
-      "date": "22 Nov 2026",
-      "replica": "VLLLD1RXQM"
-    },
-    {
-      "species": "Volcarona",
-      "evs": "17 HP / 25 Def / 5 SpA / 1 SpD / 18 Spe",
-      "nature": "Modest",
-      "date": "22 Nov 2026",
-      "replica": "VLLLD1RXQM"
-    },
-    {
-      "species": "Tyranitar",
-      "evs": "27 HP / 14 Atk / 25 Spe",
-      "nature": "Jolly",
-      "date": "22 Nov 2026",
-      "replica": "ETARQ3BLP1"
-    },
-    {
-      "species": "Excadrill",
-      "evs": "2 HP / 32 Atk / 32 Spe",
-      "nature": "Adamant",
-      "date": "22 Nov 2026",
-      "replica": "ETARQ3BLP1"
-    },
-    {
-      "species": "Sinistcha",
-      "evs": "30 HP / 16 Def / 20 SpD",
-      "nature": "Bold",
-      "date": "22 Nov 2026",
-      "replica": "ETARQ3BLP1"
-    },
-    {
-      "species": "Meganium",
-      "evs": "10 HP / 31 SpA / 25 Spe",
-      "nature": "Timid",
-      "date": "22 Nov 2026",
-      "replica": "ETARQ3BLP1"
-    },
-    {
-      "species": "Incineroar",
-      "evs": "29 HP / 8 Atk / 11 Def / 18 SpD",
-      "nature": "Impish",
-      "date": "22 Nov 2026",
-      "replica": "ETARQ3BLP1"
-    },
-    {
-      "species": "Milotic",
-      "evs": "26 HP / 18 Def / 10 SpA / 12 Spe",
-      "nature": "Modest",
-      "date": "22 Nov 2026",
-      "replica": "ETARQ3BLP1"
-    },
-    {
       "species": "Garchomp",
       "evs": "2 HP / 32 SpA / 32 Spe",
       "nature": "Timid",
@@ -3115,48 +2863,6 @@
       "nature": "Modest",
       "date": "26 Nov 2026",
       "replica": "53VJDNLCLS"
-    },
-    {
-      "species": "Raichu",
-      "evs": "32 HP / 14 Def / 6 SpD / 14 Spe",
-      "nature": "Timid",
-      "date": "22 Nov 2026",
-      "replica": "PFV04A04BP"
-    },
-    {
-      "species": "Floette-Eternal",
-      "evs": "12 HP / 27 Def / 5 SpA / 22 Spe",
-      "nature": "Modest",
-      "date": "22 Nov 2026",
-      "replica": "PFV04A04BP"
-    },
-    {
-      "species": "Incineroar",
-      "evs": "32 HP / 18 Def / 10 SpD / 6 Spe",
-      "nature": "Careful",
-      "date": "22 Nov 2026",
-      "replica": "PFV04A04BP"
-    },
-    {
-      "species": "Rillaboom",
-      "evs": "18 HP / 16 Atk / 2 SpD / 30 Spe",
-      "nature": "Adamant",
-      "date": "22 Nov 2026",
-      "replica": "PFV04A04BP"
-    },
-    {
-      "species": "Sneasler",
-      "evs": "16 HP / 20 Atk / 30 Spe",
-      "nature": "Adamant",
-      "date": "22 Nov 2026",
-      "replica": "PFV04A04BP"
-    },
-    {
-      "species": "Basculegion",
-      "evs": "2 HP / 32 Atk / 32 Spe",
-      "nature": "Adamant",
-      "date": "22 Nov 2026",
-      "replica": "PFV04A04BP"
     },
     {
       "species": "Garchomp",

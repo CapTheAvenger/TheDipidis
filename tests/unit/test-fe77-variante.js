@@ -78,10 +78,21 @@ pruefe('vorschlaege: nur Karten zwischen 5 und 95 % der Listen', () => {
     assert.deepStrictEqual(JSON.parse(JSON.stringify(n)), ['Dudunsparce', 'Buddy-Buddy Poffin', 'Hariyama']);
 });
 
-pruefe('naechsteArt: mit → ohne → weg', () => {
+pruefe('naechsteArt: mit ↔ ohne, nie „weg“ (Hausi 07.12.2026: hin und her schalten; entfernen nur über ×)', () => {
     assert.strictEqual(V.naechsteArt('mit'), 'ohne');
-    assert.strictEqual(V.naechsteArt('ohne'), null);
+    assert.strictEqual(V.naechsteArt('ohne'), 'mit');
     assert.strictEqual(V.naechsteArt(undefined), 'mit');
+    const q = ohneKommentare(lies('js/deck-variante.js'));
+    assert.ok(/data-cmv-weg="\$\{esc\(k\.name\)\}"/.test(q), 'kein ×-Knopf je Karte');
+    assert.ok(/closest\('#cmVariante \[data-cmv-weg\]'\)[\s\S]{0,200}_zustand\.karten\.splice\(i, 1\)/.test(q), '× entfernt nicht');
+});
+
+pruefe('die Sprite-Schnellwahl steht ÜBER dem Auswahlfeld (Hausi 07.12.2026)', () => {
+    const html = ohneKommentare(lies('index.html'));
+    const qw = html.indexOf('id="cmQuickWahl"');
+    const sel = html.indexOf('id="currentMetaDeckSelect"');
+    assert.ok(qw > 0 && sel > 0, 'eins von beiden fehlt');
+    assert.ok(qw < sel, 'Schnellwahl steht unter dem Auswahlfeld');
 });
 
 /* deckAusListen: dieselbe Rechnung wie scripts/build_karten_korrelation.py

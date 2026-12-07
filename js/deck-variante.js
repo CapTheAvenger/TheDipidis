@@ -41,7 +41,8 @@
             gilt: 'Kartenübersicht, Win-Rate der Deck-Statistiken, Usage-Fenster, Consistency-Bau und Referenz-Listen gelten für diese Listen. Die Deck-Kachel oben (Share, Win Rate, Conversion) und die Matchups gelten für alle Listen des Decks.',
             keine: 'Keine Liste spielt diese Variante.',
             waehlen: 'Karte wählen', suche: 'Karte suchen …', zu: 'Schließen',
-            hilfe: 'Einmal tippen: mit · zweimal: ohne · dreimal: entfernen',
+            hilfe: 'Antippen schaltet zwischen mit und ohne · × entfernt die Karte',
+            umschalten: 'Antippen: zwischen mit und ohne umschalten', entfernen: '{k} entfernen',
             mit: 'mit', ohne: 'ohne', voll: 'Höchstens {n} Karten.',
             keineDaten: 'Für dieses Deck liegen keine Einzellisten vor.',
             laedt: 'Lädt …', inListen: 'in {p} der Listen',
@@ -54,7 +55,8 @@
             gilt: 'Card overview, deck-statistics win rate, usage window, consistency build and reference lists use these lists. The deck tile above (share, win rate, conversion) and the matchups use all lists of the deck.',
             keine: 'No list plays this variant.',
             waehlen: 'Pick a card', suche: 'Search card …', zu: 'Close',
-            hilfe: 'Tap once: with · twice: without · three times: remove',
+            hilfe: 'Tap switches between with and without · × removes the card',
+            umschalten: 'Tap: switch between with and without', entfernen: 'Remove {k}',
             mit: 'with', ohne: 'without', voll: 'At most {n} cards.',
             keineDaten: 'No individual lists exist for this deck.',
             laedt: 'Loading …', inListen: 'in {p} of lists',
@@ -176,8 +178,9 @@
         return aus.sort((a, b) => b.anteil - a.anteil || a.name.localeCompare(b.name));
     }
 
-    /* mit → ohne → weg */
-    function naechsteArt(art) { return art === 'mit' ? 'ohne' : (art === 'ohne' ? null : 'mit'); }
+    /* mit ↔ ohne (Hausi 07.12.2026: „zwischen dem immer hin und her
+       schalten“); entfernt wird nur über das × */
+    function naechsteArt(art) { return art === 'mit' ? 'ohne' : 'mit'; }
 
     /* ── Zustand ──────────────────────────────────────────────────── */
 
@@ -219,8 +222,10 @@
         const L = T(lang);
         if (!arch) { host.hidden = true; host.innerHTML = ''; return; }
         host.hidden = false;
+        /* Hausi 07.12.2026: Antippen schaltet zwischen mit und ohne hin und
+           her (zum schnellen Vergleichen), Entfernen gezielt über das ×. */
         const chips = _zustand.karten.map(k =>
-            `<button type="button" class="cmv-chip cmv-${k.art}" data-cmv-karte="${esc(k.name)}" aria-label="${esc((k.art === 'ohne' ? L.ohne : L.mit) + ' ' + k.name)}">${k.art === 'ohne' ? '✗ ' + esc(L.ohne) : '✓'} ${esc(k.name)}</button>`).join('');
+            `<span class="cmv-paar"><button type="button" class="cmv-chip cmv-${k.art}" data-cmv-karte="${esc(k.name)}" aria-pressed="${k.art === 'mit'}" title="${esc(L.umschalten)}">${k.art === 'ohne' ? '✗ ' + esc(L.ohne) : '✓'} ${esc(k.name)}</button><button type="button" class="cmv-weg" data-cmv-weg="${esc(k.name)}" aria-label="${esc(fuell(L.entfernen, { k: k.name }))}" title="${esc(fuell(L.entfernen, { k: k.name }))}">×</button></span>`).join('');
         const plus = _zustand.karten.length < MAX_KARTEN
             ? `<button type="button" class="cmv-chip cmv-plus" data-cmv-plus>${esc(L.plus)}</button>` : '';
         host.innerHTML = `<div class="cmv-kopf"><span class="cmv-titel">${esc(L.titel)}</span>
@@ -351,14 +356,19 @@
         const t = ev.target;
         if (!t || !t.closest) return;
         if (t.closest('#cmVariante [data-cmv-plus]')) { ev.preventDefault(); auswahlOeffnen(); return; }
+        const weg = t.closest('#cmVariante [data-cmv-weg]');
+        if (weg) {
+            ev.preventDefault();
+            const i = _zustand.karten.findIndex(k => k.name === weg.getAttribute('data-cmv-weg'));
+            if (i !== -1) { _zustand.karten.splice(i, 1); anwenden(); }
+            return;
+        }
         const chip = t.closest('#cmVariante [data-cmv-karte]');
         if (chip) {
             ev.preventDefault();
-            const name = chip.getAttribute('data-cmv-karte');
-            const i = _zustand.karten.findIndex(k => k.name === name);
+            const i = _zustand.karten.findIndex(k => k.name === chip.getAttribute('data-cmv-karte'));
             if (i === -1) return;
-            const neu = naechsteArt(_zustand.karten[i].art);
-            if (neu) _zustand.karten[i].art = neu; else _zustand.karten.splice(i, 1);
+            _zustand.karten[i].art = naechsteArt(_zustand.karten[i].art);
             anwenden();
         }
     });

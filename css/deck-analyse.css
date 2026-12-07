@@ -409,7 +409,8 @@
     flex-wrap: wrap;
     align-items: center;
     gap: 6px;
-    margin: 10px 0 0;
+    /* seit 07.12.2026 ueber dem Auswahlfeld */
+    margin: 0 0 12px;
 }
 #current-analysis .cm-quickwahl[hidden] { display: none; }
 #current-analysis #cmQuickWahl .cm-qw-btn {
@@ -545,6 +546,12 @@
 .cmv-chips { display: flex; flex-wrap: wrap; gap: 6px; min-width: 0; }
 .cmv-chip { font-family: inherit; font-size: 13px; padding: 6px 12px; min-height: 36px; border-radius: 999px; cursor: pointer;
     background: var(--surface-2); color: var(--ink); border: 1px solid var(--line-strong); overflow-wrap: anywhere; }
+/* Hausi 07.12.2026: Antippen schaltet nur mit/ohne, Entfernen gezielt ueber × */
+.cmv-paar { display: inline-flex; align-items: stretch; border-radius: 999px; overflow: hidden; }
+.cmv-paar .cmv-chip { border-radius: 999px 0 0 999px; }
+.cmv-weg { font-family: inherit; font-size: 16px; line-height: 1; min-width: 36px; min-height: 36px; padding: 0 10px; cursor: pointer;
+    border-radius: 0 999px 999px 0; background: var(--surface-2); color: var(--ink-2); border: 1px solid var(--line-strong); border-left: 0; }
+.cmv-paar .cmv-chip.cmv-ohne + .cmv-weg { border: 2px solid var(--solid-bad); border-left: 0; }
 .cmv-chip.cmv-mit { background: var(--brand); border-color: var(--brand); color: white; font-weight: 700; }
 .cmv-chip.cmv-ohne { background: transparent; border: 2px solid var(--solid-bad); color: var(--ink); font-weight: 700; }
 .cmv-chip.cmv-plus { border-style: dashed; color: var(--ink-2); }

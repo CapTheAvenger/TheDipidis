@@ -291,11 +291,132 @@
         return m;
     }
 
+
+    /* ── FE-77: dieselbe Rechnung wie scripts/build_karten_korrelation.py
+     * (deck_auswerten / listen_kurzform), für die Listen einer VARIANTE
+     * im Browser. Eingabe: [{ karten: {Name: Kopien}, s, sp }]
+     * (DeckVariante.kurzListen). Regeln und Schwellen wie im Skript; die
+     * Werte stehen im Kopf der Datei (_meta.regel_*), hier als Rückfall. */
+    const R = {
+        RAHMEN_MAX_ANTEIL: 90, RAHMEN_MIN_SPIELE: 300, RAHMEN_MIN_Z: 2,
+        PAAR_MIN_PHI: 0.3, PAAR_ANTEIL: [8, 92], PAARE_JE_KARTE: 6,
+        MIN_LISTEN_KARTE: 2,
+        TAUSCH_MIN_GRUPPE: 10, TAUSCH_MIN_LISTEN: 5, TAUSCH_MIN_DELTA: 0.1, TAUSCH_JE_GRUPPE: 3,
+    };
+    const rund2 = (x) => Math.round(x * 100) / 100;
+    function phiWert(n, n11, na, nb) {
+        const den = Math.sqrt(na * (n - na) * nb * (n - nb));
+        return den ? (n * n11 - na * nb) / den : 0;
+    }
+    function deckAusListen(liste) {
+        const n = liste.length;
+        const deck = { n, s: 0, sp: 0, k: {} };
+        if (!n) return deck;
+        liste.forEach(d => { deck.s += d.s; deck.sp += d.sp; });
+        const zaehl = {};
+        liste.forEach(d => Object.keys(d.karten).forEach(k => { zaehl[k] = (zaehl[k] || 0) + 1; }));
+        Object.keys(zaehl).forEach(name => {
+            if (zaehl[name] < R.MIN_LISTEN_KARTE) return;
+            const vert = {};
+            liste.forEach(d => {
+                const k = d.karten[name] || 0;
+                const v = vert[k] || (vert[k] = [k, 0, 0, 0]);
+                v[1]++; v[2] += d.s; v[3] += d.sp;
+            });
+            let sm = 0, spm = 0;
+            Object.keys(vert).forEach(k => { if (Number(k) > 0) { sm += vert[k][2]; spm += vert[k][3]; } });
+            const o = vert[0] || [0, 0, 0, 0];
+            const anteil = zaehl[name] / n * 100;
+            let r = 0;
+            if (anteil < R.RAHMEN_MAX_ANTEIL && spm >= R.RAHMEN_MIN_SPIELE && o[3] > 0) {
+                const z = zWert(sm, spm, o[2], o[3]);
+                r = z >= R.RAHMEN_MIN_Z ? 1 : (z <= -R.RAHMEN_MIN_Z ? -1 : 0);
+            }
+            deck.k[name] = {
+                v: Object.keys(vert).map(Number).sort((a, b) => a - b).map(k => vert[k]),
+                m: [sm, spm], o: [o[2], o[3]], r,
+            };
+        });
+        // Tauschkarten
+        Object.keys(deck.k).forEach(name => {
+            const gruppen = {};
+            liste.forEach(d => { const k = d.karten[name] || 0; (gruppen[k] || (gruppen[k] = [])).push(d); });
+            const ks = Object.keys(gruppen).map(Number);
+            if (ks.length < 2) return;
+            const modus = ks.sort((a, b) => (gruppen[b].length - gruppen[a].length) || (a - b))[0];
+            const M = gruppen[modus];
+            const tausch = {};
+            ks.forEach(k => {
+                const G = gruppen[k];
+                if (k === modus || G.length < R.TAUSCH_MIN_GRUPPE) return;
+                const weniger = k < modus;
+                const andere = new Set();
+                G.concat(M).forEach(d => Object.keys(d.karten).forEach(x => { if (x !== name) andere.add(x); }));
+                const res = [];
+                andere.forEach(x => {
+                    const ak = G.reduce((a, d) => a + (d.karten[x] || 0), 0) / G.length;
+                    const am = M.reduce((a, d) => a + (d.karten[x] || 0), 0) / M.length;
+                    const delta = weniger ? ak - am : am - ak;
+                    if (delta < R.TAUSCH_MIN_DELTA) return;
+                    const ueblich = Math.round(am);
+                    const betr = G.filter(d => weniger ? (d.karten[x] || 0) > ueblich : (d.karten[x] || 0) < ueblich);
+                    if (betr.length < R.TAUSCH_MIN_LISTEN) return;
+                    res.push([x, rund2(delta), betr.length, betr.reduce((a, d) => a + d.s, 0), betr.reduce((a, d) => a + d.sp, 0)]);
+                });
+                res.sort((a, b) => (b[2] - a[2]) || (b[1] - a[1]) || (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+                if (res.length) tausch[String(k)] = res.slice(0, R.TAUSCH_JE_GRUPPE);
+            });
+            if (Object.keys(tausch).length) deck.k[name].t = { modus, g: tausch };
+        });
+        // Paare
+        const sit = Object.keys(zaehl).filter(k => {
+            const p = zaehl[k] / n * 100; return p >= R.PAAR_ANTEIL[0] && p <= R.PAAR_ANTEIL[1];
+        }).sort();
+        const paare = {};
+        for (let i = 0; i < sit.length; i++) {
+            for (let j = i + 1; j < sit.length; j++) {
+                const a = sit[i], b = sit[j];
+                let n11 = 0;
+                liste.forEach(d => { if (d.karten[a] && d.karten[b]) n11++; });
+                const f = phiWert(n, n11, zaehl[a], zaehl[b]);
+                if (Math.abs(f) >= R.PAAR_MIN_PHI) {
+                    (paare[a] || (paare[a] = [])).push([b, rund2(f), n11]);
+                    (paare[b] || (paare[b] = [])).push([a, rund2(f), n11]);
+                }
+            }
+        }
+        Object.keys(paare).forEach(name => {
+            if (!deck.k[name]) return;
+            deck.k[name].p = paare[name].sort((x, y) => Math.abs(y[1]) - Math.abs(x[1])).slice(0, R.PAARE_JE_KARTE);
+        });
+        return deck;
+    }
+    function kurzformAusListen(liste) {
+        const n = liste.length;
+        const zaehl = {};
+        liste.forEach(d => Object.keys(d.karten).forEach(k => { zaehl[k] = (zaehl[k] || 0) + 1; }));
+        const immer = Object.keys(zaehl).filter(k => zaehl[k] === n).sort();
+        const rest = Object.keys(zaehl).filter(k => zaehl[k] < n).sort();
+        const idx = new Map(rest.map((k, i) => [k, i]));
+        return { immer, karten: rest, l: liste.map(d => [d.s, d.sp, Object.keys(d.karten).filter(k => idx.has(k)).map(k => idx.get(k)).sort((a, b) => a - b).join('.')]) };
+    }
+    /* Unter aktiver Variante: Deck und Kurzform aus deren Listen. */
+    function variantenDeck(arch) {
+        const V = window.DeckVariante;
+        if (!V || !V.aktiv(arch)) return null;
+        return deckAusListen(V.kurzListen(V.listenDerVariante(arch)));
+    }
+    function variantenKurz(arch) {
+        const V = window.DeckVariante;
+        if (!V || !V.aktiv(arch)) return null;
+        return kurzformAusListen(V.kurzListen(V.listenDerVariante(arch)));
+    }
+
     function fensterOeffnen(karteKlein, arch) {
         const lang = sprache();
         zeigen(`<p class="kk-leer">${esc(T(lang).laedt)}</p>`, karteKlein);
         return laden().then(agg => {
-            const deck = (agg.decks || {})[arch] || null;
+            const deck = variantenDeck(arch) || (agg.decks || {})[arch] || null;
             const name = deck ? (kartenIndex(deck).get(karteKlein) || karteKlein) : karteKlein;
             const eintrag = deck ? deck.k[name] : null;
             const ov = document.getElementById('kkOverlay');
@@ -313,7 +434,7 @@
     function markiere(grid, arch) {
         if (!grid || !arch) return Promise.resolve(0);
         return laden().then(agg => {
-            const deck = (agg.decks || {})[arch];
+            const deck = variantenDeck(arch) || (agg.decks || {})[arch];
             const L = T(sprache());
             const idx = deck ? kartenIndex(deck) : new Map();
             let zahl = 0;
@@ -375,7 +496,7 @@
         _kombiWahl = new Set();
         zeigen(kopf + `<p class="kk-leer">${esc(L.laedt)}</p>`, L.kombiTitel);
         return listenLaden().then(j => {
-            const kurz = (j.decks || {})[arch] || null;
+            const kurz = variantenKurz(arch) || (j.decks || {})[arch] || null;
             const ov = document.getElementById('kkOverlay');
             if (!ov || ov.hidden) return;
             if (!kurz) return zeigen(kopf + `<p class="kk-leer">${esc(L.ohneDaten)}</p>`, L.kombiTitel);
@@ -436,6 +557,6 @@
 
     window.KartenKorrelation = {
         laden, listenLaden, markiere, fensterOeffnen, kombiOeffnen, schliessen,
-        quote, zeilen, paareTeilen, tauschHtml, fensterHtml, rahmen, kombiZaehlen, kombiErgebnisHtml, deckNamen,
+        quote, zeilen, paareTeilen, tauschHtml, fensterHtml, deckAusListen, kurzformAusListen, rahmen, kombiZaehlen, kombiErgebnisHtml, deckNamen,
     };
 })();

@@ -8295,10 +8295,18 @@ if (typeof window.addEventListener === 'function') {
             const nameVon = (e) => (e && e.card && e.card.name) || '';
             const zaehle  = () => deck.reduce((a, e) => a + (e.count || 0), 0);
 
-            const ausgeschlossen = (typeof getExcludedCardNames === 'function')
-                ? getExcludedCardNames(source) : new Set();
-            const angeheftet = (typeof getPinnedCardNames === 'function')
-                ? getPinnedCardNames(source) : new Set();
+            const ausgeschlossen = new Set((typeof getExcludedCardNames === 'function')
+                ? getExcludedCardNames(source) : []);
+            const angeheftet = new Set((typeof getPinnedCardNames === 'function')
+                ? getPinnedCardNames(source) : []);
+            /* FE-77: die Karten der Variante sind gesetzt — „mit“ wie
+               angeheftet, „ohne“ wie ausgeschlossen. */
+            if (source === 'currentMeta' && window.DeckVariante
+                && window.DeckVariante.aktiv(window.currentMetaArchetype)) {
+                window.DeckVariante.zustand().karten.forEach(v => {
+                    (v.art === 'ohne' ? ausgeschlossen : angeheftet).add(schluessel(v.name));
+                });
+            }
             const techNamen = (typeof getTechSlotNames === 'function')
                 ? getTechSlotNames(source) : [];
 
@@ -8507,8 +8515,12 @@ if (typeof window.addEventListener === 'function') {
                 ? await _loadFormatWindowForBuilder() : null;
             let result;
             try {
+                /* FE-77: die Variante der Deck-Analyse (nur Global). */
+                const _var = (source === 'currentMeta' && window.DeckVariante
+                    && window.DeckVariante.aktiv(archetype)) ? window.DeckVariante.zustand().karten : null;
                 result = await builder.build(archetype, {
                     minDate: (_fw && _fw.in_person_legal_date) || null,
+                    variante: _var,
                 });
             } catch (err) {
                 return { applied: false, reason: 'build-threw: ' + (err && err.message) };
@@ -9589,6 +9601,18 @@ if (typeof window.addEventListener === 'function') {
                         _mindestzahlVerfehlt = _newPath.duennerBestand;
                     }
                     console.info('[autoCompleteConsistency] Phase Y.2 declined, falling back to legacy stages:', _newPath?.reason);
+                    /* FE-77: unter einer Variante NICHT auf das ganze Deck
+                       zurueckfallen — das waere ein Bau, der die Variante
+                       still ignoriert. Stattdessen sagen, woran es liegt. */
+                    if (source === 'currentMeta' && window.DeckVariante
+                        && window.DeckVariante.aktiv(_archetypeForNewBuilder)) {
+                        const _nV = window.DeckVariante.listenDerVariante(_archetypeForNewBuilder).length;
+                        const _txt = window.DeckVariante.texte(typeof getLang === 'function' && getLang() === 'en' ? 'en' : 'de').bauLeer
+                            .replace('{n}', String(_nV));
+                        if (typeof showToast === 'function') showToast(_txt, 'warning', 6000);
+                        console.info('[autoCompleteConsistency] Variante aktiv, kein Rueckfall:', _newPath?.reason);
+                        return;
+                    }
                 } catch (err) {
                     console.warn('[autoCompleteConsistency] Phase Y.2 threw, falling back to legacy:', err && err.message);
                 }

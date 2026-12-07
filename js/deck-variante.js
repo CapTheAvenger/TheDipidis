@@ -48,6 +48,9 @@
             laedt: 'Lädt …', inListen: 'in {p} der Listen',
             matchupHinweis: 'Variante aktiv: Matchups gelten für alle Listen des Decks — je Variante liegen keine Gegnerdaten vor.',
             bauLeer: 'Für diese Variante reichen die Listen nicht für einen Bau ({n} Listen). Variante lockern oder entfernen.',
+            online: 'online', onlineListen: '{n} Online-Listen', bezug: 'alle {n} Online-Listen', major: 'Major: {n} Listen, {b}',
+            ganzesDeck: 'Ganzes Deck · alle Ergebnisse', markeVariante: 'Variante: {v} · {n} Listen',
+            wrFuss: 'nur Online-Listen der Variante · alle Online-Listen: {b}',
         },
         en: {
             titel: 'Variant', plus: '+ Card', leer: 'All lists of the deck',
@@ -62,6 +65,9 @@
             laedt: 'Loading …', inListen: 'in {p} of lists',
             matchupHinweis: 'Variant active: matchups cover all lists of the deck — no opponent data exists per variant.',
             bauLeer: 'This variant does not have enough lists for a build ({n} lists). Loosen or remove the variant.',
+            online: 'online', onlineListen: '{n} online lists', bezug: 'all {n} online lists', major: 'Major: {n} lists, {b}',
+            ganzesDeck: 'Whole deck · all results', markeVariante: 'Variant: {v} · {n} lists',
+            wrFuss: 'online lists of the variant only · all online lists: {b}',
         },
     };
     const T = (lang) => TEXT[lang] || TEXT.de;
@@ -92,12 +98,32 @@
     function filtere(listen, karten) { return (listen || []).filter(l => passt(l, karten)); }
 
     function bilanz(listen) {
-        let s = 0, sp = 0;
+        let s = 0, sp = 0, n = 0, u = 0;
         (listen || []).forEach(l => {
-            const w = Number(l.wins) || 0;
-            s += w; sp += w + (Number(l.losses) || 0) + (Number(l.ties) || 0);
+            const w = Number(l.wins) || 0, ni = Number(l.losses) || 0, ui = Number(l.ties) || 0;
+            s += w; n += ni; u += ui; sp += w + ni + ui;
         });
-        return { s, sp };
+        return { s, n, u, sp };
+    }
+
+    /* Hausi 07.12.2026 („Wie kann der Durchschnitt bei 50,7 % sein, wenn
+       mit und ohne höher sind?“): die Kachel heißt „Limitless Online
+       Turniere“, zählte unter einer Variante aber auch die Major-Listen
+       mit (Ethan's Typhlosion: 4 Major-Listen 32-11-13, alle „mit
+       Drakloak“). Die Win Rate der Variante kommt deshalb nur aus
+       Online-Listen und steht neben dem Bezug aus DENSELBEN Listen (alle
+       Online-Listen des Decks) — nicht neben der Kopfzahl, die über alle
+       Online-Ergebnisse geht, auch die ohne Deckliste. */
+    function nurOnline(listen) { return (listen || []).filter(l => String(l && l.quelle || '').trim() === 'online'); }
+    function vergleich(alle, karten) {
+        const v = filtere(alle, karten);
+        const vOn = nurOnline(v), aOn = nurOnline(alle);
+        const vMa = v.filter(l => String(l && l.quelle || '').trim() !== 'online');
+        return { v, vOn, aOn, vMa, bVar: bilanz(vOn), bAlle: bilanz(aOn), bMajor: bilanz(vMa) };
+    }
+    function wrText(b, lang, st) { return b.sp >= MIN_SPIELE_WR ? `${zahl(b.s / b.sp * 100, st, lang)} %` : '–'; }
+    function variantenName(karten, L) {
+        return (karten || []).map(k => (k.art === 'ohne' ? '✗ ' + L.ohne + ' ' : '✓ ') + k.name).join(' + ');
     }
 
     /* Je Kartenname (klein): in wie vielen Listen, wie viele Kopien
@@ -244,12 +270,17 @@
         if (B && typeof B.loadData === 'function') { try { await B.loadData(); } catch (e) { /* unten ehrlich */ } }
         const alle = alleListen(_zustand.arch);
         if (!alle.length) { leiste.innerHTML = esc(L.keineDaten); return; }
-        const v = filtere(alle, _zustand.karten);
-        if (!v.length) { leiste.innerHTML = `<b>${esc(L.keine)}</b>`; return; }
-        const b = bilanz(v);
-        const wr = b.sp >= MIN_SPIELE_WR ? `${zahl(b.s / b.sp * 100, 1, lang)} %` : '–';
-        leiste.innerHTML = `<b>${esc(fuell(L.listenVon, { t: tausend(v.length, lang), n: tausend(alle.length, lang) }))}</b>
-            · ${esc(L.wr)} ${wr} (${tausend(b.sp, lang)} ${esc(L.spiele)}${b.sp < MIN_SPIELE_WR ? ', ' + esc(L.zuWenig) : ''})
+        const g = vergleich(alle, _zustand.karten);
+        if (!g.v.length) { leiste.innerHTML = `<b>${esc(L.keine)}</b>`; return; }
+        const b = g.bVar;
+        const zeileOnline = g.vOn.length
+            ? `<span class="cmv-zeile-wr">${esc(L.online)}: ${esc(L.wr)} <b>${wrText(b, lang, 1)}</b> (${esc(fuell(L.onlineListen, { n: tausend(g.vOn.length, lang) }))}, ${tausend(b.sp, lang)} ${esc(L.spiele)}${b.sp < MIN_SPIELE_WR ? ', ' + esc(L.zuWenig) : ''}) · ${esc(fuell(L.bezug, { n: tausend(g.aOn.length, lang) }))}: ${wrText(g.bAlle, lang, 1)}</span>`
+            : '';
+        const zeileMajor = g.vMa.length
+            ? `<span class="cmv-zeile-wr">${esc(fuell(L.major, { n: tausend(g.vMa.length, lang), b: `${g.bMajor.s}-${g.bMajor.n}-${g.bMajor.u}` }))}</span>`
+            : '';
+        leiste.innerHTML = `<b>${esc(fuell(L.listenVon, { t: tausend(g.v.length, lang), n: tausend(alle.length, lang) }))}</b>
+            ${zeileOnline}${zeileMajor}
             <span class="cmv-gilt">${esc(L.gilt)}</span>`;
     }
 
@@ -267,19 +298,50 @@
        Variante, mit Satz; ohne Variante bleibt der Wert der Seite stehen
        (gemerkt beim ersten Überschreiben). */
     let _wrOriginal = null;
+    /* Marken (Hausi 07.12.2026, Vergleichsseite „Vergleich Varianten-WR“):
+       am Deckkopf „ganzes Deck“, an „Deck-Statistiken“ die Variante. Als
+       data-Attribut an Elementen, die beim Neuzeichnen stehen bleiben
+       (der Kopf wird asynchron in #currentMetaArchetypeCard gezeichnet);
+       die CSS zeigt den Text über ::before/::after. */
+    function marken(arch) {
+        const kopf = document.getElementById('currentMetaArchetypeCard');
+        const sec = document.getElementById('currentMetaStatsSection');
+        const titel = sec && sec.querySelector('.current-meta-stats-title');
+        const L = T(sprache());
+        if (!aktiv(arch)) {
+            if (kopf) kopf.removeAttribute('data-cmv-ganz');
+            if (titel) titel.removeAttribute('data-cmv-variante');
+            return;
+        }
+        const n = listenDerVariante(arch).length;
+        if (kopf) kopf.setAttribute('data-cmv-ganz', L.ganzesDeck);
+        if (titel) titel.setAttribute('data-cmv-variante',
+            fuell(L.markeVariante, { v: variantenName(_zustand.karten, L), n: tausend(n, sprache()) }));
+    }
     function kopfzahlen(arch) {
+        try { marken(arch); } catch (e) { /* best effort */ }
         const el = document.getElementById('currentMetaStatWinrate');
         if (!el) return;
+        const fussAlt = document.getElementById('cmvWrBezug');
         if (!aktiv(arch)) {
             if (_wrOriginal != null && el.dataset.cmvGesetzt === '1') { el.textContent = _wrOriginal; delete el.dataset.cmvGesetzt; }
             _wrOriginal = null;
+            if (fussAlt) fussAlt.remove();
             return;
         }
         if (el.dataset.cmvGesetzt !== '1') _wrOriginal = el.textContent;
-        const b = bilanz(listenDerVariante(arch));
+        const g = vergleich(alleListen(arch), _zustand.karten);
         const lang = sprache();
-        el.textContent = b.sp >= MIN_SPIELE_WR ? `${zahl(b.s / b.sp * 100, 2, lang)} %` : '–';
+        el.textContent = wrText(g.bVar, lang, 2);
         el.dataset.cmvGesetzt = '1';
+        let fuss = fussAlt;
+        if (!fuss) {
+            fuss = document.createElement('div');
+            fuss.id = 'cmvWrBezug';
+            fuss.className = 'cmv-wr-bezug';
+            el.insertAdjacentElement('afterend', fuss);
+        }
+        fuss.textContent = fuell(T(lang).wrFuss, { b: wrText(g.bAlle, lang, 2) });
     }
 
     function matchupHinweis() {
@@ -381,7 +443,7 @@
         aktiv, zustand, listenDerVariante, zuruecksetzen,
         setzen(arch, karten) { _zustand = { arch: arch || '', karten: (karten || []).slice(0, MAX_KARTEN) }; return anwenden(); },
         // Oberfläche
-        zeichnen, anwenden, auswahlOeffnen, schliessen, kopfzahlen, matchupHinweis,
+        zeichnen, anwenden, auswahlOeffnen, schliessen, kopfzahlen, matchupHinweis, vergleich, nurOnline, variantenName,
         texte: T,
     };
 })();

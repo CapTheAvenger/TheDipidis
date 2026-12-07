@@ -558,6 +558,15 @@
 .cmv-leiste { margin-top: 8px; padding: 10px 12px; border-radius: 12px; background: var(--surface-2); font-size: 14px; line-height: 1.45; }
 .cmv-leiste b { font-size: 15px; }
 .cmv-gilt { display: block; margin-top: 4px; font-size: 12px; color: var(--ink-2); }
+.cmv-zeile-wr { display: block; margin-top: 2px; }
+.cmv-wr-bezug { margin-top: 4px; font-size: 12px; color: var(--ink-2); }
+/* Marken: Deckkopf = ganzes Deck, Deck-Statistiken = Variante (Hausi 07.12.2026) */
+#currentMetaArchetypeCard[data-cmv-ganz]::before { content: attr(data-cmv-ganz); display: inline-block; margin: 0 0 6px;
+    font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-2);
+    border: 1px solid var(--line, currentColor); border-radius: 4px; padding: 1px 7px; }
+.current-meta-stats-title[data-cmv-variante]::after { content: attr(data-cmv-variante); display: inline-block; margin-left: 10px;
+    vertical-align: middle; font-size: 12px; font-weight: 700; letter-spacing: 0.02em; color: var(--brand);
+    border: 1px solid var(--brand); border-radius: 4px; padding: 1px 8px; white-space: normal; }
 .cmv-hinweis { font-size: 13px; color: var(--ink-2); margin: 6px 0 10px; }
 .cmv-suche { width: 100%; box-sizing: border-box; font-family: inherit; font-size: 15px; padding: 9px 12px; margin: 4px 0 10px;
     border-radius: 10px; border: 1px solid var(--line-strong); background: var(--surface-2); color: var(--ink); }

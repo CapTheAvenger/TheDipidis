@@ -685,7 +685,15 @@ describe('dataQuality traegt Spieler und Feldgroesse aus den Labs-Dateien', () =
         // (labs fuehrt andere deck_name-Schreibweisen).
         const ohne = [...new Set(PER.map(r => String(r.deck_archetype || '').trim()))]
             .filter(Boolean)
-            .filter(a => !LABS.some(r => norm(r.deck_name) === norm(a)));
+            .filter(a => !LABS.some(r => norm(r.deck_name) === norm(a)))
+            /* Seit 07.12.2026 nimmt der Motor die geprüfte Namensbrücke
+               (data/archetype_aliases.json) auch für die Pilotenzahl je
+               Turnier: 'Ogerpon Box' → 'Basic Box' ist dann eine GEMESSENE
+               Zahl aus labs, nicht geraten. Ohne Labs-Zeile im Sinne
+               dieser Zusicherung ist nur, wer auch über die Brücke keine
+               hat. */
+            .filter(a => !(BRUECKE.has(norm(a))
+                && LABS.some(r => norm(r.deck_name) === BRUECKE.get(norm(a)))));
         if (ohne.length === 0) return;   // waere eine Verbesserung der Daten
         for (const arch of ohne) {
             const res = await MCB.build(arch);

@@ -2700,6 +2700,13 @@
                 // Render Top 256 tournament breakdown (only visible on Major Tournament filter)
                 renderCurrentMetaTop256(archetype);
                 
+                /* FE-77: Variantenzeile fuer dieses Deck (setzt sich bei einem
+                   anderen Deck zurueck) und, falls aktiv, ihre Win-Rate. */
+                if (window.DeckVariante) {
+                    try { window.DeckVariante.zeichnen(); window.DeckVariante.kopfzahlen(archetype); window.DeckVariante.matchupHinweis(); }
+                    catch (e) { console.error('[Variante]', e); }
+                }
+
                 // Render cards using current active view (defaults to table when both are hidden)
                 applyCurrentMetaFilter();
                 
@@ -4906,7 +4913,12 @@
             if (!filterSelect || !archetype || !window.currentCurrentMetaDeckCards) return;
             
             const filterValue = filterSelect.value;
-            const allCards = window.currentCurrentMetaDeckCards;
+            /* FE-77: unter einer Variante zaehlen nur deren Listen — Anteil
+               und Ø kommen dann aus den Einzellisten (js/deck-variante.js). */
+            const _var = window.DeckVariante;
+            const allCards = (_var && _var.aktiv(archetype))
+                ? _var.variantenKarten(window.currentCurrentMetaDeckCards, _var.listenDerVariante(archetype))
+                : window.currentCurrentMetaDeckCards;
             const filteredCards = applyShareFilterWithAceSpecBoost(allCards, filterValue);
             
             devLog(`Filter applied: ${filterValue}, showing ${filteredCards.length} of ${allCards.length} cards`);

@@ -227,8 +227,14 @@
      *
      * `quelle` steht am Listenobjekt selbst (js/deck-builder-consistency.js
      * baut es mit), also gibt es hier keine zweite Ladung. */
+    /* FE-77: unter einer Variante nur deren Listen. */
+    const _var = global.DeckVariante;
+    const _varAktiv = !!(_var && _var.aktiv(archetype));
+    if (_varAktiv) lists = _var.filtere(lists, _var.zustand().karten);
+
     const vorFilter = lists.length;
     lists = lists.filter(l => String(l.quelle || '').trim() === 'papier');
+    if (lists.length === 0 && _varAktiv) return { varianteLeer: true };
     if (lists.length === 0) {
         // Der Unterschied zaehlt: "es gibt zu diesem Deck ueberhaupt keine
         // Listen" ist etwas anderes als "es gibt welche, aber nur online".
@@ -415,7 +421,44 @@
     return _bestOnlinePromise;
   }
 
+  /* FE-77: unter einer Variante die beste Online-Liste, die die Variante
+     spielt — aus den Einzellisten (juengstes Turnier, dann Platz). */
+  async function _besteOnlineDerVariante(archetype) {
+    const V = global.DeckVariante;
+    const B = global.MostConsistencyBuilder;
+    if (!V || !B) return null;
+    try { await B.loadData(); } catch (e) { return null; }
+    const lists = V.listenDerVariante(archetype).filter(l => String(l.quelle || '').trim() === 'online');
+    if (!lists.length) return { varianteLeer: true };
+    /* Beste BILANZ der letzten 14 Tage (vom juengsten Turnier der
+       Variante aus): das juengste Turnier allein lieferte bei Mega Lucario
+       mit Dudunsparce eine 1-2-Liste auf Platz 72 (gemessen 07.12.2026). */
+    const juengst = lists.reduce((a, l) => ((l.tournament_date || '') > a ? (l.tournament_date || '') : a), '');
+    const grenze = (() => { const d = new Date(juengst + 'T00:00:00Z'); if (isNaN(d)) return ''; d.setUTCDate(d.getUTCDate() - 14); return d.toISOString().slice(0, 10); })();
+    const fenster = lists.filter(l => !grenze || (l.tournament_date || '') >= grenze);
+    /* Bilanz = Siege minus Niederlagen (eine 2-0-Liste schlaegt sonst ein 7-1), dann Siege. */
+    const saldo = (l) => (Number(l.wins) || 0) - (Number(l.losses) || 0);
+    fenster.sort((a, b) => (saldo(b) - saldo(a)) || ((Number(b.wins) || 0) - (Number(a.wins) || 0))
+      || ((b.tournament_date || '') < (a.tournament_date || '') ? -1 : (b.tournament_date || '') > (a.tournament_date || '') ? 1 : 0));
+    const best = fenster[0];
+    const w = Number(best.wins) || 0, lo = Number(best.losses) || 0, ti = Number(best.ties) || 0;
+    return {
+      isReal: true,
+      tournament_id: best.tournament_id || '',
+      tournament_name: best.tournament_name || '',
+      tournament_date: best.tournament_date || '',
+      place: best.place || '',
+      player: best.player_name || '',
+      wins: w, losses: lo, ties: ti,
+      win_pct: (w + lo + ti) ? w / (w + lo + ti) * 100 : 0,
+      total_players: 0,
+      cards: _consolidateCards((best.cards || []).map(c => Object.assign({}, c, { count: c.count || 0 }))),
+    };
+  }
+
   async function findBestOnlineBuild(archetype) {
+    const _var = global.DeckVariante;
+    if (_var && _var.aktiv(archetype)) return _besteOnlineDerVariante(archetype);
     const best = await _loadBestOnlineDecklists();
     if (best && typeof best === 'object') {
       let entry = best[archetype];
@@ -624,6 +667,7 @@
     if (!v) return 'leer';
     if (v.previousFormat) return 'vorformat';
     if (v.nurOnline) return 'nurOnline';
+    if (v.varianteLeer) return 'varianteLeer';
     return Array.isArray(v.cards) ? 'liste' : 'leer';
   }
 
@@ -693,6 +737,8 @@
       const nurOnline = art === 'nurOnline';
       const msg = majorRes.status === 'rejected'
         ? _tt('cm.quickRefLoadError', 'Could not load reference data.')
+        : art === 'varianteLeer'
+          ? (deM2 ? 'Keine Major-Liste spielt diese Variante.' : 'No in-person list plays this variant.')
         : nurOnline
           ? (deM2
               ? 'Für dieses Deck liegt bisher keine Liste von einem Major vor — nur Online-Listen, und die stehen rechts.'
@@ -703,7 +749,11 @@
     });
 
     _sicherZeichnen(onlineBody, () => {
-    if (onlineRes.status === 'fulfilled' && onlineRes.value) {
+    if (onlineRes.status === 'fulfilled' && onlineRes.value && onlineRes.value.varianteLeer) {
+      global.currentMetaBestOnline = null;
+      const deO = (typeof getLang === 'function') ? getLang() === 'de' : true;
+      onlineBody.innerHTML = `<p class="past-meta-section-hint past-meta-empty-state">${_escHtml(deO ? 'Keine Online-Liste spielt diese Variante.' : 'No online list plays this variant.')}</p>`;
+    } else if (onlineRes.status === 'fulfilled' && onlineRes.value) {
       global.currentMetaBestOnline = onlineRes.value;
       onlineBody.innerHTML = _renderRefHeader(onlineRes.value, 'online') + _renderCardGrid(onlineRes.value.cards) + _kopierKnopf('online');
     } else {

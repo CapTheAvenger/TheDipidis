@@ -878,6 +878,19 @@
     }
     return dazu;
   }
+  /* FE-77: passt eine Liste zur Variante? „mit“ = mindestens eine Kopie
+     (Name ohne Gross/Klein), „ohne“ = keine. */
+  function listePasstZuVariante(liste, variante) {
+    const da = new Set();
+    for (const c of (liste && liste.cards) || []) {
+      if ((Number(c && c.count) || 0) > 0) da.add(String(c.name || '').trim().toLowerCase());
+    }
+    return variante.every(v => {
+      const k = String(v.name || '').trim().toLowerCase();
+      return v.art === 'ohne' ? !da.has(k) : da.has(k);
+    });
+  }
+
   function listsForArchetypeMitBruecke(archetype) {
     const eigene = listsForArchetype(archetype);
     const dazu = brueckenListen(_norm(archetype), _archetypBruecke, _archetypPiloten, listsForArchetype);
@@ -1976,6 +1989,26 @@
       };
     }
 
+    /* FE-77 (Hausi 07.12.2026, „auf jeden Fall“): unter einer Variante
+       baut der Motor nur aus Listen, die jede „mit“-Karte spielen und
+       keine „ohne“-Karte. Reicht das nicht, sagt dataQuality das — der
+       Aufrufer faellt dann NICHT stumm auf das ganze Deck zurueck. */
+    const variante = Array.isArray(opts.variante) ? opts.variante.filter(v => v && v.name) : [];
+    if (variante.length) {
+      const before = lists.length;
+      lists = lists.filter(l => listePasstZuVariante(l, variante));
+      trace.push({ phase: 0, decision: 'variant_filter', kept: lists.length, dropped: before - lists.length,
+                   variante: variante.map(v => (v.art === 'ohne' ? '-' : '+') + v.name) });
+      if (!lists.length) {
+        return {
+          deck: [], trace,
+          dataQuality: { n_lists: 0, sufficient: false, variante: true,
+                         warning: `No decklist of "${archetype}" plays this variant.` },
+          archetype,
+        };
+      }
+    }
+
     // Format gate (opts.minDate, ISO). The CSV's tournament_date is ISO;
     // anything that isn't parseable as ISO is kept rather than guessed at.
     const minDate = /^\d{4}-\d{2}-\d{2}$/.test(String(opts.minDate || ''))
@@ -2370,6 +2403,7 @@
     isAvailable,
     listsForArchetype,
     listsForArchetypeMitBruecke,
+    listePasstZuVariante,
     datenbasisSatz,
     datenbasisHinweis,
     turnierFeld,

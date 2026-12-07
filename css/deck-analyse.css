@@ -537,3 +537,25 @@
 .kk-auswahl { font-size: 13px; color: var(--ink-2); margin-bottom: 4px; overflow-wrap: anywhere; }
 .kk-ergebnis { margin-top: 12px; padding: 12px; border-radius: 12px; background: var(--surface-2); font-size: 14px; }
 .kk-gross { font-size: 22px; font-weight: 800; }
+
+/* ── FE-77: Variante (js/deck-variante.js) ── */
+.cm-variante { margin: 10px 0 4px; }
+.cmv-kopf { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.cmv-titel { font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-2); font-weight: 600; margin-right: 4px; }
+.cmv-chips { display: flex; flex-wrap: wrap; gap: 6px; min-width: 0; }
+.cmv-chip { font-family: inherit; font-size: 13px; padding: 6px 12px; min-height: 36px; border-radius: 999px; cursor: pointer;
+    background: var(--surface-2); color: var(--ink); border: 1px solid var(--line-strong); overflow-wrap: anywhere; }
+.cmv-chip.cmv-mit { background: var(--brand); border-color: var(--brand); color: white; font-weight: 700; }
+.cmv-chip.cmv-ohne { background: transparent; border: 2px solid var(--solid-bad); color: var(--ink); font-weight: 700; }
+.cmv-chip.cmv-plus { border-style: dashed; color: var(--ink-2); }
+.cmv-leiste { margin-top: 8px; padding: 10px 12px; border-radius: 12px; background: var(--surface-2); font-size: 14px; line-height: 1.45; }
+.cmv-leiste b { font-size: 15px; }
+.cmv-gilt { display: block; margin-top: 4px; font-size: 12px; color: var(--ink-2); }
+.cmv-hinweis { font-size: 13px; color: var(--ink-2); margin: 6px 0 10px; }
+.cmv-suche { width: 100%; box-sizing: border-box; font-family: inherit; font-size: 15px; padding: 9px 12px; margin: 4px 0 10px;
+    border-radius: 10px; border: 1px solid var(--line-strong); background: var(--surface-2); color: var(--ink); }
+.cmv-liste { display: flex; flex-direction: column; max-height: 50vh; overflow-y: auto; }
+.cmv-zeile { font-family: inherit; display: flex; justify-content: space-between; gap: 10px; align-items: baseline; text-align: left;
+    padding: 10px 4px; background: none; border: 0; border-top: 1px solid var(--line); color: var(--ink); cursor: pointer; font-size: 14px; }
+.cmv-zeile span { color: var(--ink-2); font-size: 12px; white-space: nowrap; }
+.cmv-zeile b { font-weight: 600; min-width: 0; overflow-wrap: anywhere; }

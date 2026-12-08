@@ -134,11 +134,28 @@ function erhebe(tid) {
     const quelleOhne = [...new Set(day2
         .filter(r => zahl(r.place) > 0 && !String(r.deck_slug || '').trim())
         .map(r => zahl(r.place)))].sort((a, b) => a - b);
+    /* WZ-59 (08.12.2026, Wochenlauf #212/#213, Regional Las Vegas 0083):
+       Platz 500 (Joeycosmo Lee, 6-2-0, 18 Punkte, drop_round 8) hat sich
+       fuer Day 2 qualifiziert, ist dort aber nicht angetreten: day2=0 in
+       player_continuity.csv, die Quelle veroeffentlicht seine Liste
+       trotzdem (Listen gehen an alle Day-2-Qualifikanten). Er steht
+       zwischen den Day-2-Plaetzen 499 und 501. Eine Liste auf einem Platz
+       INNERHALB des Day-2-Bereichs, dessen Zeile day2=0 traegt, ist darum
+       ein Nichtantritt, kein Geisterspieler. Hoechstens zwei je Turnier
+       (siehe plaetzeGegenDay2) — mehr waere ein Bruch der day2-Spalte. */
+    const letzterDay2 = day2Plaetze.length ? day2Plaetze[day2Plaetze.length - 1] : 0;
+    const plaetzeSet = new Set(plaetze);
+    const nichtAngetreten = [...new Set(cont
+        .filter(r => String(r.day2 || '').trim() !== '1')
+        .map(r => zahl(r.place))
+        .filter(p => p > 0 && p < letzterDay2 && plaetzeSet.has(p)))]
+        .sort((a, b) => a - b);
     return {
         tid,
         plaetze,
         day2Plaetze,
         quelleOhne,
+        nichtAngetreten,
         listen: plaetze.length,
         contZeilen: cont.length,
         day2: day2.length,
@@ -279,7 +296,7 @@ describe('Die Listen-CSV fuehrt genau das Day-2-Feld', () => {
     it('jedes Turnier: Zahl der Listen = Zahl der day2-Zeilen mit Platz', () => {
         assert.ok(ERHEBUNG.length > 0, 'Vorpruefung: die Listen-CSV fuehrt Turniere');
         for (const e of ERHEBUNG) {
-            const soll = e.day2MitPlatz - e.quelleOhne.length;
+            const soll = e.day2MitPlatz - e.quelleOhne.length + e.nichtAngetreten.length;
             assert.equal(e.listenMitQuelle, soll,
                 `Turnier ${e.tid}: ${e.listenMitQuelle} Listen, aber ${soll} `
                 + `day2-Spieler mit Platz. Weichen die ab, ist die Datei NICHT `
@@ -312,7 +329,13 @@ describe('Die Listen-CSV fuehrt genau das Day-2-Feld', () => {
         if (e.plaetze[0] !== 1) fehler.push(`Turnier ${e.tid}: erster Platz ist nicht 1`);
         const day2 = new Set(e.day2Plaetze);
         const liste = new Set(e.plaetze);
-        const nurListe = e.plaetze.filter(p => !day2.has(p));
+        const nicht = new Set(e.nichtAngetreten || []);
+        const nurListe = e.plaetze.filter(p => !day2.has(p) && !nicht.has(p));
+        const HOECHSTENS_NICHTANTRITT = 2;
+        if (nicht.size > HOECHSTENS_NICHTANTRITT) {
+            fehler.push(`Turnier ${e.tid}: ${nicht.size} Listen von Day-2-Nichtantritten `
+                + `(hoechstens ${HOECHSTENS_NICHTANTRITT}) — die day2-Spalte ist gebrochen`);
+        }
         const quelle = new Set(e.quelleOhne || []);
         const nurDay2 = e.day2Plaetze.filter(p => !liste.has(p) && !quelle.has(p));
         // Wenige Quell-Loecher sind die Quelle; viele heissen, dass labs die
@@ -368,6 +391,15 @@ describe('Die Listen-CSV fuehrt genau das Day-2-Feld', () => {
             tid: 'bruch', plaetze: viele.slice(0, 40), day2Plaetze: viele,
             quelleOhne: viele.slice(40) }).join('\n'),
             /kein Loch der Quelle mehr/);
+        // WZ-59: Day-2-Qualifikant ohne Antritt (Platz 4, day2=0, Liste da)
+        assert.deepEqual(plaetzeGegenDay2({
+            tid: 'nichtantritt', plaetze: [1, 2, 3, 4, 5], day2Plaetze: [1, 2, 3, 5],
+            nichtAngetreten: [4] }), []);
+        // ... aber nicht viele
+        assert.match(plaetzeGegenDay2({
+            tid: 'nichtviele', plaetze: [1, 2, 3, 4, 5, 6], day2Plaetze: [1, 2, 6],
+            nichtAngetreten: [3, 4, 5] }).join('\n'),
+            /day2-Spalte ist gebrochen/);
         // Und der erste Platz ist 1.
         assert.match(plaetzeGegenDay2({
             tid: 'start', plaetze: [2, 3], day2Plaetze: [2, 3] }).join('\n'),

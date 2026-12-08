@@ -430,9 +430,43 @@ def test_online_listen_tragen_ganz_ueberwiegend_eine_bilanz(online_listen):
 
 def test_online_listen_tragen_ueberhaupt_einen_platz(online_listen):
     """Der Platz ist die Zahl, an der die Gewichtung haengt — anders als
-    die Bilanz darf er nicht fehlen."""
+    die Bilanz darf er nicht fehlen.
+
+    Ausnahme SC-48 (Hausi 05.12.2026: „Aufnehmen, Platz leer“, PR #1073):
+    ein Aussteiger ohne Endplatz zaehlt mit LEEREM Platz — erkennbar daran,
+    dass er eine Bilanz traegt. Leerer Platz OHNE Bilanz bleibt ein Fehler.
+    Gefunden im Wochenlauf #212 (07.12.2026): 6b15fabc… lieferte Drops."""
     if not online_listen:
         pytest.skip("keine Online-Zeilen im Bestand")
-    ohne = [k for k in online_listen
-            if not str(k[1]).strip().isdigit() or int(k[1]) < 1]
+    mit_platz = {k[0] for k in online_listen
+                 if str(k[1]).strip().isdigit() and int(str(k[1]).strip()) >= 1}
+    ohne = [k for k, z in online_listen.items()
+            if _platz_fehlt(k[1], z, k[0] in mit_platz)]
     assert ohne == [], ohne[:10]
+
+
+def _platz_fehlt(platz, zeile, turnier_hat_plaetze=True):
+    """True = Fehler. Leerer Platz ist nur mit Bilanz erlaubt (SC-48) — und
+    nur, wenn das Turnier ueberhaupt Plaetze fuehrt: ein Turnier, in dem
+    KEINE Zeile einen Platz traegt, ist nicht fertig oder falsch gelesen."""
+    p = str(platz).strip()
+    if p.isdigit() and int(p) >= 1:
+        return False
+    if not turnier_hat_plaetze:
+        return True
+    hat_bilanz = any(str(zeile.get(f) or "").strip().isdigit()
+                     and int(str(zeile.get(f)).strip()) > 0
+                     for f in ("wins", "losses", "ties"))
+    return not (p == "" and hat_bilanz)
+
+
+def test_platzregel_ausgefuehrt():
+    """WZ-58: die Regel selbst, an gesetzten Faellen (der Bestand auf main
+    fuehrt noch keinen Aussteiger)."""
+    assert _platz_fehlt("3", {}) is False
+    assert _platz_fehlt("", {"wins": "4", "losses": "4", "ties": "0"}) is False
+    assert _platz_fehlt("", {"wins": "0", "losses": "0", "ties": "0"}) is True
+    assert _platz_fehlt("", {}) is True
+    assert _platz_fehlt("0", {"wins": "2"}) is True
+    assert _platz_fehlt("abc", {"wins": "2"}) is True
+    assert _platz_fehlt("", {"wins": "4", "losses": "4"}, False) is True

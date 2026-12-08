@@ -58,7 +58,9 @@ def test_zu_grosse_datei_geht_zurueck_der_rest_bleibt_frisch(tmp_path, monkeypat
 
 def test_eine_ignorierte_datei_ist_kein_fehler(tmp_path, monkeypatch, capsys):
     """SC-58: der zusammengesetzte Monolith steht in .gitignore und wird nie
-    gepusht — kein ::error::, und er bleibt fuer spaetere Schritte liegen."""
+    gepusht — kein ::error::. WZ-58 (08.12.2026): er wird aus dem
+    Arbeitsbaum ENTFERNT, wie vor SC-58 — liegengelassen machte er das Tor
+    des Wochenlaufs #212 rot (kein Monolith in data/, SC-45)."""
     d = _repo(tmp_path)
     (tmp_path / '.gitignore').write_text('data/monolith.csv\n', encoding='utf-8')
     (d / 'monolith.csv').write_text('z' * 5000, encoding='utf-8')
@@ -67,7 +69,7 @@ def test_eine_ignorierte_datei_ist_kein_fehler(tmp_path, monkeypatch, capsys):
     monkeypatch.setenv('GITHUB_DATEIGRENZE_BYTES', '1000')
     assert _modul().main(['x', 'data']) == 0
     out = capsys.readouterr().out
-    assert (d / 'monolith.csv').exists(), 'die ignorierte Datei wurde geloescht'
+    assert not (d / 'monolith.csv').exists(), 'die ignorierte Datei liegt noch in data/'
     assert '::notice::' in out and 'monolith.csv' in out
     assert out.count('::error::') == 1 and 'neu_gross.csv' in out, out
 

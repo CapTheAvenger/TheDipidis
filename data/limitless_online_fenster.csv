@@ -1,150 +1,150 @@
-﻿# Fenster 2026-11-20 bis 2026-12-04 (14 Tage) · 9284 Decks im Fenster · 18149 kumulativ seit Formatbeginn. count_fenster ist die Differenz zweier gemessener Kumulativstaende, keine Schaetzung. Erzeugt von scripts/build_online_fenster.py
+﻿# Fenster 2026-11-24 bis 2026-12-08 (14 Tage) · 9666 Decks im Fenster · 20672 kumulativ seit Formatbeginn. count_fenster ist die Differenz zweier gemessener Kumulativstaende, keine Schaetzung. Erzeugt von scripts/build_online_fenster.py
 deck_name;rank_fenster;count_fenster;share_fenster;count_kumulativ;share_kumulativ;rang_kumulativ;rang_versatz;share_vorfenster;trend_fenster
-Dragapult;1;894;9,63;1750;9,64;1;0;;
-Mega Rayquaza;2;604;6,51;1446;7,97;2;0;;
-N's Zoroark;3;523;5,63;836;4,61;5;2;;
-Basic Box;4;488;5,26;1021;5,63;3;-1;;
-Slowking;5;457;4,92;893;4,92;4;-1;;
-Ogerpon Meganium Hydrapple;6;437;4,71;792;4,36;6;0;;
-Talonflame Dusknoir;7;376;4,05;667;3,68;8;1;;
-Alakazam Dudunsparce;8;373;4,02;691;3,81;7;-1;;
-Mega Excadrill;9;349;3,76;622;3,43;9;0;;
-Mega Lucario;10;273;2,94;487;2,68;11;1;;
-Crustle;11;257;2,77;471;2,6;12;1;;
-Dhelmise;12;243;2,62;500;2,75;10;-2;;
-Rocket's Honchkrow;13;201;2,17;387;2,13;14;1;;
-Festival Lead;14;191;2,06;376;2,07;16;2;;
-Dragapult Dudunsparce;15;175;1,88;400;2,2;13;-2;;
-Lopunny Dudunsparce;16;174;1,87;378;2,08;15;-1;;
-Dragapult Blaziken;17;166;1,79;307;1,69;18;1;;
-Lucario Hariyama;18;160;1,72;276;1,52;22;4;;
-Greninja;19;157;1,69;327;1,8;17;-2;;
-Cynthia's Garchomp;20;155;1,67;283;1,56;21;1;;
-Sharpedo Toxtricity;21;150;1,62;291;1,6;19;-2;;
-Dragapult Dusknoir;22;143;1,54;284;1,56;20;-2;;
-Ethan's Typhlosion;23;130;1,4;192;1,06;24;1;;
-Mega Golisopod;24;103;1,11;221;1,22;23;-1;;
-Beedrill;25;96;1,03;141;0,78;29;4;;
-Mega Venusaur;26;93;1,0;129;0,71;32;6;;
-Toucannon;27;88;0,95;155;0,85;27;0;;
-Rocket's Mewtwo;28;84;0,9;140;0,77;30;2;;
-Igglybuff;29;66;0,71;122;0,67;33;4;;
-Mega Greninja;30;66;0,71;147;0,81;28;-2;;
-Grimmsnarl Froslass;31;65;0,7;166;0,91;25;-6;;
-Mega Starmie;32;55;0,59;121;0,67;34;2;;
-Alakazam Dusknoir;33;54;0,58;164;0,9;26;-7;;
-Manectric Eelektrik;34;53;0,57;99;0,55;37;3;;
-Seaking Festival Lead;35;52;0,56;101;0,56;36;1;;
-Mega Charizard Y;36;51;0,55;93;0,51;39;3;;
-Ogerpon Meganium Arboliva;37;46;0,5;117;0,64;35;-2;;
-Lopunny Dusknoir;38;44;0,47;94;0,52;38;0;;
-Mega Malamar;39;44;0,47;91;0,5;40;1;;
-Ceruledge;40;42;0,45;72;0,4;47;7;;
-Starmie Froslass;41;42;0,45;87;0,48;41;0;;
-Okidogi Barbaracle;42;41;0,44;84;0,46;42;0;;
-Kangaskhan Bouffalant;43;39;0,42;75;0,41;46;3;;
-Starmie Dusknoir;44;38;0,41;63;0,35;49;5;;
-Toxtricity Box;45;38;0,41;58;0,32;51;6;;
-Cinccino;46;36;0,39;51;0,28;53;7;;
-Absol Audino;47;35;0,38;80;0,44;43;-4;;
-Hop's Trevenant;48;34;0,37;67;0,37;48;0;;
-Raging Bolt Ogerpon;49;33;0,36;75;0,41;45;-4;;
-Mega Chandelure;50;31;0,33;60;0,33;50;0;;
-Iron Thorns;51;29;0,31;131;0,72;31;-20;;
-Mew Box;52;29;0,31;77;0,42;44;-8;;
-Gengar;53;26;0,28;46;0,25;56;3;;
-Joltik Box;54;25;0,27;30;0,17;69;15;;
-Mega Charizard X;55;25;0,27;55;0,3;52;-3;;
-Metagross;56;25;0,27;36;0,2;61;5;;
-Ogerpon Meganium;57;23;0,25;31;0,17;68;11;;
-Archaludon;58;22;0,24;32;0,18;67;9;;
-Hydreigon;59;22;0,24;40;0,22;60;1;;
-Iono's Bellibolt;60;22;0,24;49;0,27;55;-5;;
-Mega Darkrai;61;21;0,23;50;0,28;54;-7;;
-Mega Abomasnow;62;20;0,22;40;0,22;59;-3;;
-Flareon Noctowl;63;19;0,2;34;0,19;65;2;;
-Mega Camerupt;64;19;0,2;25;0,14;75;11;;
-Mega Zygarde;65;18;0,19;33;0,18;66;1;;
-Steven's Metagross;66;18;0,19;46;0,25;57;-9;;
-Mega Dragonite;67;17;0,18;35;0,19;63;-4;;
-Mamoswine;68;15;0,16;22;0,12;77;9;;
-Toxtricity;69;15;0,16;35;0,19;62;-7;;
-Doublade;70;14;0,15;26;0,14;74;4;;
-Mega Absol Box;71;14;0,15;41;0,23;58;-13;;
-Hop's Zacian;72;13;0,14;21;0,12;78;6;;
-Decidueye;73;12;0,13;20;0,11;81;8;;
-Mega Gengar;74;12;0,13;20;0,11;80;6;;
-Zygarde Barbaracle;75;12;0,13;14;0,08;94;19;;
-Blaziken;76;11;0,12;24;0,13;76;0;;
-Flareon;77;11;0,12;14;0,08;92;15;;
-Rocket's Spidops;78;11;0,12;20;0,11;82;4;;
-Lillie's Clefairy;79;10;0,11;18;0,1;86;7;;
-Mega Lopunny;80;10;0,11;26;0,14;73;-7;;
-Yanmega;81;10;0,11;27;0,15;72;-9;;
-Eelektrik;82;9;0,1;19;0,1;85;3;;
-Froslass Munkidori;83;9;0,1;30;0,17;70;-13;;
-Marnie's Grimmsnarl;84;8;0,09;15;0,08;88;4;;
-Mega Froslass;85;8;0,09;28;0,15;71;-14;;
-Ursaluna Lunatone;86;8;0,09;18;0,1;87;1;;
-Archaludon Dudunsparce;87;7;0,08;8;0,04;100;13;;
-Froslass Dudunsparce;88;7;0,08;20;0,11;79;-9;;
-Mega Manectric;89;7;0,08;35;0,19;64;-25;;
-Misty's Gyarados;90;7;0,08;11;0,06;96;6;;
-Palafin;91;7;0,08;20;0,11;83;-8;;
-Wailord;92;7;0,08;9;0,05;99;7;;
-Dragapult Iron Thorns;93;6;0,06;14;0,08;91;-2;;
-Alakazam;94;5;0,05;14;0,08;93;-1;;
-Luxray;95;5;0,05;6;0,03;109;14;;
-Raging Bolt;96;5;0,05;20;0,11;84;-12;;
-Sinistcha Ogerpon;97;5;0,05;15;0,08;89;-8;;
-Archaludon Zoroark;98;4;0,04;10;0,06;98;0;;
-Dragapult Toucannon;99;4;0,04;5;0,03;110;11;;
-Galvantula;100;4;0,04;6;0,03;108;8;;
-Slaking;101;4;0,04;10;0,06;97;-4;;
-Bloodmoon Ursaluna;102;3;0,03;4;0,02;120;18;;
-Bronzong;103;3;0,03;4;0,02;119;16;;
-Cinderace;104;3;0,03;4;0,02;122;18;;
-Clefairy Ogerpon;105;3;0,03;4;0,02;114;9;;
-Dragapult Alakazam;106;3;0,03;15;0,08;90;-16;;
-Feraligatr;107;3;0,03;4;0,02;115;8;;
-Iron Thorns Crustle;108;3;0,03;4;0,02;116;8;;
-Mega Feraligatr;109;3;0,03;7;0,04;104;-5;;
-Meowscarada;110;3;0,03;4;0,02;118;8;;
-Tera Box;111;3;0,03;8;0,04;101;-10;;
-Terapagos Noctowl;112;3;0,03;6;0,03;107;-5;;
-Blaziken Zoroark;113;2;0,02;4;0,02;112;-1;;
-Erika's Victreebel;114;2;0,02;5;0,03;111;-3;;
-Future Box;115;2;0,02;3;0,02;130;15;;
-Hydrapple;116;2;0,02;2;0,01;133;17;;
-Hydrapple Ogerpon;117;2;0,02;4;0,02;113;-4;;
-Mega Latias;118;2;0,02;3;0,02;126;8;;
-Miraidon;119;2;0,02;7;0,04;103;-16;;
-Paldean Tauros;120;2;0,02;6;0,03;106;-14;;
-Scovillain;121;2;0,02;7;0,04;102;-19;;
-Tapu Koko Spread;122;2;0,02;11;0,06;95;-27;;
-Toxtricity Brute Bonnet;123;2;0,02;6;0,03;105;-18;;
-Diancie Dusknoir;124;1;0,01;2;0,01;132;8;;
-Dragapult Froslass;125;1;0,01;3;0,02;128;3;;
-Dragonite Eelektrik;126;1;0,01;3;0,02;127;1;;
-Ethan's Magcargo;127;1;0,01;3;0,02;123;-4;;
-Greninja Froslass;128;1;0,01;4;0,02;121;-7;;
-Mega Diancie;129;1;0,01;1;0,01;135;6;;
-Ogerpon;130;1;0,01;1;0,01;140;10;;
-Okidogi;131;1;0,01;2;0,01;134;3;;
-Alolan Exeggutor ex;132;0;0,0;1;0,01;146;14;;
-Ancient Box;133;0;0,0;1;0,01;138;5;;
-Azumarill;134;0;0,0;2;0,01;131;-3;;
-Cornerstone Mask Ogerpon;135;0;0,0;3;0,02;129;-6;;
-Dudunsparce Control;136;0;0,0;3;0,02;125;-11;;
-Flygon;137;0;0,0;4;0,02;117;-20;;
-Heatran Metang;138;0;0,0;1;0,01;147;9;;
-Incineroar;139;0;0,0;1;0,01;144;5;;
-Jellicent Dusknoir;140;0;0,0;1;0,01;137;-3;;
-Koraidon;141;0;0,0;1;0,01;141;0;;
-Mega Sharpedo;142;0;0,0;1;0,01;139;-3;;
-Milotic;143;0;0,0;1;0,01;148;5;;
-Raging Bolt Bellibolt;144;0;0,0;1;0,01;145;1;;
-Relicanth;145;0;0,0;1;0,01;136;-9;;
-Sylveon;146;0;0,0;3;0,02;124;-22;;
-Tyranitar;147;0;0,0;1;0,01;143;-4;;
-Zoroark Crustle;148;0;0,0;1;0,01;142;-6;;
+Dragapult;1;898;9,29;1974;9,55;1;0;10,37;-1,08
+Mega Rayquaza;2;583;6,03;1561;7,55;2;0;7,99;-1,96
+N's Zoroark;3;582;6,02;1004;4,86;5;2;4,14;1,88
+Basic Box;4;535;5,53;1179;5,7;3;-1;5,76;-0,23
+Slowking;5;529;5,47;1052;5,09;4;-1;4,64;0,83
+Ogerpon Meganium Hydrapple;6;461;4,77;918;4,44;6;0;4,31;0,46
+Mega Excadrill;7;420;4,35;752;3,64;8;1;3,16;1,19
+Talonflame Dusknoir;8;386;3,99;748;3,62;9;1;3,54;0,45
+Alakazam Dudunsparce;9;383;3,96;789;3,82;7;-2;3,65;0,31
+Mega Lucario;10;272;2,81;547;2,65;11;1;2,63;0,18
+Dhelmise;11;250;2,59;561;2,71;10;-1;2,67;-0,08
+Rocket's Honchkrow;12;246;2,55;467;2,26;13;1;2,03;0,52
+Crustle;13;233;2,41;507;2,45;12;-1;2,45;-0,04
+Lucario Hariyama;14;223;2,31;362;1,75;18;4;1,17;1,14
+Dragapult Dudunsparce;15;195;2,02;444;2,15;14;-1;2,21;-0,19
+Dragapult Blaziken;16;191;1,98;366;1,77;17;1;1,48;0,5
+Cynthia's Garchomp;17;187;1,93;348;1,68;20;3;1,45;0,48
+Festival Lead;18;186;1,92;414;2,0;15;-3;2,11;-0,19
+Ethan's Typhlosion;19;166;1,72;250;1,21;23;4;0,76;0,96
+Greninja;20;157;1,62;359;1,74;19;-1;1,8;-0,18
+Sharpedo Toxtricity;21;145;1,5;319;1,54;21;0;1,52;-0,02
+Lopunny Dudunsparce;22;144;1,49;402;1,94;16;-6;2,39;-0,9
+Dragapult Dusknoir;23;142;1,47;316;1,53;22;-1;1,67;-0,2
+Mega Venusaur;24;128;1,32;178;0,86;28;4;0,49;0,83
+Beedrill;25;104;1,08;163;0,79;29;4;0,55;0,53
+Mega Golisopod;26;97;1,0;240;1,16;24;-2;1,35;-0,35
+Toucannon;27;96;0,99;181;0,88;27;0;0,76;0,23
+Rocket's Mewtwo;28;73;0,76;155;0,75;31;3;0,76;0,0
+Grimmsnarl Froslass;29;72;0,74;186;0,9;25;-4;1,0;-0,26
+Mega Starmie;30;68;0,7;145;0,7;32;2;0,61;0,09
+Mega Greninja;31;59;0,61;158;0,76;30;-1;0,81;-0,2
+Igglybuff;32;57;0,59;133;0,64;35;3;0,78;-0,19
+Mega Charizard Y;33;56;0,58;109;0,53;37;4;0,39;0,19
+Ogerpon Meganium Arboliva;34;56;0,58;135;0,65;34;0;0,61;-0,03
+Alakazam Dusknoir;35;54;0,56;182;0,88;26;-9;1,16;-0,6
+Starmie Froslass;36;49;0,51;106;0,51;40;4;0,5;0,01
+Seaking Festival Lead;37;48;0,5;109;0,53;36;-1;0,56;-0,06
+Lopunny Dusknoir;38;47;0,49;108;0,52;39;1;0,56;-0,07
+Manectric Eelektrik;39;43;0,44;108;0,52;38;-1;0,6;-0,16
+Ceruledge;40;41;0,42;86;0,42;44;4;0,44;-0,02
+Starmie Dusknoir;41;41;0,42;74;0,36;48;7;0,35;0,07
+Cinccino;42;40;0,41;65;0,31;50;8;0,18;0,23
+Mega Malamar;43;39;0,4;100;0,48;41;-2;0,61;-0,21
+Okidogi Barbaracle;44;35;0,36;89;0,43;43;-1;0,53;-0,17
+Absol Audino;45;34;0,35;91;0,44;42;-3;0,48;-0,13
+Toxtricity Box;46;34;0,35;63;0,3;51;5;0,27;0,08
+Iron Thorns;47;31;0,32;145;0,7;33;-14;1,13;-0,81
+Raging Bolt Ogerpon;48;31;0,32;84;0,41;46;-2;0,39;-0,07
+Kangaskhan Bouffalant;49;29;0,3;85;0,41;45;-4;0,56;-0,26
+Mega Chandelure;50;29;0,3;62;0,3;52;2;0,29;0,01
+Metagross;51;28;0,29;40;0,19;61;10;0,12;0,17
+Hop's Trevenant;52;27;0,28;72;0,35;49;-3;0,4;-0,12
+Mew Box;53;25;0,26;83;0,4;47;-6;0,48;-0,22
+Mega Camerupt;54;24;0,25;32;0,15;70;16;0,08;0,17
+Hydreigon;55;23;0,24;49;0,24;58;3;0,25;-0,01
+Ogerpon Meganium;56;23;0,24;34;0,16;68;12;0,09;0,15
+Gengar;57;21;0,22;54;0,26;56;-1;0,35;-0,13
+Hop's Zacian;58;20;0,21;31;0,15;75;17;0,12;0,09
+Iono's Bellibolt;59;20;0,21;57;0,28;54;-5;0,33;-0,12
+Steven's Metagross;60;20;0,21;51;0,25;57;-3;0,26;-0,05
+Joltik Box;61;19;0,2;35;0,17;65;4;0,19;0,01
+Mega Abomasnow;62;19;0,2;43;0,21;60;-2;0,22;-0,02
+Mega Absol Box;63;18;0,19;47;0,23;59;-4;0,21;-0,02
+Mega Charizard X;64;18;0,19;58;0,28;53;-11;0,4;-0,21
+Mega Darkrai;65;17;0,18;57;0,28;55;-10;0,43;-0,25
+Mega Dragonite;66;16;0,17;39;0,19;63;-3;0,21;-0,04
+Mega Lopunny;67;15;0,16;32;0,15;71;4;0,15;0,01
+Toxtricity;68;15;0,16;40;0,19;62;-6;0,25;-0,09
+Doublade;69;14;0,14;31;0,15;73;4;0,15;-0,01
+Flareon Noctowl;70;12;0,12;35;0,17;67;-3;0,25;-0,13
+Mega Zygarde;71;12;0,12;35;0,17;66;-5;0,22;-0,1
+Eelektrik;72;11;0,11;21;0,1;82;10;0,06;0,05
+Flareon;73;11;0,11;16;0,08;89;16;0,04;0,07
+Zygarde Barbaracle;74;11;0,11;15;0,07;92;18;0,05;0,06
+Archaludon;75;10;0,1;33;0,16;69;-6;0,25;-0,15
+Marnie's Grimmsnarl;76;10;0,1;17;0,08;88;12;0,06;0,04
+Mega Froslass;77;10;0,1;32;0,15;72;-5;0,21;-0,11
+Lillie's Clefairy;78;9;0,09;19;0,09;86;8;0,09;-0,0
+Rocket's Spidops;79;9;0,09;22;0,11;80;1;0,15;-0,06
+Yanmega;80;9;0,09;30;0,15;76;-4;0,22;-0,13
+Blaziken;81;8;0,08;25;0,12;77;-4;0,15;-0,07
+Froslass Munkidori;82;8;0,08;31;0,15;74;-8;0,15;-0,07
+Mamoswine;83;8;0,08;22;0,11;78;-5;0,13;-0,05
+Decidueye;84;7;0,07;21;0,1;81;-3;0,12;-0,05
+Luxray;85;7;0,07;9;0,04;102;17;0,02;0,05
+Mega Gengar;86;7;0,07;20;0,1;84;-2;0,13;-0,06
+Misty's Gyarados;87;7;0,07;14;0,07;95;8;0,07;-0,0
+Froslass Dudunsparce;88;6;0,06;20;0,1;83;-5;0,11;-0,05
+Palafin;89;6;0,06;22;0,11;79;-10;0,11;-0,05
+Archaludon Dudunsparce;90;5;0,05;9;0,04;100;10;0,04;0,01
+Dragapult Iron Thorns;91;4;0,04;14;0,07;94;3;0,08;-0,04
+Dragapult Toucannon;92;4;0,04;5;0,02;111;19;0,01;0,03
+Galvantula;93;4;0,04;7;0,03;105;12;0,04;0,0
+Mega Manectric;94;4;0,04;37;0,18;64;-30;0,23;-0,19
+Miraidon;95;4;0,04;9;0,04;101;6;0,06;-0,02
+Raging Bolt;96;4;0,04;20;0,1;85;-11;0,14;-0,1
+Sinistcha Ogerpon;97;4;0,04;15;0,07;90;-7;0,13;-0,09
+Ursaluna Lunatone;98;4;0,04;19;0,09;87;-11;0,14;-0,1
+Alakazam;99;3;0,03;15;0,07;91;-8;0,11;-0,08
+Archaludon Zoroark;100;3;0,03;10;0,05;98;-2;0,06;-0,03
+Blaziken Zoroark;101;3;0,03;5;0,02;110;9;0,02;0,01
+Bloodmoon Ursaluna;102;3;0,03;4;0,02;123;21;0,01;0,02
+Bronzong;103;3;0,03;4;0,02;121;18;0,01;0,02
+Feraligatr;104;3;0,03;4;0,02;117;13;0,0;0,03
+Iron Thorns Crustle;105;3;0,03;4;0,02;118;13;0,01;0,02
+Mega Feraligatr;106;3;0,03;7;0,03;106;0;0,04;-0,01
+Mega Latias;107;3;0,03;4;0,02;122;15;0,01;0,02
+Slaking;108;3;0,03;12;0,06;96;-12;0,09;-0,06
+Wailord;109;3;0,03;9;0,04;99;-10;0,07;-0,04
+Erika's Victreebel;110;2;0,02;5;0,02;112;2;0,04;-0,02
+Ethan's Magcargo;111;2;0,02;4;0,02;114;3;0,0;0,02
+Future Box;112;2;0,02;3;0,01;131;19;0,01;0,01
+Hydrapple Ogerpon;113;2;0,02;4;0,02;115;2;0,0;0,02
+Meowscarada;114;2;0,02;4;0,02;120;6;0,02;-0,0
+Tapu Koko Spread;115;2;0,02;11;0,05;97;-18;0,09;-0,07
+Tera Box;116;2;0,02;8;0,04;103;-13;0,05;-0,03
+Terapagos Noctowl;117;2;0,02;6;0,03;109;-8;0,04;-0,02
+Toxtricity Brute Bonnet;118;2;0,02;6;0,03;107;-11;0,04;-0,02
+Azumarill;119;1;0,01;3;0,01;126;7;0,01;-0,0
+Cinderace;120;1;0,01;4;0,02;124;4;0,04;-0,03
+Clefairy Ogerpon;121;1;0,01;4;0,02;116;-5;0,02;-0,01
+Diancie Dusknoir;122;1;0,01;2;0,01;134;12;0,0;0,01
+Dragapult Alakazam;123;1;0,01;15;0,07;93;-30;0,13;-0,12
+Dragapult Froslass;124;1;0,01;3;0,01;129;5;0,0;0,01
+Dragonite Eelektrik;125;1;0,01;3;0,01;128;3;0,02;-0,01
+Greninja Froslass;126;1;0,01;5;0,02;113;-13;0,04;-0,03
+Mega Sharpedo;127;1;0,01;2;0,01;133;6;0,01;-0,0
+Okidogi;128;1;0,01;2;0,01;136;8;0,01;-0,0
+Paldean Tauros;129;1;0,01;6;0,03;108;-21;0,04;-0,03
+Relicanth;130;1;0,01;2;0,01;132;2;0,0;0,01
+Scovillain;131;1;0,01;7;0,03;104;-27;0,06;-0,05
+Alolan Exeggutor ex;132;0;0,0;1;0,0;146;14;0,01;-0,01
+Ancient Box;133;0;0,0;1;0,0;139;6;0,01;-0,01
+Cornerstone Mask Ogerpon;134;0;0,0;3;0,01;130;-4;0,04;-0,04
+Dudunsparce Control;135;0;0,0;3;0,01;127;-8;0,01;-0,01
+Flygon;136;0;0,0;4;0,02;119;-17;0,05;-0,05
+Heatran Metang;137;0;0,0;1;0,0;147;10;0,01;-0,01
+Hydrapple;138;0;0,0;2;0,01;135;-3;0,0;0,0
+Incineroar;139;0;0,0;1;0,0;144;5;0,01;-0,01
+Jellicent Dusknoir;140;0;0,0;1;0,0;138;-2;0,01;-0,01
+Koraidon;141;0;0,0;1;0,0;141;0;0,01;-0,01
+Mega Diancie;142;0;0,0;1;0,0;137;-5;0,0;0,0
+Milotic;143;0;0,0;1;0,0;148;5;0,01;-0,01
+Ogerpon;144;0;0,0;1;0,0;140;-4;0,0;0,0
+Raging Bolt Bellibolt;145;0;0,0;1;0,0;145;0;0,01;-0,01
+Sylveon;146;0;0,0;3;0,01;125;-21;0,04;-0,04
+Tyranitar;147;0;0,0;1;0,0;143;-4;0,0;0,0
+Zoroark Crustle;148;0;0,0;1;0,0;142;-6;0,0;0,0

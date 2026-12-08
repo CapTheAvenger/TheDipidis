@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "erzeugt_am": "2026-12-08T03:44:55Z",
+  "erzeugt_am": "2026-12-08T07:30:33Z",
   "id": "mega-tohaido",
   "quelle": "data/ (Turnierdaten), erzeugt von scripts/masterclass_zahlen_nachziehen.py und scripts/masterclass_listen_nachziehen.py"
  },
@@ -17,9 +17,9 @@
     ],
     "slug": "dragapult-ex",
     "vor_ort": [
-     41,
-     48,
-     25
+     67,
+     76,
+     36
     ]
    },
    {
@@ -32,9 +32,9 @@
     ],
     "slug": "mega-rayquaza-ex",
     "vor_ort": [
-     23,
-     7,
-     5
+     34,
+     9,
+     7
     ]
    },
    {
@@ -47,9 +47,9 @@
     ],
     "slug": "basic-box-m",
     "vor_ort": [
-     21,
-     41,
-     6
+     40,
+     52,
+     7
     ]
    },
    {
@@ -62,9 +62,9 @@
     ],
     "slug": "slowking-scr",
     "vor_ort": [
-     24,
-     14,
-     2
+     29,
+     25,
+     3
     ]
    },
    {
@@ -77,9 +77,9 @@
     ],
     "slug": "n-zoroark",
     "vor_ort": [
-     29,
-     20,
-     2
+     35,
+     24,
+     4
     ]
    },
    {
@@ -92,9 +92,9 @@
     ],
     "slug": "ogerpon-meganium-hydrapple",
     "vor_ort": [
-     6,
-     32,
-     10
+     7,
+     46,
+     13
     ]
    },
    {
@@ -107,8 +107,8 @@
     ],
     "slug": "talonflame-dusknoir",
     "vor_ort": [
-     10,
-     6,
+     12,
+     7,
      1
     ]
    },
@@ -122,8 +122,8 @@
     ],
     "slug": "mega-excadrill-ex",
     "vor_ort": [
-     18,
      22,
+     30,
      5
     ]
    },
@@ -137,9 +137,9 @@
     ],
     "slug": "alakazam-dudunsparce",
     "vor_ort": [
-     16,
-     8,
-     4
+     19,
+     11,
+     8
     ]
    },
    {
@@ -152,9 +152,9 @@
     ],
     "slug": "crustle-dri",
     "vor_ort": [
-     3,
-     21,
-     4
+     4,
+     29,
+     5
     ]
    },
    {
@@ -167,8 +167,8 @@
     ],
     "slug": "dhelmise-pbl",
     "vor_ort": [
-     14,
-     6,
+     21,
+     7,
      8
     ]
    },
@@ -182,7 +182,7 @@
     ],
     "slug": "mega-lucario-ex",
     "vor_ort": [
-     5,
+     6,
      6,
      2
     ]
@@ -197,9 +197,9 @@
     ],
     "slug": "festival-lead",
     "vor_ort": [
-     4,
-     16,
-     2
+     6,
+     19,
+     3
     ]
    },
    {
@@ -212,9 +212,9 @@
     ],
     "slug": "dragapult-dudunsparce",
     "vor_ort": [
-     13,
-     9,
-     4
+     14,
+     11,
+     7
     ]
    },
    {
@@ -227,8 +227,8 @@
     ],
     "slug": "lopunny-dudunsparce",
     "vor_ort": [
-     13,
-     3,
+     15,
+     4,
      0
     ]
    },
@@ -243,7 +243,7 @@
     "slug": "rockets-honchkrow",
     "vor_ort": [
      3,
-     8,
+     14,
      2
     ]
    },
@@ -257,9 +257,9 @@
     ],
     "slug": "dragapult-blaziken",
     "vor_ort": [
-     10,
-     9,
-     5
+     17,
+     11,
+     6
     ]
    },
    {
@@ -272,8 +272,8 @@
     ],
     "slug": "greninja-ex",
     "vor_ort": [
-     8,
-     7,
+     12,
+     9,
      1
     ]
    },
@@ -287,9 +287,9 @@
     ],
     "slug": "lucario-hariyama",
     "vor_ort": [
-     3,
-     6,
-     1
+     5,
+     9,
+     3
     ]
    },
    {
@@ -303,7 +303,7 @@
     "slug": "cynthia-garchomp-ex",
     "vor_ort": [
      3,
-     8,
+     10,
      2
     ]
    },
@@ -317,7 +317,7 @@
     ],
     "slug": "dragapult-dusknoir",
     "vor_ort": [
-     4,
+     9,
      10,
      1
     ]
@@ -333,7 +333,7 @@
     "slug": "mega-golisopod-ex",
     "vor_ort": [
      0,
-     0,
+     1,
      0
     ]
    },
@@ -347,9 +347,9 @@
     ],
     "slug": "ethan-typhlosion",
     "vor_ort": [
-     2,
-     3,
-     1
+     5,
+     5,
+     3
     ]
    },
    {
@@ -363,7 +363,7 @@
     "slug": "mega-venusaur-ex",
     "vor_ort": [
      0,
-     0,
+     1,
      0
     ]
    },
@@ -378,7 +378,7 @@
     "slug": "toucannon-pbl",
     "vor_ort": [
      0,
-     2,
+     3,
      3
     ]
    },
@@ -482,8 +482,8 @@
     ],
     "slug": "beedrill-ex-cri",
     "vor_ort": [
-     0,
-     1,
+     2,
+     2,
      4
     ]
    },
@@ -497,7 +497,7 @@
     ],
     "slug": "mega-charizard-y-ex",
     "vor_ort": [
-     2,
+     3,
      0,
      0
     ]
@@ -557,7 +557,7 @@
     ],
     "slug": "igglybuff-30c",
     "vor_ort": [
-     0,
+     1,
      0,
      0
     ]
@@ -573,7 +573,7 @@
     "slug": "seaking-pre",
     "vor_ort": [
      2,
-     5,
+     8,
      1
     ]
    },
@@ -619,7 +619,7 @@
     "vor_ort": [
      1,
      0,
-     1
+     2
     ]
    },
    {
@@ -648,7 +648,7 @@
     "slug": "raging-bolt-ogerpon",
     "vor_ort": [
      1,
-     1,
+     2,
      0
     ]
    },
@@ -662,7 +662,7 @@
     ],
     "slug": "mew-ex-30c",
     "vor_ort": [
-     2,
+     5,
      1,
      0
     ]
@@ -738,7 +738,7 @@
     "slug": "starmie-dusknoir",
     "vor_ort": [
      0,
-     0,
+     1,
      0
     ]
    },
@@ -932,7 +932,7 @@
     ],
     "slug": "joltik-box",
     "vor_ort": [
-     1,
+     3,
      0,
      0
     ]
@@ -1142,9 +1142,39 @@
     ],
     "slug": "eelektrik-blk",
     "vor_ort": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "anteil": "0,08",
+    "name": "Doublade",
+    "online": [
      0,
      0,
      0
+    ],
+    "slug": "doublade-por",
+    "vor_ort": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "anteil": "0,08",
+    "name": "Miraidon",
+    "online": [
+     0,
+     0,
+     0
+    ],
+    "slug": "miraidon-ex",
+    "vor_ort": [
+     0,
+     0,
+     1
     ]
    },
    {
@@ -1356,163 +1386,164 @@
      0,
      1
     ]
+   },
+   {
+    "anteil": "0,00",
+    "name": "ogerpon-ex",
+    "online": [
+     0,
+     0,
+     0
+    ],
+    "slug": "ogerpon-ex",
+    "vor_ort": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "anteil": "0,00",
+    "name": "reging-bolt-bellibolt",
+    "online": [
+     0,
+     0,
+     0
+    ],
+    "slug": "reging-bolt-bellibolt",
+    "vor_ort": [
+     0,
+     1,
+     0
+    ]
    }
   ],
-  "liste_online": {
-   "bilanz": "4-0-0",
-   "datum": "01.12.2026",
-   "karten": [
-    [
-     3,
-     "Carvanha",
-     "PFL",
-     "60"
-    ],
-    [
-     2,
-     "Mega Sharpedo ex",
-     "PFL",
-     "61"
-    ],
-    [
-     3,
-     "Toxel",
-     "PFL",
-     "67"
-    ],
-    [
-     2,
-     "Toxtricity",
-     "PFL",
-     "68"
-    ],
-    [
-     2,
-     "Munkidori",
-     "TWM",
-     "95"
-    ],
-    [
-     2,
-     "Pecharunt ex",
-     "SFA",
-     "39"
-    ],
-    [
-     1,
-     "Okidogi ex",
-     "SFA",
-     "36"
-    ],
-    [
-     1,
-     "Fezandipiti ex",
-     "ASC",
-     "142"
-    ],
-    [
-     1,
-     "Tatsugiri",
-     "TWM",
-     "131"
-    ],
-    [
-     3,
-     "Lillie's Determination",
-     "MEG",
-     "119"
-    ],
-    [
-     2,
-     "Boss's Orders",
-     "MEG",
-     "114"
-    ],
-    [
-     2,
-     "Judge",
-     "POR",
-     "76"
-    ],
-    [
-     2,
-     "Janine's Secret Art",
-     "PRE",
-     "112"
-    ],
-    [
-     4,
-     "Buddy-Buddy Poffin",
-     "TEF",
-     "144"
-    ],
-    [
-     3,
-     "Mega Signal",
-     "MEG",
-     "121"
-    ],
-    [
-     3,
-     "Ultra Ball",
-     "MEG",
-     "131"
-    ],
-    [
-     3,
-     "Poké Pad",
-     "POR",
-     "81"
-    ],
-    [
-     2,
-     "Special Red Card",
-     "CRI",
-     "82"
-    ],
-    [
-     1,
-     "Energy Recycler",
-     "DRI",
-     "164"
-    ],
-    [
-     1,
-     "Energy Retrieval",
-     "SVI",
-     "171"
-    ],
-    [
-     2,
-     "Binding Mochi",
-     "PRE",
-     "95"
-    ],
-    [
-     1,
-     "Hero's Cape",
-     "TEF",
-     "152"
-    ],
-    [
-     4,
-     "Team Rocket's Watchtower",
-     "DRI",
-     "180"
-    ],
-    [
-     10,
-     "Darkness Energy",
-     "MEE",
-     "15"
-    ]
-   ],
-   "platz": 1,
-   "spieler": "Dustoziken",
-   "turnier": "E4MC Modern Mondays (100 Code Card Prizing!!)",
-   "von": 23
-  },
+  "liste_online": null,
   "listen_vor_ort": [
+   {
+    "bilanz": "11-3-0",
+    "datum": "04.12.2026",
+    "karten": [
+     [
+      3,
+      "Carvanha",
+      "PFL",
+      "60"
+     ],
+     [
+      4,
+      "Mega Sharpedo ex",
+      "PFL",
+      "61"
+     ],
+     [
+      3,
+      "Pecharunt ex",
+      "SFA",
+      "39"
+     ],
+     [
+      2,
+      "Toxel",
+      "PFL",
+      "67"
+     ],
+     [
+      2,
+      "Toxtricity",
+      "PFL",
+      "68"
+     ],
+     [
+      2,
+      "Munkidori",
+      "TWM",
+      "95"
+     ],
+     [
+      2,
+      "Tatsugiri",
+      "TWM",
+      "131"
+     ],
+     [
+      1,
+      "Fezandipiti ex",
+      "ASC",
+      "142"
+     ],
+     [
+      4,
+      "Lillie's Determination",
+      "MEG",
+      "119"
+     ],
+     [
+      4,
+      "Boss's Orders",
+      "MEG",
+      "114"
+     ],
+     [
+      3,
+      "Judge",
+      "POR",
+      "76"
+     ],
+     [
+      1,
+      "Team Rocket's Petrel",
+      "DRI",
+      "176"
+     ],
+     [
+      4,
+      "Buddy-Buddy Poffin",
+      "TEF",
+      "144"
+     ],
+     [
+      4,
+      "Poké Pad",
+      "POR",
+      "81"
+     ],
+     [
+      4,
+      "Ultra Ball",
+      "MEG",
+      "131"
+     ],
+     [
+      1,
+      "Unfair Stamp",
+      "TWM",
+      "165"
+     ],
+     [
+      3,
+      "Binding Mochi",
+      "PRE",
+      "95"
+     ],
+     [
+      4,
+      "Team Rocket's Watchtower",
+      "DRI",
+      "180"
+     ],
+     [
+      9,
+      "Darkness Energy",
+      "MEE",
+      "15"
+     ]
+    ],
+    "platz": 25,
+    "spieler": "Justin Stites",
+    "turnier": "Las Vegas",
+    "von": 2857
+   },
    {
     "bilanz": "10-4-0",
     "datum": "28.11.2026",
@@ -1648,155 +1679,19 @@
     "spieler": "Benjamin Trehout",
     "turnier": "Stuttgart",
     "von": 2692
-   },
-   {
-    "bilanz": "9-4-1",
-    "datum": "28.11.2026",
-    "karten": [
-     [
-      3,
-      "Carvanha",
-      "PFL",
-      "60"
-     ],
-     [
-      4,
-      "Mega Sharpedo ex",
-      "PFL",
-      "61"
-     ],
-     [
-      3,
-      "Pecharunt ex",
-      "SFA",
-      "39"
-     ],
-     [
-      2,
-      "Toxel",
-      "PFL",
-      "67"
-     ],
-     [
-      2,
-      "Toxtricity",
-      "PFL",
-      "68"
-     ],
-     [
-      2,
-      "Tatsugiri",
-      "TWM",
-      "131"
-     ],
-     [
-      2,
-      "Munkidori",
-      "TWM",
-      "95"
-     ],
-     [
-      1,
-      "Yveltal",
-      "MEG",
-      "88"
-     ],
-     [
-      4,
-      "Lillie's Determination",
-      "MEG",
-      "119"
-     ],
-     [
-      4,
-      "Boss's Orders",
-      "MEG",
-      "114"
-     ],
-     [
-      3,
-      "Judge",
-      "POR",
-      "76"
-     ],
-     [
-      1,
-      "Team Rocket's Petrel",
-      "DRI",
-      "176"
-     ],
-     [
-      4,
-      "Buddy-Buddy Poffin",
-      "TEF",
-      "144"
-     ],
-     [
-      4,
-      "Ultra Ball",
-      "MEG",
-      "131"
-     ],
-     [
-      3,
-      "Poké Pad",
-      "POR",
-      "81"
-     ],
-     [
-      1,
-      "Night Stretcher",
-      "ASC",
-      "196"
-     ],
-     [
-      1,
-      "Unfair Stamp",
-      "TWM",
-      "165"
-     ],
-     [
-      3,
-      "Binding Mochi",
-      "PRE",
-      "95"
-     ],
-     [
-      3,
-      "Team Rocket's Watchtower",
-      "DRI",
-      "180"
-     ],
-     [
-      1,
-      "Gravity Mountain",
-      "SSP",
-      "177"
-     ],
-     [
-      9,
-      "Darkness Energy",
-      "MEE",
-      "15"
-     ]
-    ],
-    "platz": 142,
-    "spieler": "Pedro Martins",
-    "turnier": "Stuttgart",
-    "von": 2692
    }
   ],
   "name": "Sharpedo Toxtricity",
   "online": {
    "anteil": "1,40",
-   "anteil14": "1,62",
+   "anteil14": "1,5",
    "bilanz": [
     343,
     394,
     2
    ],
    "bis": "11.12.2026",
-   "fenster14": "20.11.–04.12.2026",
+   "fenster14": "24.11.–08.12.2026",
    "format": "TEF–DLR",
    "kurz_anteil": "0,85",
    "kurz_bilanz": [
@@ -1809,25 +1704,40 @@
    "kurz_von": "05.12.2026",
    "listen": 165,
    "seit": "06.11.2026",
-   "trend14": "",
+   "trend14": "-0,02",
    "turniere": 71
   },
   "vor_ort": {
    "format": "TEF–DLR",
    "summe": {
-    "anteil": "1,80",
+    "anteil": "1,61",
     "bilanz": [
-     317,
-     358,
-     117
+     443,
+     487,
+     153
     ],
-    "day2": 17,
-    "decks": 96,
+    "day2": 24,
+    "decks": 132,
     "sieg": 0,
-    "spieler": 5330,
+    "spieler": 8187,
     "top8": 0
    },
    "turniere": [
+    {
+     "anteil": "1,26",
+     "bilanz": [
+      126,
+      129,
+      36
+     ],
+     "datum": "04.12.2026",
+     "day2": 7,
+     "decks": 36,
+     "name": "Las Vegas",
+     "sieg": 0,
+     "spieler": 2857,
+     "top8": 0
+    },
     {
      "anteil": "2,30",
      "bilanz": [

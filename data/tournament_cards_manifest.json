@@ -103,7 +103,7 @@
     },
     "tournament_cards_data_cards_TEF-DLR.csv": {
       "min_date": "2026-11-20",
-      "max_date": "2026-11-28"
+      "max_date": "2026-12-03"
     },
     "tournament_cards_data_cards_TEF-PBL.csv": {
       "min_date": "2026-08-28",
@@ -114,6 +114,6 @@
       "max_date": "2026-05-30"
     }
   },
-  "total_rows": 475930,
-  "generated": "2026-12-04T06:20:39.702373"
+  "total_rows": 477429,
+  "generated": "2026-12-08T06:24:53.397668"
 }

@@ -1,525 +1,159 @@
 {
  "_meta": {
   "beschreibung": "Deckvorlagen fuer TCG Showdown aus dem Japan-Meta: Tier 1–3 wie die Seite „City League“, je Archetyp die bestplatzierte (bei Gleichstand juengste) vollstaendige Einzelliste. Erzeugt von scripts/showdown_vorlagen_jp.js.",
-  "format_jp": "M6A",
+  "format_jp": "M7",
   "tier_quelle": "js/app-tier-meta.js renderCityLeagueTierList (Rang 1–3 / 4–10 / 11–20 nach Listenzahl, Schreibwege zusammengelegt)",
   "ohne_liste": [],
   "anzahl": 20
  },
  "vorlagen": [
   {
-   "archetyp": "Dragapult Dusknoir",
+   "archetyp": "Metagross Mega Lucario-Z",
    "tier": 1,
    "quelle": "city-league",
    "turnier": "City League (JP)",
-   "turnier_id": "5299",
-   "datum": "2026-11-15",
+   "turnier_id": "5393",
+   "datum": "2026-12-06",
    "platz": 1,
-   "spieler": "さとしゅー",
-   "archetyp_liste": "Dragapult Dusknoir",
+   "spieler": "ゲリー",
+   "archetyp_liste": "Mega Lucario-Z Metagross",
    "titel": {
-    "name": "Dragapult ex",
-    "set": "TWM",
-    "nummer": "130"
+    "name": "Metagross",
+    "set": "CRI",
+    "nummer": "61"
    },
    "karten": [
     {
      "anzahl": 4,
-     "name": "Dreepy",
-     "set": "TWM",
-     "nummer": "128"
+     "name": "Beldum",
+     "set": "TEF",
+     "nummer": "113"
     },
     {
      "anzahl": 4,
-     "name": "Drakloak",
-     "set": "TWM",
-     "nummer": "129"
-    },
-    {
-     "anzahl": 3,
-     "name": "Dragapult ex",
-     "set": "TWM",
-     "nummer": "130"
-    },
-    {
-     "anzahl": 2,
-     "name": "Duskull",
-     "set": "PRE",
-     "nummer": "35"
-    },
-    {
-     "anzahl": 1,
-     "name": "Dusclops",
-     "set": "PRE",
-     "nummer": "36"
-    },
-    {
-     "anzahl": 1,
-     "name": "Dusknoir",
-     "set": "PRE",
-     "nummer": "37"
-    },
-    {
-     "anzahl": 2,
-     "name": "Budew",
-     "set": "ASC",
-     "nummer": "16"
-    },
-    {
-     "anzahl": 1,
-     "name": "Moltres",
-     "set": "PFL",
-     "nummer": "14"
-    },
-    {
-     "anzahl": 1,
-     "name": "Fezandipiti ex",
-     "set": "ASC",
-     "nummer": "142"
-    },
-    {
-     "anzahl": 1,
-     "name": "Meowth ex",
-     "set": "POR",
-     "nummer": "62"
-    },
-    {
-     "anzahl": 1,
-     "name": "Lillie's Clefairy ex",
-     "set": "JTG",
-     "nummer": "56"
-    },
-    {
-     "anzahl": 4,
-     "name": "Lillie's Determination",
-     "set": "MEG",
-     "nummer": "119"
-    },
-    {
-     "anzahl": 3,
-     "name": "Boss's Orders",
-     "set": "MEG",
+     "name": "Metang",
+     "set": "TEF",
      "nummer": "114"
     },
     {
      "anzahl": 2,
-     "name": "Dawn",
-     "set": "PFL",
-     "nummer": "87"
-    },
-    {
-     "anzahl": 2,
-     "name": "Crispin",
-     "set": "SCR",
-     "nummer": "133"
-    },
-    {
-     "anzahl": 1,
-     "name": "Rosa's Encouragement",
-     "set": "POR",
-     "nummer": "84"
-    },
-    {
-     "anzahl": 4,
-     "name": "Buddy-Buddy Poffin",
-     "set": "TEF",
-     "nummer": "144"
-    },
-    {
-     "anzahl": 4,
-     "name": "Ultra Ball",
-     "set": "MEG",
-     "nummer": "131"
-    },
-    {
-     "anzahl": 3,
-     "name": "Poké Pad",
-     "set": "POR",
-     "nummer": "81"
-    },
-    {
-     "anzahl": 3,
-     "name": "Night Stretcher",
-     "set": "ASC",
-     "nummer": "196"
-    },
-    {
-     "anzahl": 2,
-     "name": "Rare Candy",
-     "set": "MEG",
-     "nummer": "125"
-    },
-    {
-     "anzahl": 1,
-     "name": "Unfair Stamp",
-     "set": "TWM",
-     "nummer": "165"
-    },
-    {
-     "anzahl": 2,
-     "name": "Jamming Tower",
-     "set": "TWM",
-     "nummer": "153"
-    },
-    {
-     "anzahl": 4,
-     "name": "Fire Energy",
-     "set": "MEE",
-     "nummer": "10"
-    },
-    {
-     "anzahl": 4,
-     "name": "Psychic Energy",
-     "set": "MEE",
-     "nummer": "13"
-    }
-   ]
-  },
-  {
-   "archetyp": "Dragapult Dudunsparce",
-   "tier": 1,
-   "quelle": "city-league",
-   "turnier": "City League (JP)",
-   "turnier_id": "5312",
-   "datum": "2026-11-14",
-   "platz": 1,
-   "spieler": "ノリノリたけし",
-   "archetyp_liste": "Dragapult Dudunsparce",
-   "titel": {
-    "name": "Dragapult ex",
-    "set": "TWM",
-    "nummer": "130"
-   },
-   "karten": [
-    {
-     "anzahl": 4,
-     "name": "Dreepy",
-     "set": "TWM",
-     "nummer": "128"
-    },
-    {
-     "anzahl": 4,
-     "name": "Drakloak",
-     "set": "TWM",
-     "nummer": "129"
-    },
-    {
-     "anzahl": 3,
-     "name": "Dragapult ex",
-     "set": "TWM",
-     "nummer": "130"
-    },
-    {
-     "anzahl": 2,
-     "name": "Munkidori",
-     "set": "TWM",
-     "nummer": "95"
-    },
-    {
-     "anzahl": 2,
-     "name": "Budew",
-     "set": "ASC",
-     "nummer": "16"
-    },
-    {
-     "anzahl": 1,
-     "name": "Dunsparce",
-     "set": "TEF",
-     "nummer": "128"
-    },
-    {
-     "anzahl": 1,
-     "name": "Dudunsparce",
-     "set": "TEF",
-     "nummer": "129"
-    },
-    {
-     "anzahl": 1,
-     "name": "Dudunsparce ex",
-     "set": "JTG",
-     "nummer": "121"
-    },
-    {
-     "anzahl": 1,
-     "name": "Meowth ex",
-     "set": "POR",
-     "nummer": "62"
-    },
-    {
-     "anzahl": 1,
-     "name": "Fezandipiti ex",
-     "set": "ASC",
-     "nummer": "142"
-    },
-    {
-     "anzahl": 4,
-     "name": "Lillie's Determination",
-     "set": "MEG",
-     "nummer": "119"
-    },
-    {
-     "anzahl": 3,
-     "name": "Boss's Orders",
-     "set": "MEG",
-     "nummer": "114"
-    },
-    {
-     "anzahl": 2,
-     "name": "Crispin",
-     "set": "SCR",
-     "nummer": "133"
-    },
-    {
-     "anzahl": 1,
-     "name": "Rosa's Encouragement",
-     "set": "POR",
-     "nummer": "84"
-    },
-    {
-     "anzahl": 1,
-     "name": "Judge",
-     "set": "POR",
-     "nummer": "76"
-    },
-    {
-     "anzahl": 4,
-     "name": "Crushing Hammer",
-     "set": "POR",
-     "nummer": "71"
-    },
-    {
-     "anzahl": 4,
-     "name": "Buddy-Buddy Poffin",
-     "set": "TEF",
-     "nummer": "144"
-    },
-    {
-     "anzahl": 4,
-     "name": "Poké Pad",
-     "set": "POR",
-     "nummer": "81"
-    },
-    {
-     "anzahl": 3,
-     "name": "Ultra Ball",
-     "set": "MEG",
-     "nummer": "131"
-    },
-    {
-     "anzahl": 2,
-     "name": "Night Stretcher",
-     "set": "ASC",
-     "nummer": "196"
-    },
-    {
-     "anzahl": 1,
-     "name": "Unfair Stamp",
-     "set": "TWM",
-     "nummer": "165"
-    },
-    {
-     "anzahl": 1,
-     "name": "Special Red Card",
+     "name": "Metagross",
      "set": "CRI",
-     "nummer": "82"
+     "nummer": "61"
     },
     {
-     "anzahl": 2,
-     "name": "Risky Ruins",
-     "set": "MEG",
-     "nummer": "127"
+     "anzahl": 4,
+     "name": "Riolu",
+     "set": "PRE",
+     "nummer": "50"
     },
     {
      "anzahl": 3,
-     "name": "Fire Energy",
-     "set": "MEE",
-     "nummer": "10"
+     "name": "Mega Lucario Z ex",
+     "set": "M7",
+     "nummer": "57"
+    },
+    {
+     "anzahl": 2,
+     "name": "Genesect ex",
+     "set": "BLK",
+     "nummer": "67"
     },
     {
      "anzahl": 3,
-     "name": "Psychic Energy",
-     "set": "MEE",
-     "nummer": "13"
-    },
-    {
-     "anzahl": 2,
-     "name": "Darkness Energy",
-     "set": "MEE",
-     "nummer": "15"
-    }
-   ]
-  },
-  {
-   "archetyp": "Dragapult",
-   "tier": 1,
-   "quelle": "city-league",
-   "turnier": "City League (JP)",
-   "turnier_id": "5276",
-   "datum": "2026-11-15",
-   "platz": 1,
-   "spieler": "じゅん",
-   "archetyp_liste": "Dragapult",
-   "titel": {
-    "name": "Dragapult ex",
-    "set": "TWM",
-    "nummer": "130"
-   },
-   "karten": [
-    {
-     "anzahl": 4,
-     "name": "Dreepy",
-     "set": "TWM",
-     "nummer": "128"
-    },
-    {
-     "anzahl": 4,
-     "name": "Drakloak",
-     "set": "TWM",
-     "nummer": "129"
+     "name": "Brock's Scouting",
+     "set": "JTG",
+     "nummer": "146"
     },
     {
      "anzahl": 3,
-     "name": "Dragapult ex",
-     "set": "TWM",
-     "nummer": "130"
-    },
-    {
-     "anzahl": 2,
-     "name": "Budew",
-     "set": "ASC",
-     "nummer": "16"
-    },
-    {
-     "anzahl": 2,
-     "name": "Munkidori",
-     "set": "TWM",
-     "nummer": "95"
-    },
-    {
-     "anzahl": 1,
-     "name": "Moltres",
-     "set": "PFL",
-     "nummer": "14"
-    },
-    {
-     "anzahl": 1,
-     "name": "Meowth ex",
-     "set": "POR",
-     "nummer": "62"
-    },
-    {
-     "anzahl": 1,
-     "name": "Fezandipiti ex",
-     "set": "ASC",
-     "nummer": "142"
-    },
-    {
-     "anzahl": 4,
-     "name": "Lillie's Determination",
-     "set": "MEG",
-     "nummer": "119"
-    },
-    {
-     "anzahl": 4,
      "name": "Boss's Orders",
      "set": "MEG",
      "nummer": "114"
     },
     {
      "anzahl": 2,
-     "name": "Crispin",
-     "set": "SCR",
-     "nummer": "133"
-    },
-    {
-     "anzahl": 1,
-     "name": "Rosa's Encouragement",
-     "set": "POR",
-     "nummer": "84"
-    },
-    {
-     "anzahl": 1,
-     "name": "Judge",
-     "set": "POR",
-     "nummer": "76"
-    },
-    {
-     "anzahl": 4,
-     "name": "Buddy-Buddy Poffin",
-     "set": "TEF",
-     "nummer": "144"
-    },
-    {
-     "anzahl": 4,
-     "name": "Ultra Ball",
-     "set": "MEG",
-     "nummer": "131"
-    },
-    {
-     "anzahl": 4,
-     "name": "Crushing Hammer",
-     "set": "POR",
-     "nummer": "71"
-    },
-    {
-     "anzahl": 3,
-     "name": "Poké Pad",
-     "set": "POR",
-     "nummer": "81"
-    },
-    {
-     "anzahl": 3,
-     "name": "Night Stretcher",
-     "set": "ASC",
-     "nummer": "196"
-    },
-    {
-     "anzahl": 1,
-     "name": "Unfair Stamp",
-     "set": "TWM",
-     "nummer": "165"
-    },
-    {
-     "anzahl": 1,
-     "name": "Special Red Card",
-     "set": "CRI",
-     "nummer": "82"
-    },
-    {
-     "anzahl": 2,
-     "name": "Team Rocket's Watchtower",
+     "name": "Team Rocket's Petrel",
      "set": "DRI",
-     "nummer": "180"
+     "nummer": "176"
     },
     {
-     "anzahl": 3,
-     "name": "Fire Energy",
-     "set": "MEE",
-     "nummer": "10"
+     "anzahl": 1,
+     "name": "Korrina's Determination",
+     "set": "M7",
+     "nummer": "75"
     },
     {
-     "anzahl": 3,
-     "name": "Psychic Energy",
-     "set": "MEE",
-     "nummer": "13"
+     "anzahl": 1,
+     "name": "Black Belt's Training",
+     "set": "JTG",
+     "nummer": "143"
+    },
+    {
+     "anzahl": 1,
+     "name": "Wally's Compassion",
+     "set": "MEG",
+     "nummer": "132"
+    },
+    {
+     "anzahl": 1,
+     "name": "Philippe",
+     "set": "CRI",
+     "nummer": "79"
+    },
+    {
+     "anzahl": 1,
+     "name": "Judge",
+     "set": "POR",
+     "nummer": "76"
+    },
+    {
+     "anzahl": 4,
+     "name": "Buddy-Buddy Poffin",
+     "set": "TEF",
+     "nummer": "144"
+    },
+    {
+     "anzahl": 4,
+     "name": "Ultra Ball",
+     "set": "MEG",
+     "nummer": "131"
+    },
+    {
+     "anzahl": 1,
+     "name": "Tool Scrapper",
+     "set": "ASC",
+     "nummer": "212"
+    },
+    {
+     "anzahl": 1,
+     "name": "Hero's Cape",
+     "set": "TEF",
+     "nummer": "152"
     },
     {
      "anzahl": 2,
-     "name": "Darkness Energy",
+     "name": "Gravity Mountain",
+     "set": "SSP",
+     "nummer": "177"
+    },
+    {
+     "anzahl": 16,
+     "name": "Metal Energy",
      "set": "MEE",
-     "nummer": "15"
+     "nummer": "16"
     }
    ]
   },
   {
    "archetyp": "Dragapult Blaziken",
-   "tier": 2,
+   "tier": 1,
    "quelle": "city-league",
    "turnier": "City League (JP)",
-   "turnier_id": "5294",
-   "datum": "2026-11-15",
+   "turnier_id": "5352",
+   "datum": "2026-12-05",
    "platz": 1,
-   "spieler": "レイド",
+   "spieler": "こばもん",
    "archetyp_liste": "Dragapult Blaziken",
    "titel": {
     "name": "Dragapult ex",
@@ -577,18 +211,6 @@
     },
     {
      "anzahl": 1,
-     "name": "Chi-Yu",
-     "set": "TWM",
-     "nummer": "39"
-    },
-    {
-     "anzahl": 1,
-     "name": "Lillie's Clefairy ex",
-     "set": "JTG",
-     "nummer": "56"
-    },
-    {
-     "anzahl": 1,
      "name": "Fezandipiti ex",
      "set": "ASC",
      "nummer": "142"
@@ -612,16 +234,10 @@
      "nummer": "114"
     },
     {
-     "anzahl": 1,
+     "anzahl": 2,
      "name": "Crispin",
      "set": "SCR",
      "nummer": "133"
-    },
-    {
-     "anzahl": 1,
-     "name": "Dawn",
-     "set": "PFL",
-     "nummer": "87"
     },
     {
      "anzahl": 1,
@@ -631,24 +247,24 @@
     },
     {
      "anzahl": 4,
+     "name": "Ultra Ball",
+     "set": "MEG",
+     "nummer": "131"
+    },
+    {
+     "anzahl": 4,
      "name": "Buddy-Buddy Poffin",
      "set": "TEF",
      "nummer": "144"
     },
     {
      "anzahl": 4,
-     "name": "Ultra Ball",
-     "set": "MEG",
-     "nummer": "131"
-    },
-    {
-     "anzahl": 3,
      "name": "Poké Pad",
      "set": "POR",
      "nummer": "81"
     },
     {
-     "anzahl": 2,
+     "anzahl": 3,
      "name": "Rare Candy",
      "set": "MEG",
      "nummer": "125"
@@ -667,15 +283,21 @@
     },
     {
      "anzahl": 1,
-     "name": "Tool Scrapper",
-     "set": "ASC",
-     "nummer": "212"
+     "name": "Secret Box",
+     "set": "TWM",
+     "nummer": "163"
     },
     {
      "anzahl": 1,
-     "name": "Unfair Stamp",
-     "set": "TWM",
-     "nummer": "165"
+     "name": "Air Balloon",
+     "set": "ASC",
+     "nummer": "181"
+    },
+    {
+     "anzahl": 1,
+     "name": "Area Zero Underdepths",
+     "set": "SCR",
+     "nummer": "131"
     },
     {
      "anzahl": 1,
@@ -684,22 +306,16 @@
      "nummer": "180"
     },
     {
-     "anzahl": 1,
-     "name": "Risky Ruins",
-     "set": "MEG",
-     "nummer": "127"
+     "anzahl": 3,
+     "name": "Fire Energy",
+     "set": "MEE",
+     "nummer": "10"
     },
     {
      "anzahl": 3,
      "name": "Psychic Energy",
      "set": "MEE",
      "nummer": "13"
-    },
-    {
-     "anzahl": 3,
-     "name": "Fire Energy",
-     "set": "MEE",
-     "nummer": "10"
     },
     {
      "anzahl": 2,
@@ -710,80 +326,104 @@
    ]
   },
   {
-   "archetyp": "Mega Kangaskhan Ogerpon",
-   "tier": 2,
+   "archetyp": "Dragapult",
+   "tier": 1,
    "quelle": "city-league",
    "turnier": "City League (JP)",
-   "turnier_id": "5288",
-   "datum": "2026-11-15",
+   "turnier_id": "5343",
+   "datum": "2026-12-05",
    "platz": 1,
-   "spieler": "なおとよ",
-   "archetyp_liste": "Ogerpon Mega Kangaskhan",
+   "spieler": "hanahana",
+   "archetyp_liste": "Dragapult",
    "titel": {
-    "name": "Mega Kangaskhan ex",
-    "set": "MEG",
-    "nummer": "104"
+    "name": "Dragapult ex",
+    "set": "TWM",
+    "nummer": "130"
    },
    "karten": [
     {
      "anzahl": 4,
-     "name": "Teal Mask Ogerpon ex",
+     "name": "Dreepy",
      "set": "TWM",
-     "nummer": "25"
+     "nummer": "128"
     },
     {
      "anzahl": 4,
-     "name": "Mega Kangaskhan ex",
-     "set": "MEG",
-     "nummer": "104"
+     "name": "Drakloak",
+     "set": "TWM",
+     "nummer": "129"
     },
     {
      "anzahl": 3,
-     "name": "Raging Bolt ex",
+     "name": "Dragapult ex",
+     "set": "TWM",
+     "nummer": "130"
+    },
+    {
+     "anzahl": 2,
+     "name": "Budew",
+     "set": "ASC",
+     "nummer": "16"
+    },
+    {
+     "anzahl": 2,
+     "name": "Munkidori",
+     "set": "TWM",
+     "nummer": "95"
+    },
+    {
+     "anzahl": 1,
+     "name": "Dunsparce",
      "set": "TEF",
-     "nummer": "123"
+     "nummer": "128"
     },
     {
-     "anzahl": 3,
-     "name": "Meowth ex",
-     "set": "POR",
-     "nummer": "62"
+     "anzahl": 1,
+     "name": "Dudunsparce",
+     "set": "TEF",
+     "nummer": "129"
     },
     {
-     "anzahl": 2,
-     "name": "Latias ex",
-     "set": "SSP",
-     "nummer": "76"
+     "anzahl": 1,
+     "name": "Moltres",
+     "set": "PFL",
+     "nummer": "14"
     },
     {
-     "anzahl": 2,
+     "anzahl": 1,
      "name": "Fezandipiti ex",
      "set": "ASC",
      "nummer": "142"
     },
     {
      "anzahl": 1,
-     "name": "Iron Leaves ex",
-     "set": "TEF",
-     "nummer": "25"
+     "name": "Meowth ex",
+     "set": "POR",
+     "nummer": "62"
     },
     {
      "anzahl": 4,
-     "name": "Crispin",
-     "set": "SCR",
-     "nummer": "133"
+     "name": "Lillie's Determination",
+     "set": "MEG",
+     "nummer": "119"
     },
     {
-     "anzahl": 2,
+     "anzahl": 3,
      "name": "Boss's Orders",
      "set": "MEG",
      "nummer": "114"
     },
     {
+     "anzahl": 2,
+     "name": "Crispin",
+     "set": "SCR",
+     "nummer": "133"
+    },
+    {
      "anzahl": 1,
-     "name": "Cyrano",
-     "set": "SSP",
-     "nummer": "170"
+     "name": "Rosa's Encouragement",
+     "set": "POR",
+     "nummer": "84"
     },
     {
      "anzahl": 1,
@@ -793,177 +433,27 @@
     },
     {
      "anzahl": 4,
-     "name": "Ultra Ball",
-     "set": "MEG",
-     "nummer": "131"
-    },
-    {
-     "anzahl": 4,
-     "name": "Dusk Ball",
-     "set": "SSP",
-     "nummer": "175"
-    },
-    {
-     "anzahl": 2,
-     "name": "Energy Retrieval",
-     "set": "SVI",
-     "nummer": "171"
-    },
-    {
-     "anzahl": 2,
-     "name": "Glass Trumpet",
-     "set": "SCR",
-     "nummer": "135"
-    },
-    {
-     "anzahl": 1,
-     "name": "Prime Catcher",
-     "set": "TEF",
-     "nummer": "157"
-    },
-    {
-     "anzahl": 4,
-     "name": "Area Zero Underdepths",
-     "set": "SCR",
-     "nummer": "131"
-    },
-    {
-     "anzahl": 8,
-     "name": "Grass Energy",
-     "set": "MEE",
-     "nummer": "9"
-    },
-    {
-     "anzahl": 4,
-     "name": "Lightning Energy",
-     "set": "MEE",
-     "nummer": "12"
-    },
-    {
-     "anzahl": 4,
-     "name": "Fighting Energy",
-     "set": "MEE",
-     "nummer": "14"
-    }
-   ]
-  },
-  {
-   "archetyp": "Mega Kangaskhan Slowking",
-   "tier": 2,
-   "quelle": "city-league",
-   "turnier": "City League (JP)",
-   "turnier_id": "5270",
-   "datum": "2026-11-15",
-   "platz": 1,
-   "spieler": "きくいけ",
-   "archetyp_liste": "Slowking Mega Kangaskhan",
-   "titel": {
-    "name": "Mega Kangaskhan ex",
-    "set": "MEG",
-    "nummer": "104"
-   },
-   "karten": [
-    {
-     "anzahl": 4,
-     "name": "Slowpoke",
-     "set": "SCR",
-     "nummer": "57"
-    },
-    {
-     "anzahl": 3,
-     "name": "Slowking",
-     "set": "SCR",
-     "nummer": "58"
-    },
-    {
-     "anzahl": 3,
-     "name": "Mega Kangaskhan ex",
-     "set": "MEG",
-     "nummer": "104"
-    },
-    {
-     "anzahl": 2,
-     "name": "Kyurem",
-     "set": "SFA",
-     "nummer": "47"
-    },
-    {
-     "anzahl": 2,
-     "name": "Metagross",
-     "set": "CRI",
-     "nummer": "61"
-    },
-    {
-     "anzahl": 2,
-     "name": "Latias ex",
-     "set": "SSP",
-     "nummer": "76"
-    },
-    {
-     "anzahl": 1,
-     "name": "Unown",
-     "set": "30C",
-     "nummer": "72"
-    },
-    {
-     "anzahl": 1,
-     "name": "Pawmot",
-     "set": "PFL",
-     "nummer": "34"
-    },
-    {
-     "anzahl": 1,
-     "name": "Mew ex",
-     "set": "30C",
-     "nummer": "66"
-    },
-    {
-     "anzahl": 1,
-     "name": "Lillie's Clefairy ex",
-     "set": "JTG",
-     "nummer": "56"
-    },
-    {
-     "anzahl": 1,
-     "name": "Fezandipiti ex",
-     "set": "ASC",
-     "nummer": "142"
-    },
-    {
-     "anzahl": 1,
-     "name": "Meowth ex",
-     "set": "POR",
-     "nummer": "62"
-    },
-    {
-     "anzahl": 4,
-     "name": "Ciphermaniac's Codebreaking",
-     "set": "TEF",
-     "nummer": "145"
-    },
-    {
-     "anzahl": 4,
-     "name": "Lillie's Determination",
-     "set": "MEG",
-     "nummer": "119"
-    },
-    {
-     "anzahl": 1,
-     "name": "Surfer",
-     "set": "SSP",
-     "nummer": "187"
-    },
-    {
-     "anzahl": 4,
-     "name": "Ultra Ball",
-     "set": "MEG",
-     "nummer": "131"
-    },
-    {
-     "anzahl": 4,
      "name": "Poké Pad",
      "set": "POR",
      "nummer": "81"
+    },
+    {
+     "anzahl": 4,
+     "name": "Buddy-Buddy Poffin",
+     "set": "TEF",
+     "nummer": "144"
+    },
+    {
+     "anzahl": 4,
+     "name": "Crushing Hammer",
+     "set": "POR",
+     "nummer": "71"
+    },
+    {
+     "anzahl": 3,
+     "name": "Ultra Ball",
+     "set": "MEG",
+     "nummer": "131"
     },
     {
      "anzahl": 3,
@@ -972,40 +462,34 @@
      "nummer": "196"
     },
     {
-     "anzahl": 3,
-     "name": "Wondrous Patch",
-     "set": "PFL",
-     "nummer": "94"
-    },
-    {
      "anzahl": 1,
-     "name": "Prime Catcher",
-     "set": "TEF",
-     "nummer": "157"
+     "name": "Unfair Stamp",
+     "set": "TWM",
+     "nummer": "165"
     },
     {
-     "anzahl": 4,
-     "name": "Academy at Night",
-     "set": "SFA",
-     "nummer": "54"
+     "anzahl": 2,
+     "name": "Risky Ruins",
+     "set": "MEG",
+     "nummer": "127"
     },
     {
-     "anzahl": 4,
+     "anzahl": 3,
+     "name": "Fire Energy",
+     "set": "MEE",
+     "nummer": "10"
+    },
+    {
+     "anzahl": 3,
      "name": "Psychic Energy",
      "set": "MEE",
      "nummer": "13"
     },
     {
-     "anzahl": 4,
-     "name": "Telepathic Psychic Energy",
-     "set": "POR",
-     "nummer": "88"
-    },
-    {
      "anzahl": 2,
-     "name": "Boomerang Energy",
-     "set": "TWM",
-     "nummer": "166"
+     "name": "Darkness Energy",
+     "set": "MEE",
+     "nummer": "15"
     }
    ]
   },
@@ -1014,10 +498,10 @@
    "tier": 2,
    "quelle": "city-league",
    "turnier": "City League (JP)",
-   "turnier_id": "5275",
-   "datum": "2026-11-15",
+   "turnier_id": "5381",
+   "datum": "2026-12-06",
    "platz": 1,
-   "spieler": "あいだ",
+   "spieler": "デネボラ",
    "archetyp_liste": "Metagross Mega Excadrill",
    "titel": {
     "name": "Mega Excadrill ex",
@@ -1038,7 +522,7 @@
      "nummer": "114"
     },
     {
-     "anzahl": 1,
+     "anzahl": 2,
      "name": "Metagross",
      "set": "CRI",
      "nummer": "61"
@@ -1081,21 +565,9 @@
     },
     {
      "anzahl": 1,
-     "name": "Shaymin",
-     "set": "DRI",
-     "nummer": "10"
-    },
-    {
-     "anzahl": 1,
      "name": "Mega Skarmory ex",
      "set": "POR",
      "nummer": "55"
-    },
-    {
-     "anzahl": 1,
-     "name": "Heatran",
-     "set": "TWM",
-     "nummer": "123"
     },
     {
      "anzahl": 4,
@@ -1104,10 +576,16 @@
      "nummer": "176"
     },
     {
-     "anzahl": 3,
-     "name": "Lillie's Determination",
-     "set": "MEG",
-     "nummer": "119"
+     "anzahl": 2,
+     "name": "Brock's Scouting",
+     "set": "JTG",
+     "nummer": "146"
+    },
+    {
+     "anzahl": 1,
+     "name": "Judge",
+     "set": "POR",
+     "nummer": "76"
     },
     {
      "anzahl": 4,
@@ -1159,6 +637,18 @@
     },
     {
      "anzahl": 1,
+     "name": "Switch",
+     "set": "MEG",
+     "nummer": "130"
+    },
+    {
+     "anzahl": 1,
+     "name": "Night Stretcher",
+     "set": "ASC",
+     "nummer": "196"
+    },
+    {
+     "anzahl": 1,
      "name": "Gravity Mountain",
      "set": "SSP",
      "nummer": "177"
@@ -1170,7 +660,7 @@
      "nummer": "153"
     },
     {
-     "anzahl": 17,
+     "anzahl": 16,
      "name": "Metal Energy",
      "set": "MEE",
      "nummer": "16"
@@ -1178,14 +668,1214 @@
    ]
   },
   {
-   "archetyp": "Hydrapple Ogerpon",
+   "archetyp": "Dragapult Dudunsparce",
    "tier": 2,
    "quelle": "city-league",
    "turnier": "City League (JP)",
-   "turnier_id": "5292",
-   "datum": "2026-11-15",
+   "turnier_id": "5366",
+   "datum": "2026-12-06",
+   "platz": 2,
+   "spieler": "kj",
+   "archetyp_liste": "Dragapult Dudunsparce",
+   "titel": {
+    "name": "Dragapult ex",
+    "set": "TWM",
+    "nummer": "130"
+   },
+   "karten": [
+    {
+     "anzahl": 4,
+     "name": "Dreepy",
+     "set": "TWM",
+     "nummer": "128"
+    },
+    {
+     "anzahl": 4,
+     "name": "Drakloak",
+     "set": "TWM",
+     "nummer": "129"
+    },
+    {
+     "anzahl": 3,
+     "name": "Dragapult ex",
+     "set": "TWM",
+     "nummer": "130"
+    },
+    {
+     "anzahl": 2,
+     "name": "Budew",
+     "set": "ASC",
+     "nummer": "16"
+    },
+    {
+     "anzahl": 2,
+     "name": "Munkidori",
+     "set": "TWM",
+     "nummer": "95"
+    },
+    {
+     "anzahl": 1,
+     "name": "Dunsparce",
+     "set": "TEF",
+     "nummer": "128"
+    },
+    {
+     "anzahl": 1,
+     "name": "Dudunsparce",
+     "set": "TEF",
+     "nummer": "129"
+    },
+    {
+     "anzahl": 1,
+     "name": "Dudunsparce ex",
+     "set": "JTG",
+     "nummer": "121"
+    },
+    {
+     "anzahl": 1,
+     "name": "Moltres",
+     "set": "PFL",
+     "nummer": "14"
+    },
+    {
+     "anzahl": 1,
+     "name": "Shaymin",
+     "set": "DRI",
+     "nummer": "10"
+    },
+    {
+     "anzahl": 1,
+     "name": "Fezandipiti ex",
+     "set": "ASC",
+     "nummer": "142"
+    },
+    {
+     "anzahl": 1,
+     "name": "Meowth ex",
+     "set": "POR",
+     "nummer": "62"
+    },
+    {
+     "anzahl": 4,
+     "name": "Lillie's Determination",
+     "set": "MEG",
+     "nummer": "119"
+    },
+    {
+     "anzahl": 3,
+     "name": "Boss's Orders",
+     "set": "MEG",
+     "nummer": "114"
+    },
+    {
+     "anzahl": 2,
+     "name": "Crispin",
+     "set": "SCR",
+     "nummer": "133"
+    },
+    {
+     "anzahl": 1,
+     "name": "Rosa's Encouragement",
+     "set": "POR",
+     "nummer": "84"
+    },
+    {
+     "anzahl": 1,
+     "name": "Judge",
+     "set": "POR",
+     "nummer": "76"
+    },
+    {
+     "anzahl": 4,
+     "name": "Buddy-Buddy Poffin",
+     "set": "TEF",
+     "nummer": "144"
+    },
+    {
+     "anzahl": 4,
+     "name": "Poké Pad",
+     "set": "POR",
+     "nummer": "81"
+    },
+    {
+     "anzahl": 4,
+     "name": "Ultra Ball",
+     "set": "MEG",
+     "nummer": "131"
+    },
+    {
+     "anzahl": 3,
+     "name": "Night Stretcher",
+     "set": "ASC",
+     "nummer": "196"
+    },
+    {
+     "anzahl": 1,
+     "name": "Special Red Card",
+     "set": "CRI",
+     "nummer": "82"
+    },
+    {
+     "anzahl": 1,
+     "name": "Unfair Stamp",
+     "set": "TWM",
+     "nummer": "165"
+    },
+    {
+     "anzahl": 1,
+     "name": "Jamming Tower",
+     "set": "TWM",
+     "nummer": "153"
+    },
+    {
+     "anzahl": 1,
+     "name": "Risky Ruins",
+     "set": "MEG",
+     "nummer": "127"
+    },
+    {
+     "anzahl": 3,
+     "name": "Fire Energy",
+     "set": "MEE",
+     "nummer": "10"
+    },
+    {
+     "anzahl": 3,
+     "name": "Psychic Energy",
+     "set": "MEE",
+     "nummer": "13"
+    },
+    {
+     "anzahl": 2,
+     "name": "Darkness Energy",
+     "set": "MEE",
+     "nummer": "15"
+    }
+   ]
+  },
+  {
+   "archetyp": "Garchomp Roserade",
+   "tier": 2,
+   "quelle": "city-league",
+   "turnier": "City League (JP)",
+   "turnier_id": "5379",
+   "datum": "2026-12-06",
    "platz": 1,
-   "spieler": "こねP",
+   "spieler": "KT",
+   "archetyp_liste": "Garchomp Roserade",
+   "titel": {
+    "name": "Cynthia's Garchomp ex",
+    "set": "DRI",
+    "nummer": "104"
+   },
+   "karten": [
+    {
+     "anzahl": 4,
+     "name": "Cynthia's Gible",
+     "set": "DRI",
+     "nummer": "102"
+    },
+    {
+     "anzahl": 4,
+     "name": "Cynthia's Gabite",
+     "set": "DRI",
+     "nummer": "103"
+    },
+    {
+     "anzahl": 3,
+     "name": "Cynthia's Garchomp ex",
+     "set": "DRI",
+     "nummer": "104"
+    },
+    {
+     "anzahl": 4,
+     "name": "Cynthia's Roselia",
+     "set": "DRI",
+     "nummer": "7"
+    },
+    {
+     "anzahl": 3,
+     "name": "Cynthia's Roserade",
+     "set": "DRI",
+     "nummer": "8"
+    },
+    {
+     "anzahl": 1,
+     "name": "Cynthia's Spiritomb",
+     "set": "DRI",
+     "nummer": "129"
+    },
+    {
+     "anzahl": 4,
+     "name": "Lillie's Determination",
+     "set": "MEG",
+     "nummer": "119"
+    },
+    {
+     "anzahl": 3,
+     "name": "Boss's Orders",
+     "set": "MEG",
+     "nummer": "114"
+    },
+    {
+     "anzahl": 2,
+     "name": "Judge",
+     "set": "POR",
+     "nummer": "76"
+    },
+    {
+     "anzahl": 2,
+     "name": "Team Rocket's Petrel",
+     "set": "DRI",
+     "nummer": "176"
+    },
+    {
+     "anzahl": 1,
+     "name": "Hilda",
+     "set": "WHT",
+     "nummer": "84"
+    },
+    {
+     "anzahl": 4,
+     "name": "Buddy-Buddy Poffin",
+     "set": "TEF",
+     "nummer": "144"
+    },
+    {
+     "anzahl": 4,
+     "name": "Poké Pad",
+     "set": "POR",
+     "nummer": "81"
+    },
+    {
+     "anzahl": 3,
+     "name": "Fighting Gong",
+     "set": "MEG",
+     "nummer": "116"
+    },
+    {
+     "anzahl": 2,
+     "name": "Night Stretcher",
+     "set": "ASC",
+     "nummer": "196"
+    },
+    {
+     "anzahl": 1,
+     "name": "Rare Candy",
+     "set": "MEG",
+     "nummer": "125"
+    },
+    {
+     "anzahl": 1,
+     "name": "Switch",
+     "set": "MEG",
+     "nummer": "130"
+    },
+    {
+     "anzahl": 1,
+     "name": "Premium Power Pro",
+     "set": "MEG",
+     "nummer": "124"
+    },
+    {
+     "anzahl": 1,
+     "name": "Unfair Stamp",
+     "set": "TWM",
+     "nummer": "165"
+    },
+    {
+     "anzahl": 3,
+     "name": "Cynthia's Power Weight",
+     "set": "DRI",
+     "nummer": "162"
+    },
+    {
+     "anzahl": 1,
+     "name": "Forest of Vitality",
+     "set": "MEG",
+     "nummer": "117"
+    },
+    {
+     "anzahl": 5,
+     "name": "Fighting Energy",
+     "set": "MEE",
+     "nummer": "14"
+    },
+    {
+     "anzahl": 3,
+     "name": "Rocky Fighting Energy",
+     "set": "POR",
+     "nummer": "87"
+    }
+   ]
+  },
+  {
+   "archetyp": "Mega Kangaskhan Slowking",
+   "tier": 2,
+   "quelle": "city-league",
+   "turnier": "City League (JP)",
+   "turnier_id": "5383",
+   "datum": "2026-12-06",
+   "platz": 1,
+   "spieler": "あべ",
+   "archetyp_liste": "Slowking Mega Kangaskhan",
+   "titel": {
+    "name": "Mega Kangaskhan ex",
+    "set": "MEG",
+    "nummer": "104"
+   },
+   "karten": [
+    {
+     "anzahl": 4,
+     "name": "Slowpoke",
+     "set": "SCR",
+     "nummer": "57"
+    },
+    {
+     "anzahl": 3,
+     "name": "Slowking",
+     "set": "SCR",
+     "nummer": "58"
+    },
+    {
+     "anzahl": 3,
+     "name": "Mega Kangaskhan ex",
+     "set": "MEG",
+     "nummer": "104"
+    },
+    {
+     "anzahl": 2,
+     "name": "Kyurem",
+     "set": "SFA",
+     "nummer": "47"
+    },
+    {
+     "anzahl": 2,
+     "name": "Metagross",
+     "set": "CRI",
+     "nummer": "61"
+    },
+    {
+     "anzahl": 2,
+     "name": "Latias ex",
+     "set": "SSP",
+     "nummer": "76"
+    },
+    {
+     "anzahl": 1,
+     "name": "Annihilape",
+     "set": "SSP",
+     "nummer": "100"
+    },
+    {
+     "anzahl": 1,
+     "name": "Zeraora",
+     "set": "DRI",
+     "nummer": "78"
+    },
+    {
+     "anzahl": 1,
+     "name": "Fezandipiti ex",
+     "set": "ASC",
+     "nummer": "142"
+    },
+    {
+     "anzahl": 1,
+     "name": "Meowth ex",
+     "set": "POR",
+     "nummer": "62"
+    },
+    {
+     "anzahl": 1,
+     "name": "Lillie's Clefairy ex",
+     "set": "JTG",
+     "nummer": "56"
+    },
+    {
+     "anzahl": 1,
+     "name": "Mew ex",
+     "set": "30C",
+     "nummer": "66"
+    },
+    {
+     "anzahl": 4,
+     "name": "Lillie's Determination",
+     "set": "MEG",
+     "nummer": "119"
+    },
+    {
+     "anzahl": 4,
+     "name": "Ciphermaniac's Codebreaking",
+     "set": "TEF",
+     "nummer": "145"
+    },
+    {
+     "anzahl": 4,
+     "name": "Ultra Ball",
+     "set": "MEG",
+     "nummer": "131"
+    },
+    {
+     "anzahl": 4,
+     "name": "Poké Pad",
+     "set": "POR",
+     "nummer": "81"
+    },
+    {
+     "anzahl": 3,
+     "name": "Wondrous Patch",
+     "set": "PFL",
+     "nummer": "94"
+    },
+    {
+     "anzahl": 2,
+     "name": "Night Stretcher",
+     "set": "ASC",
+     "nummer": "196"
+    },
+    {
+     "anzahl": 1,
+     "name": "Switch",
+     "set": "MEG",
+     "nummer": "130"
+    },
+    {
+     "anzahl": 1,
+     "name": "Secret Box",
+     "set": "TWM",
+     "nummer": "163"
+    },
+    {
+     "anzahl": 1,
+     "name": "Lucky Helmet",
+     "set": "TWM",
+     "nummer": "158"
+    },
+    {
+     "anzahl": 4,
+     "name": "Academy at Night",
+     "set": "SFA",
+     "nummer": "54"
+    },
+    {
+     "anzahl": 4,
+     "name": "Psychic Energy",
+     "set": "MEE",
+     "nummer": "13"
+    },
+    {
+     "anzahl": 4,
+     "name": "Telepathic Psychic Energy",
+     "set": "POR",
+     "nummer": "88"
+    },
+    {
+     "anzahl": 2,
+     "name": "Boomerang Energy",
+     "set": "TWM",
+     "nummer": "166"
+    }
+   ]
+  },
+  {
+   "archetyp": "Alakazam Dudunsparce",
+   "tier": 2,
+   "quelle": "city-league",
+   "turnier": "City League (JP)",
+   "turnier_id": "5380",
+   "datum": "2026-12-06",
+   "platz": 1,
+   "spieler": "たあああ",
+   "archetyp_liste": "Alakazam Dudunsparce",
+   "titel": {
+    "name": "Alakazam",
+    "set": "MEG",
+    "nummer": "56"
+   },
+   "karten": [
+    {
+     "anzahl": 4,
+     "name": "Abra",
+     "set": "MEG",
+     "nummer": "54"
+    },
+    {
+     "anzahl": 4,
+     "name": "Kadabra",
+     "set": "MEG",
+     "nummer": "55"
+    },
+    {
+     "anzahl": 3,
+     "name": "Alakazam",
+     "set": "MEG",
+     "nummer": "56"
+    },
+    {
+     "anzahl": 3,
+     "name": "Dunsparce",
+     "set": "JTG",
+     "nummer": "120"
+    },
+    {
+     "anzahl": 2,
+     "name": "Dudunsparce",
+     "set": "TEF",
+     "nummer": "129"
+    },
+    {
+     "anzahl": 1,
+     "name": "Dudunsparce ex",
+     "set": "JTG",
+     "nummer": "121"
+    },
+    {
+     "anzahl": 2,
+     "name": "Lillie's Clefairy ex",
+     "set": "JTG",
+     "nummer": "56"
+    },
+    {
+     "anzahl": 1,
+     "name": "Fezandipiti ex",
+     "set": "ASC",
+     "nummer": "142"
+    },
+    {
+     "anzahl": 1,
+     "name": "Genesect",
+     "set": "SFA",
+     "nummer": "40"
+    },
+    {
+     "anzahl": 1,
+     "name": "Shaymin",
+     "set": "DRI",
+     "nummer": "10"
+    },
+    {
+     "anzahl": 4,
+     "name": "Hilda",
+     "set": "WHT",
+     "nummer": "84"
+    },
+    {
+     "anzahl": 4,
+     "name": "Dawn",
+     "set": "PFL",
+     "nummer": "87"
+    },
+    {
+     "anzahl": 2,
+     "name": "Boss's Orders",
+     "set": "MEG",
+     "nummer": "114"
+    },
+    {
+     "anzahl": 4,
+     "name": "Buddy-Buddy Poffin",
+     "set": "TEF",
+     "nummer": "144"
+    },
+    {
+     "anzahl": 4,
+     "name": "Poké Pad",
+     "set": "POR",
+     "nummer": "81"
+    },
+    {
+     "anzahl": 3,
+     "name": "Wondrous Patch",
+     "set": "PFL",
+     "nummer": "94"
+    },
+    {
+     "anzahl": 2,
+     "name": "Rare Candy",
+     "set": "MEG",
+     "nummer": "125"
+    },
+    {
+     "anzahl": 1,
+     "name": "Sacred Ash",
+     "set": "DRI",
+     "nummer": "168"
+    },
+    {
+     "anzahl": 3,
+     "name": "Lillie's Pearl",
+     "set": "JTG",
+     "nummer": "151"
+    },
+    {
+     "anzahl": 3,
+     "name": "Battle Cage",
+     "set": "PFL",
+     "nummer": "85"
+    },
+    {
+     "anzahl": 4,
+     "name": "Telepathic Psychic Energy",
+     "set": "POR",
+     "nummer": "88"
+    },
+    {
+     "anzahl": 2,
+     "name": "Psychic Energy",
+     "set": "MEE",
+     "nummer": "13"
+    },
+    {
+     "anzahl": 1,
+     "name": "Enriching Energy",
+     "set": "SSP",
+     "nummer": "191"
+    },
+    {
+     "anzahl": 1,
+     "name": "Mist Energy",
+     "set": "TEF",
+     "nummer": "161"
+    }
+   ]
+  },
+  {
+   "archetyp": "Dragapult Dusknoir",
+   "tier": 2,
+   "quelle": "city-league",
+   "turnier": "City League (JP)",
+   "turnier_id": "5364",
+   "datum": "2026-12-06",
+   "platz": 1,
+   "spieler": "よぴにてぃ",
+   "archetyp_liste": "Dragapult Dusknoir",
+   "titel": {
+    "name": "Dragapult ex",
+    "set": "TWM",
+    "nummer": "130"
+   },
+   "karten": [
+    {
+     "anzahl": 4,
+     "name": "Dreepy",
+     "set": "TWM",
+     "nummer": "128"
+    },
+    {
+     "anzahl": 4,
+     "name": "Drakloak",
+     "set": "TWM",
+     "nummer": "129"
+    },
+    {
+     "anzahl": 3,
+     "name": "Dragapult ex",
+     "set": "TWM",
+     "nummer": "130"
+    },
+    {
+     "anzahl": 2,
+     "name": "Duskull",
+     "set": "PRE",
+     "nummer": "35"
+    },
+    {
+     "anzahl": 1,
+     "name": "Dusclops",
+     "set": "PRE",
+     "nummer": "36"
+    },
+    {
+     "anzahl": 1,
+     "name": "Dusknoir",
+     "set": "PRE",
+     "nummer": "37"
+    },
+    {
+     "anzahl": 2,
+     "name": "Budew",
+     "set": "ASC",
+     "nummer": "16"
+    },
+    {
+     "anzahl": 1,
+     "name": "Munkidori",
+     "set": "TWM",
+     "nummer": "95"
+    },
+    {
+     "anzahl": 1,
+     "name": "Fezandipiti ex",
+     "set": "ASC",
+     "nummer": "142"
+    },
+    {
+     "anzahl": 1,
+     "name": "Meowth ex",
+     "set": "POR",
+     "nummer": "62"
+    },
+    {
+     "anzahl": 1,
+     "name": "Moltres",
+     "set": "PFL",
+     "nummer": "14"
+    },
+    {
+     "anzahl": 1,
+     "name": "Shaymin",
+     "set": "DRI",
+     "nummer": "10"
+    },
+    {
+     "anzahl": 4,
+     "name": "Lillie's Determination",
+     "set": "MEG",
+     "nummer": "119"
+    },
+    {
+     "anzahl": 3,
+     "name": "Boss's Orders",
+     "set": "MEG",
+     "nummer": "114"
+    },
+    {
+     "anzahl": 2,
+     "name": "Crispin",
+     "set": "SCR",
+     "nummer": "133"
+    },
+    {
+     "anzahl": 1,
+     "name": "Rosa's Encouragement",
+     "set": "POR",
+     "nummer": "84"
+    },
+    {
+     "anzahl": 1,
+     "name": "Ciphermaniac's Codebreaking",
+     "set": "TEF",
+     "nummer": "145"
+    },
+    {
+     "anzahl": 4,
+     "name": "Buddy-Buddy Poffin",
+     "set": "TEF",
+     "nummer": "144"
+    },
+    {
+     "anzahl": 4,
+     "name": "Poké Pad",
+     "set": "POR",
+     "nummer": "81"
+    },
+    {
+     "anzahl": 4,
+     "name": "Ultra Ball",
+     "set": "MEG",
+     "nummer": "131"
+    },
+    {
+     "anzahl": 2,
+     "name": "Night Stretcher",
+     "set": "ASC",
+     "nummer": "196"
+    },
+    {
+     "anzahl": 1,
+     "name": "Rare Candy",
+     "set": "MEG",
+     "nummer": "125"
+    },
+    {
+     "anzahl": 1,
+     "name": "Special Red Card",
+     "set": "CRI",
+     "nummer": "82"
+    },
+    {
+     "anzahl": 1,
+     "name": "Unfair Stamp",
+     "set": "TWM",
+     "nummer": "165"
+    },
+    {
+     "anzahl": 1,
+     "name": "Risky Ruins",
+     "set": "MEG",
+     "nummer": "127"
+    },
+    {
+     "anzahl": 1,
+     "name": "Jamming Tower",
+     "set": "TWM",
+     "nummer": "153"
+    },
+    {
+     "anzahl": 3,
+     "name": "Psychic Energy",
+     "set": "MEE",
+     "nummer": "13"
+    },
+    {
+     "anzahl": 3,
+     "name": "Fire Energy",
+     "set": "MEE",
+     "nummer": "10"
+    },
+    {
+     "anzahl": 2,
+     "name": "Darkness Energy",
+     "set": "MEE",
+     "nummer": "15"
+    }
+   ]
+  },
+  {
+   "archetyp": "Mega Lucario Dudunsparce",
+   "tier": 2,
+   "quelle": "city-league",
+   "turnier": "City League (JP)",
+   "turnier_id": "5369",
+   "datum": "2026-12-06",
+   "platz": 1,
+   "spieler": "てつ",
+   "archetyp_liste": "Mega Lucario Dudunsparce",
+   "titel": {
+    "name": "Mega Lucario ex",
+    "set": "MEG",
+    "nummer": "77"
+   },
+   "karten": [
+    {
+     "anzahl": 3,
+     "name": "Riolu",
+     "set": "PRE",
+     "nummer": "50"
+    },
+    {
+     "anzahl": 3,
+     "name": "Mega Lucario ex",
+     "set": "MEG",
+     "nummer": "77"
+    },
+    {
+     "anzahl": 2,
+     "name": "Dunsparce",
+     "set": "JTG",
+     "nummer": "120"
+    },
+    {
+     "anzahl": 2,
+     "name": "Dudunsparce",
+     "set": "TEF",
+     "nummer": "129"
+    },
+    {
+     "anzahl": 2,
+     "name": "Lunatone",
+     "set": "MEG",
+     "nummer": "74"
+    },
+    {
+     "anzahl": 2,
+     "name": "Solrock",
+     "set": "MEG",
+     "nummer": "75"
+    },
+    {
+     "anzahl": 1,
+     "name": "Shaymin",
+     "set": "DRI",
+     "nummer": "10"
+    },
+    {
+     "anzahl": 4,
+     "name": "Lillie's Determination",
+     "set": "MEG",
+     "nummer": "119"
+    },
+    {
+     "anzahl": 3,
+     "name": "Boss's Orders",
+     "set": "MEG",
+     "nummer": "114"
+    },
+    {
+     "anzahl": 2,
+     "name": "Judge",
+     "set": "POR",
+     "nummer": "76"
+    },
+    {
+     "anzahl": 1,
+     "name": "Wally's Compassion",
+     "set": "MEG",
+     "nummer": "132"
+    },
+    {
+     "anzahl": 1,
+     "name": "Korrina's Determination",
+     "set": "M7",
+     "nummer": "75"
+    },
+    {
+     "anzahl": 4,
+     "name": "Fighting Gong",
+     "set": "MEG",
+     "nummer": "116"
+    },
+    {
+     "anzahl": 4,
+     "name": "Premium Power Pro",
+     "set": "MEG",
+     "nummer": "124"
+    },
+    {
+     "anzahl": 4,
+     "name": "Poké Pad",
+     "set": "POR",
+     "nummer": "81"
+    },
+    {
+     "anzahl": 3,
+     "name": "Ultra Ball",
+     "set": "MEG",
+     "nummer": "131"
+    },
+    {
+     "anzahl": 2,
+     "name": "Buddy-Buddy Poffin",
+     "set": "TEF",
+     "nummer": "144"
+    },
+    {
+     "anzahl": 1,
+     "name": "Switch",
+     "set": "MEG",
+     "nummer": "130"
+    },
+    {
+     "anzahl": 1,
+     "name": "Night Stretcher",
+     "set": "ASC",
+     "nummer": "196"
+    },
+    {
+     "anzahl": 1,
+     "name": "Air Balloon",
+     "set": "ASC",
+     "nummer": "181"
+    },
+    {
+     "anzahl": 1,
+     "name": "Hero's Cape",
+     "set": "TEF",
+     "nummer": "152"
+    },
+    {
+     "anzahl": 2,
+     "name": "Gravity Mountain",
+     "set": "SSP",
+     "nummer": "177"
+    },
+    {
+     "anzahl": 9,
+     "name": "Fighting Energy",
+     "set": "MEE",
+     "nummer": "14"
+    },
+    {
+     "anzahl": 2,
+     "name": "Rocky Fighting Energy",
+     "set": "POR",
+     "nummer": "87"
+    }
+   ]
+  },
+  {
+   "archetyp": "Mega Kangaskhan Ogerpon",
+   "tier": 3,
+   "quelle": "city-league",
+   "turnier": "City League (JP)",
+   "turnier_id": "5348",
+   "datum": "2026-12-05",
+   "platz": 1,
+   "spieler": "ながさわ",
+   "archetyp_liste": "Mega Kangaskhan Ogerpon",
+   "titel": {
+    "name": "Mega Kangaskhan ex",
+    "set": "MEG",
+    "nummer": "104"
+   },
+   "karten": [
+    {
+     "anzahl": 4,
+     "name": "Mega Kangaskhan ex",
+     "set": "MEG",
+     "nummer": "104"
+    },
+    {
+     "anzahl": 3,
+     "name": "Teal Mask Ogerpon ex",
+     "set": "TWM",
+     "nummer": "25"
+    },
+    {
+     "anzahl": 2,
+     "name": "Talonflame ex",
+     "set": "DLR",
+     "nummer": "88"
+    },
+    {
+     "anzahl": 2,
+     "name": "Lillie's Clefairy ex",
+     "set": "JTG",
+     "nummer": "56"
+    },
+    {
+     "anzahl": 2,
+     "name": "Latias ex",
+     "set": "SSP",
+     "nummer": "76"
+    },
+    {
+     "anzahl": 2,
+     "name": "Meowth ex",
+     "set": "POR",
+     "nummer": "62"
+    },
+    {
+     "anzahl": 1,
+     "name": "Raging Bolt ex",
+     "set": "TEF",
+     "nummer": "123"
+    },
+    {
+     "anzahl": 1,
+     "name": "Koraidon ex",
+     "set": "ASC",
+     "nummer": "121"
+    },
+    {
+     "anzahl": 1,
+     "name": "Iron Leaves ex",
+     "set": "TEF",
+     "nummer": "25"
+    },
+    {
+     "anzahl": 1,
+     "name": "Fezandipiti ex",
+     "set": "ASC",
+     "nummer": "142"
+    },
+    {
+     "anzahl": 1,
+     "name": "Chien-Pao",
+     "set": "SSP",
+     "nummer": "56"
+    },
+    {
+     "anzahl": 4,
+     "name": "Crispin",
+     "set": "SCR",
+     "nummer": "133"
+    },
+    {
+     "anzahl": 3,
+     "name": "Cyrano",
+     "set": "SSP",
+     "nummer": "170"
+    },
+    {
+     "anzahl": 2,
+     "name": "Boss's Orders",
+     "set": "MEG",
+     "nummer": "114"
+    },
+    {
+     "anzahl": 1,
+     "name": "Judge",
+     "set": "POR",
+     "nummer": "76"
+    },
+    {
+     "anzahl": 4,
+     "name": "Ultra Ball",
+     "set": "MEG",
+     "nummer": "131"
+    },
+    {
+     "anzahl": 4,
+     "name": "Energy Switch",
+     "set": "MEG",
+     "nummer": "115"
+    },
+    {
+     "anzahl": 2,
+     "name": "Night Stretcher",
+     "set": "ASC",
+     "nummer": "196"
+    },
+    {
+     "anzahl": 1,
+     "name": "Glass Trumpet",
+     "set": "SCR",
+     "nummer": "135"
+    },
+    {
+     "anzahl": 1,
+     "name": "Special Red Card",
+     "set": "CRI",
+     "nummer": "82"
+    },
+    {
+     "anzahl": 1,
+     "name": "Unfair Stamp",
+     "set": "TWM",
+     "nummer": "165"
+    },
+    {
+     "anzahl": 3,
+     "name": "Area Zero Underdepths",
+     "set": "SCR",
+     "nummer": "131"
+    },
+    {
+     "anzahl": 8,
+     "name": "Grass Energy",
+     "set": "MEE",
+     "nummer": "9"
+    },
+    {
+     "anzahl": 2,
+     "name": "Fighting Energy",
+     "set": "MEE",
+     "nummer": "14"
+    },
+    {
+     "anzahl": 2,
+     "name": "Lightning Energy",
+     "set": "MEE",
+     "nummer": "12"
+    },
+    {
+     "anzahl": 2,
+     "name": "Psychic Energy",
+     "set": "MEE",
+     "nummer": "13"
+    }
+   ]
+  },
+  {
+   "archetyp": "Hydrapple Ogerpon",
+   "tier": 3,
+   "quelle": "city-league",
+   "turnier": "City League (JP)",
+   "turnier_id": "5388",
+   "datum": "2026-12-06",
+   "platz": 2,
+   "spieler": "ネコイ",
    "archetyp_liste": "Hydrapple Ogerpon",
    "titel": {
     "name": "Hydrapple ex",
@@ -1226,7 +1916,7 @@
     {
      "anzahl": 2,
      "name": "Bayleef",
-     "set": "ASC",
+     "set": "MEG",
      "nummer": "9"
     },
     {
@@ -1236,16 +1926,16 @@
      "nummer": "10"
     },
     {
-     "anzahl": 1,
+     "anzahl": 2,
      "name": "Celebi",
      "set": "MEG",
      "nummer": "12"
     },
     {
      "anzahl": 1,
-     "name": "Tapu Bulu",
-     "set": "SFA",
-     "nummer": "6"
+     "name": "Meowth ex",
+     "set": "POR",
+     "nummer": "62"
     },
     {
      "anzahl": 1,
@@ -1255,15 +1945,21 @@
     },
     {
      "anzahl": 1,
-     "name": "Meowth ex",
-     "set": "POR",
-     "nummer": "62"
+     "name": "Tapu Bulu",
+     "set": "SFA",
+     "nummer": "6"
     },
     {
      "anzahl": 4,
      "name": "Lillie's Determination",
      "set": "MEG",
      "nummer": "119"
+    },
+    {
+     "anzahl": 2,
+     "name": "Dawn",
+     "set": "PFL",
+     "nummer": "87"
     },
     {
      "anzahl": 2,
@@ -1276,12 +1972,6 @@
      "name": "Boss's Orders",
      "set": "MEG",
      "nummer": "114"
-    },
-    {
-     "anzahl": 1,
-     "name": "Dawn",
-     "set": "PFL",
-     "nummer": "87"
     },
     {
      "anzahl": 1,
@@ -1300,12 +1990,6 @@
      "name": "Ultra Ball",
      "set": "MEG",
      "nummer": "131"
-    },
-    {
-     "anzahl": 2,
-     "name": "Poké Pad",
-     "set": "POR",
-     "nummer": "81"
     },
     {
      "anzahl": 2,
@@ -1334,15 +2018,183 @@
    ]
   },
   {
-   "archetyp": "N's Zoroark",
-   "tier": 2,
+   "archetyp": "Mega Kangaskhan Mega Rayquaza",
+   "tier": 3,
    "quelle": "city-league",
    "turnier": "City League (JP)",
-   "turnier_id": "5199",
-   "datum": "2026-11-07",
+   "turnier_id": "5390",
+   "datum": "2026-12-06",
    "platz": 1,
-   "spieler": "CB",
-   "archetyp_liste": "N's Zoroark",
+   "spieler": "あお",
+   "archetyp_liste": "Mega Kangaskhan Mega Rayquaza",
+   "titel": {
+    "name": "Mega Kangaskhan ex",
+    "set": "MEG",
+    "nummer": "104"
+   },
+   "karten": [
+    {
+     "anzahl": 4,
+     "name": "Mega Kangaskhan ex",
+     "set": "MEG",
+     "nummer": "104"
+    },
+    {
+     "anzahl": 2,
+     "name": "Mega Rayquaza ex",
+     "set": "DLR",
+     "nummer": "84"
+    },
+    {
+     "anzahl": 2,
+     "name": "Ethan's Ho-Oh ex",
+     "set": "DRI",
+     "nummer": "39"
+    },
+    {
+     "anzahl": 2,
+     "name": "Latias ex",
+     "set": "SSP",
+     "nummer": "76"
+    },
+    {
+     "anzahl": 2,
+     "name": "Talonflame ex",
+     "set": "DLR",
+     "nummer": "88"
+    },
+    {
+     "anzahl": 2,
+     "name": "Meowth ex",
+     "set": "POR",
+     "nummer": "62"
+    },
+    {
+     "anzahl": 1,
+     "name": "Fezandipiti ex",
+     "set": "ASC",
+     "nummer": "142"
+    },
+    {
+     "anzahl": 1,
+     "name": "Paldean Tauros",
+     "set": "SSP",
+     "nummer": "18"
+    },
+    {
+     "anzahl": 4,
+     "name": "Cyrano",
+     "set": "SSP",
+     "nummer": "170"
+    },
+    {
+     "anzahl": 2,
+     "name": "Crispin",
+     "set": "SCR",
+     "nummer": "133"
+    },
+    {
+     "anzahl": 2,
+     "name": "Boss's Orders",
+     "set": "MEG",
+     "nummer": "114"
+    },
+    {
+     "anzahl": 2,
+     "name": "Judge",
+     "set": "POR",
+     "nummer": "76"
+    },
+    {
+     "anzahl": 1,
+     "name": "Ethan's Adventure",
+     "set": "DRI",
+     "nummer": "165"
+    },
+    {
+     "anzahl": 4,
+     "name": "Ultra Ball",
+     "set": "MEG",
+     "nummer": "131"
+    },
+    {
+     "anzahl": 4,
+     "name": "Energy Switch",
+     "set": "MEG",
+     "nummer": "115"
+    },
+    {
+     "anzahl": 2,
+     "name": "Jumbo Ice Cream",
+     "set": "PFL",
+     "nummer": "91"
+    },
+    {
+     "anzahl": 1,
+     "name": "Switch",
+     "set": "MEG",
+     "nummer": "130"
+    },
+    {
+     "anzahl": 1,
+     "name": "Adventure Lantern",
+     "set": "DLR",
+     "nummer": "90"
+    },
+    {
+     "anzahl": 1,
+     "name": "Special Red Card",
+     "set": "CRI",
+     "nummer": "82"
+    },
+    {
+     "anzahl": 1,
+     "name": "Blowtorch",
+     "set": "PFL",
+     "nummer": "86"
+    },
+    {
+     "anzahl": 1,
+     "name": "Hero's Cape",
+     "set": "TEF",
+     "nummer": "152"
+    },
+    {
+     "anzahl": 2,
+     "name": "Legendary Pyroduct",
+     "set": "DLR",
+     "nummer": "94"
+    },
+    {
+     "anzahl": 2,
+     "name": "Legendary Pyroduct",
+     "set": "DLR",
+     "nummer": "93"
+    },
+    {
+     "anzahl": 9,
+     "name": "Fire Energy",
+     "set": "MEE",
+     "nummer": "10"
+    },
+    {
+     "anzahl": 5,
+     "name": "Lightning Energy",
+     "set": "MEE",
+     "nummer": "12"
+    }
+   ]
+  },
+  {
+   "archetyp": "Zoroark Pecharunt",
+   "tier": 3,
+   "quelle": "city-league",
+   "turnier": "City League (JP)",
+   "turnier_id": "5380",
+   "datum": "2026-12-06",
+   "platz": 2,
+   "spieler": "みやーも",
+   "archetyp_liste": "Zoroark Pecharunt",
    "titel": {
     "name": "N's Zoroark ex",
     "set": "JTG",
@@ -1368,6 +2220,12 @@
      "nummer": "155"
     },
     {
+     "anzahl": 2,
+     "name": "Pecharunt ex",
+     "set": "SFA",
+     "nummer": "39"
+    },
+    {
      "anzahl": 1,
      "name": "N's Darumaka",
      "set": "JTG",
@@ -1381,27 +2239,15 @@
     },
     {
      "anzahl": 1,
-     "name": "N's Reshiram",
-     "set": "JTG",
-     "nummer": "116"
-    },
-    {
-     "anzahl": 1,
      "name": "Munkidori",
      "set": "TWM",
      "nummer": "95"
     },
     {
      "anzahl": 1,
-     "name": "Pecharunt ex",
-     "set": "SFA",
-     "nummer": "39"
-    },
-    {
-     "anzahl": 1,
-     "name": "Fezandipiti ex",
-     "set": "ASC",
-     "nummer": "142"
+     "name": "Yveltal",
+     "set": "MEG",
+     "nummer": "88"
     },
     {
      "anzahl": 1,
@@ -1411,21 +2257,15 @@
     },
     {
      "anzahl": 1,
-     "name": "Yveltal",
-     "set": "MEG",
-     "nummer": "88"
-    },
-    {
-     "anzahl": 4,
-     "name": "Lillie's Determination",
-     "set": "MEG",
-     "nummer": "119"
+     "name": "Meowth ex",
+     "set": "POR",
+     "nummer": "62"
     },
     {
      "anzahl": 3,
-     "name": "Cyrano",
-     "set": "SSP",
-     "nummer": "170"
+     "name": "Lillie's Determination",
+     "set": "MEG",
+     "nummer": "119"
     },
     {
      "anzahl": 3,
@@ -1434,22 +2274,22 @@
      "nummer": "114"
     },
     {
+     "anzahl": 2,
+     "name": "Black Belt's Training",
+     "set": "JTG",
+     "nummer": "143"
+    },
+    {
+     "anzahl": 1,
+     "name": "Cyrano",
+     "set": "SSP",
+     "nummer": "170"
+    },
+    {
      "anzahl": 1,
      "name": "Janine's Secret Art",
      "set": "PRE",
      "nummer": "112"
-    },
-    {
-     "anzahl": 1,
-     "name": "Judge",
-     "set": "POR",
-     "nummer": "76"
-    },
-    {
-     "anzahl": 1,
-     "name": "Black Belt's Training",
-     "set": "JTG",
-     "nummer": "143"
     },
     {
      "anzahl": 4,
@@ -1458,7 +2298,7 @@
      "nummer": "144"
     },
     {
-     "anzahl": 4,
+     "anzahl": 3,
      "name": "Poké Pad",
      "set": "POR",
      "nummer": "81"
@@ -1470,31 +2310,49 @@
      "nummer": "153"
     },
     {
-     "anzahl": 3,
-     "name": "Ultra Ball",
-     "set": "MEG",
-     "nummer": "131"
-    },
-    {
      "anzahl": 2,
      "name": "Night Stretcher",
      "set": "ASC",
      "nummer": "196"
     },
     {
-     "anzahl": 1,
-     "name": "Unfair Stamp",
-     "set": "TWM",
-     "nummer": "165"
+     "anzahl": 2,
+     "name": "Ultra Ball",
+     "set": "MEG",
+     "nummer": "131"
     },
     {
      "anzahl": 1,
+     "name": "Special Red Card",
+     "set": "CRI",
+     "nummer": "82"
+    },
+    {
+     "anzahl": 1,
+     "name": "Secret Box",
+     "set": "TWM",
+     "nummer": "163"
+    },
+    {
+     "anzahl": 1,
+     "name": "Tool Scrapper",
+     "set": "ASC",
+     "nummer": "212"
+    },
+    {
+     "anzahl": 2,
      "name": "Binding Mochi",
      "set": "PRE",
      "nummer": "95"
     },
     {
-     "anzahl": 2,
+     "anzahl": 1,
+     "name": "Custom Vest",
+     "set": "DLR",
+     "nummer": "91"
+    },
+    {
+     "anzahl": 1,
      "name": "N's Castle",
      "set": "JTG",
      "nummer": "152"
@@ -1506,334 +2364,16 @@
      "nummer": "177"
     },
     {
-     "anzahl": 8,
+     "anzahl": 1,
+     "name": "Risky Ruins",
+     "set": "MEG",
+     "nummer": "127"
+    },
+    {
+     "anzahl": 9,
      "name": "Darkness Energy",
      "set": "MEE",
      "nummer": "15"
-    }
-   ]
-  },
-  {
-   "archetyp": "Festival Lead",
-   "tier": 2,
-   "quelle": "city-league",
-   "turnier": "City League (JP)",
-   "turnier_id": "5297",
-   "datum": "2026-11-15",
-   "platz": 1,
-   "spieler": "クルミ",
-   "archetyp_liste": "Festival Lead",
-   "titel": {
-    "name": "Applin",
-    "set": "SCR",
-    "nummer": "12"
-   },
-   "karten": [
-    {
-     "anzahl": 4,
-     "name": "Applin",
-     "set": "SCR",
-     "nummer": "12"
-    },
-    {
-     "anzahl": 3,
-     "name": "Dipplin",
-     "set": "TWM",
-     "nummer": "18"
-    },
-    {
-     "anzahl": 4,
-     "name": "Grookey",
-     "set": "TWM",
-     "nummer": "14"
-    },
-    {
-     "anzahl": 4,
-     "name": "Thwackey",
-     "set": "TWM",
-     "nummer": "15"
-    },
-    {
-     "anzahl": 2,
-     "name": "Goldeen",
-     "set": "TWM",
-     "nummer": "44"
-    },
-    {
-     "anzahl": 1,
-     "name": "Seaking",
-     "set": "PRE",
-     "nummer": "21"
-    },
-    {
-     "anzahl": 1,
-     "name": "Rellor",
-     "set": "TEF",
-     "nummer": "23"
-    },
-    {
-     "anzahl": 1,
-     "name": "Rabsca",
-     "set": "TEF",
-     "nummer": "24"
-    },
-    {
-     "anzahl": 1,
-     "name": "Shaymin",
-     "set": "DRI",
-     "nummer": "10"
-    },
-    {
-     "anzahl": 4,
-     "name": "Lillie's Determination",
-     "set": "MEG",
-     "nummer": "119"
-    },
-    {
-     "anzahl": 2,
-     "name": "Boss's Orders",
-     "set": "MEG",
-     "nummer": "114"
-    },
-    {
-     "anzahl": 2,
-     "name": "Gladion's Final Battle",
-     "set": "PBL",
-     "nummer": "77"
-    },
-    {
-     "anzahl": 1,
-     "name": "Kieran",
-     "set": "TWM",
-     "nummer": "154"
-    },
-    {
-     "anzahl": 4,
-     "name": "Poké Pad",
-     "set": "POR",
-     "nummer": "81"
-    },
-    {
-     "anzahl": 4,
-     "name": "Buddy-Buddy Poffin",
-     "set": "TEF",
-     "nummer": "144"
-    },
-    {
-     "anzahl": 3,
-     "name": "Ultra Ball",
-     "set": "MEG",
-     "nummer": "131"
-    },
-    {
-     "anzahl": 2,
-     "name": "Bug Catching Set",
-     "set": "TWM",
-     "nummer": "143"
-    },
-    {
-     "anzahl": 1,
-     "name": "Night Stretcher",
-     "set": "ASC",
-     "nummer": "196"
-    },
-    {
-     "anzahl": 1,
-     "name": "Sacred Ash",
-     "set": "DRI",
-     "nummer": "168"
-    },
-    {
-     "anzahl": 1,
-     "name": "Tool Scrapper",
-     "set": "ASC",
-     "nummer": "212"
-    },
-    {
-     "anzahl": 1,
-     "name": "Secret Box",
-     "set": "TWM",
-     "nummer": "163"
-    },
-    {
-     "anzahl": 2,
-     "name": "Brave Bangle",
-     "set": "WHT",
-     "nummer": "80"
-    },
-    {
-     "anzahl": 2,
-     "name": "Air Balloon",
-     "set": "ASC",
-     "nummer": "181"
-    },
-    {
-     "anzahl": 4,
-     "name": "Festival Grounds",
-     "set": "TWM",
-     "nummer": "149"
-    },
-    {
-     "anzahl": 5,
-     "name": "Grass Energy",
-     "set": "MEE",
-     "nummer": "9"
-    }
-   ]
-  },
-  {
-   "archetyp": "Alakazam Dudunsparce",
-   "tier": 3,
-   "quelle": "city-league",
-   "turnier": "City League (JP)",
-   "turnier_id": "5243",
-   "datum": "2026-11-08",
-   "platz": 1,
-   "spieler": "詩歌",
-   "archetyp_liste": "Alakazam Dudunsparce",
-   "titel": {
-    "name": "Alakazam",
-    "set": "MEG",
-    "nummer": "56"
-   },
-   "karten": [
-    {
-     "anzahl": 4,
-     "name": "Abra",
-     "set": "MEG",
-     "nummer": "54"
-    },
-    {
-     "anzahl": 4,
-     "name": "Kadabra",
-     "set": "MEG",
-     "nummer": "55"
-    },
-    {
-     "anzahl": 3,
-     "name": "Alakazam",
-     "set": "MEG",
-     "nummer": "56"
-    },
-    {
-     "anzahl": 3,
-     "name": "Dunsparce",
-     "set": "JTG",
-     "nummer": "120"
-    },
-    {
-     "anzahl": 2,
-     "name": "Dudunsparce",
-     "set": "TEF",
-     "nummer": "129"
-    },
-    {
-     "anzahl": 2,
-     "name": "Lillie's Clefairy ex",
-     "set": "JTG",
-     "nummer": "56"
-    },
-    {
-     "anzahl": 1,
-     "name": "Genesect",
-     "set": "SFA",
-     "nummer": "40"
-    },
-    {
-     "anzahl": 1,
-     "name": "Shaymin",
-     "set": "DRI",
-     "nummer": "10"
-    },
-    {
-     "anzahl": 1,
-     "name": "Fezandipiti ex",
-     "set": "ASC",
-     "nummer": "142"
-    },
-    {
-     "anzahl": 4,
-     "name": "Hilda",
-     "set": "WHT",
-     "nummer": "84"
-    },
-    {
-     "anzahl": 4,
-     "name": "Dawn",
-     "set": "PFL",
-     "nummer": "87"
-    },
-    {
-     "anzahl": 2,
-     "name": "Boss's Orders",
-     "set": "MEG",
-     "nummer": "114"
-    },
-    {
-     "anzahl": 4,
-     "name": "Buddy-Buddy Poffin",
-     "set": "TEF",
-     "nummer": "144"
-    },
-    {
-     "anzahl": 4,
-     "name": "Poké Pad",
-     "set": "POR",
-     "nummer": "81"
-    },
-    {
-     "anzahl": 3,
-     "name": "Wondrous Patch",
-     "set": "PFL",
-     "nummer": "94"
-    },
-    {
-     "anzahl": 3,
-     "name": "Rare Candy",
-     "set": "MEG",
-     "nummer": "125"
-    },
-    {
-     "anzahl": 1,
-     "name": "Sacred Ash",
-     "set": "DRI",
-     "nummer": "168"
-    },
-    {
-     "anzahl": 3,
-     "name": "Lillie's Pearl",
-     "set": "JTG",
-     "nummer": "151"
-    },
-    {
-     "anzahl": 3,
-     "name": "Battle Cage",
-     "set": "PFL",
-     "nummer": "85"
-    },
-    {
-     "anzahl": 4,
-     "name": "Telepathic Psychic Energy",
-     "set": "POR",
-     "nummer": "88"
-    },
-    {
-     "anzahl": 2,
-     "name": "Psychic Energy",
-     "set": "MEE",
-     "nummer": "13"
-    },
-    {
-     "anzahl": 1,
-     "name": "Mist Energy",
-     "set": "TEF",
-     "nummer": "161"
-    },
-    {
-     "anzahl": 1,
-     "name": "Enriching Energy",
-     "set": "SSP",
-     "nummer": "191"
     }
    ]
   },
@@ -1842,10 +2382,10 @@
    "tier": 3,
    "quelle": "city-league",
    "turnier": "City League (JP)",
-   "turnier_id": "5283",
-   "datum": "2026-11-15",
+   "turnier_id": "5376",
+   "datum": "2026-12-06",
    "platz": 1,
-   "spieler": "やまだい",
+   "spieler": "ツヴァイ",
    "archetyp_liste": "Banette Dudunsparce",
    "titel": {
     "name": "Banette",
@@ -1860,7 +2400,7 @@
      "nummer": "33"
     },
     {
-     "anzahl": 4,
+     "anzahl": 3,
      "name": "Banette",
      "set": "PBL",
      "nummer": "34"
@@ -1909,12 +2449,6 @@
     },
     {
      "anzahl": 1,
-     "name": "Latias ex",
-     "set": "SSP",
-     "nummer": "76"
-    },
-    {
-     "anzahl": 1,
      "name": "Bloodmoon Ursaluna ex",
      "set": "TWM",
      "nummer": "141"
@@ -1926,22 +2460,22 @@
      "nummer": "119"
     },
     {
-     "anzahl": 4,
-     "name": "Boss's Orders",
-     "set": "MEG",
-     "nummer": "114"
-    },
-    {
      "anzahl": 3,
      "name": "Gwynn",
      "set": "PBL",
      "nummer": "78"
     },
     {
+     "anzahl": 3,
+     "name": "Boss's Orders",
+     "set": "MEG",
+     "nummer": "114"
+    },
+    {
      "anzahl": 1,
-     "name": "Naveen",
-     "set": "POR",
-     "nummer": "79"
+     "name": "Explorer's Guidance",
+     "set": "TEF",
+     "nummer": "147"
     },
     {
      "anzahl": 4,
@@ -1968,6 +2502,24 @@
      "nummer": "196"
     },
     {
+     "anzahl": 2,
+     "name": "Pokégear 3.0",
+     "set": "SVI",
+     "nummer": "186"
+    },
+    {
+     "anzahl": 1,
+     "name": "Special Red Card",
+     "set": "CRI",
+     "nummer": "82"
+    },
+    {
+     "anzahl": 1,
+     "name": "Switch",
+     "set": "MEG",
+     "nummer": "130"
+    },
+    {
      "anzahl": 3,
      "name": "Prism Tower",
      "set": "CRI",
@@ -1980,7 +2532,7 @@
      "nummer": "88"
     },
     {
-     "anzahl": 3,
+     "anzahl": 2,
      "name": "Psychic Energy",
      "set": "MEE",
      "nummer": "13"
@@ -1994,80 +2546,80 @@
    ]
   },
   {
-   "archetyp": "Mega Kangaskhan Mega Rayquaza",
+   "archetyp": "Seaking Festival Lead",
    "tier": 3,
    "quelle": "city-league",
    "turnier": "City League (JP)",
-   "turnier_id": "5290",
-   "datum": "2026-11-15",
+   "turnier_id": "5332",
+   "datum": "2026-12-05",
    "platz": 1,
-   "spieler": "ジン",
-   "archetyp_liste": "Mega Kangaskhan Mega Rayquaza",
+   "spieler": "だらる",
+   "archetyp_liste": "Seaking Festival Lead",
    "titel": {
-    "name": "Mega Kangaskhan ex",
-    "set": "MEG",
-    "nummer": "104"
+    "name": "Seaking",
+    "set": "PRE",
+    "nummer": "21"
    },
    "karten": [
     {
      "anzahl": 4,
-     "name": "Mega Kangaskhan ex",
-     "set": "MEG",
-     "nummer": "104"
+     "name": "Grookey",
+     "set": "TWM",
+     "nummer": "14"
     },
     {
      "anzahl": 3,
-     "name": "Mega Rayquaza ex",
-     "set": "DLR",
-     "nummer": "84"
+     "name": "Thwackey",
+     "set": "TWM",
+     "nummer": "15"
     },
     {
-     "anzahl": 2,
-     "name": "Talonflame ex",
-     "set": "DLR",
-     "nummer": "88"
+     "anzahl": 3,
+     "name": "Goldeen",
+     "set": "TWM",
+     "nummer": "44"
     },
     {
-     "anzahl": 2,
-     "name": "Latias ex",
-     "set": "SSP",
-     "nummer": "76"
-    },
-    {
-     "anzahl": 2,
-     "name": "Meowth ex",
-     "set": "POR",
-     "nummer": "62"
-    },
-    {
-     "anzahl": 2,
-     "name": "Eevee ex",
+     "anzahl": 3,
+     "name": "Seaking",
      "set": "PRE",
-     "nummer": "75"
+     "nummer": "21"
+    },
+    {
+     "anzahl": 2,
+     "name": "Applin",
+     "set": "TWM",
+     "nummer": "126"
+    },
+    {
+     "anzahl": 2,
+     "name": "Dipplin",
+     "set": "TWM",
+     "nummer": "18"
     },
     {
      "anzahl": 1,
-     "name": "Fezandipiti ex",
+     "name": "Psyduck",
      "set": "ASC",
-     "nummer": "142"
-    },
-    {
-     "anzahl": 1,
-     "name": "Jolteon ex",
-     "set": "PRE",
-     "nummer": "30"
-    },
-    {
-     "anzahl": 1,
-     "name": "Ethan's Ho-Oh ex",
-     "set": "DRI",
      "nummer": "39"
     },
     {
+     "anzahl": 1,
+     "name": "Shaymin",
+     "set": "DRI",
+     "nummer": "10"
+    },
+    {
+     "anzahl": 4,
+     "name": "Lillie's Determination",
+     "set": "MEG",
+     "nummer": "119"
+    },
+    {
      "anzahl": 3,
-     "name": "Cyrano",
-     "set": "SSP",
-     "nummer": "170"
+     "name": "Gladion's Final Battle",
+     "set": "PBL",
+     "nummer": "77"
     },
     {
      "anzahl": 2,
@@ -2076,184 +2628,22 @@
      "nummer": "114"
     },
     {
-     "anzahl": 2,
-     "name": "Crispin",
-     "set": "SCR",
-     "nummer": "133"
+     "anzahl": 1,
+     "name": "Dawn",
+     "set": "PFL",
+     "nummer": "87"
     },
     {
-     "anzahl": 1,
-     "name": "Lillie's Determination",
-     "set": "MEG",
-     "nummer": "119"
-    },
-    {
-     "anzahl": 1,
-     "name": "Judge",
-     "set": "POR",
-     "nummer": "76"
-    },
-    {
-     "anzahl": 1,
-     "name": "Ciphermaniac's Codebreaking",
+     "anzahl": 4,
+     "name": "Buddy-Buddy Poffin",
      "set": "TEF",
-     "nummer": "145"
+     "nummer": "144"
     },
     {
      "anzahl": 4,
      "name": "Ultra Ball",
      "set": "MEG",
      "nummer": "131"
-    },
-    {
-     "anzahl": 4,
-     "name": "Glass Trumpet",
-     "set": "SCR",
-     "nummer": "135"
-    },
-    {
-     "anzahl": 1,
-     "name": "Adventure Lantern",
-     "set": "DLR",
-     "nummer": "90"
-    },
-    {
-     "anzahl": 1,
-     "name": "Switch",
-     "set": "MEG",
-     "nummer": "130"
-    },
-    {
-     "anzahl": 1,
-     "name": "Special Red Card",
-     "set": "CRI",
-     "nummer": "82"
-    },
-    {
-     "anzahl": 1,
-     "name": "Unfair Stamp",
-     "set": "TWM",
-     "nummer": "165"
-    },
-    {
-     "anzahl": 2,
-     "name": "Legendary Pyroduct",
-     "set": "DLR",
-     "nummer": "94"
-    },
-    {
-     "anzahl": 2,
-     "name": "Legendary Pyroduct",
-     "set": "DLR",
-     "nummer": "93"
-    },
-    {
-     "anzahl": 3,
-     "name": "Area Zero Underdepths",
-     "set": "SCR",
-     "nummer": "131"
-    },
-    {
-     "anzahl": 7,
-     "name": "Fire Energy",
-     "set": "MEE",
-     "nummer": "10"
-    },
-    {
-     "anzahl": 6,
-     "name": "Lightning Energy",
-     "set": "MEE",
-     "nummer": "12"
-    }
-   ]
-  },
-  {
-   "archetyp": "Mega Lucario Dudunsparce",
-   "tier": 3,
-   "quelle": "city-league",
-   "turnier": "City League (JP)",
-   "turnier_id": "5264",
-   "datum": "2026-11-15",
-   "platz": 1,
-   "spieler": "りょしゅ",
-   "archetyp_liste": "Mega Lucario Dudunsparce",
-   "titel": {
-    "name": "Mega Lucario ex",
-    "set": "MEG",
-    "nummer": "77"
-   },
-   "karten": [
-    {
-     "anzahl": 4,
-     "name": "Riolu",
-     "set": "PRE",
-     "nummer": "50"
-    },
-    {
-     "anzahl": 3,
-     "name": "Mega Lucario ex",
-     "set": "MEG",
-     "nummer": "77"
-    },
-    {
-     "anzahl": 2,
-     "name": "Dunsparce",
-     "set": "JTG",
-     "nummer": "120"
-    },
-    {
-     "anzahl": 2,
-     "name": "Dudunsparce",
-     "set": "TEF",
-     "nummer": "129"
-    },
-    {
-     "anzahl": 1,
-     "name": "Dudunsparce ex",
-     "set": "JTG",
-     "nummer": "121"
-    },
-    {
-     "anzahl": 2,
-     "name": "Solrock",
-     "set": "MEG",
-     "nummer": "75"
-    },
-    {
-     "anzahl": 2,
-     "name": "Lunatone",
-     "set": "MEG",
-     "nummer": "74"
-    },
-    {
-     "anzahl": 4,
-     "name": "Boss's Orders",
-     "set": "MEG",
-     "nummer": "114"
-    },
-    {
-     "anzahl": 4,
-     "name": "Lillie's Determination",
-     "set": "MEG",
-     "nummer": "119"
-    },
-    {
-     "anzahl": 2,
-     "name": "Judge",
-     "set": "POR",
-     "nummer": "76"
-    },
-    {
-     "anzahl": 1,
-     "name": "Hilda",
-     "set": "WHT",
-     "nummer": "84"
-    },
-    {
-     "anzahl": 4,
-     "name": "Fighting Gong",
-     "set": "MEG",
-     "nummer": "116"
     },
     {
      "anzahl": 4,
@@ -2262,65 +2652,65 @@
      "nummer": "81"
     },
     {
+     "anzahl": 1,
+     "name": "Secret Box",
+     "set": "TWM",
+     "nummer": "163"
+    },
+    {
+     "anzahl": 1,
+     "name": "Sacred Ash",
+     "set": "DRI",
+     "nummer": "168"
+    },
+    {
+     "anzahl": 1,
+     "name": "Hand Trimmer",
+     "set": "TEF",
+     "nummer": "150"
+    },
+    {
+     "anzahl": 3,
+     "name": "Brave Bangle",
+     "set": "WHT",
+     "nummer": "80"
+    },
+    {
+     "anzahl": 2,
+     "name": "Air Balloon",
+     "set": "ASC",
+     "nummer": "181"
+    },
+    {
      "anzahl": 4,
-     "name": "Premium Power Pro",
-     "set": "MEG",
-     "nummer": "124"
+     "name": "Festival Grounds",
+     "set": "TWM",
+     "nummer": "149"
+    },
+    {
+     "anzahl": 4,
+     "name": "Mist Energy",
+     "set": "TEF",
+     "nummer": "161"
     },
     {
      "anzahl": 3,
-     "name": "Ultra Ball",
-     "set": "MEG",
-     "nummer": "131"
-    },
-    {
-     "anzahl": 3,
-     "name": "Buddy-Buddy Poffin",
-     "set": "TEF",
-     "nummer": "144"
-    },
-    {
-     "anzahl": 1,
-     "name": "Switch",
-     "set": "MEG",
-     "nummer": "130"
-    },
-    {
-     "anzahl": 1,
-     "name": "Prime Catcher",
-     "set": "TEF",
-     "nummer": "157"
-    },
-    {
-     "anzahl": 2,
-     "name": "Gravity Mountain",
-     "set": "SSP",
-     "nummer": "177"
-    },
-    {
-     "anzahl": 9,
-     "name": "Fighting Energy",
-     "set": "MEE",
-     "nummer": "14"
-    },
-    {
-     "anzahl": 2,
-     "name": "Rocky Fighting Energy",
+     "name": "Growing Grass Energy",
      "set": "POR",
-     "nummer": "87"
+     "nummer": "86"
     }
    ]
   },
   {
-   "archetyp": "Zoroark Pecharunt",
+   "archetyp": "N's Zoroark",
    "tier": 3,
    "quelle": "city-league",
    "turnier": "City League (JP)",
-   "turnier_id": "5206",
-   "datum": "2026-11-07",
-   "platz": 1,
-   "spieler": "クリスタル",
-   "archetyp_liste": "Zoroark Pecharunt",
+   "turnier_id": "5381",
+   "datum": "2026-12-06",
+   "platz": 2,
+   "spieler": "たかしん",
+   "archetyp_liste": "N's Zoroark",
    "titel": {
     "name": "N's Zoroark ex",
     "set": "JTG",
@@ -2346,10 +2736,16 @@
      "nummer": "155"
     },
     {
-     "anzahl": 2,
-     "name": "Pecharunt ex",
-     "set": "SFA",
-     "nummer": "39"
+     "anzahl": 1,
+     "name": "N's Darumaka",
+     "set": "JTG",
+     "nummer": "26"
+    },
+    {
+     "anzahl": 1,
+     "name": "N's Darmanitan",
+     "set": "JTG",
+     "nummer": "27"
     },
     {
      "anzahl": 1,
@@ -2359,27 +2755,33 @@
     },
     {
      "anzahl": 1,
+     "name": "Fezandipiti ex",
+     "set": "ASC",
+     "nummer": "142"
+    },
+    {
+     "anzahl": 1,
      "name": "Munkidori",
      "set": "TWM",
      "nummer": "95"
     },
     {
      "anzahl": 1,
+     "name": "Pecharunt ex",
+     "set": "SFA",
+     "nummer": "39"
+    },
+    {
+     "anzahl": 1,
+     "name": "Budew",
+     "set": "ASC",
+     "nummer": "16"
+    },
+    {
+     "anzahl": 1,
      "name": "Tatsugiri",
      "set": "TWM",
      "nummer": "131"
-    },
-    {
-     "anzahl": 1,
-     "name": "Yveltal",
-     "set": "MEG",
-     "nummer": "88"
-    },
-    {
-     "anzahl": 1,
-     "name": "Fezandipiti ex",
-     "set": "ASC",
-     "nummer": "142"
     },
     {
      "anzahl": 4,
@@ -2394,16 +2796,16 @@
      "nummer": "114"
     },
     {
-     "anzahl": 3,
+     "anzahl": 2,
      "name": "Cyrano",
      "set": "SSP",
      "nummer": "170"
     },
     {
      "anzahl": 1,
-     "name": "Judge",
-     "set": "POR",
-     "nummer": "76"
+     "name": "Janine's Secret Art",
+     "set": "PRE",
+     "nummer": "112"
     },
     {
      "anzahl": 1,
@@ -2418,19 +2820,19 @@
      "nummer": "144"
     },
     {
-     "anzahl": 4,
-     "name": "Poké Pad",
-     "set": "POR",
-     "nummer": "81"
-    },
-    {
      "anzahl": 3,
      "name": "N's PP Up",
      "set": "JTG",
      "nummer": "153"
     },
     {
-     "anzahl": 2,
+     "anzahl": 3,
+     "name": "Poké Pad",
+     "set": "POR",
+     "nummer": "81"
+    },
+    {
+     "anzahl": 3,
      "name": "Ultra Ball",
      "set": "MEG",
      "nummer": "131"
@@ -2443,21 +2845,33 @@
     },
     {
      "anzahl": 1,
-     "name": "Unfair Stamp",
-     "set": "TWM",
-     "nummer": "165"
+     "name": "Special Red Card",
+     "set": "CRI",
+     "nummer": "82"
     },
     {
-     "anzahl": 2,
+     "anzahl": 1,
+     "name": "Tool Scrapper",
+     "set": "ASC",
+     "nummer": "212"
+    },
+    {
+     "anzahl": 1,
      "name": "Binding Mochi",
      "set": "PRE",
      "nummer": "95"
     },
     {
+     "anzahl": 1,
+     "name": "Hero's Cape",
+     "set": "TEF",
+     "nummer": "152"
+    },
+    {
      "anzahl": 2,
-     "name": "Team Rocket's Watchtower",
-     "set": "DRI",
-     "nummer": "180"
+     "name": "N's Castle",
+     "set": "JTG",
+     "nummer": "152"
     },
     {
      "anzahl": 1,
@@ -2466,193 +2880,7 @@
      "nummer": "177"
     },
     {
-     "anzahl": 9,
-     "name": "Darkness Energy",
-     "set": "MEE",
-     "nummer": "15"
-    }
-   ]
-  },
-  {
-   "archetyp": "Garchomp Roserade",
-   "tier": 3,
-   "quelle": "city-league",
-   "turnier": "City League (JP)",
-   "turnier_id": "5245",
-   "datum": "2026-11-08",
-   "platz": 1,
-   "spieler": "反鈴",
-   "archetyp_liste": "Garchomp Roserade",
-   "titel": {
-    "name": "Cynthia's Garchomp ex",
-    "set": "DRI",
-    "nummer": "104"
-   },
-   "karten": [
-    {
-     "anzahl": 4,
-     "name": "Cynthia's Gible",
-     "set": "DRI",
-     "nummer": "102"
-    },
-    {
-     "anzahl": 4,
-     "name": "Cynthia's Gabite",
-     "set": "DRI",
-     "nummer": "103"
-    },
-    {
-     "anzahl": 3,
-     "name": "Cynthia's Garchomp ex",
-     "set": "DRI",
-     "nummer": "104"
-    },
-    {
-     "anzahl": 3,
-     "name": "Cynthia's Roselia",
-     "set": "DRI",
-     "nummer": "7"
-    },
-    {
-     "anzahl": 3,
-     "name": "Cynthia's Roserade",
-     "set": "DRI",
-     "nummer": "8"
-    },
-    {
-     "anzahl": 1,
-     "name": "Cynthia's Spiritomb",
-     "set": "DRI",
-     "nummer": "129"
-    },
-    {
-     "anzahl": 1,
-     "name": "Tatsugiri",
-     "set": "TWM",
-     "nummer": "131"
-    },
-    {
-     "anzahl": 1,
-     "name": "Munkidori",
-     "set": "TWM",
-     "nummer": "95"
-    },
-    {
-     "anzahl": 4,
-     "name": "Lillie's Determination",
-     "set": "MEG",
-     "nummer": "119"
-    },
-    {
-     "anzahl": 3,
-     "name": "Boss's Orders",
-     "set": "MEG",
-     "nummer": "114"
-    },
-    {
-     "anzahl": 1,
-     "name": "Team Rocket's Petrel",
-     "set": "DRI",
-     "nummer": "176"
-    },
-    {
-     "anzahl": 1,
-     "name": "Crispin",
-     "set": "SCR",
-     "nummer": "133"
-    },
-    {
-     "anzahl": 1,
-     "name": "Surfer",
-     "set": "SSP",
-     "nummer": "187"
-    },
-    {
-     "anzahl": 1,
-     "name": "Judge",
-     "set": "POR",
-     "nummer": "76"
-    },
-    {
-     "anzahl": 1,
-     "name": "Hilda",
-     "set": "WHT",
-     "nummer": "84"
-    },
-    {
-     "anzahl": 4,
-     "name": "Buddy-Buddy Poffin",
-     "set": "TEF",
-     "nummer": "144"
-    },
-    {
-     "anzahl": 3,
-     "name": "Poké Pad",
-     "set": "POR",
-     "nummer": "81"
-    },
-    {
-     "anzahl": 2,
-     "name": "Fighting Gong",
-     "set": "MEG",
-     "nummer": "116"
-    },
-    {
-     "anzahl": 2,
-     "name": "Premium Power Pro",
-     "set": "MEG",
-     "nummer": "124"
-    },
-    {
-     "anzahl": 1,
-     "name": "Night Stretcher",
-     "set": "ASC",
-     "nummer": "196"
-    },
-    {
-     "anzahl": 1,
-     "name": "Rare Candy",
-     "set": "MEG",
-     "nummer": "125"
-    },
-    {
-     "anzahl": 1,
-     "name": "Switch",
-     "set": "MEG",
-     "nummer": "130"
-    },
-    {
-     "anzahl": 1,
-     "name": "Secret Box",
-     "set": "TWM",
-     "nummer": "163"
-    },
-    {
-     "anzahl": 3,
-     "name": "Cynthia's Power Weight",
-     "set": "DRI",
-     "nummer": "162"
-    },
-    {
-     "anzahl": 1,
-     "name": "Forest of Vitality",
-     "set": "MEG",
-     "nummer": "117"
-    },
-    {
-     "anzahl": 4,
-     "name": "Rocky Fighting Energy",
-     "set": "POR",
-     "nummer": "87"
-    },
-    {
-     "anzahl": 3,
-     "name": "Fighting Energy",
-     "set": "MEE",
-     "nummer": "14"
-    },
-    {
-     "anzahl": 2,
+     "anzahl": 8,
      "name": "Darkness Energy",
      "set": "MEE",
      "nummer": "15"
@@ -2664,10 +2892,10 @@
    "tier": 3,
    "quelle": "city-league",
    "turnier": "City League (JP)",
-   "turnier_id": "5213",
-   "datum": "2026-11-07",
+   "turnier_id": "5360",
+   "datum": "2026-12-06",
    "platz": 1,
-   "spieler": "あかわいん",
+   "spieler": "パンやん",
    "archetyp_liste": "Mega Lucario Hariyama",
    "titel": {
     "name": "Mega Lucario ex",
@@ -2712,12 +2940,6 @@
      "nummer": "74"
     },
     {
-     "anzahl": 1,
-     "name": "Fezandipiti ex",
-     "set": "ASC",
-     "nummer": "142"
-    },
-    {
      "anzahl": 4,
      "name": "Lillie's Determination",
      "set": "MEG",
@@ -2731,21 +2953,15 @@
     },
     {
      "anzahl": 2,
-     "name": "Carmine",
-     "set": "TWM",
-     "nummer": "145"
-    },
-    {
-     "anzahl": 2,
      "name": "Boss's Orders",
      "set": "MEG",
      "nummer": "114"
     },
     {
-     "anzahl": 4,
-     "name": "Poké Pad",
-     "set": "POR",
-     "nummer": "81"
+     "anzahl": 1,
+     "name": "Surfer",
+     "set": "SSP",
+     "nummer": "187"
     },
     {
      "anzahl": 4,
@@ -2755,15 +2971,21 @@
     },
     {
      "anzahl": 4,
+     "name": "Premium Power Pro",
+     "set": "MEG",
+     "nummer": "124"
+    },
+    {
+     "anzahl": 4,
      "name": "Fighting Gong",
      "set": "MEG",
      "nummer": "116"
     },
     {
      "anzahl": 4,
-     "name": "Premium Power Pro",
-     "set": "MEG",
-     "nummer": "124"
+     "name": "Poké Pad",
+     "set": "POR",
+     "nummer": "81"
     },
     {
      "anzahl": 1,
@@ -2790,19 +3012,13 @@
      "nummer": "154"
     },
     {
-     "anzahl": 1,
+     "anzahl": 2,
      "name": "Gravity Mountain",
      "set": "SSP",
      "nummer": "177"
     },
     {
-     "anzahl": 1,
-     "name": "Team Rocket's Watchtower",
-     "set": "DRI",
-     "nummer": "180"
-    },
-    {
-     "anzahl": 10,
+     "anzahl": 12,
      "name": "Fighting Energy",
      "set": "MEE",
      "nummer": "14"
@@ -2810,308 +3026,134 @@
    ]
   },
   {
-   "archetyp": "Arboliva Ogerpon",
+   "archetyp": "Rocket's Honchkrow",
    "tier": 3,
    "quelle": "city-league",
    "turnier": "City League (JP)",
-   "turnier_id": "5300",
-   "datum": "2026-11-15",
+   "turnier_id": "5389",
+   "datum": "2026-12-06",
    "platz": 1,
-   "spieler": "tomato",
-   "archetyp_liste": "Arboliva Ogerpon",
+   "spieler": "パレス",
+   "archetyp_liste": "Rocket's Honchkrow",
    "titel": {
-    "name": "Arboliva ex",
-    "set": "DRI",
-    "nummer": "23"
+    "name": "Team Rocket's Honchkrow",
+    "set": "ASC",
+    "nummer": "127"
    },
    "karten": [
     {
      "anzahl": 4,
-     "name": "Teal Mask Ogerpon ex",
-     "set": "TWM",
-     "nummer": "25"
-    },
-    {
-     "anzahl": 2,
-     "name": "Smoliv",
+     "name": "Team Rocket's Murkrow",
      "set": "DRI",
-     "nummer": "21"
+     "nummer": "127"
     },
     {
-     "anzahl": 2,
-     "name": "Dolliv",
-     "set": "DRI",
-     "nummer": "22"
-    },
-    {
-     "anzahl": 2,
-     "name": "Arboliva ex",
-     "set": "DRI",
-     "nummer": "23"
-    },
-    {
-     "anzahl": 2,
-     "name": "Chikorita",
-     "set": "MEG",
-     "nummer": "8"
-    },
-    {
-     "anzahl": 2,
-     "name": "Bayleef",
-     "set": "MEG",
-     "nummer": "9"
-    },
-    {
-     "anzahl": 2,
-     "name": "Meganium",
-     "set": "MEG",
-     "nummer": "10"
-    },
-    {
-     "anzahl": 2,
-     "name": "Budew",
+     "anzahl": 3,
+     "name": "Team Rocket's Honchkrow",
      "set": "ASC",
-     "nummer": "16"
+     "nummer": "127"
     },
     {
      "anzahl": 2,
-     "name": "Meowth ex",
-     "set": "POR",
-     "nummer": "62"
+     "name": "Team Rocket's Porygon",
+     "set": "DRI",
+     "nummer": "153"
     },
     {
      "anzahl": 1,
-     "name": "Tapu Bulu",
-     "set": "SFA",
-     "nummer": "6"
+     "name": "Team Rocket's Porygon2",
+     "set": "DRI",
+     "nummer": "154"
     },
     {
-     "anzahl": 1,
-     "name": "Fezandipiti ex",
-     "set": "ASC",
-     "nummer": "142"
+     "anzahl": 2,
+     "name": "Team Rocket's Articuno",
+     "set": "DRI",
+     "nummer": "51"
     },
     {
      "anzahl": 4,
-     "name": "Lillie's Determination",
-     "set": "MEG",
-     "nummer": "119"
-    },
-    {
-     "anzahl": 2,
-     "name": "Dawn",
-     "set": "PFL",
-     "nummer": "87"
-    },
-    {
-     "anzahl": 2,
-     "name": "Boss's Orders",
-     "set": "MEG",
-     "nummer": "114"
-    },
-    {
-     "anzahl": 1,
-     "name": "Lana's Aid",
-     "set": "TWM",
-     "nummer": "155"
-    },
-    {
-     "anzahl": 1,
-     "name": "Judge",
-     "set": "POR",
-     "nummer": "76"
+     "name": "Team Rocket's Ariana",
+     "set": "DRI",
+     "nummer": "171"
     },
     {
      "anzahl": 4,
-     "name": "Ultra Ball",
-     "set": "MEG",
-     "nummer": "131"
+     "name": "Team Rocket's Giovanni",
+     "set": "DRI",
+     "nummer": "174"
     },
     {
      "anzahl": 4,
-     "name": "Bug Catching Set",
-     "set": "TWM",
-     "nummer": "143"
+     "name": "Team Rocket's Petrel",
+     "set": "DRI",
+     "nummer": "176"
     },
     {
-     "anzahl": 2,
+     "anzahl": 4,
+     "name": "Team Rocket's Proton",
+     "set": "DRI",
+     "nummer": "177"
+    },
+    {
+     "anzahl": 4,
+     "name": "Team Rocket's Archer",
+     "set": "DRI",
+     "nummer": "170"
+    },
+    {
+     "anzahl": 4,
      "name": "Poké Pad",
      "set": "POR",
      "nummer": "81"
     },
     {
-     "anzahl": 1,
-     "name": "Unfair Stamp",
-     "set": "TWM",
-     "nummer": "165"
+     "anzahl": 4,
+     "name": "Roto-Stick",
+     "set": "PRE",
+     "nummer": "127"
     },
     {
-     "anzahl": 1,
+     "anzahl": 4,
+     "name": "Team Rocket's Transceiver",
+     "set": "DRI",
+     "nummer": "178"
+    },
+    {
+     "anzahl": 3,
      "name": "Night Stretcher",
      "set": "ASC",
      "nummer": "196"
     },
     {
-     "anzahl": 4,
-     "name": "Forest of Vitality",
-     "set": "MEG",
-     "nummer": "117"
-    },
-    {
-     "anzahl": 12,
-     "name": "Grass Energy",
-     "set": "MEE",
-     "nummer": "9"
-    }
-   ]
-  },
-  {
-   "archetyp": "Lopunny Dudunsparce",
-   "tier": 3,
-   "quelle": "city-league",
-   "turnier": "City League (JP)",
-   "turnier_id": "5250",
-   "datum": "2026-11-09",
-   "platz": 1,
-   "spieler": "つーみん",
-   "archetyp_liste": "Dudunsparce Mega Lopunny",
-   "titel": {
-    "name": "Mega Lopunny ex",
-    "set": "PFL",
-    "nummer": "84"
-   },
-   "karten": [
-    {
-     "anzahl": 4,
-     "name": "Dunsparce",
-     "set": "JTG",
-     "nummer": "120"
-    },
-    {
-     "anzahl": 3,
-     "name": "Dudunsparce",
-     "set": "TEF",
-     "nummer": "129"
-    },
-    {
      "anzahl": 1,
-     "name": "Dudunsparce ex",
-     "set": "JTG",
-     "nummer": "121"
-    },
-    {
-     "anzahl": 2,
-     "name": "Buneary",
-     "set": "MEG",
-     "nummer": "107"
-    },
-    {
-     "anzahl": 2,
-     "name": "Mega Lopunny ex",
-     "set": "PFL",
-     "nummer": "84"
-    },
-    {
-     "anzahl": 2,
-     "name": "Snorunt",
-     "set": "ASC",
-     "nummer": "46"
-    },
-    {
-     "anzahl": 2,
-     "name": "Mega Froslass ex",
-     "set": "ASC",
-     "nummer": "47"
-    },
-    {
-     "anzahl": 2,
-     "name": "Fan Rotom",
-     "set": "SCR",
-     "nummer": "118"
-    },
-    {
-     "anzahl": 1,
-     "name": "Psyduck",
-     "set": "ASC",
-     "nummer": "39"
-    },
-    {
-     "anzahl": 4,
-     "name": "Wally's Compassion",
-     "set": "MEG",
-     "nummer": "132"
-    },
-    {
-     "anzahl": 4,
-     "name": "Lillie's Determination",
-     "set": "MEG",
-     "nummer": "119"
-    },
-    {
-     "anzahl": 3,
-     "name": "Boss's Orders",
-     "set": "MEG",
-     "nummer": "114"
-    },
-    {
-     "anzahl": 3,
-     "name": "Hilda",
-     "set": "WHT",
-     "nummer": "84"
-    },
-    {
-     "anzahl": 4,
-     "name": "Buddy-Buddy Poffin",
-     "set": "TEF",
-     "nummer": "144"
-    },
-    {
-     "anzahl": 4,
-     "name": "Poké Pad",
-     "set": "POR",
-     "nummer": "81"
-    },
-    {
-     "anzahl": 3,
      "name": "Pokégear 3.0",
      "set": "SVI",
      "nummer": "186"
     },
     {
-     "anzahl": 3,
-     "name": "Ultra Ball",
-     "set": "MEG",
-     "nummer": "131"
-    },
-    {
-     "anzahl": 2,
-     "name": "Air Balloon",
-     "set": "ASC",
-     "nummer": "181"
-    },
-    {
      "anzahl": 1,
-     "name": "Hero's Cape",
-     "set": "TEF",
-     "nummer": "152"
+     "name": "Miracle Headset",
+     "set": "SSP",
+     "nummer": "183"
     },
     {
      "anzahl": 3,
-     "name": "Battle Cage",
-     "set": "PFL",
-     "nummer": "85"
+     "name": "Team Rocket's Factory",
+     "set": "DRI",
+     "nummer": "173"
     },
     {
      "anzahl": 4,
-     "name": "Mist Energy",
-     "set": "TEF",
-     "nummer": "161"
+     "name": "Team Rocket's Energy",
+     "set": "DRI",
+     "nummer": "182"
     },
     {
-     "anzahl": 3,
-     "name": "Bubbly Water Energy",
-     "set": "CRI",
-     "nummer": "84"
+     "anzahl": 4,
+     "name": "Ignition Energy",
+     "set": "WHT",
+     "nummer": "86"
     }
    ]
   },
@@ -3120,10 +3162,10 @@
    "tier": 3,
    "quelle": "city-league",
    "turnier": "City League (JP)",
-   "turnier_id": "5237",
-   "datum": "2026-11-08",
+   "turnier_id": "5350",
+   "datum": "2026-12-05",
    "platz": 1,
-   "spieler": "やました",
+   "spieler": "ヒロ",
    "archetyp_liste": "Mega Lucario Solrock",
    "titel": {
     "name": "Mega Lucario ex",
@@ -3138,7 +3180,7 @@
      "nummer": "76"
     },
     {
-     "anzahl": 4,
+     "anzahl": 3,
      "name": "Mega Lucario ex",
      "set": "MEG",
      "nummer": "77"
@@ -3157,24 +3199,6 @@
     },
     {
      "anzahl": 1,
-     "name": "Makuhita",
-     "set": "MEG",
-     "nummer": "72"
-    },
-    {
-     "anzahl": 1,
-     "name": "Hariyama",
-     "set": "MEG",
-     "nummer": "73"
-    },
-    {
-     "anzahl": 1,
-     "name": "Fezandipiti ex",
-     "set": "ASC",
-     "nummer": "142"
-    },
-    {
-     "anzahl": 1,
      "name": "Meowth ex",
      "set": "POR",
      "nummer": "62"
@@ -3187,21 +3211,15 @@
     },
     {
      "anzahl": 3,
-     "name": "Judge",
-     "set": "POR",
-     "nummer": "76"
-    },
-    {
-     "anzahl": 3,
      "name": "Boss's Orders",
      "set": "MEG",
      "nummer": "114"
     },
     {
-     "anzahl": 1,
-     "name": "Team Rocket's Petrel",
-     "set": "DRI",
-     "nummer": "176"
+     "anzahl": 3,
+     "name": "Judge",
+     "set": "POR",
+     "nummer": "76"
     },
     {
      "anzahl": 4,
@@ -3229,9 +3247,9 @@
     },
     {
      "anzahl": 1,
-     "name": "Special Red Card",
-     "set": "CRI",
-     "nummer": "82"
+     "name": "Night Stretcher",
+     "set": "ASC",
+     "nummer": "196"
     },
     {
      "anzahl": 1,
@@ -3241,15 +3259,27 @@
     },
     {
      "anzahl": 1,
+     "name": "Secret Box",
+     "set": "TWM",
+     "nummer": "163"
+    },
+    {
+     "anzahl": 2,
      "name": "Air Balloon",
      "set": "ASC",
      "nummer": "181"
     },
     {
-     "anzahl": 1,
-     "name": "Maximum Belt",
-     "set": "TEF",
-     "nummer": "154"
+     "anzahl": 2,
+     "name": "Legendary Pyroduct",
+     "set": "DLR",
+     "nummer": "94"
+    },
+    {
+     "anzahl": 2,
+     "name": "Legendary Pyroduct",
+     "set": "DLR",
+     "nummer": "93"
     },
     {
      "anzahl": 2,
@@ -3258,13 +3288,13 @@
      "nummer": "177"
     },
     {
-     "anzahl": 9,
+     "anzahl": 10,
      "name": "Fighting Energy",
      "set": "MEE",
      "nummer": "14"
     },
     {
-     "anzahl": 2,
+     "anzahl": 1,
      "name": "Rocky Fighting Energy",
      "set": "POR",
      "nummer": "87"

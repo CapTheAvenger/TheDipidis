@@ -1,5 +1,13 @@
 [
   {
+    "tournament_id": "0083",
+    "tournament_name": "Regional Championship Las Vegas",
+    "tournament_date": "2026-12-04",
+    "tournament_type": "regional",
+    "country": "US",
+    "total_players": 2857
+  },
+  {
     "tournament_id": "0082",
     "tournament_name": "Regional Championship Stuttgart",
     "tournament_date": "2026-11-28",

@@ -3,12 +3,12 @@
     "urlPrefix": "https://r2.limitlesstcg.net/pokemon/gen9/",
     "urlSuffix": ".png",
     "description": "Maps current-meta archetype names to the sequence of Pokémon species/form identifiers that identify them visually. The helper getArchetypeIconUrls() resolves each array entry into a Limitless R2 icon URL. Add new archetypes or fix guesses as they surface; broken URLs are handled gracefully by the img onerror fallback in the UI.",
-    "lastScrapedAt": "2026-12-04T06:20:40",
+    "lastScrapedAt": "2026-12-08T06:24:54",
     "lastScrapedCount": 148,
     "lastBackfilledAt": "2026-05-05T13:19:27",
     "lastBackfillCount": 342,
     "lastHarvestedFrom": "city_league_archetype_scraper",
-    "lastHarvestedAt": "2026-11-20T10:09:50"
+    "lastHarvestedAt": "2026-12-08T06:17:47"
   },
   "archetypes": {
     "Dragapult": [
@@ -2546,6 +2546,110 @@
     ],
     "Meowscarada": [
       "meowscarada"
+    ],
+    "Mega Lucario-Z Dusknoir": [
+      "lucario-mega-z",
+      "dusknoir"
+    ],
+    "Metagross Mega Lucario-Z": [
+      "metagross",
+      "lucario-mega-z"
+    ],
+    "Mega Lucario-Z Blaziken": [
+      "lucario-mega-z",
+      "blaziken"
+    ],
+    "Mega Lucario-Z Metagross": [
+      "lucario-mega-z",
+      "metagross"
+    ],
+    "Azumarill Drakloak": [
+      "azumarill",
+      "drakloak"
+    ],
+    "Mega Lucario-Z Bastiodon": [
+      "lucario-mega-z",
+      "bastiodon"
+    ],
+    "Mega Lucario-Z Metang": [
+      "lucario-mega-z",
+      "metang"
+    ],
+    "Mega Lucario-Z Froslass": [
+      "lucario-mega-z",
+      "froslass"
+    ],
+    "Persian Meowth-Galar": [
+      "persian",
+      "meowth-galar"
+    ],
+    "Metagross Revavroom": [
+      "metagross",
+      "revavroom"
+    ],
+    "Mega Lucario Mega Lucario-Z": [
+      "lucario-mega",
+      "lucario-mega-z"
+    ],
+    "Azumarill Pikachu": [
+      "azumarill",
+      "pikachu"
+    ],
+    "Dusknoir Mega Lucario-Z": [
+      "dusknoir",
+      "lucario-mega-z"
+    ],
+    "Blissey Noctowl": [
+      "blissey",
+      "noctowl"
+    ],
+    "Mega Kangaskhan Mega Camerupt": [
+      "kangaskhan-mega",
+      "camerupt-mega"
+    ],
+    "Archaludon Mega Lucario-Z": [
+      "archaludon",
+      "lucario-mega-z"
+    ],
+    "Mega Sharpedo Mega Lucario-Z": [
+      "sharpedo-mega",
+      "lucario-mega-z"
+    ],
+    "Mew Mega Golurk": [
+      "mew",
+      "golurk-mega"
+    ],
+    "Mega Absol-Z Clefairy": [
+      "absol-mega-z",
+      "clefairy"
+    ],
+    "Greninja Mew": [
+      "greninja",
+      "mew"
+    ],
+    "Mega Absol-Z Mew": [
+      "absol-mega-z",
+      "mew"
+    ],
+    "Blaziken Mega Golisopod": [
+      "blaziken",
+      "golisopod-mega"
+    ],
+    "Mega Garchomp-Z Dragapult": [
+      "garchomp-mega-z",
+      "dragapult"
+    ],
+    "Mega Manectric Eelektross": [
+      "manectric-mega",
+      "eelektross"
+    ],
+    "Mega Kangaskhan Mega Latias": [
+      "kangaskhan-mega",
+      "latias-mega"
+    ],
+    "Persian Mega Starmie": [
+      "persian",
+      "starmie-mega"
     ]
   }
 }

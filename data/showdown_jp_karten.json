@@ -2,7 +2,7 @@
  "_meta": {
   "beschreibung": "Karten ohne internationalen Druck fuer TCG Showdown, inoffizielle englische Uebersetzung von limitlesstcg.com (cards/jp, translate=en). Erzeugt von scripts/showdown_jp_karten.py.",
   "quelle": "https://limitlesstcg.com/cards/jp/<SET>/<NR>?translate=en",
-  "anzahl": 7,
+  "anzahl": 9,
   "fehlend": []
  },
  "karten": [
@@ -108,6 +108,52 @@
    "cardType": "trainer",
    "trainerType": "stadium",
    "effect": "You must play 2 different Legendary Lava Cave cards at once. Both cards act as a single Stadium while in play. Evolution Pokémon in play have no Abilities.",
+   "manual": true
+  },
+  {
+   "id": "jp-m7-mega-lucario-z-ex-57",
+   "name": "Mega Lucario Z ex",
+   "setCode": "M7",
+   "number": "57",
+   "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_57_R_JP_LG.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 330,
+   "energyType": "metal",
+   "stage": 1,
+   "attacks": [
+    {
+     "name": "Dancing Fist",
+     "cost": "MM",
+     "damage": 120,
+     "damageText": "120+",
+     "effect": "If your opponent's Active Pokémon is a Pokémon ex, this attack does 120 more damage.",
+     "manual": true
+    }
+   ],
+   "ability": {
+    "name": "Wave Seeker",
+    "effect": "You may use this Ability once during your turn, if this Pokémon is in the Active Spot. Search your deck for a Supporter card and put it into your hand. Then, shuffle your deck.",
+    "manual": true
+   },
+   "weakness": "fire",
+   "resistance": "grass",
+   "retreatCost": "**",
+   "mechanic": "ex",
+   "mega": true
+  },
+  {
+   "id": "jp-m7-korrinas-determination-75",
+   "name": "Korrina's Determination",
+   "setCode": "M7",
+   "number": "75",
+   "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_75_R_JP_LG.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "trainer",
+   "trainerType": "supporter",
+   "effect": "During this turn, attacks used by your Mega Evolution Pokémon ex do 20 more damage to your opponent's Active Pokémon for each Prize card they have already taken.",
    "manual": true
   },
   {

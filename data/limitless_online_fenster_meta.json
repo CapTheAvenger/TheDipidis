@@ -1,11 +1,11 @@
 {
-  "fenster_von": "2026-11-20",
-  "fenster_bis": "2026-12-04",
+  "fenster_von": "2026-11-24",
+  "fenster_bis": "2026-12-08",
   "fenster_tage": 14,
-  "decks_im_fenster": 9284,
-  "decks_differenz_roh": 9297,
-  "vorfenster_von": null,
-  "nicht_im_fenster_entstanden": 14,
-  "decks_kumulativ": 18149,
-  "staende_vorhanden": 103
+  "decks_im_fenster": 9666,
+  "decks_differenz_roh": 9678,
+  "vorfenster_von": "2026-11-10",
+  "nicht_im_fenster_entstanden": 12,
+  "decks_kumulativ": 20672,
+  "staende_vorhanden": 104
 }

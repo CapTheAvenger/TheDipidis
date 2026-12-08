@@ -1,6 +1,6 @@
 {
   "quelle": "tournament_decklists_per_player",
-  "stand": "2026-12-04T06:58:31+00:00",
+  "stand": "2026-12-08T07:28:19+00:00",
   "schluessel": "<meta>_<jjjj-mm des tournament_date>; ohne Format: _unsorted",
   "meta_keys": [
     "TEF-30C",
@@ -8,7 +8,7 @@
     "TEF-DLR",
     "TEF-PBL"
   ],
-  "zeilen": 894288,
+  "zeilen": 961222,
   "auszuege": [
     {
       "schluessel": "TEF-30C_2026-09",
@@ -55,8 +55,8 @@
       "meta": "TEF-DLR",
       "monat": "2026-12",
       "datei": "tournament_decklists_per_player_TEF-DLR_2026-12.csv",
-      "zeilen": 35332,
-      "bytes": 8146685
+      "zeilen": 102266,
+      "bytes": 23163800
     },
     {
       "schluessel": "TEF-PBL_2026-08",

@@ -1,48 +1,48 @@
 {
- "erzeugt": "2026-12-04 06:59:55+00:00",
+ "erzeugt": "2026-12-08 07:29:54+00:00",
  "format": "TEF-DLR",
  "betriebsart": "A",
  "betriebsart_klartext": "Anker aus dem laufenden Format",
  "schrumpfung_k": 30,
- "feldkonversion_anker": 18.26,
+ "feldkonversion_anker": 18.27,
  "anker": [
-  {
-   "id": "0081",
-   "name": "International Championship São Paulo",
-   "datum": "2026-11-20",
-   "spieler": 2638
-  },
   {
    "id": "0082",
    "name": "Regional Championship Stuttgart",
    "datum": "2026-11-28",
    "spieler": 2692
+  },
+  {
+   "id": "0083",
+   "name": "Regional Championship Las Vegas",
+   "datum": "2026-12-04",
+   "spieler": 2857
   }
  ],
- "ankerspieler_gesamt": 5330,
+ "ankerspieler_gesamt": 5549,
  "online_abdeckung": {
-  "schnappschuss": "2026-12-04",
-  "anteil_unbekannt": 2.34,
+  "schnappschuss": "2026-12-08",
+  "anteil_unbekannt": 1.43,
   "groesste_unbekannte": [
    {
-    "deck": "Mega Darkrai",
-    "anteil": 0.26
-   },
-   {
     "deck": "Hydreigon",
-    "anteil": 0.21
+    "anteil": 0.23
    },
    {
-    "deck": "Mega Zygarde",
+    "deck": "Mega Manectric",
     "anteil": 0.17
    },
    {
-    "deck": "Yanmega",
-    "anteil": 0.14
+    "deck": "Blaziken",
+    "anteil": 0.12
    },
    {
-    "deck": "Hop's Zacian",
-    "anteil": 0.11
+    "deck": "Lillie's Clefairy",
+    "anteil": 0.09
+   },
+   {
+    "deck": "Dragapult Iron Thorns",
+    "anteil": 0.07
    }
   ]
  },
@@ -50,293 +50,293 @@
  "empfehlung": {
   "deck": "Crustle",
   "schluessel": "crustle",
-  "ankerspieler": 170,
-  "day2_roh": 28.24,
-  "day2_geschrumpft": 26.74
+  "ankerspieler": 179,
+  "day2_roh": 27.38,
+  "day2_geschrumpft": 26.07
  },
  "rangliste": [
   {
    "deck": "Crustle",
    "schluessel": "crustle",
-   "ankerspieler": 170,
-   "day2_roh": 28.24,
-   "day2_geschrumpft": 26.74
+   "ankerspieler": 179,
+   "day2_roh": 27.38,
+   "day2_geschrumpft": 26.07
   },
   {
-   "deck": "Mega Excadrill",
-   "schluessel": "megaexcadrill",
-   "ankerspieler": 221,
-   "day2_roh": 26.25,
-   "day2_geschrumpft": 25.29
-  },
-  {
-   "deck": "Dragapult",
-   "schluessel": "dragapult",
-   "ankerspieler": 878,
-   "day2_roh": 23.81,
-   "day2_geschrumpft": 23.62
-  },
-  {
-   "deck": "Festival Lead",
-   "schluessel": "festivallead",
-   "ankerspieler": 131,
-   "day2_roh": 23.67,
-   "day2_geschrumpft": 22.66
+   "deck": "Seaking Festival Lead",
+   "schluessel": "seakingfestivallead",
+   "ankerspieler": 31,
+   "day2_roh": 29.03,
+   "day2_geschrumpft": 23.74
   },
   {
    "deck": "Basic Box",
    "schluessel": "basicbox",
-   "ankerspieler": 426,
-   "day2_roh": 22.77,
-   "day2_geschrumpft": 22.48
-  },
-  {
-   "deck": "Slowking",
-   "schluessel": "slowking",
-   "ankerspieler": 321,
-   "day2_roh": 22.43,
-   "day2_geschrumpft": 22.07
+   "ankerspieler": 436,
+   "day2_roh": 24.08,
+   "day2_geschrumpft": 23.71
   },
   {
    "deck": "Dragapult Dudunsparce",
    "schluessel": "dragapultdudunsparce",
-   "ankerspieler": 204,
-   "day2_roh": 22.06,
-   "day2_geschrumpft": 21.57
+   "ankerspieler": 144,
+   "day2_roh": 24.31,
+   "day2_geschrumpft": 23.27
+  },
+  {
+   "deck": "Dragapult",
+   "schluessel": "dragapult",
+   "ankerspieler": 913,
+   "day2_roh": 23.33,
+   "day2_geschrumpft": 23.17
   },
   {
    "deck": "Dragapult Dusknoir",
    "schluessel": "dragapultdusknoir",
-   "ankerspieler": 122,
-   "day2_roh": 20.5,
-   "day2_geschrumpft": 20.05
+   "ankerspieler": 115,
+   "day2_roh": 23.48,
+   "day2_geschrumpft": 22.4
+  },
+  {
+   "deck": "Mega Excadrill",
+   "schluessel": "megaexcadrill",
+   "ankerspieler": 304,
+   "day2_roh": 21.38,
+   "day2_geschrumpft": 21.1
   },
   {
    "deck": "Ogerpon Meganium Hydrapple",
    "schluessel": "ogerponmeganiumhydrapple",
-   "ankerspieler": 308,
-   "day2_roh": 20.13,
-   "day2_geschrumpft": 19.96
+   "ankerspieler": 351,
+   "day2_roh": 21.08,
+   "day2_geschrumpft": 20.86
   },
   {
-   "deck": "Greninja",
-   "schluessel": "greninja",
-   "ankerspieler": 51,
-   "day2_roh": 19.61,
-   "day2_geschrumpft": 19.11
+   "deck": "N's Zoroark",
+   "schluessel": "nszoroark",
+   "ankerspieler": 320,
+   "day2_roh": 20.62,
+   "day2_geschrumpft": 20.42
+  },
+  {
+   "deck": "Dragapult Blaziken",
+   "schluessel": "dragapultblaziken",
+   "ankerspieler": 164,
+   "day2_roh": 20.73,
+   "day2_geschrumpft": 20.35
   }
  ],
  "rangliste_vollstaendig": [
   {
    "deck": "Crustle",
    "schluessel": "crustle",
-   "ankerspieler": 170,
-   "day2_roh": 28.24,
-   "day2_geschrumpft": 26.74
-  },
-  {
-   "deck": "Mega Excadrill",
-   "schluessel": "megaexcadrill",
-   "ankerspieler": 221,
-   "day2_roh": 26.25,
-   "day2_geschrumpft": 25.29
-  },
-  {
-   "deck": "Dragapult",
-   "schluessel": "dragapult",
-   "ankerspieler": 878,
-   "day2_roh": 23.81,
-   "day2_geschrumpft": 23.62
-  },
-  {
-   "deck": "Festival Lead",
-   "schluessel": "festivallead",
-   "ankerspieler": 131,
-   "day2_roh": 23.67,
-   "day2_geschrumpft": 22.66
-  },
-  {
-   "deck": "Basic Box",
-   "schluessel": "basicbox",
-   "ankerspieler": 426,
-   "day2_roh": 22.77,
-   "day2_geschrumpft": 22.48
-  },
-  {
-   "deck": "Slowking",
-   "schluessel": "slowking",
-   "ankerspieler": 321,
-   "day2_roh": 22.43,
-   "day2_geschrumpft": 22.07
+   "ankerspieler": 179,
+   "day2_roh": 27.38,
+   "day2_geschrumpft": 26.07
   },
   {
    "deck": "Seaking Festival Lead",
    "schluessel": "seakingfestivallead",
-   "ankerspieler": 27,
-   "day2_roh": 25.93,
-   "day2_geschrumpft": 21.89
+   "ankerspieler": 31,
+   "day2_roh": 29.03,
+   "day2_geschrumpft": 23.74
+  },
+  {
+   "deck": "Basic Box",
+   "schluessel": "basicbox",
+   "ankerspieler": 436,
+   "day2_roh": 24.08,
+   "day2_geschrumpft": 23.71
+  },
+  {
+   "deck": "Clefairy Ogerpon",
+   "schluessel": "clefairyogerpon",
+   "ankerspieler": 2,
+   "day2_roh": 100.0,
+   "day2_geschrumpft": 23.38
   },
   {
    "deck": "Dragapult Dudunsparce",
    "schluessel": "dragapultdudunsparce",
-   "ankerspieler": 204,
-   "day2_roh": 22.06,
-   "day2_geschrumpft": 21.57
+   "ankerspieler": 144,
+   "day2_roh": 24.31,
+   "day2_geschrumpft": 23.27
+  },
+  {
+   "deck": "Dragapult",
+   "schluessel": "dragapult",
+   "ankerspieler": 913,
+   "day2_roh": 23.33,
+   "day2_geschrumpft": 23.17
+  },
+  {
+   "deck": "Dragapult Dusknoir",
+   "schluessel": "dragapultdusknoir",
+   "ankerspieler": 115,
+   "day2_roh": 23.48,
+   "day2_geschrumpft": 22.4
+  },
+  {
+   "deck": "Mega Excadrill",
+   "schluessel": "megaexcadrill",
+   "ankerspieler": 304,
+   "day2_roh": 21.38,
+   "day2_geschrumpft": 21.1
+  },
+  {
+   "deck": "Dragapult Froslass",
+   "schluessel": "dragapultfroslass",
+   "ankerspieler": 1,
+   "day2_roh": 100.0,
+   "day2_geschrumpft": 20.91
+  },
+  {
+   "deck": "Ogerpon Meganium Hydrapple",
+   "schluessel": "ogerponmeganiumhydrapple",
+   "ankerspieler": 351,
+   "day2_roh": 21.08,
+   "day2_geschrumpft": 20.86
+  },
+  {
+   "deck": "N's Zoroark",
+   "schluessel": "nszoroark",
+   "ankerspieler": 320,
+   "day2_roh": 20.62,
+   "day2_geschrumpft": 20.42
+  },
+  {
+   "deck": "Dragapult Blaziken",
+   "schluessel": "dragapultblaziken",
+   "ankerspieler": 164,
+   "day2_roh": 20.73,
+   "day2_geschrumpft": 20.35
   },
   {
    "deck": "Alakazam",
    "schluessel": "alakazam",
    "ankerspieler": 2,
    "day2_roh": 50.0,
-   "day2_geschrumpft": 20.24
+   "day2_geschrumpft": 20.26
   },
   {
-   "deck": "Mega Camerupt",
-   "schluessel": "megacamerupt",
+   "deck": "Doublade",
+   "schluessel": "doublade",
    "ankerspieler": 2,
    "day2_roh": 50.0,
-   "day2_geschrumpft": 20.24
+   "day2_geschrumpft": 20.26
+  },
+  {
+   "deck": "Lopunny Dusknoir",
+   "schluessel": "lopunnydusknoir",
+   "ankerspieler": 17,
+   "day2_roh": 23.53,
+   "day2_geschrumpft": 20.17
+  },
+  {
+   "deck": "Cynthia's Garchomp",
+   "schluessel": "cynthiasgarchomp",
+   "ankerspieler": 53,
+   "day2_roh": 20.75,
+   "day2_geschrumpft": 19.86
   },
   {
    "deck": "Mega Dragonite",
    "schluessel": "megadragonite",
-   "ankerspieler": 2,
-   "day2_roh": 50.0,
-   "day2_geschrumpft": 20.24
-  },
-  {
-   "deck": "Dragapult Dusknoir",
-   "schluessel": "dragapultdusknoir",
-   "ankerspieler": 122,
-   "day2_roh": 20.5,
-   "day2_geschrumpft": 20.05
-  },
-  {
-   "deck": "Ogerpon Meganium Hydrapple",
-   "schluessel": "ogerponmeganiumhydrapple",
-   "ankerspieler": 308,
-   "day2_roh": 20.13,
-   "day2_geschrumpft": 19.96
-  },
-  {
-   "deck": "Absol Audino",
-   "schluessel": "absolaudino",
-   "ankerspieler": 8,
-   "day2_roh": 25.0,
-   "day2_geschrumpft": 19.68
-  },
-  {
-   "deck": "Froslass Dudunsparce",
-   "schluessel": "froslassdudunsparce",
    "ankerspieler": 3,
    "day2_roh": 33.33,
-   "day2_geschrumpft": 19.63
-  },
-  {
-   "deck": "Greninja",
-   "schluessel": "greninja",
-   "ankerspieler": 51,
-   "day2_roh": 19.61,
-   "day2_geschrumpft": 19.11
-  },
-  {
-   "deck": "Joltik Box",
-   "schluessel": "joltikbox",
-   "ankerspieler": 4,
-   "day2_roh": 25.0,
-   "day2_geschrumpft": 19.05
+   "day2_geschrumpft": 19.64
   },
   {
    "deck": "Starmie Dusknoir",
    "schluessel": "starmiedusknoir",
+   "ankerspieler": 3,
+   "day2_roh": 33.33,
+   "day2_geschrumpft": 19.64
+  },
+  {
+   "deck": "Slowking",
+   "schluessel": "slowking",
+   "ankerspieler": 350,
+   "day2_roh": 19.43,
+   "day2_geschrumpft": 19.34
+  },
+  {
+   "deck": "Mega Camerupt",
+   "schluessel": "megacamerupt",
    "ankerspieler": 4,
    "day2_roh": 25.0,
-   "day2_geschrumpft": 19.05
+   "day2_geschrumpft": 19.06
   },
   {
    "deck": "Kangaskhan Bouffalant",
    "schluessel": "kangaskhanbouffalant",
    "ankerspieler": 10,
    "day2_roh": 20.0,
-   "day2_geschrumpft": 18.69
+   "day2_geschrumpft": 18.7
   },
   {
-   "deck": "N's Zoroark",
-   "schluessel": "nszoroark",
-   "ankerspieler": 402,
-   "day2_roh": 18.66,
-   "day2_geschrumpft": 18.63
+   "deck": "Absol Audino",
+   "schluessel": "absolaudino",
+   "ankerspieler": 10,
+   "day2_roh": 20.0,
+   "day2_geschrumpft": 18.7
   },
   {
-   "deck": "Sharpedo Toxtricity",
-   "schluessel": "sharpedotoxtricity",
-   "ankerspieler": 96,
-   "day2_roh": 17.71,
-   "day2_geschrumpft": 17.84
+   "deck": "Toxtricity Box",
+   "schluessel": "toxtricitybox",
+   "ankerspieler": 5,
+   "day2_roh": 20.0,
+   "day2_geschrumpft": 18.52
   },
   {
-   "deck": "Alakazam Slowking",
-   "schluessel": "alakazamslowking",
-   "ankerspieler": 1,
-   "day2_roh": 0.0,
-   "day2_geschrumpft": 17.67
+   "deck": "Mega Venusaur",
+   "schluessel": "megavenusaur",
+   "ankerspieler": 32,
+   "day2_roh": 18.75,
+   "day2_geschrumpft": 18.52
   },
   {
-   "deck": "Clefairy Ogerpon",
-   "schluessel": "clefairyogerpon",
-   "ankerspieler": 1,
-   "day2_roh": 0.0,
-   "day2_geschrumpft": 17.67
-  },
-  {
-   "deck": "Decidueye",
-   "schluessel": "decidueye",
-   "ankerspieler": 1,
-   "day2_roh": 0.0,
-   "day2_geschrumpft": 17.67
-  },
-  {
-   "deck": "Diancie Dusknoir",
-   "schluessel": "dianciedusknoir",
-   "ankerspieler": 1,
-   "day2_roh": 0.0,
-   "day2_geschrumpft": 17.67
+   "deck": "Dragapult Toucannon",
+   "schluessel": "dragapulttoucannon",
+   "ankerspieler": 6,
+   "day2_roh": 16.67,
+   "day2_geschrumpft": 18.01
   }
  ],
  "vertrauen": {
-  "turniere": 52,
-  "empfehlung_mittel": 24.92,
-  "feld_mittel": 14.95,
-  "bestmoeglich_mittel": 35.77,
-  "vorsprung": 9.97,
-  "vorsprung_standardfehler": 1.21,
-  "anteil_am_erreichbaren": 47.9,
-  "median": 24.09,
-  "quartil_unten": 20.58,
-  "quartil_oben": 27.98,
-  "day2_ueberhaupt_erreicht": 51,
-  "ueber_feldschnitt": 48,
+  "turniere": 53,
+  "empfehlung_mittel": 25.0,
+  "feld_mittel": 14.94,
+  "bestmoeglich_mittel": 35.68,
+  "vorsprung": 10.06,
+  "vorsprung_standardfehler": 1.19,
+  "anteil_am_erreichbaren": 48.5,
+  "median": 24.24,
+  "quartil_unten": 20.62,
+  "quartil_oben": 28.12,
+  "day2_ueberhaupt_erreicht": 52,
+  "ueber_feldschnitt": 49,
   "bestes_deck_getroffen": 8,
-  "unter_den_besten_drei": 20,
+  "unter_den_besten_drei": 21,
   "schlechtester_fall": 0.0,
   "deckabdeckung": 99.4
  },
  "vertrauen_je_betriebsart": {
   "A": {
-   "turniere": 52,
-   "empfehlung_mittel": 24.92,
-   "feld_mittel": 14.95,
-   "bestmoeglich_mittel": 35.77,
-   "vorsprung": 9.97,
-   "vorsprung_standardfehler": 1.21,
-   "anteil_am_erreichbaren": 47.9,
-   "median": 24.09,
-   "quartil_unten": 20.58,
-   "quartil_oben": 27.98,
-   "day2_ueberhaupt_erreicht": 51,
-   "ueber_feldschnitt": 48,
+   "turniere": 53,
+   "empfehlung_mittel": 25.0,
+   "feld_mittel": 14.94,
+   "bestmoeglich_mittel": 35.68,
+   "vorsprung": 10.06,
+   "vorsprung_standardfehler": 1.19,
+   "anteil_am_erreichbaren": 48.5,
+   "median": 24.24,
+   "quartil_unten": 20.62,
+   "quartil_oben": 28.12,
+   "day2_ueberhaupt_erreicht": 52,
+   "ueber_feldschnitt": 49,
    "bestes_deck_getroffen": 8,
-   "unter_den_besten_drei": 20,
+   "unter_den_besten_drei": 21,
    "schlechtester_fall": 0.0,
    "deckabdeckung": 99.4
   },

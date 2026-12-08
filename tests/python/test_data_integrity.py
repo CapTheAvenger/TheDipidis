@@ -307,6 +307,29 @@ def test_offline_manifest_files_all_exist():
 # tournament_cards_manifest chunk_dates coverage
 # ──────────────────────────────────────────────────────────────────────
 
+# SC-70 (08.12.2026): mehrtaegige Majors tragen in labs und in den
+# Kartendaten verschiedene Tage — Regional Las Vegas 0083/587: labs
+# 2026-12-04, Kartendaten "3rd December 2026". Ist so ein Turnier das
+# juengste seines Formats, liegt es einen Tag hinter max_date. Die
+# Setwechsel-Probe zu PR #1088 (Las Vegas als letztes DLR-Major, 30 Tage
+# spaeter) wurde daran rot. Zwei Tage Rand reichen fuer ein Wochenende;
+# alles weiter draussen bleibt eine echte Luecke.
+FENSTER_RAND_TAGE = 2
+
+
+def _im_fenster(d, windows, rand=FENSTER_RAND_TAGE):
+    r = timedelta(days=rand)
+    return any(mn - r <= d <= mx + r for mn, mx in windows)
+
+
+def test_fensterrand_ausgefuehrt():
+    w = [(datetime(2026, 11, 20), datetime(2026, 12, 3))]
+    assert _im_fenster(datetime(2026, 12, 4), w)
+    assert _im_fenster(datetime(2026, 11, 18), w)
+    assert not _im_fenster(datetime(2026, 12, 6), w)
+    assert not _im_fenster(datetime(2026, 11, 17), w)
+
+
 def test_chunk_dates_cover_master_tournaments():
     """Every tournament_date in labs_tournament_decks.csv must fall
     inside SOME chunk's [min_date, max_date] window — otherwise the
@@ -347,7 +370,7 @@ def test_chunk_dates_cover_master_tournaments():
             continue
         if d > cutoff:
             continue
-        if not any(mn <= d <= mx for mn, mx in windows):
+        if not _im_fenster(d, windows):
             gaps[date_str] += 1
     assert not gaps, (
         "Tournament dates older than 14 days fall outside every chunk_dates "

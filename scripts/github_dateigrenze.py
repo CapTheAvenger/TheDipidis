@@ -83,8 +83,14 @@ def main(argv) -> int:
         return 0
     for pfad, groesse in treffer:
         if ist_ignoriert(pfad):
-            print("::notice::github_dateigrenze: %s ist %.2f MiB, steht aber in .gitignore "
-                  "und wird nie gepusht — bleibt liegen (SC-58)"
+            # WZ-58 (08.12.2026): entfernen, nicht liegen lassen. Bis SC-58
+            # (#1073) entfernte zuruecksetzen() die ungetrackte Datei — darauf
+            # verlassen sich die Tore (kein Monolith in data/, SC-45). Das
+            # Liegenlassen machte Wochenlauf #212 rot. Gemeldet wird nur als
+            # notice: ein Fehlalarm ist es weiterhin nicht.
+            os.remove(pfad)
+            print("::notice::github_dateigrenze: %s ist %.2f MiB, steht in .gitignore "
+                  "und wird nie gepusht — aus dem Arbeitsbaum entfernt (SC-58/WZ-58)"
                   % (pfad, groesse / 2**20), flush=True)
             continue
         was = zuruecksetzen(pfad)

@@ -499,8 +499,16 @@
   // collapses to count-desc only — Pokémon end up mixed in with
   // Energies and Trainers, which is what the user flagged on
   // 2026-06-10 ("Sortierung der Referenzdecks stimmt nicht").
+  /* Hausi 08.12.2026 („Liste kopieren“ bei Ogerpon: „Energy: 0“): die
+     Einzellisten fuehren Basis-Energien ohne Kartenart, und die Drucke
+     (MEE, SVE …) stehen nicht in cardsBySetNumberMap — die Grass Energy
+     landete ohne Art bei den Pokemon. Basis-Energien sind am Namen
+     eindeutig (acht feste Namen), das ist hier kein Join ueber den Namen,
+     sondern die Kartenart. */
+  const _BASIS_ENERGIE = /^(basic\s+)?(grass|fire|water|lightning|psychic|fighting|darkness|metal|fairy)\s+energy$/i;
   function _enrichCardType(card) {
     if (card && card.type) return card;
+    if (card && _BASIS_ENERGIE.test(String(card.name || '').trim())) { card.type = 'Basic Energy'; return card; }
     const set = String(card?.set_code || '').toUpperCase().trim();
     const num = String(card?.set_number || '').trim();
     if (!set || !num) return card;
@@ -1213,6 +1221,7 @@
   global._currentMetaQuickRefInternals = {
     _quellen,
     _majorArt,
+    _refAlsPtcgl,
     findBestMajorList,
     findBestOnlineBuild,
     // Seit 07.09.2026 zusaetzlich: die Kopfzeile beider Kacheln traegt

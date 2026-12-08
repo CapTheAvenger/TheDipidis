@@ -74,5 +74,19 @@ const ONLINE = {
         assert.ok(/LastPrize Series S4 #10/.test(els.currentMetaQuickRefOnlineBody.innerHTML), 'Online fehlt');
     });
 
+    await pruefe('Liste kopieren: Basis-Energie ohne Kartenart steht unter Energy (Hausi 08.12.2026)', () => {
+        const { g, I } = kontext();
+        // getCardTypeCategory wie in der App: 'Basic Energy' -> 'Basic Energy'
+        g.getCardTypeCategory = (t) => ({ 'Pokemon': 'Pokemon', 'Basic Energy': 'Basic Energy', 'Item': 'Item' }[t] || 'Pokemon');
+        const text = I._refAlsPtcgl([
+            { name: 'Teal Mask Ogerpon ex', set_code: 'TWM', set_number: '25', count: 4, type: 'Pokemon' },
+            { name: 'Ultra Ball', set_code: 'MEG', set_number: '131', count: 4, type: 'Item' },
+            { name: 'Grass Energy', set_code: 'MEE', set_number: '9', count: 7, type: '' },
+        ]);
+        assert.ok(/Pokémon: 4\n/.test(text), text);
+        assert.ok(/Energy: 7\n7 Grass Energy MEE 9/.test(text), text);
+        assert.ok(/Total Cards: 15/.test(text), text);
+    });
+
     console.log(`test-referenzlisten-nur-online: ${ok} Zusicherungen grün`);
 })().catch((e) => { console.error(e); process.exit(1); });

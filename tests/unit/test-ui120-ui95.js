@@ -74,7 +74,7 @@ describe('UI-95 Referenz-Listen kopieren', () => {
             { name: 'Basic Psychic Energy', set_code: 'SVE', set_number: '5', count: 5, type: 'Basic Energy' },
         ]);
         assert.match(txt, /^Pokémon: 4\n4 Dreepy TWM 128\n\nTrainer: 5\n/);
-        assert.match(txt, /\n\nEnergy: 5\n5 Basic Psychic Energy SVE 5\n\nTotal Cards: 14$/);
+        assert.match(txt, /\n\nEnergy: 5\n5 Psychic Energy SVE 21\n\nTotal Cards: 14$/);  /* FE-81: Basis-Energie immer SVE 17–24 */
     });
     it('Knopf unter beiden Listen, Kopf ohne feste helle Flaeche', () => {
         assert.strictEqual((src.match(/_kopierKnopf\('(major|online)'\)/g) || []).length, 2);

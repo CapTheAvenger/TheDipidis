@@ -1340,13 +1340,17 @@
                 const key = `${card.set}_${card.number}`;
                 cardsBySetNumber[key] = card;
             });
+            /* FE-80 (08.12.2026): Nachdrucke, die die Datenbank nur als
+               international_prints fuehrt (z. B. Grass Energy MEE 9 —
+               genau so steht sie in den Major-Listen und in „Liste kopieren"). */
+            const nachdrucke = ptcglNachdruckIndex(allCardsDb);
 
             // FE-41 (03.10.2026, Tiefenanalyse F-03): unbekannte Karten wurden
             // still uebernommen (unsichtbar im Raster, aber mitgezaehlt und
             // mit exportiert), nicht erkannte Zeilen nur gezaehlt. Jetzt kommt
             // nur ins Deck, was es (Set, Nummer) in der Datenbank gibt; beide
             // Listen werden woertlich gezeigt.
-            const gelesen = ptcglZeilenLesen(ptcglText, cardsBySetNumber);
+            const gelesen = ptcglZeilenLesen(ptcglText, cardsBySetNumber, nachdrucke);
             const newDeck = gelesen.deck;
             const importCount = gelesen.zeilen;
             const errorCount = gelesen.nichtErkannt.length + gelesen.nichtGefunden.length;
@@ -1391,7 +1395,36 @@
 
         /** FE-41: Liest eine PTCGL-Liste. Nur Zeilen mit (Set, Nummer), die es
          *  in der Datenbank gibt, kommen ins Deck; nie ueber den Namen. */
-        function ptcglZeilenLesen(text, cardsBySetNumber) {
+        /* FE-80 (08.12.2026, Hausi: „das Einfügen der Energien funktioniert
+           immer noch nicht" — „16 Grass Energy MEE 9" kam als „Set und Nummer
+           nicht in der Kartendatenbank" zurück). MEE 9 hat keine eigene Zeile,
+           steht aber in international_prints derselben Karte (MEE 1, SVE 9 …).
+           Die Zuordnung laeuft ueber diese Druckliste — (Set, Nummer), nie
+           ueber den Namen. Nur eindeutig: alle Treffer muessen dieselbe Karte
+           (name_en) sein; bevorzugt wird ein Druck aus demselben Set. */
+        function ptcglNachdruckIndex(allCardsDb) {
+            const index = {};
+            (allCardsDb || []).forEach(card => {
+                String(card.international_prints || '').split(',').forEach(code => {
+                    const k = code.trim().toUpperCase();
+                    if (!k) return;
+                    (index[k] = index[k] || []).push(card);
+                });
+            });
+            return index;
+        }
+
+        function ptcglNachdruckFinden(nachdrucke, setCode, setNumber) {
+            const treffer = (nachdrucke && nachdrucke[`${setCode}-${setNumber}`.toUpperCase()]) || [];
+            if (!treffer.length) return null;
+            const namen = new Set(treffer.map(c => String(c.name_en || c.name || '').trim().toLowerCase()));
+            if (namen.size !== 1) return null;
+            return treffer.find(c => c.set === setCode) || treffer[0];
+        }
+
+        function ptcglZeilenLesen(text, cardsBySetNumber, nachdrucke) {
+            const PTCGL_SVE_BASIS = { 'Grass Energy': '17', 'Fire Energy': '18', 'Water Energy': '19', 'Lightning Energy': '20',
+                'Psychic Energy': '21', 'Fighting Energy': '22', 'Darkness Energy': '23', 'Metal Energy': '24' };
             const deck = {};
             const nichtErkannt = [];
             const nichtGefunden = [];
@@ -1406,14 +1439,31 @@
                 if (!match) { nichtErkannt.push(trimmed); continue; }
                 const [, countStr, cardName, setRoh, setNumber] = match;
                 const setCode = setRoh.toUpperCase();
-                const dbKarte = cardsBySetNumber[`${setCode}_${setNumber}`];
-                if (!dbKarte) { nichtGefunden.push(trimmed); continue; }
+                let dbKarte = cardsBySetNumber[`${setCode}_${setNumber}`];
+                let zielSet = setCode, zielNummer = setNumber;
+                if (!dbKarte) {
+                    const ersatz = nachdrucke ? ptcglNachdruckFinden(nachdrucke, setCode, setNumber) : null;
+                    if (!ersatz) { nichtGefunden.push(trimmed); continue; }
+                    dbKarte = ersatz;
+                    zielSet = ersatz.set;
+                    zielNummer = ersatz.number;
+                }
+                /* FE-81 (08.12.2026, Hausi): Basis-Energie immer als SVE 17–24
+                   (Festlegung, wie getPreferredVersionForCard und FE-34). Nur
+                   wenn die Datenbank diesen Druck unter demselben Namen fuehrt. */
+                if (/basic energy/i.test(dbKarte.type || '')) {
+                    const sveNr = PTCGL_SVE_BASIS[String(dbKarte.name || '').replace(/^Basic\s+/i, '').trim()];
+                    const sve = sveNr ? cardsBySetNumber[`SVE_${sveNr}`] : null;
+                    if (sve && String(sve.name || '').trim() === String(dbKarte.name || '').replace(/^Basic\s+/i, '').trim()) {
+                        dbKarte = sve; zielSet = 'SVE'; zielNummer = sveNr;
+                    }
+                }
                 /* FE-50 (06.10.2026): der Name kommt aus der Datenbank, nicht
                    aus der Zeile — „1 Pikachu ASC 160" ist Dragapult ex.
                    (set, number) bestimmt die Karte, nie der Name. */
                 const name = (dbKarte.name || '').trim() || cardName;
-                if (dbKarte.name && dbKarte.name.trim() !== cardName.trim()) umbenannt.push(`${cardName} → ${dbKarte.name} (${setCode} ${setNumber})`);
-                const deckKey = `${name} (${setCode} ${setNumber})`;
+                if (dbKarte.name && dbKarte.name.trim() !== cardName.trim()) umbenannt.push(`${cardName} → ${dbKarte.name} (${zielSet} ${zielNummer})`);
+                const deckKey = `${name} (${zielSet} ${zielNummer})`;
                 deck[deckKey] = (deck[deckKey] || 0) + parseInt(countStr, 10);
                 if (/basic energy/i.test(dbKarte.type || '')) basisEnergie[deckKey] = true;
                 zeilen++;
@@ -1425,6 +1475,8 @@
             return { deck, zeilen, nichtErkannt, nichtGefunden, umbenannt, ueberVier, summe };
         }
         window.ptcglZeilenLesen = ptcglZeilenLesen;
+        window.ptcglNachdruckIndex = ptcglNachdruckIndex;
+        window.ptcglNachdruckFinden = ptcglNachdruckFinden;
 
         // ================================================================
         // PHASE 2: OPENING HAND PROBABILITY (HYPERGEOMETRIC DISTRIBUTION)

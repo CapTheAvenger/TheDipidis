@@ -567,6 +567,14 @@
      (_typeRank, Join ueber Set + Nummer), Kopfzeilen zaehlen KARTEN, nicht
      Zeilen (vgl. exportToPTCGL). Unbekannte Art steht bei den Pokemon, wie
      im Export des Deckbaus. */
+  const _SVE_BASIS = { grass: '17', fire: '18', water: '19', lightning: '20', psychic: '21', fighting: '22', darkness: '23', metal: '24' };
+  function _sveBasis(name) {
+    const m = String(name || '').trim().match(/^(?:basic\s+)?(grass|fire|water|lightning|psychic|fighting|darkness|metal)\s+energy$/i);
+    if (!m) return null;
+    const typ = m[1].toLowerCase();
+    return { name: typ.charAt(0).toUpperCase() + typ.slice(1) + ' Energy', nr: _SVE_BASIS[typ] };
+  }
+
   function _refAlsPtcgl(cards) {
     const teile = { p: [], t: [], e: [] };
     const summe = { p: 0, t: 0, e: 0 };
@@ -578,7 +586,13 @@
       if (n <= 0) return;
       const rang = _typeRank(c);
       const k = (rang >= 2 && rang <= 5) ? 't' : (rang === 6 || rang === 7) ? 'e' : 'p';
-      teile[k].push(`${n} ${c.name} ${String(c.set_code || '').toUpperCase()} ${c.set_number || ''}`.trim());
+      /* FE-81 (08.12.2026, Hausi): Basis-Energie immer als SVE 17–24 —
+         die Turnierliste fuehrt den gespielten Druck (MEE 9 …), kopiert
+         wird der festgelegte. */
+      const basis = k === 'e' ? _sveBasis(c.name) : null;
+      teile[k].push(basis
+        ? `${n} ${basis.name} SVE ${basis.nr}`
+        : `${n} ${c.name} ${String(c.set_code || '').toUpperCase()} ${c.set_number || ''}`.trim());
       summe[k] += n;
     });
     const total = summe.p + summe.t + summe.e;

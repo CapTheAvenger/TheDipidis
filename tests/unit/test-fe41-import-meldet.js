@@ -38,7 +38,7 @@ describe('FE-41: Import nennt, was nicht uebernommen wurde', () => {
   it('der Import nutzt die Funktion und zeigt einen Bericht', () => {
     const a = Q.indexOf('async function importFromPTCGL(');
     const teil = Q.slice(a, Q.indexOf('function ptcglZeilenLesen(', a));
-    assert.match(teil, /ptcglZeilenLesen\(ptcglText, cardsBySetNumber\)/);
+    assert.match(teil, /ptcglZeilenLesen\(ptcglText, cardsBySetNumber(, nachdrucke)?\)/);
     assert.match(teil, /deck\.importBerichtTitel/);
     assert.doesNotMatch(teil, /adding anyway/);
   });

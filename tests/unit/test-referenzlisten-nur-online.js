@@ -84,7 +84,7 @@ const ONLINE = {
             { name: 'Grass Energy', set_code: 'MEE', set_number: '9', count: 7, type: '' },
         ]);
         assert.ok(/Pokémon: 4\n/.test(text), text);
-        assert.ok(/Energy: 7\n7 Grass Energy MEE 9/.test(text), text);
+        assert.ok(/Energy: 7\n7 Grass Energy SVE 17/.test(text), text);  /* FE-81: Basis-Energie immer SVE 17–24 */
         assert.ok(/Total Cards: 15/.test(text), text);
     });
 

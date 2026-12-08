@@ -259,10 +259,74 @@
         }
 
         function normalizeCurrentMetaTournamentArchetypeName(value) {
-            return String(value || '')
+            const name = String(value || '')
                 .replace(/\d+(?:[.,]\d+)?\$\d+(?:[.,]\d+)?€.*$/u, '')
                 .trim();
+            return (typeof cmTurnierArchetypUeberBruecke === 'function') ? cmTurnierArchetypUeberBruecke(name) : name;
         }
+
+        /* FE-79 (08.12.2026, Hausi: "Ogerpon Meganium Hydrapple hat
+           angeblich kein Day 2"): die Turnierkarten-Datei (Day-2-Listen von
+           limitlesstcg.com) nennt das Deck "Hydrapple", labs und die
+           Online-Daten "Ogerpon Meganium Hydrapple". Day-2-Kachel, Filter
+           "Major" und die Kartenuebersicht verglichen den Namen woertlich
+           und fanden nichts ("Keine Daten verfuegbar").
+           Die Bruecke steht belegt in data/archetype_aliases.json
+           (decklisten_zu_labs) und greift nur, wenn labs im laufenden Format
+           den Decklisten-Namen selbst NICHT fuehrt, den Zielnamen aber
+           schon — in TEF-CRI fuehrt labs "Hydrapple" als eigenes Deck, dort
+           bleibt der Name stehen. Ohne geladene Bruecke bleibt alles beim
+           Alten. */
+        let _cmBrueckeKarte = null;
+        let _cmBrueckeVersprechen = null;
+        function cmBrueckeBauen(aliases, labsZeilen) {
+            /* nur das juengste labs-Format zaehlt: labs_tournament_decks.csv
+               fuehrt alle Formate, und "Hydrapple" gab es frueher als eigenes
+               Deck (SVI-MEG, TEF-CRI …). */
+            let format = '', datum = '';
+            (labsZeilen || []).forEach(r => {
+                const d = String((r && r.tournament_date) || '');
+                if (r && r.meta && d > datum) { datum = d; format = String(r.meta); }
+            });
+            const namen = new Set();
+            (labsZeilen || []).forEach(r => {
+                if (r && String(r.meta) === format && r.deck_name) namen.add(String(r.deck_name).trim().toLowerCase());
+            });
+            const karte = new Map();
+            const quelle = (aliases && aliases.decklisten_zu_labs) || {};
+            Object.keys(quelle).forEach(von => {
+                const e = quelle[von];
+                if (von.startsWith('_') || !e || !e.labs) return;
+                const vonK = von.trim().toLowerCase();
+                if (namen.has(vonK) || !namen.has(String(e.labs).trim().toLowerCase())) return;
+                karte.set(vonK, String(e.labs).trim());
+            });
+            return karte;
+        }
+        function cmTurnierArchetypUeberBruecke(name) {
+            if (!name || !_cmBrueckeKarte) return name;
+            return _cmBrueckeKarte.get(name.toLowerCase()) || name;
+        }
+        function cmDecklistenBrueckeLaden() {
+            if (!_cmBrueckeVersprechen) {
+                _cmBrueckeVersprechen = (async function () {
+                    try {
+                        const base = (typeof BASE_PATH !== 'undefined') ? BASE_PATH : '';
+                        const [al, zeilen] = await Promise.all([
+                            fetch(base + 'archetype_aliases.json').then(r => r.ok ? r.json() : {}),
+                            fetchAndParseCSV(base + 'labs_tournament_decks.csv', ',')
+                        ]);
+                        _cmBrueckeKarte = cmBrueckeBauen(al, zeilen);
+                    } catch (e) {
+                        _cmBrueckeKarte = null;
+                    }
+                })();
+            }
+            return _cmBrueckeVersprechen;
+        }
+        window.cmBrueckeBauen = cmBrueckeBauen;
+        window._cmBrueckeSetzen = function (k) { _cmBrueckeKarte = k; };
+        window.normalizeCurrentMetaTournamentArchetypeName = normalizeCurrentMetaTournamentArchetypeName;
 
         function normalizeCurrentMetaArchetypeKey(value) {
             return String(value || '')
@@ -921,6 +985,7 @@
                 devLog(`Filtered archetypes to Major Tournament only: ${filteredData.length} rows`);
 
                 if (filteredData.length === 0) {
+                    if (typeof cmDecklistenBrueckeLaden === 'function') await cmDecklistenBrueckeLaden();  /* FE-79 */
                     if (!window.currentMetaTournamentCardsData) {
                         const rawTournament = await loadCSV('tournament_cards_data_cards.csv', { latestChunkOnly: true });
                         window.currentMetaTournamentCardsDataRaw = rawTournament;
@@ -2288,6 +2353,7 @@
 
         async function loadCurrentMetaDeckData(archetype) {
             _deckInAdresse(archetype);
+            if (currentMetaFormatFilter === 'play') if (typeof cmDecklistenBrueckeLaden === 'function') await cmDecklistenBrueckeLaden();  /* FE-79 */
             // First user interaction with this tab — hide the empty-state guidance
             // shown by default. The empty state stays in the DOM so it can flash
             // back if the deck-select is reset to "" (handled below at the
@@ -2742,6 +2808,7 @@
             const section = document.getElementById('currentMetaTop256Section');
             const listEl = document.getElementById('currentMetaTop256List');
             if (!section || !listEl) return;
+            if (typeof cmDecklistenBrueckeLaden === 'function') await cmDecklistenBrueckeLaden();  /* FE-79 */
 
             // Load and cache tournament cards data (filtered by meta date)
             if (!window.currentMetaTournamentCardsData) {

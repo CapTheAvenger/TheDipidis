@@ -2272,7 +2272,21 @@ if (typeof window.addEventListener === 'function') {
             return 'Pokemon';
         }
         
+        /* FE-83 (Hausi 08.12.2026, Vergangenes Meta, Doublade Las Vegas:
+           „Karten nicht in der korrekten Reihenfolge“). Die Turnierdateien
+           fuehren die Basis-Energie-Drucke MEE 9–16 OHNE Kartenart — die Drucke
+           stehen nicht in der Kartendatenbank. getCardTypeCategory('') heisst
+           'Pokemon', also standen Metal und Psychic Energy zwischen den
+           Pokemon und den Unterstuetzern. Ohne Kartenart wird eine Basis-
+           Energie jetzt am Namen erkannt (dieselbe Regel wie FE-78). */
         function sortCardsByType(cards) {
+            const _SORT_BASIS_ENERGIE = /^(basic\s+)?(grass|fire|water|lightning|psychic|fighting|darkness|metal|fairy)\s+energy$/i;
+            function _sortierTyp(c) {
+                const typ = (c && (c.type || c.card_type)) || '';
+                if (typ) return typ;
+                const name = String((c && (c.card_name || c.name || c.full_card_name)) || '').replace(/\s*\([^)]*\)\s*$/, '').trim();
+                return _SORT_BASIS_ENERGIE.test(name) ? 'Energy' : '';
+            }
             /**
              * Sort cards:
              * 1. By Category (Pokemon, Supporter, Item, etc.)
@@ -2528,7 +2542,7 @@ if (typeof window.addEventListener === 'function') {
             const _famAnteil = new Map();
             const _famKey = new Map();
             cards.forEach(c => {
-                const typ = c.type || c.card_type || '';
+                const typ = _sortierTyp(c);
                 if (getCardTypeCategory(typ) !== 'Pokemon') return;
                 const key = _getFamilyBaseDex(c);
                 _famKey.set(c, key);
@@ -2537,8 +2551,8 @@ if (typeof window.addEventListener === 'function') {
             });
 
             const sorted = cards.sort((a, b) => {
-                const cardTypeA = a.type || a.card_type || '';
-                const cardTypeB = b.type || b.card_type || '';
+                const cardTypeA = _sortierTyp(a);
+                const cardTypeB = _sortierTyp(b);
                 
                 const categoryA = getCardTypeCategory(cardTypeA);
                 const categoryB = getCardTypeCategory(cardTypeB);

@@ -4704,8 +4704,11 @@ function renderFolderSummary(folder) {
     <div style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); border-radius: 12px; padding: 20px; color: white; box-shadow: 0 4px 15px rgba(0,0,0,0.3);">
       <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 15px; flex-wrap: wrap; gap: 10px;">
         <h3 style="margin: 0; font-size: 1.2em;">${isDE ? 'Ordner-Analyse' : 'Folder Analysis'}: ${escapeHtml(folder)}</h3>
-        <div style="font-size: 0.85em; opacity: 0.8;">
-          ${totalDecks} ${isDE ? 'Deck-Versionen' : 'Deck Versions'} • ${coreTotal} ${isDE ? 'Core-Karten' : 'Core Cards'} • ${flexCards.length + techCards.length} ${isDE ? 'variable Slots' : 'Flex Slots'}
+        <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+          <div style="font-size: 0.85em; opacity: 0.8;">
+            ${totalDecks} ${isDE ? 'Deck-Versionen' : 'Deck Versions'} • ${coreTotal} ${isDE ? 'Core-Karten' : 'Core Cards'} • ${flexCards.length + techCards.length} ${isDE ? 'variable Slots' : 'Flex Slots'}
+          </div>
+          <button type="button" class="deck-action-btn deck-btn-proxy-all ordner-proxy-btn" data-ordner="${escapeHtmlAttr(folder)}" onclick="printFolderProxies(this.dataset.ordner)" title="${isDE ? 'Alle Karten des Ordners in den Proxy-Drucker, je Karte die höchste Anzahl einer Deck-Version' : 'All cards of this folder to the Proxy Printer, highest count of any one version per card'}">${isDE ? 'Proxy (max. je Karte)' : 'Proxy (max per card)'}</button>
         </div>
       </div>
   `;
@@ -5626,6 +5629,66 @@ function _printSavedDeckHelper(deck, missingOnly) {
         switchTab('proxy');
     }
 }
+
+/* FE-82 (Hausi 08.12.2026): „aus der Ordner-Zusammenfassung alle Karten
+   in Proxy schieben … je Karte die maximal genutzte Menge, nicht 8 Teal
+   Ogerpon, sondern nur 4". Je Karte (Spielidentitaet = Name, wie die
+   Ordner-Analyse zaehlt) die hoechste Anzahl in EINER Deck-Version. Der Druck
+   kommt aus der Version mit dieser Anzahl (dort der haeufigste Druck);
+   Basis-Energie immer SVE 17–24 (Festlegung, FE-81). */
+const _ORDNER_SVE_BASIS = { grass: '17', fire: '18', water: '19', lightning: '20', psychic: '21', fighting: '22', darkness: '23', metal: '24' };
+function _gatherFolderCardsForProxy(folderDecks) {
+    const jeKarte = new Map();  // normName -> { max, name, setCode, number }
+    (folderDecks || []).forEach(deck => {
+        if (!deck || !deck.cards) return;
+        const imDeck = new Map();  // normName -> { summe, drucke: Map(key -> {name,setCode,number,n}) }
+        for (const [deckKey, deckCount] of Object.entries(deck.cards)) {
+            const n = parseInt(deckCount || 0, 10);
+            if (!(n > 0)) continue;
+            const m = String(deckKey).trim().match(/^(.+?)\s+\(([^\s()]+)\s+([^)]+)\)$/i);
+            let name = String(deckKey).trim(), setCode = '', number = '';
+            if (m) { name = m[1].trim(); setCode = m[2].toUpperCase(); number = m[3].toUpperCase(); }
+            const norm = name.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+            if (!imDeck.has(norm)) imDeck.set(norm, { summe: 0, drucke: new Map() });
+            const e = imDeck.get(norm);
+            e.summe += n;
+            const dk = setCode + ' ' + number;
+            const d = e.drucke.get(dk) || { name, setCode, number, n: 0 };
+            d.n += n;
+            e.drucke.set(dk, d);
+        }
+        imDeck.forEach((e, norm) => {
+            const bisher = jeKarte.get(norm);
+            if (bisher && bisher.max >= e.summe) return;
+            const druck = Array.from(e.drucke.values()).sort((a, b) => b.n - a.n)[0];
+            jeKarte.set(norm, { max: e.summe, name: druck.name, setCode: druck.setCode, number: druck.number });
+        });
+    });
+    const items = [];
+    jeKarte.forEach(k => {
+        let { name, setCode, number } = k;
+        const be = String(name).match(/^(?:basic\s+)?(grass|fire|water|lightning|psychic|fighting|darkness|metal)\s+energy$/i);
+        if (be) {
+            const typ = be[1].toLowerCase();
+            name = typ.charAt(0).toUpperCase() + typ.slice(1) + ' Energy';
+            setCode = 'SVE'; number = _ORDNER_SVE_BASIS[typ];
+        }
+        items.push({ name, setCode, number, copies: k.max });
+    });
+    return items;
+}
+
+function printFolderProxies(folder) {
+    const folderDecks = (window.userDecks || []).filter(d => d.folder === folder);
+    const items = _gatherFolderCardsForProxy(folderDecks);
+    const cards = {};
+    items.forEach(it => {
+        const key = (it.setCode && it.number) ? `${it.name} (${it.setCode} ${it.number})` : it.name;
+        cards[key] = (cards[key] || 0) + it.copies;
+    });
+    _printSavedDeckHelper({ cards }, /*missingOnly*/ false);
+}
+window.printFolderProxies = printFolderProxies;
 
 window.printSavedDeckProxies = printSavedDeckProxies;
 window.printSavedDeckMissingProxies = printSavedDeckMissingProxies;

@@ -122,9 +122,10 @@
   "aus_stein": [
    "Absol-Mega-Z",
    "Baxcalibur-Mega",
-   "Lucario-Mega-Z"
+   "Lucario-Mega-Z",
+   "Tatsugiri-Droopy-Mega"
   ],
-  "aus_stein_count": 3
+  "aus_stein_count": 4
  },
  "smogonKeys": [
   "Aerodactyl",
@@ -267,6 +268,7 @@
   "Absol-Mega-Z",
   "Baxcalibur-Mega",
   "Lucario-Mega-Z",
+  "Tatsugiri-Droopy-Mega",
   "Arboliva",
   "Blastoise",
   "Ceruledge",

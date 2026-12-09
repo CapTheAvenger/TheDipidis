@@ -76,3 +76,21 @@ describe('FE-84: Sammelbox', () => {
     assert.match(q, /zusatzBlock\(eine\) \+ listeBlock\(eine\)/);
   });
 });
+
+describe('FE-85: Auswahlliste aller Archetypen, Suchfeld grenzt ein', () => {
+  const namen = [{ name: 'Archaludon', turniere: 29 }, { name: 'Poison Archaludon', turniere: 9 }, { name: 'Doublade', turniere: 1 }];
+  const box = { archetyp: 'Archaludon', zusatz: [] };
+  it('ohne Suche alle, die noch nicht in der Box sind', () => {
+    assert.equal(L.zusatzTreffer(namen, box, '').map((z) => z.name).join('|'), 'Poison Archaludon|Doublade');
+  });
+  it('Suche grenzt ein (Teilwort, Groß/klein egal)', () => {
+    assert.equal(L.zusatzTreffer(namen, box, 'ARCHAL').map((z) => z.name).join('|'), 'Poison Archaludon');
+    assert.equal(L.zusatzTreffer(namen, { archetyp: 'Archaludon', zusatz: ['Poison Archaludon'] }, 'archal').length, 0);
+  });
+  it('Verdrahtung: kein Datalist mehr, ein Tipp auf eine Zeile fügt hinzu', () => {
+    const q = ohne(QUELLE);
+    assert.ok(!/<datalist id="abxZusatzListe"/.test(q));
+    assert.match(q, /onclick="ArchetypBox\.zusatzHinzufuegen\(this\.dataset\.box, this\.dataset\.name\)"/);
+    assert.match(q, /oninput="ArchetypBox\.zusatzListe\(this\.dataset\.box, this\.value\)"/);
+  });
+});

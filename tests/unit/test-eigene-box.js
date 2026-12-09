@@ -110,9 +110,10 @@ describe('Rutsch O: Verdrahtung', () => {
     assert.equal(b.archetyp, '');
     assert.equal(L.istEigen({ archetyp: 'X' }), false);
   });
-  it('Aktualisieren und Abgleich lassen eigene Boxen aus', () => {
-    assert.match(QUELLE, /boxen\.slice\(\)\)\s*\.filter\(function \(b\) \{ return !istEigen\(b\); \}\);[^\n]*\n\s*if \(!liste\.length\) return;/);
-    assert.match(code, /async function abgleichSpeichern\(box\) \{\s*if \(istEigen\(box\)\) return null;/);
+  it('Aktualisieren und Abgleich lassen eigene Boxen ohne Zusatz-Archetypen aus (FE-84)', () => {
+    assert.match(QUELLE, /boxen\.slice\(\)\)\s*\.filter\(function \(b\) \{ return boxArchetypen\(b\)\.length > 0; \}\);[^\n]*\n\s*if \(!liste\.length\) return;/);
+    assert.match(code, /async function abgleichSpeichern\(box, ohneVerwaiste\) \{\s*const namen = boxArchetypen\(box\);\s*if \(!namen\.length\) return null;/);
+    assert.equal(L.boxArchetypen(L.neueEigeneBox('x', '2026-12-09')).length, 0);
   });
   it('Zuordnung der Liste laeuft ueber Set und Nummer (getCanonicalCardRecord), nicht ueber den Namen', () => {
     const f = code.split('async function listeEinfuegen()')[1].split('\n    }\n')[0];
@@ -515,7 +516,7 @@ describe('FE-63: "Alle Standard-Karten" ist die Spielbox (Hausi, 05.10.2026)', (
     assert.match(code, /tx\('abx\.spielboxChip', null, 'Spielbox'\)/);
     assert.match(code, /eine && !spielboxJetzt \? '<button type="button" class="btn btn-outline" onclick="ArchetypBox\.loeschen/);
     assert.match(code, /const suche = eine && !spielboxJetzt/);
-    assert.match(code, /const liste = eine && !spielboxJetzt \? listeBlock\(eine\) : '';/);
+    assert.match(code, /const liste = eine && !spielboxJetzt \? zusatzBlock\(eine\) \+ listeBlock\(eine\) : '';/);
   });
   it('Verfaelschungsprobe: ohne Entfernen rotierter Karten faellt die Zusage', () => {
     const vm = require('node:vm');

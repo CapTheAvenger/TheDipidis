@@ -61,7 +61,15 @@ def test_gegner_tragen_online_und_vor_ort():
         mit_online = sum(1 for g in b["gegner"] if sum(g["online"]))
         if mit_online < 10:
             continue
-        assert len(beide) >= 10, "%s: nur %d Gegner mit beiden Quellen" % (gid, len(beide))
+        # SC-71 (09.12.2026, Setwechsel-Probe zu PR #1095): 30 Tage nach dem
+        # simulierten Setwechsel hatte Mega-Tohaido 4 Online-Listen, 18 Spiele,
+        # 10 Gegner mit Online-Daten — davon 8 auch an Majors. Online gegen
+        # einen Gegner gespielt heisst nicht, dass er an Majors lief. Gemessen
+        # auf main am 09.12.2026: 61 %, 69 %, 70 % der Online-Gegner tragen
+        # auch Major-Daten. Die Grenze haengt deshalb am Anteil (die Haelfte),
+        # hoechstens zehn; ein kaputter Abgleich (0 mit beiden) faellt weiter.
+        soll = min(10, mit_online // 2)
+        assert len(beide) >= soll, "%s: nur %d Gegner mit beiden Quellen (von %d mit Online-Daten)" % (gid, len(beide), mit_online)
 
 
 def test_listen_sind_ganze_decks():

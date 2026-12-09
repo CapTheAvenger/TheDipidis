@@ -583,6 +583,91 @@
 
     function istEigen(box) { return !!(box && box.eigen === true); }
 
+    /*
+     * FE-84 Sammelbox (Hausi 09.12.2026): „eine eigene Box anlegen und dann
+     * verschiedene Decks auswaehlen, die da rein sollen" (Cinccino + Doublade,
+     * dieselbe Engine) — und „bei der Box Archaludon-Decks noch Poison
+     * Archaludon selbst mit aufnehmen". Jede Box (eigene, Archetyp-, Familien-
+     * box) fuehrt dafuer `zusatz`: weitere Archetypen aus allen Formaten.
+     * Ihre Karten werden mit denen des Hauptarchetyps zusammengelegt: je
+     * Karte die HOECHSTE Anzahl, nicht die Summe (dieselbe Regel wie in der
+     * Box selbst). Zugeordnet wird ueber gleicheKarte (Set + Nummer, Drucke).
+     */
+    function zusatzVon(box) {
+        const z = Array.isArray(box && box.zusatz) ? box.zusatz : [];
+        const gesehen = new Set();
+        return z.map(function (x) { return String(x || '').trim(); }).filter(function (x) {
+            const k = x.toLowerCase();
+            if (!x || gesehen.has(k)) return false;
+            gesehen.add(k);
+            return true;
+        });
+    }
+
+    /** Alle Archetypen, aus denen die Box ihre Karten bekommt. */
+    function boxArchetypen(box) {
+        const haupt = (box && !istEigen(box) && box.archetyp) ? [String(box.archetyp)] : [];
+        return haupt.concat(zusatzVon(box).filter(function (z) { return haupt.indexOf(z) < 0; }));
+    }
+
+    function zusatzSetzen(box, name, an) {
+        const n = String(name || '').trim();
+        let z = zusatzVon(box);
+        if (an) { if (n && z.map(function (x) { return x.toLowerCase(); }).indexOf(n.toLowerCase()) < 0) z = z.concat([n]); }
+        else z = z.filter(function (x) { return x.toLowerCase() !== n.toLowerCase(); });
+        return Object.assign({}, box, { zusatz: z });
+    }
+
+    /** Frische Eintraege mehrerer Archetypen zu einer Liste: je Karte das Maximum. */
+    function frischeZusammenlegen(listen) {
+        const aus = [];
+        (listen || []).forEach(function (liste) {
+            (liste || []).forEach(function (f) {
+                if (!f || !f.id) return;
+                const da = aus.find(function (x) { return gleicheKarte(x, f); });
+                if (!da) { aus.push(Object.assign({}, f, { refs: (f.refs || []).slice(), formate: f.formate ? Object.assign({}, f.formate) : f.formate })); return; }
+                const zahl = function (v) { const z = Number(v); return Number.isFinite(z) ? z : 0; };
+                da.maxAnzahl = Math.max(zahl(da.maxAnzahl), zahl(f.maxAnzahl));
+                da.anzahl = Math.max(zahl(da.anzahl), zahl(f.anzahl));
+                if (f.anteil != null && (da.anteil == null || zahl(f.anteil) > zahl(da.anteil))) da.anteil = f.anteil;
+                if (f.formate) {
+                    da.formate = da.formate || {};
+                    Object.keys(f.formate).forEach(function (fmt) {
+                        if (da.formate[fmt] == null || zahl(f.formate[fmt]) > zahl(da.formate[fmt])) da.formate[fmt] = f.formate[fmt];
+                    });
+                }
+                const refs = new Set([].concat(da.refs || [], f.refs || [], [f.id]));
+                refs.delete(da.id);
+                da.refs = Array.from(refs);
+                if (!da.typ && f.typ) da.typ = f.typ;
+            });
+        });
+        aus.forEach(function (f, i) { f.reihe = i; });
+        return aus;
+    }
+
+    /**
+     * Nach dem Entfernen eines Zusatz-Archetyps: Karten, die nur noch aus
+     * Turnierdaten kamen, jetzt in keinem Archetyp der Box mehr stehen und
+     * NICHTS in der Box haben (nichts drin, nicht von Hand, nicht aus einer
+     * eingefuegten Liste), gehen raus. Alles andere bleibt und ist als
+     * „nicht mehr in den Listen" benannt (abgleichen).
+     */
+    function verwaisteWeg(box, vorher) {
+        const warDa = (vorher && Array.isArray(vorher.karten)) ? vorher.karten : null;
+        const karten = (box.karten || []).filter(function (k) {
+            if (k.manuell || k.inDaten !== false || drin(k) > 0) return true;
+            // nur Karten, die BIS JETZT aus den Daten kamen; schon vorher
+            // „nicht mehr in den Listen" Benanntes bleibt benannt
+            if (warDa) {
+                const alt = warDa.find(function (a) { return gleicheKarte(a, k); });
+                if (!alt || alt.inDaten === false) return true;
+            }
+            return false;
+        });
+        return Object.assign({}, box, { karten: karten });
+    }
+
     /**
      * Deckliste lesen: "3 Mow Rotom (DRI 9)", "3x Mow Rotom DRI 009",
      * "4 Basic Lightning Energy MEE 12". Zugeordnet wird spaeter NUR ueber
@@ -1447,7 +1532,7 @@
         istBasisEnergie: istBasisEnergie, groessteAnzahl: groessteAnzahl, standardEintraege: standardEintraege, basisEnergieNummer: basisEnergieNummer, BASIS_ENERGIE_SVE: BASIS_ENERGIE_SVE, artVon: artVon, markenVonKarte: markenVonKarte, istSpielbox: istSpielbox, spielboxBefuellen: spielboxBefuellen, spielboxAbgleichen: spielboxAbgleichen, istAutoSpielbox: istAutoSpielbox, SPIELBOX_AUTO_ID: SPIELBOX_AUTO_ID, SPIELBOX_NAME: SPIELBOX_NAME, preisVon: preisVon, markenIndex: markenIndex, KOPIEN_MAX: KOPIEN_MAX, ALLE_KARTEN: ALLE_KARTEN,
         kartenId, gleicheKarte, neueBox, abgleichen, rubriken, zaehlen, proxyListe,
         statusSetzen, drinSetzen, auffuellen, reinlegen, zusammenfassen, verschiedeneKarten, sammlungsBedarf, druckeSetzen, artworkSetzen, drin, normiert, gefordertVon, umfang, anzeigeName,
-        manuellHinzufuegen, neueEigeneBox, istEigen, deckzeilenLesen, listeEinlegen, namenVertragen, entfernen, wiederAufnehmen, draussenLassen, filterPasst, sortieren, ELEMENTE,
+        manuellHinzufuegen, neueEigeneBox, istEigen, zusatzVon, boxArchetypen, zusatzSetzen, frischeZusammenlegen, verwaisteWeg, deckzeilenLesen, listeEinlegen, namenVertragen, entfernen, wiederAufnehmen, draussenLassen, filterPasst, sortieren, ELEMENTE,
         markenKontext, basisEnergieRegel, formatPasst, imFormatGespielt, boxStufe, hauptkartenDerBox, chipReihe, KERN_SCHWELLE, formateNachDatum, blockVorRotation, druckIn, druckLegal, anteilIn, META_SCHWELLE, formateZuordnen,
         anzahlWieUebersicht,
         isoTag, neuestesDatumImManifest, neueDatenDa, anzahlBegrenzen, STATUS
@@ -1885,7 +1970,14 @@
         }
         const heute = heuteIso();
         if (vorhanden) {
-            const erg = abgleichen(vorhanden, frische, { datenStand: datenStand }, heute);
+            // FE-84: die Zusatz-Archetypen der Box gehoeren zum Abgleich dazu.
+            const teile = [frische];
+            zusatzVon(vorhanden).forEach(function (n) {
+                if (n === z.archetyp) return;
+                const t = frischeFuerArchetyp(n, schwelle);
+                if (t) teile.push(t.frische);
+            });
+            const erg = abgleichen(vorhanden, teile.length > 1 ? frischeZusammenlegen(teile) : frische, { datenStand: datenStand }, heute);
             await schreiben(erg.box);
             letztesErgebnis = { id: vorhanden.id, neu: erg.neu, nichtMehr: erg.nichtMehr, wieder: erg.wieder };
             hinweisSetzen('<span>' + esc(ergebnisSatz(erg)) + '</span> ' + oeffnenKnopf(vorhanden.id), z.archetyp);
@@ -1947,16 +2039,37 @@
 
     let aktualisiertGerade = false;
 
-    /** Eine Box gegen die geladenen Rotationen-Daten halten und speichern. null = Archetyp nicht mehr in den Daten. */
-    async function abgleichSpeichern(box) {
-        if (istEigen(box)) return null;
-        const auswahl = _pmDeckAuswahl('all', 'all', box.archetyp);
+    /** Karten eines Archetyps (alle Formate) als frische Eintraege; null, wenn er nicht vorkommt. */
+    function frischeFuerArchetyp(archetyp, schwelle) {
+        const auswahl = _pmDeckAuswahl('all', 'all', archetyp);
         if (!auswahl.matchingDecks.length) return null;
         const summe = _pmAggregiereDecks(auswahl.matchingDecks);
-        const karten = gefilterteKarten(summe.aggregatedCards, String(box.schwelle || 'all'));
-        const frische = formateZuordnen(eintraegeAus(karten, summe.totalDecklists), jeFormatAus(auswahl.matchingDecks));
-        const erg = abgleichen(box, frische, { datenStand: isoTag(summe.letztesDatumMs) }, heuteIso());
+        const karten = gefilterteKarten(summe.aggregatedCards, String(schwelle || 'all'));
+        return {
+            frische: formateZuordnen(eintraegeAus(karten, summe.totalDecklists), jeFormatAus(auswahl.matchingDecks)),
+            letztesDatumMs: summe.letztesDatumMs || 0,
+            listen: summe.totalDecklists || auswahl.matchingDecks.length
+        };
+    }
+
+    /** Eine Box gegen die geladenen Rotationen-Daten halten und speichern. null = kein Archetyp der Box in den Daten. */
+    async function abgleichSpeichern(box, ohneVerwaiste) {
+        const namen = boxArchetypen(box);
+        if (!namen.length) return null;
+        const teile = [];
+        const fehlen = [];
+        let letztes = 0;
+        namen.forEach(function (n) {
+            const t = frischeFuerArchetyp(n, box.schwelle);
+            if (!t) { fehlen.push(n); return; }
+            teile.push(t.frische);
+            if (t.letztesDatumMs > letztes) letztes = t.letztesDatumMs;
+        });
+        if (!teile.length) return null;
+        const erg = abgleichen(box, frischeZusammenlegen(teile), { datenStand: letztes ? isoTag(letztes) : null }, heuteIso());
+        if (ohneVerwaiste) erg.box = verwaisteWeg(erg.box, box);
         erg.box.id = box.id;
+        erg.fehlen = fehlen;
         await schreiben(erg.box);
         return erg;
     }
@@ -1968,7 +2081,7 @@
     async function aktualisieren(id) {
         if (aktualisiertGerade) return;
         const liste = (id ? boxen.filter(function (b) { return b.id === id; }) : boxen.slice())
-            .filter(function (b) { return !istEigen(b); });   // eigene Boxen haben keine Turnierdaten
+            .filter(function (b) { return boxArchetypen(b).length > 0; });   // eigene Boxen ohne Zusatz-Archetypen haben keine Turnierdaten
         if (!liste.length) return;
         aktualisiertGerade = true;
         const zeile = function (text) {
@@ -2591,13 +2704,13 @@
         const erg = (eine && letztesErgebnis && letztesErgebnis.id === eine.id)
             ? '<p class="abx-ergebnis" role="status">' + esc(ergebnisSatz(letztesErgebnis)) + '</p>' : '';
         const druckId = eine ? '\'' + esc(eine.id) + '\'' : 'null';
-        const mitDaten = boxen.filter(function (b) { return !istEigen(b); }).length;
+        const mitDaten = boxen.filter(function (b) { return boxArchetypen(b).length > 0; }).length;
         const aktionen = alleKarten ? '<div class="abx-aktionen">' + (sichtbareKarten.length
             ? '<button type="button" class="btn btn-outline abx-kopieren-btn" onclick="ArchetypBox.kopieren()">'
                 + esc(tx('abx.kopieren', { n: deckzeilenAus(sichtbareKarten).length }, 'Gefilterte Karten kopieren ({n})')) + '</button>' : '')
             + '</div><p id="abxFortschritt" class="abx-fortschritt d-none" role="status" aria-live="polite"></p>'
             : '<div class="abx-aktionen">'
-            + (eine ? (istEigen(eine) ? '' : '<button type="button" id="abxAktualisierenBtn" class="btn btn-primary" onclick="ArchetypBox.aktualisieren(\''
+            + (eine ? (boxArchetypen(eine).length === 0 ? '' : '<button type="button" id="abxAktualisierenBtn" class="btn btn-primary" onclick="ArchetypBox.aktualisieren(\''
                 + esc(eine.id) + '\')">' + esc(tx('abx.knopfAktualisieren', null, 'Archetyp-Box aktualisieren')) + '</button>')
                 : (mitDaten ? '<button type="button" id="abxAktualisierenBtn" class="btn btn-primary" onclick="ArchetypBox.aktualisieren(null)">'
                 + esc(tx('abx.alleAktualisieren', { n: mitDaten }, 'Alle {n} Boxen mit Turnierdaten aktualisieren')) + '</button>' : ''))
@@ -2618,7 +2731,7 @@
                 + esc(tx('abx.suchePlatzhalter', null, 'Name oder Set + Nummer, z. B. TWM 130'))
                 + '" oninput="ArchetypBox.suchen(this.value)"><div id="abxTreffer" class="abx-treffer"></div></div>'
             : '';
-        const liste = eine && !spielboxJetzt ? listeBlock(eine) : '';
+        const liste = eine && !spielboxJetzt ? zusatzBlock(eine) + listeBlock(eine) : '';
         const summe = '<p class="abx-summe">' + esc(tx('abx.summe', {
             fehlt: r.fehlt.length, original: r.original.length, proxy: r.proxy.length
         }, '{fehlt} fehlen · {original} als Original drin · {proxy} als Proxy drin'))
@@ -3156,6 +3269,120 @@
             + esc(tx('abx.eigenAnlegen', null, 'Box anlegen')) + '</button></details>';
     }
 
+    /* FE-84: Archetypen aus allen Formaten in eine Box legen. */
+    let zusatzNamen = null;   // [{ name, turniere }] aus den Rotationen-Daten
+
+    function zusatzBlock(box) {
+        const haupt = (!istEigen(box) && box.archetyp) ? box.archetyp : '';
+        const zusatz = zusatzVon(box);
+        const chips = zusatz.map(function (n, i) {
+            return '<span class="abx-zusatz-chip">' + esc(n)
+                + '<button type="button" class="abx-zusatz-weg" aria-label="' + esc(tx('abx.zusatzWeg', { name: n }, '„{name}“ aus der Box nehmen'))
+                + '" onclick="ArchetypBox.zusatzEntfernen(\'' + esc(box.id) + '\',' + i + ')">×</button></span>';
+        }).join('');
+        const optionen = (zusatzNamen || []).map(function (z) {
+            return '<option value="' + esc(z.name) + '" label="' + esc(tx('abx.zusatzTurniere', { n: z.turniere }, '{n} Turniere')) + '"></option>';
+        }).join('');
+        return '<details class="abx-liste abx-zusatz"' + (zusatz.length ? ' open' : '') + '><summary class="btn btn-primary abx-eigen-knopf">'
+            + esc(tx('abx.zusatzKnopf', null, 'Archetypen hinzufügen')) + '</summary>'
+            + '<p class="abx-leer">' + esc(haupt
+                ? tx('abx.zusatzTextMit', { name: nameVon(box) }, 'Weitere Archetypen aus allen Formaten in „{name}“ legen. Je Karte zählt die höchste Anzahl, die einer der Archetypen spielt.')
+                : tx('abx.zusatzTextOhne', null, 'Archetypen aus allen Formaten in diese Box legen. Je Karte zählt die höchste Anzahl, die einer der Archetypen spielt.')) + '</p>'
+            + (zusatz.length ? '<div class="abx-zusatz-chips">' + chips + '</div>' : '')
+            + '<label for="abxZusatz">' + esc(tx('abx.zusatzLabel', null, 'Archetyp (alle Formate)')) + '</label>'
+            + '<input type="text" id="abxZusatz" class="input-system" list="abxZusatzListe" autocomplete="off" placeholder="'
+            + esc(tx('abx.zusatzPlatzhalter', null, 'z. B. Doublade')) + '" onfocus="ArchetypBox.zusatzVorschlaege()">'
+            + '<datalist id="abxZusatzListe">' + optionen + '</datalist>'
+            + '<button type="button" class="btn btn-primary" onclick="ArchetypBox.zusatzHinzufuegen(\'' + esc(box.id) + '\')">'
+            + esc(tx('abx.zusatzHinzu', null, 'Archetyp hinzufügen')) + '</button></details>';
+    }
+
+    let zusatzLaedt = null;
+    async function zusatzVorschlaege() {
+        if (zusatzNamen) return zusatzNamen;
+        if (!zusatzLaedt) {
+            zusatzLaedt = (async function () {
+                const zeile = function (text) {
+                    const f = el('abxFortschritt');
+                    if (f) { f.textContent = text; f.classList.toggle('d-none', !text); }
+                };
+                try {
+                    await rotationenDatenLaden(zeile);
+                    const je = new Map();
+                    (typeof pastMetaDecks !== 'undefined' ? pastMetaDecks : []).forEach(function (d) {
+                        const n = String((d && d.deck_name) || '').trim();
+                        if (!n) return;
+                        je.set(n, (je.get(n) || 0) + 1);
+                    });
+                    zusatzNamen = Array.from(je.entries()).map(function (e) { return { name: e[0], turniere: e[1] }; })
+                        .sort(function (a, b) { return b.turniere - a.turniere || a.name.localeCompare(b.name); });
+                } catch (e) {
+                    console.warn('[ArchetypBox] Archetypen laden gescheitert:', e);
+                    zusatzNamen = null;
+                } finally {
+                    zeile('');
+                    zusatzLaedt = null;
+                }
+                const liste = el('abxZusatzListe');
+                if (liste && zusatzNamen) {
+                    liste.innerHTML = zusatzNamen.map(function (z) {
+                        return '<option value="' + esc(z.name) + '" label="' + esc(tx('abx.zusatzTurniere', { n: z.turniere }, '{n} Turniere')) + '"></option>';
+                    }).join('');
+                }
+                return zusatzNamen;
+            })();
+        }
+        return zusatzLaedt;
+    }
+
+    async function zusatzHinzufuegen(id) {
+        const box = boxVon(id);
+        const feld = el('abxZusatz');
+        if (!box || !feld) return;
+        const eingabe = String(feld.value || '').trim();
+        if (!eingabe) { toast(tx('abx.zusatzLeer', null, 'Bitte einen Archetyp wählen.'), 'warning'); return; }
+        const namen = (await zusatzVorschlaege()) || [];
+        const treffer = namen.find(function (z) { return z.name.toLowerCase() === eingabe.toLowerCase(); });
+        if (!treffer) {
+            toast(tx('abx.zusatzUnbekannt', { name: eingabe }, '„{name}“ kommt in den Turnierdaten nicht vor.'), 'warning');
+            return;
+        }
+        if (boxArchetypen(box).some(function (n) { return n.toLowerCase() === treffer.name.toLowerCase(); })) {
+            toast(tx('abx.zusatzSchon', { name: treffer.name }, '„{name}“ ist schon in der Box.'), 'info');
+            return;
+        }
+        const erg = await abgleichSpeichern(zusatzSetzen(box, treffer.name, true));
+        if (!erg) { toast(tx('abx.aktualisierenFehler', null, 'Aktualisieren gescheitert — bitte später erneut versuchen.'), 'error'); return; }
+        letztesErgebnis = { id: box.id, neu: erg.neu, nichtMehr: erg.nichtMehr, wieder: erg.wieder };
+        toast(tx('abx.zusatzDazu', { name: treffer.name, n: erg.neu.length }, '„{name}“ hinzugefügt: {n} neue Karten.'), 'success');
+        zeichnen();
+    }
+
+    async function zusatzEntfernen(id, i) {
+        const box = boxVon(id);
+        if (!box) return;
+        const name = zusatzVon(box)[i];
+        if (!name) return;
+        const ohne = zusatzSetzen(box, name, false);
+        let erg = null;
+        if (boxArchetypen(ohne).length) {
+            await zusatzVorschlaege();
+            erg = await abgleichSpeichern(ohne, true);
+        }
+        if (!erg) {
+            // Keine Turnierdaten mehr in der Box (eigene Box ohne Zusatz): nur die Liste kuerzen,
+            // Karten aus Daten ohne Inhalt gehen raus, alles andere bleibt.
+            const k = verwaisteWeg(Object.assign({}, ohne, { karten: (ohne.karten || []).map(function (x) {
+                return x.manuell ? x : Object.assign({}, x, { inDaten: false });
+            }) }), box);
+            k.id = box.id;
+            await schreiben(k);
+        }
+        letztesErgebnis = null;
+        toast(tx('abx.zusatzRaus', { name: name }, '„{name}“ aus der Box genommen.'), 'success');
+        zeichnen();
+    }
+
     function listeBlock(box) {
         const r = (letzteListe && letzteListe.id === box.id) ? letzteListe : null;
         const namen = function (a) { return a.map(function (k) { return k.name + ' (' + k.set + ' ' + k.number + ')'; }).join(', '); };
@@ -3348,6 +3575,9 @@
         hinzufuegen: hinzufuegen,
         eigeneAnlegen: eigeneAnlegen,
         listeEinfuegen: listeEinfuegen,
+        zusatzVorschlaege: zusatzVorschlaege,
+        zusatzHinzufuegen: zusatzHinzufuegen,
+        zusatzEntfernen: zusatzEntfernen,
         zurNeuenBox: zurNeuenBox,
         _eintragAusUebersicht: eintragAusUebersicht
     });

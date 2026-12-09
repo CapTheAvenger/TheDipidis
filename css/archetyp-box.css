@@ -369,6 +369,12 @@
 .abx-eigen input, .abx-liste textarea { width: 100%; box-sizing: border-box; }
 .abx-eigen input { min-height: 44px; }
 .abx-eigen .btn, .abx-liste .btn { min-height: 44px; margin-top: var(--s-2); }
+/* FE-84: Archetypen in der Box (Chips mit ×) und das Suchfeld */
+.abx-zusatz input { width: 100%; box-sizing: border-box; min-height: 44px; font-size: 16px; }
+.abx-zusatz-chips { display: flex; flex-wrap: wrap; gap: var(--s-2); margin: var(--s-2) 0; }
+.abx-zusatz-chip { display: inline-flex; align-items: center; gap: var(--s-1); padding: 2px 4px 2px 12px; border: 1px solid var(--accent, #4b5be0); border-radius: 999px; font-size: var(--fs-sm); font-weight: 600; max-width: 100%; overflow-wrap: anywhere; }
+.abx-zusatz-weg { min-width: 32px; min-height: 32px; border: 0; background: transparent; color: inherit; font-size: 1.1em; cursor: pointer; border-radius: 50%; }
+.abx-zusatz-weg:hover, .abx-zusatz-weg:focus-visible { background: rgba(127,127,127,.2); }
 .abx-ergebnis-zeile { margin: var(--s-1) 0; font-size: var(--fs-sm); overflow-wrap: anywhere; }
 .abx-ergebnis-zeile.abx-warn { font-weight: 700; }
 

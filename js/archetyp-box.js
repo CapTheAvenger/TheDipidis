@@ -187,6 +187,16 @@
                 if (getroffen.has(idx)) return;      // zweiter Druck derselben Karte
                 getroffen.add(idx);
                 const k = karten[idx];
+                // FE-86: eine Basis-Energie aus der Zeit vor der SVE-Regel zieht auf
+                // den SVE-Druck um (Kennung, Bild); der alte Druck bleibt als Verweis,
+                // was schon drin liegt (drucke) bleibt unberuehrt.
+                if (f.set === 'SVE' && k.id !== f.id && basisEnergieNummer(Object.assign({}, k, { typ: 'Energy' }))
+                    && basisEnergieNummer(Object.assign({}, k, { typ: 'Energy' })) === String(f.number)) {
+                    const altId = k.id;
+                    k.id = f.id; k.set = f.set; k.number = f.number;
+                    if (f.bild) k.bild = f.bild;
+                    k.refs = [].concat(k.refs || [], [altId]);
+                }
                 k.anteil = f.anteil;
                 k.maxAnzahl = f.maxAnzahl;
                 if (!k.manuell && f.maxAnzahl > 0) k.gefordert = f.maxAnzahl;
@@ -1532,9 +1542,9 @@
         istBasisEnergie: istBasisEnergie, groessteAnzahl: groessteAnzahl, standardEintraege: standardEintraege, basisEnergieNummer: basisEnergieNummer, BASIS_ENERGIE_SVE: BASIS_ENERGIE_SVE, artVon: artVon, markenVonKarte: markenVonKarte, istSpielbox: istSpielbox, spielboxBefuellen: spielboxBefuellen, spielboxAbgleichen: spielboxAbgleichen, istAutoSpielbox: istAutoSpielbox, SPIELBOX_AUTO_ID: SPIELBOX_AUTO_ID, SPIELBOX_NAME: SPIELBOX_NAME, preisVon: preisVon, markenIndex: markenIndex, KOPIEN_MAX: KOPIEN_MAX, ALLE_KARTEN: ALLE_KARTEN,
         kartenId, gleicheKarte, neueBox, abgleichen, rubriken, zaehlen, proxyListe,
         statusSetzen, drinSetzen, auffuellen, reinlegen, zusammenfassen, verschiedeneKarten, sammlungsBedarf, druckeSetzen, artworkSetzen, drin, normiert, gefordertVon, umfang, anzeigeName,
-        manuellHinzufuegen, neueEigeneBox, istEigen, zusatzVon, boxArchetypen, zusatzSetzen, frischeZusammenlegen, verwaisteWeg, deckzeilenLesen, listeEinlegen, namenVertragen, entfernen, wiederAufnehmen, draussenLassen, filterPasst, sortieren, ELEMENTE,
+        manuellHinzufuegen, neueEigeneBox, istEigen, zusatzVon, boxArchetypen, zusatzSetzen, frischeZusammenlegen, verwaisteWeg, zusatzTreffer, deckzeilenLesen, listeEinlegen, namenVertragen, entfernen, wiederAufnehmen, draussenLassen, filterPasst, sortieren, ELEMENTE,
         markenKontext, basisEnergieRegel, formatPasst, imFormatGespielt, boxStufe, hauptkartenDerBox, chipReihe, KERN_SCHWELLE, formateNachDatum, blockVorRotation, druckIn, druckLegal, anteilIn, META_SCHWELLE, formateZuordnen,
-        anzahlWieUebersicht,
+        anzahlWieUebersicht, eintragAusUebersicht,
         isoTag, neuestesDatumImManifest, neueDatenDa, anzahlBegrenzen, STATUS
     };
 
@@ -1787,6 +1797,17 @@
             }
         }
         if (!druck) druck = imDb;
+        /* FE-86 (Hausi 09.12.2026: „Warum wird bei den Boxen nicht die Regel
+           fuer die Energien eingehalten"): die Turnierlisten fuehren Basis-
+           Energie als MEE 9–16; diese Drucke stehen nicht in der Datenbank,
+           also blieb der Turnierdruck stehen. Festlegung: Basis-Energie immer
+           SVE 17–24 — sofern die Datenbank den Druck unter demselben Namen hat. */
+        const be = String(name || '').trim().match(/^(?:basic\s+)?(grass|fire|water|lightning|psychic|fighting|darkness|metal)\s+energy$/i);
+        if (be && typeof getCanonicalCardRecord === 'function') {
+            const sve = getCanonicalCardRecord('SVE', BASIS_ENERGIE_SVE[be[1].toLowerCase()]);
+            const sveName = sve ? String(sve.name_en || sve.name || '').replace(/^basic\s+/i, '').trim().toLowerCase() : '';
+            if (sve && sveName === be[1].toLowerCase() + ' energy') druck = sve;
+        }
         const dSet = String((druck && druck.set) || set).toUpperCase();
         const dNummer = String((druck && druck.number) || nummer);
         const id = kartenId(dSet, dNummer);
@@ -1815,7 +1836,7 @@
             } catch (_) { bild = ''; }
         }
         if (!bild) bild = (druck && druck.image_url) || card.image_url || '';
-        const typ = (typeof getCardType === 'function') ? getCardType(name, dSet, dNummer) : '';
+        const typ = ((typeof getCardType === 'function') ? getCardType(name, dSet, dNummer) : '') || (be ? 'Energy' : '');
         const rep = (typeof getPastMetaRepresentativeCardCopies === 'function')
             ? getPastMetaRepresentativeCardCopies(card) : 0;
 
@@ -3280,9 +3301,6 @@
                 + '<button type="button" class="abx-zusatz-weg" aria-label="' + esc(tx('abx.zusatzWeg', { name: n }, '„{name}“ aus der Box nehmen'))
                 + '" onclick="ArchetypBox.zusatzEntfernen(\'' + esc(box.id) + '\',' + i + ')">×</button></span>';
         }).join('');
-        const optionen = (zusatzNamen || []).map(function (z) {
-            return '<option value="' + esc(z.name) + '" label="' + esc(tx('abx.zusatzTurniere', { n: z.turniere }, '{n} Turniere')) + '"></option>';
-        }).join('');
         return '<details class="abx-liste abx-zusatz"' + (zusatz.length ? ' open' : '') + '><summary class="btn btn-primary abx-eigen-knopf">'
             + esc(tx('abx.zusatzKnopf', null, 'Archetypen hinzufügen')) + '</summary>'
             + '<p class="abx-leer">' + esc(haupt
@@ -3290,11 +3308,50 @@
                 : tx('abx.zusatzTextOhne', null, 'Archetypen aus allen Formaten in diese Box legen. Je Karte zählt die höchste Anzahl, die einer der Archetypen spielt.')) + '</p>'
             + (zusatz.length ? '<div class="abx-zusatz-chips">' + chips + '</div>' : '')
             + '<label for="abxZusatz">' + esc(tx('abx.zusatzLabel', null, 'Archetyp (alle Formate)')) + '</label>'
-            + '<input type="text" id="abxZusatz" class="input-system" list="abxZusatzListe" autocomplete="off" placeholder="'
-            + esc(tx('abx.zusatzPlatzhalter', null, 'z. B. Doublade')) + '" onfocus="ArchetypBox.zusatzVorschlaege()">'
-            + '<datalist id="abxZusatzListe">' + optionen + '</datalist>'
-            + '<button type="button" class="btn btn-primary" onclick="ArchetypBox.zusatzHinzufuegen(\'' + esc(box.id) + '\')">'
-            + esc(tx('abx.zusatzHinzu', null, 'Archetyp hinzufügen')) + '</button></details>';
+            + '<input type="search" id="abxZusatz" class="input-system" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="'
+            + esc(tx('abx.zusatzPlatzhalter', null, 'Suchen, z. B. Doublade')) + '" data-box="' + esc(box.id) + '"'
+            + ' onfocus="ArchetypBox.zusatzListe(this.dataset.box, this.value, this)" oninput="ArchetypBox.zusatzListe(this.dataset.box, this.value)">'
+            + '<div id="abxZusatzTreffer" class="abx-treffer abx-zusatz-treffer" role="listbox" aria-label="'
+            + esc(tx('abx.zusatzLabel', null, 'Archetyp (alle Formate)')) + '">' + zusatzZeilen(box, '') + '</div></details>';
+    }
+
+    /* FE-85 (Hausi 09.12.2026, iPhone): statt der Datalist eine eigene
+       Auswahlliste aller Archetypen, das Suchfeld grenzt sie ein; ein Tipp
+       legt den Archetyp in die Box (kein zweiter Knopf fuer dasselbe). */
+    function zusatzTreffer(namen, box, suche) {
+        const drin = boxArchetypen(box).map(function (n) { return n.toLowerCase(); });
+        const q = String(suche || '').trim().toLowerCase();
+        return (namen || []).filter(function (z) {
+            return drin.indexOf(z.name.toLowerCase()) < 0 && (!q || z.name.toLowerCase().indexOf(q) >= 0);
+        });
+    }
+
+    function zusatzZeilen(box, suche) {
+        if (!zusatzNamen) {
+            return '<p class="abx-leer">' + esc(tx('abx.zusatzTippen', null, 'Ins Suchfeld tippen — die Liste aller Archetypen lädt beim ersten Mal ein paar Sekunden.')) + '</p>';
+        }
+        const t = zusatzTreffer(zusatzNamen, box, suche);
+        if (!t.length) return '<p class="abx-leer">' + esc(tx('abx.zusatzKeine', null, 'Kein Archetyp gefunden.')) + '</p>';
+        return t.map(function (z) {
+            return '<button type="button" class="abx-treffer-zeile" role="option" data-name="' + esc(z.name) + '" data-box="' + esc(box.id) + '"'
+                + ' onclick="ArchetypBox.zusatzHinzufuegen(this.dataset.box, this.dataset.name)">'
+                + '<span class="abx-treffer-name">' + esc(z.name) + '</span><span class="abx-treffer-druck">'
+                + esc(tx('abx.zusatzTurniere', { n: z.turniere }, '{n} Turniere')) + '</span></button>';
+        }).join('');
+    }
+
+    async function zusatzListe(id, suche, fokus) {
+        // iPhone: das Feld nach oben holen, damit die Liste ueber der Tastatur Platz hat.
+        if (fokus && fokus.scrollIntoView) setTimeout(function () { try { fokus.scrollIntoView({ block: 'start', behavior: (window.scrollVerhalten ? window.scrollVerhalten() : 'smooth') }); } catch (_) { /* egal */ } }, 250);
+        const box = boxVon(id);
+        const ziel = el('abxZusatzTreffer');
+        if (!box || !ziel) return;
+        if (!zusatzNamen) {
+            ziel.innerHTML = '<p class="abx-leer">' + esc(tx('abx.zusatzLaedt', null, 'Lade alle Archetypen …')) + '</p>';
+            await zusatzVorschlaege();
+        }
+        const feld = el('abxZusatz');
+        ziel.innerHTML = zusatzZeilen(box, feld ? feld.value : suche);
     }
 
     let zusatzLaedt = null;
@@ -3323,23 +3380,16 @@
                     zeile('');
                     zusatzLaedt = null;
                 }
-                const liste = el('abxZusatzListe');
-                if (liste && zusatzNamen) {
-                    liste.innerHTML = zusatzNamen.map(function (z) {
-                        return '<option value="' + esc(z.name) + '" label="' + esc(tx('abx.zusatzTurniere', { n: z.turniere }, '{n} Turniere')) + '"></option>';
-                    }).join('');
-                }
                 return zusatzNamen;
             })();
         }
         return zusatzLaedt;
     }
 
-    async function zusatzHinzufuegen(id) {
+    async function zusatzHinzufuegen(id, gewaehlt) {
         const box = boxVon(id);
-        const feld = el('abxZusatz');
-        if (!box || !feld) return;
-        const eingabe = String(feld.value || '').trim();
+        if (!box) return;
+        const eingabe = String(gewaehlt || '').trim();
         if (!eingabe) { toast(tx('abx.zusatzLeer', null, 'Bitte einen Archetyp wählen.'), 'warning'); return; }
         const namen = (await zusatzVorschlaege()) || [];
         const treffer = namen.find(function (z) { return z.name.toLowerCase() === eingabe.toLowerCase(); });
@@ -3576,6 +3626,8 @@
         eigeneAnlegen: eigeneAnlegen,
         listeEinfuegen: listeEinfuegen,
         zusatzVorschlaege: zusatzVorschlaege,
+        zusatzListe: zusatzListe,
+        _zusatzBlock: zusatzBlock,
         zusatzHinzufuegen: zusatzHinzufuegen,
         zusatzEntfernen: zusatzEntfernen,
         zurNeuenBox: zurNeuenBox,

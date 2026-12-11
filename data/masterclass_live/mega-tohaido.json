@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "erzeugt_am": "2026-12-11T03:48:45Z",
+  "erzeugt_am": "2026-12-11T07:08:02Z",
   "id": "mega-tohaido",
   "quelle": "data/ (Turnierdaten), erzeugt von scripts/masterclass_zahlen_nachziehen.py und scripts/masterclass_listen_nachziehen.py"
  },
@@ -1437,7 +1437,7 @@
   "listen_vor_ort": [
    {
     "bilanz": "11-3-0",
-    "datum": "04.12.2026",
+    "datum": "03.12.2026",
     "karten": [
      [
       3,
@@ -1699,14 +1699,14 @@
   "name": "Sharpedo Toxtricity",
   "online": {
    "anteil": "1,36",
-   "anteil14": "1,5",
+   "anteil14": "1,37",
    "bilanz": [
     360,
     430,
     2
    ],
    "bis": "11.12.2026",
-   "fenster14": "24.11.–08.12.2026",
+   "fenster14": "27.11.–11.12.2026",
    "format": "TEF–DLR",
    "kurz_anteil": "0,90",
    "kurz_bilanz": [
@@ -1719,7 +1719,7 @@
    "kurz_von": "05.12.2026",
    "listen": 176,
    "seit": "06.11.2026",
-   "trend14": "-0,02",
+   "trend14": "-0,16",
    "turniere": 80
   },
   "vor_ort": {
@@ -1745,7 +1745,7 @@
       129,
       36
      ],
-     "datum": "04.12.2026",
+     "datum": "03.12.2026",
      "day2": 7,
      "decks": 36,
      "name": "Las Vegas",

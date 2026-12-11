@@ -1,5 +1,5 @@
 {
- "erzeugt": "2026-12-08 07:29:54+00:00",
+ "erzeugt": "2026-12-11 07:07:00+00:00",
  "format": "TEF-DLR",
  "betriebsart": "A",
  "betriebsart_klartext": "Anker aus dem laufenden Format",
@@ -15,14 +15,14 @@
   {
    "id": "0083",
    "name": "Regional Championship Las Vegas",
-   "datum": "2026-12-04",
+   "datum": "2026-12-03",
    "spieler": 2857
   }
  ],
  "ankerspieler_gesamt": 5549,
  "online_abdeckung": {
-  "schnappschuss": "2026-12-08",
-  "anteil_unbekannt": 1.43,
+  "schnappschuss": "2026-12-11",
+  "anteil_unbekannt": 1.42,
   "groesste_unbekannte": [
    {
     "deck": "Hydreigon",
@@ -34,14 +34,14 @@
    },
    {
     "deck": "Blaziken",
-    "anteil": 0.12
+    "anteil": 0.11
    },
    {
     "deck": "Lillie's Clefairy",
     "anteil": 0.09
    },
    {
-    "deck": "Dragapult Iron Thorns",
+    "deck": "Slaking",
     "anteil": 0.07
    }
   ]

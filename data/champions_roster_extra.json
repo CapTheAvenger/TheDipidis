@@ -122,10 +122,9 @@
   "aus_stein": [
    "Absol-Mega-Z",
    "Baxcalibur-Mega",
-   "Lucario-Mega-Z",
-   "Tatsugiri-Droopy-Mega"
+   "Lucario-Mega-Z"
   ],
-  "aus_stein_count": 4
+  "aus_stein_count": 3
  },
  "smogonKeys": [
   "Aerodactyl",
@@ -213,6 +212,7 @@
   "Tatsugiri",
   "Tatsugiri-Curly-Mega",
   "Tatsugiri-Droopy",
+  "Tatsugiri-Droopy-Mega",
   "Tatsugiri-Stretchy",
   "Terrakion",
   "Torkoal",
@@ -222,7 +222,6 @@
   "Tyranitar",
   "Tyranitar-Mega",
   "Venusaur",
-  "Venusaur-Mega",
   "Volcarona",
   "Whimsicott",
   "Zangoose",
@@ -268,7 +267,6 @@
   "Absol-Mega-Z",
   "Baxcalibur-Mega",
   "Lucario-Mega-Z",
-  "Tatsugiri-Droopy-Mega",
   "Arboliva",
   "Blastoise",
   "Ceruledge",

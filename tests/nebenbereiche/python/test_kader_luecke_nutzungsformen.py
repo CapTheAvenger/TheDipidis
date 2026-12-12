@@ -381,3 +381,48 @@ def test_was_der_pokedex_schon_fuehrt_kommt_nicht_doppelt(roster_modul):
     assert roster_modul.megas_aus_steinen(
         set(), smogon, _stein_usage(absol=("Absolite", 40)), dex,
         eigene=["Absol-Mega"]) == ["Absol-Mega"]
+
+
+# ── WZ-57: Pendel einer Mega-Form, die nur ueber pokebase kam (12.12.2026) ──
+
+def test_eine_pokebase_mega_mit_stein_pendelt_nicht(roster_modul):
+    """Mega-Tatsugiri (Droopy) stand am 11.12. nur ueber pokebase im Kader
+    (smogonKeys). Am 12.12. fuehrte pokebase sie nicht mehr, der Stein wird
+    weiter getragen: sie muss ueber den Stein im Kader bleiben, statt fuer
+    eine Stunde aus dem Pokedex zu fallen (Champions Replica Scrape
+    #48928359561, Tor-Befund test_uebernommene_werte_stehen_im_pokedex)."""
+    smogon = {"Tatsugiri-Droopy-Mega": {"baseStats": {"hp": 1}}}
+    usage = _stein_usage(**{"tatsugiri-droopy": ("Tatsugirinite", 72.8)})
+    dex = {"entries": [{"en": "Tatsugiri (Droopy)", "meta": {"slug": "tatsugiri-droopy"}},
+                       {"en": "Mega Tatsugiri (Droopy)", "meta": {"slug": "tatsugiri"}}]}
+    letzte = {"_meta": {"aus_stein": []},
+              "smogonKeys": ["Tatsugiri", "Tatsugiri-Droopy", "Tatsugiri-Droopy-Mega"]}
+    echo = roster_modul.stein_echo(letzte)
+    assert echo == ["Tatsugiri-Droopy-Mega"], echo
+    neu = roster_modul.megas_aus_steinen(set(), smogon, usage, dex, eigene=echo)
+    assert neu == ["Tatsugiri-Droopy-Mega"], neu
+
+
+def test_das_stein_echo_nimmt_keine_grundform_und_keine_fremde_mega(roster_modul):
+    """Gegenrichtung: eine Mega, die der Pokedex aus einer ANDEREN Quelle
+    fuehrt (nicht in smogonKeys), kommt nicht doppelt; und eine Grundform
+    in smogonKeys darf die Mega-Eintraege nicht aus dem Abgleich nehmen."""
+    smogon = {"Absol-Mega": {"baseStats": {"hp": 1}}}
+    usage = _stein_usage(absol=("Absolite", 40))
+    dex = {"entries": [{"en": "Mega Absol", "meta": {"slug": "absol"}}]}
+    letzte = {"_meta": {"aus_stein": ["Lucario-Mega-Z"]},
+              "smogonKeys": ["Absol", "Lucario", "Lucario-Mega-Z"]}
+    echo = roster_modul.stein_echo(letzte)
+    assert echo == ["Lucario-Mega-Z"], echo
+    assert roster_modul.megas_aus_steinen(set(), smogon, usage, dex, eigene=echo) == []
+
+
+def test_main_reicht_das_stein_echo_weiter(roster_modul):
+    """main() muss stein_echo benutzen, nicht nur aus_stein (Verhalten oben,
+    hier nur die Verdrahtung)."""
+    import inspect
+    import re as _re
+    quelle = inspect.getsource(roster_modul.main)
+    ohne = "\n".join(_re.sub(r"#.*", "", z) for z in quelle.splitlines())
+    assert len(ohne) > len(quelle) * 0.3
+    assert "eigene=stein_echo(" in ohne

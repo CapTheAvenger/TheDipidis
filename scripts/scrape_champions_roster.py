@@ -418,6 +418,30 @@ def kader_aus_slugs(slugs, smogon):
 STEIN = re.compile(r"^(?P<stamm>.+?)\s*(?P<form>[XYZ])?$")
 
 
+def stein_echo(letzte):
+    """Die Mega-Formen, die diese Datei beim letzten Lauf selbst fuehrte.
+
+    WZ-57 (12.12.2026, Champions Replica Scrape #48928359561): Mega-
+    Tatsugiri (Droopy) stand am 11.12. nur ueber die pokebase-Liste im
+    Kader (smogonKeys, nicht in aus_stein). Am 12.12. fuehrte pokebase sie
+    nicht mehr; ihr Stein wird weiter getragen (Tatsugirinite bei 72,8 %
+    der Tatsugiri-Droopy im Doppel). `megas_aus_steinen` hielt sie trotzdem
+    fuer "schon im Pokedex" — der Pokedex des Vortags kannte sie aus DIESER
+    Datei — und liess sie fallen. Eine Stunde spaeter holte der Usage-Lauf
+    sie zurueck (dasselbe am 08.12.): das Pendel aus SC-1/SC-14/WZ-55.
+
+    Darum zaehlen alle eigenen Mega-Schluessel als Echo: aus_stein UND die
+    Mega-Formen unter smogonKeys. Nur die Mega-Formen — die Grundformen
+    tragen den Slug, ueber den der Pokedex auch seine Mega-Eintraege
+    fuehrt, und wuerden jede Mega aus dem Abgleich nehmen (Pruefung
+    04.12.2026).
+    """
+    letzte = letzte or {}
+    echo = list(((letzte.get("_meta") or {}).get("aus_stein")) or [])
+    echo += [k for k in (letzte.get("smogonKeys") or []) if "-Mega" in str(k)]
+    return sorted(set(echo))
+
+
 def megas_aus_steinen(vorhanden, smogon, usage, pokedex=None, eigene=()):
     """MEGA-FORMEN, DEREN STEIN GETRAGEN WIRD (WZ-55, 04.12.2026).
 
@@ -609,7 +633,7 @@ def main():
     # und wuerde "ergaenzt", obwohl sie laengst da ist (Pruefung 04.12.).
     aus_stein = megas_aus_steinen(
         vorhanden, smogon, _lade(USAGE_PATH), _lade(POKEDEX_PATH),
-        eigene=((_lade(OUT) or {}).get("_meta") or {}).get("aus_stein") or [])
+        eigene=stein_echo(_lade(OUT)))
     if aus_stein:
         print("Mega-Formen ueber den getragenen Stein ergaenzt (%d): %s"
               % (len(aus_stein), ", ".join(sorted(aus_stein))))

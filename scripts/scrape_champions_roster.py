@@ -627,10 +627,8 @@ def main():
 
     # Mega-Formen, deren Stein die Grundform nachweislich traegt (WZ-55).
     vorhanden = vorhanden | set(geschlecht)
-    # Echo nur die eigenen Stein-Ergaenzungen: die uebrigen smogonKeys
-    # tragen den Slug der Grundform, ueber den der Pokedex auch seine
-    # Mega-Eintraege fuehrt — mit ihnen fiele jede Mega aus dem Abgleich
-    # und wuerde "ergaenzt", obwohl sie laengst da ist (Pruefung 04.12.).
+    # Echo: aus_stein plus die Mega-Formen unter smogonKeys (WZ-57); die
+    # Grundformen bleiben draussen — Begruendung in stein_echo().
     aus_stein = megas_aus_steinen(
         vorhanden, smogon, _lade(USAGE_PATH), _lade(POKEDEX_PATH),
         eigene=stein_echo(_lade(OUT)))

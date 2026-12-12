@@ -29,7 +29,6 @@
    "Baxcalibur",
    "Beedrill",
    "Chimecho",
-   "Clefable",
    "Cryogonal",
    "Flygon",
    "Glaceon",
@@ -53,7 +52,7 @@
    "Tinkaton",
    "Virizion"
   ],
-  "aus_teams_count": 30,
+  "aus_teams_count": 29,
   "aus_teams_ohne_werte": [],
   "geschlechtsformen": [
    "Meowstic-F"
@@ -142,6 +141,7 @@
   "Camerupt-Mega",
   "Charizard",
   "Charizard-Mega-Y",
+  "Clefable",
   "Cobalion",
   "Delphox",
   "Delphox-Mega",
@@ -200,7 +200,6 @@
   "Salamence",
   "Salamence-Mega",
   "Sceptile",
-  "Sceptile-Mega",
   "Scovillain",
   "Scovillain-Mega",
   "Sinistcha",
@@ -255,7 +254,6 @@
   "Gliscor",
   "Klefki",
   "Aegislash",
-  "Clefable",
   "Virizion",
   "Gourgeist-Small",
   "Palafin",
@@ -326,6 +324,7 @@
   "Vileplume",
   "Weavile",
   "Wigglytuff",
+  "Sceptile-Mega",
   "Mawile-Mega",
   "Scolipede-Mega",
   "Scrafty-Mega",

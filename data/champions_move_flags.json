@@ -2,7 +2,7 @@
  "_meta": {
   "quelle": "https://raw.githubusercontent.com/smogon/pokemon-showdown/master/data/moves.ts",
   "lizenz": "Pokemon Showdown, MIT",
-  "erzeugt_am": "2026-12-12T04:04:52+00:00",
+  "erzeugt_am": "2026-12-12T11:01:27+00:00",
   "erzeuger": "scripts/build_champions_move_flags.py",
   "attacken_im_bestand": 518,
   "davon_belegt": 518,

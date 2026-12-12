@@ -2,7 +2,7 @@
   "_meta": {
     "title": "Pokémon Champions — Current Top Doubles Teams",
     "subtitle": "Replica codes from top tournament finishes. Tap a code to copy.",
-    "last_updated": "2026-12-11",
+    "last_updated": "2026-12-12",
     "source": "VGCPastes Champions spreadsheet (auto-discovered tabs: M-D=gid1931060032, M-C=gid2001945654, M-B=gid1458357160, M-A=gid791705272)",
     "source_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTXHOfUSKTZyVoxF7BO-XIEqtbrsq1OSh_4bSaO0bhAMHqtsvYqM_4eZWIMqdZ--SKCb86EXuk75o1i/pub?gid=1458357160&single=true&output=csv",
     "current_regulation": "M-D",
@@ -9331,7 +9331,7 @@
       "regulation": "M-D",
       "sheet_rank": "",
       "date_shared": "3 Dec 2026",
-      "pokepaste_url": "https://pokepast.es/aeb900c3a3db0609",
+      "pokepaste_url": "https://pokepast.es/b7958285320ce883",
       "pokemon": [
         {
           "name": "Regidrago",
@@ -9369,7 +9369,7 @@
           "evs": "22 HP / 28 Def / 1 SpA / 15 Spe",
           "nature": "Modest",
           "moves": [
-            "Heat Crash",
+            "Heat Wave",
             "Weather Ball",
             "Solar Beam",
             "Protect"

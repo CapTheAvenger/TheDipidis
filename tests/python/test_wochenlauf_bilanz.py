@@ -220,6 +220,7 @@ CHAMPIONS_NICHT_BLOCKIEREND = (
     "scripts/scrape_champions_usage.py",
     "scripts/scrape_pokemonproxies.py",
     "scripts/build_champions_pokedex.py",
+    "scripts/scrape_champions_teamerfolg.py",  # FE-87
 )
 
 

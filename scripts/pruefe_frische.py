@@ -100,6 +100,7 @@ RHYTHMUS = {
     "scripts/scrape_champions_usage.py": "taeglich",
     "scripts/scrape_champions_roster.py": "taeglich",
     "scripts/scrape_champions_items.py": "taeglich",
+    "scripts/scrape_champions_teamerfolg.py": "taeglich",  # FE-87, seit 14.12.2026
     "scripts/scrape_opgg_champions_moves.py": "taeglich",
     "scripts/scrape_pokemon_go_liste.py": "taeglich",
     "scripts/scrape_pokemon_go_shiny.py": "taeglich",

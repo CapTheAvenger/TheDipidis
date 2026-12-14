@@ -1876,9 +1876,19 @@
                 </div>
                 ${viaBaseNote(e)}
                 ${herkunftHtml(e)}
+                ${teamErfolgKasten(e)}
                 ${detailUsageBlock(e, block)}
                 <p class="sqp-attr">${escapeHtml(l.attribution)}</p>
             </div>`;
+    }
+
+    /* FE-87 (14.12.2026): Siegquote der Turnierteams mit dieser Art,
+       aus data/champions_team_erfolg.json. Ohne Datei bleibt der Kasten
+       weg — es wird nichts geschaetzt. */
+    function teamErfolgKasten(e) {
+        const TE = window.ChampionsTeamerfolg;
+        if (!TE) return '';
+        return TE.pokedexKastenHtml(e, { esc: escapeHtml, lang: uiLang() });
     }
 
     function ensureOverlayEl() {
@@ -1959,7 +1969,8 @@
         if (!e) return;
         _detailEntry = e;
         _detailFormat = 'doubles';
-        Promise.all([loadUsage(), loadNamesDe()]).then(renderDetailOverlay);
+        Promise.all([loadUsage(), loadNamesDe(),
+            window.ChampionsTeamerfolg ? window.ChampionsTeamerfolg.laden() : null]).then(renderDetailOverlay);
     }
 
     function closeDetail() {

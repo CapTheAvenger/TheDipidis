@@ -69,6 +69,14 @@
 
     let _aktiveQuelle = 'vgcpastes';
     let _nurMitCode = false;
+    /* FE-87 (14.12.2026): die Ansicht ueber den Quellen. „Erfolg" und
+       „Beliebtheit" kommen aus data/champions_team_erfolg.json
+       (js/champions-teamerfolg.js), „Neueste" ist die bisherige Ansicht
+       mit ihren drei Quellen. Der Code-Schalter und der Artenfilter
+       sind in allen Ansichten DIESELBEN (gleicher Zustand). */
+    let _ansicht = 'erfolg';
+    let _spielstil = '';
+    let _erfolgSichtbar = 30;
     const _quellenDaten = {};      // id -> geladene Datei
 
     function quelleVon(id) {
@@ -1603,7 +1611,17 @@
        Sie steht in JEDEM Pfad, auch im Leerzustand — sonst waere die
        einzige Quelle, die gerade keine Datei hat, eine Sackgasse ohne
        Weg zurueck. */
+    function erfolgHilfen() {
+        return { esc: escapeHtml, icon: pokemonIcon, deMap: _deNames, lang: uiLang() };
+    }
+
     function renderQuellenLeiste() {
+        const TE = window.ChampionsTeamerfolg;
+        const ansicht = TE ? TE.leisteHtml(_ansicht, erfolgHilfen()) : '';
+        return ansicht + renderQuellenKnoepfe();
+    }
+
+    function renderQuellenKnoepfe() {
         const labels = LABELS[uiLang()];
         const sprache = uiLang() === 'de' ? 'de' : 'en';
         const knoepfe = QUELLEN.map(function (q) {
@@ -1620,6 +1638,15 @@
     }
 
     function wireQuellenLeiste(host) {
+        host.querySelectorAll('[data-ansicht]').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                const id = btn.getAttribute('data-ansicht');
+                if (id === _ansicht) return;
+                _ansicht = id;
+                _erfolgSichtbar = 30;
+                render();
+            });
+        });
         host.querySelectorAll('[data-quelle]').forEach(function (btn) {
             btn.addEventListener('click', function () {
                 const id = btn.getAttribute('data-quelle');
@@ -1836,6 +1863,43 @@
         });
     }
 
+    /* FE-87: die Ansichten „Erfolg" und „Beliebtheit". */
+    function renderErfolg(host, status) {
+        const TE = window.ChampionsTeamerfolg;
+        const daten = TE.daten();
+        if (status) status.textContent = '';
+        const h = erfolgHilfen();
+        const zustand = { ansicht: _ansicht, nurMitCode: _nurMitCode, spielstil: _spielstil,
+                          arten: _speciesFilter, sichtbar: _erfolgSichtbar };
+        const erg = TE.ansichtHtml(daten, zustand, h);
+        // Der Artenwaehler zeigt die Arten DIESER Rangliste, ohne Mega-Teil.
+        const arten = TE.artenListe(TE.rangliste(daten, _ansicht));
+        _allSpecies = arten.map(a => a.name);
+        _speciesCounts = new Map(arten.map(a => [a.name, a.zahl]));
+        const leer = !daten || daten._fehlt;
+        host.innerHTML = TE.leisteHtml(_ansicht, h)
+            + (leer ? '' : TE.filterHtml(daten, zustand, erg.treffer, erg.gesamt, h)
+                + renderSpeciesFilter(_allSpecies, erg.treffer, erg.gesamt))
+            + erg.html;
+        wireQuellenLeiste(host);
+        wireSpeciesFilter(host);
+        TE.verdrahteStile(host, h.lang);
+        host.querySelectorAll('.side-quest-copy-btn').forEach(btn => {
+            btn.addEventListener('click', () => copyCode(btn));
+        });
+        const wahl = host.querySelector('[data-spielstil]');
+        if (wahl) wahl.addEventListener('change', () => {
+            _spielstil = wahl.value || '';
+            _erfolgSichtbar = 30;
+            render();
+        });
+        const mehr = host.querySelector('[data-erfolg-mehr]');
+        if (mehr) mehr.addEventListener('click', () => {
+            _erfolgSichtbar += 30;
+            render();
+        });
+    }
+
     async function render() {
         const host = document.getElementById(HOST_ID);
         if (!host) return;
@@ -1856,7 +1920,12 @@
             loadData(), loadStrategies(), loadDeNames(),
             (window.ChampionsNamen && window.ChampionsNamen.laden)
                 ? window.ChampionsNamen.laden() : Promise.resolve(null),
+            window.ChampionsTeamerfolg ? window.ChampionsTeamerfolg.laden() : Promise.resolve(null),
         ]);
+        if (_ansicht !== 'neueste' && window.ChampionsTeamerfolg) {
+            renderErfolg(host, status);
+            return;
+        }
         // Eine andere Quelle als VGCPastes hat ihren eigenen Pfad: sie
         // kennt weder Regulationsbloecke noch „Meine Teams" noch den
         // Artenfilter, und der alte Pfad soll an diesem Umbau nicht

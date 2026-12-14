@@ -3330,6 +3330,166 @@
 }
 
 
+/* ── FE-87: Teams nach Erfolg (14.12.2026) ─────────────────────────
+   Ansichten „Erfolg" und „Beliebtheit" aus data/champions_team_erfolg.json
+   (js/champions-teamerfolg.js) und der Kasten im Pokédex. Nur vorhandene
+   Token; die Ansichtsleiste nutzt die Klassen der Quellenleiste. */
+.sq-erfolg-filter {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0 0 0.5rem 0;
+}
+.sq-erfolg-filter .side-quest-nurcode { margin: 0; }
+.sq-erfolg-stilwahl {
+    min-height: 44px;
+    padding: 0.35rem 0.8rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface-2);
+    color: var(--ink-2);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    max-width: 100%;
+}
+.sq-erfolg-quelle,
+.sq-erfolg-hinweis {
+    font-size: var(--fs-xs);
+    color: var(--ink-3);
+    margin: 0.25rem 0 0.6rem 0;
+    max-width: 70ch;
+}
+.sq-erfolg-quelle a { color: inherit; }
+.sq-erfolg-liste {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+    gap: 0.6rem;
+    margin-bottom: 0.8rem;
+}
+.sq-erfolg-karte {
+    min-width: 0;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--surface-2);
+    padding: 0.7rem 0.8rem;
+}
+.sq-erfolg-kopf { display: flex; gap: 0.6rem; align-items: flex-start; }
+.sq-erfolg-rang {
+    flex: 0 0 auto;
+    min-width: 1.6em;
+    font-weight: 800;
+    font-size: 1.05rem;
+    color: var(--brand);
+    font-variant-numeric: tabular-nums;
+}
+.sq-erfolg-mons {
+    min-width: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.15rem 0.6rem;
+}
+.sq-erfolg-mon {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.2rem;
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--ink);
+}
+.sq-erfolg-mon .tcg-pokemon-icon { width: 28px; height: 28px; }
+.sq-erfolg-zahlen {
+    margin: 0.45rem 0 0.2rem 0;
+    font-size: 14px;
+    color: var(--ink-2);
+    font-variant-numeric: tabular-nums;
+}
+.sq-erfolg-zahlen b { color: var(--ink); }
+.sq-erfolg-stile { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: 0.3rem 0; }
+.sq-erfolg-stil {
+    min-height: 32px;
+    padding: 0.15rem 0.7rem;
+    border: 1px solid var(--brand);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--ink);
+    font: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.sq-erfolg-stil[aria-expanded="true"] { background: var(--brand); color: #fff; }
+.sq-erfolg-stil:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.sq-erfolg-erkl {
+    margin: 0.2rem 0 0.4rem 0;
+    padding: 0.35rem 0.6rem;
+    border-left: 3px solid var(--brand);
+    font-size: 13px;
+    color: var(--ink-2);
+}
+.sq-erfolg-best { font-size: var(--fs-xs); color: var(--ink-3); overflow-wrap: anywhere; }
+.sq-erfolg-codes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+    margin-top: 0.45rem;
+}
+.sq-erfolg-ohne {
+    font-size: 12px;
+    border: 1px dashed var(--line);
+    border-radius: 6px;
+    padding: 0.15rem 0.5rem;
+    color: var(--ink-3);
+}
+.sq-erfolg-link { font-size: 12px; color: var(--ink-2); }
+.sq-erfolg-teams { margin-top: 0.4rem; font-size: 13px; color: var(--ink-2); }
+.sq-erfolg-teams summary { cursor: pointer; min-height: 32px; display: flex; align-items: center; }
+.sq-erfolg-teams ul { margin: 0.2rem 0 0 0; padding-left: 1.1rem; overflow-wrap: anywhere; }
+.sq-erfolg-mehr {
+    min-height: 44px;
+    padding: 0.5rem 1rem;
+    margin: 0 0 1rem 0;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface-2);
+    color: var(--ink-2);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+.sq-erfolg-block { margin-top: 1.2rem; }
+.sq-erfolg-titel { font-size: 1rem; margin: 0.6rem 0 0.2rem 0; color: var(--ink); }
+.sq-erfolg-kern .sq-erfolg-mons { margin-bottom: 0.1rem; }
+.sq-erfolg-trends {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 0.6rem;
+}
+.sq-erfolg-trends ul { list-style: none; margin: 0; padding: 0; }
+.sq-erfolg-trends li { display: flex; align-items: center; gap: 0.3rem; font-size: 14px; }
+.sq-erfolg-pd-werte {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.5rem;
+    margin: 0.4rem 0;
+}
+.sq-erfolg-pd-werte > div {
+    min-width: 0;
+    background: var(--surface-2);
+    border-radius: 8px;
+    padding: 0.4rem 0.5rem;
+    font-variant-numeric: tabular-nums;
+}
+.sq-erfolg-pd-lbl {
+    display: block;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--ink-3);
+}
+
 /* ── Champions "console" ───────────────────────────────────────────
    Ported from champions-layout-prototyp.html. Scoped to .sq-console,
    NOT #side-quest: the four existing subtabs still assume a light
@@ -4574,164 +4734,4 @@
 .sq-console .sq-item-pct {
     margin-left: auto; font-style: normal; color: var(--sq-dim2);
     font-variant-numeric: tabular-nums; font-weight: 400;
-}
-
-/* ── FE-87: Teams nach Erfolg (14.12.2026) ─────────────────────────
-   Ansichten „Erfolg" und „Beliebtheit" aus data/champions_team_erfolg.json
-   (js/champions-teamerfolg.js) und der Kasten im Pokédex. Nur vorhandene
-   Token; die Ansichtsleiste nutzt die Klassen der Quellenleiste. */
-.sq-erfolg-filter {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.5rem;
-    margin: 0 0 0.5rem 0;
-}
-.sq-erfolg-filter .side-quest-nurcode { margin: 0; }
-.sq-erfolg-stilwahl {
-    min-height: 44px;
-    padding: 0.35rem 0.8rem;
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    background: var(--surface-2);
-    color: var(--ink-2);
-    font: inherit;
-    font-size: 14px;
-    font-weight: 700;
-    max-width: 100%;
-}
-.sq-erfolg-quelle,
-.sq-erfolg-hinweis {
-    font-size: var(--fs-xs);
-    color: var(--ink-3);
-    margin: 0.25rem 0 0.6rem 0;
-    max-width: 70ch;
-}
-.sq-erfolg-quelle a { color: inherit; }
-.sq-erfolg-liste {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
-    gap: 0.6rem;
-    margin-bottom: 0.8rem;
-}
-.sq-erfolg-karte {
-    min-width: 0;
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    background: var(--surface-2);
-    padding: 0.7rem 0.8rem;
-}
-.sq-erfolg-kopf { display: flex; gap: 0.6rem; align-items: flex-start; }
-.sq-erfolg-rang {
-    flex: 0 0 auto;
-    min-width: 1.6em;
-    font-weight: 800;
-    font-size: 1.05rem;
-    color: var(--brand);
-    font-variant-numeric: tabular-nums;
-}
-.sq-erfolg-mons {
-    min-width: 0;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.15rem 0.6rem;
-}
-.sq-erfolg-mon {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.2rem;
-    font-weight: 600;
-    font-size: 14px;
-    color: var(--ink);
-}
-.sq-erfolg-mon .tcg-pokemon-icon { width: 28px; height: 28px; }
-.sq-erfolg-zahlen {
-    margin: 0.45rem 0 0.2rem 0;
-    font-size: 14px;
-    color: var(--ink-2);
-    font-variant-numeric: tabular-nums;
-}
-.sq-erfolg-zahlen b { color: var(--ink); }
-.sq-erfolg-stile { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: 0.3rem 0; }
-.sq-erfolg-stil {
-    min-height: 32px;
-    padding: 0.15rem 0.7rem;
-    border: 1px solid var(--brand);
-    border-radius: 999px;
-    background: transparent;
-    color: var(--ink);
-    font: inherit;
-    font-size: 12px;
-    font-weight: 700;
-    cursor: pointer;
-}
-.sq-erfolg-stil[aria-expanded="true"] { background: var(--brand); color: #fff; }
-.sq-erfolg-stil:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
-.sq-erfolg-erkl {
-    margin: 0.2rem 0 0.4rem 0;
-    padding: 0.35rem 0.6rem;
-    border-left: 3px solid var(--brand);
-    font-size: 13px;
-    color: var(--ink-2);
-}
-.sq-erfolg-best { font-size: var(--fs-xs); color: var(--ink-3); overflow-wrap: anywhere; }
-.sq-erfolg-codes {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.4rem;
-    margin-top: 0.45rem;
-}
-.sq-erfolg-ohne {
-    font-size: 12px;
-    border: 1px dashed var(--line);
-    border-radius: 6px;
-    padding: 0.15rem 0.5rem;
-    color: var(--ink-3);
-}
-.sq-erfolg-link { font-size: 12px; color: var(--ink-2); }
-.sq-erfolg-teams { margin-top: 0.4rem; font-size: 13px; color: var(--ink-2); }
-.sq-erfolg-teams summary { cursor: pointer; min-height: 32px; display: flex; align-items: center; }
-.sq-erfolg-teams ul { margin: 0.2rem 0 0 0; padding-left: 1.1rem; overflow-wrap: anywhere; }
-.sq-erfolg-mehr {
-    min-height: 44px;
-    padding: 0.5rem 1rem;
-    margin: 0 0 1rem 0;
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    background: var(--surface-2);
-    color: var(--ink-2);
-    font: inherit;
-    font-weight: 700;
-    cursor: pointer;
-}
-.sq-erfolg-block { margin-top: 1.2rem; }
-.sq-erfolg-titel { font-size: 1rem; margin: 0.6rem 0 0.2rem 0; color: var(--ink); }
-.sq-erfolg-kern .sq-erfolg-mons { margin-bottom: 0.1rem; }
-.sq-erfolg-trends {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
-    gap: 0.6rem;
-}
-.sq-erfolg-trends ul { list-style: none; margin: 0; padding: 0; }
-.sq-erfolg-trends li { display: flex; align-items: center; gap: 0.3rem; font-size: 14px; }
-.sq-erfolg-pd-werte {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 0.5rem;
-    margin: 0.4rem 0;
-}
-.sq-erfolg-pd-werte > div {
-    min-width: 0;
-    background: var(--surface-2);
-    border-radius: 8px;
-    padding: 0.4rem 0.5rem;
-    font-variant-numeric: tabular-nums;
-}
-.sq-erfolg-pd-lbl {
-    display: block;
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    color: var(--ink-3);
 }

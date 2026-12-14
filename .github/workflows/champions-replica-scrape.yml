@@ -136,6 +136,25 @@ jobs:
             cp backend/core/data/champions_speed_corpus.json data/champions_speed_corpus.json
           fi
 
+      # FE-87 (14.12.2026, Hausi): Champions-Teams nach Erfolg. Pikalytics
+      # Team-Usage (Zusammenstellungen mit Einsaetzen, Bilanz, Platzierungen)
+      # mit unseren Replika-Codes verbunden. Nach dem Replika-Schritt, damit
+      # die Codes von heute dranhaengen. Fail-soft: der Scraper behaelt bei
+      # jedem Fehler die Bestandsdatei und meldet ::warning::.
+      - name: Champions Teamerfolg (Pikalytics)
+        run: |
+          set +e
+          python -u scripts/scrape_champions_teamerfolg.py
+          rc=$?
+          if [ "$rc" -ne 0 ]; then
+              echo "::warning::scrape_champions_teamerfolg exited with $rc — Bestandsdatei bleibt"
+              git checkout -- data/champions_team_erfolg.json 2>/dev/null
+              echo "FAIL scripts/scrape_champions_teamerfolg.py (rc=$rc)" >> "$RUNNER_TEMP/rc_extra.txt"
+          else
+              echo "OK   scripts/scrape_champions_teamerfolg.py" >> "$RUNNER_TEMP/rc_extra.txt"
+          fi
+          exit 0
+
       # DISABLED (2026-06-16): server-side strategy generation via the
       # Claude API was the only recurring cost of the Side Quest feature.
       # We now offer a zero-cost client-side alternative instead — the
@@ -634,6 +653,10 @@ jobs:
           # nach einem erfolgreichen Speed-Lauf, deshalb die Pruefung.
           if [ -f data/champions_speed_corpus.json ]; then
             git add data/champions_speed_corpus.json
+          fi
+          # FE-87: entsteht erst mit dem ersten erfolgreichen Lauf.
+          if [ -f data/champions_team_erfolg.json ]; then
+            git add data/champions_team_erfolg.json
           fi
           # Der Herzschlag der nicht blockierenden Schritte (s. u.) —
           # sonst bleibt die Bilanz im Runner und erreicht niemanden.

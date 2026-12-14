@@ -4,17 +4,17 @@
   "quelle": "play.limitlesstcg.com",
   "quelle_url": "https://play.limitlesstcg.com/tournaments?game=POCKET&format=STANDARD",
   "quelle_hinweis": "Anteil und Siegquote sind gezählt, aus den Standings der Standardturniere auf Limitless. Die Stufe ist UNSERE Regel über diese beiden Zahlen (stufenregel), keine Einschätzung von Limitless. Die Oberfläche muss das anschreiben.",
-  "abgerufen": "2026-12-13T05:27:46+00:00",
+  "abgerufen": "2026-12-14T05:31:29+00:00",
   "fenster": {
-   "von": "2026-11-29",
-   "bis": "2026-12-13",
+   "von": "2026-11-30",
+   "bis": "2026-12-14",
    "tage": 14
   },
   "min_spieler": 16,
   "min_listen": 10,
-  "turniere": 19,
-  "spieler": 1396,
-  "listen": 1089,
+  "turniere": 18,
+  "spieler": 1271,
+  "listen": 1018,
   "listen_hinweis": "Nenner des Anteils: alle Listen mit Archetyp in den Turnieren des Fensters. Limitless führt nicht zu jedem Spieler eine Liste, deshalb ist die Zahl kleiner als die Spielerzahl.",
   "stufenregel": [
    {
@@ -43,8 +43,8 @@
   "liste_hinweis": "Je Deck die gespielte Liste mit der besten Bilanz im Fenster (Siege minus Niederlagen, dann Siege, dann die jüngere). Ergibt sie keinen gültigen Code, die nächste — dann steht der Grund in liste_von.warum_nicht_die_beste.",
   "code_hinweis": "Der Scan-Code ist aus genau dieser Liste gebaut, mit ihrer Energie, in der Kodierung von js/pocket-deckcode.js und mit den Kennungen aus data/pocket_karten_ids.json.",
   "unter_min_listen": {
-   "archetypen": 146,
-   "listen": 305
+   "archetypen": 137,
+   "listen": 289
   },
   "ohne_code": [],
   "offene_turniere": []
@@ -54,13 +54,13 @@
    "id": "mega-altaria-ex-b1-espeon-b3a",
    "name": "Mega Altaria ex Espeon",
    "tier": "A",
-   "anteil": 0.0707,
-   "listen": 77,
-   "siege": 234,
-   "niederlagen": 238,
+   "anteil": 0.0727,
+   "listen": 74,
+   "siege": 225,
+   "niederlagen": 229,
    "unentschieden": 11,
-   "quote": 0.4845,
-   "turniere": 13,
+   "quote": 0.4839,
+   "turniere": 12,
    "liste_von": {
     "turnier": "Umbreon99's Aura Sphere #16: $20 USD + Top 4 FA",
     "datum": "2026-12-11",
@@ -163,13 +163,13 @@
    "id": "dedenne-ex-b3b-indeedee-ex-b1",
    "name": "Dedenne ex Indeedee ex",
    "tier": "A",
-   "anteil": 0.0478,
-   "listen": 52,
-   "siege": 176,
-   "niederlagen": 151,
-   "unentschieden": 13,
-   "quote": 0.5176,
-   "turniere": 13,
+   "anteil": 0.0481,
+   "listen": 49,
+   "siege": 163,
+   "niederlagen": 145,
+   "unentschieden": 11,
+   "quote": 0.511,
+   "turniere": 12,
    "liste_von": {
     "turnier": "Umbreon99's Aura Sphere #15: $10 USD + Top 2 FA",
     "datum": "2026-12-04",
@@ -266,13 +266,13 @@
    "id": "magnezone-b1a-miraidon-ex-b3a",
    "name": "Magnezone Miraidon ex",
    "tier": "A",
-   "anteil": 0.0468,
-   "listen": 51,
-   "siege": 162,
-   "niederlagen": 144,
+   "anteil": 0.0481,
+   "listen": 49,
+   "siege": 157,
+   "niederlagen": 138,
    "unentschieden": 8,
-   "quote": 0.5159,
-   "turniere": 9,
+   "quote": 0.5182,
+   "turniere": 8,
    "liste_von": {
     "turnier": "The TCGP Arena X The Underground #11| Prizing $100",
     "datum": "2026-11-30",
@@ -381,7 +381,7 @@
    "id": "mega-lucario-ex-b3-lucario-a2",
    "name": "Mega Lucario ex Lucario",
    "tier": "A",
-   "anteil": 0.0367,
+   "anteil": 0.0393,
    "listen": 40,
    "siege": 115,
    "niederlagen": 104,
@@ -506,119 +506,16 @@
    "code": "DZiWqJiWqJiaXpiaXpiXKpiXwJiYLpiblJiWnpiWnpiapJicFpibxgcAE84ARCAARDQARDQADpIABgQARBYBBg=="
   },
   {
-   "id": "mega-altaria-ex-b1-greninja-a1",
-   "name": "Mega Altaria ex Greninja",
-   "tier": "A",
-   "anteil": 0.0358,
-   "listen": 39,
-   "siege": 117,
-   "niederlagen": 114,
-   "unentschieden": 5,
-   "quote": 0.4958,
-   "turniere": 11,
-   "liste_von": {
-    "turnier": "Umbreon99's Aura Sphere #16: $20 USD + Top 4 FA",
-    "datum": "2026-12-11",
-    "platz": 2,
-    "bilanz": [
-     9,
-     2,
-     1
-    ],
-    "rang": 1
-   },
-   "pokemon": [
-    {
-     "anzahl": 2,
-     "name": "Swablu",
-     "nummer": "196",
-     "set": "B1"
-    },
-    {
-     "anzahl": 1,
-     "name": "Mega Altaria ex",
-     "nummer": "102",
-     "set": "B1"
-    },
-    {
-     "anzahl": 2,
-     "name": "Froakie",
-     "nummer": "087",
-     "set": "A1"
-    },
-    {
-     "anzahl": 2,
-     "name": "Greninja",
-     "nummer": "089",
-     "set": "A1"
-    },
-    {
-     "anzahl": 2,
-     "name": "Chingling",
-     "nummer": "109",
-     "set": "B1"
-    }
-   ],
-   "trainer": [
-    {
-     "anzahl": 2,
-     "name": "Professor's Research",
-     "nummer": "007",
-     "set": "P-A"
-    },
-    {
-     "anzahl": 2,
-     "name": "Copycat",
-     "nummer": "225",
-     "set": "B1"
-    },
-    {
-     "anzahl": 1,
-     "name": "Cyrus",
-     "nummer": "150",
-     "set": "A2"
-    },
-    {
-     "anzahl": 2,
-     "name": "Poké Ball",
-     "nummer": "005",
-     "set": "P-A"
-    },
-    {
-     "anzahl": 2,
-     "name": "Rare Candy",
-     "nummer": "144",
-     "set": "A3"
-    },
-    {
-     "anzahl": 1,
-     "name": "Small Balloon",
-     "nummer": "064",
-     "set": "B3b"
-    },
-    {
-     "anzahl": 1,
-     "name": "Lucky Egg",
-     "nummer": "148",
-     "set": "B3"
-    }
-   ],
-   "energie": [
-    "Psychic"
-   ],
-   "code": "C5iWqJiWqJiaXpiaXpiXwJiWnpiWnpiYYJiYYJicFpibigkAMewAMewALkAAA2YAA2YAA3oAA3oALoYALoYBBQ=="
-  },
-  {
    "id": "vespiquen-ex-b4-shuckle-ex-a4",
    "name": "Vespiquen ex Shuckle ex",
    "tier": "A",
-   "anteil": 0.0248,
-   "listen": 27,
-   "siege": 88,
-   "niederlagen": 80,
+   "anteil": 0.0226,
+   "listen": 23,
+   "siege": 75,
+   "niederlagen": 70,
    "unentschieden": 1,
-   "quote": 0.5207,
-   "turniere": 10,
+   "quote": 0.5137,
+   "turniere": 9,
    "liste_von": {
     "turnier": "The TCGP Arena #12| Prizing £50",
     "datum": "2026-12-05",
@@ -722,13 +619,13 @@
    "id": "mega-charizard-y-ex-b1a-entei-ex-a4a",
    "name": "Mega Charizard Y ex Entei ex",
    "tier": "B",
-   "anteil": 0.0992,
-   "listen": 108,
-   "siege": 272,
-   "niederlagen": 330,
+   "anteil": 0.1002,
+   "listen": 102,
+   "siege": 254,
+   "niederlagen": 314,
    "unentschieden": 15,
-   "quote": 0.4408,
-   "turniere": 14,
+   "quote": 0.4357,
+   "turniere": 13,
    "liste_von": {
     "turnier": "The TCGP Arena X The Underground #11| Prizing $100",
     "datum": "2026-11-30",
@@ -838,13 +735,13 @@
    "id": "suicune-ex-a4a-baxcalibur-b2a",
    "name": "Suicune ex Baxcalibur",
    "tier": "B",
-   "anteil": 0.0698,
-   "listen": 76,
-   "siege": 203,
-   "niederlagen": 213,
-   "unentschieden": 16,
-   "quote": 0.4699,
-   "turniere": 12,
+   "anteil": 0.0688,
+   "listen": 70,
+   "siege": 189,
+   "niederlagen": 198,
+   "unentschieden": 15,
+   "quote": 0.4701,
+   "turniere": 11,
    "liste_von": {
     "turnier": "🍋​PAPARAJOTE SERIES #5/12📱​🎴​| Premio 5€​💸",
     "datum": "2026-12-06",
@@ -947,13 +844,13 @@
    "id": "hoopa-ex-b4-mega-absol-ex-b1",
    "name": "Hoopa ex Mega Absol ex",
    "tier": "B",
-   "anteil": 0.0569,
-   "listen": 62,
-   "siege": 179,
-   "niederlagen": 190,
-   "unentschieden": 6,
-   "quote": 0.4773,
-   "turniere": 12,
+   "anteil": 0.056,
+   "listen": 57,
+   "siege": 163,
+   "niederlagen": 178,
+   "unentschieden": 5,
+   "quote": 0.4711,
+   "turniere": 11,
    "liste_von": {
     "turnier": "The TCGP Arena X The Underground #11| Prizing $100",
     "datum": "2026-11-30",
@@ -1062,13 +959,13 @@
    "id": "entei-ex-a4a-charizard-c1",
    "name": "Entei ex Charizard",
    "tier": "B",
-   "anteil": 0.0487,
-   "listen": 53,
-   "siege": 135,
-   "niederlagen": 155,
+   "anteil": 0.0501,
+   "listen": 51,
+   "siege": 130,
+   "niederlagen": 148,
    "unentschieden": 7,
-   "quote": 0.4545,
-   "turniere": 12,
+   "quote": 0.4561,
+   "turniere": 11,
    "liste_von": {
     "turnier": "The TCGP Arena X The Underground #11| Prizing $100",
     "datum": "2026-11-30",
@@ -1157,16 +1054,119 @@
    "code": "DJiWqJiWqJidQpidQpidTJidTJiaSpiWnpiWnpiaDpiaDpictggAPwIAPwIAPwwAPwwAVb4AVb4AJ+IAJ+IBAg=="
   },
   {
+   "id": "mega-altaria-ex-b1-greninja-a1",
+   "name": "Mega Altaria ex Greninja",
+   "tier": "B",
+   "anteil": 0.0354,
+   "listen": 36,
+   "siege": 102,
+   "niederlagen": 108,
+   "unentschieden": 3,
+   "quote": 0.4789,
+   "turniere": 10,
+   "liste_von": {
+    "turnier": "Umbreon99's Aura Sphere #16: $20 USD + Top 4 FA",
+    "datum": "2026-12-11",
+    "platz": 2,
+    "bilanz": [
+     9,
+     2,
+     1
+    ],
+    "rang": 1
+   },
+   "pokemon": [
+    {
+     "anzahl": 2,
+     "name": "Swablu",
+     "nummer": "196",
+     "set": "B1"
+    },
+    {
+     "anzahl": 1,
+     "name": "Mega Altaria ex",
+     "nummer": "102",
+     "set": "B1"
+    },
+    {
+     "anzahl": 2,
+     "name": "Froakie",
+     "nummer": "087",
+     "set": "A1"
+    },
+    {
+     "anzahl": 2,
+     "name": "Greninja",
+     "nummer": "089",
+     "set": "A1"
+    },
+    {
+     "anzahl": 2,
+     "name": "Chingling",
+     "nummer": "109",
+     "set": "B1"
+    }
+   ],
+   "trainer": [
+    {
+     "anzahl": 2,
+     "name": "Professor's Research",
+     "nummer": "007",
+     "set": "P-A"
+    },
+    {
+     "anzahl": 2,
+     "name": "Copycat",
+     "nummer": "225",
+     "set": "B1"
+    },
+    {
+     "anzahl": 1,
+     "name": "Cyrus",
+     "nummer": "150",
+     "set": "A2"
+    },
+    {
+     "anzahl": 2,
+     "name": "Poké Ball",
+     "nummer": "005",
+     "set": "P-A"
+    },
+    {
+     "anzahl": 2,
+     "name": "Rare Candy",
+     "nummer": "144",
+     "set": "A3"
+    },
+    {
+     "anzahl": 1,
+     "name": "Small Balloon",
+     "nummer": "064",
+     "set": "B3b"
+    },
+    {
+     "anzahl": 1,
+     "name": "Lucky Egg",
+     "nummer": "148",
+     "set": "B3"
+    }
+   ],
+   "energie": [
+    "Psychic"
+   ],
+   "code": "C5iWqJiWqJiaXpiaXpiXwJiWnpiWnpiYYJiYYJicFpibigkAMewAMewALkAAA2YAA2YAA3oAA3oALoYALoYBBQ=="
+  },
+  {
    "id": "hydreigon-mega-absol-ex-b1",
    "name": "Hydreigon Mega Absol ex",
    "tier": "B",
-   "anteil": 0.0285,
-   "listen": 31,
-   "siege": 80,
-   "niederlagen": 88,
+   "anteil": 0.0275,
+   "listen": 28,
+   "siege": 73,
+   "niederlagen": 81,
    "unentschieden": 2,
-   "quote": 0.4706,
-   "turniere": 10,
+   "quote": 0.4679,
+   "turniere": 9,
    "liste_von": {
     "turnier": "The TCGP Arena #12| Prizing £50",
     "datum": "2026-12-05",
@@ -1275,13 +1275,13 @@
    "id": "dragonair-mega-rayquaza-ex-b4",
    "name": "Dragonair Mega Rayquaza ex",
    "tier": "B",
-   "anteil": 0.0156,
-   "listen": 17,
+   "anteil": 0.0157,
+   "listen": 16,
    "siege": 48,
-   "niederlagen": 54,
+   "niederlagen": 52,
    "unentschieden": 1,
-   "quote": 0.466,
-   "turniere": 9,
+   "quote": 0.4752,
+   "turniere": 8,
    "liste_von": {
     "turnier": "The TCGP Arena X The Underground #11| Prizing $100",
     "datum": "2026-11-30",
@@ -1382,125 +1382,10 @@
    "code": "C5iWqJiWqJiaXpiaXpiXKpib+JiWnpiWnpiWlJictpictgkAUSIAUSIAUSwAUSwASQIASQIAUUoAIrAAJAQCAgQ="
   },
   {
-   "id": "hoopa-ex-b4-mega-sableye-ex-b3b",
-   "name": "Hoopa ex Mega Sableye ex",
-   "tier": "B",
-   "anteil": 0.0156,
-   "listen": 17,
-   "siege": 46,
-   "niederlagen": 52,
-   "unentschieden": 3,
-   "quote": 0.4554,
-   "turniere": 8,
-   "liste_von": {
-    "turnier": "Umbreon99's Aura Sphere #15: $10 USD + Top 2 FA",
-    "datum": "2026-12-04",
-    "platz": 10,
-    "bilanz": [
-     5,
-     1,
-     2
-    ],
-    "rang": 1
-   },
-   "pokemon": [
-    {
-     "anzahl": 2,
-     "name": "Hoopa ex",
-     "nummer": "103",
-     "set": "B4"
-    },
-    {
-     "anzahl": 1,
-     "name": "Darkrai ex",
-     "nummer": "110",
-     "set": "A2"
-    },
-    {
-     "anzahl": 1,
-     "name": "Mega Sableye ex",
-     "nummer": "041",
-     "set": "B3b"
-    }
-   ],
-   "trainer": [
-    {
-     "anzahl": 2,
-     "name": "Cyrus",
-     "nummer": "150",
-     "set": "A2"
-    },
-    {
-     "anzahl": 2,
-     "name": "Professor's Research",
-     "nummer": "007",
-     "set": "P-A"
-    },
-    {
-     "anzahl": 1,
-     "name": "Mars",
-     "nummer": "155",
-     "set": "A2"
-    },
-    {
-     "anzahl": 1,
-     "name": "Pokémon Center Lady",
-     "nummer": "070",
-     "set": "A2b"
-    },
-    {
-     "anzahl": 1,
-     "name": "Serena's Choice",
-     "nummer": "127",
-     "set": "C1"
-    },
-    {
-     "anzahl": 2,
-     "name": "Lucky Ice Pop",
-     "nummer": "145",
-     "set": "B2"
-    },
-    {
-     "anzahl": 2,
-     "name": "Poké Ball",
-     "nummer": "005",
-     "set": "P-A"
-    },
-    {
-     "anzahl": 1,
-     "name": "Field Blower",
-     "nummer": "147",
-     "set": "B3"
-    },
-    {
-     "anzahl": 1,
-     "name": "Repel",
-     "nummer": "064",
-     "set": "A3a"
-    },
-    {
-     "anzahl": 1,
-     "name": "X Speed",
-     "nummer": "002",
-     "set": "P-A"
-    },
-    {
-     "anzahl": 2,
-     "name": "Deceptive Needle",
-     "nummer": "148",
-     "set": "B4"
-    }
-   ],
-   "energie": [
-    "Darkness"
-   ],
-   "code": "EJiXwJiXwJiWqJiWqJiX8piYLpidTJiapJiapJiWnpiWnpibgJiY4piWlJiccJiccAQAUKAAUKAAD0YAS74BBw=="
-  },
-  {
    "id": "hydreigon-b1-mega-sableye-ex-b3b",
    "name": "Hydreigon Mega Sableye ex",
    "tier": "B",
-   "anteil": 0.0147,
+   "anteil": 0.0157,
    "listen": 16,
    "siege": 34,
    "niederlagen": 56,
@@ -1606,16 +1491,131 @@
    "code": "DpiaXpiaXpidTJidTJiXwJiWnpiWnpiYYJiYYJiapJibgJiccJiccJibdgYAMFIAMFIAMGYAMGYAS74ARYgBBw=="
   },
   {
+   "id": "hoopa-ex-b4-mega-sableye-ex-b3b",
+   "name": "Hoopa ex Mega Sableye ex",
+   "tier": "B",
+   "anteil": 0.0147,
+   "listen": 15,
+   "siege": 41,
+   "niederlagen": 45,
+   "unentschieden": 3,
+   "quote": 0.4607,
+   "turniere": 7,
+   "liste_von": {
+    "turnier": "Umbreon99's Aura Sphere #15: $10 USD + Top 2 FA",
+    "datum": "2026-12-04",
+    "platz": 10,
+    "bilanz": [
+     5,
+     1,
+     2
+    ],
+    "rang": 1
+   },
+   "pokemon": [
+    {
+     "anzahl": 2,
+     "name": "Hoopa ex",
+     "nummer": "103",
+     "set": "B4"
+    },
+    {
+     "anzahl": 1,
+     "name": "Darkrai ex",
+     "nummer": "110",
+     "set": "A2"
+    },
+    {
+     "anzahl": 1,
+     "name": "Mega Sableye ex",
+     "nummer": "041",
+     "set": "B3b"
+    }
+   ],
+   "trainer": [
+    {
+     "anzahl": 2,
+     "name": "Cyrus",
+     "nummer": "150",
+     "set": "A2"
+    },
+    {
+     "anzahl": 2,
+     "name": "Professor's Research",
+     "nummer": "007",
+     "set": "P-A"
+    },
+    {
+     "anzahl": 1,
+     "name": "Mars",
+     "nummer": "155",
+     "set": "A2"
+    },
+    {
+     "anzahl": 1,
+     "name": "Pokémon Center Lady",
+     "nummer": "070",
+     "set": "A2b"
+    },
+    {
+     "anzahl": 1,
+     "name": "Serena's Choice",
+     "nummer": "127",
+     "set": "C1"
+    },
+    {
+     "anzahl": 2,
+     "name": "Lucky Ice Pop",
+     "nummer": "145",
+     "set": "B2"
+    },
+    {
+     "anzahl": 2,
+     "name": "Poké Ball",
+     "nummer": "005",
+     "set": "P-A"
+    },
+    {
+     "anzahl": 1,
+     "name": "Field Blower",
+     "nummer": "147",
+     "set": "B3"
+    },
+    {
+     "anzahl": 1,
+     "name": "Repel",
+     "nummer": "064",
+     "set": "A3a"
+    },
+    {
+     "anzahl": 1,
+     "name": "X Speed",
+     "nummer": "002",
+     "set": "P-A"
+    },
+    {
+     "anzahl": 2,
+     "name": "Deceptive Needle",
+     "nummer": "148",
+     "set": "B4"
+    }
+   ],
+   "energie": [
+    "Darkness"
+   ],
+   "code": "EJiXwJiXwJiWqJiWqJiX8piYLpidTJiapJiapJiWnpiWnpibgJiY4piWlJiccJiccAQAUKAAUKAAD0YAS74BBw=="
+  },
+  {
    "id": "mega-sharpedo-ex-b4-chien-pao-ex-b2a",
    "name": "Mega Sharpedo ex Chien-Pao ex",
    "tier": "B",
    "anteil": 0.0147,
-   "listen": 16,
+   "listen": 15,
    "siege": 46,
-   "niederlagen": 57,
+   "niederlagen": 51,
    "unentschieden": 0,
-   "quote": 0.4466,
-   "turniere": 8,
+   "quote": 0.4742,
+   "turniere": 7,
    "liste_von": {
     "turnier": "King Diaz tournament(FA prize)",
     "datum": "2026-12-06",
@@ -1726,12 +1726,12 @@
    "name": "Mega Greninja ex Greninja ex",
    "tier": "B",
    "anteil": 0.0138,
-   "listen": 15,
-   "siege": 27,
-   "niederlagen": 40,
-   "unentschieden": 2,
-   "quote": 0.3913,
-   "turniere": 7,
+   "listen": 14,
+   "siege": 23,
+   "niederlagen": 39,
+   "unentschieden": 0,
+   "quote": 0.371,
+   "turniere": 6,
    "liste_von": {
     "turnier": "The TCGP Arena X The Underground #11| Prizing $100",
     "datum": "2026-11-30",
@@ -1847,12 +1847,12 @@
    "name": "Umbreon Hydreigon",
    "tier": "B",
    "anteil": 0.0138,
-   "listen": 15,
-   "siege": 32,
-   "niederlagen": 49,
+   "listen": 14,
+   "siege": 31,
+   "niederlagen": 46,
    "unentschieden": 0,
-   "quote": 0.3951,
-   "turniere": 7,
+   "quote": 0.4026,
+   "turniere": 6,
    "liste_von": {
     "turnier": "The TCGP Arena X The Underground #11| Prizing $100",
     "datum": "2026-11-30",
@@ -1951,12 +1951,12 @@
    "name": "Umbreon ex Umbreon",
    "tier": "B",
    "anteil": 0.0138,
-   "listen": 15,
-   "siege": 26,
-   "niederlagen": 47,
-   "unentschieden": 2,
-   "quote": 0.3467,
-   "turniere": 10,
+   "listen": 14,
+   "siege": 22,
+   "niederlagen": 46,
+   "unentschieden": 0,
+   "quote": 0.3235,
+   "turniere": 9,
    "liste_von": {
     "turnier": "The TCGP Arena X The Underground #11| Prizing $100",
     "datum": "2026-11-30",
@@ -1966,8 +1966,7 @@
      3,
      0
     ],
-    "rang": 2,
-    "warum_nicht_die_beste": "die Liste nennt keine Energie"
+    "rang": 1
    },
    "pokemon": [
     {
@@ -2054,7 +2053,7 @@
    "id": "mega-lucario-ex-b3-greninja-a1",
    "name": "Mega Lucario ex Greninja",
    "tier": "B",
-   "anteil": 0.0119,
+   "anteil": 0.0128,
    "listen": 13,
    "siege": 45,
    "niederlagen": 37,
@@ -2163,7 +2162,7 @@
    "id": "umbreon-c1-greninja-a1",
    "name": "Umbreon Greninja",
    "tier": "B",
-   "anteil": 0.011,
+   "anteil": 0.0118,
    "listen": 12,
    "siege": 35,
    "niederlagen": 31,
@@ -2263,125 +2262,10 @@
    "code": "C5iWqJiWqJiaXpiaXpiXwJiYYJiYYJiWnpiWnpiWlJibdgkAMXQAMXQAWFIAWFIAA2YAA2YAA3oAA3oAMCoBBw=="
   },
   {
-   "id": "mega-mewtwo-x-ex-c1-mega-diancie-ex-b3b",
-   "name": "Mega Mewtwo X ex Mega Diancie ex",
-   "tier": "B",
-   "anteil": 0.0101,
-   "listen": 11,
-   "siege": 39,
-   "niederlagen": 29,
-   "unentschieden": 1,
-   "quote": 0.5652,
-   "turniere": 7,
-   "liste_von": {
-    "turnier": "The TCGP Arena #12| Prizing £50",
-    "datum": "2026-12-05",
-    "platz": 9,
-    "bilanz": [
-     6,
-     2,
-     1
-    ],
-    "rang": 1
-   },
-   "pokemon": [
-    {
-     "anzahl": 2,
-     "name": "Carbink",
-     "nummer": "031",
-     "set": "B3b"
-    },
-    {
-     "anzahl": 1,
-     "name": "Mega Mewtwo X ex",
-     "nummer": "056",
-     "set": "C1"
-    },
-    {
-     "anzahl": 1,
-     "name": "Mega Diancie ex",
-     "nummer": "032",
-     "set": "B3b"
-    },
-    {
-     "anzahl": 1,
-     "name": "Flutter Mane",
-     "nummer": "035",
-     "set": "B3b"
-    }
-   ],
-   "trainer": [
-    {
-     "anzahl": 2,
-     "name": "Professor's Research",
-     "nummer": "007",
-     "set": "P-A"
-    },
-    {
-     "anzahl": 1,
-     "name": "Sabrina",
-     "nummer": "225",
-     "set": "A1"
-    },
-    {
-     "anzahl": 1,
-     "name": "Pokémon Center Lady",
-     "nummer": "070",
-     "set": "A2b"
-    },
-    {
-     "anzahl": 1,
-     "name": "Copycat",
-     "nummer": "225",
-     "set": "B1"
-    },
-    {
-     "anzahl": 1,
-     "name": "Serena's Choice",
-     "nummer": "127",
-     "set": "C1"
-    },
-    {
-     "anzahl": 2,
-     "name": "Poké Ball",
-     "nummer": "005",
-     "set": "P-A"
-    },
-    {
-     "anzahl": 2,
-     "name": "Lucky Ice Pop",
-     "nummer": "145",
-     "set": "B2"
-    },
-    {
-     "anzahl": 1,
-     "name": "Field Blower",
-     "nummer": "147",
-     "set": "B3"
-    },
-    {
-     "anzahl": 2,
-     "name": "Eviolite",
-     "nummer": "123",
-     "set": "C1"
-    },
-    {
-     "anzahl": 2,
-     "name": "Peculiar Plaza",
-     "nummer": "155",
-     "set": "B2"
-    }
-   ],
-   "energie": [
-    "Psychic"
-   ],
-   "code": "D5iWqJiWqJiXKpiYLpiaXpidTJiWnpiWnpiapJiapJibgJidJJidJJibCJibCAUAS1oAS1oAVzoAS2QAS4IBBQ=="
-  },
-  {
    "id": "mega-mewtwo-x-ex-mew-ex-c1",
    "name": "Mega Mewtwo X ex Mew ex",
    "tier": "B",
-   "anteil": 0.0101,
+   "anteil": 0.0108,
    "listen": 11,
    "siege": 23,
    "niederlagen": 34,
@@ -2490,7 +2374,7 @@
    "id": "mega-diancie-ex-carbink-b3b",
    "name": "Mega Diancie ex Carbink",
    "tier": "C",
-   "anteil": 0.0092,
+   "anteil": 0.0098,
    "listen": 10,
    "siege": 44,
    "niederlagen": 29,

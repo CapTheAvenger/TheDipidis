@@ -175,3 +175,16 @@ def test_gleicher_schluessel_wird_zusammengezaehlt():
     rr = [z for z in aus["zusammenstellungen"] if "regirock" in z["schluessel"]]
     assert len(rr) == 1
     assert rr[0]["einsaetze"] == 36 and rr[0]["siege"] == 110 and rr[0]["niederlagen"] == 66
+
+
+def test_labmaus_messung_bricht_nie_ab(capsys):
+    # unerreichbare Adresse: die Messung meldet, wirft aber nicht
+    assert te.labmaus_messen("http://127.0.0.1:9/nichts") is False
+    assert "LabMaus nicht erreichbar" in capsys.readouterr().out
+
+
+def test_mit_eingabe_wird_labmaus_nicht_gemessen(tmp_path, monkeypatch):
+    aufrufe = []
+    monkeypatch.setattr(te, "labmaus_messen", lambda *a, **k: aufrufe.append(1))
+    te.main(["--eingabe", FIXTURE, "--aus", str(tmp_path / "te.json"), "--heute", "2026-12-14"])
+    assert aufrufe == []

@@ -401,6 +401,27 @@ def holen(url=QUELLE_URL):
         return json.loads(r.read().decode("utf-8"))
 
 
+# Zweite Quelle, Entscheidung Hausi 14.12.2026: der erste CI-Lauf bekam
+# von der Pikalytics-API 403 (Lauf 49395026376). Ob LabMaus GitHub Actions
+# antwortet, wird hier gemessen: EIN gewöhnlicher Abruf je Lauf, derselbe
+# Kopf wie oben, Ergebnis als ::notice::. Noch keine Daten aus LabMaus.
+LABMAUS_MESS_URL = "https://labmaus.net/api/top_teams?language=en"
+
+
+def labmaus_messen(url=LABMAUS_MESS_URL):
+    try:
+        req = urllib.request.Request(url, headers=UA)
+        with urllib.request.urlopen(req, timeout=60) as r:
+            roh = r.read()
+            gruppen = json.loads(roh.decode("utf-8"))
+            n = sum(len(c.get("teams") or []) for c in gruppen) if isinstance(gruppen, list) else 0
+            print(f"::notice::LabMaus erreichbar: HTTP {r.status}, {len(roh)} Bytes, {n} Gruppen")
+            return True
+    except Exception as e:  # noqa: BLE001 — Messung, kein Abbruch
+        print(f"::notice::LabMaus nicht erreichbar: {e}")
+        return False
+
+
 def lesen(pfad):
     try:
         with open(pfad, encoding="utf-8") as f:
@@ -416,6 +437,8 @@ def main(argv=None):
     ap.add_argument("--heute", default=dt.date.today().isoformat())
     args = ap.parse_args(argv)
 
+    if not args.eingabe:
+        labmaus_messen()
     bestand = lesen(args.aus) or {}
     try:
         daten = lesen(args.eingabe) if args.eingabe else holen()

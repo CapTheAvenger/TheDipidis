@@ -8028,6 +8028,16 @@ if (typeof window.addEventListener === 'function') {
         const ENERGY_CORRIDOR_MIN = 7;
         const ENERGY_CORRIDOR_MAX = 11;
         const ENERGY_DATA_FLOOR = 6.5;
+        /* FE-89 (15.12.2026, Hausi): Mindestanteil einer Energie im Budget.
+           Der Durchschnitt ist „Anzahl, WENN gespielt“ — ohne Anteil kam
+           eine Energie aus wenigen Listen mit ihrer vollen Zahl ins Deck.
+           Gemessen Japan, Metagross Mega Lucario-Z (113 Listen): Psycho-
+           Energie in 5 Listen (4,4 %, nur mit Mega Absol Z) → 5 Stück im
+           Consistency-Deck, dazu Magnetic Metal (4 %) → 1. Gilt fuer die
+           ganze Energie-Rechnung, nicht nur Japan: im aktuellen Meta
+           aendert die Grenze 5 von 88 Archetypen, in Japan 11 von 44, und
+           alle Wegfaelle lagen unter 15 % (Simulation 15.12.2026). */
+        const ENERGY_MIN_SHARE_PERCENT = 15;
         function _allocateEnergyBudget(deckCards, conditionalAvgs, isEnergyCardEntry, options) {
             options = options || {};
             // useCorridor: clamp the budget to the doctrine corridor
@@ -8059,6 +8069,9 @@ if (typeof window.addEventListener === 'function') {
                 const stat = conditionalAvgs.get(cn);
                 if (!stat || !Number.isFinite(stat.avg) || stat.avg <= 0) continue;
                 if (stat.presence < 3) continue;  // small-sample guard
+                // FE-89: Energien aus zu wenigen Listen bleiben draussen.
+                const anteil = Number(c.sharePercent);
+                if (Number.isFinite(anteil) && anteil < ENERGY_MIN_SHARE_PERCENT) continue;
                 const existing = byName.get(cn);
                 if (!existing || (c.consistencyScore || 0) > (existing.card.consistencyScore || 0)) {
                     byName.set(cn, { card: c, avg: stat.avg, count: 0, frac: 0 });

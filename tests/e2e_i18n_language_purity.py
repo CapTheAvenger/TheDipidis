@@ -444,6 +444,8 @@ def run():
                 'filter.typeAll', 'meta.typeTrainer',
                 'cards.cityLeague', 'cl.tierAceSpec',
                 'cards.ansichtNormal', 'cards.ansichtReverse',
+                // FE-88 (15.12.2026): Szenebegriffe der Box-Sortierung
+                'abx.sortAnteil', 'abx.sortMarke',
             ]);
             for (const key of Object.keys(translations.en)) {
                 if (skip.has(key)) continue;

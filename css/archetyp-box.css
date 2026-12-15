@@ -193,6 +193,8 @@
     font-weight: 700; font-size: var(--fs-sm); color: var(--ink);
     white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
+/* FE-88: englischer Name klein unter dem deutschen */
+.abx-name-en { color: var(--ink-3); font-size: var(--fs-xs); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .abx-druck { display: flex; justify-content: space-between; gap: var(--s-1); color: var(--ink-3); font-size: var(--fs-xs); }
 .abx-anteil { color: var(--ink-2); font-weight: 700; }
 .abx-formatzeile { color: var(--ink-2); font-size: var(--fs-xs); font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -328,6 +330,7 @@
 }
 .abx-filter-reihe { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); }
 .abx-filter-label { flex: 0 0 88px; color: var(--ink-3); font-size: var(--fs-xs); font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+.abx-boxsuche input { flex: 1 1 240px; min-height: 44px; font-size: 16px; }
 .abx-filter-knoepfe { display: flex; flex-wrap: wrap; gap: 6px; flex: 1 1 240px; }
 .abx-filter {
     min-height: 36px; padding: 4px 12px;

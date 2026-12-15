@@ -1252,11 +1252,55 @@
      *             Feuer, Wasser …), dann Supporter, Items, Tools, Stadien,
      *             Ace Spec, Energie; innerhalb nach Name.
      */
-    function sortieren(eintraege, art, eineBox) {
+    function sortieren(eintraege, art, eineBox, h) {
         const reihe = function (k) { return Number.isFinite(k.reihe) ? k.reihe : 1e9; };
         const name = function (e) { return String(e.k.name || ''); };
         const boxName = function (e) { return anzeigeName(e.box); };
+        /* FE-88 (15.12.2026, Hausi): dazu Name, Set und Regulation Mark.
+           „Name“ sortiert nach dem ANGEZEIGTEN Namen (deutsch auf der deutschen
+           Seite), damit zwei Drucke derselben Karte nebeneinander stehen —
+           neuestes Set zuerst. */
+        h = h || {};
+        const zeigName = function (e) { return String((h.name ? h.name(e.k) : '') || e.k.name || ''); };
+        const setOrd = function (e) { const o = h.setOrd ? Number(h.setOrd(String(e.k.set || '').toUpperCase())) : 0; return Number.isFinite(o) ? o : 0; };
+        const nummer = function (a, b) {
+            const x = parseInt(a.k.number, 10), y = parseInt(b.k.number, 10);
+            if (Number.isFinite(x) && Number.isFinite(y) && x !== y) return x - y;
+            return String(a.k.number || '').localeCompare(String(b.k.number || ''));
+        };
+        const vergleich = function (x, y) { return x.localeCompare(y, h.lang || undefined, { sensitivity: 'base' }); };
+        const markeRang = function (e) {
+            const m = h.marke ? (h.marke(e.k) || []) : [];
+            let best = -1;
+            m.forEach(function (x) { best = Math.max(best, MARKEN_REIHE.indexOf(x)); });
+            return best;
+        };
+        /* „Entwicklung“ (Hausi 15.12.2026: „dass die Entwicklungsstufen
+           nebeneinander sind“): Pokédex-Nummer, darin Basis → Phase 1 → Phase 2.
+           Eine Entwicklungsreihe hat fast immer aufeinanderfolgende Nummern
+           (Bidiza 399 → Bidifas 400). Ueber Generationen hinweg (Pichu 172 →
+           Pikachu 25) steht sie NICHT beisammen: die Kartendaten kennen kein
+           „entwickelt sich aus“. Ohne Pokédex-Nummer (Trainer, Energie) ans Ende. */
+        const dex = function (e) { const n = h.dex ? Number(h.dex(e.k)) : NaN; return Number.isFinite(n) && n > 0 ? n : 1e9; };
+        const stufe = function (e) { return h.stufe ? Number(h.stufe(e.k)) || 0 : 0; };
         return eintraege.slice().sort(function (a, b) {
+            if (art === 'entwicklung') {
+                return dex(a) - dex(b) || stufe(a) - stufe(b) || typRang(artVon(a.k)) - typRang(artVon(b.k))
+                    || vergleich(zeigName(a), zeigName(b)) || setOrd(b) - setOrd(a) || nummer(a, b)
+                    || boxName(a).localeCompare(boxName(b));
+            }
+            if (art === 'name') {
+                return vergleich(zeigName(a), zeigName(b)) || setOrd(b) - setOrd(a) || nummer(a, b)
+                    || boxName(a).localeCompare(boxName(b));
+            }
+            if (art === 'set') {
+                return setOrd(b) - setOrd(a) || String(a.k.set || '').localeCompare(String(b.k.set || ''))
+                    || nummer(a, b) || vergleich(zeigName(a), zeigName(b)) || boxName(a).localeCompare(boxName(b));
+            }
+            if (art === 'marke') {
+                return markeRang(b) - markeRang(a) || vergleich(zeigName(a), zeigName(b)) || setOrd(b) - setOrd(a)
+                    || nummer(a, b) || boxName(a).localeCompare(boxName(b));
+            }
             if (art === 'art') {
                 return typRang(artVon(a.k)) - typRang(artVon(b.k))
                     || (a.k.typ === 'Pokemon' ? elementRang(a.element) - elementRang(b.element) : 0)
@@ -1274,6 +1318,35 @@
                 || typRang(artVon(a.k)) - typRang(artVon(b.k))
                 || name(a).localeCompare(name(b))
                 || boxName(a).localeCompare(boxName(b));
+        });
+    }
+
+    /**
+     * FE-88: passt eine Karte zur Suche in der Box? Jedes Wort muss passen
+     * (Name englisch und deutsch, Set, Nummer, „SET NR“, auch die anderen
+     * Drucke der Karte). h.tokenPasst ist dieselbe Wortregel wie in der
+     * Kartendatenbank (kartenSucheTokenPasst: reine Zahl = Kartennummer,
+     * bekanntes Set-Kuerzel = Set); ohne sie gilt „Wort steckt im Text“.
+     */
+    function suchePasst(k, text, h) {
+        const worte = String(text || '').toLowerCase().trim().split(/\s+/).filter(Boolean);
+        if (!worte.length) return true;
+        h = h || {};
+        const drucke = [{ set: k.set, number: k.number }].concat((k.drucke || []).filter(Boolean));
+        const de = String((h.deName ? h.deName(k) : '') || k.name_de || '');
+        const teile = [k.name, k.name_en, de];
+        drucke.forEach(function (d) {
+            const s = String(d.set || ''), n = String(d.number || '');
+            teile.push(s, n, s + ' ' + n, s + n);
+        });
+        const heu = teile.filter(Boolean).join(' ').toLowerCase();
+        return worte.every(function (w) {
+            if (typeof h.tokenPasst === 'function') {
+                return drucke.some(function (d) {
+                    return h.tokenPasst(w, heu, String(d.number || '').toLowerCase(), '', String(d.set || '').toLowerCase(), h.setKuerzel || null);
+                });
+            }
+            return heu.indexOf(w) >= 0;
         });
     }
 
@@ -1542,7 +1615,7 @@
         istBasisEnergie: istBasisEnergie, groessteAnzahl: groessteAnzahl, standardEintraege: standardEintraege, basisEnergieNummer: basisEnergieNummer, BASIS_ENERGIE_SVE: BASIS_ENERGIE_SVE, artVon: artVon, markenVonKarte: markenVonKarte, istSpielbox: istSpielbox, spielboxBefuellen: spielboxBefuellen, spielboxAbgleichen: spielboxAbgleichen, istAutoSpielbox: istAutoSpielbox, SPIELBOX_AUTO_ID: SPIELBOX_AUTO_ID, SPIELBOX_NAME: SPIELBOX_NAME, preisVon: preisVon, markenIndex: markenIndex, KOPIEN_MAX: KOPIEN_MAX, ALLE_KARTEN: ALLE_KARTEN,
         kartenId, gleicheKarte, neueBox, abgleichen, rubriken, zaehlen, proxyListe,
         statusSetzen, drinSetzen, auffuellen, reinlegen, zusammenfassen, verschiedeneKarten, sammlungsBedarf, druckeSetzen, artworkSetzen, drin, normiert, gefordertVon, umfang, anzeigeName,
-        manuellHinzufuegen, neueEigeneBox, istEigen, zusatzVon, boxArchetypen, zusatzSetzen, frischeZusammenlegen, verwaisteWeg, zusatzTreffer, deckzeilenLesen, listeEinlegen, namenVertragen, entfernen, wiederAufnehmen, draussenLassen, filterPasst, sortieren, ELEMENTE,
+        manuellHinzufuegen, neueEigeneBox, istEigen, zusatzVon, boxArchetypen, zusatzSetzen, frischeZusammenlegen, verwaisteWeg, zusatzTreffer, deckzeilenLesen, listeEinlegen, namenVertragen, entfernen, wiederAufnehmen, draussenLassen, filterPasst, sortieren, suchePasst, ELEMENTE,
         markenKontext, basisEnergieRegel, formatPasst, imFormatGespielt, boxStufe, hauptkartenDerBox, chipReihe, KERN_SCHWELLE, formateNachDatum, blockVorRotation, druckIn, druckLegal, anteilIn, META_SCHWELLE, formateZuordnen,
         anzahlWieUebersicht, eintragAusUebersicht,
         isoTag, neuestesDatumImManifest, neueDatenDa, anzahlBegrenzen, STATUS
@@ -2248,6 +2321,64 @@
         return markenVonKarte(k, markenIdx);
     }
 
+    /* FE-88: Suche in der Box (nicht gemerkt) und deutsche Kartennamen. */
+    let boxSuchText = '';
+    let boxSuchTakt = null;
+    function seiteDeutsch() {
+        try { return (typeof getLang === 'function' ? getLang() : 'de') === 'de'; } catch (_) { return true; }
+    }
+    /** Deutscher Name ueber (Set, Nummer) aus der Kartendatenbank, sonst leer. */
+    function deutscherName(k) {
+        if (!k) return '';
+        if (k.name_de) return String(k.name_de);
+        const rec = (typeof getCanonicalCardRecord === 'function') ? getCanonicalCardRecord(k.set, k.number) : null;
+        return rec && rec.name_de ? String(rec.name_de) : '';
+    }
+    /** Name auf der Kachel: auf der deutschen Seite deutsch, sonst englisch. */
+    function kartenName(k) {
+        const en = String((k && k.name) || '');
+        if (!seiteDeutsch()) return en;
+        return deutscherName(k) || en;
+    }
+    function nameHtml(k) {
+        const zeig = kartenName(k);
+        const en = String(k.name || '');
+        return '<div class="abx-name" title="' + esc(en) + '">' + esc(zeig) + '</div>'
+            + (zeig !== en ? '<div class="abx-name-en">' + esc(en) + '</div>' : '');
+    }
+    function sucheHilfen() {
+        const ord = window.setOrderMap || {};
+        return {
+            deName: deutscherName,
+            tokenPasst: typeof window.kartenSucheTokenPasst === 'function' ? window.kartenSucheTokenPasst : null,
+            setKuerzel: new Set(Object.keys(ord).map(function (x) { return x.toLowerCase(); }))
+        };
+    }
+    function sortHilfen() {
+        const ord = window.setOrderMap || {};
+        const rec = function (k) { return (typeof getCanonicalCardRecord === 'function') ? getCanonicalCardRecord(k.set, k.number) : null; };
+        const STUFE = { 'Basic': 0, 'Stage 1': 1, 'Stage 2': 2, 'VSTAR': 2, 'VMAX': 2, 'Level Up': 1, 'Mega Evolution': 1 };
+        return {
+            name: kartenName, setOrd: function (s) { return ord[s] || 0; }, marke: markenVonEintrag, lang: seiteDeutsch() ? 'de' : 'en',
+            dex: function (k) {
+                if (k.typ !== 'Pokemon') return null;
+                const r = rec(k);
+                const v = (typeof window.cardPokedexSearchValue === 'function') ? window.cardPokedexSearchValue(r || { name: k.name }) : (r && r.pokedex_number);
+                return parseInt(v, 10) || null;
+            },
+            stufe: function (k) { const r = rec(k); return r && STUFE[r.type] != null ? STUFE[r.type] : 0; }
+        };
+    }
+    function boxSucheSetzen(wert) {
+        boxSuchText = String(wert || '');
+        clearTimeout(boxSuchTakt);
+        boxSuchTakt = setTimeout(function () {
+            zeichnen();
+            const feld = document.getElementById('abxBoxSuche');
+            if (feld) { feld.focus(); try { const n = feld.value.length; feld.setSelectionRange(n, n); } catch (_) { /* egal */ } }
+        }, 180);
+    }
+
     function ansichtSetzen(feld, wert) {
         ansicht[feld] = wert;
         if (feld === 'art' && wert !== 'Pokemon') ansicht.element = 'alle';
@@ -2421,7 +2552,7 @@
         return '<div class="abx-karte abx-karte-' + status + '" data-karte="' + esc(k.id) + '" data-box="' + esc(b.id) + '">'
             + '<div class="abx-bild">' + bild + sollKnopf + herz + drinPlakette
             + (marken.length ? '<div class="abx-marken">' + marken.join('') + '</div>' : '') + '</div>'
-            + '<div class="abx-text">' + boxZeile + '<div class="abx-name" title="' + esc(k.name) + '">' + esc(k.name) + '</div>'
+            + '<div class="abx-text">' + boxZeile + nameHtml(k)
             + '<div class="abx-druck"><span>' + esc(k.set + ' ' + k.number) + druckZusatz + '</span>' + legalMarke(k) + anteil + '</div>'
             + artZeile
             + (eintrag.formatZeile ? '<div class="abx-formatzeile">' + esc(eintrag.formatZeile) + '</div>' : '') + '</div>'
@@ -2467,7 +2598,7 @@
             + '<span class="abx-anzahl' + drinKlasse + '">' + esc(g.drin) + '</span></button>'
             + '<div class="abx-text"><div class="abx-boxname">' + esc(n === 1 ? tx('abx.inEinerBox', null, 'in 1 Box')
                 : tx('abx.inBoxen', { n: n }, 'in {n} Boxen')) + '</div>'
-            + '<div class="abx-name" title="' + esc(k.name) + '">' + esc(k.name) + '</div>'
+            + nameHtml(k)
             + '<div class="abx-druck"><span>' + esc(k.set + ' ' + k.number) + '</span>' + legalMarke(k) + '</div>'
             + '<div class="abx-offen-zeile">' + esc(tx('abx.drinOffen', { drin: g.drin, offen: g.offen }, '{drin} drin · {offen} offen')) + '</div></div>'
             + '<button type="button" class="abx-mini abx-vert-btn" onclick="ArchetypBox.verteilung(' + arg + ')">' + esc(titel) + '</button>'
@@ -2487,7 +2618,7 @@
             + '<div class="abx-bild">' + bild + '<span class="abx-soll abx-soll-zusammen" title="' + esc(titel) + '">' + esc(k.gefordert) + '</span></div>'
             + '<div class="abx-text"><div class="abx-boxname">' + esc(g.boxen === 1 ? tx('abx.inEinerBox', null, 'in 1 Box')
                 : tx('abx.inBoxen', { n: g.boxen }, 'in {n} Boxen')) + '</div>'
-            + '<div class="abx-name" title="' + esc(k.name) + '">' + esc(k.name) + '</div>'
+            + nameHtml(k)
             + '<div class="abx-druck"><span>' + esc(k.set + ' ' + k.number) + '</span>' + legalMarke(k) + '</div></div></div>';
     }
 
@@ -2599,7 +2730,11 @@
         if (ohneFormate && (ansicht.format === 'aktuell' || ansicht.format === 'raus' || ansicht.format === 'neu')) {
             fmtZeile += ' ' + tx('abx.fmtAlteBox', null, 'Mindestens eine Box kennt die Shares je Format noch nicht — bitte einmal aktualisieren („Alle Boxen“ → „Alle Boxen aktualisieren“).');
         }
-        let html = (mitBoxName ? reihe(tx('abx.fAnsicht', null, 'Ansicht'),
+        const suche = '<div class="abx-filter-reihe abx-boxsuche"><label class="abx-filter-label" for="abxBoxSuche">'
+            + esc(tx('abx.fSuche', null, 'In der Box suchen')) + '</label><input type="search" id="abxBoxSuche" class="input-system" autocomplete="off" value="'
+            + esc(boxSuchText) + '" placeholder="' + esc(tx('abx.fSuchePlatzhalter', null, 'z. B. Haspiror, Buneary oder MEG 107'))
+            + '" oninput="ArchetypBox.boxSuche(this.value)"></div>';
+        let html = suche + (mitBoxName ? reihe(tx('abx.fAnsicht', null, 'Ansicht'),
             knopf('gruppe', 'getrennt', tx('abx.gruppeGetrennt', null, 'Getrennt')) + knopf('gruppe', 'zusammen', tx('abx.gruppeZusammen', null, 'Zusammen'))) : '')
             + reihe(tx('abx.fFormat', null, 'Format'), FORMAT_WAHL.map(function (w) { return knopf('format', w, fmtText[w]); }).join(''))
             + (fmtZeile ? '<p class="abx-filter-hinweis">' + esc(fmtZeile) + '</p>' : '')
@@ -2616,7 +2751,10 @@
                 ELEMENTE.map(function (e) { return knopf('element', e, tx('abx.el.' + e, null, e)); })).join(''));
         }
         html += reihe(tx('abx.fSort', null, 'Sortierung'),
-            knopf('sort', 'anteil', tx('abx.sortAnteil', null, 'Nach Share')) + knopf('sort', 'art', tx('abx.sortArt', null, 'Nach Kartenart und Typ')));
+            knopf('sort', 'anteil', tx('abx.sortAnteil', null, 'Share')) + knopf('sort', 'name', tx('abx.sortName', null, 'Name'))
+            + knopf('sort', 'entwicklung', tx('abx.sortEntwicklung', null, 'Entwicklung'))
+            + knopf('sort', 'art', tx('abx.sortArt', null, 'Kartenart und Typ')) + knopf('sort', 'set', tx('abx.sortSet', null, 'Set'))
+            + knopf('sort', 'marke', tx('abx.sortMarke', null, 'Regulation Mark')));
         return '<div class="abx-filterblock" role="group" aria-label="' + esc(tx('abx.fAria', null, 'Filter und Sortierung')) + '">' + html + '</div>';
     }
 
@@ -2675,14 +2813,16 @@
             standardGruppen = groessteAnzahl(st.eintraege, einheitsEnergie);   // ungefiltert: Grundlage der Spielbox
         }
         const gesamt = eintraege.length;
+        const suchH = sucheHilfen();
         eintraege = eintraege.filter(function (e) {
-            return filterPasst(e.k, ansicht, e.element, markenVonEintrag) && formatPasst(e.k, ansicht.format, kontext, e.box);
+            return filterPasst(e.k, ansicht, e.element, markenVonEintrag) && formatPasst(e.k, ansicht.format, kontext, e.box)
+                && suchePasst(e.k, boxSuchText, suchH);
         });
         if (ansicht.format === 'aktuell' || ansicht.format === 'raus' || ansicht.format === 'neu') {
             eintraege.forEach(function (e) { e.formatZeile = formatZeileVon(e.k, ansicht.format, kontext); });
         }
         const ohneFormate = gewaehlt.some(function (b) { return !b.mitFormaten && !istEigen(b); });
-        eintraege = sortieren(eintraege, ansicht.sort, !!eine);
+        eintraege = sortieren(eintraege, ansicht.sort, !!eine, sortHilfen());
         const groesste = alleKarten ? groessteAnzahl(eintraege, einheitsEnergie) : null;
         sichtbareKarten = groesste ? groesste.map(function (g) { return g.k; }) : eintraege.map(function (e) { return e.k; });
         ansichtKontext = kontext;
@@ -2920,7 +3060,7 @@
             ? '<p class="abx-dialog-preisstand">' + esc(tx('abx.preisStand', { datum: datumLesbar(staende[staende.length - 1]) },
                 'Cardmarket-Trend, Stand {datum} · „ab“ = günstigstes Angebot')) + '</p>' : '';
         d.querySelector('.abx-dialog-inhalt').innerHTML =
-            '<h3 id="abxDruckTitel">' + esc(k.name) + '</h3>'
+            '<h3 id="abxDruckTitel">' + esc(kartenName(k)) + '</h3>'
             + '<p class="abx-dialog-zeile">' + esc(k.gefordert > 0
                 ? tx('abx.druckeSumme', { n: summe, soll: k.gefordert }, 'In der Box: {n} · höchstens gespielt: {soll}')
                 : tx('abx.druckeSummeOhne', { n: summe }, 'In der Box: {n}')) + '</p>' + preisKopf
@@ -2984,7 +3124,7 @@
                 + '<td class="r">' + esc(t.drin) + '</td><td class="r">' + knopf + '</td></tr>';
         }).join('');
         d.querySelector('.abx-dialog-inhalt').innerHTML =
-            '<h3 id="abxVertTitel">' + esc(g.k.name) + ' <span class="abx-vert-druck">' + esc(g.k.set + ' ' + g.k.number) + '</span></h3>'
+            '<h3 id="abxVertTitel">' + esc(kartenName(g.k)) + ' <span class="abx-vert-druck">' + esc(g.k.set + ' ' + g.k.number) + '</span></h3>'
             + '<p class="abx-dialog-zeile">' + esc(tx('abx.verteilungZeile', { n: g.teile.length, soll: g.soll, drin: g.drin, offen: g.offen },
                 'Gehört in {n} Boxen, zusammen {soll} Stück · {drin} drin · {offen} offen')) + '</p>'
             + '<div class="abx-vert-rahmen"><table class="abx-vert-tabelle"><thead><tr>'
@@ -3607,6 +3747,7 @@
         wieder: wieder,
         wiederAlle: wiederAlle,
         ansicht: ansichtSetzen,
+        boxSuche: boxSucheSetzen,
         gruppeKlappen: gruppeKlappen,
         druckeOeffnen: druckeOeffnen,
         verteilung: verteilungOeffnen,

@@ -21,28 +21,28 @@
 30C,20,907627,unique,Palkia
 30C,21,907628,live-verified,Greninja ex
 30C,22,907629,unique,Wishiwashi
-30C,23,907637,priced-by-date(30↔31),Pikachu
-30C,24,907656,priced-by-date(30↔31),Pikachu
-30C,25,907631,priced-by-date(30↔31),Pikachu
-30C,26,907652,priced-by-date(30↔31),Pikachu
-30C,27,907632,priced-by-date(30↔31),Pikachu
-30C,28,907645,priced-by-date(30↔31),Pikachu
-30C,29,907648,priced-by-date(30↔31),Pikachu
-30C,30,907658,priced-by-date(30↔31),Pikachu
-30C,31,907634,priced-by-date(30↔31),Pikachu
-30C,32,907640,priced-by-date(30↔31),Pikachu
+30C,23,907656,priced-by-date(30↔31),Pikachu
+30C,24,907634,priced-by-date(30↔31),Pikachu
+30C,25,907637,priced-by-date(30↔31),Pikachu
+30C,26,907645,priced-by-date(30↔31),Pikachu
+30C,27,907658,priced-by-date(30↔31),Pikachu
+30C,28,907631,priced-by-date(30↔31),Pikachu
+30C,29,907640,priced-by-date(30↔31),Pikachu
+30C,30,907648,priced-by-date(30↔31),Pikachu
+30C,31,907630,priced-by-date(30↔31),Pikachu
+30C,32,907632,priced-by-date(30↔31),Pikachu
 30C,33,907644,priced-by-date(30↔31),Pikachu
-30C,34,907630,priced-by-date(30↔31),Pikachu
+30C,34,907652,priced-by-date(30↔31),Pikachu
 30C,35,907651,priced-by-date(30↔31),Pikachu
 30C,36,907646,priced-by-date(30↔31),Pikachu
-30C,37,907650,priced-by-date(30↔31),Pikachu
-30C,38,907643,priced-by-date(30↔31),Pikachu
-30C,39,907635,priced-by-date(30↔31),Pikachu
-30C,40,907641,priced-by-date(30↔31),Pikachu
+30C,37,907659,priced-by-date(30↔31),Pikachu
+30C,38,907641,priced-by-date(30↔31),Pikachu
+30C,39,907643,priced-by-date(30↔31),Pikachu
+30C,40,907650,priced-by-date(30↔31),Pikachu
 30C,41,907649,priced-by-date(30↔31),Pikachu
-30C,42,907654,priced-by-date(30↔31),Pikachu
-30C,43,907655,priced-by-date(30↔31),Pikachu
-30C,44,907636,priced-by-date(30↔31),Pikachu
+30C,42,907655,priced-by-date(30↔31),Pikachu
+30C,43,907636,priced-by-date(30↔31),Pikachu
+30C,44,907654,priced-by-date(30↔31),Pikachu
 30C,45,907653,priced-by-date(30↔31),Pikachu
 30C,46,907633,priced-by-date(30↔31),Pikachu
 30C,47,907638,priced-by-date(30↔31),Pikachu
@@ -7183,7 +7183,7 @@ GRI,41,297503,unique,Alolan Graveler
 GRI,42,297504,unique,Alolan Golem
 GRI,43,297505,unique,Helioptile
 GRI,44,297506,unique,Heliolisk
-GRI,46,297518,priced-by-date(4↔11),Oricorio
+GRI,46,297478,priced-by-date(4↔11),Oricorio
 GRI,48,297510,unique,Slowpoke
 GRI,49,297511,unique,Slowbro
 GRI,50,297512,unique,Trubbish
@@ -7192,7 +7192,7 @@ GRI,51a,321171,live-verified,Garbodor
 GRI,52,297514,unique,Gothita
 GRI,53,297515,unique,Gothorita
 GRI,54,297516,unique,Gothitelle
-GRI,55,297478,priced-by-date(4↔11),Oricorio
+GRI,55,297518,priced-by-date(4↔11),Oricorio
 GRI,56,297508,priced-by-date(4↔11),Oricorio
 GRI,58,297520,unique,Mimikyu
 GRI,59,297521,unique,Dhelmise
@@ -10060,9 +10060,9 @@ OBF,70,725150,unique,Thundurus
 OBF,71,725151,unique,Toxel
 OBF,72,725152,live-verified,Toxtricity
 OBF,73,725153,unique,Pawmot ex
-OBF,74,725155,priced-by-date(3↔3),Tadbulb
-OBF,75,725156,priced-by-date(3↔3),Tadbulb
-OBF,76,725154,priced-by-date(3↔3),Tadbulb
+OBF,74,725156,priced-by-date(3↔3),Tadbulb
+OBF,75,725154,priced-by-date(3↔3),Tadbulb
+OBF,76,725155,priced-by-date(3↔3),Tadbulb
 OBF,77,725157,live-verified,Bellibolt
 OBF,78,725158,live-verified,Bellibolt
 OBF,79,725159,unique,Miraidon ex
@@ -10636,7 +10636,7 @@ PAL,98,715573,live-verified,Ceruledge
 PAL,99,715574,live-verified,Rabsca
 PAL,100,715577,live-verified,Tinkatink
 PAL,101,715576,live-verified,Tinkatink
-PAL,102,715577,priced-by-date(4↔4),Tinkatink
+PAL,102,715576,priced-by-date(4↔4),Tinkatink
 PAL,103,715578,live-verified,Tinkatuff
 PAL,104,715579,live-verified,Tinkatuff
 PAL,105,715580,live-verified,Tinkaton
@@ -11622,7 +11622,7 @@ PK,106,277412,unique,Lightning Energy
 PK,107,277413,unique,Psychic Energy
 PK,108,277414,unique,Fighting Energy
 PL,5,278428,live-verified,Dialga
-PL,6,278543,priced-by-all(3↔3),Dialga
+PL,6,278428,priced-by-all(3↔3),Dialga
 PL,23,371546,priced-by-all(3↔3),Dialga
 PL,37,278433,priced-by-date(1↔2),Palkia
 PL,104,278525,live-verified,Broken Time-Space
@@ -13844,7 +13844,7 @@ SP,66,516329,live-verified,Charizard
 SP,67,516334,live-verified,Donphan
 SP,68,516339,live-verified,Snorlax
 SP,69,516344,live-verified,Lugia
-SP,70,427081,priced-by-all(2↔3),Grookey
+SP,70,516349,priced-by-all(2↔3),Grookey
 SP,71,516354,live-verified,Scorbunny
 SP,72,516359,unique,Vaporeon
 SP,73,427091,priced-by-all(2↔3),Sobble
@@ -13925,12 +13925,12 @@ SP,152,817865,live-verified,Professor's Research
 SP,153,672386,live-verified,Pikachu
 SP,154,576501,live-verified,Dragonite V
 SP,155,572155,live-verified,Greninja V-UNION
-SP,156,572158,priced-by-date(4↔5),Greninja V-UNION
-SP,157,572156,priced-by-date(4↔5),Greninja V-UNION
+SP,156,572156,priced-by-date(4↔5),Greninja V-UNION
+SP,157,572158,priced-by-date(4↔5),Greninja V-UNION
 SP,158,572155,priced-by-date(4↔5),Greninja V-UNION
 SP,159,572161,priced-by-date(4↔5),Mewtwo V-UNION
-SP,160,572162,priced-by-date(4↔5),Mewtwo V-UNION
-SP,161,572160,priced-by-date(4↔5),Mewtwo V-UNION
+SP,160,572160,priced-by-date(4↔5),Mewtwo V-UNION
+SP,161,572162,priced-by-date(4↔5),Mewtwo V-UNION
 SP,162,572159,priced-by-date(4↔5),Mewtwo V-UNION
 SP,163,572163,live-verified,Zacian V-UNION
 SP,164,572164,priced-by-date(4↔5),Zacian V-UNION
@@ -13982,9 +13982,9 @@ SP,211,659063,unique,Sylveon
 SP,212,491204,priced-by-all(7↔7),Eevee
 SP,213,606783,unique,Lucario V
 SP,214,606784,live-verified,Lucario VSTAR
-SP,215,651355,priced-by-date(4↔10),Morpeko V-UNION
-SP,216,651354,priced-by-date(4↔10),Morpeko V-UNION
-SP,217,651356,priced-by-date(4↔10),Morpeko V-UNION
+SP,215,651354,priced-by-date(4↔10),Morpeko V-UNION
+SP,216,651356,priced-by-date(4↔10),Morpeko V-UNION
+SP,217,651355,priced-by-date(4↔10),Morpeko V-UNION
 SP,218,651357,priced-by-date(4↔10),Morpeko V-UNION
 SP,219,608110,priced-by-date(2↔4),Boltund V
 SP,220,609466,unique,Rowlet
@@ -14417,7 +14417,7 @@ SSP,35,794299,live-verified,Ceruledge
 SSP,36,794302,unique,Ceruledge ex
 SSP,37,794303,live-verified,Scovillain ex
 SSP,38,794304,live-verified,Gouging Fire
-SSP,39,794418,priced-by-date(3↔3),Paldean Tauros
+SSP,39,794273,priced-by-date(3↔3),Paldean Tauros
 SSP,40,794306,unique,Mantine
 SSP,41,794307,manual-pin,Feebas
 SSP,42,794308,live-verified,Milotic ex
@@ -14479,7 +14479,7 @@ SSP,97,794409,unique,Gimmighoul
 SSP,98,794412,unique,Mankey
 SSP,99,794414,unique,Primeape
 SSP,100,794416,unique,Annihilape
-SSP,101,794305,priced-by-date(3↔3),Paldean Tauros
+SSP,101,794418,priced-by-date(3↔3),Paldean Tauros
 SSP,102,794421,live-verified,Phanpy
 SSP,103,794423,unique,Donphan
 SSP,104,794425,unique,Trapinch
@@ -15055,8 +15055,8 @@ SVI,136,702431,live-verified,Maschiff
 SVI,137,702432,live-verified,Mabosstiff
 SVI,138,702433,live-verified,Bombirdier
 SVI,139,702434,unique,Forretress
-SVI,140,702435,priced-by-date(2↔2),Varoom
-SVI,141,702436,priced-by-date(2↔2),Varoom
+SVI,140,702436,priced-by-date(2↔2),Varoom
+SVI,141,702435,priced-by-date(2↔2),Varoom
 SVI,142,702437,live-verified,Revavroom
 SVI,143,702439,live-verified,Iron Treads ex
 SVI,144,702440,unique,Chansey
@@ -15069,8 +15069,8 @@ SVI,150,702446,unique,Staraptor
 SVI,151,702447,live-verified,Skwovet
 SVI,152,702448,unique,Greedent
 SVI,153,702449,live-verified,Indeedee
-SVI,154,702450,priced-by-date(3↔9),Lechonk
-SVI,155,702451,priced-by-date(3↔9),Lechonk
+SVI,154,702451,priced-by-date(3↔9),Lechonk
+SVI,155,702450,priced-by-date(3↔9),Lechonk
 SVI,156,702452,priced-by-date(3↔9),Lechonk
 SVI,157,702453,unique,Oinkologne
 SVI,158,702454,live-verified,Oinkologne ex
@@ -15372,7 +15372,7 @@ SVP,201,826139,unique,Zebstrika
 SVP,202,826141,unique,Kangaskhan
 SVP,203,826852,live-verified,Team Rocket's Wobbuffet
 SVP,204,830109,unique,Cynthia's Garchomp ex
-SVP,205,830110,priced-by-date(2↔3),Team Rocket's Mewtwo ex
+SVP,205,830111,priced-by-date(2↔3),Team Rocket's Mewtwo ex
 SVP,206,813958,unique,Marnie's Morpeko
 SVP,207,813959,unique,Steven's Beldum
 SVP,208,836653,live-verified,Victini
@@ -15380,7 +15380,7 @@ SVP,209,836655,live-verified,Thundurus
 SVP,210,836656,live-verified,Tornadus
 SVP,211,836659,unique,Gothitelle
 SVP,212,836658,unique,Reuniclus
-SVP,216,830111,priced-by-date(2↔3),Team Rocket's Mewtwo ex
+SVP,216,830110,priced-by-date(2↔3),Team Rocket's Mewtwo ex
 SVP,217,832226,unique,Team Rocket's Nidoking ex
 SVP,218,832227,unique,Team Rocket's Persian ex
 SVP,219,855673,priced-by-date(2↔2),Black Belt's Training
@@ -15498,8 +15498,8 @@ TEF,92,760722,live-verified,Mudsdale
 TEF,93,760723,unique,Rolycoly
 TEF,94,760724,unique,Carkol
 TEF,95,760725,unique,Coalossal
-TEF,96,760726,priced-by-date(2↔3),Great Tusk
-TEF,97,760727,priced-by-date(2↔3),Great Tusk
+TEF,96,760727,priced-by-date(2↔3),Great Tusk
+TEF,97,760726,priced-by-date(2↔3),Great Tusk
 TEF,98,760728,unique,Sandy Shocks
 TEF,99,760729,live-verified,Iron Boulder ex
 TEF,100,760730,unique,Ekans
@@ -15877,8 +15877,8 @@ TM,97,279627,unique,Mew
 TM,98,279628,live-verified,Yanmega
 TM,99,279630,priced-by-date(2↔3),Darkrai & Cresselia LEGEND
 TM,100,279629,priced-by-date(2↔3),Darkrai & Cresselia LEGEND
-TM,101,279632,priced-by-date(2↔3),Palkia & Dialga LEGEND
-TM,102,279631,priced-by-date(2↔3),Palkia & Dialga LEGEND
+TM,101,279631,priced-by-date(2↔3),Palkia & Dialga LEGEND
+TM,102,279632,priced-by-date(2↔3),Palkia & Dialga LEGEND
 TM,FOUR,279530,unique,Alph Lithograph
 TR,1,274054,live-verified,Dark Alakazam
 TR,2,274072,priced-by-date(2↔2),Dark Arbok
@@ -16502,27 +16502,27 @@ UF,112,276758,unique,Umbreon ex
 UF,116,276762,unique,Rocket's Persian ex
 UF,117,276763,unique,Celebi ex
 UF,!,276625,priced-by-date(28↔28),Unown
-UF,?,276623,priced-by-date(28↔28),Unown
-UF,A,276644,priced-by-date(28↔28),Unown
-UF,B,276630,priced-by-date(28↔28),Unown
-UF,C,276637,priced-by-date(28↔28),Unown
-UF,D,276640,priced-by-date(28↔28),Unown
+UF,?,276640,priced-by-date(28↔28),Unown
+UF,A,276623,priced-by-date(28↔28),Unown
+UF,B,276644,priced-by-date(28↔28),Unown
+UF,C,276630,priced-by-date(28↔28),Unown
+UF,D,276637,priced-by-date(28↔28),Unown
 UF,E,276635,priced-by-date(28↔28),Unown
 UF,F,276627,priced-by-date(28↔28),Unown
 UF,G,276643,priced-by-date(28↔28),Unown
 UF,H,276628,priced-by-date(28↔28),Unown
 UF,I,276641,priced-by-date(28↔28),Unown
 UF,J,276633,priced-by-date(28↔28),Unown
-UF,K,276634,priced-by-date(28↔28),Unown
-UF,L,276632,priced-by-date(28↔28),Unown
-UF,M,276621,priced-by-date(28↔28),Unown
-UF,N,276645,priced-by-date(28↔28),Unown
-UF,O,276619,priced-by-date(28↔28),Unown
-UF,P,276622,priced-by-date(28↔28),Unown
-UF,Q,276629,priced-by-date(28↔28),Unown
-UF,R,276642,priced-by-date(28↔28),Unown
-UF,S,276624,priced-by-date(28↔28),Unown
-UF,T,276636,priced-by-date(28↔28),Unown
+UF,K,276632,priced-by-date(28↔28),Unown
+UF,L,276634,priced-by-date(28↔28),Unown
+UF,M,276619,priced-by-date(28↔28),Unown
+UF,N,276621,priced-by-date(28↔28),Unown
+UF,O,276645,priced-by-date(28↔28),Unown
+UF,P,276636,priced-by-date(28↔28),Unown
+UF,Q,276622,priced-by-date(28↔28),Unown
+UF,R,276629,priced-by-date(28↔28),Unown
+UF,S,276642,priced-by-date(28↔28),Unown
+UF,T,276624,priced-by-date(28↔28),Unown
 UF,U,276631,priced-by-date(28↔28),Unown
 UF,V,276626,priced-by-date(28↔28),Unown
 UF,W,276639,priced-by-date(28↔28),Unown
@@ -17101,8 +17101,8 @@ UPR,75,316003,unique,Stunky
 UPR,76,316004,unique,Skuntank
 UPR,78,316005,unique,Alolan Diglett
 UPR,79,316006,unique,Alolan Dugtrio
-UPR,80,316008,priced-by-date(2↔2),Magnemite
-UPR,81,316007,priced-by-date(2↔2),Magnemite
+UPR,80,316007,priced-by-date(2↔2),Magnemite
+UPR,81,316008,priced-by-date(2↔2),Magnemite
 UPR,82,316009,unique,Magneton
 UPR,83,316010,live-verified,Magnezone
 UPR,84,316011,unique,Shieldon
@@ -17544,7 +17544,7 @@ WHT,173,836227,live-verified,Reshiram ex
 WP,1,275420,live-verified,Pikachu
 WP,2,275421,live-verified,Electabuzz
 WP,3,275433,priced-by-date(3↔3),Mewtwo
-WP,4,275420,priced-by-date(4↔4),Pikachu
+WP,4,275423,priced-by-date(4↔4),Pikachu
 WP,5,275424,unique,Dragonite
 WP,6,275425,unique,Arcanine
 WP,7,275426,unique,Jigglypuff
@@ -17566,7 +17566,7 @@ WP,22,275441,live-verified,Articuno
 WP,23,275442,unique,Zapdos
 WP,24,275443,unique,_____'s Pikachu
 WP,25,275444,unique,Flying Pikachu
-WP,26,275423,priced-by-date(4↔4),Pikachu
+WP,26,275420,priced-by-date(4↔4),Pikachu
 WP,27,275445,priced-by-date(4↔4),Pikachu
 WP,28,275447,unique,Surfing Pikachu
 WP,29,275448,unique,Marill
@@ -17671,8 +17671,8 @@ XY,83,281420,live-verified,Honedge
 XY,84,281421,live-verified,Doublade
 XY,85,281422,live-verified,Aegislash
 XY,86,281423,priced-by-date(2↔3),Aegislash
-XY,87,281425,priced-by-date(2↔2),Jigglypuff
-XY,88,281424,priced-by-date(2↔2),Jigglypuff
+XY,87,281424,priced-by-date(2↔2),Jigglypuff
+XY,88,281425,priced-by-date(2↔2),Jigglypuff
 XY,89,281426,live-verified,Wigglytuff
 XY,90,281426,priced-by-date(2↔2),Wigglytuff
 XY,91,281428,unique,Mr. Mime

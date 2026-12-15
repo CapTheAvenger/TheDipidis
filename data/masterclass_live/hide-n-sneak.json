@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "erzeugt_am": "2026-12-15T03:48:52Z",
+  "erzeugt_am": "2026-12-15T07:22:25Z",
   "id": "hide-n-sneak",
   "quelle": "data/ (Turnierdaten), erzeugt von scripts/masterclass_zahlen_nachziehen.py und scripts/masterclass_listen_nachziehen.py"
  },
@@ -1599,8 +1599,8 @@
    }
   ],
   "liste_online": {
-   "bilanz": "1-0-0",
-   "datum": "08.12.2026",
+   "bilanz": "9-1-0",
+   "datum": "09.12.2026",
    "karten": [
     [
      4,
@@ -1640,15 +1640,21 @@
     ],
     [
      1,
-     "Bloodmoon Ursaluna ex",
-     "TWM",
-     "141"
+     "Dunsparce",
+     "JTG",
+     "120"
     ],
     [
      1,
-     "Latias ex",
-     "SSP",
-     "76"
+     "Dudunsparce ex",
+     "JTG",
+     "121"
+    ],
+    [
+     1,
+     "Dudunsparce",
+     "TEF",
+     "129"
     ],
     [
      1,
@@ -1657,10 +1663,10 @@
      "35"
     ],
     [
-     4,
-     "Lillie's Determination",
-     "MEG",
-     "119"
+     1,
+     "Latias ex",
+     "SSP",
+     "76"
     ],
     [
      4,
@@ -1669,28 +1675,22 @@
      "78"
     ],
     [
+     4,
+     "Lillie's Determination",
+     "MEG",
+     "119"
+    ],
+    [
      3,
      "Explorer's Guidance",
      "TEF",
      "147"
     ],
     [
-     2,
+     1,
      "Boss's Orders",
      "MEG",
      "114"
-    ],
-    [
-     1,
-     "Kieran",
-     "TWM",
-     "154"
-    ],
-    [
-     1,
-     "Judge",
-     "POR",
-     "76"
     ],
     [
      4,
@@ -1712,12 +1712,12 @@
     ],
     [
      1,
-     "Brilliant Blender",
-     "SSP",
-     "164"
+     "Pokégear 3.0",
+     "SVI",
+     "186"
     ],
     [
-     2,
+     3,
      "Prism Tower",
      "CRI",
      "80"
@@ -1729,16 +1729,22 @@
      "88"
     ],
     [
-     3,
+     2,
      "Psychic Energy",
      "MEE",
      "13"
+    ],
+    [
+     1,
+     "Legacy Energy",
+     "TWM",
+     "167"
     ]
    ],
    "platz": 1,
-   "spieler": "Martelo",
-   "turnier": "Eternatus Card House League Challenge",
-   "von": 21
+   "spieler": "kyasha oturu",
+   "turnier": "SEASAC League Challenge #54 (SEASON 6) [50 CODES]",
+   "von": 115
   },
   "listen_vor_ort": [
    {
@@ -2053,14 +2059,14 @@
   "name": "Dhelmise",
   "online": {
    "anteil": "2,49",
-   "anteil14": "2,51",
+   "anteil14": "2,4",
    "bilanz": [
     803,
     976,
     7
    ],
    "bis": "14.12.2026",
-   "fenster14": "27.11.–11.12.2026",
+   "fenster14": "01.12.–15.12.2026",
    "format": "TEF–DLR",
    "kurz_anteil": "2,19",
    "kurz_bilanz": [
@@ -2073,7 +2079,7 @@
    "kurz_von": "08.12.2026",
    "listen": 367,
    "seit": "06.11.2026",
-   "trend14": "-0,18",
+   "trend14": "-0,29",
    "turniere": 90
   },
   "vor_ort": {

@@ -9,8 +9,8 @@
   "archetyp_kennungen": [
    "mega-excadrill-ex"
   ],
-  "gebaut": "2026-12-11T07:07:14+00:00",
-  "karten": 251,
+  "gebaut": "2026-12-15T07:21:48+00:00",
+  "karten": 253,
   "metas": [
    "TEF-DLR",
    "TEF-30C",
@@ -18,7 +18,7 @@
    "TEF-PBL"
   ],
   "doppelte_turniere_uebersprungen": 16,
-  "turniere_gesamt": 442,
+  "turniere_gesamt": 452,
   "hinweis": "Jede Zeile kommt aus einer Quelle unter data/. Nichts ist hochgerechnet. Fehlt ein Preis oder ein Bild, steht dort nichts — geraten wird nicht.",
   "rangfolge_bei_doppelten_turnieren": [
    "online_api",
@@ -31,12 +31,12 @@
   {
    "id": "TEF-DLR",
    "name": "TEF-DLR",
-   "hinweis": "Fuer 4 der 82 Turniere in diesem Meta fuehrt keine Quelle das Format selbst. Es ist aus dem Turnierdatum abgeleitet: online wechselt das Format am Set-Release, und genau dieses Fenster steht in data/format_window.json und data/sets_metadata.json. Gegenprobe am 25.09.2026 an 452 Turnieren, die ihr Format selbst fuehren: 445 Mal stimmt die Ableitung, 7 Mal nicht — alle sieben am Release-Tag von 30C, an dem beide Formate nebeneinander laufen.",
-   "turniere": 82,
+   "hinweis": "Fuer 4 der 92 Turniere in diesem Meta fuehrt keine Quelle das Format selbst. Es ist aus dem Turnierdatum abgeleitet: online wechselt das Format am Set-Release, und genau dieses Fenster steht in data/format_window.json und data/sets_metadata.json. Gegenprobe am 25.09.2026 an 452 Turnieren, die ihr Format selbst fuehren: 445 Mal stimmt die Ableitung, 7 Mal nicht — alle sieben am Release-Tag von 30C, an dem beide Formate nebeneinander laufen.",
+   "turniere": 92,
    "turniere_abgeleitet": 4,
-   "listen": 602,
+   "listen": 736,
    "von": "2026-11-06",
-   "bis": "2026-12-11",
+   "bis": "2026-12-14",
    "meta_quellen": [
     "format_window.json + sets_metadata.json"
    ]
@@ -90,10 +90,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_065_R_EN_LG.png",
    "preis": {
-    "eur": 0.86,
-    "eur_niedrig": 0.19,
+    "eur": 0.92,
+    "eur_niedrig": 0.18,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Pitch-Black/Mega-Excadrill-ex-V1-PBL065?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -105,12 +105,12 @@
      "turniere": 139
     },
     "TEF-DLR": {
-     "listen_mit_karte": 602,
-     "listen_gesamt": 602,
+     "listen_mit_karte": 736,
+     "listen_gesamt": 736,
      "anteil": 100.0,
-     "schnitt": 1.96,
+     "schnitt": 1.97,
      "hoechstzahl": 2,
-     "turniere": 82
+     "turniere": 92
     },
     "TEF-PBL": {
      "listen_mit_karte": 2468,
@@ -130,8 +130,8 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 3890,
-    "listen_gesamt": 3890,
+    "listen_mit_karte": 4024,
+    "listen_gesamt": 4024,
     "anteil": 100.0,
     "schnitt": 2.03,
     "hoechstzahl": 2
@@ -158,7 +158,7 @@
     "eur": 0.07,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Pitch-Black/Drilbur-V1-PBL046?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -170,12 +170,12 @@
      "turniere": 139
     },
     "TEF-DLR": {
-     "listen_mit_karte": 602,
-     "listen_gesamt": 602,
+     "listen_mit_karte": 736,
+     "listen_gesamt": 736,
      "anteil": 100.0,
-     "schnitt": 2.96,
+     "schnitt": 2.88,
      "hoechstzahl": 4,
-     "turniere": 82
+     "turniere": 92
     },
     "TEF-PBL": {
      "listen_mit_karte": 2458,
@@ -195,10 +195,10 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 3879,
-    "listen_gesamt": 3890,
+    "listen_mit_karte": 4013,
+    "listen_gesamt": 4024,
     "anteil": 99.7,
-    "schnitt": 3.24,
+    "schnitt": 3.21,
     "hoechstzahl": 4
    },
    "quellen": [
@@ -220,10 +220,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/BLK/BLK_067_R_EN_LG.png",
    "preis": {
-    "eur": 0.98,
+    "eur": 1.0,
     "eur_niedrig": 0.09,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Black-Bolt/Genesect-ex-V1-BLK067?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -235,12 +235,12 @@
      "turniere": 139
     },
     "TEF-DLR": {
-     "listen_mit_karte": 602,
-     "listen_gesamt": 602,
+     "listen_mit_karte": 736,
+     "listen_gesamt": 736,
      "anteil": 100.0,
      "schnitt": 2.0,
      "hoechstzahl": 2,
-     "turniere": 82
+     "turniere": 92
     },
     "TEF-PBL": {
      "listen_mit_karte": 2448,
@@ -260,8 +260,8 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 3869,
-    "listen_gesamt": 3890,
+    "listen_mit_karte": 4003,
+    "listen_gesamt": 4024,
     "anteil": 99.5,
     "schnitt": 1.99,
     "hoechstzahl": 2
@@ -285,10 +285,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_114_R_EN_LG.png",
    "preis": {
-    "eur": 1.93,
+    "eur": 1.8,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Metang-TEF114?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -300,12 +300,12 @@
      "turniere": 139
     },
     "TEF-DLR": {
-     "listen_mit_karte": 602,
-     "listen_gesamt": 602,
+     "listen_mit_karte": 736,
+     "listen_gesamt": 736,
      "anteil": 100.0,
      "schnitt": 3.98,
      "hoechstzahl": 4,
-     "turniere": 82
+     "turniere": 92
     },
     "TEF-PBL": {
      "listen_mit_karte": 2433,
@@ -325,9 +325,9 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 3848,
-    "listen_gesamt": 3890,
-    "anteil": 98.9,
+    "listen_mit_karte": 3982,
+    "listen_gesamt": 4024,
+    "anteil": 99.0,
     "schnitt": 3.92,
     "hoechstzahl": 4
    },
@@ -350,10 +350,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_176_R_EN_LG.png",
    "preis": {
-    "eur": 0.23,
+    "eur": 0.22,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Team-Rockets-Petrel-V1-DRI176?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -365,12 +365,12 @@
      "turniere": 139
     },
     "TEF-DLR": {
-     "listen_mit_karte": 599,
-     "listen_gesamt": 602,
+     "listen_mit_karte": 732,
+     "listen_gesamt": 736,
      "anteil": 99.5,
      "schnitt": 3.87,
      "hoechstzahl": 4,
-     "turniere": 82
+     "turniere": 92
     },
     "TEF-PBL": {
      "listen_mit_karte": 2420,
@@ -390,10 +390,10 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 3832,
-    "listen_gesamt": 3890,
+    "listen_mit_karte": 3965,
+    "listen_gesamt": 4024,
     "anteil": 98.5,
-    "schnitt": 3.77,
+    "schnitt": 3.78,
     "hoechstzahl": 4
    },
    "quellen": [
@@ -418,7 +418,7 @@
     "eur": 0.06,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Chaos-Rising/Metagross-CRI061?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -430,12 +430,12 @@
      "turniere": 139
     },
     "TEF-DLR": {
-     "listen_mit_karte": 601,
-     "listen_gesamt": 602,
-     "anteil": 99.8,
-     "schnitt": 1.29,
+     "listen_mit_karte": 734,
+     "listen_gesamt": 736,
+     "anteil": 99.7,
+     "schnitt": 1.34,
      "hoechstzahl": 2,
-     "turniere": 82
+     "turniere": 92
     },
     "TEF-PBL": {
      "listen_mit_karte": 2407,
@@ -455,8 +455,8 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 3811,
-    "listen_gesamt": 3890,
+    "listen_mit_karte": 3944,
+    "listen_gesamt": 4024,
     "anteil": 98.0,
     "schnitt": 1.49,
     "hoechstzahl": 2
@@ -483,7 +483,7 @@
     "eur": 0.14,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Buddy-Buddy-Poffin-TEF144?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -495,12 +495,12 @@
      "turniere": 139
     },
     "TEF-DLR": {
-     "listen_mit_karte": 578,
-     "listen_gesamt": 602,
-     "anteil": 96.0,
-     "schnitt": 3.07,
+     "listen_mit_karte": 709,
+     "listen_gesamt": 736,
+     "anteil": 96.3,
+     "schnitt": 2.98,
      "hoechstzahl": 4,
-     "turniere": 80
+     "turniere": 90
     },
     "TEF-PBL": {
      "listen_mit_karte": 2406,
@@ -520,8 +520,8 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 3766,
-    "listen_gesamt": 3890,
+    "listen_mit_karte": 3897,
+    "listen_gesamt": 4024,
     "anteil": 96.8,
     "schnitt": 2.72,
     "hoechstzahl": 4
@@ -545,10 +545,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_091_R_EN_LG.png",
    "preis": {
-    "eur": 0.06,
+    "eur": 0.07,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Phantasmal-Flames/Jumbo-Ice-Cream-PFL091?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -560,12 +560,12 @@
      "turniere": 139
     },
     "TEF-DLR": {
-     "listen_mit_karte": 542,
-     "listen_gesamt": 602,
-     "anteil": 90.0,
-     "schnitt": 1.75,
+     "listen_mit_karte": 619,
+     "listen_gesamt": 736,
+     "anteil": 84.1,
+     "schnitt": 1.64,
      "hoechstzahl": 3,
-     "turniere": 81
+     "turniere": 91
     },
     "TEF-PBL": {
      "listen_mit_karte": 2329,
@@ -585,10 +585,10 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 3649,
-    "listen_gesamt": 3890,
-    "anteil": 93.8,
-    "schnitt": 2.15,
+    "listen_mit_karte": 3726,
+    "listen_gesamt": 4024,
+    "anteil": 92.6,
+    "schnitt": 2.12,
     "hoechstzahl": 4
    },
    "quellen": [
@@ -610,10 +610,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_164_R_EN_LG.png",
    "preis": {
-    "eur": 0.06,
+    "eur": 0.07,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Energy-Recycler-DRI164?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -625,12 +625,12 @@
      "turniere": 137
     },
     "TEF-DLR": {
-     "listen_mit_karte": 576,
-     "listen_gesamt": 602,
-     "anteil": 95.7,
+     "listen_mit_karte": 707,
+     "listen_gesamt": 736,
+     "anteil": 96.1,
      "schnitt": 0.99,
      "hoechstzahl": 2,
-     "turniere": 81
+     "turniere": 91
     },
     "TEF-PBL": {
      "listen_mit_karte": 2126,
@@ -650,9 +650,9 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 3402,
-    "listen_gesamt": 3890,
-    "anteil": 87.5,
+    "listen_mit_karte": 3533,
+    "listen_gesamt": 4024,
+    "anteil": 87.8,
     "schnitt": 1.04,
     "hoechstzahl": 2
    },
@@ -678,7 +678,7 @@
     "eur": 0.31,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution/Bosss-Orders-Ghetsis-MEG114?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -690,12 +690,12 @@
      "turniere": 137
     },
     "TEF-DLR": {
-     "listen_mit_karte": 356,
-     "listen_gesamt": 602,
-     "anteil": 59.1,
-     "schnitt": 1.36,
+     "listen_mit_karte": 467,
+     "listen_gesamt": 736,
+     "anteil": 63.5,
+     "schnitt": 1.43,
      "hoechstzahl": 4,
-     "turniere": 78
+     "turniere": 88
     },
     "TEF-PBL": {
      "listen_mit_karte": 2198,
@@ -715,10 +715,10 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 3257,
-    "listen_gesamt": 3890,
+    "listen_mit_karte": 3368,
+    "listen_gesamt": 4024,
     "anteil": 83.7,
-    "schnitt": 2.01,
+    "schnitt": 2.0,
     "hoechstzahl": 4
    },
    "quellen": [
@@ -740,10 +740,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_113_R_EN_LG.png",
    "preis": {
-    "eur": 0.13,
+    "eur": 0.12,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Beldum-TEF113?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -755,12 +755,12 @@
      "turniere": 135
     },
     "TEF-DLR": {
-     "listen_mit_karte": 478,
-     "listen_gesamt": 602,
-     "anteil": 79.4,
+     "listen_mit_karte": 590,
+     "listen_gesamt": 736,
+     "anteil": 80.2,
      "schnitt": 3.33,
      "hoechstzahl": 4,
-     "turniere": 81
+     "turniere": 91
     },
     "TEF-PBL": {
      "listen_mit_karte": 1908,
@@ -780,9 +780,9 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 2960,
-    "listen_gesamt": 3890,
-    "anteil": 76.1,
+    "listen_mit_karte": 3072,
+    "listen_gesamt": 4024,
+    "anteil": 76.3,
     "schnitt": 3.12,
     "hoechstzahl": 4
    },
@@ -808,7 +808,7 @@
     "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Kieran-V1-TWM154?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -820,12 +820,12 @@
      "turniere": 137
     },
     "TEF-DLR": {
-     "listen_mit_karte": 331,
-     "listen_gesamt": 602,
-     "anteil": 55.0,
-     "schnitt": 0.71,
+     "listen_mit_karte": 385,
+     "listen_gesamt": 736,
+     "anteil": 52.3,
+     "schnitt": 0.67,
      "hoechstzahl": 1,
-     "turniere": 74
+     "turniere": 84
     },
     "TEF-PBL": {
      "listen_mit_karte": 1971,
@@ -837,10 +837,10 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 2879,
-    "listen_gesamt": 3889,
-    "anteil": 74.0,
-    "schnitt": 1.06,
+    "listen_mit_karte": 2933,
+    "listen_gesamt": 4023,
+    "anteil": 72.9,
+    "schnitt": 1.05,
     "hoechstzahl": 2
    },
    "quellen": [
@@ -861,10 +861,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_131_R_EN_LG.png",
    "preis": {
-    "eur": 0.13,
+    "eur": 0.14,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution/Ultra-Ball-MEG131?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -876,12 +876,12 @@
      "turniere": 135
     },
     "TEF-DLR": {
-     "listen_mit_karte": 295,
-     "listen_gesamt": 602,
-     "anteil": 49.0,
-     "schnitt": 0.74,
+     "listen_mit_karte": 306,
+     "listen_gesamt": 736,
+     "anteil": 41.6,
+     "schnitt": 0.72,
      "hoechstzahl": 3,
-     "turniere": 75
+     "turniere": 83
     },
     "TEF-PBL": {
      "listen_mit_karte": 2050,
@@ -901,9 +901,9 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 2875,
-    "listen_gesamt": 3890,
-    "anteil": 73.9,
+    "listen_mit_karte": 2886,
+    "listen_gesamt": 4024,
+    "anteil": 71.7,
     "schnitt": 1.05,
     "hoechstzahl": 3
    },
@@ -925,10 +925,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_142_R_EN_LG.png",
    "preis": {
-    "eur": 4.26,
+    "eur": 4.32,
     "eur_niedrig": 0.99,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Ascended-Heroes/Fezandipiti-ex-V1-ASC142?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -940,12 +940,12 @@
      "turniere": 136
     },
     "TEF-DLR": {
-     "listen_mit_karte": 488,
-     "listen_gesamt": 602,
-     "anteil": 81.1,
-     "schnitt": 0.9,
+     "listen_mit_karte": 615,
+     "listen_gesamt": 736,
+     "anteil": 83.6,
+     "schnitt": 0.94,
      "hoechstzahl": 2,
-     "turniere": 79
+     "turniere": 89
     },
     "TEF-PBL": {
      "listen_mit_karte": 1561,
@@ -965,10 +965,10 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 2616,
-    "listen_gesamt": 3890,
-    "anteil": 67.2,
-    "schnitt": 0.74,
+    "listen_mit_karte": 2743,
+    "listen_gesamt": 4024,
+    "anteil": 68.2,
+    "schnitt": 0.76,
     "hoechstzahl": 2
    },
    "quellen": [
@@ -993,7 +993,7 @@
     "eur": 0.02,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution-Energies/Basic-Metal-Energy-V1-MEE008?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -1030,7 +1030,7 @@
      "name_de": null,
      "set": "MEE",
      "nummer": "16",
-     "listen_mit_karte": 1292,
+     "listen_mit_karte": 1426,
      "schnitt": 15.9,
      "preis": null
     },
@@ -1041,72 +1041,8 @@
      "nummer": "98",
      "listen_mit_karte": 8,
      "schnitt": 17.25,
-     "preis": 0.6
+     "preis": 0.53
     }
-   ]
-  },
-  {
-   "name": "Lillie's Determination",
-   "name_de": "Lillys Entschlossenheit",
-   "set": "MEG",
-   "nummer": "119",
-   "typ": "Supporter",
-   "gruppe": "supporter",
-   "gruppe_name": "Supporter",
-   "gruppe_rang": 2,
-   "ace": null,
-   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_119_R_EN_LG.png",
-   "preis": {
-    "eur": 0.37,
-    "eur_niedrig": 0.02,
-    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution/Lillies-Determination-V1-MEG119?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
-   },
-   "je_meta": {
-    "TEF-30C": {
-     "listen_mit_karte": 479,
-     "listen_gesamt": 819,
-     "anteil": 58.5,
-     "schnitt": 1.87,
-     "hoechstzahl": 4,
-     "turniere": 131
-    },
-    "TEF-DLR": {
-     "listen_mit_karte": 173,
-     "listen_gesamt": 602,
-     "anteil": 28.7,
-     "schnitt": 1.35,
-     "hoechstzahl": 4,
-     "turniere": 65
-    },
-    "TEF-PBL": {
-     "listen_mit_karte": 1809,
-     "listen_gesamt": 2468,
-     "anteil": 73.3,
-     "schnitt": 2.29,
-     "hoechstzahl": 4,
-     "turniere": 215
-    },
-    "City League (JP)": {
-     "listen_mit_karte": 1,
-     "listen_gesamt": 1,
-     "anteil": 100.0,
-     "schnitt": 3.0,
-     "hoechstzahl": 3,
-     "turniere": 1
-    }
-   },
-   "gesamt": {
-    "listen_mit_karte": 2462,
-    "listen_gesamt": 3890,
-    "anteil": 63.3,
-    "schnitt": 2.14,
-    "hoechstzahl": 4
-   },
-   "quellen": [
-    "city_league",
-    "majors",
-    "online_api"
    ]
   },
   {
@@ -1121,10 +1057,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_082_R_EN_LG.png",
    "preis": {
-    "eur": 0.15,
+    "eur": 0.14,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Chaos-Rising/Special-Red-Card-V1-CRI082?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -1136,12 +1072,12 @@
      "turniere": 135
     },
     "TEF-DLR": {
-     "listen_mit_karte": 327,
-     "listen_gesamt": 602,
+     "listen_mit_karte": 400,
+     "listen_gesamt": 736,
      "anteil": 54.3,
-     "schnitt": 0.76,
+     "schnitt": 0.81,
      "hoechstzahl": 3,
-     "turniere": 74
+     "turniere": 84
     },
     "TEF-PBL": {
      "listen_mit_karte": 1548,
@@ -1161,11 +1097,75 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 2457,
-    "listen_gesamt": 3890,
-    "anteil": 63.2,
-    "schnitt": 0.76,
+    "listen_mit_karte": 2530,
+    "listen_gesamt": 4024,
+    "anteil": 62.9,
+    "schnitt": 0.77,
     "hoechstzahl": 3
+   },
+   "quellen": [
+    "city_league",
+    "majors",
+    "online_api"
+   ]
+  },
+  {
+   "name": "Lillie's Determination",
+   "name_de": "Lillys Entschlossenheit",
+   "set": "MEG",
+   "nummer": "119",
+   "typ": "Supporter",
+   "gruppe": "supporter",
+   "gruppe_name": "Supporter",
+   "gruppe_rang": 2,
+   "ace": null,
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_119_R_EN_LG.png",
+   "preis": {
+    "eur": 0.33,
+    "eur_niedrig": 0.02,
+    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution/Lillies-Determination-V1-MEG119?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+    "stand": "2026-12-15T06:23:22.699220"
+   },
+   "je_meta": {
+    "TEF-30C": {
+     "listen_mit_karte": 479,
+     "listen_gesamt": 819,
+     "anteil": 58.5,
+     "schnitt": 1.87,
+     "hoechstzahl": 4,
+     "turniere": 131
+    },
+    "TEF-DLR": {
+     "listen_mit_karte": 180,
+     "listen_gesamt": 736,
+     "anteil": 24.5,
+     "schnitt": 1.32,
+     "hoechstzahl": 4,
+     "turniere": 69
+    },
+    "TEF-PBL": {
+     "listen_mit_karte": 1809,
+     "listen_gesamt": 2468,
+     "anteil": 73.3,
+     "schnitt": 2.29,
+     "hoechstzahl": 4,
+     "turniere": 215
+    },
+    "City League (JP)": {
+     "listen_mit_karte": 1,
+     "listen_gesamt": 1,
+     "anteil": 100.0,
+     "schnitt": 3.0,
+     "hoechstzahl": 3,
+     "turniere": 1
+    }
+   },
+   "gesamt": {
+    "listen_mit_karte": 2469,
+    "listen_gesamt": 4024,
+    "anteil": 61.4,
+    "schnitt": 2.14,
+    "hoechstzahl": 4
    },
    "quellen": [
     "city_league",
@@ -1185,10 +1185,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SVI/SVI_186_R_EN_LG.png",
    "preis": {
-    "eur": 0.49,
+    "eur": 0.43,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Scarlet-Violet/Pokegear-30-SV1en186?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -1200,12 +1200,12 @@
      "turniere": 131
     },
     "TEF-DLR": {
-     "listen_mit_karte": 337,
-     "listen_gesamt": 602,
-     "anteil": 56.0,
-     "schnitt": 2.13,
+     "listen_mit_karte": 429,
+     "listen_gesamt": 736,
+     "anteil": 58.3,
+     "schnitt": 2.09,
      "hoechstzahl": 4,
-     "turniere": 78
+     "turniere": 88
     },
     "TEF-PBL": {
      "listen_mit_karte": 1432,
@@ -1225,10 +1225,10 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 2278,
-    "listen_gesamt": 3890,
-    "anteil": 58.6,
-    "schnitt": 1.56,
+    "listen_mit_karte": 2370,
+    "listen_gesamt": 4024,
+    "anteil": 58.9,
+    "schnitt": 1.57,
     "hoechstzahl": 4
    },
    "quellen": [
@@ -1250,10 +1250,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_055_R_EN_LG.png",
    "preis": {
-    "eur": 0.81,
+    "eur": 0.8,
     "eur_niedrig": 0.1,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Perfect-Order/Mega-Skarmory-ex-V1-POR055?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -1265,12 +1265,12 @@
      "turniere": 133
     },
     "TEF-DLR": {
-     "listen_mit_karte": 487,
-     "listen_gesamt": 602,
-     "anteil": 80.9,
-     "schnitt": 0.88,
+     "listen_mit_karte": 584,
+     "listen_gesamt": 736,
+     "anteil": 79.3,
+     "schnitt": 0.85,
      "hoechstzahl": 1,
-     "turniere": 78
+     "turniere": 88
     },
     "TEF-PBL": {
      "listen_mit_karte": 1164,
@@ -1282,9 +1282,9 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 2152,
-    "listen_gesamt": 3889,
-    "anteil": 55.3,
+    "listen_mit_karte": 2249,
+    "listen_gesamt": 4023,
+    "anteil": 55.9,
     "schnitt": 0.7,
     "hoechstzahl": 1
    },
@@ -1306,10 +1306,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_178_R_EN_LG.png",
    "preis": {
-    "eur": 0.11,
+    "eur": 0.12,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Team-Rockets-Transceiver-DRI178?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -1321,12 +1321,12 @@
      "turniere": 120
     },
     "TEF-DLR": {
-     "listen_mit_karte": 272,
-     "listen_gesamt": 602,
-     "anteil": 45.2,
-     "schnitt": 2.04,
+     "listen_mit_karte": 366,
+     "listen_gesamt": 736,
+     "anteil": 49.7,
+     "schnitt": 2.19,
      "hoechstzahl": 4,
-     "turniere": 73
+     "turniere": 83
     },
     "TEF-PBL": {
      "listen_mit_karte": 1514,
@@ -1338,77 +1338,13 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 2116,
-    "listen_gesamt": 3889,
-    "anteil": 54.4,
-    "schnitt": 2.13,
+    "listen_mit_karte": 2210,
+    "listen_gesamt": 4023,
+    "anteil": 54.9,
+    "schnitt": 2.15,
     "hoechstzahl": 4
    },
    "quellen": [
-    "majors",
-    "online_api"
-   ]
-  },
-  {
-   "name": "Gravity Mountain",
-   "name_de": "Erdanziehungsberg",
-   "set": "SSP",
-   "nummer": "177",
-   "typ": "Stadium",
-   "gruppe": "stadium",
-   "gruppe_name": "Stadion",
-   "gruppe_rang": 5,
-   "ace": null,
-   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_177_R_EN_LG.png",
-   "preis": {
-    "eur": 0.1,
-    "eur_niedrig": 0.02,
-    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Surging-Sparks/Gravity-Mountain-V1-SSP177?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
-   },
-   "je_meta": {
-    "TEF-30C": {
-     "listen_mit_karte": 332,
-     "listen_gesamt": 819,
-     "anteil": 40.5,
-     "schnitt": 0.58,
-     "hoechstzahl": 1,
-     "turniere": 120
-    },
-    "TEF-DLR": {
-     "listen_mit_karte": 330,
-     "listen_gesamt": 602,
-     "anteil": 54.8,
-     "schnitt": 0.73,
-     "hoechstzahl": 2,
-     "turniere": 72
-    },
-    "TEF-PBL": {
-     "listen_mit_karte": 1363,
-     "listen_gesamt": 2468,
-     "anteil": 55.2,
-     "schnitt": 0.65,
-     "hoechstzahl": 1,
-     "turniere": 214
-    },
-    "City League (JP)": {
-     "listen_mit_karte": 1,
-     "listen_gesamt": 1,
-     "anteil": 100.0,
-     "schnitt": 1.0,
-     "hoechstzahl": 1,
-     "turniere": 1
-    }
-   },
-   "gesamt": {
-    "listen_mit_karte": 2026,
-    "listen_gesamt": 3890,
-    "anteil": 52.1,
-    "schnitt": 0.65,
-    "hoechstzahl": 2
-   },
-   "quellen": [
-    "city_league",
     "majors",
     "online_api"
    ]
@@ -1425,10 +1361,10 @@
    "ace": true,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_185_R_EN_LG.png",
    "preis": {
-    "eur": 2.84,
-    "eur_niedrig": 0.99,
+    "eur": 2.87,
+    "eur_niedrig": 1.49,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Surging-Sparks/Precious-Trolley-SSP185?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -1440,12 +1376,12 @@
      "turniere": 126
     },
     "TEF-DLR": {
-     "listen_mit_karte": 410,
-     "listen_gesamt": 602,
-     "anteil": 68.1,
-     "schnitt": 0.78,
+     "listen_mit_karte": 538,
+     "listen_gesamt": 736,
+     "anteil": 73.1,
+     "schnitt": 0.82,
      "hoechstzahl": 1,
-     "turniere": 80
+     "turniere": 90
     },
     "TEF-PBL": {
      "listen_mit_karte": 1244,
@@ -1465,10 +1401,10 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 2025,
-    "listen_gesamt": 3890,
-    "anteil": 52.1,
-    "schnitt": 0.63,
+    "listen_mit_karte": 2153,
+    "listen_gesamt": 4024,
+    "anteil": 53.5,
+    "schnitt": 0.65,
     "hoechstzahl": 1
    },
    "quellen": [
@@ -1476,6 +1412,70 @@
     "majors",
     "online_api",
     "online_datiert"
+   ]
+  },
+  {
+   "name": "Gravity Mountain",
+   "name_de": "Erdanziehungsberg",
+   "set": "SSP",
+   "nummer": "177",
+   "typ": "Stadium",
+   "gruppe": "stadium",
+   "gruppe_name": "Stadion",
+   "gruppe_rang": 5,
+   "ace": null,
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_177_R_EN_LG.png",
+   "preis": {
+    "eur": 0.09,
+    "eur_niedrig": 0.02,
+    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Surging-Sparks/Gravity-Mountain-V1-SSP177?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+    "stand": "2026-12-15T06:23:22.699220"
+   },
+   "je_meta": {
+    "TEF-30C": {
+     "listen_mit_karte": 332,
+     "listen_gesamt": 819,
+     "anteil": 40.5,
+     "schnitt": 0.58,
+     "hoechstzahl": 1,
+     "turniere": 120
+    },
+    "TEF-DLR": {
+     "listen_mit_karte": 419,
+     "listen_gesamt": 736,
+     "anteil": 56.9,
+     "schnitt": 0.72,
+     "hoechstzahl": 2,
+     "turniere": 82
+    },
+    "TEF-PBL": {
+     "listen_mit_karte": 1363,
+     "listen_gesamt": 2468,
+     "anteil": 55.2,
+     "schnitt": 0.65,
+     "hoechstzahl": 1,
+     "turniere": 214
+    },
+    "City League (JP)": {
+     "listen_mit_karte": 1,
+     "listen_gesamt": 1,
+     "anteil": 100.0,
+     "schnitt": 1.0,
+     "hoechstzahl": 1,
+     "turniere": 1
+    }
+   },
+   "gesamt": {
+    "listen_mit_karte": 2115,
+    "listen_gesamt": 4024,
+    "anteil": 52.6,
+    "schnitt": 0.65,
+    "hoechstzahl": 2
+   },
+   "quellen": [
+    "city_league",
+    "majors",
+    "online_api"
    ]
   },
   {
@@ -1493,7 +1493,7 @@
     "eur": 0.07,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution/Switch-MEG130?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -1505,12 +1505,12 @@
      "turniere": 138
     },
     "TEF-DLR": {
-     "listen_mit_karte": 453,
-     "listen_gesamt": 602,
-     "anteil": 75.2,
-     "schnitt": 0.85,
+     "listen_mit_karte": 523,
+     "listen_gesamt": 736,
+     "anteil": 71.1,
+     "schnitt": 0.81,
      "hoechstzahl": 1,
-     "turniere": 80
+     "turniere": 89
     },
     "TEF-PBL": {
      "listen_mit_karte": 920,
@@ -1522,71 +1522,16 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 1913,
-    "listen_gesamt": 3889,
-    "anteil": 49.2,
-    "schnitt": 0.68,
+    "listen_mit_karte": 1983,
+    "listen_gesamt": 4023,
+    "anteil": 49.3,
+    "schnitt": 0.67,
     "hoechstzahl": 2
    },
    "quellen": [
     "majors",
     "online_api",
     "online_datiert"
-   ]
-  },
-  {
-   "name": "Hero's Cape",
-   "name_de": "Heldenumhang",
-   "set": "TEF",
-   "nummer": "152",
-   "typ": "Tool",
-   "gruppe": "tool",
-   "gruppe_name": "Tool",
-   "gruppe_rang": 4,
-   "ace": true,
-   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_152_R_EN_LG.png",
-   "preis": {
-    "eur": 15.24,
-    "eur_niedrig": 9.9,
-    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Heros-Cape-TEF152?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
-   },
-   "je_meta": {
-    "TEF-30C": {
-     "listen_mit_karte": 395,
-     "listen_gesamt": 819,
-     "anteil": 48.2,
-     "schnitt": 0.62,
-     "hoechstzahl": 1,
-     "turniere": 126
-    },
-    "TEF-DLR": {
-     "listen_mit_karte": 172,
-     "listen_gesamt": 602,
-     "anteil": 28.6,
-     "schnitt": 0.52,
-     "hoechstzahl": 1,
-     "turniere": 60
-    },
-    "TEF-PBL": {
-     "listen_mit_karte": 982,
-     "listen_gesamt": 2468,
-     "anteil": 39.8,
-     "schnitt": 0.54,
-     "hoechstzahl": 1,
-     "turniere": 200
-    }
-   },
-   "gesamt": {
-    "listen_mit_karte": 1549,
-    "listen_gesamt": 3889,
-    "anteil": 39.8,
-    "schnitt": 0.56,
-    "hoechstzahl": 1
-   },
-   "quellen": [
-    "majors",
-    "online_api"
    ]
   },
   {
@@ -1604,7 +1549,7 @@
     "eur": 0.09,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Journey-Together/Brocks-Scouting-V1-JTG146?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -1616,12 +1561,12 @@
      "turniere": 133
     },
     "TEF-DLR": {
-     "listen_mit_karte": 464,
-     "listen_gesamt": 602,
-     "anteil": 77.1,
-     "schnitt": 2.21,
+     "listen_mit_karte": 590,
+     "listen_gesamt": 736,
+     "anteil": 80.2,
+     "schnitt": 2.22,
      "hoechstzahl": 4,
-     "turniere": 76
+     "turniere": 86
     },
     "TEF-PBL": {
      "listen_mit_karte": 543,
@@ -1641,10 +1586,10 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 1501,
-    "listen_gesamt": 3890,
-    "anteil": 38.6,
-    "schnitt": 1.74,
+    "listen_mit_karte": 1627,
+    "listen_gesamt": 4024,
+    "anteil": 40.4,
+    "schnitt": 1.78,
     "hoechstzahl": 4
    },
    "quellen": [
@@ -1655,54 +1600,54 @@
    ]
   },
   {
-   "name": "Air Balloon",
-   "name_de": "Luftballon",
-   "set": "ASC",
-   "nummer": "181",
+   "name": "Hero's Cape",
+   "name_de": "Heldenumhang",
+   "set": "TEF",
+   "nummer": "152",
    "typ": "Tool",
    "gruppe": "tool",
    "gruppe_name": "Tool",
    "gruppe_rang": 4,
-   "ace": null,
-   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_181_R_EN_LG.png",
+   "ace": true,
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_152_R_EN_LG.png",
    "preis": {
-    "eur": 0.09,
-    "eur_niedrig": 0.02,
-    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Ascended-Heroes/Air-Balloon-ASC181?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "eur": 15.45,
+    "eur_niedrig": 10.0,
+    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Heros-Cape-TEF152?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
-     "listen_mit_karte": 119,
+     "listen_mit_karte": 395,
      "listen_gesamt": 819,
-     "anteil": 14.5,
-     "schnitt": 0.38,
-     "hoechstzahl": 2,
-     "turniere": 75
+     "anteil": 48.2,
+     "schnitt": 0.62,
+     "hoechstzahl": 1,
+     "turniere": 126
     },
     "TEF-DLR": {
-     "listen_mit_karte": 25,
-     "listen_gesamt": 602,
-     "anteil": 4.2,
-     "schnitt": 0.36,
+     "listen_mit_karte": 177,
+     "listen_gesamt": 736,
+     "anteil": 24.0,
+     "schnitt": 0.51,
      "hoechstzahl": 1,
-     "turniere": 20
+     "turniere": 65
     },
     "TEF-PBL": {
-     "listen_mit_karte": 1349,
+     "listen_mit_karte": 982,
      "listen_gesamt": 2468,
-     "anteil": 54.7,
-     "schnitt": 0.73,
-     "hoechstzahl": null,
-     "turniere": 204
+     "anteil": 39.8,
+     "schnitt": 0.54,
+     "hoechstzahl": 1,
+     "turniere": 200
     }
    },
    "gesamt": {
-    "listen_mit_karte": 1493,
-    "listen_gesamt": 3889,
-    "anteil": 38.4,
-    "schnitt": 0.69,
-    "hoechstzahl": 2
+    "listen_mit_karte": 1554,
+    "listen_gesamt": 4023,
+    "anteil": 38.6,
+    "schnitt": 0.56,
+    "hoechstzahl": 1
    },
    "quellen": [
     "majors",
@@ -1721,10 +1666,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_010_R_EN_LG.png",
    "preis": {
-    "eur": 0.14,
+    "eur": 0.18,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Shaymin-V1-DRI010?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -1736,12 +1681,12 @@
      "turniere": 126
     },
     "TEF-DLR": {
-     "listen_mit_karte": 344,
-     "listen_gesamt": 602,
-     "anteil": 57.1,
-     "schnitt": 0.72,
+     "listen_mit_karte": 444,
+     "listen_gesamt": 736,
+     "anteil": 60.3,
+     "schnitt": 0.73,
      "hoechstzahl": 1,
-     "turniere": 70
+     "turniere": 80
     },
     "TEF-PBL": {
      "listen_mit_karte": 715,
@@ -1753,16 +1698,71 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 1436,
-    "listen_gesamt": 3889,
-    "anteil": 36.9,
-    "schnitt": 0.51,
+    "listen_mit_karte": 1536,
+    "listen_gesamt": 4023,
+    "anteil": 38.2,
+    "schnitt": 0.53,
     "hoechstzahl": 1
    },
    "quellen": [
     "majors",
     "online_api",
     "online_datiert"
+   ]
+  },
+  {
+   "name": "Air Balloon",
+   "name_de": "Luftballon",
+   "set": "ASC",
+   "nummer": "181",
+   "typ": "Tool",
+   "gruppe": "tool",
+   "gruppe_name": "Tool",
+   "gruppe_rang": 4,
+   "ace": null,
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_181_R_EN_LG.png",
+   "preis": {
+    "eur": 0.1,
+    "eur_niedrig": 0.02,
+    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Ascended-Heroes/Air-Balloon-ASC181?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+    "stand": "2026-12-15T06:23:22.699220"
+   },
+   "je_meta": {
+    "TEF-30C": {
+     "listen_mit_karte": 119,
+     "listen_gesamt": 819,
+     "anteil": 14.5,
+     "schnitt": 0.38,
+     "hoechstzahl": 2,
+     "turniere": 75
+    },
+    "TEF-DLR": {
+     "listen_mit_karte": 29,
+     "listen_gesamt": 736,
+     "anteil": 3.9,
+     "schnitt": 0.33,
+     "hoechstzahl": 1,
+     "turniere": 24
+    },
+    "TEF-PBL": {
+     "listen_mit_karte": 1349,
+     "listen_gesamt": 2468,
+     "anteil": 54.7,
+     "schnitt": 0.73,
+     "hoechstzahl": null,
+     "turniere": 204
+    }
+   },
+   "gesamt": {
+    "listen_mit_karte": 1497,
+    "listen_gesamt": 4023,
+    "anteil": 37.2,
+    "schnitt": 0.69,
+    "hoechstzahl": 2
+   },
+   "quellen": [
+    "majors",
+    "online_api"
    ]
   },
   {
@@ -1777,10 +1777,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_196_R_EN_LG.png",
    "preis": {
-    "eur": 0.17,
+    "eur": 0.16,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Ascended-Heroes/Night-Stretcher-ASC196?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -1792,12 +1792,12 @@
      "turniere": 103
     },
     "TEF-DLR": {
-     "listen_mit_karte": 89,
-     "listen_gesamt": 602,
-     "anteil": 14.8,
-     "schnitt": 0.39,
+     "listen_mit_karte": 100,
+     "listen_gesamt": 736,
+     "anteil": 13.6,
+     "schnitt": 0.37,
      "hoechstzahl": 1,
-     "turniere": 50
+     "turniere": 56
     },
     "TEF-PBL": {
      "listen_mit_karte": 871,
@@ -1809,9 +1809,9 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 1177,
-    "listen_gesamt": 3889,
-    "anteil": 30.3,
+    "listen_mit_karte": 1188,
+    "listen_gesamt": 4023,
+    "anteil": 29.5,
     "schnitt": 0.56,
     "hoechstzahl": 2
    },
@@ -1835,7 +1835,7 @@
     "eur": 0.08,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Perfect-Order/Judge-POR076?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -1847,12 +1847,12 @@
      "turniere": 112
     },
     "TEF-DLR": {
-     "listen_mit_karte": 386,
-     "listen_gesamt": 602,
-     "anteil": 64.1,
-     "schnitt": 1.9,
+     "listen_mit_karte": 445,
+     "listen_gesamt": 736,
+     "anteil": 60.5,
+     "schnitt": 1.82,
      "hoechstzahl": 4,
-     "turniere": 79
+     "turniere": 89
     },
     "TEF-PBL": {
      "listen_mit_karte": 403,
@@ -1864,10 +1864,10 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 1029,
-    "listen_gesamt": 3889,
-    "anteil": 26.5,
-    "schnitt": 1.05,
+    "listen_mit_karte": 1088,
+    "listen_gesamt": 4023,
+    "anteil": 27.0,
+    "schnitt": 1.06,
     "hoechstzahl": 4
    },
    "quellen": [
@@ -1888,10 +1888,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_059_R_EN_LG.png",
    "preis": {
-    "eur": 0.03,
+    "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Chaos-Rising/Beldum-CRI059?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -1903,12 +1903,12 @@
      "turniere": 118
     },
     "TEF-DLR": {
-     "listen_mit_karte": 149,
-     "listen_gesamt": 602,
-     "anteil": 24.8,
-     "schnitt": 1.67,
+     "listen_mit_karte": 176,
+     "listen_gesamt": 736,
+     "anteil": 23.9,
+     "schnitt": 1.55,
      "hoechstzahl": 4,
-     "turniere": 64
+     "turniere": 73
     },
     "TEF-PBL": {
      "listen_mit_karte": 591,
@@ -1920,10 +1920,10 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 1021,
-    "listen_gesamt": 3889,
-    "anteil": 26.3,
-    "schnitt": 1.44,
+    "listen_mit_karte": 1048,
+    "listen_gesamt": 4023,
+    "anteil": 26.1,
+    "schnitt": 1.42,
     "hoechstzahl": 4
    },
    "quellen": [
@@ -1943,10 +1943,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/WHT/WHT_080_R_EN_LG.png",
    "preis": {
-    "eur": 0.53,
+    "eur": 0.52,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/White-Flare/Brave-Bangle-WHT080?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -1958,12 +1958,12 @@
      "turniere": 34
     },
     "TEF-DLR": {
-     "listen_mit_karte": 16,
-     "listen_gesamt": 602,
-     "anteil": 2.7,
-     "schnitt": 0.4,
+     "listen_mit_karte": 17,
+     "listen_gesamt": 736,
+     "anteil": 2.3,
+     "schnitt": 0.38,
      "hoechstzahl": 1,
-     "turniere": 16
+     "turniere": 17
     },
     "TEF-PBL": {
      "listen_mit_karte": 493,
@@ -1975,65 +1975,10 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 551,
-    "listen_gesamt": 3889,
-    "anteil": 14.2,
+    "listen_mit_karte": 552,
+    "listen_gesamt": 4023,
+    "anteil": 13.7,
     "schnitt": 0.3,
-    "hoechstzahl": 1
-   },
-   "quellen": [
-    "majors",
-    "online_api"
-   ]
-  },
-  {
-   "name": "Tool Scrapper",
-   "name_de": "Ausrüstungsentsorger",
-   "set": "ASC",
-   "nummer": "212",
-   "typ": "Item",
-   "gruppe": "item",
-   "gruppe_name": "Item",
-   "gruppe_rang": 3,
-   "ace": null,
-   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_212_R_EN_LG.png",
-   "preis": {
-    "eur": 0.07,
-    "eur_niedrig": 0.02,
-    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Ascended-Heroes/Tool-Scrapper-ASC212?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
-   },
-   "je_meta": {
-    "TEF-30C": {
-     "listen_mit_karte": 108,
-     "listen_gesamt": 819,
-     "anteil": 13.2,
-     "schnitt": 0.38,
-     "hoechstzahl": 1,
-     "turniere": 70
-    },
-    "TEF-DLR": {
-     "listen_mit_karte": 37,
-     "listen_gesamt": 602,
-     "anteil": 6.1,
-     "schnitt": 0.29,
-     "hoechstzahl": 1,
-     "turniere": 27
-    },
-    "TEF-PBL": {
-     "listen_mit_karte": 336,
-     "listen_gesamt": 2468,
-     "anteil": 13.6,
-     "schnitt": 0.32,
-     "hoechstzahl": 1,
-     "turniere": 127
-    }
-   },
-   "gesamt": {
-    "listen_mit_karte": 481,
-    "listen_gesamt": 3889,
-    "anteil": 12.4,
-    "schnitt": 0.33,
     "hoechstzahl": 1
    },
    "quellen": [
@@ -2053,10 +1998,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_180_R_EN_LG.png",
    "preis": {
-    "eur": 0.12,
+    "eur": 0.13,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Team-Rockets-Watchtower-DRI180?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -2068,12 +2013,12 @@
      "turniere": 59
     },
     "TEF-DLR": {
-     "listen_mit_karte": 229,
-     "listen_gesamt": 602,
-     "anteil": 38.0,
-     "schnitt": 1.55,
+     "listen_mit_karte": 317,
+     "listen_gesamt": 736,
+     "anteil": 43.1,
+     "schnitt": 1.52,
      "hoechstzahl": 4,
-     "turniere": 60
+     "turniere": 70
     },
     "TEF-PBL": {
      "listen_mit_karte": 148,
@@ -2085,16 +2030,71 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 459,
-    "listen_gesamt": 3889,
-    "anteil": 11.8,
-    "schnitt": 0.97,
+    "listen_mit_karte": 547,
+    "listen_gesamt": 4023,
+    "anteil": 13.6,
+    "schnitt": 1.05,
     "hoechstzahl": 4
    },
    "quellen": [
     "majors",
     "online_api",
     "online_datiert"
+   ]
+  },
+  {
+   "name": "Tool Scrapper",
+   "name_de": "Ausrüstungsentsorger",
+   "set": "ASC",
+   "nummer": "212",
+   "typ": "Item",
+   "gruppe": "item",
+   "gruppe_name": "Item",
+   "gruppe_rang": 3,
+   "ace": null,
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_212_R_EN_LG.png",
+   "preis": {
+    "eur": 0.06,
+    "eur_niedrig": 0.02,
+    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Ascended-Heroes/Tool-Scrapper-ASC212?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+    "stand": "2026-12-15T06:23:22.699220"
+   },
+   "je_meta": {
+    "TEF-30C": {
+     "listen_mit_karte": 108,
+     "listen_gesamt": 819,
+     "anteil": 13.2,
+     "schnitt": 0.38,
+     "hoechstzahl": 1,
+     "turniere": 70
+    },
+    "TEF-DLR": {
+     "listen_mit_karte": 40,
+     "listen_gesamt": 736,
+     "anteil": 5.4,
+     "schnitt": 0.27,
+     "hoechstzahl": 1,
+     "turniere": 30
+    },
+    "TEF-PBL": {
+     "listen_mit_karte": 336,
+     "listen_gesamt": 2468,
+     "anteil": 13.6,
+     "schnitt": 0.32,
+     "hoechstzahl": 1,
+     "turniere": 127
+    }
+   },
+   "gesamt": {
+    "listen_mit_karte": 484,
+    "listen_gesamt": 4023,
+    "anteil": 12.0,
+    "schnitt": 0.33,
+    "hoechstzahl": 1
+   },
+   "quellen": [
+    "majors",
+    "online_api"
    ]
   },
   {
@@ -2112,7 +2112,7 @@
     "eur": 0.13,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution/Rare-Candy-V1-MEG125?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -2124,12 +2124,12 @@
      "turniere": 91
     },
     "TEF-DLR": {
-     "listen_mit_karte": 136,
-     "listen_gesamt": 602,
-     "anteil": 22.6,
-     "schnitt": 0.42,
+     "listen_mit_karte": 172,
+     "listen_gesamt": 736,
+     "anteil": 23.4,
+     "schnitt": 0.39,
      "hoechstzahl": 1,
-     "turniere": 58
+     "turniere": 68
     },
     "TEF-PBL": {
      "listen_mit_karte": 107,
@@ -2141,10 +2141,10 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 426,
-    "listen_gesamt": 3889,
-    "anteil": 11.0,
-    "schnitt": 0.43,
+    "listen_mit_karte": 462,
+    "listen_gesamt": 4023,
+    "anteil": 11.5,
+    "schnitt": 0.42,
     "hoechstzahl": 1
    },
    "quellen": [
@@ -2164,10 +2164,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_070_R_EN_LG.png",
    "preis": {
-    "eur": 0.53,
+    "eur": 0.52,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Phantasmal-Flames/Empoleon-ex-V1-PFL070?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -2179,12 +2179,12 @@
      "turniere": 92
     },
     "TEF-DLR": {
-     "listen_mit_karte": 133,
-     "listen_gesamt": 602,
-     "anteil": 22.1,
-     "schnitt": 0.42,
+     "listen_mit_karte": 170,
+     "listen_gesamt": 736,
+     "anteil": 23.1,
+     "schnitt": 0.4,
      "hoechstzahl": 1,
-     "turniere": 57
+     "turniere": 67
     },
     "TEF-PBL": {
      "listen_mit_karte": 78,
@@ -2196,10 +2196,10 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 394,
-    "listen_gesamt": 3889,
-    "anteil": 10.1,
-    "schnitt": 0.42,
+    "listen_mit_karte": 431,
+    "listen_gesamt": 4023,
+    "anteil": 10.7,
+    "schnitt": 0.41,
     "hoechstzahl": 1
    },
    "quellen": [
@@ -2219,10 +2219,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_027_R_EN_LG.png",
    "preis": {
-    "eur": 0.04,
+    "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Phantasmal-Flames/Piplup-V1-PFL027?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -2234,12 +2234,12 @@
      "turniere": 91
     },
     "TEF-DLR": {
-     "listen_mit_karte": 133,
-     "listen_gesamt": 602,
-     "anteil": 22.1,
-     "schnitt": 0.57,
+     "listen_mit_karte": 170,
+     "listen_gesamt": 736,
+     "anteil": 23.1,
+     "schnitt": 0.52,
      "hoechstzahl": 2,
-     "turniere": 57
+     "turniere": 67
     },
     "TEF-PBL": {
      "listen_mit_karte": 76,
@@ -2251,10 +2251,10 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 391,
-    "listen_gesamt": 3889,
-    "anteil": 10.1,
-    "schnitt": 0.64,
+    "listen_mit_karte": 428,
+    "listen_gesamt": 4023,
+    "anteil": 10.6,
+    "schnitt": 0.61,
     "hoechstzahl": 2
    },
    "quellen": [
@@ -2274,10 +2274,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_079_R_EN_LG.png",
    "preis": {
-    "eur": 0.06,
+    "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Chaos-Rising/Philippe-V1-CRI079?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -2289,12 +2289,12 @@
      "turniere": 49
     },
     "TEF-DLR": {
-     "listen_mit_karte": 30,
-     "listen_gesamt": 602,
-     "anteil": 5.0,
-     "schnitt": 0.37,
+     "listen_mit_karte": 34,
+     "listen_gesamt": 736,
+     "anteil": 4.6,
+     "schnitt": 0.34,
      "hoechstzahl": null,
-     "turniere": 25
+     "turniere": 28
     },
     "TEF-PBL": {
      "listen_mit_karte": 263,
@@ -2306,9 +2306,9 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 359,
-    "listen_gesamt": 3889,
-    "anteil": 9.2,
+    "listen_mit_karte": 363,
+    "listen_gesamt": 4023,
+    "anteil": 9.0,
     "schnitt": 0.25,
     "hoechstzahl": 1
    },
@@ -2329,10 +2329,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_064_R_EN_LG.png",
    "preis": {
-    "eur": 0.08,
+    "eur": 0.1,
     "eur_niedrig": 0.02,
     "url": null,
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -2344,12 +2344,12 @@
      "turniere": 60
     },
     "TEF-DLR": {
-     "listen_mit_karte": 36,
-     "listen_gesamt": 602,
-     "anteil": 6.0,
-     "schnitt": 0.4,
+     "listen_mit_karte": 40,
+     "listen_gesamt": 736,
+     "anteil": 5.4,
+     "schnitt": 0.38,
      "hoechstzahl": 2,
-     "turniere": 28
+     "turniere": 31
     },
     "TEF-PBL": {
      "listen_mit_karte": 178,
@@ -2361,9 +2361,9 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 306,
-    "listen_gesamt": 3889,
-    "anteil": 7.9,
+    "listen_mit_karte": 310,
+    "listen_gesamt": 4023,
+    "anteil": 7.7,
     "schnitt": 0.3,
     "hoechstzahl": 2
    },
@@ -2384,10 +2384,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_173_R_EN_LG.png",
    "preis": {
-    "eur": 0.07,
+    "eur": 0.09,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Team-Rockets-Factory-DRI173?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -2400,8 +2400,8 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 22,
-     "listen_gesamt": 602,
-     "anteil": 3.7,
+     "listen_gesamt": 736,
+     "anteil": 3.0,
      "schnitt": 0.29,
      "hoechstzahl": 1,
      "turniere": 17
@@ -2417,8 +2417,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 294,
-    "listen_gesamt": 3889,
-    "anteil": 7.6,
+    "listen_gesamt": 4023,
+    "anteil": 7.3,
     "schnitt": 0.29,
     "hoechstzahl": 2
    },
@@ -2439,10 +2439,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_062_R_EN_LG.png",
    "preis": {
-    "eur": 5.14,
-    "eur_niedrig": 2.5,
+    "eur": 5.17,
+    "eur_niedrig": 2.99,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Perfect-Order/Meowth-ex-V1-POR062?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -2454,12 +2454,12 @@
      "turniere": 29
     },
     "TEF-DLR": {
-     "listen_mit_karte": 9,
-     "listen_gesamt": 602,
-     "anteil": 1.5,
-     "schnitt": 0.23,
+     "listen_mit_karte": 10,
+     "listen_gesamt": 736,
+     "anteil": 1.4,
+     "schnitt": 0.21,
      "hoechstzahl": null,
-     "turniere": 5
+     "turniere": 6
     },
     "TEF-PBL": {
      "listen_mit_karte": 232,
@@ -2471,9 +2471,9 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 275,
-    "listen_gesamt": 3889,
-    "anteil": 7.1,
+    "listen_mit_karte": 276,
+    "listen_gesamt": 4023,
+    "anteil": 6.9,
     "schnitt": 0.2,
     "hoechstzahl": 1
    },
@@ -2497,7 +2497,7 @@
     "eur": 0.09,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Phantasmal-Flames/Battle-Cage-V1-PFL085?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -2510,8 +2510,8 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 34,
-     "listen_gesamt": 602,
-     "anteil": 5.6,
+     "listen_gesamt": 736,
+     "anteil": 4.6,
      "schnitt": 0.72,
      "hoechstzahl": 1,
      "turniere": 25
@@ -2527,8 +2527,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 266,
-    "listen_gesamt": 3889,
-    "anteil": 6.8,
+    "listen_gesamt": 4023,
+    "anteil": 6.6,
     "schnitt": 0.33,
     "hoechstzahl": 1
    },
@@ -2549,10 +2549,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_148_R_EN_LG.png",
    "preis": {
-    "eur": 0.05,
+    "eur": 0.06,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Full-Metal-Lab-TEF148?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -2564,12 +2564,12 @@
      "turniere": 45
     },
     "TEF-DLR": {
-     "listen_mit_karte": 49,
-     "listen_gesamt": 602,
-     "anteil": 8.1,
-     "schnitt": 0.35,
+     "listen_mit_karte": 55,
+     "listen_gesamt": 736,
+     "anteil": 7.5,
+     "schnitt": 0.33,
      "hoechstzahl": null,
-     "turniere": 35
+     "turniere": 40
     },
     "TEF-PBL": {
      "listen_mit_karte": 139,
@@ -2581,13 +2581,68 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 242,
-    "listen_gesamt": 3889,
+    "listen_mit_karte": 248,
+    "listen_gesamt": 4023,
     "anteil": 6.2,
     "schnitt": 0.28,
     "hoechstzahl": null
    },
    "quellen": [
+    "online_api"
+   ]
+  },
+  {
+   "name": "Jamming Tower",
+   "name_de": "Störturm",
+   "set": "TWM",
+   "nummer": "153",
+   "typ": "Stadium",
+   "gruppe": "stadium",
+   "gruppe_name": "Stadion",
+   "gruppe_rang": 5,
+   "ace": null,
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_153_R_EN_LG.png",
+   "preis": {
+    "eur": 0.11,
+    "eur_niedrig": 0.02,
+    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Jamming-Tower-TWM153?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+    "stand": "2026-12-15T06:23:22.699220"
+   },
+   "je_meta": {
+    "TEF-30C": {
+     "listen_mit_karte": 10,
+     "listen_gesamt": 819,
+     "anteil": 1.2,
+     "schnitt": 0.36,
+     "hoechstzahl": 1,
+     "turniere": 9
+    },
+    "TEF-DLR": {
+     "listen_mit_karte": 206,
+     "listen_gesamt": 736,
+     "anteil": 28.0,
+     "schnitt": 0.5,
+     "hoechstzahl": 2,
+     "turniere": 65
+    },
+    "TEF-PBL": {
+     "listen_mit_karte": 24,
+     "listen_gesamt": 2468,
+     "anteil": 1.0,
+     "schnitt": 0.12,
+     "hoechstzahl": 1,
+     "turniere": 24
+    }
+   },
+   "gesamt": {
+    "listen_mit_karte": 240,
+    "listen_gesamt": 4023,
+    "anteil": 6.0,
+    "schnitt": 0.46,
+    "hoechstzahl": 2
+   },
+   "quellen": [
+    "majors",
     "online_api"
    ]
   },
@@ -2603,10 +2658,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_039_R_EN_LG.png",
    "preis": {
-    "eur": 0.09,
+    "eur": 0.08,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Ascended-Heroes/Psyduck-V1-ASC039?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -2618,12 +2673,12 @@
      "turniere": 69
     },
     "TEF-DLR": {
-     "listen_mit_karte": 31,
-     "listen_gesamt": 602,
-     "anteil": 5.1,
+     "listen_mit_karte": 32,
+     "listen_gesamt": 736,
+     "anteil": 4.3,
      "schnitt": 0.21,
      "hoechstzahl": null,
-     "turniere": 25
+     "turniere": 26
     },
     "TEF-PBL": {
      "listen_mit_karte": 83,
@@ -2635,9 +2690,9 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 216,
-    "listen_gesamt": 3889,
-    "anteil": 5.6,
+    "listen_mit_karte": 217,
+    "listen_gesamt": 4023,
+    "anteil": 5.4,
     "schnitt": 0.25,
     "hoechstzahl": 1
    },
@@ -2658,10 +2713,10 @@
    "ace": true,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_163_R_EN_LG.png",
    "preis": {
-    "eur": 7.61,
-    "eur_niedrig": 5.0,
+    "eur": 7.45,
+    "eur_niedrig": 4.0,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Secret-Box-TWM163?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -2673,12 +2728,12 @@
      "turniere": 19
     },
     "TEF-DLR": {
-     "listen_mit_karte": 10,
-     "listen_gesamt": 602,
-     "anteil": 1.7,
-     "schnitt": 0.38,
+     "listen_mit_karte": 11,
+     "listen_gesamt": 736,
+     "anteil": 1.5,
+     "schnitt": 0.37,
      "hoechstzahl": 1,
-     "turniere": 9
+     "turniere": 10
     },
     "TEF-PBL": {
      "listen_mit_karte": 179,
@@ -2690,9 +2745,9 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 212,
-    "listen_gesamt": 3889,
-    "anteil": 5.5,
+    "listen_mit_karte": 213,
+    "listen_gesamt": 4023,
+    "anteil": 5.3,
     "schnitt": 0.21,
     "hoechstzahl": 1
    },
@@ -2716,7 +2771,7 @@
     "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Community-Center-TWM146?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -2728,12 +2783,12 @@
      "turniere": 25
     },
     "TEF-DLR": {
-     "listen_mit_karte": 38,
-     "listen_gesamt": 602,
-     "anteil": 6.3,
-     "schnitt": 0.41,
+     "listen_mit_karte": 41,
+     "listen_gesamt": 736,
+     "anteil": 5.6,
+     "schnitt": 0.39,
      "hoechstzahl": 1,
-     "turniere": 24
+     "turniere": 27
     },
     "TEF-PBL": {
      "listen_mit_karte": 142,
@@ -2745,9 +2800,9 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 206,
-    "listen_gesamt": 3889,
-    "anteil": 5.3,
+    "listen_mit_karte": 209,
+    "listen_gesamt": 4023,
+    "anteil": 5.2,
     "schnitt": 0.24,
     "hoechstzahl": 1
    },
@@ -2768,10 +2823,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_071_R_EN_LG.png",
    "preis": {
-    "eur": 0.04,
+    "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Ethans-Pichu-DRI071?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -2784,8 +2839,8 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 1,
-     "listen_gesamt": 602,
-     "anteil": 0.2,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
      "schnitt": 0.1,
      "hoechstzahl": null,
      "turniere": 1
@@ -2801,67 +2856,12 @@
    },
    "gesamt": {
     "listen_mit_karte": 193,
-    "listen_gesamt": 3889,
-    "anteil": 5.0,
+    "listen_gesamt": 4023,
+    "anteil": 4.8,
     "schnitt": 0.17,
     "hoechstzahl": null
    },
    "quellen": [
-    "online_api"
-   ]
-  },
-  {
-   "name": "Jamming Tower",
-   "name_de": "Störturm",
-   "set": "TWM",
-   "nummer": "153",
-   "typ": "Stadium",
-   "gruppe": "stadium",
-   "gruppe_name": "Stadion",
-   "gruppe_rang": 5,
-   "ace": null,
-   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_153_R_EN_LG.png",
-   "preis": {
-    "eur": 0.11,
-    "eur_niedrig": 0.02,
-    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Jamming-Tower-TWM153?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
-   },
-   "je_meta": {
-    "TEF-30C": {
-     "listen_mit_karte": 10,
-     "listen_gesamt": 819,
-     "anteil": 1.2,
-     "schnitt": 0.36,
-     "hoechstzahl": 1,
-     "turniere": 9
-    },
-    "TEF-DLR": {
-     "listen_mit_karte": 140,
-     "listen_gesamt": 602,
-     "anteil": 23.3,
-     "schnitt": 0.5,
-     "hoechstzahl": 2,
-     "turniere": 55
-    },
-    "TEF-PBL": {
-     "listen_mit_karte": 24,
-     "listen_gesamt": 2468,
-     "anteil": 1.0,
-     "schnitt": 0.12,
-     "hoechstzahl": 1,
-     "turniere": 24
-    }
-   },
-   "gesamt": {
-    "listen_mit_karte": 174,
-    "listen_gesamt": 3889,
-    "anteil": 4.5,
-    "schnitt": 0.44,
-    "hoechstzahl": 2
-   },
-   "quellen": [
-    "majors",
     "online_api"
    ]
   },
@@ -2877,10 +2877,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_118_R_EN_LG.png",
    "preis": {
-    "eur": 0.03,
+    "eur": 0.02,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution/Iron-Defender-MEG118?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -2893,8 +2893,8 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 28,
-     "listen_gesamt": 602,
-     "anteil": 4.7,
+     "listen_gesamt": 736,
+     "anteil": 3.8,
      "schnitt": 0.69,
      "hoechstzahl": 4,
      "turniere": 20
@@ -2918,8 +2918,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 169,
-    "listen_gesamt": 3890,
-    "anteil": 4.3,
+    "listen_gesamt": 4024,
+    "anteil": 4.2,
     "schnitt": 0.34,
     "hoechstzahl": 4
    },
@@ -2944,7 +2944,7 @@
     "eur": 0.04,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Chaos-Rising/AZs-Tranquility-V1-CRI076?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -2957,7 +2957,7 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 2,
-     "listen_gesamt": 602,
+     "listen_gesamt": 736,
      "anteil": 0.3,
      "schnitt": 0.12,
      "hoechstzahl": null,
@@ -2974,8 +2974,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 165,
-    "listen_gesamt": 3889,
-    "anteil": 4.2,
+    "listen_gesamt": 4023,
+    "anteil": 4.1,
     "schnitt": 0.18,
     "hoechstzahl": 2
    },
@@ -3006,12 +3006,12 @@
      "turniere": 16
     },
     "TEF-DLR": {
-     "listen_mit_karte": 9,
-     "listen_gesamt": 602,
-     "anteil": 1.5,
-     "schnitt": 0.2,
+     "listen_mit_karte": 10,
+     "listen_gesamt": 736,
+     "anteil": 1.4,
+     "schnitt": 0.21,
      "hoechstzahl": null,
-     "turniere": 9
+     "turniere": 10
     },
     "TEF-PBL": {
      "listen_mit_karte": 121,
@@ -3023,9 +3023,9 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 147,
-    "listen_gesamt": 3889,
-    "anteil": 3.8,
+    "listen_mit_karte": 148,
+    "listen_gesamt": 4023,
+    "anteil": 3.7,
     "schnitt": 0.27,
     "hoechstzahl": 1
    },
@@ -3046,10 +3046,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_081_R_EN_LG.png",
    "preis": {
-    "eur": 0.24,
+    "eur": 0.21,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Perfect-Order/Poke-Pad-V1-POR081?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -3061,12 +3061,12 @@
      "turniere": 10
     },
     "TEF-DLR": {
-     "listen_mit_karte": 16,
-     "listen_gesamt": 602,
-     "anteil": 2.7,
-     "schnitt": 0.65,
+     "listen_mit_karte": 17,
+     "listen_gesamt": 736,
+     "anteil": 2.3,
+     "schnitt": 0.61,
      "hoechstzahl": null,
-     "turniere": 16
+     "turniere": 17
     },
     "TEF-PBL": {
      "listen_mit_karte": 91,
@@ -3078,8 +3078,8 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 118,
-    "listen_gesamt": 3889,
+    "listen_mit_karte": 119,
+    "listen_gesamt": 4023,
     "anteil": 3.0,
     "schnitt": 0.36,
     "hoechstzahl": 1
@@ -3101,10 +3101,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_078_R_EN_LG.png",
    "preis": {
-    "eur": 0.09,
+    "eur": 0.07,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Flutter-Mane-TEF078?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -3117,8 +3117,8 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 10,
-     "listen_gesamt": 602,
-     "anteil": 1.7,
+     "listen_gesamt": 736,
+     "anteil": 1.4,
      "schnitt": 0.12,
      "hoechstzahl": null,
      "turniere": 10
@@ -3134,8 +3134,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 97,
-    "listen_gesamt": 3889,
-    "anteil": 2.5,
+    "listen_gesamt": 4023,
+    "anteil": 2.4,
     "schnitt": 0.15,
     "hoechstzahl": 1
    },
@@ -3159,7 +3159,7 @@
     "eur": 0.14,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Team-Rockets-Articuno-DRI051?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -3172,7 +3172,7 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 2,
-     "listen_gesamt": 602,
+     "listen_gesamt": 736,
      "anteil": 0.3,
      "schnitt": 0.14,
      "hoechstzahl": null,
@@ -3189,7 +3189,7 @@
    },
    "gesamt": {
     "listen_mit_karte": 95,
-    "listen_gesamt": 3889,
+    "listen_gesamt": 4023,
     "anteil": 2.4,
     "schnitt": 0.37,
     "hoechstzahl": 1
@@ -3211,10 +3211,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_082_R_EN_LG.png",
    "preis": {
-    "eur": 0.06,
+    "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Perfect-Order/Pokemon-Catcher-POR082?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -3227,8 +3227,8 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 8,
-     "listen_gesamt": 602,
-     "anteil": 1.3,
+     "listen_gesamt": 736,
+     "anteil": 1.1,
      "schnitt": 0.23,
      "hoechstzahl": null,
      "turniere": 7
@@ -3244,8 +3244,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 94,
-    "listen_gesamt": 3889,
-    "anteil": 2.4,
+    "listen_gesamt": 4023,
+    "anteil": 2.3,
     "schnitt": 0.15,
     "hoechstzahl": null
    },
@@ -3268,7 +3268,7 @@
     "eur": 0.77,
     "eur_niedrig": 0.03,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Ascended-Heroes/Team-Rockets-Kangaskhan-ex-ASC162?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -3281,7 +3281,7 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 2,
-     "listen_gesamt": 602,
+     "listen_gesamt": 736,
      "anteil": 0.3,
      "schnitt": 0.14,
      "hoechstzahl": null,
@@ -3298,8 +3298,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 94,
-    "listen_gesamt": 3889,
-    "anteil": 2.4,
+    "listen_gesamt": 4023,
+    "anteil": 2.3,
     "schnitt": 0.37,
     "hoechstzahl": 1
    },
@@ -3320,10 +3320,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_150_R_EN_LG.png",
    "preis": {
-    "eur": 0.18,
+    "eur": 0.15,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Handheld-Fan-TWM150?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -3336,8 +3336,8 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 1,
-     "listen_gesamt": 602,
-     "anteil": 0.2,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
      "schnitt": 0.29,
      "hoechstzahl": null,
      "turniere": 1
@@ -3353,8 +3353,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 82,
-    "listen_gesamt": 3889,
-    "anteil": 2.1,
+    "listen_gesamt": 4023,
+    "anteil": 2.0,
     "schnitt": 0.14,
     "hoechstzahl": null
    },
@@ -3377,7 +3377,7 @@
     "eur": 0.04,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Stellar-Crown/Duraludon-SCR106?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -3389,12 +3389,12 @@
      "turniere": 15
     },
     "TEF-DLR": {
-     "listen_mit_karte": 8,
-     "listen_gesamt": 602,
-     "anteil": 1.3,
-     "schnitt": 0.46,
+     "listen_mit_karte": 11,
+     "listen_gesamt": 736,
+     "anteil": 1.5,
+     "schnitt": 0.36,
      "hoechstzahl": null,
-     "turniere": 8
+     "turniere": 11
     },
     "TEF-PBL": {
      "listen_mit_karte": 37,
@@ -3406,10 +3406,10 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 60,
-    "listen_gesamt": 3889,
-    "anteil": 1.5,
-    "schnitt": 0.32,
+    "listen_mit_karte": 63,
+    "listen_gesamt": 4023,
+    "anteil": 1.6,
+    "schnitt": 0.31,
     "hoechstzahl": 2
    },
    "quellen": [
@@ -3429,10 +3429,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_130_R_EN_LG.png",
    "preis": {
-    "eur": 0.6,
-    "eur_niedrig": 0.05,
+    "eur": 0.67,
+    "eur_niedrig": 0.04,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Surging-Sparks/Archaludon-ex-V1-SSP130?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -3444,12 +3444,12 @@
      "turniere": 15
     },
     "TEF-DLR": {
-     "listen_mit_karte": 7,
-     "listen_gesamt": 602,
-     "anteil": 1.2,
-     "schnitt": 0.51,
+     "listen_mit_karte": 10,
+     "listen_gesamt": 736,
+     "anteil": 1.4,
+     "schnitt": 0.38,
      "hoechstzahl": null,
-     "turniere": 7
+     "turniere": 10
     },
     "TEF-PBL": {
      "listen_mit_karte": 37,
@@ -3461,10 +3461,10 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 59,
-    "listen_gesamt": 3889,
+    "listen_mit_karte": 62,
+    "listen_gesamt": 4023,
     "anteil": 1.5,
-    "schnitt": 0.26,
+    "schnitt": 0.25,
     "hoechstzahl": 1
    },
    "quellen": [
@@ -3487,7 +3487,7 @@
     "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Perfect-Order/Lumiose-City-V1-POR077?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -3499,12 +3499,12 @@
      "turniere": 33
     },
     "TEF-DLR": {
-     "listen_mit_karte": 16,
-     "listen_gesamt": 602,
-     "anteil": 2.7,
-     "schnitt": 0.62,
+     "listen_mit_karte": 17,
+     "listen_gesamt": 736,
+     "anteil": 2.3,
+     "schnitt": 0.6,
      "hoechstzahl": 2,
-     "turniere": 12
+     "turniere": 13
     },
     "TEF-PBL": {
      "listen_mit_karte": 3,
@@ -3516,66 +3516,11 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 56,
-    "listen_gesamt": 3889,
+    "listen_mit_karte": 57,
+    "listen_gesamt": 4023,
     "anteil": 1.4,
     "schnitt": 0.51,
     "hoechstzahl": 2
-   },
-   "quellen": [
-    "majors",
-    "online_api"
-   ]
-  },
-  {
-   "name": "Budew",
-   "name_de": "Knospi",
-   "set": "ASC",
-   "nummer": "16",
-   "typ": "Basic",
-   "gruppe": "pokemon",
-   "gruppe_name": "Pokémon",
-   "gruppe_rang": 1,
-   "ace": null,
-   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_016_R_EN_LG.png",
-   "preis": {
-    "eur": 0.06,
-    "eur_niedrig": 0.02,
-    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Ascended-Heroes/Budew-V1-ASC016?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
-   },
-   "je_meta": {
-    "TEF-30C": {
-     "listen_mit_karte": 6,
-     "listen_gesamt": 819,
-     "anteil": 0.7,
-     "schnitt": 0.18,
-     "hoechstzahl": null,
-     "turniere": 6
-    },
-    "TEF-DLR": {
-     "listen_mit_karte": 9,
-     "listen_gesamt": 602,
-     "anteil": 1.5,
-     "schnitt": 0.28,
-     "hoechstzahl": null,
-     "turniere": 9
-    },
-    "TEF-PBL": {
-     "listen_mit_karte": 36,
-     "listen_gesamt": 2468,
-     "anteil": 1.5,
-     "schnitt": 0.13,
-     "hoechstzahl": 1,
-     "turniere": 30
-    }
-   },
-   "gesamt": {
-    "listen_mit_karte": 51,
-    "listen_gesamt": 3889,
-    "anteil": 1.3,
-    "schnitt": 0.17,
-    "hoechstzahl": 1
    },
    "quellen": [
     "majors",
@@ -3594,10 +3539,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_143_R_EN_LG.png",
    "preis": {
-    "eur": 0.05,
+    "eur": 0.04,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Journey-Together/Black-Belts-Training-V1-JTG143?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -3609,12 +3554,12 @@
      "turniere": 11
     },
     "TEF-DLR": {
-     "listen_mit_karte": 4,
-     "listen_gesamt": 602,
-     "anteil": 0.7,
+     "listen_mit_karte": 6,
+     "listen_gesamt": 736,
+     "anteil": 0.8,
      "schnitt": 0.09,
      "hoechstzahl": null,
-     "turniere": 4
+     "turniere": 6
     },
     "TEF-PBL": {
      "listen_mit_karte": 35,
@@ -3626,10 +3571,65 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 50,
-    "listen_gesamt": 3889,
+    "listen_mit_karte": 52,
+    "listen_gesamt": 4023,
     "anteil": 1.3,
-    "schnitt": 0.17,
+    "schnitt": 0.16,
+    "hoechstzahl": 1
+   },
+   "quellen": [
+    "majors",
+    "online_api"
+   ]
+  },
+  {
+   "name": "Budew",
+   "name_de": "Knospi",
+   "set": "ASC",
+   "nummer": "16",
+   "typ": "Basic",
+   "gruppe": "pokemon",
+   "gruppe_name": "Pokémon",
+   "gruppe_rang": 1,
+   "ace": null,
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_016_R_EN_LG.png",
+   "preis": {
+    "eur": 0.07,
+    "eur_niedrig": 0.02,
+    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Ascended-Heroes/Budew-V1-ASC016?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+    "stand": "2026-12-15T06:23:22.699220"
+   },
+   "je_meta": {
+    "TEF-30C": {
+     "listen_mit_karte": 6,
+     "listen_gesamt": 819,
+     "anteil": 0.7,
+     "schnitt": 0.18,
+     "hoechstzahl": null,
+     "turniere": 6
+    },
+    "TEF-DLR": {
+     "listen_mit_karte": 10,
+     "listen_gesamt": 736,
+     "anteil": 1.4,
+     "schnitt": 0.27,
+     "hoechstzahl": null,
+     "turniere": 10
+    },
+    "TEF-PBL": {
+     "listen_mit_karte": 36,
+     "listen_gesamt": 2468,
+     "anteil": 1.5,
+     "schnitt": 0.13,
+     "hoechstzahl": 1,
+     "turniere": 30
+    }
+   },
+   "gesamt": {
+    "listen_mit_karte": 52,
+    "listen_gesamt": 4023,
+    "anteil": 1.3,
+    "schnitt": 0.16,
     "hoechstzahl": 1
    },
    "quellen": [
@@ -3652,7 +3652,7 @@
     "eur": 0.07,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Heavy-Baton-TEF151?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -3664,12 +3664,12 @@
      "turniere": 1
     },
     "TEF-DLR": {
-     "listen_mit_karte": 7,
-     "listen_gesamt": 602,
-     "anteil": 1.2,
-     "schnitt": 0.28,
+     "listen_mit_karte": 8,
+     "listen_gesamt": 736,
+     "anteil": 1.1,
+     "schnitt": 0.26,
      "hoechstzahl": null,
-     "turniere": 6
+     "turniere": 7
     },
     "TEF-PBL": {
      "listen_mit_karte": 40,
@@ -3681,8 +3681,8 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 48,
-    "listen_gesamt": 3889,
+    "listen_mit_karte": 49,
+    "listen_gesamt": 4023,
     "anteil": 1.2,
     "schnitt": 0.17,
     "hoechstzahl": null
@@ -3703,10 +3703,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_132_R_EN_LG.png",
    "preis": {
-    "eur": 0.13,
+    "eur": 0.12,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution/Wallys-Compassion-V1-MEG132?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -3719,8 +3719,8 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 5,
-     "listen_gesamt": 602,
-     "anteil": 0.8,
+     "listen_gesamt": 736,
+     "anteil": 0.7,
      "schnitt": 0.3,
      "hoechstzahl": null,
      "turniere": 5
@@ -3736,12 +3736,67 @@
    },
    "gesamt": {
     "listen_mit_karte": 48,
-    "listen_gesamt": 3889,
+    "listen_gesamt": 4023,
     "anteil": 1.2,
     "schnitt": 0.14,
     "hoechstzahl": null
    },
    "quellen": [
+    "online_api"
+   ]
+  },
+  {
+   "name": "Super Potion",
+   "name_de": "Supertrank",
+   "set": "JTG",
+   "nummer": "158",
+   "typ": "Item",
+   "gruppe": "item",
+   "gruppe_name": "Item",
+   "gruppe_rang": 3,
+   "ace": null,
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_158_R_EN_LG.png",
+   "preis": {
+    "eur": 0.06,
+    "eur_niedrig": 0.02,
+    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Journey-Together/Super-Potion-JTG158?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+    "stand": "2026-12-15T06:23:22.699220"
+   },
+   "je_meta": {
+    "TEF-DLR": {
+     "listen_mit_karte": 39,
+     "listen_gesamt": 736,
+     "anteil": 5.3,
+     "schnitt": 0.27,
+     "hoechstzahl": 1,
+     "turniere": 19
+    },
+    "TEF-PBL": {
+     "listen_mit_karte": 2,
+     "listen_gesamt": 2468,
+     "anteil": 0.1,
+     "schnitt": 0.05,
+     "hoechstzahl": null,
+     "turniere": 2
+    },
+    "TEF-30C": {
+     "listen_mit_karte": 1,
+     "listen_gesamt": 819,
+     "anteil": 0.1,
+     "schnitt": 1.0,
+     "hoechstzahl": 1,
+     "turniere": 1
+    }
+   },
+   "gesamt": {
+    "listen_mit_karte": 42,
+    "listen_gesamt": 4023,
+    "anteil": 1.0,
+    "schnitt": 0.28,
+    "hoechstzahl": 1
+   },
+   "quellen": [
+    "majors",
     "online_api"
    ]
   },
@@ -3757,10 +3812,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_123_R_EN_LG.png",
    "preis": {
-    "eur": 0.07,
+    "eur": 0.06,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Heatran-TWM123?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -3772,12 +3827,12 @@
      "turniere": 7
     },
     "TEF-DLR": {
-     "listen_mit_karte": 4,
-     "listen_gesamt": 602,
-     "anteil": 0.7,
-     "schnitt": 0.57,
+     "listen_mit_karte": 6,
+     "listen_gesamt": 736,
+     "anteil": 0.8,
+     "schnitt": 0.41,
      "hoechstzahl": 1,
-     "turniere": 4
+     "turniere": 6
     },
     "TEF-PBL": {
      "listen_mit_karte": 28,
@@ -3789,8 +3844,8 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 39,
-    "listen_gesamt": 3889,
+    "listen_mit_karte": 41,
+    "listen_gesamt": 4023,
     "anteil": 1.0,
     "schnitt": 0.16,
     "hoechstzahl": 1
@@ -3812,10 +3867,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/WHT/WHT_084_R_EN_LG.png",
    "preis": {
-    "eur": 1.26,
+    "eur": 1.14,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/White-Flare/Hilda-V1-WHT084?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -3827,12 +3882,12 @@
      "turniere": 5
     },
     "TEF-DLR": {
-     "listen_mit_karte": 4,
-     "listen_gesamt": 602,
-     "anteil": 0.7,
-     "schnitt": 0.39,
+     "listen_mit_karte": 6,
+     "listen_gesamt": 736,
+     "anteil": 0.8,
+     "schnitt": 0.31,
      "hoechstzahl": 1,
-     "turniere": 4
+     "turniere": 6
     },
     "TEF-PBL": {
      "listen_mit_karte": 26,
@@ -3844,10 +3899,10 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 35,
-    "listen_gesamt": 3889,
+    "listen_mit_karte": 37,
+    "listen_gesamt": 4023,
     "anteil": 0.9,
-    "schnitt": 0.25,
+    "schnitt": 0.24,
     "hoechstzahl": 1
    },
    "quellen": [
@@ -3870,7 +3925,7 @@
     "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Stevens-Skarmory-DRI142?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -3913,10 +3968,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_161_R_EN_LG.png",
    "preis": {
-    "eur": 1.54,
+    "eur": 1.41,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Mist-Energy-TEF161?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -3929,8 +3984,8 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 22,
-     "listen_gesamt": 602,
-     "anteil": 3.7,
+     "listen_gesamt": 736,
+     "anteil": 3.0,
      "schnitt": 0.32,
      "hoechstzahl": 2,
      "turniere": 22
@@ -3946,7 +4001,7 @@
    },
    "gesamt": {
     "listen_mit_karte": 31,
-    "listen_gesamt": 3889,
+    "listen_gesamt": 4023,
     "anteil": 0.8,
     "schnitt": 0.27,
     "hoechstzahl": 2
@@ -3968,10 +4023,10 @@
    "ace": true,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_165_R_EN_LG.png",
    "preis": {
-    "eur": 9.6,
-    "eur_niedrig": 7.65,
+    "eur": 9.48,
+    "eur_niedrig": 7.0,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Unfair-Stamp-TWM165?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -3984,8 +4039,8 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 3,
-     "listen_gesamt": 602,
-     "anteil": 0.5,
+     "listen_gesamt": 736,
+     "anteil": 0.4,
      "schnitt": 0.44,
      "hoechstzahl": 1,
      "turniere": 3
@@ -4001,7 +4056,7 @@
    },
    "gesamt": {
     "listen_mit_karte": 31,
-    "listen_gesamt": 3889,
+    "listen_gesamt": 4023,
     "anteil": 0.8,
     "schnitt": 0.27,
     "hoechstzahl": 1
@@ -4023,10 +4078,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_076_R_EN_LG.png",
    "preis": {
-    "eur": 8.46,
+    "eur": 8.63,
     "eur_niedrig": 4.0,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Surging-Sparks/Latias-ex-V1-SSP076?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -4038,12 +4093,12 @@
      "turniere": 4
     },
     "TEF-DLR": {
-     "listen_mit_karte": 3,
-     "listen_gesamt": 602,
+     "listen_mit_karte": 4,
+     "listen_gesamt": 736,
      "anteil": 0.5,
-     "schnitt": 0.18,
+     "schnitt": 0.17,
      "hoechstzahl": null,
-     "turniere": 3
+     "turniere": 4
     },
     "TEF-PBL": {
      "listen_mit_karte": 22,
@@ -4055,10 +4110,10 @@
     }
    },
    "gesamt": {
-    "listen_mit_karte": 29,
-    "listen_gesamt": 3889,
+    "listen_mit_karte": 30,
+    "listen_gesamt": 4023,
     "anteil": 0.7,
-    "schnitt": 0.11,
+    "schnitt": 0.12,
     "hoechstzahl": null
    },
    "quellen": [
@@ -4077,10 +4132,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_094_R_EN_LG.png",
    "preis": {
-    "eur": 0.64,
+    "eur": 0.69,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution/Mega-Mawile-ex-V1-MEG094?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -4093,8 +4148,8 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 1,
-     "listen_gesamt": 602,
-     "anteil": 0.2,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
      "schnitt": 0.08,
      "hoechstzahl": null,
      "turniere": 1
@@ -4110,7 +4165,7 @@
    },
    "gesamt": {
     "listen_mit_karte": 27,
-    "listen_gesamt": 3889,
+    "listen_gesamt": 4023,
     "anteil": 0.7,
     "schnitt": 0.16,
     "hoechstzahl": 1
@@ -4132,10 +4187,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_095_R_EN_LG.png",
    "preis": {
-    "eur": 0.06,
+    "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution/Dialga-MEG095?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -4178,10 +4233,10 @@
    "ace": true,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_157_R_EN_LG.png",
    "preis": {
-    "eur": 0.98,
+    "eur": 0.91,
     "eur_niedrig": 0.2,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Prime-Catcher-TEF157?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -4194,8 +4249,8 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 3,
-     "listen_gesamt": 602,
-     "anteil": 0.5,
+     "listen_gesamt": 736,
+     "anteil": 0.4,
      "schnitt": 0.14,
      "hoechstzahl": null,
      "turniere": 3
@@ -4211,8 +4266,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 26,
-    "listen_gesamt": 3889,
-    "anteil": 0.7,
+    "listen_gesamt": 4023,
+    "anteil": 0.6,
     "schnitt": 0.27,
     "hoechstzahl": 1
    },
@@ -4233,10 +4288,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_054_R_EN_LG.png",
    "preis": {
-    "eur": 0.11,
+    "eur": 0.09,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Shrouded-Fable/Academy-at-Night-SFA054?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -4271,10 +4326,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_110_R_EN_LG.png",
    "preis": {
-    "eur": 0.57,
+    "eur": 0.65,
     "eur_niedrig": 0.05,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Stellar-Crown/Orthworm-ex-V1-SCR110?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -4287,7 +4342,7 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 2,
-     "listen_gesamt": 602,
+     "listen_gesamt": 736,
      "anteil": 0.3,
      "schnitt": 0.54,
      "hoechstzahl": 1,
@@ -4304,7 +4359,7 @@
    },
    "gesamt": {
     "listen_mit_karte": 25,
-    "listen_gesamt": 3889,
+    "listen_gesamt": 4023,
     "anteil": 0.6,
     "schnitt": 0.14,
     "hoechstzahl": 1
@@ -4329,7 +4384,7 @@
     "eur": 0.04,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Stevens-Beldum-DRI143?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -4372,10 +4427,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_145_R_EN_LG.png",
    "preis": {
-    "eur": 0.68,
+    "eur": 0.8,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Stevens-Metagross-ex-DRI145?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -4421,7 +4476,7 @@
     "eur": 0.1,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Perfect-Order/Crushing-Hammer-POR071?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -4434,8 +4489,8 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 1,
-     "listen_gesamt": 602,
-     "anteil": 0.2,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
      "schnitt": 0.57,
      "hoechstzahl": null,
      "turniere": 1
@@ -4451,7 +4506,7 @@
    },
    "gesamt": {
     "listen_mit_karte": 24,
-    "listen_gesamt": 3889,
+    "listen_gesamt": 4023,
     "anteil": 0.6,
     "schnitt": 0.33,
     "hoechstzahl": null
@@ -4472,10 +4527,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_066_R_EN_LG.png",
    "preis": {
-    "eur": 1.0,
-    "eur_niedrig": 0.15,
+    "eur": 1.02,
+    "eur_niedrig": 0.19,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Mew-ex-V1-30C066?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -4488,8 +4543,8 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 1,
-     "listen_gesamt": 602,
-     "anteil": 0.2,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
      "schnitt": 0.14,
      "hoechstzahl": null,
      "turniere": 1
@@ -4497,8 +4552,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 24,
-    "listen_gesamt": 1421,
-    "anteil": 1.7,
+    "listen_gesamt": 1555,
+    "anteil": 1.5,
     "schnitt": 0.24,
     "hoechstzahl": 1
    },
@@ -4519,10 +4574,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_144_R_EN_LG.png",
    "preis": {
-    "eur": 0.05,
+    "eur": 0.04,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Stevens-Metang-DRI144?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -4568,7 +4623,7 @@
     "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Perfect-Order/Energy-Search-POR072?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -4614,7 +4669,7 @@
     "eur": 0.04,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Pitch-Black/Antique-Armor-Fossil-PBL072?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -4660,7 +4715,7 @@
     "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Stellar-Crown/Archaludon-V1-SCR107?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -4673,8 +4728,8 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 1,
-     "listen_gesamt": 602,
-     "anteil": 0.2,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
      "schnitt": 0.11,
      "hoechstzahl": null,
      "turniere": 1
@@ -4690,7 +4745,7 @@
    },
    "gesamt": {
     "listen_mit_karte": 17,
-    "listen_gesamt": 3889,
+    "listen_gesamt": 4023,
     "anteil": 0.4,
     "schnitt": 0.17,
     "hoechstzahl": 1
@@ -4715,7 +4770,7 @@
     "eur": 0.02,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Phantasmal-Flames/Archaludon-PFL075?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -4728,8 +4783,8 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 1,
-     "listen_gesamt": 602,
-     "anteil": 0.2,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
      "schnitt": 0.11,
      "hoechstzahl": null,
      "turniere": 1
@@ -4745,7 +4800,7 @@
    },
    "gesamt": {
     "listen_mit_karte": 17,
-    "listen_gesamt": 3889,
+    "listen_gesamt": 4023,
     "anteil": 0.4,
     "schnitt": 0.12,
     "hoechstzahl": null
@@ -4766,10 +4821,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_062_R_EN_LG.png",
    "preis": {
-    "eur": 0.09,
+    "eur": 0.08,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Pitch-Black/Bastiodon-V1-PBL062?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -4812,10 +4867,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_104_R_EN_LG.png",
    "preis": {
-    "eur": 5.04,
+    "eur": 4.76,
     "eur_niedrig": 0.4,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution/Mega-Kangaskhan-ex-V1-MEG104?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -4828,8 +4883,8 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 1,
-     "listen_gesamt": 602,
-     "anteil": 0.2,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
      "schnitt": 0.29,
      "hoechstzahl": null,
      "turniere": 1
@@ -4845,7 +4900,7 @@
    },
    "gesamt": {
     "listen_mit_karte": 17,
-    "listen_gesamt": 3889,
+    "listen_gesamt": 4023,
     "anteil": 0.4,
     "schnitt": 0.23,
     "hoechstzahl": null
@@ -4869,7 +4924,7 @@
     "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution-Energies/Basic-Psychic-Energy-V1-MEE005?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -4904,61 +4959,6 @@
    ]
   },
   {
-   "name": "Super Potion",
-   "name_de": "Supertrank",
-   "set": "JTG",
-   "nummer": "158",
-   "typ": "Item",
-   "gruppe": "item",
-   "gruppe_name": "Item",
-   "gruppe_rang": 3,
-   "ace": null,
-   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_158_R_EN_LG.png",
-   "preis": {
-    "eur": 0.04,
-    "eur_niedrig": 0.02,
-    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Journey-Together/Super-Potion-JTG158?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
-   },
-   "je_meta": {
-    "TEF-DLR": {
-     "listen_mit_karte": 14,
-     "listen_gesamt": 602,
-     "anteil": 2.3,
-     "schnitt": 0.33,
-     "hoechstzahl": 1,
-     "turniere": 9
-    },
-    "TEF-PBL": {
-     "listen_mit_karte": 2,
-     "listen_gesamt": 2468,
-     "anteil": 0.1,
-     "schnitt": 0.05,
-     "hoechstzahl": null,
-     "turniere": 2
-    },
-    "TEF-30C": {
-     "listen_mit_karte": 1,
-     "listen_gesamt": 819,
-     "anteil": 0.1,
-     "schnitt": 1.0,
-     "hoechstzahl": 1,
-     "turniere": 1
-    }
-   },
-   "gesamt": {
-    "listen_mit_karte": 17,
-    "listen_gesamt": 3889,
-    "anteil": 0.4,
-    "schnitt": 0.34,
-    "hoechstzahl": 1
-   },
-   "quellen": [
-    "majors",
-    "online_api"
-   ]
-  },
-  {
    "name": "Cyrano",
    "name_de": "Cyano",
    "set": "SSP",
@@ -4970,15 +4970,15 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_170_R_EN_LG.png",
    "preis": {
-    "eur": 0.14,
+    "eur": 0.15,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Surging-Sparks/Cyrano-V1-SSP170?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-DLR": {
      "listen_mit_karte": 2,
-     "listen_gesamt": 602,
+     "listen_gesamt": 736,
      "anteil": 0.3,
      "schnitt": 0.1,
      "hoechstzahl": null,
@@ -4995,7 +4995,7 @@
    },
    "gesamt": {
     "listen_mit_karte": 15,
-    "listen_gesamt": 3070,
+    "listen_gesamt": 3204,
     "anteil": 0.5,
     "schnitt": 0.18,
     "hoechstzahl": null
@@ -5016,10 +5016,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_056_R_EN_LG.png",
    "preis": {
-    "eur": 2.14,
+    "eur": 2.33,
     "eur_niedrig": 0.45,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Journey-Together/Lillies-Clefairy-ex-V1-JTG056?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -5062,10 +5062,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_156_R_EN_LG.png",
    "preis": {
-    "eur": 0.05,
+    "eur": 0.04,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Journey-Together/Reciprocating-Ticket-JTG156?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -5078,8 +5078,8 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 3,
-     "listen_gesamt": 602,
-     "anteil": 0.5,
+     "listen_gesamt": 736,
+     "anteil": 0.4,
      "schnitt": 0.16,
      "hoechstzahl": null,
      "turniere": 3
@@ -5095,7 +5095,7 @@
    },
    "gesamt": {
     "listen_mit_karte": 15,
-    "listen_gesamt": 3889,
+    "listen_gesamt": 4023,
     "anteil": 0.4,
     "schnitt": 0.15,
     "hoechstzahl": null
@@ -5119,7 +5119,7 @@
     "eur": 0.04,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Black-Bolt/Fennel-V1-BLK082?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -5132,7 +5132,7 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 2,
-     "listen_gesamt": 602,
+     "listen_gesamt": 736,
      "anteil": 0.3,
      "schnitt": 0.16,
      "hoechstzahl": null,
@@ -5149,8 +5149,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 14,
-    "listen_gesamt": 3889,
-    "anteil": 0.4,
+    "listen_gesamt": 4023,
+    "anteil": 0.3,
     "schnitt": 0.18,
     "hoechstzahl": null
    },
@@ -5173,7 +5173,7 @@
     "eur": 0.09,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Sacred-Ash-DRI168?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -5186,8 +5186,8 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 5,
-     "listen_gesamt": 602,
-     "anteil": 0.8,
+     "listen_gesamt": 736,
+     "anteil": 0.7,
      "schnitt": 0.31,
      "hoechstzahl": null,
      "turniere": 5
@@ -5203,8 +5203,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 14,
-    "listen_gesamt": 3889,
-    "anteil": 0.4,
+    "listen_gesamt": 4023,
+    "anteil": 0.3,
     "schnitt": 0.19,
     "hoechstzahl": null
    },
@@ -5227,12 +5227,12 @@
     "eur": 0.41,
     "eur_niedrig": 0.05,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Scoop-Up-Cyclone-TWM162?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-DLR": {
      "listen_mit_karte": 2,
-     "listen_gesamt": 602,
+     "listen_gesamt": 736,
      "anteil": 0.3,
      "schnitt": 0.35,
      "hoechstzahl": null,
@@ -5249,8 +5249,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 14,
-    "listen_gesamt": 3070,
-    "anteil": 0.5,
+    "listen_gesamt": 3204,
+    "anteil": 0.4,
     "schnitt": 0.13,
     "hoechstzahl": null
    },
@@ -5273,7 +5273,7 @@
     "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Pitch-Black/Shieldon-PBL061?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -5319,13 +5319,13 @@
     "eur": 0.02,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Surging-Sparks/Drilbur-SSP108?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-DLR": {
      "listen_mit_karte": 1,
-     "listen_gesamt": 602,
-     "anteil": 0.2,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
      "schnitt": 0.07,
      "hoechstzahl": null,
      "turniere": 1
@@ -5341,7 +5341,7 @@
    },
    "gesamt": {
     "listen_mit_karte": 13,
-    "listen_gesamt": 3070,
+    "listen_gesamt": 3204,
     "anteil": 0.4,
     "schnitt": 0.13,
     "hoechstzahl": null
@@ -5365,7 +5365,7 @@
     "eur": 0.04,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/White-Flare/Harlequin-V1-WHT083?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -5386,7 +5386,7 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 2,
-     "listen_gesamt": 602,
+     "listen_gesamt": 736,
      "anteil": 0.3,
      "schnitt": 1.0,
      "hoechstzahl": 1,
@@ -5395,7 +5395,7 @@
    },
    "gesamt": {
     "listen_mit_karte": 13,
-    "listen_gesamt": 3889,
+    "listen_gesamt": 4023,
     "anteil": 0.3,
     "schnitt": 0.42,
     "hoechstzahl": 1
@@ -5417,10 +5417,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_080_R_EN_LG.png",
    "preis": {
-    "eur": 0.06,
+    "eur": 0.04,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Chaos-Rising/Prism-Tower-V1-CRI080?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -5441,8 +5441,8 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 1,
-     "listen_gesamt": 602,
-     "anteil": 0.2,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
      "schnitt": 2.0,
      "hoechstzahl": 2,
      "turniere": 1
@@ -5450,7 +5450,7 @@
    },
    "gesamt": {
     "listen_mit_karte": 12,
-    "listen_gesamt": 3889,
+    "listen_gesamt": 4023,
     "anteil": 0.3,
     "schnitt": 0.25,
     "hoechstzahl": 2
@@ -5472,16 +5472,16 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_089_R_EN_LG.png",
    "preis": {
-    "eur": 0.04,
+    "eur": 0.06,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Delta-Reign/Aarune-V1-DLR089?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-DLR": {
      "listen_mit_karte": 11,
-     "listen_gesamt": 602,
-     "anteil": 1.8,
+     "listen_gesamt": 736,
+     "anteil": 1.5,
      "schnitt": 0.47,
      "hoechstzahl": null,
      "turniere": 11
@@ -5489,8 +5489,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 11,
-    "listen_gesamt": 602,
-    "anteil": 1.8,
+    "listen_gesamt": 736,
+    "anteil": 1.5,
     "schnitt": 0.47,
     "hoechstzahl": null
    },
@@ -5513,7 +5513,7 @@
     "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Black-Bolt/Drilbur-V1-BLK045?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -5556,10 +5556,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_148_R_EN_LG.png",
    "preis": {
-    "eur": 0.08,
+    "eur": 0.06,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Enhanced-Hammer-V1-TWM148?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -5583,6 +5583,60 @@
    ]
   },
   {
+   "name": "Mega Signal",
+   "name_de": "Mega-Signal",
+   "set": "MEG",
+   "nummer": "121",
+   "typ": "Item",
+   "gruppe": "item",
+   "gruppe_name": "Item",
+   "gruppe_rang": 3,
+   "ace": null,
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_121_R_EN_LG.png",
+   "preis": {
+    "eur": 0.06,
+    "eur_niedrig": 0.02,
+    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution/Mega-Signal-V1-MEG121?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+    "stand": "2026-12-15T06:23:22.699220"
+   },
+   "je_meta": {
+    "TEF-30C": {
+     "listen_mit_karte": 1,
+     "listen_gesamt": 819,
+     "anteil": 0.1,
+     "schnitt": 0.29,
+     "hoechstzahl": null,
+     "turniere": 1
+    },
+    "TEF-DLR": {
+     "listen_mit_karte": 1,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
+     "schnitt": 0.31,
+     "hoechstzahl": null,
+     "turniere": 1
+    },
+    "TEF-PBL": {
+     "listen_mit_karte": 9,
+     "listen_gesamt": 2468,
+     "anteil": 0.4,
+     "schnitt": 0.17,
+     "hoechstzahl": null,
+     "turniere": 9
+    }
+   },
+   "gesamt": {
+    "listen_mit_karte": 11,
+    "listen_gesamt": 4023,
+    "anteil": 0.3,
+    "schnitt": 0.2,
+    "hoechstzahl": null
+   },
+   "quellen": [
+    "online_api"
+   ]
+  },
+  {
    "name": "N's Zoroark ex",
    "name_de": "Ns Zoroark-ex",
    "set": "JTG",
@@ -5594,10 +5648,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_098_R_EN_LG.png",
    "preis": {
-    "eur": 1.64,
+    "eur": 1.75,
     "eur_niedrig": 0.5,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Journey-Together/Ns-Zoroark-ex-V1-JTG098?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -5632,10 +5686,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_097_R_EN_LG.png",
    "preis": {
-    "eur": 0.05,
+    "eur": 0.06,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Journey-Together/Ns-Zorua-JTG097?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -5670,10 +5724,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_084_R_EN_LG.png",
    "preis": {
-    "eur": 0.12,
+    "eur": 0.1,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Relicanth-V1-TEF084?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -5708,10 +5762,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_087_R_EN_LG.png",
    "preis": {
-    "eur": 0.09,
+    "eur": 0.1,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Phantasmal-Flames/Dawn-V1-PFL087?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -5757,7 +5811,7 @@
     "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Pitch-Black/Gwynn-V1-PBL078?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -5800,10 +5854,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_150_R_EN_LG.png",
    "preis": {
-    "eur": 0.02,
+    "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Hand-Trimmer-TEF150?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -5846,16 +5900,16 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_098_R_EN_LG.png",
    "preis": {
-    "eur": 0.1,
+    "eur": 0.09,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Delta-Reign/Legendary-Trench-DLR098?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-DLR": {
      "listen_mit_karte": 10,
-     "listen_gesamt": 602,
-     "anteil": 1.7,
+     "listen_gesamt": 736,
+     "anteil": 1.4,
      "schnitt": 0.36,
      "hoechstzahl": null,
      "turniere": 10
@@ -5863,8 +5917,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 10,
-    "listen_gesamt": 602,
-    "anteil": 1.7,
+    "listen_gesamt": 736,
+    "anteil": 1.4,
     "schnitt": 0.36,
     "hoechstzahl": null
    },
@@ -5884,16 +5938,16 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_099_R_EN_LG.png",
    "preis": {
-    "eur": 0.1,
+    "eur": 0.09,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Delta-Reign/Legendary-Trench-DLR099?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-DLR": {
      "listen_mit_karte": 10,
-     "listen_gesamt": 602,
-     "anteil": 1.7,
+     "listen_gesamt": 736,
+     "anteil": 1.4,
      "schnitt": 0.36,
      "hoechstzahl": null,
      "turniere": 10
@@ -5901,55 +5955,9 @@
    },
    "gesamt": {
     "listen_mit_karte": 10,
-    "listen_gesamt": 602,
-    "anteil": 1.7,
+    "listen_gesamt": 736,
+    "anteil": 1.4,
     "schnitt": 0.36,
-    "hoechstzahl": null
-   },
-   "quellen": [
-    "online_api"
-   ]
-  },
-  {
-   "name": "Mega Signal",
-   "name_de": "Mega-Signal",
-   "set": "MEG",
-   "nummer": "121",
-   "typ": "Item",
-   "gruppe": "item",
-   "gruppe_name": "Item",
-   "gruppe_rang": 3,
-   "ace": null,
-   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_121_R_EN_LG.png",
-   "preis": {
-    "eur": 0.06,
-    "eur_niedrig": 0.02,
-    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution/Mega-Signal-V1-MEG121?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
-   },
-   "je_meta": {
-    "TEF-30C": {
-     "listen_mit_karte": 1,
-     "listen_gesamt": 819,
-     "anteil": 0.1,
-     "schnitt": 0.29,
-     "hoechstzahl": null,
-     "turniere": 1
-    },
-    "TEF-PBL": {
-     "listen_mit_karte": 9,
-     "listen_gesamt": 2468,
-     "anteil": 0.4,
-     "schnitt": 0.17,
-     "hoechstzahl": null,
-     "turniere": 9
-    }
-   },
-   "gesamt": {
-    "listen_mit_karte": 10,
-    "listen_gesamt": 3287,
-    "anteil": 0.3,
-    "schnitt": 0.18,
     "hoechstzahl": null
    },
    "quellen": [
@@ -5968,10 +5976,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_157_R_EN_LG.png",
    "preis": {
-    "eur": 0.04,
+    "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Journey-Together/Ruffian-V1-JTG157?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -6006,10 +6014,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_003_R_EN_LG.png",
    "preis": {
-    "eur": 0.06,
+    "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution-Energies/Basic-Water-Energy-V1-MEE003?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -6053,10 +6061,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_064_R_EN_LG.png",
    "preis": {
-    "eur": 0.96,
-    "eur_niedrig": 0.25,
+    "eur": 1.03,
+    "eur_niedrig": 0.3,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Wellspring-Mask-Ogerpon-ex-V1-TWM064?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -6099,10 +6107,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_057_R_EN_LG.png",
    "preis": {
-    "eur": 0.09,
+    "eur": 0.07,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Shrouded-Fable/Colresss-Tenacity-V1-SFA057?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -6115,8 +6123,8 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 4,
-     "listen_gesamt": 602,
-     "anteil": 0.7,
+     "listen_gesamt": 736,
+     "anteil": 0.5,
      "schnitt": 0.14,
      "hoechstzahl": null,
      "turniere": 4
@@ -6132,7 +6140,7 @@
    },
    "gesamt": {
     "listen_mit_karte": 9,
-    "listen_gesamt": 3889,
+    "listen_gesamt": 4023,
     "anteil": 0.2,
     "schnitt": 0.14,
     "hoechstzahl": null
@@ -6156,7 +6164,7 @@
     "eur": 0.1,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Ascended-Heroes/Buddy-Buddy-Poffin-ASC184?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -6191,10 +6199,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_032_R_EN_LG.png",
    "preis": {
-    "eur": 0.02,
+    "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Chaos-Rising/Deoxys-CRI032?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -6237,10 +6245,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_040_R_EN_LG.png",
    "preis": {
-    "eur": 0.04,
+    "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Shrouded-Fable/Genesect-SFA040?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -6253,8 +6261,8 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 1,
-     "listen_gesamt": 602,
-     "anteil": 0.2,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
      "schnitt": 0.14,
      "hoechstzahl": null,
      "turniere": 1
@@ -6270,7 +6278,7 @@
    },
    "gesamt": {
     "listen_mit_karte": 8,
-    "listen_gesamt": 3889,
+    "listen_gesamt": 4023,
     "anteil": 0.2,
     "schnitt": 0.1,
     "hoechstzahl": null
@@ -6291,10 +6299,10 @@
    "ace": true,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_167_R_EN_LG.png",
    "preis": {
-    "eur": 3.9,
-    "eur_niedrig": 1.99,
+    "eur": 3.77,
+    "eur_niedrig": 1.0,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Legacy-Energy-TWM167?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -6337,15 +6345,15 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_197_R_EN_LG.png",
    "preis": {
-    "eur": 0.09,
+    "eur": 0.1,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Ascended-Heroes/Nighttime-Mine-ASC197?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-DLR": {
      "listen_mit_karte": 2,
-     "listen_gesamt": 602,
+     "listen_gesamt": 736,
      "anteil": 0.3,
      "schnitt": 0.17,
      "hoechstzahl": null,
@@ -6362,8 +6370,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 8,
-    "listen_gesamt": 3070,
-    "anteil": 0.3,
+    "listen_gesamt": 3204,
+    "anteil": 0.2,
     "schnitt": 0.11,
     "hoechstzahl": null
    },
@@ -6386,7 +6394,7 @@
     "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Chaos-Rising/Patrat-CRI070?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -6399,7 +6407,7 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 2,
-     "listen_gesamt": 602,
+     "listen_gesamt": 736,
      "anteil": 0.3,
      "schnitt": 0.17,
      "hoechstzahl": null,
@@ -6416,7 +6424,7 @@
    },
    "gesamt": {
     "listen_mit_karte": 8,
-    "listen_gesamt": 3889,
+    "listen_gesamt": 4023,
     "anteil": 0.2,
     "schnitt": 0.14,
     "hoechstzahl": null
@@ -6437,10 +6445,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_207_R_EN_LG.png",
    "preis": {
-    "eur": 0.22,
+    "eur": 0.25,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Ascended-Heroes/Team-Rockets-Petrel-ASC207?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -6475,10 +6483,10 @@
    "ace": null,
    "bild": null,
    "preis": {
-    "eur": 0.08,
+    "eur": 0.09,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Ultra-Ball-30C128?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -6513,10 +6521,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_149_R_EN_LG.png",
    "preis": {
-    "eur": 0.06,
+    "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Festival-Grounds-TWM149?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -6554,7 +6562,7 @@
     "eur": 0.04,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Pitch-Black/Fossil-Quarry-PBL076?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -6600,7 +6608,7 @@
     "eur": 0.28,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Ascended-Heroes/Bosss-Orders-Corbeau-V1-ASC183?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -6635,10 +6643,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_028_R_EN_LG.png",
    "preis": {
-    "eur": 0.08,
+    "eur": 0.09,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution/Cinderace-MEG028?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -6673,10 +6681,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_115_R_EN_LG.png",
    "preis": {
-    "eur": 0.14,
+    "eur": 0.13,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution/Energy-Switch-MEG115?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -6719,10 +6727,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_146_R_EN_LG.png",
    "preis": {
-    "eur": 0.15,
+    "eur": 0.12,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Eri-V1-TEF146?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -6760,7 +6768,7 @@
     "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Prismatic-Evolutions/Kieran-V1-PRE113?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -6795,10 +6803,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_155_R_EN_LG.png",
    "preis": {
-    "eur": 0.18,
+    "eur": 0.17,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Lanas-Aid-V1-TWM155?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -6844,7 +6852,7 @@
     "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Lucian-V1-TWM157?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -6857,7 +6865,7 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 2,
-     "listen_gesamt": 602,
+     "listen_gesamt": 736,
      "anteil": 0.3,
      "schnitt": 0.1,
      "hoechstzahl": null,
@@ -6866,7 +6874,7 @@
    },
    "gesamt": {
     "listen_mit_karte": 6,
-    "listen_gesamt": 1421,
+    "listen_gesamt": 1555,
     "anteil": 0.4,
     "schnitt": 0.97,
     "hoechstzahl": 4
@@ -6888,10 +6896,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_152_R_EN_LG.png",
    "preis": {
-    "eur": 0.07,
+    "eur": 0.06,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Journey-Together/Ns-Castle-JTG152?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -6926,10 +6934,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/BLK/BLK_084_R_EN_LG.png",
    "preis": {
-    "eur": 0.6,
+    "eur": 0.5,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Black-Bolt/Pokegear-30-BLK084?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -6967,7 +6975,7 @@
     "eur": 0.04,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Prismatic-Evolutions/Regigigas-PRE086?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -6980,7 +6988,7 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 2,
-     "listen_gesamt": 602,
+     "listen_gesamt": 736,
      "anteil": 0.3,
      "schnitt": 0.35,
      "hoechstzahl": null,
@@ -6997,8 +7005,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 6,
-    "listen_gesamt": 3889,
-    "anteil": 0.2,
+    "listen_gesamt": 4023,
+    "anteil": 0.1,
     "schnitt": 0.32,
     "hoechstzahl": 1
    },
@@ -7019,10 +7027,10 @@
    "ace": null,
    "bild": null,
    "preis": {
-    "eur": 0.05,
+    "eur": 0.04,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Journey-Together/Beldum-JTG061?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -7065,10 +7073,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_112_R_EN_LG.png",
    "preis": {
-    "eur": 0.87,
+    "eur": 1.01,
     "eur_niedrig": 0.28,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Cornerstone-Mask-Ogerpon-ex-V1-TWM112?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -7103,10 +7111,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_192_R_EN_LG.png",
    "preis": {
-    "eur": 0.46,
+    "eur": 0.44,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Ascended-Heroes/Lillies-Determination-ASC192?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -7130,6 +7138,52 @@
    ]
   },
   {
+   "name": "Pawniard",
+   "name_de": "Gladiantri",
+   "set": "BLK",
+   "nummer": "64",
+   "typ": "Basic",
+   "gruppe": "pokemon",
+   "gruppe_name": "Pokémon",
+   "gruppe_rang": 1,
+   "ace": null,
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/BLK/BLK_064_R_EN_LG.png",
+   "preis": {
+    "eur": 0.04,
+    "eur_niedrig": 0.02,
+    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Black-Bolt/Pawniard-V1-BLK064?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+    "stand": "2026-12-15T06:23:22.699220"
+   },
+   "je_meta": {
+    "TEF-DLR": {
+     "listen_mit_karte": 1,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
+     "schnitt": 0.03,
+     "hoechstzahl": null,
+     "turniere": 1
+    },
+    "TEF-PBL": {
+     "listen_mit_karte": 4,
+     "listen_gesamt": 2468,
+     "anteil": 0.2,
+     "schnitt": 0.07,
+     "hoechstzahl": null,
+     "turniere": 4
+    }
+   },
+   "gesamt": {
+    "listen_mit_karte": 5,
+    "listen_gesamt": 3204,
+    "anteil": 0.2,
+    "schnitt": 0.06,
+    "hoechstzahl": null
+   },
+   "quellen": [
+    "online_api"
+   ]
+  },
+  {
    "name": "Spiky Energy",
    "name_de": "Stachel-Energie",
    "set": "JTG",
@@ -7141,10 +7195,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_159_R_EN_LG.png",
    "preis": {
-    "eur": 0.12,
+    "eur": 0.13,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Journey-Together/Spike-Energy-V1-JTG159?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -7190,7 +7244,7 @@
     "eur": 0.06,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Switch-30C127?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -7225,10 +7279,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_131_R_EN_LG.png",
    "preis": {
-    "eur": 0.05,
+    "eur": 0.08,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Tatsugiri-V1-TWM131?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -7317,10 +7371,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_213_R_EN_LG.png",
    "preis": {
-    "eur": 0.14,
+    "eur": 0.16,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Ascended-Heroes/Ultra-Ball-V1-ASC213?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -7358,7 +7412,7 @@
     "eur": 0.07,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Zamazenta-V1-DRI146?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -7371,8 +7425,8 @@
     },
     "TEF-DLR": {
      "listen_mit_karte": 1,
-     "listen_gesamt": 602,
-     "anteil": 0.2,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
      "schnitt": 0.29,
      "hoechstzahl": null,
      "turniere": 1
@@ -7388,7 +7442,7 @@
    },
    "gesamt": {
     "listen_mit_karte": 5,
-    "listen_gesamt": 3889,
+    "listen_gesamt": 4023,
     "anteil": 0.1,
     "schnitt": 0.11,
     "hoechstzahl": null
@@ -7409,16 +7463,16 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_113_R_EN_LG.png",
    "preis": {
-    "eur": 0.04,
+    "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution/Acerolas-Mischief-V1-MEG113?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-DLR": {
      "listen_mit_karte": 3,
-     "listen_gesamt": 602,
-     "anteil": 0.5,
+     "listen_gesamt": 736,
+     "anteil": 0.4,
      "schnitt": 0.49,
      "hoechstzahl": null,
      "turniere": 3
@@ -7434,7 +7488,7 @@
    },
    "gesamt": {
     "listen_mit_karte": 4,
-    "listen_gesamt": 3070,
+    "listen_gesamt": 3204,
     "anteil": 0.1,
     "schnitt": 0.39,
     "hoechstzahl": null
@@ -7455,10 +7509,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_073_R_EN_LG.png",
    "preis": {
-    "eur": 0.55,
+    "eur": 0.58,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Chaos-Rising/Cinccino-ex-V1-CRI073?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -7493,10 +7547,10 @@
    "ace": null,
    "bild": null,
    "preis": {
-    "eur": 0.04,
+    "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Cramorant-V1-TWM058?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -7531,10 +7585,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_129_R_EN_LG.png",
    "preis": {
-    "eur": 0.54,
+    "eur": 0.74,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Dudunsparce-TEF129?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -7577,10 +7631,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_120_R_EN_LG.png",
    "preis": {
-    "eur": 1.66,
+    "eur": 1.52,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Journey-Together/Dunsparce-JTG120?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -7626,7 +7680,7 @@
     "eur": 0.02,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution-Energies/Basic-Fighting-Energy-V1-MEE006?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -7651,44 +7705,6 @@
    "weitere_drucke": []
   },
   {
-   "name": "Pawniard",
-   "name_de": "Gladiantri",
-   "set": "BLK",
-   "nummer": "64",
-   "typ": "Basic",
-   "gruppe": "pokemon",
-   "gruppe_name": "Pokémon",
-   "gruppe_rang": 1,
-   "ace": null,
-   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/BLK/BLK_064_R_EN_LG.png",
-   "preis": {
-    "eur": 0.03,
-    "eur_niedrig": 0.02,
-    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Black-Bolt/Pawniard-V1-BLK064?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
-   },
-   "je_meta": {
-    "TEF-PBL": {
-     "listen_mit_karte": 4,
-     "listen_gesamt": 2468,
-     "anteil": 0.2,
-     "schnitt": 0.07,
-     "hoechstzahl": null,
-     "turniere": 4
-    }
-   },
-   "gesamt": {
-    "listen_mit_karte": 4,
-    "listen_gesamt": 2468,
-    "anteil": 0.2,
-    "schnitt": 0.07,
-    "hoechstzahl": null
-   },
-   "quellen": [
-    "online_api"
-   ]
-  },
-  {
    "name": "Zinnia's Trust",
    "name_de": "Amalias Vertrauen",
    "set": "DLR",
@@ -7700,16 +7716,16 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_103_R_EN_LG.png",
    "preis": {
-    "eur": 0.04,
+    "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Delta-Reign/Zinnias-Trust-V1-DLR103?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-DLR": {
      "listen_mit_karte": 4,
-     "listen_gesamt": 602,
-     "anteil": 0.7,
+     "listen_gesamt": 736,
+     "anteil": 0.5,
      "schnitt": 0.12,
      "hoechstzahl": null,
      "turniere": 4
@@ -7717,8 +7733,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 4,
-    "listen_gesamt": 602,
-    "anteil": 0.7,
+    "listen_gesamt": 736,
+    "anteil": 0.5,
     "schnitt": 0.12,
     "hoechstzahl": null
    },
@@ -7738,10 +7754,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_142_R_EN_LG.png",
    "preis": {
-    "eur": 0.03,
+    "eur": 0.04,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Biancas-Devotion-V1-TEF142?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -7784,15 +7800,15 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_145_R_EN_LG.png",
    "preis": {
-    "eur": 0.1,
+    "eur": 0.09,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Ciphermaniacs-Codebreaking-V1-TEF145?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-DLR": {
      "listen_mit_karte": 2,
-     "listen_gesamt": 602,
+     "listen_gesamt": 736,
      "anteil": 0.3,
      "schnitt": 0.12,
      "hoechstzahl": null,
@@ -7809,7 +7825,7 @@
    },
    "gesamt": {
     "listen_mit_karte": 3,
-    "listen_gesamt": 3070,
+    "listen_gesamt": 3204,
     "anteil": 0.1,
     "schnitt": 0.1,
     "hoechstzahl": null
@@ -7830,16 +7846,16 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_133_R_EN_LG.png",
    "preis": {
-    "eur": 0.13,
+    "eur": 0.15,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Stellar-Crown/Crispin-V1-SCR133?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-DLR": {
      "listen_mit_karte": 1,
-     "listen_gesamt": 602,
-     "anteil": 0.2,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
      "schnitt": 0.14,
      "hoechstzahl": null,
      "turniere": 1
@@ -7855,7 +7871,7 @@
    },
    "gesamt": {
     "listen_mit_karte": 3,
-    "listen_gesamt": 3070,
+    "listen_gesamt": 3204,
     "anteil": 0.1,
     "schnitt": 0.11,
     "hoechstzahl": null
@@ -7879,7 +7895,7 @@
     "eur": 0.07,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Scarlet-Violet/Energy-Retrieval-SV1en171?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -7903,6 +7919,44 @@
    ]
   },
   {
+   "name": "Grisham",
+   "name_de": "Gris",
+   "set": "DLR",
+   "nummer": "93",
+   "typ": "Supporter",
+   "gruppe": "supporter",
+   "gruppe_name": "Supporter",
+   "gruppe_rang": 2,
+   "ace": null,
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_093_R_EN_LG.png",
+   "preis": {
+    "eur": 0.02,
+    "eur_niedrig": 0.02,
+    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Delta-Reign/Grisham-DLR093?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+    "stand": "2026-12-15T06:23:22.699220"
+   },
+   "je_meta": {
+    "TEF-DLR": {
+     "listen_mit_karte": 3,
+     "listen_gesamt": 736,
+     "anteil": 0.4,
+     "schnitt": 0.19,
+     "hoechstzahl": null,
+     "turniere": 3
+    }
+   },
+   "gesamt": {
+    "listen_mit_karte": 3,
+    "listen_gesamt": 736,
+    "anteil": 0.4,
+    "schnitt": 0.19,
+    "hoechstzahl": null
+   },
+   "quellen": [
+    "online_api"
+   ]
+  },
+  {
    "name": "Hassel",
    "name_de": "Sinius",
    "set": "TWM",
@@ -7917,7 +7971,7 @@
     "eur": 0.09,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Hassel-V1-TWM151?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -7960,10 +8014,10 @@
    "ace": null,
    "bild": null,
    "preis": {
-    "eur": 0.08,
+    "eur": 0.09,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Journey-Together/Magearna-JTG107?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -7998,10 +8052,10 @@
    "ace": true,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_154_R_EN_LG.png",
    "preis": {
-    "eur": 0.84,
+    "eur": 0.85,
     "eur_niedrig": 0.19,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Maximum-Belt-TEF154?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -8036,10 +8090,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_072_R_EN_LG.png",
    "preis": {
-    "eur": 0.02,
+    "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Chaos-Rising/Minccino-CRI072?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -8074,10 +8128,10 @@
    "ace": null,
    "bild": null,
    "preis": {
-    "eur": 0.15,
+    "eur": 0.16,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Poke-Pad-30C126?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -8112,10 +8166,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_028_R_EN_LG.png",
    "preis": {
-    "eur": 0.02,
+    "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Phantasmal-Flames/Prinplup-PFL028?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -8158,10 +8212,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_085_R_EN_LG.png",
    "preis": {
-    "eur": 0.05,
+    "eur": 0.06,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Team-Rockets-Chingling-DRI085?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -8204,10 +8258,10 @@
    "ace": true,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_162_R_EN_LG.png",
    "preis": {
-    "eur": 0.52,
+    "eur": 0.5,
     "eur_niedrig": 0.05,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Surging-Sparks/Amulet-of-Hope-SSP162?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -8245,7 +8299,7 @@
     "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Boxed-Order-TEF143?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -8288,10 +8342,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_145_R_EN_LG.png",
    "preis": {
-    "eur": 0.03,
+    "eur": 0.04,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Carmine-V1-TWM145?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -8326,10 +8380,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_079_R_EN_LG.png",
    "preis": {
-    "eur": 0.05,
+    "eur": 0.04,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Clefable-TWM079?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -8364,10 +8418,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_030_R_EN_LG.png",
    "preis": {
-    "eur": 0.05,
+    "eur": 0.04,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Perfect-Order/Clefairy-V1-POR030?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -8402,10 +8456,10 @@
    "ace": null,
    "bild": null,
    "preis": {
-    "eur": 0.5,
+    "eur": 0.49,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Chaos-Rising/Cobalion-ex-V1-CRI064?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -8440,10 +8494,10 @@
    "ace": null,
    "bild": null,
    "preis": {
-    "eur": 0.75,
+    "eur": 0.77,
     "eur_niedrig": 0.49,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/SV-Black-Star-Promos/Dialga-ex-SVP180?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -8481,7 +8535,7 @@
     "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Phantasmal-Flames/Duraludon-PFL074?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -8524,10 +8578,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_175_R_EN_LG.png",
    "preis": {
-    "eur": 0.08,
+    "eur": 0.11,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Surging-Sparks/Dusk-Ball-SSP175?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -8565,7 +8619,7 @@
     "eur": 0.02,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Prismatic-Evolutions/Friends-in-Paldea-V1-PRE109?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -8600,10 +8654,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/WHT/WHT_044_R_EN_LG.png",
    "preis": {
-    "eur": 0.04,
+    "eur": 0.06,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/White-Flare/Frillish-V1-WHT044?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -8649,7 +8703,7 @@
     "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution-Energies/Basic-Grass-Energy-V1-MEE001?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -8674,44 +8728,6 @@
    "weitere_drucke": []
   },
   {
-   "name": "Grisham",
-   "name_de": "Gris",
-   "set": "DLR",
-   "nummer": "93",
-   "typ": "Supporter",
-   "gruppe": "supporter",
-   "gruppe_name": "Supporter",
-   "gruppe_rang": 2,
-   "ace": null,
-   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_093_R_EN_LG.png",
-   "preis": {
-    "eur": 0.02,
-    "eur_niedrig": 0.02,
-    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Delta-Reign/Grisham-DLR093?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
-   },
-   "je_meta": {
-    "TEF-DLR": {
-     "listen_mit_karte": 2,
-     "listen_gesamt": 602,
-     "anteil": 0.3,
-     "schnitt": 0.12,
-     "hoechstzahl": null,
-     "turniere": 2
-    }
-   },
-   "gesamt": {
-    "listen_mit_karte": 2,
-    "listen_gesamt": 602,
-    "anteil": 0.3,
-    "schnitt": 0.12,
-    "hoechstzahl": null
-   },
-   "quellen": [
-    "online_api"
-   ]
-  },
-  {
    "name": "Kofu",
    "name_de": "Kombu",
    "set": "SCR",
@@ -8723,10 +8739,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_138_R_EN_LG.png",
    "preis": {
-    "eur": 0.03,
+    "eur": 0.02,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Stellar-Crown/Kofu-V1-SCR138?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -8761,10 +8777,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_115_R_EN_LG.png",
    "preis": {
-    "eur": 0.06,
+    "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Metagross-V1-TEF115?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -8799,10 +8815,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_155_R_EN_LG.png",
    "preis": {
-    "eur": 0.08,
+    "eur": 0.06,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Mortys-Conviction-V1-TEF155?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -8840,7 +8856,7 @@
     "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Stellar-Crown/Occa-Berry-SCR140?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -8875,10 +8891,10 @@
    "ace": null,
    "bild": null,
    "preis": {
-    "eur": 8.13,
+    "eur": 7.74,
     "eur_niedrig": 3.0,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/MEP-Black-Star-Promos/Piplup-MEP042?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -8916,7 +8932,7 @@
     "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Perfect-Order/Poke-Ball-POR080?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -8951,10 +8967,10 @@
    "ace": true,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_062_R_EN_LG.png",
    "preis": {
-    "eur": 0.63,
+    "eur": 0.58,
     "eur_niedrig": 0.09,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Shrouded-Fable/Poke-Vital-A-SFA062?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -8992,7 +9008,7 @@
     "eur": 0.06,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution/Pokemon-Center-Lady-MEG123?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -9027,10 +9043,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_024_R_EN_LG.png",
    "preis": {
-    "eur": 0.09,
+    "eur": 0.06,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Rabsca-TEF024?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -9106,7 +9122,7 @@
     "eur": 0.06,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Prismatic-Evolutions/Roto-Stick-PRE127?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -9149,10 +9165,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_209_R_EN_LG.png",
    "preis": {
-    "eur": 0.07,
+    "eur": 0.08,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Ascended-Heroes/Team-Rockets-Transceiver-V1-ASC209?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -9190,7 +9206,7 @@
     "eur": 0.04,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Pitch-Black/Tremendous-Bomb-V1-PBL082?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -9231,12 +9247,12 @@
    "gruppe_name": "Supporter",
    "gruppe_rang": 2,
    "ace": null,
-   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_215_R_EN_LG.png",
+   "bild": null,
    "preis": {
-    "eur": 0.05,
+    "eur": 0.06,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Ascended-Heroes/Waitress-ASC215?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -9271,10 +9287,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_142_R_EN_LG.png",
    "preis": {
-    "eur": 0.07,
+    "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Accompanying-Flute-TWM142?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -9309,10 +9325,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_163_R_EN_LG.png",
    "preis": {
-    "eur": 0.02,
+    "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Surging-Sparks/Babiri-Berry-SSP163?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -9336,6 +9352,44 @@
    ]
   },
   {
+   "name": "Bisharp",
+   "name_de": "Caesurio",
+   "set": "BLK",
+   "nummer": "65",
+   "typ": "Stage 1",
+   "gruppe": "pokemon",
+   "gruppe_name": "Pokémon",
+   "gruppe_rang": 1,
+   "ace": null,
+   "bild": null,
+   "preis": {
+    "eur": 0.03,
+    "eur_niedrig": 0.02,
+    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Black-Bolt/Bisharp-V1-BLK065?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+    "stand": "2026-12-15T06:23:22.699220"
+   },
+   "je_meta": {
+    "TEF-DLR": {
+     "listen_mit_karte": 1,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
+     "schnitt": 0.07,
+     "hoechstzahl": null,
+     "turniere": 1
+    }
+   },
+   "gesamt": {
+    "listen_mit_karte": 1,
+    "listen_gesamt": 736,
+    "anteil": 0.1,
+    "schnitt": 0.07,
+    "hoechstzahl": null
+   },
+   "quellen": [
+    "online_api"
+   ]
+  },
+  {
    "name": "Black Kyurem ex",
    "name_de": "Schwarzes Kyurem-ex",
    "set": "SSP",
@@ -9347,10 +9401,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_048_R_EN_LG.png",
    "preis": {
-    "eur": 0.65,
+    "eur": 0.72,
     "eur_niedrig": 0.05,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Surging-Sparks/Black-Kyurem-ex-V1-SSP048?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -9385,10 +9439,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_141_R_EN_LG.png",
    "preis": {
-    "eur": 0.96,
+    "eur": 1.01,
     "eur_niedrig": 0.2,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Bloodmoon-Ursaluna-ex-V1-TWM141?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -9423,10 +9477,10 @@
    "ace": null,
    "bild": null,
    "preis": {
-    "eur": 0.06,
+    "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Brambleghast-TEF021?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -9464,7 +9518,7 @@
     "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Bramblin-TEF020?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -9499,16 +9553,16 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_083_R_EN_LG.png",
    "preis": {
-    "eur": 0.04,
+    "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Phantasmal-Flames/Buneary-PFL083?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-DLR": {
      "listen_mit_karte": 1,
-     "listen_gesamt": 602,
-     "anteil": 0.2,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
      "schnitt": 0.14,
      "hoechstzahl": null,
      "turniere": 1
@@ -9516,8 +9570,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 1,
-    "listen_gesamt": 602,
-    "anteil": 0.2,
+    "listen_gesamt": 736,
+    "anteil": 0.1,
     "schnitt": 0.14,
     "hoechstzahl": null
    },
@@ -9537,10 +9591,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_056_R_EN_LG.png",
    "preis": {
-    "eur": 0.09,
+    "eur": 0.11,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Surging-Sparks/Chien-Pao-SSP056?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -9575,10 +9629,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_012_R_EN_LG.png",
    "preis": {
-    "eur": 0.11,
+    "eur": 0.12,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Crustle-V1-DRI012?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -9613,10 +9667,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_007_R_EN_LG.png",
    "preis": {
-    "eur": 0.05,
+    "eur": 0.04,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution-Energies/Basic-Darkness-Energy-V1-MEE007?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -9652,10 +9706,10 @@
    "ace": true,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_134_R_EN_LG.png",
    "preis": {
-    "eur": 0.45,
+    "eur": 0.4,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Stellar-Crown/Deluxe-Bomb-SCR134?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -9693,7 +9747,7 @@
     "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Dialga-30C103?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -9728,16 +9782,16 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_174_R_EN_LG.png",
    "preis": {
-    "eur": 0.04,
+    "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Surging-Sparks/Drayton-V1-SSP174?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-DLR": {
      "listen_mit_karte": 1,
-     "listen_gesamt": 602,
-     "anteil": 0.2,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
      "schnitt": 1.0,
      "hoechstzahl": 1,
      "turniere": 1
@@ -9745,8 +9799,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 1,
-    "listen_gesamt": 602,
-    "anteil": 0.2,
+    "listen_gesamt": 736,
+    "anteil": 0.1,
     "schnitt": 1.0,
     "hoechstzahl": 1
    },
@@ -9766,10 +9820,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_085_R_EN_LG.png",
    "preis": {
-    "eur": 0.05,
+    "eur": 0.04,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Drilbur-TEF085?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -9804,10 +9858,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_036_R_EN_LG.png",
    "preis": {
-    "eur": 0.06,
+    "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Prismatic-Evolutions/Dusclops-PRE036?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -9845,7 +9899,7 @@
     "eur": 0.14,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Prismatic-Evolutions/Dusknoir-PRE037?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -9883,7 +9937,7 @@
     "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Prismatic-Evolutions/Duskull-PRE035?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -9918,10 +9972,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_011_R_EN_LG.png",
    "preis": {
-    "eur": 0.07,
+    "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Dwebble-DRI011?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -9956,16 +10010,16 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/BLK/BLK_040_R_EN_LG.png",
    "preis": {
-    "eur": 0.05,
+    "eur": 0.06,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Black-Bolt/Elgyem-BLK040?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-DLR": {
      "listen_mit_karte": 1,
-     "listen_gesamt": 602,
-     "anteil": 0.2,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
      "schnitt": 0.29,
      "hoechstzahl": null,
      "turniere": 1
@@ -9973,8 +10027,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 1,
-    "listen_gesamt": 602,
-    "anteil": 0.2,
+    "listen_gesamt": 736,
+    "anteil": 0.1,
     "schnitt": 0.29,
     "hoechstzahl": null
    },
@@ -9994,16 +10048,16 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_118_R_EN_LG.png",
    "preis": {
-    "eur": 0.05,
+    "eur": 0.04,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Stellar-Crown/Fan-Rotom-SCR118?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-DLR": {
      "listen_mit_karte": 1,
-     "listen_gesamt": 602,
-     "anteil": 0.2,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
      "schnitt": 0.17,
      "hoechstzahl": null,
      "turniere": 1
@@ -10011,8 +10065,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 1,
-    "listen_gesamt": 602,
-    "anteil": 0.2,
+    "listen_gesamt": 736,
+    "anteil": 0.1,
     "schnitt": 0.17,
     "hoechstzahl": null
    },
@@ -10032,10 +10086,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_116_R_EN_LG.png",
    "preis": {
-    "eur": 0.07,
+    "eur": 0.08,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution/Fighting-Gong-V1-MEG116?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -10073,7 +10127,7 @@
     "eur": 0.02,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Perfect-Order/Furfrou-POR067?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -10108,10 +10162,10 @@
    "ace": true,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_136_R_EN_LG.png",
    "preis": {
-    "eur": 0.47,
+    "eur": 0.51,
     "eur_niedrig": 0.07,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Stellar-Crown/Grand-Tree-SCR136?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -10149,7 +10203,7 @@
     "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Granite-Cave-DRI166?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -10187,7 +10241,7 @@
     "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Prismatic-Evolutions/Haban-Berry-PRE111?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -10222,10 +10276,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_149_R_EN_LG.png",
    "preis": {
-    "eur": 0.03,
+    "eur": 0.06,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Journey-Together/Iriss-Fighting-Spirit-V1-JTG149?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -10260,10 +10314,10 @@
    "ace": null,
    "bild": null,
    "preis": {
-    "eur": 0.07,
+    "eur": 0.09,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Surging-Sparks/Iron-Crown-SSP132?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -10298,10 +10352,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/WHT/WHT_045_R_EN_LG.png",
    "preis": {
-    "eur": 0.67,
+    "eur": 0.66,
     "eur_niedrig": 0.03,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/White-Flare/Jellicent-ex-V1-WHT045?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -10336,10 +10390,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_102_R_EN_LG.png",
    "preis": {
-    "eur": 0.37,
+    "eur": 0.38,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Jirachi-ex-V1-30C102?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -10363,6 +10417,44 @@
    ]
   },
   {
+   "name": "Kingambit",
+   "name_de": "Gladimperio",
+   "set": "ASC",
+   "nummer": "148",
+   "typ": "Stage 2",
+   "gruppe": "pokemon",
+   "gruppe_name": "Pokémon",
+   "gruppe_rang": 1,
+   "ace": null,
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_148_R_EN_LG.png",
+   "preis": {
+    "eur": 0.07,
+    "eur_niedrig": 0.02,
+    "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Ascended-Heroes/Kingambit-ASC148?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+    "stand": "2026-12-15T06:23:22.699220"
+   },
+   "je_meta": {
+    "TEF-DLR": {
+     "listen_mit_karte": 1,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
+     "schnitt": 0.07,
+     "hoechstzahl": null,
+     "turniere": 1
+    }
+   },
+   "gesamt": {
+    "listen_mit_karte": 1,
+    "listen_gesamt": 736,
+    "anteil": 0.1,
+    "schnitt": 0.07,
+    "hoechstzahl": null
+   },
+   "quellen": [
+    "online_api"
+   ]
+  },
+  {
    "name": "Lacey",
    "name_de": "Tara",
    "set": "SCR",
@@ -10374,10 +10466,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SCR/SCR_139_R_EN_LG.png",
    "preis": {
-    "eur": 0.02,
+    "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Stellar-Crown/Lacey-V1-SCR139?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -10412,10 +10504,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_120_R_EN_LG.png",
    "preis": {
-    "eur": 0.02,
+    "eur": 0.04,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution/Lt-Surges-Bargain-V1-MEG120?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -10450,10 +10542,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_158_R_EN_LG.png",
    "preis": {
-    "eur": 0.15,
+    "eur": 0.14,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Lucky-Helmet-TWM158?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -10491,7 +10583,7 @@
     "eur": 0.08,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution/Lunatone-MEG074?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -10526,10 +10618,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_172_R_EN_LG.png",
    "preis": {
-    "eur": 1.24,
-    "eur_niedrig": 0.19,
+    "eur": 1.27,
+    "eur_niedrig": 0.2,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Ascended-Heroes/Mega-Audino-ex-V1-ASC172?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -10567,7 +10659,7 @@
     "eur": 0.63,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Phantasmal-Flames/Mega-Diancie-ex-PFL041?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -10602,16 +10694,16 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_084_R_EN_LG.png",
    "preis": {
-    "eur": 0.64,
+    "eur": 0.63,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Phantasmal-Flames/Mega-Lopunny-ex-V1-PFL084?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-DLR": {
      "listen_mit_karte": 1,
-     "listen_gesamt": 602,
-     "anteil": 0.2,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
      "schnitt": 0.14,
      "hoechstzahl": null,
      "turniere": 1
@@ -10619,8 +10711,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 1,
-    "listen_gesamt": 602,
-    "anteil": 0.2,
+    "listen_gesamt": 736,
+    "anteil": 0.1,
     "schnitt": 0.14,
     "hoechstzahl": null
    },
@@ -10643,7 +10735,7 @@
     "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Chaos-Rising/Metang-V1-CRI060?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -10678,10 +10770,10 @@
    "ace": null,
    "bild": null,
    "preis": {
-    "eur": 0.21,
+    "eur": 0.18,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Black-Bolt/Minccino-V1-BLK075?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -10716,10 +10808,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_095_R_EN_LG.png",
    "preis": {
-    "eur": 0.29,
+    "eur": 0.28,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Twilight-Masquerade/Munkidori-TWM095?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -10754,10 +10846,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_079_R_EN_LG.png",
    "preis": {
-    "eur": 0.03,
+    "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Perfect-Order/Naveen-V1-POR079?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -10795,7 +10887,7 @@
     "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Pitch-Black/Pikipek-PBL066?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -10830,10 +10922,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SFA/SFA_063_R_EN_LG.png",
    "preis": {
-    "eur": 0.1,
+    "eur": 0.09,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Shrouded-Fable/Powerglass-V1-SFA063?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -10871,7 +10963,7 @@
     "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Rellor-DRI024?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -10906,10 +10998,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_023_R_EN_LG.png",
    "preis": {
-    "eur": 0.05,
+    "eur": 0.04,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Rellor-TEF023?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -10944,10 +11036,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_127_R_EN_LG.png",
    "preis": {
-    "eur": 0.11,
+    "eur": 0.12,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution/Risky-Ruins-MEG127?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -10985,7 +11077,7 @@
     "eur": 0.08,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Salvatore-V1-TEF160?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -11020,10 +11112,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_111_R_EN_LG.png",
    "preis": {
-    "eur": 0.87,
+    "eur": 0.96,
     "eur_niedrig": 0.1,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Temporal-Forces/Scizor-ex-V1-TEF111?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -11058,10 +11150,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_147_R_EN_LG.png",
    "preis": {
-    "eur": 0.61,
+    "eur": 0.65,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Surging-Sparks/Slaking-ex-V1-SSP147?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -11099,7 +11191,7 @@
     "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution/Solrock-MEG075?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -11134,10 +11226,10 @@
    "ace": null,
    "bild": null,
    "preis": {
-    "eur": 0.03,
+    "eur": 0.02,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Stevens-Carbink-DRI086?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -11172,10 +11264,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_187_R_EN_LG.png",
    "preis": {
-    "eur": 0.07,
+    "eur": 0.06,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Surging-Sparks/Surfer-V1-SSP187?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -11210,16 +11302,16 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DLR/DLR_088_R_EN_LG.png",
    "preis": {
-    "eur": 2.23,
-    "eur_niedrig": 0.97,
+    "eur": 2.06,
+    "eur_niedrig": 0.9,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Delta-Reign/Talonflame-ex-V1-DLR088?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-DLR": {
      "listen_mit_karte": 1,
-     "listen_gesamt": 602,
-     "anteil": 0.2,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
      "schnitt": 0.29,
      "hoechstzahl": null,
      "turniere": 1
@@ -11227,8 +11319,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 1,
-    "listen_gesamt": 602,
-    "anteil": 0.2,
+    "listen_gesamt": 736,
+    "anteil": 0.1,
     "schnitt": 0.29,
     "hoechstzahl": null
    },
@@ -11251,13 +11343,13 @@
     "eur": 0.06,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Delta-Reign/Tasty-Rice-Ball-DLR101?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-DLR": {
      "listen_mit_karte": 1,
-     "listen_gesamt": 602,
-     "anteil": 0.2,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
      "schnitt": 0.8,
      "hoechstzahl": null,
      "turniere": 1
@@ -11265,8 +11357,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 1,
-    "listen_gesamt": 602,
-    "anteil": 0.2,
+    "listen_gesamt": 736,
+    "anteil": 0.1,
     "schnitt": 0.8,
     "hoechstzahl": null
    },
@@ -11286,10 +11378,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_170_R_EN_LG.png",
    "preis": {
-    "eur": 0.07,
+    "eur": 0.06,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Team-Rockets-Archer-V1-DRI170?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -11324,16 +11416,16 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_174_R_EN_LG.png",
    "preis": {
-    "eur": 0.09,
+    "eur": 0.1,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Team-Rockets-Giovanni-V1-DRI174?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-DLR": {
      "listen_mit_karte": 1,
-     "listen_gesamt": 602,
-     "anteil": 0.2,
+     "listen_gesamt": 736,
+     "anteil": 0.1,
      "schnitt": 0.33,
      "hoechstzahl": null,
      "turniere": 1
@@ -11341,8 +11433,8 @@
    },
    "gesamt": {
     "listen_mit_karte": 1,
-    "listen_gesamt": 602,
-    "anteil": 0.2,
+    "listen_gesamt": 736,
+    "anteil": 0.1,
     "schnitt": 0.33,
     "hoechstzahl": null
    },
@@ -11365,7 +11457,7 @@
     "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Team-Rockets-Meowth-V1-DRI149?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -11400,10 +11492,10 @@
    "ace": null,
    "bild": null,
    "preis": {
-    "eur": 0.66,
+    "eur": 0.71,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Team-Rockets-Persian-ex-V1-DRI150?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -11441,7 +11533,7 @@
     "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Destined-Rivals/Team-Rockets-Venture-Bomb-DRI179?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -11479,7 +11571,7 @@
     "eur": 0.04,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Pitch-Black/Toucannon-V1-PBL068?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -11517,7 +11609,7 @@
     "eur": 0.03,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Pitch-Black/Trumbeak-PBL067?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -11555,7 +11647,7 @@
     "eur": 0.05,
     "eur_niedrig": 0.02,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Yveltal-30C100?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-30C": {
@@ -11590,10 +11682,10 @@
    "ace": null,
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SVP/SVP_198_R_EN_LG.png",
    "preis": {
-    "eur": 0.81,
+    "eur": 0.78,
     "eur_niedrig": 0.19,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/SV-Black-Star-Promos/Zacian-ex-SVP198?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {
@@ -11628,10 +11720,10 @@
    "ace": null,
    "bild": null,
    "preis": {
-    "eur": 0.66,
+    "eur": 0.67,
     "eur_niedrig": 0.1,
     "url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Ascended-Heroes/Zangoose-ex-ASC167?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
-    "stand": "2026-12-11T06:20:39.334791"
+    "stand": "2026-12-15T06:23:22.699220"
    },
    "je_meta": {
     "TEF-PBL": {

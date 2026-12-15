@@ -2,7 +2,7 @@
  "_meta": {
   "beschreibung": "Karten ohne internationalen Druck fuer TCG Showdown, inoffizielle englische Uebersetzung von limitlesstcg.com (cards/jp, translate=en). Erzeugt von scripts/showdown_jp_karten.py.",
   "quelle": "https://limitlesstcg.com/cards/jp/<SET>/<NR>?translate=en",
-  "anzahl": 9,
+  "anzahl": 10,
   "fehlend": []
  },
  "karten": [
@@ -154,6 +154,19 @@
    "cardType": "trainer",
    "trainerType": "supporter",
    "effect": "During this turn, attacks used by your Mega Evolution Pokémon ex do 20 more damage to your opponent's Active Pokémon for each Prize card they have already taken.",
+   "manual": true
+  },
+  {
+   "id": "jp-m7-fighting-arena-78",
+   "name": "Fighting Arena",
+   "setCode": "M7",
+   "number": "78",
+   "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_78_R_JP_LG.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "trainer",
+   "trainerType": "stadium",
+   "effect": "Once during each player's turn, they may heal 20 damage from each of their Pokémon in play that doesn't have a Rule Box.",
    "manual": true
   },
   {

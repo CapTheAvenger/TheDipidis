@@ -3,12 +3,12 @@
     "urlPrefix": "https://r2.limitlesstcg.net/pokemon/gen9/",
     "urlSuffix": ".png",
     "description": "Maps current-meta archetype names to the sequence of Pokémon species/form identifiers that identify them visually. The helper getArchetypeIconUrls() resolves each array entry into a Limitless R2 icon URL. Add new archetypes or fix guesses as they surface; broken URLs are handled gracefully by the img onerror fallback in the UI.",
-    "lastScrapedAt": "2026-12-11T06:24:57",
-    "lastScrapedCount": 148,
+    "lastScrapedAt": "2026-12-15T06:27:23",
+    "lastScrapedCount": 149,
     "lastBackfilledAt": "2026-05-05T13:19:27",
     "lastBackfillCount": 342,
     "lastHarvestedFrom": "city_league_archetype_scraper",
-    "lastHarvestedAt": "2026-12-11T06:18:04"
+    "lastHarvestedAt": "2026-12-15T06:20:47"
   },
   "archetypes": {
     "Dragapult": [
@@ -2670,6 +2670,69 @@
     "Mega Kangaskhan Mega Absol-Z": [
       "kangaskhan-mega",
       "absol-mega-z"
+    ],
+    "Mega Kangaskhan Mega Golurk": [
+      "kangaskhan-mega",
+      "golurk-mega"
+    ],
+    "Mega Audino Mega Absol-Z": [
+      "audino-mega",
+      "absol-mega-z"
+    ],
+    "Cacturne Dudunsparce": [
+      "cacturne",
+      "dudunsparce"
+    ],
+    "Rillaboom": [
+      "rillaboom"
+    ],
+    "Mega Kangaskhan Beheeyem": [
+      "kangaskhan-mega",
+      "beheeyem"
+    ],
+    "Persian Rotom-Fan": [
+      "persian",
+      "rotom-fan"
+    ],
+    "Mega Manectric Kilowattrel": [
+      "manectric-mega",
+      "kilowattrel"
+    ],
+    "Dragapult Rabsca": [
+      "dragapult",
+      "rabsca"
+    ],
+    "Mega Kangaskhan Munkidori": [
+      "kangaskhan-mega",
+      "munkidori"
+    ],
+    "Dudunsparce Noctowl": [
+      "dudunsparce",
+      "noctowl"
+    ],
+    "Zacian-Crowned Mega Lucario-Z": [
+      "zacian-crowned",
+      "lucario-mega-z"
+    ],
+    "Dusknoir Meowth": [
+      "dusknoir",
+      "meowth"
+    ],
+    "Machamp Hawlucha": [
+      "machamp",
+      "hawlucha"
+    ],
+    "Igglybuff Chingling": [
+      "igglybuff",
+      "chingling"
+    ],
+    "Alakazam Greninja": [
+      "alakazam",
+      "greninja"
+    ],
+    "Mega Kangaskhan Flareon": [
+      "kangaskhan-mega",
+      "flareon"
     ]
   }
 }

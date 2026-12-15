@@ -158,12 +158,34 @@ def _repo_data_dir() -> str:
 
 
 # ── Tournament listing ──────────────────────────────────────────────
-def _fetch_listing_page(format_filter: str, page: int) -> List[Dict[str, Any]]:
-    """Pull one page of completed tournaments. Each entry:
-       { 'id': '69e..', 'date': datetime|None, 'players': int }"""
-    params = {"game": "PTCG", "format": _normalize_format(format_filter)}
+# SPIELFORMAT DER TURNIERLISTE (FE-88-Nebenbefund, gemessen 15.12.2026).
+#
+# Der Parameter `format` der Liste /tournaments/completed nimmt das
+# SPIELFORMAT (STANDARD, EXPANDED, SS, SM, ... — so steht es im Auswahlfeld
+# der Seite), kein Set-Kuerzel. Bis heute ging hier das Set-Kuerzel hinein
+# ("dlr"); Limitless kennt das nicht und liefert dann ALLE Formate. Dass
+# trotzdem nur Standard ankam, war Zufall: grosse Online-Turniere sind fast
+# immer Standard. Am 13.12.2026 kam "The Seville Series - SVI-ASC" (Format
+# RMGP, 383 Spieler) durch und schrieb 17 Altformat-Decks (Gardevoir,
+# Gholdengo, Roaring Moon, Future Hands ...) als DLR in die Top-8-Datei.
+# Gegenprobe in Chrome: ?format=dlr zeigt Seville, ?format=STANDARD nicht.
+# Das Set-Kuerzel bleibt das ETIKETT der Zeilen (source_format).
+LISTING_SPIELFORMAT = "STANDARD"
+
+
+def _listing_params(page: int, spielformat: str = LISTING_SPIELFORMAT) -> Dict[str, str]:
+    params = {"game": "PTCG", "format": (spielformat or LISTING_SPIELFORMAT).strip().upper()}
     if page > 1:
         params["page"] = str(page)
+    return params
+
+
+def _fetch_listing_page(format_filter: str, page: int) -> List[Dict[str, Any]]:
+    """Pull one page of completed STANDARD tournaments. Each entry:
+       { 'id': '69e..', 'date': datetime|None, 'players': int }
+    format_filter ist nur noch das Etikett (Set-Kuerzel); gefiltert wird
+    nach dem Spielformat, siehe LISTING_SPIELFORMAT."""
+    params = _listing_params(page)
     url = f"{BASE_URL}{LISTING_PATH}?{urllib.parse.urlencode(params)}"
     logger.debug("Listing fetch: %s", url)
     soup = fetch_page_bs4(url)

@@ -240,7 +240,7 @@ describe('Konto: Reverse ist ein eigener Zaehler', () => {
     it('geschrieben wird collectionReverseCounts, per FieldPath', () => {
         const add = schneideFunktion(FC, 'addReverseToCollection');
         assert.match(add, /countFieldRef\('collectionReverseCounts', cardId\)/);
-        assert.match(add, /vorher >= 4/);
+        assert.match(add, /vorher >= SAMMLUNG_MAX/);
     });
     it('geladen, beim Abmelden geleert und beim Zuruecksetzen mitgeleert', () => {
         assert.match(FG, /window\.userCollectionReverseCounts = new Map\(Object\.entries\(flattenCountsObject\(data\.collectionReverseCounts \|\| \{\}\)\)\)/);

@@ -93,3 +93,20 @@ describe('FE-90: eingebaut', () => {
         assert.doesNotMatch(q, /abx-vert-tabelle/);
     });
 });
+
+describe('FE-91: Zahl eintippen, Spielbox im Fenster', () => {
+    const q = ohneKommentare(QUELLE);
+    it('jeder Zaehler hat ein Zahlenfeld, das die Zahl direkt setzt', () => {
+        assert.match(q, /<input type="number" class="abx-z-zahl"/);
+        assert.match(q, /onchange="ArchetypBox\._fzSetzen\(/);
+        assert.match(q, /window\.sammlungZahlSetzen\(sammlungsSchluessel\(x, k\), ziel, rev \? 'reverse' : 'normal'\)/);
+    });
+    it('Box: aus der eingetippten Zahl wird die Differenz zum jetzigen Stand', () => {
+        assert.match(q, /druckVariante\(fenster\.liste, i, rev \? 'r' : 'n', ziel - jetzt\)/);
+    });
+    it('das Fenster nimmt die Spielbox dazu und nennt sie zuerst', () => {
+        assert.match(q, /sb = spielboxBereitstellen\(\)/);
+        assert.match(q, /return \(sb \? \[sb\] : \[\]\)\.concat\(boxen\)/);
+        assert.match(q, /\(istAutoSpielbox\(b\.box\) \? 1 : 0\) - \(istAutoSpielbox\(a\.box\) \? 1 : 0\)/);
+    });
+});

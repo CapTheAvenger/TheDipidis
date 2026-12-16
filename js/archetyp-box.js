@@ -3087,16 +3087,33 @@
         return (window.userCollectionReverseCounts && window.userCollectionReverseCounts.get(schluessel)) || 0;
     }
 
+    /* FE-91 (Hausi 16.12.2026: „die Spielbox ist die, die ich als erstes
+       befüllen möchte“): das Fenster kennt auch die Spielbox hinter „Alle
+       Standard-Karten“ (`autoBox`, nie in `boxen`) — und nennt sie zuerst. */
+    function fensterBoxen() {
+        let sb = null;
+        try { sb = spielboxBereitstellen(); } catch (_) { sb = null; }
+        return (sb ? [sb] : []).concat(boxen);
+    }
+    function fensterEintraege() {
+        const alle = [];
+        fensterBoxen().forEach(function (b) { (b.karten || []).forEach(function (roh) { alle.push({ box: b, k: roh }); }); });
+        return alle;
+    }
+    function fensterName(b) {
+        return istAutoSpielbox(b) ? tx('abx.spielboxChip', null, 'Spielbox') : nameVon(b);
+    }
+    function spielboxZuerst(g) {
+        if (g) g.teile.sort(function (a, b) { return (istAutoSpielbox(b.box) ? 1 : 0) - (istAutoSpielbox(a.box) ? 1 : 0); });
+        return g;
+    }
+
     /** Alle Boxen, nicht gefiltert: das Fenster kennt jede Box, in die die Karte gehoert. */
     function gruppeVon(id) {
-        const alle = [];
-        boxen.forEach(function (b) { (b.karten || []).forEach(function (roh) { alle.push({ box: b, k: roh }); }); });
-        return zusammenfassen(alle).find(function (g) { return g.id === id; }) || null;
+        return spielboxZuerst(zusammenfassen(fensterEintraege()).find(function (g) { return g.id === id; }) || null);
     }
     function gruppeMitTeil(boxId, kartenIdInBox) {
-        const alle = [];
-        boxen.forEach(function (b) { (b.karten || []).forEach(function (roh) { alle.push({ box: b, k: roh }); }); });
-        return zusammenfassen(alle).find(function (g) {
+        return zusammenfassen(fensterEintraege()).find(function (g) {
             return g.teile.some(function (t) { return t.box.id === boxId && t.k.id === kartenIdInBox; });
         }) || null;
     }
@@ -3118,7 +3135,9 @@
         return '<span class="abx-z' + (istReverse ? ' is-rev' : '') + (gesperrt ? ' is-aus' : '') + '"><i>' + esc(label) + '</i>'
             + '<button type="button" ' + (gesperrt ? 'disabled ' : '') + 'onclick="ArchetypBox._fz(' + a + ',-1)" aria-label="'
             + esc(label + ' ' + tx('abx.zWeniger', null, 'weniger')) + '">−</button>'
-            + '<b aria-live="polite">' + esc(wert) + '</b>'
+            + '<input type="number" class="abx-z-zahl" inputmode="numeric" min="0" max="' + (art === 's' ? 999 : MAX_ANZAHL) + '" value="' + esc(wert) + '"'
+            + (gesperrt ? ' disabled' : '') + ' onchange="ArchetypBox._fzSetzen(' + a + ',this.value)" onfocus="this.select()" aria-label="'
+            + esc(label + ' ' + tx('abx.zAnzahl', null, 'Anzahl')) + '">'
             + '<button type="button" ' + (gesperrt ? 'disabled ' : '') + 'onclick="ArchetypBox._fz(' + a + ',1)" aria-label="'
             + esc(label + ' ' + tx('abx.zMehr', null, 'mehr')) + '">+</button></span>';
     }
@@ -3150,10 +3169,10 @@
             ? '<label class="abx-fenster-boxwahl">' + esc(tx('abx.fensterBox', null, 'Box')) + ' <select onchange="ArchetypBox._fBox(this.value)">'
                 + g.teile.map(function (x) {
                     return '<option value="' + esc(x.box.id) + '"' + (x.box.id === fenster.boxId ? ' selected' : '') + '>'
-                        + esc(nameVon(x.box) + ' · ' + x.drin + '/' + (x.soll > 0 ? x.soll : '–')) + '</option>';
+                        + esc(fensterName(x.box) + ' · ' + x.drin + '/' + (x.soll > 0 ? x.soll : '–')) + '</option>';
                 }).join('') + '</select></label>'
             : '';
-        const summe = '<div class="abx-fenster-summe"><span>' + esc(tx('abx.fensterInBox', { box: nameVon(t.box), n: boxDrin, soll: t.soll > 0 ? t.soll : '–' },
+        const summe = '<div class="abx-fenster-summe"><span>' + esc(tx('abx.fensterInBox', { box: fensterName(t.box), n: boxDrin, soll: t.soll > 0 ? t.soll : '–' },
                 'In „{box}“: {n} von {soll}')) + '</span><span class="' + (boxOffen ? 'is-offen' : 'is-ok') + '">'
             + esc(boxOffen ? tx('abx.fensterOffen', { n: boxOffen }, '{n} offen') : tx('abx.fensterKomplett', null, 'komplett ✓')) + '</span></div>';
         const drucke = liste.map(function (x, i) {
@@ -3218,6 +3237,25 @@
             return;
         }
         const neu = druckVariante(fenster.liste, i, rev ? 'r' : 'n', delta);
+        aendern(fenster.boxId, function (b) { return druckeSetzen(b, fenster.kartenId, neu); });
+        fensterZeichnen();
+    }
+
+    /** FE-91: Zahl direkt eintragen (Eingabefeld im Zaehler). */
+    function fensterZahlSetzen(art, i, rev, wert) {
+        if (!fenster || !fenster.liste || !fenster.liste[i]) return;
+        const ziel = Math.max(0, Math.floor(Number(String(wert).replace(',', '.'))) || 0);
+        const x = fenster.liste[i];
+        if (art === 's') {
+            const g = gruppeVon(fenster.id);
+            const k = g && normiert((g.teile.find(function (t) { return t.box.id === fenster.boxId; }) || g.teile[0]).k);
+            if (!k || typeof window.sammlungZahlSetzen !== 'function') return;
+            window.sammlungZahlSetzen(sammlungsSchluessel(x, k), ziel, rev ? 'reverse' : 'normal');
+            fensterZeichnen();
+            return;
+        }
+        const jetzt = rev ? (x.r || 0) : (x.n - (x.r || 0));
+        const neu = druckVariante(fenster.liste, i, rev ? 'r' : 'n', ziel - jetzt);
         aendern(fenster.boxId, function (b) { return druckeSetzen(b, fenster.kartenId, neu); });
         fensterZeichnen();
     }
@@ -3783,6 +3821,7 @@
         reinlegen: reinlegenKarte,
         alleReinlegen: alleReinlegen,
         _fz: fensterZaehler,
+        _fzSetzen: fensterZahlSetzen,
         _fBox: fensterBoxWaehlen,
         _artwork: artworkWaehlen,
         entfernen: entfernenKarte,

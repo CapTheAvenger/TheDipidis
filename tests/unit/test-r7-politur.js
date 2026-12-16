@@ -204,7 +204,7 @@ describe('FE-44: Meta Call merkt „Mein Deck"', () => {
 describe('FE-48 und UI-86', () => {
     it('der Sammlungsknopf traegt das Kistensymbol, der Deckknopf nicht', () => {
         const Q = ohne(roh('js/firebase-collection.js'));
-        assert.match(Q, /const collLabel\s*= ownedCount > 0 \? `\\u\{1F4E6\} \$\{ownedCount\}\/4` : '\\u\{1F4E6\}\+';/);
+        assert.match(Q, /const collLabel\s*= ownedCount > 0 \? `\\u\{1F4E6\} \$\{ownedCount\}×` : '\\u\{1F4E6\}\+';/);
     });
     it('die Heatmap-Legende ordnet 45 genau einer Stufe zu, wie die Zelle', () => {
         const Q = roh('js/app-current-meta.js');

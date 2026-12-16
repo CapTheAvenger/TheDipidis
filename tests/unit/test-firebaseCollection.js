@@ -121,8 +121,10 @@ function baue(opts = {}) {
         funktion('countFieldRef'),
         funktion('fcText'),
         funktion('requireSignIn'),
+        QUELLE.match(/const SAMMLUNG_MAX = \d+;/)[0],
         funktion('addToCollection'),
         funktion('removeFromCollection'),
+        funktion('sammlungZahlSetzen'),
     ].join('\n'), kasten);
 
     kasten._w = window;
@@ -181,10 +183,10 @@ describe('addToCollection — eine Karte in die Sammlung legen', () => {
         assert.equal(F._w.userCollectionCounts.get('Iono|PAL|185'), 3);
     });
 
-    it('bei vier Kopien ist Schluss — kein Schreibvorgang, aber eine Meldung', async () => {
-        const F = baue({ bestand: { 'Iono|PAL|185': 4 } });
+    it('bei SAMMLUNG_MAX (999) ist Schluss — kein Schreibvorgang, aber eine Meldung (FE-91: vorher 4)', async () => {
+        const F = baue({ bestand: { 'Iono|PAL|185': 999 } });
         await F.addToCollection('Iono|PAL|185');
-        assert.equal(F._w.userCollectionCounts.get('Iono|PAL|185'), 4);
+        assert.equal(F._w.userCollectionCounts.get('Iono|PAL|185'), 999);
         assert.equal(F._protokoll.schreibvorgaenge.length, 0);
         assert.equal(F._protokoll.meldungen.length, 1);
         assert.equal(F._protokoll.meldungen[0].art, 'info');
@@ -337,8 +339,8 @@ describe('removeFromCollection — eine Karte wieder herausnehmen', () => {
     it('die Meldung nennt die verbleibende Zahl bzw. sagt "entfernt"', async () => {
         const F1 = baue({ bestand: { 'Iono|PAL|185': 3 } });
         await F1.removeFromCollection('Iono|PAL|185');
-        assert.ok(/2\/4/.test(F1._protokoll.meldungen[0].text),
-            'erwartet "2/4", bekommen: ' + F1._protokoll.meldungen[0].text);
+        assert.ok(/Sammlung: 2 Exemplare/.test(F1._protokoll.meldungen[0].text),
+            'erwartet "Sammlung: 2 Exemplare", bekommen: ' + F1._protokoll.meldungen[0].text);
 
         const F2 = baue({ bestand: { 'Iono|PAL|185': 1 } });
         await F2.removeFromCollection('Iono|PAL|185');
@@ -351,5 +353,52 @@ describe('removeFromCollection — eine Karte wieder herausnehmen', () => {
         await F.removeFromCollection('Iono|PAL|185');
         assert.equal(F._w.userCollection.size, 0);
         assert.equal(F._w.userCollectionCounts.size, 0);
+    });
+});
+
+
+// ══════════════════════════════════════════════════════════════════
+// FE-91 (16.12.2026, Hausi): die Sammlung hat keine Playset-Grenze mehr.
+describe('FE-91: Sammlung ohne 4er-Grenze, Zahl direkt setzen', () => {
+    it('die fuenfte Kopie wird gezaehlt', async () => {
+        const F = baue({ bestand: { 'Celebi|MEG|12': 4 } });
+        await F.addToCollection('Celebi|MEG|12');
+        assert.equal(F._w.userCollectionCounts.get('Celebi|MEG|12'), 5);
+        assert.equal(F._protokoll.schreibvorgaenge.length, 1);
+    });
+
+    it('die Zahl laesst sich direkt setzen — 50 Stueck', () => {
+        const F = baue({ bestand: { 'Celebi|MEG|12': 4 } });
+        F.sammlungZahlSetzen('Celebi|MEG|12', 50, 'normal');
+        assert.equal(F._w.userCollectionCounts.get('Celebi|MEG|12'), 50);
+        const args = F._protokoll.schreibvorgaenge[0].args;
+        assert.equal(args[args.length - 1], 50);
+    });
+
+    it('0 entfernt die Karte aus der Sammlung', () => {
+        const F = baue({ bestand: { 'Celebi|MEG|12': 3 } });
+        F.sammlungZahlSetzen('Celebi|MEG|12', 0, 'normal');
+        assert.equal(F._w.userCollectionCounts.has('Celebi|MEG|12'), false);
+        assert.equal(F._w.userCollection.has('Celebi|MEG|12'), false);
+    });
+
+    it('Reverse geht in den eigenen Zaehler', () => {
+        const F = baue({});
+        F.sammlungZahlSetzen('Celebi|MEG|12', 7, 'reverse');
+        assert.equal(F._w.userCollectionReverseCounts.get('Celebi|MEG|12'), 7);
+        assert.equal(F._w.userCollectionCounts.has('Celebi|MEG|12'), false);
+    });
+
+    it('lehnt der Server ab, kommt der alte Stand zurueck', async () => {
+        const F = baue({ bestand: { 'Celebi|MEG|12': 4 }, schreibfehler: true });
+        F.sammlungZahlSetzen('Celebi|MEG|12', 50, 'normal');
+        await ruhe();
+        assert.equal(F._w.userCollectionCounts.get('Celebi|MEG|12'), 4);
+    });
+
+    it('Tippfehler werden gedeckelt, nicht unendlich', () => {
+        const F = baue({});
+        F.sammlungZahlSetzen('Celebi|MEG|12', 123456, 'normal');
+        assert.equal(F._w.userCollectionCounts.get('Celebi|MEG|12'), 999);
     });
 });

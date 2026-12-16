@@ -272,7 +272,16 @@
 .abx-z { display: inline-flex; align-items: center; gap: 2px; padding: 2px; border: 1px solid var(--line); border-radius: 999px; font-size: var(--fs-xs); }
 .abx-z i { font-style: normal; font-weight: 700; padding: 0 4px 0 6px; white-space: nowrap; color: var(--ink-2); }
 .abx-z.is-rev i { color: var(--brand); }
-.abx-z b { min-width: 18px; text-align: center; font-size: var(--fs-sm); }
+.abx-z .abx-z-zahl {
+    width: 3.2em; min-width: 0; min-height: 36px; padding: 0 2px;
+    border: 1px solid transparent; border-radius: var(--r-sm);
+    background: transparent; color: var(--ink);
+    font: inherit; font-size: 16px; font-weight: 800; text-align: center;
+    -moz-appearance: textfield; appearance: textfield;
+}
+.abx-z .abx-z-zahl::-webkit-outer-spin-button, .abx-z .abx-z-zahl::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.abx-z .abx-z-zahl:hover { border-color: var(--line); }
+.abx-z .abx-z-zahl:focus { border-color: var(--brand); background: var(--surface-1); outline: none; }
 .abx-z button { width: 36px; height: 36px; border: 0; border-radius: 999px; background: var(--surface-2); color: var(--ink); font-weight: 800; font-size: 16px; cursor: pointer; }
 .abx-z button:disabled { cursor: not-allowed; }
 .abx-z.is-aus { opacity: 0.45; }

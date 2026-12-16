@@ -279,13 +279,19 @@ function requireSignIn() {
 }
 window.requireSignIn = requireSignIn;
 
+/* FE-91 (16.12.2026, Hausi): die Sammlung zaehlt, was zu Hause liegt —
+   „wenn ich 50 Kopien von der Karte zu Hause habe, dann soll ich eintragen,
+   dass ich 50 habe“. Die alte Grenze 4 (Playset) gilt nur noch fuer Decks,
+   Wunsch- und Tauschliste. 999 faengt Tippfehler ab. */
+const SAMMLUNG_MAX = 999;
+
 async function addToCollection(cardId) {
   if (!requireSignIn()) return;
   const user = auth.currentUser;
 
   const currentCount = window.userCollectionCounts ? (window.userCollectionCounts.get(cardId) || 0) : 0;
-  if (currentCount >= 4) {
-    showNotification(fcText('notif.maxCopiesPlayset', 'Maximum 4 copies per card (playset)'), 'info');
+  if (currentCount >= SAMMLUNG_MAX) {
+    showNotification(getLang() === 'de' ? `Höchstens ${SAMMLUNG_MAX} je Karte` : `Maximum ${SAMMLUNG_MAX} per card`, 'info');
     return;
   }
 
@@ -302,8 +308,8 @@ async function addToCollection(cardId) {
     window.userCollectionCounts.set(cardId, newCount);
     updateCardUI(cardId);
     showNotification(getLang() === 'de'
-      ? `Zur Sammlung hinzugefügt (${newCount}/4)`
-      : `Added to collection (${newCount}/4)`, 'success');
+      ? `Zur Sammlung hinzugefügt (${newCount}×)`
+      : `Added to collection (${newCount}×)`, 'success');
 
     db.collection('users').doc(user.uid).update(
       'collection', firebase.firestore.FieldValue.arrayUnion(cardId),
@@ -403,14 +409,14 @@ async function addReverseToCollection(cardId) {
   const zaehler = _reverseZaehler();
   const vorher = zaehler.get(cardId) || 0;
   const de = getLang() === 'de';
-  if (vorher >= 4) {
-    showNotification(de ? 'Höchstens 4 Reverse Holo je Karte' : 'Maximum 4 reverse holos per card', 'info');
+  if (vorher >= SAMMLUNG_MAX) {
+    showNotification(de ? `Höchstens ${SAMMLUNG_MAX} Reverse Holo je Karte` : `Maximum ${SAMMLUNG_MAX} reverse holos per card`, 'info');
     return;
   }
   const neu = vorher + 1;
   zaehler.set(cardId, neu);
   _reverseNachAenderung();
-  showNotification(de ? `Reverse Holo in der Sammlung (${neu}/4)` : `Reverse holo added (${neu}/4)`, 'success');
+  showNotification(de ? `Reverse Holo in der Sammlung (${neu}×)` : `Reverse holo added (${neu}×)`, 'success');
   db.collection('users').doc(user.uid).update(
     countFieldRef('collectionReverseCounts', cardId), neu
   ).catch(err => {
@@ -442,11 +448,51 @@ async function removeReverseFromCollection(cardId) {
   }
   _reverseNachAenderung();
   showNotification(de
-    ? (neu > 0 ? `Reverse Holo: ${neu}/4` : 'Reverse Holo aus der Sammlung entfernt')
-    : (neu > 0 ? `Reverse holo: ${neu}/4` : 'Reverse holo removed'), 'success');
+    ? (neu > 0 ? `Reverse Holo: ${neu}×` : 'Reverse Holo aus der Sammlung entfernt')
+    : (neu > 0 ? `Reverse holo: ${neu}×` : 'Reverse holo removed'), 'success');
 }
 window.addReverseToCollection = addReverseToCollection;
 window.removeReverseFromCollection = removeReverseFromCollection;
+
+/**
+ * FE-91: die Zahl direkt setzen (Eingabefeld im Kartenfenster der
+ * Archetyp-Box). art 'normal' → collectionCounts (+ Liste `collection`),
+ * 'reverse' → collectionReverseCounts. 0 entfernt den Eintrag. Oertlich
+ * zuerst; lehnt der Server ab, kommt der alte Stand zurueck.
+ */
+function sammlungZahlSetzen(cardId, ziel, art) {
+  if (!requireSignIn()) return false;
+  const user = auth.currentUser;
+  const reverse = art === 'reverse';
+  const n = Math.max(0, Math.min(SAMMLUNG_MAX, Math.floor(Number(ziel)) || 0));
+  if (reverse && !(window.userCollectionReverseCounts instanceof Map)) window.userCollectionReverseCounts = new Map();
+  if (!reverse && !window.userCollectionCounts) window.userCollectionCounts = new Map();
+  const zaehler = reverse ? window.userCollectionReverseCounts : window.userCollectionCounts;
+  const vorher = zaehler.get(cardId) || 0;
+  if (n === vorher) return true;
+  const feld = reverse ? 'collectionReverseCounts' : 'collectionCounts';
+  const anwenden = function (wert) {
+    if (wert > 0) zaehler.set(cardId, wert); else zaehler.delete(cardId);
+    if (!reverse && window.userCollection) {
+      if (wert > 0) window.userCollection.add(cardId); else window.userCollection.delete(cardId);
+    }
+    if (typeof updateCardUI === 'function') updateCardUI(cardId);
+  };
+  anwenden(n);
+  const args = n > 0
+    ? (reverse ? [countFieldRef(feld, cardId), n]
+               : ['collection', firebase.firestore.FieldValue.arrayUnion(cardId), countFieldRef(feld, cardId), n])
+    : (reverse ? [countFieldRef(feld, cardId), firebase.firestore.FieldValue.delete()]
+               : ['collection', firebase.firestore.FieldValue.arrayRemove(cardId), countFieldRef(feld, cardId), firebase.firestore.FieldValue.delete()]);
+  const ref = db.collection('users').doc(user.uid);
+  ref.update.apply(ref, args).catch(function (err) {
+    console.error('[collection] set failed, reverting:', err);
+    anwenden(vorher);
+    showNotification(getLang() === 'de' ? 'Konnte nicht gespeichert werden' : 'Could not be saved', 'error');
+  });
+  return true;
+}
+window.sammlungZahlSetzen = sammlungZahlSetzen;
 
 // Remove card from collection (decrement count)
 async function removeFromCollection(cardId) {
@@ -474,8 +520,8 @@ async function removeFromCollection(cardId) {
 
     updateCardUI(cardId);
     showNotification(getLang() === 'de'
-      ? (newCount > 0 ? `Sammlung: ${newCount}/4 Exemplare` : 'Aus Sammlung entfernt')
-      : (newCount > 0 ? `Collection: ${newCount}/4 copies` : 'Removed from collection'), 'success');
+      ? (newCount > 0 ? `Sammlung: ${newCount} Exemplare` : 'Aus Sammlung entfernt')
+      : (newCount > 0 ? `Collection: ${newCount} copies` : 'Removed from collection'), 'success');
 
     // Update collection display and stats — preserve any active search
     // filter the user has in #collection-search (see addToCollection).
@@ -1547,7 +1593,7 @@ function updateCollectionUI(searchFilter = '', filterMode = '') {
             <img src="${safeImageAttr}" alt="${safeNameHtml}" style="width: 100%; display: block; cursor: pointer;" loading="lazy" decoding="async" onerror="if(!this.dataset.retried){this.dataset.retried='1';var s=this.src;this.src='';setTimeout(()=>{this.src=s;},3000);}" onclick="showImageView('${safeImageJs}', '${safeNameJs}', '${escapeJsSingleQuoted(card.cardmarket_url || '')}', '${escapeJsSingleQuoted(cardSet || '')}', '${escapeJsSingleQuoted(cardNumber || '')}')">
             <div style="position: absolute; top: 5px; left: 5px; background: #377e39; color: white; min-width: 25px; height: 25px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: bold; box-shadow: 0 2px 8px rgba(0,0,0,0.3); padding: 0 4px;" title="${ownedCount}x owned">${ownedCount}x</div>
             <div style="position: absolute; top: 5px; right: 5px; display: flex; gap: 4px;">
-              <button onclick="addToCollection('${safeCardIdJs}')" style="background: var(--solid-ok); color: white; border: none; width: 26px; height: 26px; border-radius: 50%; cursor: pointer; font-size: 16px; font-weight: bold; box-shadow: 0 2px 8px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center;" title="Add copy (${ownedCount}/4)">+</button>
+              <button onclick="addToCollection('${safeCardIdJs}')" style="background: var(--solid-ok); color: white; border: none; width: 26px; height: 26px; border-radius: 50%; cursor: pointer; font-size: 16px; font-weight: bold; box-shadow: 0 2px 8px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center;" title="Add copy (${ownedCount})">+</button>
               <button onclick="removeFromCollection('${safeCardIdJs}')" style="background: var(--solid-bad); color: white; border: none; width: 26px; height: 26px; border-radius: 50%; cursor: pointer; font-size: 16px; font-weight: bold; box-shadow: 0 2px 8px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center;" title="${getLang()==='de' ? 'Eine Kopie entfernen' : 'Remove copy'}">−</button>
             </div>
             <div style="padding: 8px; background: var(--surface-1);">
@@ -3093,7 +3139,7 @@ function updateDecksUI(offenHalten) {
         // FE-48 (03.10.2026, Tiefenanalyse F-16): zwei gleich aussehende „+"
         // nebeneinander (Deck-Anzahl und Sammlung). Der Sammlungsknopf traegt
         // jetzt das Kistensymbol, auch solange noch keine Kopie da ist.
-        const collLabel       = ownedCount > 0 ? `\u{1F4E6} ${ownedCount}/4` : '\u{1F4E6}+';
+        const collLabel       = ownedCount > 0 ? `\u{1F4E6} ${ownedCount}×` : '\u{1F4E6}+';
         const collOwnedClass  = isOwned ? ' my-deck-card-btn--coll-owned' : '';
         const collTinyClass   = ownedCount > 0 ? ' my-deck-card-btn--coll-tiny' : '';
         const wishOnClass     = isWishlisted ? ' my-deck-card-btn--wish-on' : '';

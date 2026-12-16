@@ -319,7 +319,7 @@ function _runIntlIdMigration(userId) {
 
     var correctId = (card.name || card.name_en || '') + '|' + (card.set || '') + '|' + (card.number || '');
     var qty = window.userCollectionCounts ? (window.userCollectionCounts.get(brokenId) || 1) : 1;
-    qty = Math.min(qty, 4);
+    // FE-91: die Sammlung hat keine Playset-Grenze mehr — beim Umziehen nichts kappen.
 
     console.log('[Collection] Migrating:', brokenId, '→', correctId);
 

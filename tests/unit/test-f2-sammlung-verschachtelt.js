@@ -124,6 +124,7 @@ function baue(opts = {}) {
     };
     vm.createContext(kasten);
     vm.runInContext([
+        QUELLE.match(/const SAMMLUNG_MAX = \d+;/)[0],
         funktion('countFieldRef'),
         funktion('fcText'),
         funktion('requireSignIn'),

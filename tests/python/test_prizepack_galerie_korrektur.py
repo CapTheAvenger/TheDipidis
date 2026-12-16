@@ -105,3 +105,41 @@ def test_beide_wege_wenden_die_korrektur_an():
     ohne = re.sub(r"#[^\n]*", "", src)
     main = ohne[ohne.index("def main("):]
     assert main.count("galerie_korrigieren(rows)") == 2
+
+
+# FE-96 (16.12.2026): falsches Setkuerzel der offiziellen Liste (SHF statt SFA).
+_DB = {("SFA", "2"): "Galvantula", ("SHF", "2"): "Yanmega", ("SHF", "5"): "Rowlet", ("SFA", "5"): "Cherubi"}
+_KORR = {"setcode_ersatz": {"_beleg": "x", "SHF": "SFA"}}
+
+
+def _z(sc, nr, name):
+    return {"series": "7", "gallery_number": "1", "set_code": sc, "set_number": nr, "name_en": name}
+
+
+def test_fe96_kuerzel_wird_berichtigt_wenn_der_name_nur_unter_dem_ersatz_passt():
+    rows, n = B.setcode_berichtigen([_z("SHF", "2", "Galvantula")], _KORR, _DB)
+    assert n == 1 and rows[0]["set_code"] == "SFA"
+
+
+def test_fe96_passt_der_name_unter_dem_original_bleibt_es():
+    rows, n = B.setcode_berichtigen([_z("SHF", "5", "Rowlet")], _KORR, _DB)
+    assert n == 0 and rows[0]["set_code"] == "SHF"
+
+
+def test_fe96_passt_er_nirgends_wird_nicht_geraten():
+    rows, n = B.setcode_berichtigen([_z("SHF", "9", "Dusclops")], _KORR, _DB)
+    assert n == 0 and rows[0]["set_code"] == "SHF"
+
+
+def test_fe96_der_ersatz_steht_benannt_in_den_daten():
+    assert KORR["setcode_ersatz"]["SHF"] == "SFA"
+    assert KORR["setcode_ersatz"]["_beleg"]
+
+
+def test_fe96_alle_sieben_shf_zeilen_der_serie_7_passen_unter_sfa():
+    db = B._kartendatenbank()
+    shf = [r for r in ROWS if r["set_code"].upper() in ("SHF", "SFA") and r["series"] == "7"]
+    assert shf, "keine Zeilen"
+    rows, _ = B.setcode_berichtigen([dict(r) for r in shf], KORR, db)
+    for r in rows:
+        assert B._schluesselname(db.get((r["set_code"].upper(), r["set_number"].lstrip("0") or "0"))) == B._schluesselname(r["name_en"]), r

@@ -151,7 +151,12 @@
                 ? `Im Besitz: ${n}× Normal` + (rev ? `, ${r}× Reverse Holo` : ' (keine Reverse Holo)')
                 : `Owned: ${n}× normal` + (rev ? `, ${r}× reverse holo` : ' (no reverse holo)');
             const andere = andereDrucke > 0 ? (de ? ` · andere Prints: ${andereDrucke}×` : ` · other prints: ${andereDrucke}×`) : '';
-            return `<div class="card-database-bestand" title="${escapeHtml(titel + andere)}">`
+            // FE-97: Tippen auf den Bestand oeffnet das Sammlungsfenster (alle Prints, alle Varianten).
+            const _oeffnen = (window.ArchetypBox && typeof window.ArchetypBox.sammlungOeffnen === 'function' && card && card.set && card.number)
+                ? ` role="button" tabindex="0" onclick="event.stopPropagation();ArchetypBox.sammlungOeffnen('${escapeHtmlAttr(escapeJsStr(String(card.set)))}','${escapeHtmlAttr(escapeJsStr(String(card.number)))}')"`
+                  + ` onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();event.stopPropagation();ArchetypBox.sammlungOeffnen('${escapeHtmlAttr(escapeJsStr(String(card.set)))}','${escapeHtmlAttr(escapeJsStr(String(card.number)))}')}"`
+                : '';
+            return `<div class="card-database-bestand${_oeffnen ? ' is-knopf' : ''}" title="${escapeHtml(titel + andere + (_oeffnen ? (de ? ' · tippen: Sammlung bearbeiten' : ' · tap: edit collection') : ''))}"${_oeffnen}>`
                 + `<span class="bestand-normal${n ? '' : ' leer'}${sammlungAnsicht === 'normal' ? ' aktiv' : ''}">${n}×</span>`
                 + (rev ? `<span class="bestand-reverse${r ? '' : ' leer'}${sammlungAnsicht === 'reverse' ? ' aktiv' : ''}">✦${r}×</span>` : '')
                 + `</div>`;

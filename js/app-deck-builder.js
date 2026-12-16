@@ -5076,10 +5076,19 @@ if (typeof window.addEventListener === 'function') {
                     <span class="sc-action-label">${isW ? t('action.wishlistActive') : t('action.wishlist')}</span>
                 </button>`;
                 // Collection +
+                // FE-97: mit Archetyp-Box oeffnet der Knopf das Sammlungsfenster (alle Prints, alle Varianten, Zahlenfeld).
+                if (window.ArchetypBox && typeof window.ArchetypBox.sammlungOeffnen === 'function' && resolvedSet && resolvedNum) {
+                    const _sammelN = window.ArchetypBox.sammlungsZahl(resolvedSet, resolvedNum);
+                    btns += `<button class="sc-action-btn sc-action-collect" onclick="ArchetypBox.sammlungOeffnen('${escapeHtmlAttr(escapeJsStr(String(resolvedSet)))}','${escapeHtmlAttr(escapeJsStr(String(resolvedNum)))}','${safeCardName}')">
+                    <span class="sc-action-icon">✎</span>
+                    <span class="sc-action-label">${escapeHtml(t('action.sammlungBearbeiten').replace('{n}', _sammelN))}</span>
+                </button>`;
+                } else {
                 btns += `<button class="sc-action-btn sc-action-collect" onclick="if(typeof toggleCollection==='function')toggleCollection('${safeCardId}')">
                     <span class="sc-action-icon">+</span>
                     <span class="sc-action-label">${t('action.collection')}${ownedCount ? ' (' + ownedCount + 'x)' : ''}</span>
                 </button>`;
+                }
                 // Rarity / Print
                 btns += `<button class="sc-action-btn sc-action-rarity" onclick="if(typeof openRaritySwitcher==='function')openRaritySwitcher('${safeCardName}','${safeCardName} (${resolvedSet} ${resolvedNum})')">
                     <span class="sc-action-icon">★</span>

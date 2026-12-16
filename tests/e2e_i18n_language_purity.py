@@ -445,7 +445,7 @@ def run():
                 'cards.cityLeague', 'cl.tierAceSpec',
                 'cards.ansichtNormal', 'cards.ansichtReverse',
                 // FE-88 (15.12.2026): Szenebegriffe der Box-Sortierung
-                'abx.sortAnteil', 'abx.sortMarke', 'abx.normal',
+                'abx.sortAnteil', 'abx.sortMarke', 'abx.normal', 'abx.knopfProxy',
             ]);
             for (const key of Object.keys(translations.en)) {
                 if (skip.has(key)) continue;
@@ -821,7 +821,7 @@ def run():
 
         EN_ACTION_EXPECT = {
             'sc-action-wishlist':  'Wishlist',
-            'sc-action-collect':   'Collection',
+            'sc-action-collect':   'Edit collection (0×)',   # FE-97 (16.12.2026): Knopf oeffnet das Sammlungsfenster
             'sc-action-rarity':    'Show Other Prints',
             'sc-action-limitless': 'Open Limitless Card Details',
             'sc-action-proxy':     'Add to Proxy Printer',
@@ -858,7 +858,7 @@ def run():
 
         DE_ACTION_EXPECT = {
             'sc-action-wishlist':  'Wunschliste',
-            'sc-action-collect':   'Sammlung',
+            'sc-action-collect':   'Sammlung bearbeiten (0×)',   # FE-97 (16.12.2026)
             'sc-action-rarity':    'Andere Prints zeigen',   # 29.08.2026: Wortlaut aus js/i18n.js (action.otherPrint)
             'sc-action-limitless': 'Limitless Kartendetails öffnen',
             'sc-action-proxy':     'Zum Proxy-Drucker hinzufügen',

@@ -517,7 +517,7 @@ const ohneKommentare = (datei) => lies(datei).split('\n')
     .filter(z => !/^\s*(\/\/|\*|\/\*)/.test(z)).join('\n');
 
 const ERWARTET = {
-    'app-cards-db.js': 37,
+    'app-cards-db.js': 41,   // FE-97 (16.12.2026): + Bestandspille oeffnet das Sammlungsfenster (onclick + onkeydown, je Set und Nummer)
     'app-core.js': 3,
 };
 

@@ -179,6 +179,40 @@ def galerie_korrigieren(rows, korrekturen=None):
     return rows
 
 
+def setcode_berichtigen(rows, korrekturen=None, db=None):
+    """Setzt ein falsches Setkuerzel der offiziellen Liste auf das richtige —
+    NUR wenn die Datenbank unter dem Ersatzkuerzel genau den Namen der Zeile
+    fuehrt und unter dem gelieferten nicht.
+
+    BEFUND (FE-96, 16.12.2026): die Serie-7-Liste fuehrt Shrouded Fable als
+    „SHF“ (das ist Shining Fates). Alle sieben Zeilen (2, 19, 20, 38, 57,
+    61, 63) tragen unter SFA exakt ihren Namen, unter SHF einen fremden;
+    Beleg in der Hand: SFA 002/064 Voltula mit Play!-Stempel (Hausi).
+    Die Ersatzkuerzel stehen BENANNT in data/prizepack_galerie_korrekturen.json
+    (`setcode_ersatz`), nicht im Code.
+    """
+    k = lade_korrekturen() if korrekturen is None else korrekturen
+    ersatz = {str(a).upper(): str(b).upper() for a, b in ((k or {}).get("setcode_ersatz") or {}).items()
+              if not str(a).startswith("_")}
+    if not ersatz:
+        return rows, 0
+    db = _kartendatenbank() if db is None else db
+    n = 0
+    for r in rows:
+        alt = str(r.get("set_code") or "").upper()
+        neu = ersatz.get(alt)
+        if not neu:
+            continue
+        nr = str(r.get("set_number") or "").lstrip("0") or "0"
+        name = _schluesselname(r.get("name_en"))
+        if (_schluesselname(db.get((alt, nr))) != name
+                and _schluesselname(db.get((neu, nr))) == name):
+            log("Setkuerzel berichtigt: SE%s %s %s -> %s %s (%s)" % (r.get("series"), alt, nr, neu, nr, r.get("name_en")))
+            r["set_code"] = neu
+            n += 1
+    return rows, n
+
+
 def sichtpruefung(korrekturen=None):
     """{(serie, schluessel): galerienummer} — per Sichtpruefung bestaetigte
     Galeriebilder. Das Urteil gehoert zur NUMMER: traegt der Eintrag eine
@@ -560,6 +594,7 @@ def main():
             log("::error::CSV empty — nothing to refresh")
             return 1
         rows = galerie_korrigieren(rows)
+        rows, _ = setcode_berichtigen(rows)
         index = write_json_index(rows, args.json_out)
         # Die Schluesselpruefung braucht kein Netz und gehoert deshalb
         # auch in den taeglichen Weg — sonst stuende das Urteil erst nach
@@ -612,6 +647,9 @@ def main():
         return 1
 
     rows = galerie_korrigieren(rows)
+    rows, berichtigt = setcode_berichtigen(rows)
+    if berichtigt:
+        log(f"{berichtigt} Setkuerzel nach data/prizepack_galerie_korrekturen.json berichtigt")
 
     # sanity: SE9 #19 should be a Mega Dragonite/Dragoran
     for r in rows:

@@ -444,7 +444,7 @@ describe('Einschleusungsversuche durch jede reparierte Bauform', () => {
  */
 const ERWARTET = {
     'app-city-league.js': 12,
-    'app-deck-builder.js': 6,
+    'app-deck-builder.js': 8,   // FE-97 (16.12.2026): + Sammlungsknopf der Einzelkartenansicht (Set, Nummer)
     'app-meta-cards.js': 5,
     // 10 -> 9 (UI-165, 24.11.2026): das Staples-Herz liest seine Kartennummer jetzt aus
     // data-wunsch-id statt aus einem eingebetteten JS-String (folgt dem angezeigten Print).

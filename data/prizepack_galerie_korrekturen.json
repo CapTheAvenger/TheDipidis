@@ -299,5 +299,9 @@
    ]
   },
   "hinweis": "Je Karte die bestätigte Galerienummer. Ein Urteil gilt nur, solange der Eintrag genau diese Nummer trägt — verschiebt sich die Nummer, ist das Bild wieder unbestätigt."
+ },
+ "setcode_ersatz": {
+  "_beleg": "FE-96 (16.12.2026): Serie 7 fuehrt Shrouded Fable als SHF. Sieben Zeilen (2, 19, 20, 38, 57, 61, 63) tragen unter SFA exakt ihren Namen, unter SHF einen fremden (all_cards_database.csv); Hausi hat SFA 002/064 Voltula mit Play!-Stempel in der Hand. Angewandt wird nur, wenn der Name unter dem Ersatz passt und unter dem Original nicht.",
+  "SHF": "SFA"
  }
 }

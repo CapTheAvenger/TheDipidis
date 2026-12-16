@@ -807,6 +807,7 @@
     font-variant-numeric: tabular-nums;
     box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
 }
+#cards .card-database-bestand.is-knopf { cursor: pointer; }
 #cards .card-database-bestand .leer { color: #8b93a7; }
 #cards .card-database-bestand .bestand-reverse { color: #ffd76a; }
 #cards .card-database-bestand .bestand-reverse.leer { color: #9c8a52; }

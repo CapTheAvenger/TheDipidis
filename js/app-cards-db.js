@@ -5520,6 +5520,15 @@
             // Pass through the card's identity + Cardmarket URL so the enlarged
             // view's € button opens the right page (the card grid only knows the
             // image + name, so without this the Cardmarket link resolves empty).
+            // FE-101 (Hausi 17.12.2026, Vergleich FE-97): mit Set und Nummer oeffnet
+            // der Klick gleich das Sammlungsfenster — Zahlen direkt, ohne Umweg
+            // ueber „Sammlung bearbeiten“. Ein Prize-Pack-Druck (PPS<n><SET>) oeffnet
+            // seine Grundkarte; der Stempel steht dort als eigene Zeile.
+            const _basisSet = String(setCode || '').replace(/^PPS\d+/i, '');
+            if (window.ArchetypBox && typeof window.ArchetypBox.sammlungOeffnen === 'function' && _basisSet && setNumber) {
+                window.ArchetypBox.sammlungOeffnen(_basisSet, String(setNumber), cardName);
+                return;
+            }
             if (typeof showSingleCard === 'function') {
                 const cardData = (cardmarketUrl || setCode || setNumber) ? {
                     card_name: cardName,

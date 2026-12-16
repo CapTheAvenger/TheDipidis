@@ -103,16 +103,45 @@
             aus.drucke = alt > 0 ? [{ id: k.id, set: k.set, number: k.number, n: alt }] : [];
         } else {
             aus.drucke = k.drucke.filter(function (d) { return d && d.id && nullBis(d.n) > 0; })
-                .map(function (d) { return mitReverse({ id: d.id, set: d.set, number: d.number, n: nullBis(d.n) }, d.r); });
+                .map(function (d) { return mitReverse({ id: d.id, set: d.set, number: d.number, n: nullBis(d.n) }, d.r, d.v); });
         }
         delete aus.anzahlEigen;
         return aus;
     }
 
     /** FE-90: wie viele der n Kopien eines Prints Reverse Holo sind (fehlt = alle Normal). */
-    function mitReverse(d, r) {
-        const rev = Math.min(d.n, nullBis(r));
+    function mitReverse(d, r, v) {
+        let rest = d.n;
+        const rev = Math.min(rest, nullBis(r));
         if (rev > 0) d.r = rev;
+        rest -= rev;
+        // FE-94: Varianten mit Muster/Stempel als Teil von n: {schluessel: anzahl}.
+        if (v && typeof v === 'object') {
+            const neu = {};
+            Object.keys(v).sort().forEach(function (k) {
+                const m = Math.min(rest, nullBis(v[k]));
+                if (m > 0) { neu[k] = m; rest -= m; }
+            });
+            if (Object.keys(neu).length) d.v = neu;
+        }
+        return d;
+    }
+    function variantenSumme(v) {
+        return v ? Object.keys(v).reduce(function (a, k) { return a + nullBis(v[k]); }, 0) : 0;
+    }
+    /** FE-94: wird n kleiner, schrumpfen erst die Varianten, dann der Reverse. */
+    function teileKappen(d) {
+        let zuviel = nullBis(d.r) + variantenSumme(d.v) - d.n;
+        if (zuviel > 0 && d.v) {
+            Object.keys(d.v).sort().forEach(function (k) {
+                const weg = Math.min(d.v[k], zuviel);
+                d.v[k] -= weg; zuviel -= weg;
+                if (!(d.v[k] > 0)) delete d.v[k];
+            });
+            if (!Object.keys(d.v).length) delete d.v;
+        }
+        if (zuviel > 0) d.r = Math.max(0, nullBis(d.r) - zuviel);
+        if (!(d.r > 0)) delete d.r;
         return d;
     }
 
@@ -124,15 +153,30 @@
     function druckVariante(liste, i, art, delta) {
         return (liste || []).map(function (x, j) {
             const y = { id: x.id, set: x.set, number: x.number, n: nullBis(x.n), r: Math.min(nullBis(x.n), nullBis(x.r)) };
+            const v = {};
+            if (x.v) Object.keys(x.v).forEach(function (k) { if (nullBis(x.v[k]) > 0) v[k] = nullBis(x.v[k]); });
+            if (Object.keys(v).length) y.v = v;
             if (j !== i) return y;
+            const sv = variantenSumme(y.v);
+            const normal = Math.max(0, y.n - y.r - sv);
             if (art === 'r') {
                 const r = Math.max(0, y.r + delta);
-                y.n = Math.max(0, Math.min(MAX_ANZAHL, y.n + (r - y.r)));
-                y.r = Math.min(r, y.n);
+                if (normal + r + sv > MAX_ANZAHL) return y;
+                y.r = r;
+            } else if (art === 'n') {
+                const neu = Math.max(0, normal + delta);
+                if (neu + y.r + sv > MAX_ANZAHL) return y;
+                y.n = neu + y.r + sv;
+                return y;
             } else {
-                const normal = Math.max(0, (y.n - y.r) + delta);
-                y.n = Math.min(MAX_ANZAHL, y.r + normal);
+                const alt = (y.v && y.v[art]) || 0;
+                const neu = Math.max(0, alt + delta);
+                if (normal + y.r + sv - alt + neu > MAX_ANZAHL) return y;
+                y.v = Object.assign({}, y.v || {});
+                if (neu > 0) y.v[art] = neu; else delete y.v[art];
+                if (!Object.keys(y.v).length) delete y.v;
             }
+            y.n = normal + y.r + variantenSumme(y.v);
             return y;
         });
     }
@@ -452,7 +496,7 @@
             }
             drucke = drucke.filter(function (d) { return d.n > 0; });
             // FE-90: der Reverse-Teil kann nie groesser sein als der Print.
-            drucke.forEach(function (d) { if (d.r > d.n) d.r = d.n; if (!(d.r > 0)) delete d.r; });
+            drucke.forEach(teileKappen);
             return Object.assign(k, { drucke: drucke, status: statusNachMenge(k, ziel), neu: null });
         });
     }
@@ -559,7 +603,7 @@
             const drucke = (liste || []).filter(function (d) {
                 if (!d || !d.id || gesehen.has(d.id) || !(nullBis(d.n) > 0)) return false;
                 gesehen.add(d.id); return true;
-            }).map(function (d) { return mitReverse({ id: d.id, set: d.set, number: d.number, n: nullBis(d.n) }, d.r); });
+            }).map(function (d) { return mitReverse({ id: d.id, set: d.set, number: d.number, n: nullBis(d.n) }, d.r, d.v); });
             const gesamt = drucke.reduce(function (a, d) { return a + d.n; }, 0);
             return Object.assign(k, { drucke: drucke, status: statusNachMenge(k, gesamt), neu: null });
         });
@@ -1427,6 +1471,75 @@
     function reverseMoeglich(seltenheit, preis) {
         return preis != null || REVERSE_SELTENHEIT.test(String(seltenheit || '').trim());
     }
+    /*
+     * FE-94 (Hausi 16.12.2026): alle Varianten eines Prints einzeln.
+     * Schluessel aus data/kartenvarianten/<SET>.json: typ[-muster][-stempel[-art]],
+     * dazu „stempel-play-pokemon“ (Prize Packs). Gespeichert wird:
+     *   'n' = Grundfassung (Normal oder Holo)   — Sammlung collectionCounts, Box n−r−Σv
+     *   'r' = Reverse ohne Muster               — collectionReverseCounts, Box r
+     *   sonst der Schluessel                    — collectionVariantCounts, Box v[schluessel]
+     */
+    const MUSTER_DE = { energy: 'Energie', 'team-rocket': 'Team Rocket', pokeball: 'Pokéball', masterball: 'Meisterball',
+        duskball: 'Finsterball', loveball: 'Sympaball', friendball: 'Freundesball', quickball: 'Flottball', cosmos: 'Cosmos',
+        rainbow: 'Regenbogen', gold: 'Gold', 'cracked-ice': 'Cracked Ice', firework: 'Feuerwerk', league: 'Liga' };
+    const STEMPEL_DE = { 'set-logo': 'Set-Logo', '1st-edition': '1. Edition', 'player-rewards-program': 'Player Rewards',
+        '30th-anniversary': '30 Jahre', '25th-celebration': '25 Jahre', 'pre-release': 'Prerelease', staff: 'Staff',
+        'set-logo-staff': 'Set-Logo Staff', 'pokemon-center': 'Pokémon Center', 'play-pokemon': 'Play! Pokémon',
+        'professor-program': 'Professor', 'regional-championships': 'Regionals' };
+    function wortGross(t) {
+        return String(t || '').split('-').filter(Boolean).map(function (w) { return w.charAt(0).toUpperCase() + w.slice(1); }).join(' ');
+    }
+    function variantenName(schluessel, deutsch) {
+        const s = String(schluessel || '');
+        const i = s.indexOf('stempel');
+        const vorne = (i >= 0 ? s.slice(0, i) : s).replace(/-$/, '');
+        const stempel = i >= 0 ? s.slice(i + 'stempel'.length).replace(/^-/, '') : null;
+        const teile = vorne ? vorne.split('-') : [];
+        const typ = teile.shift() || '';
+        const muster = teile.join('-');
+        const TYP = { normal: 'Normal', holo: 'Holo', reverse: 'Reverse' };
+        let name = TYP[typ] || '';
+        if (muster) name += ' ' + (deutsch ? (MUSTER_DE[muster] || wortGross(muster)) : wortGross(muster));
+        if (stempel !== null) {
+            const art = stempel ? (deutsch ? (STEMPEL_DE[stempel] || wortGross(stempel)) : wortGross(stempel)) : '';
+            const st = (deutsch ? 'Stempel' : 'Stamp') + (art ? ' ' + art : '');
+            name = name ? name + ' · ' + st : (art ? art + ' ' + (deutsch ? 'Stempel' : 'Stamp') : st);
+        }
+        return name.trim();
+    }
+    /**
+     * Zeilen des Kartenfensters fuer einen Print. daten = [[schluessel, preis], …]
+     * oder null (keine Quelle: Normal + Reverse wie bisher). alt = {r: Reverse-
+     * Bestand ohne Muster aus Sammlung oder Box} — wird nie verschwiegen.
+     */
+    function variantenZeilen(daten, revOk, alt, deutsch) {
+        const zeilen = [];
+        const altR = nullBis(alt && alt.r);
+        if (!Array.isArray(daten) || !daten.length) {
+            zeilen.push({ key: 'n', schluessel: 'normal', preis: null, gesperrt: false });
+            zeilen.push({ key: 'r', schluessel: 'reverse', preis: null, gesperrt: !revOk && !altR });
+        } else {
+            let grund = false;
+            let rev = false;
+            daten.forEach(function (z) {
+                const sch = String(z[0] || '');
+                const preis = typeof z[1] === 'number' ? z[1] : null;
+                if (!grund && (sch === 'normal' || sch === 'holo')) { grund = true; zeilen.push({ key: 'n', schluessel: sch, preis: preis, gesperrt: false }); }
+                else if (!rev && sch === 'reverse') { rev = true; zeilen.push({ key: 'r', schluessel: sch, preis: preis, gesperrt: false }); }
+                else zeilen.push({ key: sch, schluessel: sch, preis: preis, gesperrt: false });
+            });
+            if (!grund) zeilen.unshift({ key: 'n', schluessel: 'normal', preis: null, gesperrt: false });
+            if (!rev && altR) zeilen.push({ key: 'r', schluessel: 'reverse', preis: null, gesperrt: false, ohneMuster: true });
+        }
+        // Grundfassung zuerst, dann der schlichte Reverse, dann Muster/Stempel; „ohne Muster“ ans Ende.
+        const rang = function (z) { return z.ohneMuster ? 3 : (z.key === 'n' ? 0 : (z.key === 'r' ? 1 : 2)); };
+        zeilen.forEach(function (z, i) { z.pos = i; });
+        zeilen.sort(function (a, b) { return rang(a) - rang(b) || a.pos - b.pos; });
+        zeilen.forEach(function (z) {
+            z.name = z.ohneMuster ? (deutsch ? 'Reverse ohne Muster' : 'Reverse (no pattern)') : variantenName(z.schluessel, deutsch);
+        });
+        return zeilen;
+    }
     /** FE-93: Sammlungsbestand einer Karte ueber alle ihre Drucke (Normal + Reverse). */
     function bestandSumme(drucke, schluesselVon, besitz) {
         const gesehen = new Set();
@@ -1705,7 +1818,7 @@
         istBasisEnergie: istBasisEnergie, groessteAnzahl: groessteAnzahl, standardEintraege: standardEintraege, basisEnergieNummer: basisEnergieNummer, BASIS_ENERGIE_SVE: BASIS_ENERGIE_SVE, artVon: artVon, markenVonKarte: markenVonKarte, istSpielbox: istSpielbox, spielboxBefuellen: spielboxBefuellen, spielboxAbgleichen: spielboxAbgleichen, istAutoSpielbox: istAutoSpielbox, SPIELBOX_AUTO_ID: SPIELBOX_AUTO_ID, SPIELBOX_NAME: SPIELBOX_NAME, preisVon: preisVon, markenIndex: markenIndex, KOPIEN_MAX: KOPIEN_MAX, ALLE_KARTEN: ALLE_KARTEN,
         kartenId, gleicheKarte, neueBox, abgleichen, rubriken, zaehlen, proxyListe,
         statusSetzen, drinSetzen, auffuellen, reinlegen, zusammenfassen, verschiedeneKarten, sammlungsBedarf, druckeSetzen, artworkSetzen, drin, normiert, gefordertVon, umfang, anzeigeName,
-        manuellHinzufuegen, neueEigeneBox, istEigen, zusatzVon, boxArchetypen, zusatzSetzen, frischeZusammenlegen, verwaisteWeg, zusatzTreffer, deckzeilenLesen, listeEinlegen, namenVertragen, entfernen, wiederAufnehmen, draussenLassen, filterPasst, sortieren, suchePasst, druckVariante, ELEMENTE, reverseMoeglich, artName, entwicklungsFamilie, bestandSumme,
+        manuellHinzufuegen, neueEigeneBox, istEigen, zusatzVon, boxArchetypen, zusatzSetzen, frischeZusammenlegen, verwaisteWeg, zusatzTreffer, deckzeilenLesen, listeEinlegen, namenVertragen, entfernen, wiederAufnehmen, draussenLassen, filterPasst, sortieren, suchePasst, druckVariante, ELEMENTE, reverseMoeglich, artName, entwicklungsFamilie, bestandSumme, variantenName, variantenZeilen, teileKappen,
         markenKontext, basisEnergieRegel, formatPasst, imFormatGespielt, boxStufe, hauptkartenDerBox, chipReihe, KERN_SCHWELLE, formateNachDatum, blockVorRotation, druckIn, druckLegal, anteilIn, META_SCHWELLE, formateZuordnen,
         anzahlWieUebersicht, eintragAusUebersicht,
         isoTag, neuestesDatumImManifest, neueDatenDa, anzahlBegrenzen, STATUS
@@ -3197,7 +3310,10 @@
         }
         const drucke = [{ set: k.set, number: k.number }].concat(prints, k.drucke || []);
         return bestandSumme(drucke, function (d) { return sammlungsSchluessel(d, k); },
-            function (sk) { return besitzIn(sk) + besitzReverseIn(sk); });
+            function (sk) {
+                const v = window.userCollectionVariantCounts instanceof Map ? window.userCollectionVariantCounts.get(sk) : null;
+                return besitzIn(sk) + besitzReverseIn(sk) + variantenSumme(v);
+            });
     }
     function sammlungZeile(n) {
         if (n === null || n === undefined) return '';
@@ -3263,24 +3379,90 @@
         return ((r && r.name) || k.name) + '|' + x.set + '|' + x.number;
     }
 
-    function zaehlerHtml(art, i, wert, label, gesperrt, istReverse) {
-        const a = '\'' + art + '\',' + i + ',' + (istReverse ? 1 : 0);
+    function zaehlerHtml(art, i, wert, label, gesperrt, key, plusAus) {
+        const sch = key === true || key === 1 ? 'r' : (key === false || key === 0 || key == null ? 'n' : String(key));
+        const a = '\'' + art + '\',' + i + ',\'' + esc(sch) + '\'';
+        const istReverse = sch !== 'n';
         return '<span class="abx-z' + (istReverse ? ' is-rev' : '') + (gesperrt ? ' is-aus' : '') + '"><i>' + esc(label) + '</i>'
             + '<button type="button" ' + (gesperrt ? 'disabled ' : '') + 'onclick="ArchetypBox._fz(' + a + ',-1)" aria-label="'
             + esc(label + ' ' + tx('abx.zWeniger', null, 'weniger')) + '">−</button>'
             + '<input type="number" class="abx-z-zahl" inputmode="numeric" min="0" max="' + (art === 's' ? 999 : MAX_ANZAHL) + '" value="' + esc(wert) + '"'
             + (gesperrt ? ' disabled' : '') + ' onchange="ArchetypBox._fzSetzen(' + a + ',this.value)" onfocus="this.select()" aria-label="'
             + esc(label + ' ' + tx('abx.zAnzahl', null, 'Anzahl')) + '">'
-            + '<button type="button" ' + (gesperrt ? 'disabled ' : '') + 'onclick="ArchetypBox._fz(' + a + ',1)" aria-label="'
+            + '<button type="button" ' + (gesperrt || plusAus ? 'disabled ' : '') + 'onclick="ArchetypBox._fz(' + a + ',1)" aria-label="'
             + esc(label + ' ' + tx('abx.zMehr', null, 'mehr')) + '">+</button></span>';
     }
 
-    /** Die Prints der Karte in der gewaehlten Box: [{id,set,number,bild,rarity,n,r}]. */
+    /* FE-94: Variantendaten je Set, erst beim Oeffnen des Fensters geladen. */
+    let variantenIndex = null;
+    let variantenIndexLaeuft = false;
+    const variantenCache = {};
+    function variantenVon(set, nummer) {
+        const s = String(set || '').toUpperCase();
+        if (!variantenIndex) {
+            if (!variantenIndexLaeuft) {
+                variantenIndexLaeuft = true;
+                jsonHolen('kartenvarianten/_index.json').then(function (d) {
+                    variantenIndex = (d && d.sets) || {};
+                    if (fenster) fensterZeichnen();
+                });
+            }
+            return undefined;
+        }
+        if (!(s in variantenIndex)) return null;
+        if (!(s in variantenCache)) {
+            variantenCache[s] = undefined;
+            jsonHolen('kartenvarianten/' + s + '.json').then(function (d) {
+                variantenCache[s] = d || {};
+                if (fenster) fensterZeichnen();
+            });
+            return undefined;
+        }
+        const daten = variantenCache[s];
+        if (daten === undefined) return undefined;
+        return daten[String(nummer || '').replace(/^0+(?=\w)/, '').toUpperCase()] || null;
+    }
+    function sammlungWert(sk, key) {
+        if (key === 'n') return besitzIn(sk);
+        if (key === 'r') return besitzReverseIn(sk);
+        return typeof window.sammlungVarianteVon === 'function' ? window.sammlungVarianteVon(sk, key) : 0;
+    }
+    function boxWert(x, key) {
+        if (key === 'r') return nullBis(x.r);
+        if (key === 'n') return Math.max(0, x.n - nullBis(x.r) - variantenSumme(x.v));
+        return nullBis(x.v && x.v[key]);
+    }
+    function variantenTabelle(x, i, sk, revOk, p, rp) {
+        const daten = variantenVon(x.set, x.number);
+        const deutsch = seiteDeutsch();
+        const altR = Math.max(besitzReverseIn(sk), nullBis(x.r));
+        const zeilen = variantenZeilen(daten, revOk, { r: altR }, deutsch);
+        if (!daten) {
+            zeilen.forEach(function (z) { z.preis = z.key === 'n' ? (p ? p.trend : null) : rp; });
+        }
+        const kopf = '<span class="abx-vt-k">' + esc(tx('abx.variante', null, 'Variante')) + '</span><span class="abx-vt-k">'
+            + esc(tx('abx.fensterSammlung', null, 'Sammlung')) + '</span><span class="abx-vt-k">' + esc(tx('abx.fensterBoxZeile', null, 'In der Box')) + '</span>';
+        return '<div class="abx-vt">' + kopf + zeilen.map(function (z) {
+            const sw = sammlungWert(sk, z.key);
+            const bw = boxWert(x, z.key);
+            const unter = z.ohneMuster ? tx('abx.ohneMusterHinweis', null, 'bitte einem Muster zuordnen')
+                : (z.preis != null ? euro(z.preis) : (z.gesperrt ? tx('abx.keinReverse', null, 'kein Reverse') : tx('abx.preisKein', null, 'kein Preis')));
+            return '<span class="abx-vt-name' + (z.ohneMuster ? ' is-alt' : '') + '">' + esc(z.name) + '<small>' + esc(unter) + '</small></span>'
+                + zaehlerHtml('s', i, sw, z.name, z.gesperrt && !sw, z.key, z.ohneMuster)
+                + zaehlerHtml('b', i, bw, z.name, z.gesperrt && !bw, z.key, z.ohneMuster);
+        }).join('') + '</div>';
+    }
+
+    /** Die Prints der Karte in der gewaehlten Box: [{id,set,number,bild,rarity,n,r,v}]. */
     function fensterListe(k) {
         const liste = druckeDerKarte(k);
         const r = {};
-        (k.drucke || []).forEach(function (d) { r[d.id] = d.r || 0; });
-        liste.forEach(function (x) { x.r = Math.min(x.n, r[x.id] || 0); });
+        const v = {};
+        (k.drucke || []).forEach(function (d) { r[d.id] = d.r || 0; if (d.v) v[d.id] = d.v; });
+        liste.forEach(function (x) {
+            x.r = Math.min(x.n, r[x.id] || 0);
+            if (v[x.id]) x.v = Object.assign({}, v[x.id]);
+        });
         return liste;
     }
 
@@ -3318,22 +3500,16 @@
             const revOk = reverseMoeglich(x.rarity || (r && r.rarity), rp);
             const sk = sammlungsSchluessel(x, k);
             const istArt = artId === x.id;
+            x.sk = sk;
             return '<div class="abx-fenster-druck' + (x.n > 0 ? ' is-drin' : '') + '">'
                 + (x.bild ? '<img src="' + esc(x.bild) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : '<div class="abx-dialog-ohne"></div>')
                 + '<div class="abx-fenster-text"><div class="abx-fenster-kopf"><strong>' + esc(x.set + ' ' + x.number) + '</strong>'
                 + (x.rarity ? '<span>' + esc(x.rarity) + '</span>' : '') + '</div>'
-                + '<div class="abx-fenster-preis">' + esc((p ? euro(p.trend) : tx('abx.preisKein', null, 'kein Preis'))
-                    + ' · ' + (rp != null ? '✦ ' + euro(rp) : (revOk ? tx('abx.reverseOhnePreis', null, '✦ ohne Preis') : tx('abx.keinReverse', null, 'kein Reverse')))) + '</div>'
                 + '<div class="abx-fenster-knoepfe"><button type="button" class="abx-artwork-btn' + (istArt ? ' is-an' : '') + '" aria-pressed="' + (istArt ? 'true' : 'false')
                 + '" onclick="ArchetypBox._artwork(' + i + ')">'
                 + esc(istArt ? tx('abx.artworkGewaehlt', null, '✓ Artwork') : tx('abx.artworkFestlegen', null, 'Artwork wählen')) + '</button>'
                 + wunschKnopf(sk, wunschMenge, i) + '</div></div>'
-                + '<div class="abx-fenster-zaehler"><span class="abx-fenster-zl">' + esc(tx('abx.fensterSammlung', null, 'Sammlung')) + '</span><span class="abx-fenster-paar">'
-                + zaehlerHtml('s', i, besitzIn(sk), tx('abx.normal', null, 'Normal'), false, false)
-                + zaehlerHtml('s', i, besitzReverseIn(sk), tx('abx.reverseKurz', null, '✦ Rev'), !revOk && !besitzReverseIn(sk), true) + '</span>'
-                + '<span class="abx-fenster-zl">' + esc(tx('abx.fensterBoxZeile', null, 'In der Box')) + '</span><span class="abx-fenster-paar">'
-                + zaehlerHtml('b', i, x.n - x.r, tx('abx.normal', null, 'Normal'), false, false)
-                + zaehlerHtml('b', i, x.r, tx('abx.reverseKurz', null, '✦ Rev'), !revOk && !x.r, true) + '</span></div>'
+                + variantenTabelle(x, i, sk, revOk, p, rp)
                 + '</div>';
         }).join('');
         const restAlle = g.offen - boxOffen;
@@ -3381,41 +3557,40 @@
     }
 
     /** Zaehler im Fenster: art 's' = Sammlung, 'b' = Box; rev 1 = ✦ Reverse. */
+    function zaehlerSchluessel(rev) {
+        return rev === 1 || rev === true || rev === '1' ? 'r' : (rev === 0 || rev === false || rev === '0' || rev == null ? 'n' : String(rev));
+    }
+    /** Zaehler im Fenster: art 's' = Sammlung, 'b' = Box; key 'n' Grundfassung, 'r' Reverse, sonst Variante (FE-94). */
     function fensterZaehler(art, i, rev, delta) {
         if (!fenster || !fenster.liste || !fenster.liste[i]) return;
+        const key = zaehlerSchluessel(rev);
         const x = fenster.liste[i];
-        const g = gruppeVon(fenster.id);
-        const k = g && normiert((g.teile.find(function (t) { return t.box.id === fenster.boxId; }) || g.teile[0]).k);
-        if (!k) return;
-        if (art === 's') {
-            const sk = sammlungsSchluessel(x, k);
-            const fn = rev ? (delta > 0 ? window.addReverseToCollection : window.removeReverseFromCollection)
-                : (delta > 0 ? window.addToCollection : window.removeFromCollection);
-            if (typeof fn !== 'function') return;
-            Promise.resolve(fn(sk)).catch(function () { /* meldet selbst */ }).then(fensterZeichnen);
-            fensterZeichnen();
-            return;
-        }
-        const neu = druckVariante(fenster.liste, i, rev ? 'r' : 'n', delta);
-        aendern(fenster.boxId, function (b) { return druckeSetzen(b, fenster.kartenId, neu); });
-        fensterZeichnen();
+        const jetzt = art === 's' ? sammlungWert(x.sk || '', key) : boxWert(x, key);
+        fensterZahlSetzen(art, i, key, jetzt + delta);
     }
 
-    /** FE-91: Zahl direkt eintragen (Eingabefeld im Zaehler). */
+    /** FE-91/FE-94: Zahl direkt eintragen (Eingabefeld im Zaehler). */
     function fensterZahlSetzen(art, i, rev, wert) {
         if (!fenster || !fenster.liste || !fenster.liste[i]) return;
+        const key = zaehlerSchluessel(rev);
         const ziel = Math.max(0, Math.floor(Number(String(wert).replace(',', '.'))) || 0);
         const x = fenster.liste[i];
         if (art === 's') {
             const g = gruppeVon(fenster.id);
             const k = g && normiert((g.teile.find(function (t) { return t.box.id === fenster.boxId; }) || g.teile[0]).k);
-            if (!k || typeof window.sammlungZahlSetzen !== 'function') return;
-            window.sammlungZahlSetzen(sammlungsSchluessel(x, k), ziel, rev ? 'reverse' : 'normal');
+            if (!k) return;
+            const sk = sammlungsSchluessel(x, k);
+            if (key === 'n' || key === 'r') {
+                if (typeof window.sammlungZahlSetzen !== 'function') return;
+                window.sammlungZahlSetzen(sk, ziel, key === 'r' ? 'reverse' : 'normal');
+            } else {
+                if (typeof window.sammlungVarianteSetzen !== 'function') return;
+                window.sammlungVarianteSetzen(sk, key, ziel);
+            }
             fensterZeichnen();
             return;
         }
-        const jetzt = rev ? (x.r || 0) : (x.n - (x.r || 0));
-        const neu = druckVariante(fenster.liste, i, rev ? 'r' : 'n', ziel - jetzt);
+        const neu = druckVariante(fenster.liste, i, key, ziel - boxWert(x, key));
         aendern(fenster.boxId, function (b) { return druckeSetzen(b, fenster.kartenId, neu); });
         fensterZeichnen();
     }

@@ -1,10 +1,10 @@
 {
  "_meta": {
-  "quelle": "tcgdex/cards-database (data/**, Feld variants)",
+  "quelle": "tcgdex/cards-database (data/**, Feld variants) + data/prizepack_official_images.json (Play! Pokémon Stempel)",
   "erzeugt_am": "2026-12-16",
   "preise": "data/price_guide_6.json (trend; Reverse ohne eigenes Produkt: trend-holo)",
   "drucke": 13689,
-  "schluessel": "typ[-muster][-stempel[-art]]; typ normal|holo|reverse"
+  "schluessel": "typ[-muster][-stempel[-art]]; typ normal|holo|reverse; stempel-play-pokemon aus data/prizepack_official_images.json (Prize Packs, nur geprueft)"
  },
  "sets": {
   "30C": 161,

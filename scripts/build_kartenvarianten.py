@@ -42,6 +42,8 @@ WURZEL = Path(__file__).resolve().parent.parent
 ZIEL = WURZEL / "data" / "kartenvarianten"
 KARTEN = WURZEL / "data" / "all_cards_database.csv"
 PREISE = WURZEL / "data" / "price_guide_6.json"
+PRIZEPACK = WURZEL / "data" / "prizepack_official_images.json"
+REVERSE_SELTENHEIT = {"common", "uncommon", "rare", "rare holo"}
 REPO = "https://github.com/tcgdex/cards-database.git"
 
 
@@ -139,10 +141,10 @@ def preis_fuer(v: dict, grund_cm, idx: dict):
 
 
 def bauen(karten: dict[str, list[dict]]) -> dict[str, dict[str, list]]:
-    unsere = set()
+    unsere: dict[str, str] = {}
     with KARTEN.open(encoding="utf-8") as f:
         for r in csv.DictReader(f):
-            unsere.add(f"{r['set'].upper()}-{nummer(r['number'])}")
+            unsere[f"{r['set'].upper()}-{nummer(r['number'])}"] = str(r.get("rarity") or "")
     idx = preisindex()
     je_set: dict[str, dict[str, list]] = {}
     for kid, liste in karten.items():
@@ -160,7 +162,43 @@ def bauen(karten: dict[str, list[dict]]) -> dict[str, dict[str, list]]:
         if zeilen:
             setcode, nr = kid.rsplit("-", 1)
             je_set.setdefault(setcode, {})[nr] = zeilen
+    prizepack_dazu(je_set, unsere, idx)
     return je_set
+
+
+def prizepack_dazu(je_set, unsere: dict[str, str], idx: dict) -> int:
+    """Play! Pokémon Stempel (Prize Packs) aus unserer geprueften Liste.
+
+    TCGdex fuehrt diese Stempel nicht. data/prizepack_official_images.json
+    nennt je (Set, Nummer) das Cardmarket-Produkt des gestempelten Drucks
+    (nur geprueft=True). Fehlt die Karte bei TCGdex, steht davor die
+    Grundfassung und — wenn die Seltenheit einen kennt — der Reverse.
+    """
+    if not PRIZEPACK.exists():
+        return 0
+    daten = json.loads(PRIZEPACK.read_text(encoding="utf-8"))
+    n = 0
+    for kid, e in daten.items():
+        if not isinstance(e, dict) or not e.get("geprueft"):
+            continue
+        setcode, _, nr = str(kid).rpartition("-")
+        kid = f"{setcode.upper()}-{nummer(nr)}"
+        if kid not in unsere:
+            continue
+        p = idx.get(int(e["idProduct"])) if str(e.get("idProduct") or "").isdigit() else None
+        preis = p.get("trend") if p else e.get("price")
+        preis = round(float(preis), 2) if isinstance(preis, (int, float)) and preis > 0 else None
+        setcode, nr = kid.rsplit("-", 1)
+        zeilen = je_set.setdefault(setcode, {}).get(nr)
+        if zeilen is None:
+            zeilen = [["normal", None]]
+            if unsere[kid].strip().lower() in REVERSE_SELTENHEIT:
+                zeilen.append(["reverse", None])
+            je_set[setcode][nr] = zeilen
+        if not any(z[0] == "stempel-play-pokemon" for z in zeilen):
+            zeilen.append(["stempel-play-pokemon", preis])
+            n += 1
+    return n
 
 
 def schreiben(je_set: dict[str, dict[str, list]], quelle: str) -> None:
@@ -178,7 +216,7 @@ def schreiben(je_set: dict[str, dict[str, list]], quelle: str) -> None:
             "erzeugt_am": _dt.date.today().isoformat(),
             "preise": "data/price_guide_6.json (trend; Reverse ohne eigenes Produkt: trend-holo)",
             "drucke": sum(len(v) for v in je_set.values()),
-            "schluessel": "typ[-muster][-stempel[-art]]; typ normal|holo|reverse",
+            "schluessel": "typ[-muster][-stempel[-art]]; typ normal|holo|reverse; stempel-play-pokemon aus data/prizepack_official_images.json (Prize Packs, nur geprueft)",
         },
         "sets": {s: len(v) for s, v in sorted(je_set.items())},
     }
@@ -213,7 +251,7 @@ def main() -> int:
     if n < 1000:
         print(f"::error::Kartenvarianten: nur {n} Drucke — Quelle umgebaut?", file=sys.stderr)
         return 1
-    schreiben(je_set, "tcgdex/cards-database (data/**, Feld variants)")
+    schreiben(je_set, "tcgdex/cards-database (data/**, Feld variants) + data/prizepack_official_images.json (Play! Pokémon Stempel)")
     print(f"Kartenvarianten: {n} Drucke in {len(je_set)} Sets")
     return 0
 

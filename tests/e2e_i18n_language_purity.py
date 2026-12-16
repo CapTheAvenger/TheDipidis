@@ -445,7 +445,7 @@ def run():
                 'cards.cityLeague', 'cl.tierAceSpec',
                 'cards.ansichtNormal', 'cards.ansichtReverse',
                 // FE-88 (15.12.2026): Szenebegriffe der Box-Sortierung
-                'abx.sortAnteil', 'abx.sortMarke',
+                'abx.sortAnteil', 'abx.sortMarke', 'abx.normal',
             ]);
             for (const key of Object.keys(translations.en)) {
                 if (skip.has(key)) continue;

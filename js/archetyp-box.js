@@ -3766,8 +3766,9 @@
         const gesamt = sammlungsBestand(k) || 0;
         d.querySelector('.abx-dialog-inhalt').innerHTML =
             '<h3 id="abxVertTitel">' + esc(kartenName(k)) + ' <span class="abx-vert-druck">' + esc(k.set + ' ' + k.number) + '</span></h3>'
-            + '<p class="abx-dialog-zeile">' + esc(tx('abx.sammlungFensterZeile', { n: gesamt, m: liste.length },
-                'In deiner Sammlung: {n} Stück über {m} Prints')) + '</p>'
+            + '<p class="abx-dialog-zeile">' + esc(liste.length === 1
+                ? tx('abx.sammlungFensterZeile1', { n: gesamt }, 'In deiner Sammlung: {n} Stück')
+                : tx('abx.sammlungFensterZeile', { n: gesamt, m: liste.length }, 'In deiner Sammlung: {n} Stück über {m} Prints')) + '</p>'
             + '<div class="abx-fenster-liste">' + drucke + '</div>'
             + (sammlungOhneAnmeldung() ? '<p class="abx-fenster-hinweis">' + esc(tx('abx.fensterAnmelden', null, 'Für die Sammlung anmelden.')) + '</p>' : '')
             + '<div class="abx-dialog-fuss"><button type="button" class="btn btn-primary" onclick="ArchetypBox.verteilungSchliessen()">'

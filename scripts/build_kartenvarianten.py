@@ -44,6 +44,26 @@ KARTEN = WURZEL / "data" / "all_cards_database.csv"
 PREISE = WURZEL / "data" / "price_guide_6.json"
 PRIZEPACK = WURZEL / "data" / "prizepack_official_images.json"
 REVERSE_SELTENHEIT = {"common", "uncommon", "rare", "rare holo"}
+NAMEN: dict[str, str] = {}
+
+
+def _name(n) -> str:
+    return re.sub(r"[^a-z0-9]+", "", str(n or "").lower().replace("\u2019", "'"))
+
+
+def prizepack_belegt(kid: str, e: dict) -> bool:
+    """FE-98 (Hausi 16.12.: „ich kann die Prize Pack noch nicht anwählen“):
+    dass es den gestempelten Druck GIBT, belegen offizielle Liste und
+    Cardmarket-Produkt — nicht die Bildpruefung (die sagt nur, ob unser
+    Stempelbild das richtige zeigt, und haengt an CloudFront).
+    Gezaehlt wird also, was bildgeprueft ist ODER ein Cardmarket-Produkt
+    hat und unter (Set, Nummer) genau den Namen der Liste traegt.
+    Ein als FALSCH benannter Schluessel zaehlt nie."""
+    if str(e.get("schluessel") or "").startswith("FALSCH"):
+        return False
+    if e.get("geprueft") is True:
+        return True
+    return bool(str(e.get("idProduct") or "").strip()) and _name(NAMEN.get(kid)) == _name(e.get("name_en")) != ""
 REPO = "https://github.com/tcgdex/cards-database.git"
 
 
@@ -145,6 +165,7 @@ def bauen(karten: dict[str, list[dict]]) -> dict[str, dict[str, list]]:
     with KARTEN.open(encoding="utf-8") as f:
         for r in csv.DictReader(f):
             unsere[f"{r['set'].upper()}-{nummer(r['number'])}"] = str(r.get("rarity") or "")
+            NAMEN[f"{r['set'].upper()}-{nummer(r['number'])}"] = str(r.get("name_en") or r.get("name") or "")
     idx = preisindex()
     je_set: dict[str, dict[str, list]] = {}
     for kid, liste in karten.items():
@@ -171,7 +192,7 @@ def prizepack_dazu(je_set, unsere: dict[str, str], idx: dict) -> int:
 
     TCGdex fuehrt diese Stempel nicht. data/prizepack_official_images.json
     nennt je (Set, Nummer) das Cardmarket-Produkt des gestempelten Drucks
-    (nur geprueft=True). Fehlt die Karte bei TCGdex, steht davor die
+    (siehe prizepack_belegt). Fehlt die Karte bei TCGdex, steht davor die
     Grundfassung und — wenn die Seltenheit einen kennt — der Reverse.
     """
     if not PRIZEPACK.exists():
@@ -179,11 +200,11 @@ def prizepack_dazu(je_set, unsere: dict[str, str], idx: dict) -> int:
     daten = json.loads(PRIZEPACK.read_text(encoding="utf-8"))
     n = 0
     for kid, e in daten.items():
-        if not isinstance(e, dict) or not e.get("geprueft"):
+        if not isinstance(e, dict):
             continue
         setcode, _, nr = str(kid).rpartition("-")
         kid = f"{setcode.upper()}-{nummer(nr)}"
-        if kid not in unsere:
+        if kid not in unsere or not prizepack_belegt(kid, e):
             continue
         p = idx.get(int(e["idProduct"])) if str(e.get("idProduct") or "").isdigit() else None
         preis = p.get("trend") if p else e.get("price")
@@ -216,7 +237,7 @@ def schreiben(je_set: dict[str, dict[str, list]], quelle: str) -> None:
             "erzeugt_am": _dt.date.today().isoformat(),
             "preise": "data/price_guide_6.json (trend; Reverse ohne eigenes Produkt: trend-holo)",
             "drucke": sum(len(v) for v in je_set.values()),
-            "schluessel": "typ[-muster][-stempel[-art]]; typ normal|holo|reverse; stempel-play-pokemon aus data/prizepack_official_images.json (Prize Packs, nur geprueft)",
+            "schluessel": "typ[-muster][-stempel[-art]]; typ normal|holo|reverse; stempel-play-pokemon aus data/prizepack_official_images.json (Prize Packs: bildgeprueft oder Cardmarket-Produkt mit passendem Namen)",
         },
         "sets": {s: len(v) for s, v in sorted(je_set.items())},
     }

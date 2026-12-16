@@ -3309,7 +3309,10 @@
             try { prints = getInternationalPrintsForCard(k.set, k.number) || []; } catch (_) { prints = []; }
         }
         const drucke = [{ set: k.set, number: k.number }].concat(prints, k.drucke || []);
-        return bestandSumme(drucke, function (d) { return sammlungsSchluessel(d, k); },
+        // FE-95: gestempelte Prize-Pack-Prints zaehlen mit (eigener Schluessel der Kartendatenbank).
+        const stempel = bestandSumme(drucke, function (d) { return prizePackSchluessel(d, k) || ''; },
+            function (pk) { return pk ? besitzIn(pk) : 0; });
+        return stempel + bestandSumme(drucke, function (d) { return sammlungsSchluessel(d, k); },
             function (sk) {
                 const v = window.userCollectionVariantCounts instanceof Map ? window.userCollectionVariantCounts.get(sk) : null;
                 return besitzIn(sk) + besitzReverseIn(sk) + variantenSumme(v);
@@ -3422,7 +3425,40 @@
         if (daten === undefined) return undefined;
         return daten[String(nummer || '').replace(/^0+(?=\w)/, '').toUpperCase()] || null;
     }
-    function sammlungWert(sk, key) {
+    /*
+     * FE-95 (Hausi 16.12.2026, DRI 20 mit Play!-Stempel): der Play! Pokémon
+     * Stempel ist in der Kartendatenbank eine EIGENE Karte (Prize-Pack-Kachel)
+     * mit dem Schluessel „Name|PPS<Serie><SET>|<Nr>“ in collectionCounts
+     * (js/app-cards-db.js). Das Fenster liest und schreibt genau dort — sonst
+     * zaehlt dieselbe Karte an zwei Stellen verschieden.
+     */
+    const PLAY_STEMPEL = 'stempel-play-pokemon';
+    function prizePackSchluessel(x, k) {
+        const idx = window.prizePackImagesIndex;
+        if (!idx || !x) return null;
+        const s = String(x.set || '').toUpperCase();
+        const n = String(x.number || '').replace(/^0+/, '') || '0';
+        const e = idx[s + '-' + n];
+        if (!e || !e.series) return null;
+        const r = rec(x.set, x.number);
+        return ((r && r.name) || (k && k.name) || '') + '|PPS' + e.series + s + '|' + x.number;
+    }
+    function alterPlayStempel(sk) {
+        return typeof window.sammlungVarianteVon === 'function' ? window.sammlungVarianteVon(sk, PLAY_STEMPEL) : 0;
+    }
+    /** Bestand, den das Fenster seit FE-94 unter der Variante abgelegt hat, an den Platz der Kartendatenbank. */
+    const playUmgezogen = new Set();
+    function playStempelUmziehen(x, sk) {
+        const alt = alterPlayStempel(sk);
+        const pk = x.pk;
+        if (!alt || !pk || playUmgezogen.has(sk) || typeof window.sammlungZahlSetzen !== 'function'
+            || typeof window.sammlungVarianteSetzen !== 'function') return;
+        playUmgezogen.add(sk);
+        window.sammlungZahlSetzen(pk, besitzIn(pk) + alt, 'normal');
+        window.sammlungVarianteSetzen(sk, PLAY_STEMPEL, 0);
+    }
+    function sammlungWert(sk, key, x) {
+        if (key === PLAY_STEMPEL && x && x.pk) return besitzIn(x.pk) + alterPlayStempel(sk);
         if (key === 'n') return besitzIn(sk);
         if (key === 'r') return besitzReverseIn(sk);
         return typeof window.sammlungVarianteVon === 'function' ? window.sammlungVarianteVon(sk, key) : 0;
@@ -3434,6 +3470,7 @@
     }
     function variantenTabelle(x, i, sk, revOk, p, rp) {
         const daten = variantenVon(x.set, x.number);
+        playStempelUmziehen(x, sk);
         const deutsch = seiteDeutsch();
         const altR = Math.max(besitzReverseIn(sk), nullBis(x.r));
         const zeilen = variantenZeilen(daten, revOk, { r: altR }, deutsch);
@@ -3443,7 +3480,7 @@
         const kopf = '<span class="abx-vt-k">' + esc(tx('abx.variante', null, 'Variante')) + '</span><span class="abx-vt-k">'
             + esc(tx('abx.fensterSammlung', null, 'Sammlung')) + '</span><span class="abx-vt-k">' + esc(tx('abx.fensterBoxZeile', null, 'In der Box')) + '</span>';
         return '<div class="abx-vt">' + kopf + zeilen.map(function (z) {
-            const sw = sammlungWert(sk, z.key);
+            const sw = sammlungWert(sk, z.key, x);
             const bw = boxWert(x, z.key);
             const unter = z.ohneMuster ? tx('abx.ohneMusterHinweis', null, 'bitte einem Muster zuordnen')
                 : (z.preis != null ? euro(z.preis) : (z.gesperrt ? tx('abx.keinReverse', null, 'kein Reverse') : tx('abx.preisKein', null, 'kein Preis')));
@@ -3501,6 +3538,7 @@
             const sk = sammlungsSchluessel(x, k);
             const istArt = artId === x.id;
             x.sk = sk;
+            x.pk = prizePackSchluessel(x, k);
             return '<div class="abx-fenster-druck' + (x.n > 0 ? ' is-drin' : '') + '">'
                 + (x.bild ? '<img src="' + esc(x.bild) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : '<div class="abx-dialog-ohne"></div>')
                 + '<div class="abx-fenster-text"><div class="abx-fenster-kopf"><strong>' + esc(x.set + ' ' + x.number) + '</strong>'
@@ -3565,7 +3603,7 @@
         if (!fenster || !fenster.liste || !fenster.liste[i]) return;
         const key = zaehlerSchluessel(rev);
         const x = fenster.liste[i];
-        const jetzt = art === 's' ? sammlungWert(x.sk || '', key) : boxWert(x, key);
+        const jetzt = art === 's' ? sammlungWert(x.sk || '', key, x) : boxWert(x, key);
         fensterZahlSetzen(art, i, key, jetzt + delta);
     }
 
@@ -3580,7 +3618,11 @@
             const k = g && normiert((g.teile.find(function (t) { return t.box.id === fenster.boxId; }) || g.teile[0]).k);
             if (!k) return;
             const sk = sammlungsSchluessel(x, k);
-            if (key === 'n' || key === 'r') {
+            if (key === PLAY_STEMPEL && x.pk) {
+                if (typeof window.sammlungZahlSetzen !== 'function') return;
+                window.sammlungZahlSetzen(x.pk, ziel, 'normal');
+                if (alterPlayStempel(sk) && typeof window.sammlungVarianteSetzen === 'function') window.sammlungVarianteSetzen(sk, PLAY_STEMPEL, 0);
+            } else if (key === 'n' || key === 'r') {
                 if (typeof window.sammlungZahlSetzen !== 'function') return;
                 window.sammlungZahlSetzen(sk, ziel, key === 'r' ? 'reverse' : 'normal');
             } else {

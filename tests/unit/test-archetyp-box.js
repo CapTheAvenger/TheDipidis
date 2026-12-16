@@ -783,7 +783,7 @@ describe('Alle Boxen „Zusammen“ (30.09.2026): Summe je Karte, Verteilung, Re
         const code = ohneKommentare(QUELLE);
         assert.match(code, /const zusammen = mitBoxName && !alleKarten && ansicht\.gruppe === 'zusammen';/);
         assert.match(code, /filterLeiste\(kontext, ohneFormate, gewaehlt, mitBoxName\)/);
-        assert.match(code, /addToCollection\(x\.schluessel\)/);
+        assert.match(code, /delta > 0 \? window\.addToCollection : window\.removeFromCollection/);
         for (const k of ['abx.gruppeZusammen', 'abx.verteilungZeile', 'abx.sammlungSetzen', 'abx.alleReingelegt']) {
             assert.equal(R('js/i18n.js').split("'" + k + "':").length - 1, 2, k + ' in beiden Sprachen');
         }

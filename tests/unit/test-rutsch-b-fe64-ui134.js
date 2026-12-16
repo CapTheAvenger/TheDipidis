@@ -58,8 +58,9 @@ describe('FE-64: Artwork festlegen zaehlt nicht als vorhanden', () => {
         assert.equal(neu.box.karten[0].status, 'fehlt');
     });
 
-    it('Verdrahtung: „Übernehmen“ schreibt Mengen UND Artwork, die Kachel zeigt das Bild des Wunschdrucks', () => {
-        assert.match(QUELLE, /artworkSetzen\(druckeSetzen\(b, z\.id, z\.liste\), z\.id, art\)/);
+    it('Verdrahtung: das Kartenfenster (FE-90) schreibt Mengen und Artwork, die Kachel zeigt das Bild des Wunschdrucks', () => {
+        assert.match(QUELLE, /druckeSetzen\(b, fenster\.kartenId, neu\)/);
+        assert.match(QUELLE, /artworkSetzen\(b, fenster\.kartenId, schonGewaehlt \? null : x\)/);
         assert.match(QUELLE, /ArchetypBox\._artwork\(/);
         assert.match(QUELLE, /const bildUrl = \(art && art\.bild\) \|\| k\.bild;/);
         assert.match(QUELLE, /abx\.artworkZeile/);

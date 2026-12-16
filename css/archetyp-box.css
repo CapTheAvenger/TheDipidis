@@ -237,23 +237,7 @@
 }
 .abx-dialog-inhalt h3 { margin: 0; font-size: var(--fs-lg); }
 .abx-dialog-zeile { margin: var(--s-1) 0 var(--s-3); color: var(--ink-2); font-size: var(--fs-sm); font-weight: 700; }
-.abx-dialog-liste { display: flex; flex-direction: column; gap: var(--s-2); }
-.abx-dialog-druck {
-    display: grid; grid-template-columns: 52px 1fr auto; align-items: center; gap: var(--s-2);
-    padding: var(--s-2);
-    border: 1.5px solid var(--line); border-radius: var(--r-md);
-}
-.abx-dialog-druck.is-drin { border-color: var(--solid-ok); }
-.abx-dialog-druck img, .abx-dialog-ohne { width: 52px; aspect-ratio: 63 / 88; object-fit: cover; border-radius: 6px; background: var(--bg-muted); }
-.abx-dialog-text { display: flex; flex-direction: column; min-width: 0; font-size: var(--fs-sm); }
-.abx-dialog-text span { color: var(--ink-3); font-size: var(--fs-xs); }
-.abx-dialog-text .abx-dialog-preis { color: inherit; font-weight: 600; }
-.abx-dialog-text .abx-dialog-preis small { color: var(--ink-3); font-weight: 400; }
-.abx-dialog-text .abx-dialog-preis-fehlt { color: var(--ink-3); font-weight: 400; }
-.abx-dialog-preisstand { margin: 0 0 8px; color: var(--ink-3); font-size: var(--fs-xs); }
-.abx-dialog-zahl { display: flex; align-items: center; gap: 6px; }
-.abx-dialog-zahl .abx-mini { width: 40px; min-height: 40px; flex: 0 0 auto; }
-.abx-dialog-zahl span { min-width: 24px; text-align: center; font-weight: 800; font-size: var(--fs-md); }
+.abx-dialog-ohne { width: 52px; aspect-ratio: 63 / 88; border-radius: 6px; background: var(--bg-muted); }
 .abx-dialog-fuss { display: flex; justify-content: flex-end; gap: var(--s-2); margin-top: var(--s-3); }
 .abx-dialog-fuss .btn { min-height: 44px; }
 /* Zusammen-Ansicht (Alle Boxen): Summe je Karte, Verteilung per Tipp */
@@ -262,22 +246,42 @@
 .abx-offen-zeile { color: var(--ink-2); font-size: var(--fs-xs); font-weight: 700; }
 .abx-karte .abx-vert-btn { flex: 0 0 auto; min-height: 36px; font-weight: 700; font-size: var(--fs-xs); }
 .abx-vert-druck { color: var(--ink-3); font-size: var(--fs-sm); font-weight: 400; }
-.abx-vert-rahmen { overflow-x: auto; }
-.abx-vert-tabelle { width: 100%; border-collapse: collapse; font-size: var(--fs-sm); }
-.abx-vert-tabelle th, .abx-vert-tabelle td { padding: 6px 4px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; }
-.abx-vert-tabelle th { color: var(--ink-3); font-size: var(--fs-xs); }
-.abx-vert-tabelle .r { text-align: right; }
-.abx-vert-tabelle tfoot td { font-weight: 800; border-bottom: 0; }
-.abx-vert-tabelle tr.is-drin td { color: var(--ink-3); }
-.abx-rein-btn { min-height: 36px; padding: 4px 10px; font-size: var(--fs-xs); white-space: nowrap; }
-.abx-rein-ok { color: var(--tint-ok-ink); font-weight: 700; font-size: var(--fs-xs); white-space: nowrap; }
-.abx-sammlung { margin-top: var(--s-3); display: flex; flex-direction: column; gap: var(--s-2); }
-.abx-sammlung-zeile {
-    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-2);
+.abx-dialog-inhalt.abx-fenster { width: min(640px, 100%); }
+.abx-fenster-boxwahl { display: flex; align-items: center; gap: var(--s-2); flex-wrap: wrap; margin: 0 0 var(--s-2); color: var(--ink-2); font-size: var(--fs-sm); font-weight: 700; }
+.abx-fenster-boxwahl select { flex: 1 1 200px; min-height: 40px; font-size: 16px; border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--surface-2); color: var(--ink); padding: 4px 8px; }
+.abx-fenster-summe {
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--s-2);
     padding: var(--s-2) var(--s-3); border-radius: var(--r-md);
-    background: var(--tint-info); color: var(--tint-info-ink); font-size: var(--fs-sm);
+    background: var(--surface-2); font-size: var(--fs-sm); font-weight: 700;
 }
-.abx-sammlung-btn { min-height: 40px; }
+.abx-fenster-summe .is-offen { color: var(--tint-warn-ink); }
+.abx-fenster-summe .is-ok { color: var(--tint-ok-ink); }
+.abx-fenster-liste { display: flex; flex-direction: column; }
+.abx-fenster-druck {
+    display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: var(--s-2);
+    padding: var(--s-2) 0; border-top: 1px solid var(--line);
+}
+.abx-fenster-druck img, .abx-fenster-druck .abx-dialog-ohne { width: 56px; aspect-ratio: 63 / 88; object-fit: cover; border-radius: 6px; background: var(--bg-muted); }
+.abx-fenster-druck.is-drin img { outline: 2px solid var(--solid-ok); outline-offset: 1px; }
+.abx-fenster-text { min-width: 0; display: flex; flex-direction: column; gap: 4px; font-size: var(--fs-sm); }
+.abx-fenster-kopf { display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline; }
+.abx-fenster-kopf span, .abx-fenster-preis { color: var(--ink-3); font-size: var(--fs-xs); }
+.abx-fenster-zaehler { grid-column: 1 / -1; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px var(--s-2); align-items: center; }
+.abx-fenster-zl { color: var(--ink-3); font-size: var(--fs-xs); font-weight: 700; white-space: nowrap; }
+.abx-fenster-paar { display: flex; flex-wrap: wrap; gap: 6px; }
+.abx-z { display: inline-flex; align-items: center; gap: 2px; padding: 2px; border: 1px solid var(--line); border-radius: 999px; font-size: var(--fs-xs); }
+.abx-z i { font-style: normal; font-weight: 700; padding: 0 4px 0 6px; white-space: nowrap; color: var(--ink-2); }
+.abx-z.is-rev i { color: var(--brand); }
+.abx-z b { min-width: 18px; text-align: center; font-size: var(--fs-sm); }
+.abx-z button { width: 36px; height: 36px; border: 0; border-radius: 999px; background: var(--surface-2); color: var(--ink); font-weight: 800; font-size: 16px; cursor: pointer; }
+.abx-z button:disabled { cursor: not-allowed; }
+.abx-z.is-aus { opacity: 0.45; }
+@media (max-width: 520px) {
+    .abx-fenster-zaehler { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+    .abx-fenster-paar { margin-bottom: 4px; }
+}
+.abx-fenster-hinweis { margin: var(--s-2) 0 0; color: var(--ink-3); font-size: var(--fs-xs); }
+.abx-dialog-fuss { flex-wrap: wrap; }
 
 .abx-mini {
     flex: 1 1 0;
@@ -392,7 +396,7 @@
 .abx-legal-expanded { background: var(--surface-2, var(--surface-1)); color: var(--ink-2); border: 1px solid var(--line); }
 
 /* FE-64 (09.10.2026): gewuenschtes Artwork je Druck — zaehlt nicht als vorhanden. */
-.abx-dialog-text .abx-artwork-btn {
+.abx-fenster-text .abx-artwork-btn {
     align-self: flex-start;
     margin-top: 4px;
     min-height: 32px;
@@ -407,7 +411,6 @@
     white-space: nowrap;
     cursor: pointer;
 }
-.abx-dialog-text .abx-artwork-btn:hover { color: var(--ink); border-color: var(--ink-3); }
-.abx-dialog-text .abx-artwork-btn.is-an { border-color: var(--brand); color: var(--brand-ink); }
-.abx-dialog-druck.is-artwork { box-shadow: inset 0 0 0 1.5px var(--brand); }
+.abx-fenster-text .abx-artwork-btn:hover { color: var(--ink); border-color: var(--ink-3); }
+.abx-fenster-text .abx-artwork-btn.is-an { border-color: var(--brand); color: var(--brand-ink); }
 .abx-artwork-zeile { color: var(--brand-ink); font-size: var(--fs-xs); font-weight: 600; }

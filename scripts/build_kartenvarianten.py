@@ -157,6 +157,11 @@ def preis_fuer(v: dict, grund_cm, idx: dict):
         return None
     feld = "trend-holo" if (v.get("type") == "reverse" and cm == grund_cm) else "trend"
     w = p.get(feld)
+    # FE-102: ein Reverse mit EIGENEM Produkt (z. B. PRE 9 Meisterball,
+    # 806423) fuehrt Cardmarket teils nur in den Holo-Feldern: trend 0,
+    # trend-holo 2,62 - genau der „Preistrend“ der Produktseite (16.12.2026).
+    if not (isinstance(w, (int, float)) and w > 0) and v.get("type") == "reverse":
+        w = p.get("trend-holo")
     return round(float(w), 2) if isinstance(w, (int, float)) and w > 0 else None
 
 
@@ -235,7 +240,7 @@ def schreiben(je_set: dict[str, dict[str, list]], quelle: str) -> None:
         "_meta": {
             "quelle": quelle,
             "erzeugt_am": _dt.date.today().isoformat(),
-            "preise": "data/price_guide_6.json (trend; Reverse ohne eigenes Produkt: trend-holo)",
+            "preise": "data/price_guide_6.json (trend; Reverse ohne eigenes Produkt oder ohne trend: trend-holo)",
             "drucke": sum(len(v) for v in je_set.values()),
             "schluessel": "typ[-muster][-stempel[-art]]; typ normal|holo|reverse; stempel-play-pokemon aus data/prizepack_official_images.json (Prize Packs: bildgeprueft oder Cardmarket-Produkt mit passendem Namen)",
         },

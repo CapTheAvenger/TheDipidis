@@ -107,3 +107,20 @@ describe('FE-94: Reihenfolge', () => {
         assert.equal(z[0].name, 'Holo');
     });
 });
+
+describe('FE-95: Play! Pokémon Stempel zaehlt dort, wo die Kartendatenbank ihn fuehrt', () => {
+    it('Schluessel wie die Prize-Pack-Kachel: Name|PPS<Serie><SET>|<Nr>', () => {
+        assert.match(Q, /return \(\(r && r\.name\) \|\| \(k && k\.name\) \|\| ''\) \+ '\|PPS' \+ e\.series \+ s \+ '\|' \+ x\.number;/);
+        const DB = ohneKommentare(fs.readFileSync(path.join(ROOT, 'js', 'app-cards-db.js'), 'utf8'));
+        assert.match(DB, /set: `PPS\$\{e\.series\}\$\{String\(c\.set\)\.toUpperCase\(\)\}`/);
+        assert.match(DB, /const cardId = `\$\{card\.name\}\|\$\{ppsSet\}\|\$\{ppsNumber\}`;/);
+    });
+    it('Fenster liest und schreibt den Play!-Stempel ueber diesen Schluessel', () => {
+        assert.match(Q, /if \(key === PLAY_STEMPEL && x && x\.pk\) return besitzIn\(x\.pk\) \+ alterPlayStempel\(sk\);/);
+        assert.match(Q, /window\.sammlungZahlSetzen\(x\.pk, ziel, 'normal'\);/);
+        assert.match(Q, /x\.pk = prizePackSchluessel\(x, k\);/);
+    });
+    it('Bestand aus der FE-94-Ablage zieht an den richtigen Platz um', () => {
+        assert.match(Q, /window\.sammlungZahlSetzen\(pk, besitzIn\(pk\) \+ alt, 'normal'\);\s*window\.sammlungVarianteSetzen\(sk, PLAY_STEMPEL, 0\);/);
+    });
+});

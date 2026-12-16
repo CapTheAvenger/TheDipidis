@@ -2942,7 +2942,7 @@
                     : '<p class="abx-leer">' + esc(tx('abx.rubrikLeer', null, 'Keine Karten.')) + '</p>')
                 + '</section>';
         } else if (zusammen) {
-            const gruppen = zusammenfassen(eintraege);
+            const gruppen = zusammenfassen(eintraege.concat(spielboxEintraege(eintraege))).map(spielboxZuerst);
             const raus = gruppen.filter(function (g) { return g.offen > 0; });
             const fertig = gruppen.filter(function (g) { return g.offen === 0; });
             const offen = raus.reduce(function (a, g) { return a + g.offen; }, 0);
@@ -3099,6 +3099,18 @@
         const alle = [];
         fensterBoxen().forEach(function (b) { (b.karten || []).forEach(function (roh) { alle.push({ box: b, k: roh }); }); });
         return alle;
+    }
+    /**
+     * FE-92: die Zusammen-Ansicht zaehlt die Spielbox mit, wie das Kartenfenster.
+     * Nur Karten, die schon eine Kachel haben (Filter und Suche gelten weiter).
+     */
+    function spielboxEintraege(eintraege) {
+        const sb = fensterBoxen().find(istAutoSpielbox);
+        if (!sb) return [];
+        const ids = new Set(eintraege.map(function (e) { return kartenId(e.k.set, e.k.number) || e.k.id; }));
+        return (sb.karten || []).map(normiert)
+            .filter(function (k) { return ids.has(kartenId(k.set, k.number) || k.id); })
+            .map(function (k) { return { box: sb, k: k, element: elementVon(k) }; });
     }
     function fensterName(b) {
         return istAutoSpielbox(b) ? tx('abx.spielboxChip', null, 'Spielbox') : nameVon(b);

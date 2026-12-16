@@ -110,3 +110,14 @@ describe('FE-91: Zahl eintippen, Spielbox im Fenster', () => {
         assert.match(q, /\(istAutoSpielbox\(b\.box\) \? 1 : 0\) - \(istAutoSpielbox\(a\.box\) \? 1 : 0\)/);
     });
 });
+
+describe('FE-92: Zusammen-Ansicht zaehlt die Spielbox wie das Fenster', () => {
+    const q = ohneKommentare(QUELLE);
+    it('die Kacheln der Zusammen-Ansicht nehmen die Spielbox-Eintraege dazu', () => {
+        assert.match(q, /zusammenfassen\(eintraege\.concat\(spielboxEintraege\(eintraege\)\)\)/);
+    });
+    it('nur Karten mit Kachel, aus der Spielbox des Fensters', () => {
+        assert.match(q, /const sb = fensterBoxen\(\)\.find\(istAutoSpielbox\)/);
+        assert.match(q, /\.filter\(function \(k\) \{ return ids\.has\(kartenId\(k\.set, k\.number\) \|\| k\.id\); \}\)/);
+    });
+});

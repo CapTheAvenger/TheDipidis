@@ -343,7 +343,15 @@
 }
 .abx-filter-reihe { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); }
 .abx-filter-label { flex: 0 0 88px; color: var(--ink-3); font-size: var(--fs-xs); font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
-.abx-boxsuche input { flex: 1 1 240px; min-height: 44px; font-size: 16px; }
+.abx-boxsuche input { flex: 1 1 180px; max-width: 360px; min-height: 44px; font-size: 16px; }
+/* FE-93: Schalter „+ Entwicklungsreihe“ neben dem Suchfeld, die Reihe darunter. */
+.abx-boxsuche .abx-reihe-knopf { white-space: nowrap; }
+.abx-reihe-hinweis { flex-basis: 100%; padding-left: calc(88px + var(--s-2)); }
+@media (max-width: 480px) { .abx-reihe-hinweis { padding-left: 0; } }
+/* FE-93: Karten ohne Exemplar in der Sammlung grau, Bestand an der Kachel. */
+.abx-ohne-sammlung .abx-bild img { filter: grayscale(1); opacity: .55; }
+.abx-sammlung-zeile { color: var(--ink-3); font-size: var(--fs-xs); font-weight: 700; }
+.abx-sammlung-zeile.is-da { color: var(--tint-ok-ink); }
 .abx-filter-knoepfe { display: flex; flex-wrap: wrap; gap: 6px; flex: 1 1 240px; }
 .abx-filter {
     min-height: 36px; padding: 4px 12px;
@@ -420,6 +428,7 @@
     white-space: nowrap;
     cursor: pointer;
 }
+.abx-fenster-knoepfe { display: flex; flex-wrap: wrap; gap: 6px; }
 .abx-fenster-text .abx-artwork-btn:hover { color: var(--ink); border-color: var(--ink-3); }
 .abx-fenster-text .abx-artwork-btn.is-an { border-color: var(--brand); color: var(--brand-ink); }
 .abx-artwork-zeile { color: var(--brand-ink); font-size: var(--fs-xs); font-weight: 600; }

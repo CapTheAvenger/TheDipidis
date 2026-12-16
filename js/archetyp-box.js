@@ -1380,6 +1380,66 @@
         });
     }
 
+    /*
+     * FE-93 (Hausi 16.12.2026): „+ Entwicklungsreihe“ in der Box-Suche.
+     * Die Vorstufen kommen aus data/pokemon_vorstufen.json (Name -> Liste).
+     * Eine Art ist der Name ohne Zusatz (ex, V, VMAX, -GX …); die Familie
+     * ist alles, was ueber „entwickelt sich aus“ zusammenhaengt.
+     */
+    const ART_ZUSATZ = /(\s+(ex|EX|GX|V|VMAX|VSTAR|V-UNION|BREAK|LV\.X|Prime|LEGEND|δ|◇|☆|Star)|-GX|-EX)+$/;
+    function artName(name) {
+        return String(name || '').replace(/[\u200b-\u200d\ufeff]/g, '').trim().replace(ART_ZUSATZ, '').trim();
+    }
+    let familienGraph = null;
+    let familienGraphVon = null;
+    function entwicklungsFamilie(startNamen, vorstufen) {
+        if (familienGraphVon !== vorstufen) {
+            familienGraph = new Map();
+            familienGraphVon = vorstufen;
+            const kante = function (a, b) {
+                if (!a || !b || a === b) return;
+                if (!familienGraph.has(a)) familienGraph.set(a, new Set());
+                if (!familienGraph.has(b)) familienGraph.set(b, new Set());
+                familienGraph.get(a).add(b);
+                familienGraph.get(b).add(a);
+            };
+            Object.keys(vorstufen || {}).forEach(function (n) {
+                (vorstufen[n] || []).forEach(function (v) { kante(artName(n), artName(v)); });
+            });
+        }
+        const familie = new Set();
+        const stapel = (startNamen || []).map(artName).filter(Boolean);
+        while (stapel.length) {
+            const x = stapel.pop();
+            if (familie.has(x)) continue;
+            familie.add(x);
+            (familienGraph.get(x) || []).forEach(function (y) { stapel.push(y); });
+        }
+        return familie;
+    }
+    /*
+     * FE-93 (Hausi 16.12.2026, ASC 18 in der Hand): ein fehlender Reverse-
+     * PREIS heisst nicht, dass es keinen Reverse gibt. Gesperrt wird nur,
+     * wenn weder ein Preis da ist noch die Seltenheit einen Reverse kennt
+     * (Common, Uncommon, Rare, Rare Holo).
+     */
+    const REVERSE_SELTENHEIT = /^(common|uncommon|rare|rare holo)$/i;
+    function reverseMoeglich(seltenheit, preis) {
+        return preis != null || REVERSE_SELTENHEIT.test(String(seltenheit || '').trim());
+    }
+    /** FE-93: Sammlungsbestand einer Karte ueber alle ihre Drucke (Normal + Reverse). */
+    function bestandSumme(drucke, schluesselVon, besitz) {
+        const gesehen = new Set();
+        let summe = 0;
+        (drucke || []).forEach(function (d) {
+            const id = kartenId(d.set, d.number);
+            if (!id || gesehen.has(id)) return;
+            gesehen.add(id);
+            summe += besitz(schluesselVon(d)) || 0;
+        });
+        return summe;
+    }
+
     /**
      * Anzahl, die die Kartenuebersicht auf dem Kaertchen zeigt — dieselbe
      * Regel wie getPastMetaDisplayCount in js/app-past-meta.js, aber mit
@@ -1645,7 +1705,7 @@
         istBasisEnergie: istBasisEnergie, groessteAnzahl: groessteAnzahl, standardEintraege: standardEintraege, basisEnergieNummer: basisEnergieNummer, BASIS_ENERGIE_SVE: BASIS_ENERGIE_SVE, artVon: artVon, markenVonKarte: markenVonKarte, istSpielbox: istSpielbox, spielboxBefuellen: spielboxBefuellen, spielboxAbgleichen: spielboxAbgleichen, istAutoSpielbox: istAutoSpielbox, SPIELBOX_AUTO_ID: SPIELBOX_AUTO_ID, SPIELBOX_NAME: SPIELBOX_NAME, preisVon: preisVon, markenIndex: markenIndex, KOPIEN_MAX: KOPIEN_MAX, ALLE_KARTEN: ALLE_KARTEN,
         kartenId, gleicheKarte, neueBox, abgleichen, rubriken, zaehlen, proxyListe,
         statusSetzen, drinSetzen, auffuellen, reinlegen, zusammenfassen, verschiedeneKarten, sammlungsBedarf, druckeSetzen, artworkSetzen, drin, normiert, gefordertVon, umfang, anzeigeName,
-        manuellHinzufuegen, neueEigeneBox, istEigen, zusatzVon, boxArchetypen, zusatzSetzen, frischeZusammenlegen, verwaisteWeg, zusatzTreffer, deckzeilenLesen, listeEinlegen, namenVertragen, entfernen, wiederAufnehmen, draussenLassen, filterPasst, sortieren, suchePasst, druckVariante, ELEMENTE,
+        manuellHinzufuegen, neueEigeneBox, istEigen, zusatzVon, boxArchetypen, zusatzSetzen, frischeZusammenlegen, verwaisteWeg, zusatzTreffer, deckzeilenLesen, listeEinlegen, namenVertragen, entfernen, wiederAufnehmen, draussenLassen, filterPasst, sortieren, suchePasst, druckVariante, ELEMENTE, reverseMoeglich, artName, entwicklungsFamilie, bestandSumme,
         markenKontext, basisEnergieRegel, formatPasst, imFormatGespielt, boxStufe, hauptkartenDerBox, chipReihe, KERN_SCHWELLE, formateNachDatum, blockVorRotation, druckIn, druckLegal, anteilIn, META_SCHWELLE, formateZuordnen,
         anzahlWieUebersicht, eintragAusUebersicht,
         isoTag, neuestesDatumImManifest, neueDatenDa, anzahlBegrenzen, STATUS
@@ -2409,6 +2469,25 @@
         }, 180);
     }
 
+    /* FE-93: Vorstufen werden erst geladen, wenn der Schalter an ist. */
+    let vorstufenDaten = null;
+    let vorstufenFehler = false;
+    let vorstufenLaeuft = false;
+    let reiheHinweis = '';
+    function vorstufenLaden() {
+        if (vorstufenDaten || vorstufenLaeuft) return;
+        vorstufenLaeuft = true;
+        jsonHolen('pokemon_vorstufen.json').then(function (d) {
+            vorstufenLaeuft = false;
+            if (d && d.vorstufen) vorstufenDaten = d; else vorstufenFehler = true;
+            zeichnen();
+        });
+    }
+    function reiheUmschalten() {
+        ansichtSetzen('reihe', !ansicht.reihe);
+        if (ansicht.reihe) vorstufenLaden();
+    }
+
     function ansichtSetzen(feld, wert) {
         ansicht[feld] = wert;
         if (feld === 'art' && wert !== 'Pokemon') ansicht.element = 'alle';
@@ -2579,13 +2658,14 @@
         const druckZusatz = weitere
             ? ' <span class="abx-weitere">' + esc(tx('abx.weitereDrucke', { n: weitere }, '+{n} Print')) + '</span>' : '';
         const boxZeile = mitBoxName ? '<div class="abx-boxname" title="' + esc(nameVon(b)) + '">' + esc(nameVon(b)) + '</div>' : '';
-        return '<div class="abx-karte abx-karte-' + status + '" data-karte="' + esc(k.id) + '" data-box="' + esc(b.id) + '">'
+        const bestand = sammlungsBestand(k);
+        return '<div class="abx-karte abx-karte-' + status + (bestand === 0 ? ' abx-ohne-sammlung' : '') + '" data-karte="' + esc(k.id) + '" data-box="' + esc(b.id) + '">'
             + '<div class="abx-bild">' + bild + sollKnopf + herz + drinPlakette
             + (marken.length ? '<div class="abx-marken">' + marken.join('') + '</div>' : '') + '</div>'
             + '<div class="abx-text">' + boxZeile + nameHtml(k)
             + '<div class="abx-druck"><span>' + esc(k.set + ' ' + k.number) + druckZusatz + '</span>' + legalMarke(k) + anteil + '</div>'
             + artZeile
-            + (eintrag.formatZeile ? '<div class="abx-formatzeile">' + esc(eintrag.formatZeile) + '</div>' : '') + '</div>'
+            + (eintrag.formatZeile ? '<div class="abx-formatzeile">' + esc(eintrag.formatZeile) + '</div>' : '') + sammlungZeile(bestand) + '</div>'
             + '<div class="abx-segmente" role="group" aria-label="' + esc(tx('abx.statusAria', null, 'Status in der Box')) + '">' + knoepfe + '</div>'
             + '<div class="abx-zeile2">'
             + '<button type="button" class="abx-mini" onclick="ArchetypBox.anzahl(' + arg + ',-1)" aria-label="'
@@ -2622,7 +2702,8 @@
         const soll = g.soll > 0 ? '<span class="abx-soll abx-soll-zusammen" title="' + esc(sollTitel) + '">' + esc(g.soll) + '</span>' : '';
         const drinKlasse = g.drin === 0 ? ' is-leer' : (g.offen === 0 ? ' is-voll' : '');
         const n = g.teile.length;
-        return '<div class="abx-karte abx-karte-zusammen' + (g.offen === 0 ? ' abx-karte-original' : '') + '" data-karte="' + esc(g.id) + '">'
+        const bestand = sammlungsBestand(k);
+        return '<div class="abx-karte abx-karte-zusammen' + (g.offen === 0 ? ' abx-karte-original' : '') + (bestand === 0 ? ' abx-ohne-sammlung' : '') + '" data-karte="' + esc(g.id) + '">'
             + '<button type="button" class="abx-bild abx-bild-knopf" onclick="ArchetypBox.verteilung(' + arg + ')" title="' + esc(titel)
             + '" aria-label="' + esc(titel + ': ' + k.name) + '">' + bild + soll
             + '<span class="abx-anzahl' + drinKlasse + '">' + esc(g.drin) + '</span></button>'
@@ -2630,7 +2711,8 @@
                 : tx('abx.inBoxen', { n: n }, 'in {n} Boxen')) + '</div>'
             + nameHtml(k)
             + '<div class="abx-druck"><span>' + esc(k.set + ' ' + k.number) + '</span>' + legalMarke(k) + '</div>'
-            + '<div class="abx-offen-zeile">' + esc(tx('abx.drinOffen', { drin: g.drin, offen: g.offen }, '{drin} drin · {offen} offen')) + '</div></div>'
+            + '<div class="abx-offen-zeile">' + esc(tx('abx.drinOffen', { drin: g.drin, offen: g.offen }, '{drin} drin · {offen} offen')) + '</div>'
+            + sammlungZeile(bestand) + '</div>'
             + '<button type="button" class="abx-mini abx-vert-btn" onclick="ArchetypBox.verteilung(' + arg + ')">' + esc(titel) + '</button>'
             + '</div>';
     }
@@ -2763,7 +2845,10 @@
         const suche = '<div class="abx-filter-reihe abx-boxsuche"><label class="abx-filter-label" for="abxBoxSuche">'
             + esc(tx('abx.fSuche', null, 'In der Box suchen')) + '</label><input type="search" id="abxBoxSuche" class="input-system" autocomplete="off" value="'
             + esc(boxSuchText) + '" placeholder="' + esc(tx('abx.fSuchePlatzhalter', null, 'z. B. Haspiror, Buneary oder MEG 107'))
-            + '" oninput="ArchetypBox.boxSuche(this.value)"></div>';
+            + '" oninput="ArchetypBox.boxSuche(this.value)">'
+            + '<button type="button" class="abx-filter abx-reihe-knopf' + (ansicht.reihe ? ' is-active' : '') + '" aria-pressed="' + (ansicht.reihe ? 'true' : 'false')
+            + '" onclick="ArchetypBox.reihe()">' + esc(tx('abx.reihe', null, '+ Entwicklungsreihe')) + '</button>'
+            + (reiheHinweis ? '<p class="abx-filter-hinweis abx-reihe-hinweis">' + esc(reiheHinweis) + '</p>' : '') + '</div>';
         let html = suche + (mitBoxName ? reihe(tx('abx.fAnsicht', null, 'Ansicht'),
             knopf('gruppe', 'getrennt', tx('abx.gruppeGetrennt', null, 'Getrennt')) + knopf('gruppe', 'zusammen', tx('abx.gruppeZusammen', null, 'Zusammen'))) : '')
             + reihe(tx('abx.fFormat', null, 'Format'), FORMAT_WAHL.map(function (w) { return knopf('format', w, fmtText[w]); }).join(''))
@@ -2844,10 +2929,30 @@
         }
         const gesamt = eintraege.length;
         const suchH = sucheHilfen();
+        // FE-93: mit „+ Entwicklungsreihe“ zaehlt auch jede Karte derselben Reihe.
+        const sucheAn = !!String(boxSuchText || '').trim();
+        if (sucheAn && ansicht.reihe && !vorstufenDaten && !vorstufenFehler) vorstufenLaden();
+        const mitReihe = sucheAn && ansicht.reihe && !!vorstufenDaten;
+        const familie = mitReihe ? entwicklungsFamilie(eintraege.filter(function (e) {
+            return e.k.typ === 'Pokemon' && suchePasst(e.k, boxSuchText, suchH);
+        }).map(function (e) { return e.k.name; }), vorstufenDaten.vorstufen) : null;
+        const sucheOk = function (e) {
+            return suchePasst(e.k, boxSuchText, suchH) || (familie !== null && e.k.typ === 'Pokemon' && familie.has(artName(e.k.name)));
+        };
         eintraege = eintraege.filter(function (e) {
             return filterPasst(e.k, ansicht, e.element, markenVonEintrag) && formatPasst(e.k, ansicht.format, kontext, e.box)
-                && suchePasst(e.k, boxSuchText, suchH);
+                && sucheOk(e);
         });
+        reiheHinweis = '';
+        if (sucheAn && ansicht.reihe && !vorstufenDaten) reiheHinweis = vorstufenFehler ? tx('abx.reiheFehlt', null, 'Entwicklungsdaten nicht geladen.') : '';
+        else if (familie && familie.size > 1) {
+            const st = sortHilfen().stufe;
+            const namen = [];
+            eintraege.filter(function (e) { return e.k.typ === 'Pokemon' && familie.has(artName(e.k.name)); })
+                .sort(function (a, b) { return st(a.k) - st(b.k); })
+                .forEach(function (e) { const n = kartenName(e.k); if (namen.indexOf(n) < 0) namen.push(n); });
+            if (namen.length > 1) reiheHinweis = namen.slice(0, 8).join(' → ') + (namen.length > 8 ? ' …' : '');
+        }
         if (ansicht.format === 'aktuell' || ansicht.format === 'raus' || ansicht.format === 'neu') {
             eintraege.forEach(function (e) { e.formatZeile = formatZeileVon(e.k, ansicht.format, kontext); });
         }
@@ -3083,6 +3188,22 @@
     function besitzIn(schluessel) {
         return (window.userCollectionCounts && window.userCollectionCounts.get(schluessel)) || 0;
     }
+    /** FE-93: Bestand der Karte in der Sammlung ueber alle Drucke; null = nicht angemeldet. */
+    function sammlungsBestand(k) {
+        if (sammlungOhneAnmeldung()) return null;
+        let prints = [];
+        if (typeof getInternationalPrintsForCard === 'function') {
+            try { prints = getInternationalPrintsForCard(k.set, k.number) || []; } catch (_) { prints = []; }
+        }
+        const drucke = [{ set: k.set, number: k.number }].concat(prints, k.drucke || []);
+        return bestandSumme(drucke, function (d) { return sammlungsSchluessel(d, k); },
+            function (sk) { return besitzIn(sk) + besitzReverseIn(sk); });
+    }
+    function sammlungZeile(n) {
+        if (n === null || n === undefined) return '';
+        return '<div class="abx-sammlung-zeile' + (n > 0 ? ' is-da' : '') + '">'
+            + esc(n > 0 ? tx('abx.sammlungZahl', { n: n }, 'Sammlung: {n} Stück') : tx('abx.sammlungKeine', null, 'Sammlung: keine')) + '</div>';
+    }
     function besitzReverseIn(schluessel) {
         return (window.userCollectionReverseCounts && window.userCollectionReverseCounts.get(schluessel)) || 0;
     }
@@ -3177,6 +3298,9 @@
         const artId = t.k.artwork && t.k.artwork.id ? t.k.artwork.id : null;
         const boxDrin = liste.reduce(function (a, x) { return a + x.n; }, 0);
         const boxOffen = Math.max(0, t.soll - boxDrin);
+        // FE-93: Wunschliste je Print in der Menge, die die gewaehlte Box braucht (hoechstens 4).
+        const wunschMenge = Math.min(4, Math.max(1, t.soll || 1));
+        fenster.wunschMenge = wunschMenge;
         const wahl = g.teile.length > 1
             ? '<label class="abx-fenster-boxwahl">' + esc(tx('abx.fensterBox', null, 'Box')) + ' <select onchange="ArchetypBox._fBox(this.value)">'
                 + g.teile.map(function (x) {
@@ -3191,6 +3315,7 @@
             const r = rec(x.set, x.number);
             const p = preisVon(r);
             const rp = reversePreis(r);
+            const revOk = reverseMoeglich(x.rarity || (r && r.rarity), rp);
             const sk = sammlungsSchluessel(x, k);
             const istArt = artId === x.id;
             return '<div class="abx-fenster-druck' + (x.n > 0 ? ' is-drin' : '') + '">'
@@ -3198,16 +3323,17 @@
                 + '<div class="abx-fenster-text"><div class="abx-fenster-kopf"><strong>' + esc(x.set + ' ' + x.number) + '</strong>'
                 + (x.rarity ? '<span>' + esc(x.rarity) + '</span>' : '') + '</div>'
                 + '<div class="abx-fenster-preis">' + esc((p ? euro(p.trend) : tx('abx.preisKein', null, 'kein Preis'))
-                    + ' · ' + (rp != null ? '✦ ' + euro(rp) : tx('abx.keinReverse', null, 'kein Reverse'))) + '</div>'
-                + '<button type="button" class="abx-artwork-btn' + (istArt ? ' is-an' : '') + '" aria-pressed="' + (istArt ? 'true' : 'false')
+                    + ' · ' + (rp != null ? '✦ ' + euro(rp) : (revOk ? tx('abx.reverseOhnePreis', null, '✦ ohne Preis') : tx('abx.keinReverse', null, 'kein Reverse')))) + '</div>'
+                + '<div class="abx-fenster-knoepfe"><button type="button" class="abx-artwork-btn' + (istArt ? ' is-an' : '') + '" aria-pressed="' + (istArt ? 'true' : 'false')
                 + '" onclick="ArchetypBox._artwork(' + i + ')">'
-                + esc(istArt ? tx('abx.artworkGewaehlt', null, '✓ Artwork') : tx('abx.artworkFestlegen', null, 'Artwork wählen')) + '</button></div>'
+                + esc(istArt ? tx('abx.artworkGewaehlt', null, '✓ Artwork') : tx('abx.artworkFestlegen', null, 'Artwork wählen')) + '</button>'
+                + wunschKnopf(sk, wunschMenge, i) + '</div></div>'
                 + '<div class="abx-fenster-zaehler"><span class="abx-fenster-zl">' + esc(tx('abx.fensterSammlung', null, 'Sammlung')) + '</span><span class="abx-fenster-paar">'
                 + zaehlerHtml('s', i, besitzIn(sk), tx('abx.normal', null, 'Normal'), false, false)
-                + zaehlerHtml('s', i, besitzReverseIn(sk), tx('abx.reverseKurz', null, '✦ Rev'), rp == null, true) + '</span>'
+                + zaehlerHtml('s', i, besitzReverseIn(sk), tx('abx.reverseKurz', null, '✦ Rev'), !revOk && !besitzReverseIn(sk), true) + '</span>'
                 + '<span class="abx-fenster-zl">' + esc(tx('abx.fensterBoxZeile', null, 'In der Box')) + '</span><span class="abx-fenster-paar">'
                 + zaehlerHtml('b', i, x.n - x.r, tx('abx.normal', null, 'Normal'), false, false)
-                + zaehlerHtml('b', i, x.r, tx('abx.reverseKurz', null, '✦ Rev'), rp == null && !x.r, true) + '</span></div>'
+                + zaehlerHtml('b', i, x.r, tx('abx.reverseKurz', null, '✦ Rev'), !revOk && !x.r, true) + '</span></div>'
                 + '</div>';
         }).join('');
         const restAlle = g.offen - boxOffen;
@@ -3226,6 +3352,28 @@
             + (restAlle > 0 ? '<button type="button" class="btn btn-outline" onclick="ArchetypBox.alleReinlegen()">'
                 + esc(tx('abx.alleReingelegt', { n: g.offen }, 'Alle reingelegt ({n})')) + '</button>' : '')
             + '</div>';
+    }
+
+    function wunschKnopf(sk, menge, i) {
+        const drauf = !!(window.userWishlist && window.userWishlist.has(sk));
+        const n = drauf ? ((window.userWishlistCounts && window.userWishlistCounts.get(sk)) || menge) : menge;
+        return '<button type="button" class="abx-artwork-btn abx-wunsch-btn' + (drauf ? ' is-an' : '') + '" aria-pressed="' + (drauf ? 'true' : 'false')
+            + '" onclick="ArchetypBox._fWunsch(' + i + ')">'
+            + (drauf ? '&#9829; ' + esc(tx('abx.wunschDrauf', { n: n }, 'auf der Wunschliste ×{n}'))
+                : '&#9825; ' + esc(tx('abx.wunschFenster', { n: n }, 'Wunschliste ×{n}'))) + '</button>';
+    }
+    async function fensterWunsch(i) {
+        if (!fenster || !fenster.liste || !fenster.liste[i]) return;
+        const g = gruppeVon(fenster.id);
+        const t = g && (g.teile.find(function (x) { return x.box.id === fenster.boxId; }) || g.teile[0]);
+        if (!t) return;
+        const sk = sammlungsSchluessel(fenster.liste[i], normiert(t.k));
+        const drauf = !!(window.userWishlist && window.userWishlist.has(sk));
+        try {
+            if (drauf) { if (typeof removeFromWishlist === 'function') await removeFromWishlist(sk); }
+            else if (typeof addToWishlistWithCount === 'function') await addToWishlistWithCount(sk, fenster.wunschMenge || 1);
+        } catch (e) { console.warn('[ArchetypBox] Wunschliste:', e && e.message); }
+        fensterZeichnen();
     }
 
     function sammlungOhneAnmeldung() {
@@ -3825,6 +3973,7 @@
         wieder: wieder,
         wiederAlle: wiederAlle,
         ansicht: ansichtSetzen,
+        reihe: reiheUmschalten,
         boxSuche: boxSucheSetzen,
         gruppeKlappen: gruppeKlappen,
         druckeOeffnen: druckeOeffnen,
@@ -3834,6 +3983,7 @@
         alleReinlegen: alleReinlegen,
         _fz: fensterZaehler,
         _fzSetzen: fensterZahlSetzen,
+        _fWunsch: fensterWunsch,
         _fBox: fensterBoxWaehlen,
         _artwork: artworkWaehlen,
         entfernen: entfernenKarte,

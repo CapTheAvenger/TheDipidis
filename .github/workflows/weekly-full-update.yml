@@ -1325,6 +1325,13 @@ jobs:
           fi
           exit 0
 
+      # FE-93: Vorstufen fuer „+ Entwicklungsreihe“ in der Archetyp-Box
+      # (pokemon-tcg-data, Feld evolvesFrom). Ein neues Set kommt so ohne
+      # Handgriff dazu. Faellt die Quelle aus, bleibt der Bestand (das
+      # Skript meldet ::warning::); nur ein leerer Bestand macht rot.
+      - name: Vorstufen der Pokemon nachziehen
+        run: python3 scripts/build_pokemon_vorstufen.py
+
       - name: Datenstaende fortschreiben
         run: python3 scripts/build_data_stand.py
 

@@ -1644,6 +1644,7 @@
     const KOPIEN_MAX = 4;
     /** Virtuelle Box "Alle Karten" (Hausi, 03.10.2026): kein gespeicherter Eintrag, nur eine Ansicht. */
     const ALLE_KARTEN = '__alle_karten__';
+    const ALLE_ROTIERT = '__alle_rotiert__';   // FE-99: Chip der Spielbox mit den rotierten Karten
 
     /**
      * Basis-Energien haben viele Drucke (SVE, MEE, Jubilaeums-Drucke ...); in der
@@ -1768,11 +1769,36 @@
      */
     const SPIELBOX_AUTO_ID = 'spielbox-auto';
     function istAutoSpielbox(box) { return !!(box && box.spielboxAuto === true); }
+    /*
+     * FE-99 (Hausi 16.12.2026: „1x Spielebox legal und 1x Spielebox rotated
+     * cards“): eine zweite automatische Spielbox mit fester Id. Quelle sind
+     * ALLE Boxen (auch rotierte Archetypen), aufgenommen wird jede Karte,
+     * die im aktuellen Standard NICHT legal ist — ausdruecklich `false`,
+     * ein unbekannter Stand (null) zaehlt nicht. Sonst wie die Spielbox.
+     */
+    const SPIELBOX_ROT_ID = 'spielbox-rotiert';
+    const SPIELBOX_ROT_NAME = 'Spielbox Rotiert';
+    function istRotSpielbox(box) { return !!(box && box.id === SPIELBOX_ROT_ID && istAutoSpielbox(box)); }
+    function rotierteEintraege(eintraege, kontext) {
+        const c = kontext || {};
+        const boxen = new Set();
+        const aus = (eintraege || []).filter(function (e) {
+            if (!e || !e.box || !e.k) return false;
+            if (istSpielbox(e.box)) return false;
+            if (!c.legalBekannt || typeof c.legal !== 'function') return false;
+            if (c.legal(e.k) !== false) return false;
+            boxen.add(e.box.id);
+            return true;
+        });
+        return { eintraege: aus, boxen: boxen.size };
+    }
 
-    function spielboxAbgleichen(ak, auto, alt, heute) {
+    function spielboxAbgleichen(ak, auto, alt, heute, opt) {
+        const zielId = (opt && opt.id) || SPIELBOX_AUTO_ID;
+        const zielName = (opt && opt.name) || SPIELBOX_NAME;
         const basis = auto
             ? Object.assign({}, auto, { karten: (auto.karten || []).map(normiert) })
-            : Object.assign(neueEigeneBox(SPIELBOX_NAME, heute), { spielbox: true, spielboxAuto: true, id: SPIELBOX_AUTO_ID });
+            : Object.assign(neueEigeneBox(zielName, heute), { spielbox: true, spielboxAuto: true, id: zielId });
         const entfernt = basis.entfernt || [];
         const altKarten = (!auto && alt) ? (alt.karten || []).map(normiert) : [];
         const liste = (ak || []).filter(function (g) {
@@ -1806,7 +1832,7 @@
         });
         const raus = basis.karten.filter(function (k) { return karten.indexOf(k) < 0; });
         if (raus.length) geaendert = true;
-        const box = Object.assign({}, basis, { karten: karten, id: SPIELBOX_AUTO_ID });
+        const box = Object.assign({}, basis, { karten: karten, id: zielId });
         if (geaendert) box.aktualisiert = heute;
         if (JSON.stringify(box).length > BOX_BYTES_MAX) return { box: auto || null, hinzu: [], raus: [], geaendert: false, zuGross: true };
         return { box: box, hinzu: hinzu, raus: raus, geaendert: geaendert, zuGross: false };
@@ -1815,7 +1841,7 @@
     const Logik = {
         auswahlUmfang: auswahlUmfang,
         deckzeilenAus: deckzeilenAus,
-        istBasisEnergie: istBasisEnergie, groessteAnzahl: groessteAnzahl, standardEintraege: standardEintraege, basisEnergieNummer: basisEnergieNummer, BASIS_ENERGIE_SVE: BASIS_ENERGIE_SVE, artVon: artVon, markenVonKarte: markenVonKarte, istSpielbox: istSpielbox, spielboxBefuellen: spielboxBefuellen, spielboxAbgleichen: spielboxAbgleichen, istAutoSpielbox: istAutoSpielbox, SPIELBOX_AUTO_ID: SPIELBOX_AUTO_ID, SPIELBOX_NAME: SPIELBOX_NAME, preisVon: preisVon, markenIndex: markenIndex, KOPIEN_MAX: KOPIEN_MAX, ALLE_KARTEN: ALLE_KARTEN,
+        istBasisEnergie: istBasisEnergie, groessteAnzahl: groessteAnzahl, standardEintraege: standardEintraege, basisEnergieNummer: basisEnergieNummer, BASIS_ENERGIE_SVE: BASIS_ENERGIE_SVE, artVon: artVon, markenVonKarte: markenVonKarte, istSpielbox: istSpielbox, spielboxBefuellen: spielboxBefuellen, spielboxAbgleichen: spielboxAbgleichen, istAutoSpielbox: istAutoSpielbox, SPIELBOX_AUTO_ID: SPIELBOX_AUTO_ID, SPIELBOX_ROT_ID: SPIELBOX_ROT_ID, istRotSpielbox: istRotSpielbox, rotierteEintraege: rotierteEintraege, ALLE_ROTIERT: ALLE_ROTIERT, SPIELBOX_NAME: SPIELBOX_NAME, preisVon: preisVon, markenIndex: markenIndex, KOPIEN_MAX: KOPIEN_MAX, ALLE_KARTEN: ALLE_KARTEN,
         kartenId, gleicheKarte, neueBox, abgleichen, rubriken, zaehlen, proxyListe,
         statusSetzen, drinSetzen, auffuellen, reinlegen, zusammenfassen, verschiedeneKarten, sammlungsBedarf, druckeSetzen, artworkSetzen, drin, normiert, gefordertVon, umfang, anzeigeName,
         manuellHinzufuegen, neueEigeneBox, istEigen, zusatzVon, boxArchetypen, zusatzSetzen, frischeZusammenlegen, verwaisteWeg, zusatzTreffer, deckzeilenLesen, listeEinlegen, namenVertragen, entfernen, wiederAufnehmen, draussenLassen, filterPasst, sortieren, suchePasst, druckVariante, ELEMENTE, reverseMoeglich, artName, entwicklungsFamilie, bestandSumme, variantenName, variantenZeilen, teileKappen,
@@ -1890,6 +1916,7 @@
     let boxen = [];            // [{id, ...box}]
     let boxenStand = 0;        // FE-96: zaehlt jede Aenderung an `boxen` (Merker der Spielbox)
     let autoBox = null;        // FE-63: die Spielbox hinter "Alle Standard-Karten" (nie in `boxen`)
+    let autoBoxRot = null;     // FE-99: die Spielbox mit den rotierten Karten (nie in `boxen`)
     let geladenFuer = null;    // uid, fuer die `boxen` gilt
     let ladeLauf = null;
     let aktiveId = null;
@@ -1908,7 +1935,7 @@
 
     function spiegelSchreiben() {
         if (!geladenFuer) return;
-        try { localStorage.setItem(SPIEGEL_SCHLUESSEL + ':' + geladenFuer, JSON.stringify(autoBox ? boxen.concat([autoBox]) : boxen)); }
+        try { localStorage.setItem(SPIEGEL_SCHLUESSEL + ':' + geladenFuer, JSON.stringify(boxen.concat([autoBox, autoBoxRot].filter(Boolean)))); }
         catch (_) { /* voll oder gesperrt */ }
         // UI-55: die Haken in der Archetyp-Auswahl folgen jeder Aenderung der Boxen.
         if (typeof window._pmBoxMarkenAktualisieren === 'function') {
@@ -1918,7 +1945,7 @@
 
     async function laden(erzwingen) {
         const u = nutzer();
-        if (!u) { boxen = []; boxenStand++; autoBox = null; geladenFuer = null; return boxen; }
+        if (!u) { boxen = []; boxenStand++; autoBox = null; autoBoxRot = null; geladenFuer = null; return boxen; }
         if (geladenFuer === u.uid && !erzwingen) return boxen;
         if (ladeLauf) return ladeLauf;
         ladeLauf = (async function () {
@@ -1937,7 +1964,8 @@
                 geladenFuer = u.uid;
             }
             // FE-63: die automatische Spielbox ist keine Box in der Liste, nur die Haken hinter der Ansicht.
-            autoBox = boxen.find(istAutoSpielbox) || null;
+            autoBox = boxen.find(function (b) { return istAutoSpielbox(b) && !istRotSpielbox(b); }) || null;
+            autoBoxRot = boxen.find(istRotSpielbox) || null;
             boxen = boxen.filter(function (b) { return !istAutoSpielbox(b); });
             boxenStand++;
             boxen.sort(function (a, b) { return nameVon(a).localeCompare(nameVon(b)); });
@@ -1948,7 +1976,8 @@
 
     /** Schreiben: sofort in der Liste, im Hintergrund ins Konto. Fehler werden gemeldet. */
     function schreiben(box) {
-        if (istAutoSpielbox(box)) autoBox = box;
+        if (istRotSpielbox(box)) autoBoxRot = box;
+        else if (istAutoSpielbox(box)) autoBox = box;
         else {
             const i = boxen.findIndex(function (b) { return b.id === box.id; });
             if (i >= 0) boxen[i] = box; else boxen.push(box);
@@ -2698,8 +2727,18 @@
                 tx('abx.chipAlleKarten', { karten: au.karten, stueck: au.stueck, max: KOPIEN_MAX }, '{karten} Karten · {stueck} Stück'),
                 tx('abx.chipAlleKartenZeile', { max: KOPIEN_MAX }, 'höchstens {max} je Karte, ohne Basis-Energien')]);
         }
+        let rotChip = '';
+        if (boxen.length > 1 && kontext && kontext.legalBekannt) {
+            const alleE = [];
+            boxen.forEach(function (b) { (b.karten || []).forEach(function (roh) { alleE.push({ box: b, k: normiert(roh) }); }); });
+            const rk = groessteAnzahl(rotierteEintraege(alleE, kontext).eintraege, einheitsEnergie);
+            const ru = auswahlUmfang(rk.map(function (g) { return g.k; }));
+            if (ru.karten) rotChip = chip(ALLE_ROTIERT, tx('abx.rotChip', null, 'Spielbox Rotiert'), { karten: ru.karten, stueck: ru.stueck }, null, null, [
+                tx('abx.chipAlleKarten', { karten: ru.karten, stueck: ru.stueck, max: KOPIEN_MAX }, '{karten} Karten · {stueck} Stück'),
+                tx('abx.rotChipZeile', { max: KOPIEN_MAX }, 'nicht mehr Standard-legal, aus allen Boxen, höchstens {max} je Karte')]);
+        }
         leiste.innerHTML = '<div class="abx-leiste-fest">' + (boxen.length > 1 ? chip(null, tx('abx.alleBoxen', null, 'Alle Boxen'), alle) : '')
-            + alleKartenChip + '</div>' + gruppenHtml;
+            + alleKartenChip + rotChip + '</div>' + gruppenHtml;
     }
 
     /** Einheitsdruck einer Basis-Energie als Box-Eintrag (SVE, siehe BASIS_ENERGIE_SVE), sonst null. */
@@ -3014,6 +3053,23 @@
         return autoBox;
     }
 
+    let rotMerker = null;
+    function rotiertBereitstellen() {
+        if (!nutzer() || !geladenFuer) return null;
+        if (rotMerker && autoBoxRot && rotMerker.stand === boxenStand && rotMerker.manifest === manifestDaten
+            && rotMerker.fenster === formatFenster) return autoBoxRot;
+        const kontext = formatKontext();
+        if (!kontext || !kontext.legalBekannt) return null;
+        const alle = [];
+        boxen.forEach(function (b) { (b.karten || []).forEach(function (roh) { alle.push({ box: b, k: normiert(roh) }); }); });
+        const ak = groessteAnzahl(rotierteEintraege(alle, kontext).eintraege, einheitsEnergie);
+        const erg = spielboxAbgleichen(ak, autoBoxRot, null, heuteIso(), { id: SPIELBOX_ROT_ID, name: SPIELBOX_ROT_NAME });
+        if (erg.zuGross) return null;
+        if (erg.geaendert) schreiben(erg.box);
+        rotMerker = { stand: boxenStand, manifest: manifestDaten, fenster: formatFenster };
+        return autoBoxRot;
+    }
+
     function zeichnen() {
         leisteZeichnen();
         const wurzel = el('abxInhalt');
@@ -3027,8 +3083,9 @@
         }
         // Eine Box gilt als gewaehlt, wenn es nur eine gibt oder eine angetippt wurde.
         // FE-63: "Alle Standard-Karten" ist die Spielbox — angemeldet mit Haken, sonst nur Ansicht.
-        const sbAnsicht = aktiveId === ALLE_KARTEN && boxen.length > 1;
-        const spielboxJetzt = sbAnsicht ? spielboxBereitstellen() : null;
+        const rotAnsicht = aktiveId === ALLE_ROTIERT && boxen.length > 1;
+        const sbAnsicht = (aktiveId === ALLE_KARTEN || rotAnsicht) && boxen.length > 1;
+        const spielboxJetzt = rotAnsicht ? rotiertBereitstellen() : (sbAnsicht ? spielboxBereitstellen() : null);
         const eine = spielboxJetzt || (aktiveId ? boxen.find(function (b) { return b.id === aktiveId; }) : (boxen.length === 1 ? boxen[0] : null));
         const gewaehlt = eine ? [eine] : boxen.slice();
         const mitBoxName = !eine;
@@ -3045,7 +3102,7 @@
         let standardBoxen = 0;
         let standardGruppen = [];
         if (alleKarten) {
-            const st = standardEintraege(eintraege, kontext);
+            const st = rotAnsicht ? rotierteEintraege(eintraege, kontext) : standardEintraege(eintraege, kontext);
             eintraege = st.eintraege;
             standardBoxen = st.boxen;
             standardGruppen = groessteAnzahl(st.eintraege, einheitsEnergie);   // ungefiltert: Grundlage der Spielbox
@@ -3090,7 +3147,11 @@
         const proxyKopien = r.proxy.reduce(function (a, e) { return a + drin(e.k); }, 0);
 
         let kopf;
-        if (spielboxJetzt) {
+        if (rotAnsicht) {
+            kopf = '<div class="abx-kopf"><h3 class="abx-titel">' + esc(tx('abx.rotTitel', null, 'Spielbox Rotiert')) + '</h3>'
+                + '<p class="abx-meta">' + esc(tx('abx.rotMeta', { max: KOPIEN_MAX },
+                    'Alle nicht mehr Standard-legalen Karten deiner Boxen in der größten gespielten Anzahl (höchstens {max}) — aktualisiert sich selbst.')) + '</p></div>';
+        } else if (spielboxJetzt) {
             kopf = '<div class="abx-kopf"><h3 class="abx-titel">' + esc(tx('abx.spielboxTitel', null, 'Spielbox')) + '</h3>'
                 + '<p class="abx-meta">' + esc(tx('abx.spielboxMeta', { max: KOPIEN_MAX },
                     'Alle Standard-Karten deiner Boxen in der größten gespielten Anzahl (höchstens {max}) — aktualisiert sich selbst.')) + '</p></div>';
@@ -3200,6 +3261,7 @@
 
     function boxVon(boxId) {
         if (autoBox && autoBox.id === boxId) return autoBox;
+        if (autoBoxRot && autoBoxRot.id === boxId) return autoBoxRot;
         return boxen.find(function (b) { return b.id === boxId; }) || null;
     }
 
@@ -3360,8 +3422,10 @@
        Standard-Karten“ (`autoBox`, nie in `boxen`) — und nennt sie zuerst. */
     function fensterBoxen() {
         let sb = null;
+        let rot = null;
         try { sb = spielboxBereitstellen(); } catch (_) { sb = null; }
-        return (sb ? [sb] : []).concat(boxen);
+        try { rot = rotiertBereitstellen(); } catch (_) { rot = null; }
+        return [sb, rot].filter(Boolean).concat(boxen);
     }
     function fensterEintraege() {
         const alle = [];
@@ -3373,18 +3437,24 @@
      * Nur Karten, die schon eine Kachel haben (Filter und Suche gelten weiter).
      */
     function spielboxEintraege(eintraege) {
-        const sb = fensterBoxen().find(istAutoSpielbox);
-        if (!sb) return [];
+        const autos = fensterBoxen().filter(istAutoSpielbox);
+        if (!autos.length) return [];
         const ids = new Set(eintraege.map(function (e) { return kartenId(e.k.set, e.k.number) || e.k.id; }));
-        return (sb.karten || []).map(normiert)
-            .filter(function (k) { return ids.has(kartenId(k.set, k.number) || k.id); })
-            .map(function (k) { return { box: sb, k: k, element: elementVon(k) }; });
+        const aus = [];
+        autos.forEach(function (sb) {
+            (sb.karten || []).map(normiert)
+                .filter(function (k) { return ids.has(kartenId(k.set, k.number) || k.id); })
+                .forEach(function (k) { aus.push({ box: sb, k: k, element: elementVon(k) }); });
+        });
+        return aus;
     }
     function fensterName(b) {
+        if (istRotSpielbox(b)) return tx('abx.rotChip', null, 'Spielbox Rotiert');
         return istAutoSpielbox(b) ? tx('abx.spielboxChip', null, 'Spielbox') : nameVon(b);
     }
     function spielboxZuerst(g) {
-        if (g) g.teile.sort(function (a, b) { return (istAutoSpielbox(b.box) ? 1 : 0) - (istAutoSpielbox(a.box) ? 1 : 0); });
+        const rang = function (box) { return istRotSpielbox(box) ? 1 : (istAutoSpielbox(box) ? 2 : 0); };
+        if (g) g.teile.sort(function (a, b) { return rang(b.box) - rang(a.box); });
         return g;
     }
 
@@ -4287,7 +4357,7 @@
     }
 
     // Wer sich ab- oder ummeldet, sieht nicht die Boxen des Vorgaengers.
-    function abmelden() { boxen = []; boxenStand++; autoBox = null; geladenFuer = null; aktiveId = null; letztesErgebnis = null; }
+    function abmelden() { boxen = []; boxenStand++; autoBox = null; autoBoxRot = null; geladenFuer = null; aktiveId = null; letztesErgebnis = null; }
     if (window.auth && typeof window.auth.onAuthStateChanged === 'function') {
         try { window.auth.onAuthStateChanged(function (u) { if (!u || u.uid !== geladenFuer) abmelden(); }); }
         catch (_) { /* kein Beobachter */ }

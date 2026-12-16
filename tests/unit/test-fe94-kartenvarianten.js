@@ -124,3 +124,15 @@ describe('FE-95: Play! Pokémon Stempel zaehlt dort, wo die Kartendatenbank ihn 
         assert.match(Q, /window\.sammlungZahlSetzen\(pk, besitzIn\(pk\) \+ alt, 'normal'\);\s*window\.sammlungVarianteSetzen\(sk, PLAY_STEMPEL, 0\);/);
     });
 });
+
+describe('FE-96: das Kartenfenster rechnet nicht je Klick die ganze Ansicht neu', () => {
+    it('bei offenem Fenster zeichnet erst das Schliessen die Ansicht', () => {
+        assert.match(Q, /schreiben\(neu\);\s*if \(fenster\) return;\s*zeichnen\(\);/);
+        assert.match(Q, /function fensterSchliessen\(\) \{\s*fenster = null;[\s\S]{0,120}zeichnen\(\);/);
+    });
+    it('Drucke je Karte werden gemerkt, die Spielbox nur bei geaenderten Boxen neu gerechnet', () => {
+        assert.match(Q, /if \(bestandsDruckeCache\.has\(id\)\) return bestandsDruckeCache\.get\(id\);/);
+        assert.match(Q, /spielboxMerker\.stand === boxenStand/);
+        assert.match(Q, /if \(i >= 0\) boxen\[i\] = box; else boxen\.push\(box\);\s*boxenStand\+\+;/);
+    });
+});

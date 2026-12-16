@@ -1888,6 +1888,7 @@
     // ════════════════════════════════════════════════════════
 
     let boxen = [];            // [{id, ...box}]
+    let boxenStand = 0;        // FE-96: zaehlt jede Aenderung an `boxen` (Merker der Spielbox)
     let autoBox = null;        // FE-63: die Spielbox hinter "Alle Standard-Karten" (nie in `boxen`)
     let geladenFuer = null;    // uid, fuer die `boxen` gilt
     let ladeLauf = null;
@@ -1917,7 +1918,7 @@
 
     async function laden(erzwingen) {
         const u = nutzer();
-        if (!u) { boxen = []; autoBox = null; geladenFuer = null; return boxen; }
+        if (!u) { boxen = []; boxenStand++; autoBox = null; geladenFuer = null; return boxen; }
         if (geladenFuer === u.uid && !erzwingen) return boxen;
         if (ladeLauf) return ladeLauf;
         ladeLauf = (async function () {
@@ -1926,16 +1927,19 @@
                 if (!col) throw new Error('keine Datenbank');
                 const snap = await col.get();
                 boxen = snap.docs.map(function (d) { return Object.assign({ id: d.id }, d.data()); });
+                boxenStand++;
                 geladenFuer = u.uid;
                 spiegelSchreiben();
             } catch (e) {
                 console.warn('[ArchetypBox] Boxen nicht ladbar:', e && e.message);
                 boxen = spiegelLesen(u.uid);
+                boxenStand++;
                 geladenFuer = u.uid;
             }
             // FE-63: die automatische Spielbox ist keine Box in der Liste, nur die Haken hinter der Ansicht.
             autoBox = boxen.find(istAutoSpielbox) || null;
             boxen = boxen.filter(function (b) { return !istAutoSpielbox(b); });
+            boxenStand++;
             boxen.sort(function (a, b) { return nameVon(a).localeCompare(nameVon(b)); });
             return boxen;
         })();
@@ -1948,6 +1952,7 @@
         else {
             const i = boxen.findIndex(function (b) { return b.id === box.id; });
             if (i >= 0) boxen[i] = box; else boxen.push(box);
+            boxenStand++;
         }
         spiegelSchreiben();
         const col = sammlung();
@@ -2991,8 +2996,12 @@
      * oder null (nicht angemeldet, Formatdaten fehlen, zu gross: dann nur Ansicht).
      * Geschrieben wird nur, wenn sich etwas geaendert hat.
      */
+    let spielboxMerker = null;
     function spielboxBereitstellen() {
         if (!nutzer() || !geladenFuer) return null;
+        // FE-96: dieselben Boxen, dieselben Formatdaten -> dieselbe Spielbox (nicht je Klick neu rechnen).
+        if (spielboxMerker && autoBox && spielboxMerker.stand === boxenStand && spielboxMerker.manifest === manifestDaten
+            && spielboxMerker.fenster === formatFenster) return autoBox;
         const kontext = formatKontext();
         if (!kontext || !kontext.legalBekannt) return null;
         const alle = [];
@@ -3001,6 +3010,7 @@
         const erg = spielboxAbgleichen(ak, autoBox, boxen.find(istSpielbox) || null, heuteIso());
         if (erg.zuGross) return null;
         if (erg.geaendert) schreiben(erg.box);
+        spielboxMerker = { stand: boxenStand, manifest: manifestDaten, fenster: formatFenster };
         return autoBox;
     }
 
@@ -3199,6 +3209,8 @@
         const neu = fn(box);
         neu.id = box.id;
         schreiben(neu);
+        // FE-96: bei offenem Kartenfenster zeichnet erst das Schliessen die Ansicht neu.
+        if (fenster) return;
         zeichnen();
     }
 
@@ -3301,14 +3313,30 @@
     function besitzIn(schluessel) {
         return (window.userCollectionCounts && window.userCollectionCounts.get(schluessel)) || 0;
     }
-    /** FE-93: Bestand der Karte in der Sammlung ueber alle Drucke; null = nicht angemeldet. */
-    function sammlungsBestand(k) {
-        if (sammlungOhneAnmeldung()) return null;
+    /*
+     * FE-96 (Hausi 16.12.2026: „nach jeder Eingabe immer etwas gelaggt“):
+     * gemessen mit 88 Boxen × 45 Karten 13 s je Box-Klick — fast alles in
+     * getInternationalPrintsForCard je Kachel (der Cache dort fasst 500,
+     * die Ansicht hat Tausende Kacheln und raeumt ihn jedes Mal leer).
+     * Die Drucke einer Karte aendern sich in einer Sitzung nicht: einmal
+     * je Karte holen und hier merken (nur Set und Nummer).
+     */
+    const bestandsDruckeCache = new Map();
+    function bestandsDrucke(k) {
+        const id = kartenId(k.set, k.number) || k.id;
+        if (bestandsDruckeCache.has(id)) return bestandsDruckeCache.get(id);
         let prints = [];
         if (typeof getInternationalPrintsForCard === 'function') {
             try { prints = getInternationalPrintsForCard(k.set, k.number) || []; } catch (_) { prints = []; }
         }
-        const drucke = [{ set: k.set, number: k.number }].concat(prints, k.drucke || []);
+        const kurz = prints.map(function (p) { return { set: p.set, number: p.number }; });
+        if (kurz.length) bestandsDruckeCache.set(id, kurz);   // leer = Index noch nicht geladen, spaeter erneut
+        return kurz;
+    }
+    /** FE-93: Bestand der Karte in der Sammlung ueber alle Drucke; null = nicht angemeldet. */
+    function sammlungsBestand(k) {
+        if (sammlungOhneAnmeldung()) return null;
+        const drucke = [{ set: k.set, number: k.number }].concat(bestandsDrucke(k), k.drucke || []);
         // FE-95: gestempelte Prize-Pack-Prints zaehlen mit (eigener Schluessel der Kartendatenbank).
         const stempel = bestandSumme(drucke, function (d) { return prizePackSchluessel(d, k) || ''; },
             function (pk) { return pk ? besitzIn(pk) : 0; });
@@ -3727,6 +3755,7 @@
         if (window.zeigeBestaetigung) { if (!(await window.zeigeBestaetigung({ text: frage, gefaehrlich: true }))) return; }
         else if (typeof window.confirm === 'function' && !window.confirm(frage)) return;
         boxen = boxen.filter(function (b) { return b.id !== id; });
+        boxenStand++;
         spiegelSchreiben();
         const col = sammlung();
         if (col) col.doc(id).delete().catch(function (err) {
@@ -4161,7 +4190,7 @@
     }
 
     // Wer sich ab- oder ummeldet, sieht nicht die Boxen des Vorgaengers.
-    function abmelden() { boxen = []; autoBox = null; geladenFuer = null; aktiveId = null; letztesErgebnis = null; }
+    function abmelden() { boxen = []; boxenStand++; autoBox = null; geladenFuer = null; aktiveId = null; letztesErgebnis = null; }
     if (window.auth && typeof window.auth.onAuthStateChanged === 'function') {
         try { window.auth.onAuthStateChanged(function (u) { if (!u || u.uid !== geladenFuer) abmelden(); }); }
         catch (_) { /* kein Beobachter */ }

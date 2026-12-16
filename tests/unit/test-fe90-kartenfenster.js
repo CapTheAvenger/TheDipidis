@@ -81,9 +81,9 @@ describe('FE-90: eingebaut', () => {
         assert.match(q, /function druckeOeffnen\(boxId, id\) \{[\s\S]{0,200}verteilungOeffnen\(g\.id, boxId\)/);
         assert.doesNotMatch(q, /abxDruckDialog/);
     });
-    it('Sammlung: Normal und Reverse ueber die Wege der Kartendatenbank', () => {
-        assert.match(q, /rev \? \(delta > 0 \? window\.addReverseToCollection : window\.removeReverseFromCollection\)/);
-        assert.match(q, /delta > 0 \? window\.addToCollection : window\.removeFromCollection/);
+    it('Sammlung: Normal und Reverse in dieselben Felder wie die Kartendatenbank (seit FE-94 ueber den Setzer)', () => {
+        assert.match(q, /fensterZahlSetzen\(art, i, key, jetzt \+ delta\)/);
+        assert.match(q, /window\.sammlungZahlSetzen\(sk, ziel, key === 'r' \? 'reverse' : 'normal'\)/);
     });
     it('Box: Zaehler schreiben ueber druckeSetzen', () => {
         assert.match(q, /druckeSetzen\(b, fenster\.kartenId, neu\)/);
@@ -99,10 +99,10 @@ describe('FE-91: Zahl eintippen, Spielbox im Fenster', () => {
     it('jeder Zaehler hat ein Zahlenfeld, das die Zahl direkt setzt', () => {
         assert.match(q, /<input type="number" class="abx-z-zahl"/);
         assert.match(q, /onchange="ArchetypBox\._fzSetzen\(/);
-        assert.match(q, /window\.sammlungZahlSetzen\(sammlungsSchluessel\(x, k\), ziel, rev \? 'reverse' : 'normal'\)/);
+        assert.match(q, /window\.sammlungZahlSetzen\(sk, ziel, key === 'r' \? 'reverse' : 'normal'\)/);
     });
     it('Box: aus der eingetippten Zahl wird die Differenz zum jetzigen Stand', () => {
-        assert.match(q, /druckVariante\(fenster\.liste, i, rev \? 'r' : 'n', ziel - jetzt\)/);
+        assert.match(q, /druckVariante\(fenster\.liste, i, key, ziel - boxWert\(x, key\)\)/);
     });
     it('das Fenster nimmt die Spielbox dazu und nennt sie zuerst', () => {
         assert.match(q, /sb = spielboxBereitstellen\(\)/);

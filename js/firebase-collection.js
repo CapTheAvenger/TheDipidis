@@ -494,6 +494,47 @@ function sammlungZahlSetzen(cardId, ziel, art) {
 }
 window.sammlungZahlSetzen = sammlungZahlSetzen;
 
+/**
+ * FE-94: Varianten mit Muster oder Stempel (Reverse Energie, Reverse Team
+ * Rocket, Play! Pokémon Stempel …) als eigener Zaehler je Karte:
+ * collectionVariantCounts[cardId][schluessel]. Normal/Holo bleibt in
+ * collectionCounts, der schlichte Reverse in collectionReverseCounts —
+ * der bisherige Bestand wandert also nicht.
+ */
+function _variantenZaehler() {
+  if (!(window.userCollectionVariantCounts instanceof Map)) window.userCollectionVariantCounts = new Map();
+  return window.userCollectionVariantCounts;
+}
+function sammlungVarianteVon(cardId, schluessel) {
+  const m = _variantenZaehler().get(cardId);
+  return (m && m[schluessel]) || 0;
+}
+function sammlungVarianteSetzen(cardId, schluessel, ziel) {
+  if (!requireSignIn()) return false;
+  const user = auth.currentUser;
+  const n = Math.max(0, Math.min(SAMMLUNG_MAX, Math.floor(Number(ziel)) || 0));
+  const zaehler = _variantenZaehler();
+  const vorher = sammlungVarianteVon(cardId, schluessel);
+  if (n === vorher) return true;
+  const anwenden = function (wert) {
+    const m = Object.assign({}, zaehler.get(cardId) || {});
+    if (wert > 0) m[schluessel] = wert; else delete m[schluessel];
+    if (Object.keys(m).length) zaehler.set(cardId, m); else zaehler.delete(cardId);
+    if (typeof updateCardUI === 'function') updateCardUI(cardId);
+  };
+  anwenden(n);
+  const ref = db.collection('users').doc(user.uid);
+  ref.update(countFieldRef('collectionVariantCounts', cardId, schluessel),
+    n > 0 ? n : firebase.firestore.FieldValue.delete()).catch(function (err) {
+    console.error('[collection] variant set failed, reverting:', err);
+    anwenden(vorher);
+    showNotification(getLang() === 'de' ? 'Konnte nicht gespeichert werden' : 'Could not be saved', 'error');
+  });
+  return true;
+}
+window.sammlungVarianteVon = sammlungVarianteVon;
+window.sammlungVarianteSetzen = sammlungVarianteSetzen;
+
 // Remove card from collection (decrement count)
 async function removeFromCollection(cardId) {
   const user = auth.currentUser;
@@ -1692,12 +1733,14 @@ async function clearCollection() {
     await updateUserDoc({
       collection: [],
       collectionCounts: {},
-      collectionReverseCounts: {}
+      collectionReverseCounts: {},
+      collectionVariantCounts: {}
     });
 
     window.userCollection = new Set();
     window.userCollectionCounts = new Map();
     window.userCollectionReverseCounts = new Map();
+    window.userCollectionVariantCounts = new Map();
     updateCollectionUI();
 
     if (typeof renderCardDatabase === 'function' && window.filteredCardsData) {

@@ -289,6 +289,17 @@
     .abx-fenster-zaehler { grid-template-columns: minmax(0, 1fr); gap: 2px; }
     .abx-fenster-paar { margin-bottom: 4px; }
 }
+/* FE-94: je Print eine Zeile pro Variante — Name+Preis, Sammlung, Box. */
+.abx-vt { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 6px var(--s-2); align-items: center; }
+.abx-vt-k { color: var(--ink-3); font-size: var(--fs-xs); font-weight: 700; }
+.abx-vt-name { font-size: var(--fs-sm); font-weight: 700; overflow-wrap: anywhere; }
+.abx-vt-name small { display: block; color: var(--ink-3); font-weight: 500; font-size: var(--fs-xs); }
+.abx-vt-name.is-alt small { color: var(--tint-warn-ink, var(--ink-3)); }
+.abx-vt .abx-z i { display: none; }
+@media (max-width: 420px) {
+    .abx-vt { gap: 4px 6px; }
+    .abx-vt .abx-z button { width: 32px; height: 32px; }
+}
 .abx-fenster-hinweis { margin: var(--s-2) 0 0; color: var(--ink-3); font-size: var(--fs-xs); }
 .abx-dialog-fuss { flex-wrap: wrap; }
 

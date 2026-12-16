@@ -1,0 +1,260 @@
+#!/usr/bin/env python3
+"""FE-94: Varianten je Print (Normal/Holo, Reverse, Reverse-Muster, Stempel).
+
+Quelle: tcgdex/cards-database (GitHub, MIT). Jede Karte fuehrt dort eine
+Liste ``variants`` mit Typ (normal, holo, reverse), Muster (``foil``:
+energy, team-rocket, pokeball …), Stempel und der Cardmarket-Produktnummer.
+Unsere Kartendatenbank kennt nur „Normal“ und „Reverse“.
+
+Verbunden wird ueber (Set, Nummer): das Setkuerzel aus
+``abbreviations.official`` der Setdatei gegen unser ``set``.
+
+Der Preis je Variante kommt aus data/price_guide_6.json ueber die
+Produktnummer: hat die Variante eine EIGENE Nummer, gilt ``trend``; teilt
+ein Reverse die Nummer mit der Grundfassung, gilt ``trend-holo`` (so fuehrt
+Cardmarket Reverse ohne eigenes Produkt).
+
+Die Dateien von TCGdex sind TypeScript. Sie werden NICHT ausgefuehrt — die
+zwei gebrauchten Bloecke (``abbreviations``, ``variants``) werden als Text
+herausgeschnitten und in JSON umgeformt.
+
+Ausgabe: data/kartenvarianten/<SET>.json  {"<NR>": [[schluessel, preis|null], ...]}
+         data/kartenvarianten/_index.json  {"_meta": ..., "sets": {SET: anzahl}}
+
+Aufruf: python3 scripts/build_kartenvarianten.py [--quelle <ordner mit data/>]
+Ohne --quelle wird die Quelle flach geklont (git, nur data/).
+Faellt die Quelle aus, bleibt der Bestand stehen (::warning::).
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import datetime as _dt
+import json
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+WURZEL = Path(__file__).resolve().parent.parent
+ZIEL = WURZEL / "data" / "kartenvarianten"
+KARTEN = WURZEL / "data" / "all_cards_database.csv"
+PREISE = WURZEL / "data" / "price_guide_6.json"
+PRIZEPACK = WURZEL / "data" / "prizepack_official_images.json"
+REVERSE_SELTENHEIT = {"common", "uncommon", "rare", "rare holo"}
+REPO = "https://github.com/tcgdex/cards-database.git"
+
+
+def block(text: str, schluessel: str, auf: str, zu: str):
+    m = re.search(r"\b" + schluessel + r"\s*:\s*" + re.escape(auf), text)
+    if not m:
+        return None
+    i = m.end() - 1
+    tiefe = 0
+    for j in range(i, len(text)):
+        if text[j] == auf:
+            tiefe += 1
+        elif text[j] == zu:
+            tiefe -= 1
+            if tiefe == 0:
+                return text[i:j + 1]
+    return None
+
+
+def zu_json(literal: str):
+    s = re.sub(r"//[^\n]*", "", literal)
+    s = re.sub(r"'([^'\n]*)'", lambda m: json.dumps(m.group(1)), s)
+    s = re.sub(r'([{,\[]\s*)([A-Za-z_][\w-]*)\s*:', r'\1"\2":', s)
+    s = re.sub(r",(\s*[}\]])", r"\1", s)
+    return json.loads(s)
+
+
+def nummer(n: str) -> str:
+    return (re.sub(r"^0+(?=\w)", "", str(n).strip()) or "0").upper()
+
+
+def variantenschluessel(v: dict) -> str | None:
+    typ = str(v.get("type") or "").strip().lower()
+    if typ not in ("normal", "holo", "reverse"):
+        return None
+    if str(v.get("size") or "standard") != "standard":
+        return None
+    teile = [typ]
+    foil = str(v.get("foil") or "").strip().lower()
+    if foil:
+        teile.append(foil)
+    stempel = v.get("stamp")
+    if stempel:
+        teile.append("stempel")
+        if isinstance(stempel, str) and stempel.strip():
+            teile.append(stempel.strip().lower())
+        elif isinstance(stempel, list) and stempel:
+            teile.append("-".join(str(x).strip().lower() for x in stempel))
+    return "-".join(re.sub(r"[^a-z0-9]+", "-", t).strip("-") for t in teile if t)
+
+
+def tcgdex_lesen(daten: Path) -> dict[str, list[dict]]:
+    """(SET-NR) -> Variantenliste, nur Karten MIT Liste."""
+    karten: dict[str, list[dict]] = {}
+    for serie in sorted(p for p in daten.iterdir() if p.is_dir()):
+        for setdatei in sorted(serie.glob("*.ts")):
+            text = setdatei.read_text(encoding="utf-8")
+            ab = block(text, "abbreviations", "{", "}")
+            try:
+                code = (zu_json(ab).get("official") if ab else None)
+            except ValueError:
+                code = None
+            ordner = serie / setdatei.stem
+            if not code or not ordner.is_dir():
+                continue
+            for kd in ordner.glob("*.ts"):
+                kt = kd.read_text(encoding="utf-8")
+                roh = block(kt, "variants", "[", "]")
+                if not roh:
+                    continue
+                try:
+                    liste = zu_json(roh)
+                except ValueError:
+                    continue
+                if isinstance(liste, list) and liste:
+                    karten[f"{str(code).upper()}-{nummer(kd.stem)}"] = liste
+    return karten
+
+
+def preisindex() -> dict[int, dict]:
+    if not PREISE.exists():
+        return {}
+    g = json.loads(PREISE.read_text(encoding="utf-8"))
+    return {p.get("idProduct"): p for p in (g.get("priceGuides") or []) if p.get("idProduct")}
+
+
+def preis_fuer(v: dict, grund_cm, idx: dict):
+    cm = (v.get("thirdParty") or {}).get("cardmarket")
+    p = idx.get(cm)
+    if not p:
+        return None
+    feld = "trend-holo" if (v.get("type") == "reverse" and cm == grund_cm) else "trend"
+    w = p.get(feld)
+    return round(float(w), 2) if isinstance(w, (int, float)) and w > 0 else None
+
+
+def bauen(karten: dict[str, list[dict]]) -> dict[str, dict[str, list]]:
+    unsere: dict[str, str] = {}
+    with KARTEN.open(encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            unsere[f"{r['set'].upper()}-{nummer(r['number'])}"] = str(r.get("rarity") or "")
+    idx = preisindex()
+    je_set: dict[str, dict[str, list]] = {}
+    for kid, liste in karten.items():
+        if kid not in unsere:
+            continue
+        grund = next((v for v in liste if v.get("type") in ("normal", "holo")), None)
+        grund_cm = ((grund or {}).get("thirdParty") or {}).get("cardmarket")
+        zeilen, gesehen = [], set()
+        for v in liste:
+            s = variantenschluessel(v)
+            if not s or s in gesehen:
+                continue
+            gesehen.add(s)
+            zeilen.append([s, preis_fuer(v, grund_cm, idx)])
+        if zeilen:
+            setcode, nr = kid.rsplit("-", 1)
+            je_set.setdefault(setcode, {})[nr] = zeilen
+    prizepack_dazu(je_set, unsere, idx)
+    return je_set
+
+
+def prizepack_dazu(je_set, unsere: dict[str, str], idx: dict) -> int:
+    """Play! Pokémon Stempel (Prize Packs) aus unserer geprueften Liste.
+
+    TCGdex fuehrt diese Stempel nicht. data/prizepack_official_images.json
+    nennt je (Set, Nummer) das Cardmarket-Produkt des gestempelten Drucks
+    (nur geprueft=True). Fehlt die Karte bei TCGdex, steht davor die
+    Grundfassung und — wenn die Seltenheit einen kennt — der Reverse.
+    """
+    if not PRIZEPACK.exists():
+        return 0
+    daten = json.loads(PRIZEPACK.read_text(encoding="utf-8"))
+    n = 0
+    for kid, e in daten.items():
+        if not isinstance(e, dict) or not e.get("geprueft"):
+            continue
+        setcode, _, nr = str(kid).rpartition("-")
+        kid = f"{setcode.upper()}-{nummer(nr)}"
+        if kid not in unsere:
+            continue
+        p = idx.get(int(e["idProduct"])) if str(e.get("idProduct") or "").isdigit() else None
+        preis = p.get("trend") if p else e.get("price")
+        preis = round(float(preis), 2) if isinstance(preis, (int, float)) and preis > 0 else None
+        setcode, nr = kid.rsplit("-", 1)
+        zeilen = je_set.setdefault(setcode, {}).get(nr)
+        if zeilen is None:
+            zeilen = [["normal", None]]
+            if unsere[kid].strip().lower() in REVERSE_SELTENHEIT:
+                zeilen.append(["reverse", None])
+            je_set[setcode][nr] = zeilen
+        if not any(z[0] == "stempel-play-pokemon" for z in zeilen):
+            zeilen.append(["stempel-play-pokemon", preis])
+            n += 1
+    return n
+
+
+def schreiben(je_set: dict[str, dict[str, list]], quelle: str) -> None:
+    if ZIEL.exists():
+        for alt in ZIEL.glob("*.json"):
+            alt.unlink()
+    ZIEL.mkdir(parents=True, exist_ok=True)
+    for setcode, inhalt in sorted(je_set.items()):
+        (ZIEL / f"{setcode}.json").write_text(
+            json.dumps(dict(sorted(inhalt.items(), key=lambda x: (len(x[0]), x[0]))), ensure_ascii=False, separators=(",", ":")) + "\n",
+            encoding="utf-8")
+    index = {
+        "_meta": {
+            "quelle": quelle,
+            "erzeugt_am": _dt.date.today().isoformat(),
+            "preise": "data/price_guide_6.json (trend; Reverse ohne eigenes Produkt: trend-holo)",
+            "drucke": sum(len(v) for v in je_set.values()),
+            "schluessel": "typ[-muster][-stempel[-art]]; typ normal|holo|reverse; stempel-play-pokemon aus data/prizepack_official_images.json (Prize Packs, nur geprueft)",
+        },
+        "sets": {s: len(v) for s, v in sorted(je_set.items())},
+    }
+    (ZIEL / "_index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--quelle", help="Ordner, der data/ von tcgdex/cards-database enthaelt")
+    args = ap.parse_args()
+    tmp = None
+    try:
+        if args.quelle:
+            daten = Path(args.quelle) / "data"
+        else:
+            tmp = Path(tempfile.mkdtemp())
+            subprocess.run(["git", "clone", "-q", "--depth", "1", "--filter=blob:none", "--sparse", REPO, str(tmp / "q")],
+                           check=True, timeout=900)
+            subprocess.run(["git", "-C", str(tmp / "q"), "sparse-checkout", "set", "data"], check=True, timeout=900)
+            daten = tmp / "q" / "data"
+        karten = tcgdex_lesen(daten)
+    except (subprocess.SubprocessError, OSError) as e:
+        if (ZIEL / "_index.json").exists():
+            print(f"::warning::Kartenvarianten: Quelle nicht erreichbar, Bestand bleibt ({e})", file=sys.stderr)
+            return 0
+        raise
+    finally:
+        if tmp:
+            shutil.rmtree(tmp, ignore_errors=True)
+    je_set = bauen(karten)
+    n = sum(len(v) for v in je_set.values())
+    if n < 1000:
+        print(f"::error::Kartenvarianten: nur {n} Drucke — Quelle umgebaut?", file=sys.stderr)
+        return 1
+    schreiben(je_set, "tcgdex/cards-database (data/**, Feld variants) + data/prizepack_official_images.json (Play! Pokémon Stempel)")
+    print(f"Kartenvarianten: {n} Drucke in {len(je_set)} Sets")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

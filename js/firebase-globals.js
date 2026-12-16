@@ -19,6 +19,7 @@ if (!window.userDecks)            window.userDecks            = [];
 if (!window.userCollection)       window.userCollection       = new Set();
 if (!window.userCollectionCounts) window.userCollectionCounts = new Map();
 if (!window.userCollectionReverseCounts) window.userCollectionReverseCounts = new Map();
+if (!window.userCollectionVariantCounts) window.userCollectionVariantCounts = new Map();
 if (!window.userWishlist)         window.userWishlist         = new Set();
 if (!window.userWishlistCounts)  window.userWishlistCounts  = new Map();
 if (!window.userWishlistMaxPrices) window.userWishlistMaxPrices = new Map();
@@ -202,6 +203,7 @@ function onUserSignedIn(user) {
   window.userCollection       = new Set();
   window.userCollectionCounts = new Map();
   window.userCollectionReverseCounts = new Map();
+  window.userCollectionVariantCounts = new Map();
   window.userWishlist         = new Set();
   window.userWishlistCounts  = new Map();
   window.userWishlistMaxPrices = new Map();
@@ -533,6 +535,14 @@ async function loadUserData(userId) {
       window.userCollectionCounts = new Map(Object.entries(counts));
       // UI-165: Reverse Holo als eigener Zaehler (flache Kartennummern, geschrieben per FieldPath)
       window.userCollectionReverseCounts = new Map(Object.entries(flattenCountsObject(data.collectionReverseCounts || {})));
+      // FE-94: Varianten je Karte {schluessel: n}; geschrieben per FieldPath(feld, karte, schluessel).
+      window.userCollectionVariantCounts = new Map();
+      Object.entries(data.collectionVariantCounts || {}).forEach(([karte, m]) => {
+        if (!m || typeof m !== 'object') return;
+        const sauber = {};
+        Object.entries(m).forEach(([k, v]) => { const n = parseInt(v, 10); if (n > 0) sauber[k] = n; });
+        if (Object.keys(sauber).length) window.userCollectionVariantCounts.set(karte, sauber);
+      });
       window.userCollection.forEach(cardId => {
         if (!window.userCollectionCounts.has(cardId)) {
           window.userCollectionCounts.set(cardId, 1);
@@ -1028,6 +1038,7 @@ const USER_STATE_SLOTS = {
   userCollection:         () => new Set(),
   userCollectionCounts:   () => new Map(),
   userCollectionReverseCounts: () => new Map(),
+  userCollectionVariantCounts: () => new Map(),
   userWishlist:           () => new Set(),
   userWishlistCounts:     () => new Map(),
   userWishlistMaxPrices:  () => new Map(),

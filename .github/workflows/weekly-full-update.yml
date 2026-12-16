@@ -1332,6 +1332,13 @@ jobs:
       - name: Vorstufen der Pokemon nachziehen
         run: python3 scripts/build_pokemon_vorstufen.py
 
+      # FE-94: Varianten je Print (Holo, Reverse-Muster, Stempel) aus
+      # tcgdex/cards-database, Preise aus dem eben geholten price_guide_6.json,
+      # Play! Pokémon Stempel aus data/prizepack_official_images.json.
+      # Quelle weg: Bestand bleibt (::warning::); nur ein leerer Bestand ist rot.
+      - name: Kartenvarianten nachziehen
+        run: python3 scripts/build_kartenvarianten.py
+
       - name: Datenstaende fortschreiben
         run: python3 scripts/build_data_stand.py
 

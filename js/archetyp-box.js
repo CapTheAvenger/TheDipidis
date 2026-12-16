@@ -3496,7 +3496,7 @@
         if (key === 'n') return Math.max(0, x.n - nullBis(x.r) - variantenSumme(x.v));
         return nullBis(x.v && x.v[key]);
     }
-    function variantenTabelle(x, i, sk, revOk, p, rp) {
+    function variantenTabelle(x, i, sk, revOk, p, rp, nurSammlung) {
         const daten = variantenVon(x.set, x.number);
         playStempelUmziehen(x, sk);
         const deutsch = seiteDeutsch();
@@ -3506,15 +3506,16 @@
             zeilen.forEach(function (z) { z.preis = z.key === 'n' ? (p ? p.trend : null) : rp; });
         }
         const kopf = '<span class="abx-vt-k">' + esc(tx('abx.variante', null, 'Variante')) + '</span><span class="abx-vt-k">'
-            + esc(tx('abx.fensterSammlung', null, 'Sammlung')) + '</span><span class="abx-vt-k">' + esc(tx('abx.fensterBoxZeile', null, 'In der Box')) + '</span>';
-        return '<div class="abx-vt">' + kopf + zeilen.map(function (z) {
+            + esc(tx('abx.fensterSammlung', null, 'Sammlung')) + '</span>'
+            + (nurSammlung ? '' : '<span class="abx-vt-k">' + esc(tx('abx.fensterBoxZeile', null, 'In der Box')) + '</span>');
+        return '<div class="abx-vt' + (nurSammlung ? ' is-sammlung' : '') + '">' + kopf + zeilen.map(function (z) {
             const sw = sammlungWert(sk, z.key, x);
             const bw = boxWert(x, z.key);
             const unter = z.ohneMuster ? tx('abx.ohneMusterHinweis', null, 'bitte einem Muster zuordnen')
                 : (z.preis != null ? euro(z.preis) : (z.gesperrt ? tx('abx.keinReverse', null, 'kein Reverse') : tx('abx.preisKein', null, 'kein Preis')));
             return '<span class="abx-vt-name' + (z.ohneMuster ? ' is-alt' : '') + '">' + esc(z.name) + '<small>' + esc(unter) + '</small></span>'
                 + zaehlerHtml('s', i, sw, z.name, z.gesperrt && !sw, z.key, z.ohneMuster)
-                + zaehlerHtml('b', i, bw, z.name, z.gesperrt && !bw, z.key, z.ohneMuster);
+                + (nurSammlung ? '' : zaehlerHtml('b', i, bw, z.name, z.gesperrt && !bw, z.key, z.ohneMuster));
         }).join('') + '</div>';
     }
 
@@ -3534,6 +3535,7 @@
     function fensterZeichnen() {
         const d = el('abxVertDialog');
         if (!d || !fenster) return;
+        if (fenster.modus === 'sammlung') { sammlungFensterZeichnen(d); return; }
         const g = gruppeVon(fenster.id);
         if (!g) { fensterSchliessen(); return; }
         let t = g.teile.find(function (x) { return x.box.id === fenster.boxId; });
@@ -3596,20 +3598,19 @@
             + '</div>';
     }
 
-    function wunschKnopf(sk, menge, i) {
+    function wunschKnopf(sk, menge, i, ohneZahl) {
         const drauf = !!(window.userWishlist && window.userWishlist.has(sk));
         const n = drauf ? ((window.userWishlistCounts && window.userWishlistCounts.get(sk)) || menge) : menge;
+        const text = ohneZahl
+            ? (drauf ? tx('abx.wunschDraufKurz', null, 'auf der Wunschliste') : tx('abx.wunschKurz', null, 'Wunschliste'))
+            : (drauf ? tx('abx.wunschDrauf', { n: n }, 'auf der Wunschliste ×{n}') : tx('abx.wunschFenster', { n: n }, 'Wunschliste ×{n}'));
         return '<button type="button" class="abx-artwork-btn abx-wunsch-btn' + (drauf ? ' is-an' : '') + '" aria-pressed="' + (drauf ? 'true' : 'false')
-            + '" onclick="ArchetypBox._fWunsch(' + i + ')">'
-            + (drauf ? '&#9829; ' + esc(tx('abx.wunschDrauf', { n: n }, 'auf der Wunschliste ×{n}'))
-                : '&#9825; ' + esc(tx('abx.wunschFenster', { n: n }, 'Wunschliste ×{n}'))) + '</button>';
+            + '" onclick="ArchetypBox._fWunsch(' + i + ')">' + (drauf ? '&#9829; ' : '&#9825; ') + esc(text) + '</button>';
     }
     async function fensterWunsch(i) {
         if (!fenster || !fenster.liste || !fenster.liste[i]) return;
-        const g = gruppeVon(fenster.id);
-        const t = g && (g.teile.find(function (x) { return x.box.id === fenster.boxId; }) || g.teile[0]);
-        if (!t) return;
-        const sk = sammlungsSchluessel(fenster.liste[i], normiert(t.k));
+        const sk = fenster.liste[i].sk;
+        if (!sk) return;
         const drauf = !!(window.userWishlist && window.userWishlist.has(sk));
         try {
             if (drauf) { if (typeof removeFromWishlist === 'function') await removeFromWishlist(sk); }
@@ -3642,10 +3643,8 @@
         const ziel = Math.max(0, Math.floor(Number(String(wert).replace(',', '.'))) || 0);
         const x = fenster.liste[i];
         if (art === 's') {
-            const g = gruppeVon(fenster.id);
-            const k = g && normiert((g.teile.find(function (t) { return t.box.id === fenster.boxId; }) || g.teile[0]).k);
-            if (!k) return;
-            const sk = sammlungsSchluessel(x, k);
+            const sk = x.sk;
+            if (!sk) return;
             if (key === PLAY_STEMPEL && x.pk) {
                 if (typeof window.sammlungZahlSetzen !== 'function') return;
                 window.sammlungZahlSetzen(x.pk, ziel, 'normal');
@@ -3684,6 +3683,13 @@
 
     function verteilungOeffnen(id, boxId) {
         fenster = { id: id, boxId: boxId || null };
+        const d = dialogHolen();
+        d.classList.remove('is-sammlung');
+        d.style.zIndex = '';
+        d.classList.remove('d-none');
+        fensterZeichnen();
+    }
+    function dialogHolen() {
         let d = el('abxVertDialog');
         if (!d) {
             d = document.createElement('div');
@@ -3699,8 +3705,86 @@
             });
             document.body.appendChild(d);
         }
+        return d;
+    }
+
+    /*
+     * FE-97 (Hausi 16.12.2026: „in der Sammlung das gleiche Eingabefeld …
+     * wie in der Archetyp-Box“): dasselbe Fenster ohne Box — je Print alle
+     * Varianten mit Zahlenfeld, dazu je Print Wunschliste, Limitless, Proxy
+     * und Cardmarket. Geoeffnet aus der Kartendatenbank (Bildansicht, Bestand).
+     */
+    function sammlungOeffnen(set, number, name) {
+        if (!set || !number) return;
+        fenster = { modus: 'sammlung', set: String(set).toUpperCase(), number: String(number), name: name || '' };
+        const d = dialogHolen();
+        d.classList.add('is-sammlung');
+        // ueber der Einzelkartenansicht, aus der es geoeffnet wird
+        const ueber = el('singleCardModal');
+        const z = ueber ? parseInt(getComputedStyle(ueber).zIndex, 10) : NaN;
+        d.style.zIndex = isFinite(z) ? String(z + 1) : '';
         d.classList.remove('d-none');
         fensterZeichnen();
+    }
+    function sammlungsKarte(set, number, name) {
+        const r0 = rec(set, number);
+        return normiert({ id: kartenId(set, number), set: set, number: number, name: (r0 && r0.name) || name || '',
+            bild: (r0 && r0.image_url) || '', typ: 'Pokemon', drucke: [] });
+    }
+    /** Bestand ueber alle Prints und Varianten (fuer den Knopf „Sammlung bearbeiten (n×)“). */
+    function sammlungsZahl(set, number) {
+        const n = sammlungsBestand(sammlungsKarte(String(set || '').toUpperCase(), String(number || '')));
+        return n || 0;
+    }
+    function sammlungFensterZeichnen(d) {
+        const k = sammlungsKarte(fenster.set, fenster.number, fenster.name);
+        const liste = druckeDerKarte(k);
+        fenster.liste = liste;
+        fenster.wunschMenge = 1;
+        const drucke = liste.map(function (x, i) {
+            const r = rec(x.set, x.number);
+            const p = preisVon(r);
+            const rp = reversePreis(r);
+            const revOk = reverseMoeglich(x.rarity || (r && r.rarity), rp);
+            const sk = sammlungsSchluessel(x, k);
+            x.sk = sk;
+            x.pk = prizePackSchluessel(x, k);
+            const lim = 'https://limitlesstcg.com/cards/' + encodeURIComponent(x.set) + '/' + encodeURIComponent(x.number);
+            return '<div class="abx-fenster-druck">'
+                + (x.bild ? '<img src="' + esc(x.bild) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : '<div class="abx-dialog-ohne"></div>')
+                + '<div class="abx-fenster-text"><div class="abx-fenster-kopf"><strong>' + esc(x.set + ' ' + x.number) + '</strong>'
+                + (x.rarity ? '<span>' + esc(x.rarity) + '</span>' : '') + '</div>'
+                + '<div class="abx-fenster-knoepfe">' + wunschKnopf(sk, 1, i, true)
+                + '<a class="abx-artwork-btn abx-knopf-limitless" href="' + esc(lim) + '" target="_blank" rel="noopener noreferrer">Limitless</a>'
+                + '<button type="button" class="abx-artwork-btn abx-knopf-proxy" onclick="ArchetypBox._fAktion(\'proxy\',' + i + ')">'
+                + esc(tx('abx.knopfProxy', null, 'Proxy')) + '</button>'
+                + '<button type="button" class="abx-artwork-btn abx-knopf-cardmarket" onclick="ArchetypBox._fAktion(\'cardmarket\',' + i + ')">Cardmarket</button>'
+                + '</div></div>'
+                + variantenTabelle(x, i, sk, revOk, p, rp, true)
+                + '</div>';
+        }).join('');
+        const gesamt = sammlungsBestand(k) || 0;
+        d.querySelector('.abx-dialog-inhalt').innerHTML =
+            '<h3 id="abxVertTitel">' + esc(kartenName(k)) + ' <span class="abx-vert-druck">' + esc(k.set + ' ' + k.number) + '</span></h3>'
+            + '<p class="abx-dialog-zeile">' + esc(tx('abx.sammlungFensterZeile', { n: gesamt, m: liste.length },
+                'In deiner Sammlung: {n} Stück über {m} Prints')) + '</p>'
+            + '<div class="abx-fenster-liste">' + drucke + '</div>'
+            + (sammlungOhneAnmeldung() ? '<p class="abx-fenster-hinweis">' + esc(tx('abx.fensterAnmelden', null, 'Für die Sammlung anmelden.')) + '</p>' : '')
+            + '<div class="abx-dialog-fuss"><button type="button" class="btn btn-primary" onclick="ArchetypBox.verteilungSchliessen()">'
+            + esc(tx('abx.fertig', null, 'Fertig')) + '</button></div>';
+    }
+    function fensterAktion(art, i) {
+        if (!fenster || !fenster.liste || !fenster.liste[i]) return;
+        const x = fenster.liste[i];
+        const r = rec(x.set, x.number);
+        const name = (r && r.name) || fenster.name || '';
+        if (art === 'proxy' && typeof window.addCardToProxy === 'function') window.addCardToProxy(name, x.set, x.number, 1);
+        else if (art === 'proxy' && typeof addCardToProxy === 'function') addCardToProxy(name, x.set, x.number, 1);
+        if (art === 'cardmarket') {
+            const url = (r && r.cardmarket_url) || '';
+            if (typeof window.openCardmarket === 'function') window.openCardmarket(url, name, true);
+            else if (typeof openCardmarket === 'function') openCardmarket(url, name, true);
+        }
     }
 
     /** ★ in einer einzelnen Box: dasselbe Fenster, mit dieser Box gewaehlt. */
@@ -3711,9 +3795,21 @@
     }
 
     function fensterSchliessen() {
+        const warSammlung = !!(fenster && fenster.modus === 'sammlung');
+        const nachher = warSammlung ? { set: fenster.set, number: fenster.number } : null;
         fenster = null;
         const d = el('abxVertDialog');
         if (d) d.classList.add('d-none');
+        if (warSammlung) {
+            // Knopf der Einzelkartenansicht nachziehen („Sammlung bearbeiten (n×)“)
+            document.querySelectorAll('.sc-action-collect .sc-action-label').forEach(function (l) {
+                l.textContent = tx('action.sammlungBearbeiten', { n: sammlungsZahl(nachher.set, nachher.number) }, 'Sammlung bearbeiten ({n}×)');
+            });
+            if (typeof window.renderCardDatabase === 'function' && window.filteredCardsData) {
+                try { window.renderCardDatabase(window.filteredCardsData, { scrollToTop: false, wishlistUpdate: true }); } catch (_) { /* egal */ }
+            }
+            return;
+        }
         zeichnen();
     }
 
@@ -4230,6 +4326,9 @@
         _fz: fensterZaehler,
         _fzSetzen: fensterZahlSetzen,
         _fWunsch: fensterWunsch,
+        _fAktion: fensterAktion,
+        sammlungOeffnen: sammlungOeffnen,
+        sammlungsZahl: sammlungsZahl,
         _fBox: fensterBoxWaehlen,
         _artwork: artworkWaehlen,
         entfernen: entfernenKarte,

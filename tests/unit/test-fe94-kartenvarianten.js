@@ -128,11 +128,32 @@ describe('FE-95: Play! Pokémon Stempel zaehlt dort, wo die Kartendatenbank ihn 
 describe('FE-96: das Kartenfenster rechnet nicht je Klick die ganze Ansicht neu', () => {
     it('bei offenem Fenster zeichnet erst das Schliessen die Ansicht', () => {
         assert.match(Q, /schreiben\(neu\);\s*if \(fenster\) return;\s*zeichnen\(\);/);
-        assert.match(Q, /function fensterSchliessen\(\) \{\s*fenster = null;[\s\S]{0,120}zeichnen\(\);/);
+        assert.match(Q, /fenster = null;\s*const d = el\('abxVertDialog'\);\s*if \(d\) d\.classList\.add\('d-none'\);\s*if \(warSammlung\) \{[\s\S]*?return;\s*\}\s*zeichnen\(\);\s*\}/);
     });
     it('Drucke je Karte werden gemerkt, die Spielbox nur bei geaenderten Boxen neu gerechnet', () => {
         assert.match(Q, /if \(bestandsDruckeCache\.has\(id\)\) return bestandsDruckeCache\.get\(id\);/);
         assert.match(Q, /spielboxMerker\.stand === boxenStand/);
         assert.match(Q, /if \(i >= 0\) boxen\[i\] = box; else boxen\.push\(box\);\s*boxenStand\+\+;/);
+    });
+});
+
+describe('FE-97: Sammlung in der Kartendatenbank ueber dasselbe Fenster', () => {
+    const DB2 = ohneKommentare(fs.readFileSync(path.join(ROOT, 'js', 'app-deck-builder.js'), 'utf8'));
+    const CDB = ohneKommentare(fs.readFileSync(path.join(ROOT, 'js', 'app-cards-db.js'), 'utf8'));
+    it('Bildansicht und Bestandspille oeffnen das Sammlungsfenster', () => {
+        assert.match(DB2, /onclick="ArchetypBox\.sammlungOeffnen\(/);
+        assert.match(DB2, /t\('action\.sammlungBearbeiten'\)\.replace\('\{n\}', _sammelN\)/);
+        assert.match(CDB, /event\.stopPropagation\(\);ArchetypBox\.sammlungOeffnen\(/);
+    });
+    it('ohne Box-Spalte, mit Wunschliste, Limitless, Proxy und Cardmarket je Print', () => {
+        assert.match(Q, /if \(fenster\.modus === 'sammlung'\) \{ sammlungFensterZeichnen\(d\); return; \}/);
+        assert.match(Q, /\+ variantenTabelle\(x, i, sk, revOk, p, rp, true\)/);
+        assert.match(Q, /\(nurSammlung \? '' : zaehlerHtml\('b', i, bw,/);
+        for (const k of ['wunschKnopf\\(sk, 1, i, true\\)', 'abx-knopf-limitless', "_fAktion\\(\\\\'proxy\\\\',", "_fAktion\\(\\\\'cardmarket\\\\',"]) {
+            assert.match(Q, new RegExp(k), k);
+        }
+    });
+    it('Sammlungszaehler schreiben ueber den Schluessel des Prints, nicht ueber eine Box', () => {
+        assert.match(Q, /if \(art === 's'\) \{\s*const sk = x\.sk;/);
     });
 });

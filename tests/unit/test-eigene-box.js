@@ -273,7 +273,7 @@ describe('Rutsch S: Alle-Karten-Box und aufklappbare Boxliste (Hausi, 03.10.2026
     assert.equal(L.ALLE_KARTEN, '__alle_karten__');
   });
   it('Die Ansicht rechnet die Kopie und die Zahlen aus der Alle-Karten-Box', () => {
-    assert.match(code, /const sbAnsicht = aktiveId === ALLE_KARTEN && boxen\.length > 1;/);
+    assert.match(code, /const sbAnsicht = \(aktiveId === ALLE_KARTEN \|\| rotAnsicht\) && boxen\.length > 1;/);
     assert.match(code, /const alleKarten = sbAnsicht && !spielboxJetzt;/);
     assert.match(code, /sichtbareKarten = groesste \? groesste\.map\(function \(g\) \{ return g\.k; \}\)/);
     assert.match(code, /alleKartenChip = chip\(ALLE_KARTEN/);

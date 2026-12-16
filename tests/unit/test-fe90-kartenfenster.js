@@ -106,8 +106,8 @@ describe('FE-91: Zahl eintippen, Spielbox im Fenster', () => {
     });
     it('das Fenster nimmt die Spielbox dazu und nennt sie zuerst', () => {
         assert.match(q, /sb = spielboxBereitstellen\(\)/);
-        assert.match(q, /return \(sb \? \[sb\] : \[\]\)\.concat\(boxen\)/);
-        assert.match(q, /\(istAutoSpielbox\(b\.box\) \? 1 : 0\) - \(istAutoSpielbox\(a\.box\) \? 1 : 0\)/);
+        assert.match(q, /return \[sb, rot\]\.filter\(Boolean\)\.concat\(boxen\)/);
+        assert.match(q, /istRotSpielbox\(box\) \? 1 : \(istAutoSpielbox\(box\) \? 2 : 0\)/);
     });
 });
 
@@ -117,7 +117,7 @@ describe('FE-92: Zusammen-Ansicht zaehlt die Spielbox wie das Fenster', () => {
         assert.match(q, /zusammenfassen\(eintraege\.concat\(spielboxEintraege\(eintraege\)\)\)/);
     });
     it('nur Karten mit Kachel, aus der Spielbox des Fensters', () => {
-        assert.match(q, /const sb = fensterBoxen\(\)\.find\(istAutoSpielbox\)/);
+        assert.match(q, /const autos = fensterBoxen\(\)\.filter\(istAutoSpielbox\)/);
         assert.match(q, /\.filter\(function \(k\) \{ return ids\.has\(kartenId\(k\.set, k\.number\) \|\| k\.id\); \}\)/);
     });
 });

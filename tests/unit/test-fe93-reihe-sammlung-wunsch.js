@@ -94,3 +94,12 @@ describe('FE-93: Reverse ohne Preis', () => {
         assert.match(q, /const revOk = reverseMoeglich\(/);
     });
 });
+
+describe('FE-93: Laden kappt die Sammlung nicht mehr auf 4', () => {
+    const G = ohneKommentare(fs.readFileSync(path.join(ROOT, 'js', 'firebase-globals.js'), 'utf8'));
+    it('kein Zurueckschreiben hoeherer Bestaende beim Laden', () => {
+        assert.match(G, /window.userCollectionCounts = new Map/, 'das Ausschneiden hat zu viel entfernt');
+        assert.doesNotMatch(G, /clampFixes/);
+        assert.doesNotMatch(G, /counts\[cardId\]\s*=\s*4/);
+    });
+});

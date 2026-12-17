@@ -1485,7 +1485,9 @@
     const STEMPEL_DE = { 'set-logo': 'Set-Logo', '1st-edition': '1. Edition', 'player-rewards-program': 'Play! Pokémon',  // FE-105: TCGdex-Name fuer den Play!-Stempel der Prize Packs
         '30th-anniversary': '30 Jahre', '25th-celebration': '25 Jahre', 'pre-release': 'Prerelease', staff: 'Staff',
         'set-logo-staff': 'Set-Logo Staff', 'pokemon-center': 'Pokémon Center', 'play-pokemon': 'Play! Pokémon',
-        'professor-program': 'Professor', 'regional-championships': 'Regionals' };
+        'professor-program': 'Professor', 'regional-championships': 'Regionals',
+        // FE-106: Halloween-Stempel (Pikachu-Kuerbis) aus den Trick-or-Trade-Boostern
+        'trick-or-trade-2022': 'Halloween 2022', 'trick-or-trade-2023': 'Halloween 2023', 'trick-or-trade-2024': 'Halloween 2024' };
     function wortGross(t) {
         return String(t || '').split('-').filter(Boolean).map(function (w) { return w.charAt(0).toUpperCase() + w.slice(1); }).join(' ');
     }

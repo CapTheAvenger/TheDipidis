@@ -43,6 +43,8 @@ ZIEL = WURZEL / "data" / "kartenvarianten"
 KARTEN = WURZEL / "data" / "all_cards_database.csv"
 PREISE = WURZEL / "data" / "price_guide_6.json"
 PRIZEPACK = WURZEL / "data" / "prizepack_official_images.json"
+TRICK_OR_TRADE = WURZEL / "data" / "trick_or_trade.json"
+CM_EINZEL = WURZEL / "data" / "products_singles_6.json"
 REVERSE_SELTENHEIT = {"common", "uncommon", "rare", "rare holo"}
 NAMEN: dict[str, str] = {}
 
@@ -189,6 +191,7 @@ def bauen(karten: dict[str, list[dict]]) -> dict[str, dict[str, list]]:
             setcode, nr = kid.rsplit("-", 1)
             je_set.setdefault(setcode, {})[nr] = zeilen
     prizepack_dazu(je_set, unsere, idx)
+    halloween_dazu(je_set, unsere, idx)
     return je_set
 
 
@@ -232,6 +235,54 @@ def prizepack_dazu(je_set, unsere: dict[str, str], idx: dict) -> int:
         if not any(z[0] == "stempel-play-pokemon" for z in zeilen):
             zeilen.append(["stempel-play-pokemon", preis])
             n += 1
+    return n
+
+
+def halloween_dazu(je_set, unsere: dict[str, str], idx: dict, produkte=None) -> int:
+    """FE-106 (Hausi 17.12.2026): Halloween-Stempel (Trick or Trade 2022-2024).
+
+    TCGdex fuehrt diese Drucke nicht. data/trick_or_trade.json nennt je Jahr
+    (Set, Nummer) aus Bulbapedia; die Karte muss in unserer Datenbank stehen.
+    Preis nur, wenn die Cardmarket-Erweiterung des Jahres GENAU EIN Produkt mit
+    dem englischen Namen fuehrt (geschlossene Liste von 30 Karten; zwei
+    Produkte = mehrdeutig = kein Preis, nie geraten).
+    """
+    if not TRICK_OR_TRADE.exists():
+        return 0
+    daten = json.loads(TRICK_OR_TRADE.read_text(encoding="utf-8"))
+    if produkte is None:
+        produkte = []
+        if CM_EINZEL.exists():
+            roh = json.loads(CM_EINZEL.read_text(encoding="utf-8"))
+            produkte = roh.get("products", roh) if isinstance(roh, dict) else roh
+    je_exp: dict = {}
+    for p in produkte:
+        name = str(p.get("name", "")).split(" [")[0].strip()
+        je_exp.setdefault(p.get("idExpansion"), {}).setdefault(name, []).append(p.get("idProduct"))
+    n = 0
+    for jahr, eintrag in sorted((daten.get("jahre") or {}).items()):
+        namen = je_exp.get(eintrag.get("cardmarket_expansion"), {})
+        for setcode, nr, name_en in eintrag.get("karten", []):
+            kid = f"{setcode}-{nummer(nr)}"
+            if kid not in unsere:
+                continue
+            ids = namen.get(name_en, [])
+            preis = None
+            if len(ids) == 1:
+                p = idx.get(ids[0])
+                w = p.get("trend") if p else None
+                preis = round(float(w), 2) if isinstance(w, (int, float)) and w > 0 else None
+            setcode, nr2 = kid.rsplit("-", 1)
+            zeilen = je_set.setdefault(setcode, {}).get(nr2)
+            if zeilen is None:
+                zeilen = [["normal", None]]
+                if unsere[kid].strip().lower() in REVERSE_SELTENHEIT:
+                    zeilen.append(["reverse", None])
+                je_set[setcode][nr2] = zeilen
+            schluessel = f"stempel-trick-or-trade-{jahr}"
+            if not any(z[0] == schluessel for z in zeilen):
+                zeilen.append([schluessel, preis])
+                n += 1
     return n
 
 

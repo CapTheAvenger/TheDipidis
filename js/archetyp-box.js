@@ -1482,7 +1482,7 @@
     const MUSTER_DE = { energy: 'Energie', 'team-rocket': 'Team Rocket', pokeball: 'Pokéball', masterball: 'Meisterball',
         duskball: 'Finsterball', loveball: 'Sympaball', friendball: 'Freundesball', quickball: 'Flottball', cosmos: 'Cosmos',
         rainbow: 'Regenbogen', gold: 'Gold', 'cracked-ice': 'Cracked Ice', firework: 'Feuerwerk', league: 'Liga' };
-    const STEMPEL_DE = { 'set-logo': 'Set-Logo', '1st-edition': '1. Edition', 'player-rewards-program': 'Player Rewards',
+    const STEMPEL_DE = { 'set-logo': 'Set-Logo', '1st-edition': '1. Edition', 'player-rewards-program': 'Play! Pokémon',  // FE-105: TCGdex-Name fuer den Play!-Stempel der Prize Packs
         '30th-anniversary': '30 Jahre', '25th-celebration': '25 Jahre', 'pre-release': 'Prerelease', staff: 'Staff',
         'set-logo-staff': 'Set-Logo Staff', 'pokemon-center': 'Pokémon Center', 'play-pokemon': 'Play! Pokémon',
         'professor-program': 'Professor', 'regional-championships': 'Regionals' };

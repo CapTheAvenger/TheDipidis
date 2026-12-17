@@ -58,3 +58,29 @@ def test_eigenes_reverse_produkt_mit_trend_bleibt_bei_trend():
 def test_normal_ohne_trend_bleibt_ohne_preis():
     v = {"type": "normal", "thirdParty": {"cardmarket": 806423}}
     assert B.preis_fuer(v, 806423, _IDX) is None
+
+
+# FE-105 (17.12.2026): TCGdex-„player-rewards-program“ ist derselbe Play!-Stempel
+def test_prize_pack_ersetzt_die_tcgdex_play_zeilen(tmp_path, monkeypatch):
+    import json as _json
+    datei = tmp_path / "pp.json"
+    datei.write_text(_json.dumps({"TEF-24": {"geprueft": True, "idProduct": "842684", "name_en": "Rabsca"}}), encoding="utf-8")
+    monkeypatch.setattr(B, "PRIZEPACK", datei)
+    je_set = {"TEF": {"24": [["normal", 0.06], ["reverse", 0.12],
+                             ["holo-cosmos-stempel-player-rewards-program", None],
+                             ["normal-stempel-player-rewards-program", None],
+                             ["holo-stempel-1st-place-player-rewards-program", None]]}}
+    n = B.prizepack_dazu(je_set, {"TEF-24": "Uncommon"}, {842684: {"trend": 0.04}})
+    assert n == 1
+    assert [z[0] for z in je_set["TEF"]["24"]] == ["normal", "reverse", "holo-stempel-1st-place-player-rewards-program", "stempel-play-pokemon"]
+    assert je_set["TEF"]["24"][-1][1] == 0.04
+
+
+def test_ohne_prize_pack_bleiben_die_tcgdex_play_zeilen(tmp_path, monkeypatch):
+    import json as _json
+    datei = tmp_path / "pp.json"
+    datei.write_text(_json.dumps({}), encoding="utf-8")
+    monkeypatch.setattr(B, "PRIZEPACK", datei)
+    je_set = {"TEF": {"24": [["normal", 0.06], ["normal-stempel-player-rewards-program", None]]}}
+    B.prizepack_dazu(je_set, {"TEF-24": "Uncommon"}, {})
+    assert [z[0] for z in je_set["TEF"]["24"]] == ["normal", "normal-stempel-player-rewards-program"]

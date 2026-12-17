@@ -148,8 +148,8 @@ describe('FE-88: eingebaut', () => {
         ['anteil', 'name', 'entwicklung', 'art', 'set', 'marke'].forEach(s =>
             assert.match(q, new RegExp("knopf\\('sort', '" + s + "'")));
     });
-    it('alle drei Kacheln zeigen den Namen ueber nameHtml', () => {
-        assert.equal((q.match(/\+ nameHtml\(k\)/g) || []).length, 3);
+    it('alle vier Kacheln zeigen den Namen ueber nameHtml (FE-100: Print-Kachel)', () => {
+        assert.equal((q.match(/\+ nameHtml\(k\)/g) || []).length, 4);
         assert.doesNotMatch(q, /esc\(k\.name\) \+ '<\/div>'/);
     });
     it('Texte in beiden Sprachen', () => {

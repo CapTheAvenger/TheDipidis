@@ -71,7 +71,7 @@ const MIT = { name: 'Musharna', set: 'BLK', number: '36', eur_price_reverse: '0,
 const OHNE = { name: 'Mega Sharpedo ex', set: 'PFL', number: '61' };
 const NULL = { name: 'X', set: 'S', number: '1', eur_price_reverse: '0,00€' };
 const listen = (o = {}) => ({
-    normal: new Map(o.normal || []), reverse: new Map(o.reverse || []),
+    normal: new Map(o.normal || []), reverse: new Map(o.reverse || []), variante: new Map(o.variante || []),
     wunsch: new Set(o.wunsch || []), tausch: new Set(o.tausch || [])
 });
 
@@ -109,6 +109,16 @@ describe('Besitzfilter zaehlt nach der Ansicht', () => {
         const l2 = listen({ reverse: [[id, 1]] });
         assert.strictEqual(r.besitzFilterPasst(MIT, 'besitz', 'reverse', l2), true);
         assert.strictEqual(r.besitzFilterPasst(MIT, 'besitz', 'normal', l2), false);
+    });
+    it('Varianten (17.12.2026): Reverse-Muster zaehlen in Reverse, Holo/Stempel in Normal', () => {
+        const r = regeln();
+        const l = listen({ variante: [[id, { 'reverse-pokeball': 1, 'reverse-masterball': 3 }]] });
+        assert.strictEqual(r.besitzFilterPasst(MIT, 'besitz', 'reverse', l), true);
+        assert.strictEqual(r.besitzFilterPasst(MIT, 'fehlt', 'reverse', l), false);
+        assert.strictEqual(r.besitzFilterPasst(MIT, 'besitz', 'normal', l), false);
+        const l2 = listen({ variante: [[id, { 'stempel-play-pokemon': 2 }]] });
+        assert.strictEqual(r.besitzFilterPasst(MIT, 'besitz', 'normal', l2), true);
+        assert.strictEqual(r.besitzFilterPasst(MIT, 'besitz', 'reverse', l2), false);
     });
     it('Reverse: eine Karte ohne Reverse „fehlt“ nicht', () => {
         const r = regeln();

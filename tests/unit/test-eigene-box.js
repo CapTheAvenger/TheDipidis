@@ -188,7 +188,7 @@ describe('Rutsch P: Box-Ansicht (Hausi, 03.10.2026)', () => {
     assert.ok(!/liste: alt\.map\(nameVon\)/.test(code), 'Namensliste "noch nicht abgeglichen" ist zurueck');
   });
   it('Standard-Marke steht an der Einzel- und an der Zusammen-Kachel', () => {
-    assert.equal((code.match(/\+ legalMarke\(k\)/g) || []).length, 3); // Einzel-, Zusammen- und Alle-Karten-Kachel
+    assert.equal((code.match(/\+ legalMarke\(k\)/g) || []).length, 4); // Einzel-, Zusammen-, Alle-Karten- und Print-Kachel (FE-100)
     assert.match(code, /abx-legal-standard/);
     assert.match(code, /abx-legal-expanded/);
   });

@@ -76,7 +76,12 @@
             const rev = ansicht === 'reverse';
             if (rev && !kartenHatReverse(card)) return false;
             const zaehler = rev ? l.reverse : l.normal;
-            const n = (zaehler && zaehler.get(id)) || 0;
+            let n = (zaehler && zaehler.get(id)) || 0;
+            // FE-94-Varianten (Hausi 17.12.2026: Knapfel PRE 9 nur als Pokéball-/
+            // Meisterball-Reverse im Besitz): reverse-* zaehlt in der Reverse-
+            // Ansicht, alle anderen Varianten (Holo, Stempel) in der normalen.
+            const v = l.variante && l.variante.get(id);
+            if (v) Object.keys(v).forEach(function (s) { if ((s.indexOf('reverse') === 0) === rev) n += Number(v[s]) || 0; });
             if (filter === 'besitz') return n > 0;
             if (filter === 'fehlt') return n === 0;
             return true;
@@ -95,6 +100,7 @@
             return {
                 normal: window.userCollectionCounts instanceof Map ? window.userCollectionCounts : new Map(),
                 reverse: window.userCollectionReverseCounts instanceof Map ? window.userCollectionReverseCounts : new Map(),
+                variante: window.userCollectionVariantCounts instanceof Map ? window.userCollectionVariantCounts : new Map(),
                 wunsch: window.userWishlist instanceof Set ? window.userWishlist : new Set(),
                 tausch: window.userTradelist instanceof Set ? window.userTradelist : new Set()
             };

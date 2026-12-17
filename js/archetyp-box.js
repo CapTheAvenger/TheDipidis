@@ -1705,10 +1705,26 @@
             }
             if (n > g.max) g.max = n;
             g.boxen.add(e.box && e.box.id);
+            // FE-109 (Hausi 17.12.2026): der Share einer Karte gilt je Archetyp (Anteil der
+            // Decklisten DES Archetyps mit der Karte). Die Spielbox fuehrt den hoechsten
+            // Wert ueber alle Boxen, in denen die Karte liegt — je Format ebenso.
+            const a = e.k.anteil == null ? NaN : Number(e.k.anteil);
+            if (Number.isFinite(a) && (g.anteil == null || a > g.anteil)) g.anteil = a;
+            const f = e.k.formate;
+            if (f && typeof f === 'object') {
+                g.formate = g.formate || {};
+                Object.keys(f).forEach(function (key) {
+                    const v = Number(f[key]);
+                    if (Number.isFinite(v) && !(g.formate[key] >= v)) g.formate[key] = v;
+                });
+            }
         });
         return aus.map(function (g) {
             const gedeckelt = g.basis ? g.max : Math.min(KOPIEN_MAX, g.max);
-            return { id: g.id, k: Object.assign({}, g.k, { gefordert: gedeckelt }), max: g.max, boxen: g.boxen.size };
+            const extra = { gefordert: gedeckelt };
+            if (g.anteil != null) extra.anteil = g.anteil;
+            if (g.formate) extra.formate = g.formate;
+            return { id: g.id, k: Object.assign({}, g.k, extra), max: g.max, boxen: g.boxen.size };
         });
     }
 
@@ -1871,6 +1887,9 @@
             if (da) {
                 if (karten.indexOf(da) >= 0) return;
                 if (da.gefordert !== soll) { da.gefordert = soll; geaendert = true; }
+                // FE-109: Share und Formatanteile aus den Quellboxen nachfuehren
+                if (g.k.anteil != null && da.anteil !== g.k.anteil) { da.anteil = g.k.anteil; geaendert = true; }
+                if (g.k.formate && JSON.stringify(da.formate || null) !== JSON.stringify(g.k.formate)) { da.formate = Object.assign({}, g.k.formate); geaendert = true; }
                 karten.push(da);
                 return;
             }
@@ -1878,6 +1897,8 @@
             const eintrag = { id: k.id, name: k.name, set: k.set, number: k.number, bild: k.bild || '', typ: k.typ || '',
                 element: k.element || '', refs: k.refs || [], gefordert: soll, drucke: [],
                 status: 'fehlt', manuell: false, inDaten: true, neu: null };
+            if (k.anteil != null) eintrag.anteil = k.anteil;          // FE-109
+            if (k.formate) eintrag.formate = Object.assign({}, k.formate);
             const vorlage = altKarten.find(function (a) { return gleicheKarte(a, eintrag); });
             if (vorlage && STATUS.indexOf(vorlage.status) >= 0) {
                 eintrag.status = vorlage.status;
@@ -3495,13 +3516,20 @@
         const liste = umzugsKandidaten(box, kontext).filter(function (u) { return u.ziel; });
         let html = '';
         if (liste.length) {
-            const namen = liste.slice(0, 6).map(function (u) { return kartenName(u.k) + ' ' + u.k.set + ' ' + u.k.number + ' → ' + tx(ZIEL_CHIP[u.ziel], null, ZIEL_NAME[u.ziel]); });
+            // FE-110 (Hausi 17.12.2026): mit Bild, damit man die Karte sofort erkennt.
+            const kacheln = liste.slice(0, 12).map(function (u) {
+                const r = rec(u.k.set, u.k.number);
+                const bild = (r && r.image_url) || u.k.bild || '';
+                return '<span class="abx-umzug-karte">' + (bild ? '<img src="' + esc(bild) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : '')
+                    + '<span><b>' + esc(kartenName(u.k)) + '</b> ' + esc(u.k.set + ' ' + u.k.number)
+                    + '<br>→ ' + esc(tx(ZIEL_CHIP[u.ziel], null, ZIEL_NAME[u.ziel])) + '</span></span>';
+            }).join('') + (liste.length > 12 ? '<span class="abx-umzug-mehr">+' + (liste.length - 12) + '</span>' : '');
             html += '<div class="abx-umzug" role="status"><p class="abx-umzug-text">'
                 + esc(liste.length === 1 ? tx('abx.umzugSatz1', null, 'Eine eingepackte Karte gehört jetzt in eine andere Spielbox:')
                     : tx('abx.umzugSatz', { n: liste.length }, '{n} eingepackte Karten gehören jetzt in eine andere Spielbox:')) + ' '
-                + esc(namen.join(' · ') + (liste.length > 6 ? ' …' : '')) + '</p>'
-                + '<button type="button" class="btn btn-primary abx-umzug-btn" onclick="ArchetypBox.umziehen(\'' + esc(box.id) + '\')">'
-                + esc(tx('abx.umzugKnopf', { n: liste.length }, 'Umziehen ({n})')) + '</button></div>';
+                + '</p><button type="button" class="btn btn-primary abx-umzug-btn" onclick="ArchetypBox.umziehen(\'' + esc(box.id) + '\')">'
+                + esc(tx('abx.umzugKnopf', { n: liste.length }, 'Umziehen ({n})')) + '</button>'
+                + '<div class="abx-umzug-karten">' + kacheln + '</div></div>';
         }
         if (box.umgezogen && box.umgezogen.n) {
             html += '<p class="abx-umgezogen">' + esc(tx('abx.umgezogen', { n: box.umgezogen.n, datum: datumLesbar(box.umgezogen.am) },

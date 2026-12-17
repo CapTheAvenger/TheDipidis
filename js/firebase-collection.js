@@ -6556,8 +6556,12 @@ function updateTradelistUI(searchFilter = '', setFilter = '') {
   let totalValue = 0;
   let totalMinValue = 0;
 
+  let _tauschPreisFehlt = false;
   window.userTradelist.forEach(cardId => {
     const [cardName, cardSet, cardNumber] = cardId.split('|');
+    // FE-103: ein vierter Teil ist die Variante (reverse, reverse-masterball, …).
+    const variante = cardId.split('|')[3] || '';
+    const basisId = variante ? cardId.split('|').slice(0, 3).join('|') : cardId;
     // Index lookup, not a linear scan: Prize Pack prints live in
     // cardIndexBySetNumber only, so allCards.find() never saw them and every
     // stamped card exported without a price. Also O(1) instead of O(20k) per row.
@@ -6588,7 +6592,16 @@ function updateTradelistUI(searchFilter = '', setFilter = '') {
       const safeNameJs = escapeJsSingleQuoted(card.name);
       const safeCardIdJs = escapeJsSingleQuoted(cardId);
 
-      const price = card.eur_price ? parseLocaleNumber(card.eur_price, 0) : 0;
+      let price = card.eur_price ? parseLocaleNumber(card.eur_price, 0) : 0;
+      let varianteText = '';
+      if (variante) {
+        const AB = window.ArchetypBox;
+        varianteText = (AB && typeof AB.variantenName === 'function') ? AB.variantenName(variante, getLang() === 'de') : variante;
+        const vp = (AB && typeof AB.variantenPreis === 'function') ? AB.variantenPreis(cardSet, cardNumber, variante) : null;
+        if (vp == null && variante === 'reverse' && card.eur_price_reverse) price = parseLocaleNumber(card.eur_price_reverse, 0);
+        else price = vp == null ? 0 : vp;
+        if (vp == null) _tauschPreisFehlt = true;
+      }
       const priceDisplay = (!isNaN(price) && price > 0) ? `${price.toFixed(2).replace('.', ',')} \u20ac` : 'N/A';
       if (!isNaN(price) && price > 0) totalValue += price * tradeCount;
 
@@ -6596,7 +6609,9 @@ function updateTradelistUI(searchFilter = '', setFilter = '') {
       const cmUrl = rawCmUrl ? rawCmUrl.split('?')[0] + '?sellerCountry=7&language=1,3' : '';
       const safeCmUrl = escapeHtml(cmUrl);
 
-      const ownedCount = window.userCollectionCounts ? (window.userCollectionCounts.get(cardId) || 0) : 0;
+      let ownedCount = window.userCollectionCounts ? (window.userCollectionCounts.get(cardId) || 0) : 0;
+      if (variante === 'reverse') ownedCount = window.userCollectionReverseCounts ? (window.userCollectionReverseCounts.get(basisId) || 0) : 0;
+      else if (variante) ownedCount = ((window.userCollectionVariantCounts && window.userCollectionVariantCounts.get(basisId)) || {})[variante] || 0;
       const maxCopies = (typeof getLegalMaxCopies === 'function') ? getLegalMaxCopies(card) : 4;
       const maxLabel = maxCopies >= 59 ? '\u221e' : maxCopies;
 
@@ -6613,7 +6628,7 @@ function updateTradelistUI(searchFilter = '', setFilter = '') {
           </div>
           <div style="padding: 8px; background: var(--surface-1);">
             <div style="font-size: 0.85em; font-weight: 600; margin-bottom: 4px;">${safeNameHtml}</div>
-            <div style="font-size: 0.75em; color: var(--ink-2);">${safeSetHtml} ${safeNumberHtml}</div>
+            <div style="font-size: 0.75em; color: var(--ink-2);">${safeSetHtml} ${safeNumberHtml}${varianteText ? ' · <b class="tausch-variante">' + escapeHtml(varianteText) + '</b>' : ''}</div>
             <div style="display: flex; align-items: center; gap: 4px; margin-top: 4px;">
               <span style="font-size: 0.75em; color: ${ownedCount > 0 ? '#4CAF50' : '#999'}; font-weight: 600;">\u2713 ${ownedCount}/${maxLabel}</span>
             </div>
@@ -6651,6 +6666,10 @@ function updateTradelistUI(searchFilter = '', setFilter = '') {
     tradelistGrid.innerHTML = getEmptyStateBoxHtml({ title: 'No cards found', description: 'No cards match your current filters.', icon: 'cards' });
   } else {
     tradelistGrid.innerHTML = getEmptyStateBoxHtml({ title: t('leer.tradelistTitle'), description: t('leer.tradelistDesc'), icon: 'pokeball' });
+  }
+  if (_tauschPreisFehlt && !updateTradelistUI._nachgeladen) {
+    updateTradelistUI._nachgeladen = true;
+    setTimeout(() => updateTradelistUI(searchFilter, setFilter), 1500);
   }
 }
 

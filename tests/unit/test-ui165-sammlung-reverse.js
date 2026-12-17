@@ -120,6 +120,12 @@ describe('Besitzfilter zaehlt nach der Ansicht', () => {
         assert.strictEqual(r.besitzFilterPasst(MIT, 'besitz', 'normal', l2), true);
         assert.strictEqual(r.besitzFilterPasst(MIT, 'besitz', 'reverse', l2), false);
     });
+    it('Tauschliste (FE-103): auch eine Variante zaehlt', () => {
+        const r = regeln();
+        const l = listen({ tausch: [id + '|reverse-masterball'] });
+        assert.strictEqual(r.besitzFilterPasst(MIT, 'tausch', 'normal', l), true);
+        assert.strictEqual(r.besitzFilterPasst({ ...MIT, number: '3' }, 'tausch', 'normal', l), false);
+    });
     it('Reverse: eine Karte ohne Reverse „fehlt“ nicht', () => {
         const r = regeln();
         assert.strictEqual(r.besitzFilterPasst(OHNE, 'fehlt', 'reverse', listen()), false);

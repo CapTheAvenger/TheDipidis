@@ -3688,7 +3688,8 @@
         }
         const kopf = '<span class="abx-vt-k">' + esc(tx('abx.variante', null, 'Variante')) + '</span><span class="abx-vt-k">'
             + esc(tx('abx.fensterSammlung', null, 'Sammlung')) + '</span>'
-            + (nurSammlung ? '' : '<span class="abx-vt-k">' + esc(tx('abx.fensterBoxZeile', null, 'In der Box')) + '</span>');
+            + (nurSammlung ? '<span class="abx-vt-k">' + esc(tx('abx.tauschSpalte', null, 'Tausch')) + '</span>'
+                : '<span class="abx-vt-k">' + esc(tx('abx.fensterBoxZeile', null, 'In der Box')) + '</span>');
         return '<div class="abx-vt' + (nurSammlung ? ' is-sammlung' : '') + '">' + kopf + zeilen.map(function (z) {
             const sw = sammlungWert(sk, z.key, x);
             const bw = boxWert(x, z.key);
@@ -3696,7 +3697,8 @@
                 : (z.preis != null ? euro(z.preis) : (z.gesperrt ? tx('abx.keinReverse', null, 'kein Reverse') : tx('abx.preisKein', null, 'kein Preis')));
             return '<span class="abx-vt-name' + (z.ohneMuster ? ' is-alt' : '') + '">' + esc(z.name) + '<small>' + esc(unter) + '</small></span>'
                 + zaehlerHtml('s', i, sw, z.name, z.gesperrt && !sw, z.key, z.ohneMuster)
-                + (nurSammlung ? '' : zaehlerHtml('b', i, bw, z.name, z.gesperrt && !bw, z.key, z.ohneMuster));
+                + (nurSammlung ? tauschZeile(tauschId(sk, z.key), i, z.name, z.gesperrt && !sw)
+                    : zaehlerHtml('b', i, bw, z.name, z.gesperrt && !bw, z.key, z.ohneMuster));
         }).join('') + '</div>';
     }
 
@@ -3801,22 +3803,41 @@
     }
 
     /*
-     * FE-101 (Hausi 17.12.2026): Tradeliste je Print im Sammlungsfenster,
-     * dieselbe Liste und derselbe Schluessel wie der Tausch-Knopf auf den
-     * Kacheln der Kartendatenbank (Name|SET|Nr).
+     * FE-103 (Hausi 17.12.2026): Tauschliste je Print UND je Variante
+     * („in meiner Tauschliste ist der Reverse-Pokéball, nicht der Meisterball“).
+     * Normal/Holo = der bisherige Schluessel Name|SET|Nr; jede andere Variante
+     * haengt ihren Schluessel an: Name|SET|Nr|reverse, …|reverse-masterball.
+     * Leser, die nur die ersten drei Teile lesen, bleiben heil.
      */
-    function tauschKnopf(sk, i) {
-        const drauf = !!(window.userTradelist && window.userTradelist.has(sk));
-        return '<button type="button" class="abx-artwork-btn abx-tausch-btn' + (drauf ? ' is-an' : '') + '" aria-pressed="' + (drauf ? 'true' : 'false')
-            + '" onclick="ArchetypBox._fTausch(' + i + ')">&#8644; ' + esc(drauf ? tx('abx.tauschDrauf', null, 'auf der Tradeliste') : tx('abx.tauschKurz', null, 'Tradeliste')) + '</button>';
+    function tauschId(sk, key) {
+        if (!sk) return '';
+        if (key === 'n' || key == null) return sk;
+        return sk + '|' + (key === 'r' ? 'reverse' : String(key));
     }
-    async function fensterTausch(i) {
-        if (!fenster || !fenster.liste || !fenster.liste[i]) return;
-        const sk = fenster.liste[i].sk;
-        if (!sk) return;
+    function tauschZeile(id, i, label, gesperrt) {
+        const n = (window.userTradelist && window.userTradelist.has(id))
+            ? ((window.userTradelistCounts && window.userTradelistCounts.get(id)) || 1) : 0;
+        const titel = n ? tx('abx.tauschAn', { n: n }, '{n}× auf der Tauschliste — tippen nimmt eine weg')
+            : tx('abx.tauschAus', null, 'Auf die Tauschliste');
+        return '<span class="abx-tausch-zelle"><button type="button" class="abx-tausch-z' + (n ? ' is-an' : '') + '"' + (gesperrt || !id ? ' disabled' : '')
+            + ' aria-pressed="' + (n ? 'true' : 'false') + '" title="' + esc(titel) + '" aria-label="' + esc(label + ': ' + titel) + '"'
+            + ' onclick="ArchetypBox._fTausch(\'' + esc(id).replace(/'/g, '&#39;') + '\')">&#8644;' + (n ? ' ' + esc(n) : '') + '</button>'
+            + (n ? '<button type="button" class="abx-tausch-plus" aria-label="' + esc(label + ': ' + tx('abx.tauschMehr', null, 'eine mehr tauschen')) + '"'
+                + ' onclick="ArchetypBox._fTauschPlus(\'' + esc(id).replace(/'/g, '&#39;') + '\')">+</button>' : '') + '</span>';
+    }
+    async function fensterTausch(id) {
+        if (!id) return;
         try {
-            if (typeof window.toggleTradelist === 'function') await window.toggleTradelist(sk);
-        } catch (e) { console.warn('[ArchetypBox] Tradeliste:', e && e.message); }
+            if (window.userTradelist && window.userTradelist.has(id)) {
+                if (typeof window.removeFromTradelist === 'function') await window.removeFromTradelist(id);
+            } else if (typeof window.addToTradelist === 'function') await window.addToTradelist(id);
+        } catch (e) { console.warn('[ArchetypBox] Tauschliste:', e && e.message); }
+        fensterZeichnen();
+    }
+    async function fensterTauschPlus(id) {
+        if (!id) return;
+        try { if (typeof window.addToTradelist === 'function') await window.addToTradelist(id); }
+        catch (e) { console.warn('[ArchetypBox] Tauschliste:', e && e.message); }
         fensterZeichnen();
     }
 
@@ -3955,7 +3976,7 @@
                 + (x.bild ? '<img src="' + esc(x.bild) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : '<div class="abx-dialog-ohne"></div>')
                 + '<div class="abx-fenster-text"><div class="abx-fenster-kopf"><strong>' + esc(x.set + ' ' + x.number) + '</strong>'
                 + (x.rarity ? '<span>' + esc(x.rarity) + '</span>' : '') + '</div>'
-                + '<div class="abx-fenster-knoepfe">' + wunschKnopf(sk, 1, i, true) + tauschKnopf(sk, i)
+                + '<div class="abx-fenster-knoepfe">' + wunschKnopf(sk, 1, i, true)
                 + '<a class="abx-artwork-btn abx-knopf-limitless" href="' + esc(lim) + '" target="_blank" rel="noopener noreferrer">Limitless</a>'
                 + '<button type="button" class="abx-artwork-btn abx-knopf-proxy" onclick="ArchetypBox._fAktion(\'proxy\',' + i + ')">'
                 + esc(tx('abx.knopfProxy', null, 'Proxy')) + '</button>'
@@ -4530,6 +4551,14 @@
         _fzSetzen: fensterZahlSetzen,
         _fWunsch: fensterWunsch,
         _fTausch: fensterTausch,
+        _fTauschPlus: fensterTauschPlus,
+        tauschId: tauschId,
+        variantenName: variantenName,
+        variantenPreis: function (set, number, key) {
+            const d = variantenVon(set, number);
+            const z = (d || []).find(function (x) { return x[0] === key; });
+            return z ? z[1] : null;
+        },
         _fAktion: fensterAktion,
         sammlungOeffnen: sammlungOeffnen,
         sammlungsZahl: sammlungsZahl,

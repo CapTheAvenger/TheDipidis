@@ -148,7 +148,7 @@ describe('FE-97: Sammlung in der Kartendatenbank ueber dasselbe Fenster', () => 
     it('ohne Box-Spalte, mit Wunschliste, Limitless, Proxy und Cardmarket je Print', () => {
         assert.match(Q, /if \(fenster\.modus === 'sammlung'\) \{ sammlungFensterZeichnen\(d\); return; \}/);
         assert.match(Q, /\+ variantenTabelle\(x, i, sk, revOk, p, rp, true\)/);
-        assert.match(Q, /\(nurSammlung \? '' : zaehlerHtml\('b', i, bw,/);
+        assert.match(Q, /\(nurSammlung \? tauschZeile\(tauschId\(sk, z\.key\)[^\n]*\n\s*: zaehlerHtml\('b', i, bw,/); // FE-103: im Sammlungsmodus Tausch statt Box
         for (const k of ['wunschKnopf\\(sk, 1, i, true\\)', 'abx-knopf-limitless', "_fAktion\\(\\\\'proxy\\\\',", "_fAktion\\(\\\\'cardmarket\\\\',"]) {
             assert.match(Q, new RegExp(k), k);
         }

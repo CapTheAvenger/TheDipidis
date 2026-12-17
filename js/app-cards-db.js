@@ -72,7 +72,13 @@
             const id = sammlungKartenId(card);
             const l = listen || {};
             if (filter === 'wunsch') return !!(l.wunsch && l.wunsch.has(id));
-            if (filter === 'tausch') return !!(l.tausch && l.tausch.has(id));
+            if (filter === 'tausch') {
+                // FE-103: auch Varianten auf der Tauschliste (Name|SET|Nr|variante)
+                if (!l.tausch) return false;
+                if (l.tausch.has(id)) return true;
+                for (const t of l.tausch) if (String(t).indexOf(id + '|') === 0) return true;
+                return false;
+            }
             const rev = ansicht === 'reverse';
             if (rev && !kartenHatReverse(card)) return false;
             const zaehler = rev ? l.reverse : l.normal;

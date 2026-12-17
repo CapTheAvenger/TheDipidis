@@ -53,18 +53,30 @@ describe('FE-101: Klick in der Kartendatenbank oeffnet das Sammlungsfenster', ()
     });
 });
 
-describe('FE-101: Tradeliste je Print im Sammlungsfenster', () => {
-    const ohneKommentare = (s) => s.replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:])\/\/[^\n]*/g, '$1');
+describe('FE-103: Tauschliste je Variante im Sammlungsfenster', () => {
+    const L = require('../../js/archetyp-box.js');
+    const ohneKommentare = (t) => t.replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:])\/\/[^\n]*/g, '$1');
     const Q = lies('js/archetyp-box.js');
     const q = ohneKommentare(Q);
     it('das Ausschneiden laesst genug stehen', () => assert.ok(q.length > Q.length * 0.3));
-    it('der Knopf sitzt neben der Wunschliste und schaltet dieselbe Tradeliste', () => {
-        assert.match(q, /wunschKnopf\(sk, 1, i, true\) \+ tauschKnopf\(sk, i\)/);
-        assert.match(q, /window\.toggleTradelist\(sk\)/);
-        assert.match(q, /_fTausch: fensterTausch/);
+    it('Schluessel: Normal = Name|SET|Nr, sonst mit Variante', () => {
+        const tauschId = vm.runInNewContext('(' + schneideFunktion(Q, 'tauschId') + ')');
+        assert.equal(tauschId('Applin|PRE|9', 'n'), 'Applin|PRE|9');
+        assert.equal(tauschId('Applin|PRE|9', 'r'), 'Applin|PRE|9|reverse');
+        assert.equal(tauschId('Applin|PRE|9', 'reverse-masterball'), 'Applin|PRE|9|reverse-masterball');
+        assert.equal(tauschId('', 'n'), '');
+    });
+    it('je Variantenzeile ein Tausch-Knopf, kein Knopf mehr je Print', () => {
+        assert.match(q, /tauschZeile\(tauschId\(sk, z\.key\), i, z\.name, z\.gesperrt && !sw\)/);
+        assert.doesNotMatch(q, /tauschKnopf\(sk, i\)/);
     });
     it('Texte in DE und EN', () => {
         const i18n = lies('js/i18n.js');
-        for (const s of ['abx.tauschKurz', 'abx.tauschDrauf']) assert.ok(i18n.split("'" + s + "'").length - 1 >= 2, s);
+        for (const s of ['abx.tauschSpalte', 'abx.tauschAn', 'abx.tauschAus', 'abx.tauschMehr']) assert.ok(i18n.split("'" + s + "'").length - 1 >= 2, s);
+    });
+    it('die Tauschlisten-Seite nennt die Variante', () => {
+        const fc = ohneKommentare(lies('js/firebase-collection.js'));
+        assert.match(fc, /const variante = cardId\.split\('\|'\)\[3\] \|\| '';/);
+        assert.match(fc, /tausch-variante/);
     });
 });

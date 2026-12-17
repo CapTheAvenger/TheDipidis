@@ -505,6 +505,18 @@ function _variantenZaehler() {
   if (!(window.userCollectionVariantCounts instanceof Map)) window.userCollectionVariantCounts = new Map();
   return window.userCollectionVariantCounts;
 }
+/* FE-111 (Hausi 17.12.2026, Olini DRI 21 mit einer Reverse zeigte „0/4“):
+   alles, was von diesem Print in der Sammlung liegt — Normal/Holo, Reverse
+   und jede Variante (Pokeball-, Meisterball-Reverse, Stempel …). */
+function sammlungGesamt(cardId) {
+  const n = (window.userCollectionCounts instanceof Map && window.userCollectionCounts.get(cardId)) || 0;
+  const r = (window.userCollectionReverseCounts instanceof Map && window.userCollectionReverseCounts.get(cardId)) || 0;
+  const m = (window.userCollectionVariantCounts instanceof Map && window.userCollectionVariantCounts.get(cardId)) || {};
+  let summe = (Number(n) || 0) + (Number(r) || 0);
+  Object.keys(m).forEach(function (k) { summe += Number(m[k]) || 0; });
+  return summe;
+}
+window.sammlungGesamt = sammlungGesamt;
 function sammlungVarianteVon(cardId, schluessel) {
   const m = _variantenZaehler().get(cardId);
   return (m && m[schluessel]) || 0;
@@ -2166,8 +2178,8 @@ function updateWishlistUI(searchFilter = '', setFilter = '') {
       const cmUrl = rawCmUrl ? rawCmUrl.split('?')[0] + '?sellerCountry=7&language=1,3' : '';
       const safeCmUrl = escapeHtml(cmUrl);
 
-      // Owned count from collection
-      const ownedCount = window.userCollectionCounts ? (window.userCollectionCounts.get(cardId) || 0) : 0;
+      // Owned count from collection — FE-111: jede Fassung dieses Prints zaehlt
+      const ownedCount = sammlungGesamt(cardId);
 
       // Max copies allowed in a deck
       const maxCopies = (typeof getLegalMaxCopies === 'function') ? getLegalMaxCopies(card) : 4;

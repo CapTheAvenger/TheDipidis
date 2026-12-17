@@ -86,8 +86,12 @@
             // FE-94-Varianten (Hausi 17.12.2026: Knapfel PRE 9 nur als Pokéball-/
             // Meisterball-Reverse im Besitz): reverse-* zaehlt in der Reverse-
             // Ansicht, alle anderen Varianten (Holo, Stempel) in der normalen.
+            // FE-111 (Hausi 17.12.2026, Knapfel PRE 9 nur als Pokeball-/
+            // Meisterball-Reverse): in der normalen Ansicht zaehlt JEDE Fassung
+            // (Reverse und alle Varianten), in der Reverse-Ansicht nur Reverse.
+            if (!rev) n += (l.reverse && l.reverse.get(id)) || 0;
             const v = l.variante && l.variante.get(id);
-            if (v) Object.keys(v).forEach(function (s) { if ((s.indexOf('reverse') === 0) === rev) n += Number(v[s]) || 0; });
+            if (v) Object.keys(v).forEach(function (s) { if (!rev || s.indexOf('reverse') === 0) n += Number(v[s]) || 0; });
             if (filter === 'besitz') return n > 0;
             if (filter === 'fehlt') return n === 0;
             return true;

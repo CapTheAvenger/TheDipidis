@@ -60,27 +60,56 @@ def test_normal_ohne_trend_bleibt_ohne_preis():
     assert B.preis_fuer(v, 806423, _IDX) is None
 
 
-# FE-105 (17.12.2026): TCGdex-„player-rewards-program“ ist derselbe Play!-Stempel
-def test_prize_pack_ersetzt_die_tcgdex_play_zeilen(tmp_path, monkeypatch):
+# FE-107 (17.12.2026): alle Play!-Fassungen bleiben; unsere Serien-Zeile ersetzt nur die passende
+def _pp(tmp_path, monkeypatch, eintrag, folie=None):
     import json as _json
     datei = tmp_path / "pp.json"
-    datei.write_text(_json.dumps({"TEF-24": {"geprueft": True, "idProduct": "842684", "name_en": "Rabsca"}}), encoding="utf-8")
+    datei.write_text(_json.dumps(eintrag), encoding="utf-8")
     monkeypatch.setattr(B, "PRIZEPACK", datei)
-    je_set = {"TEF": {"24": [["normal", 0.06], ["reverse", 0.12],
-                             ["holo-cosmos-stempel-player-rewards-program", None],
-                             ["normal-stempel-player-rewards-program", None],
-                             ["holo-stempel-1st-place-player-rewards-program", None]]}}
-    n = B.prizepack_dazu(je_set, {"TEF-24": "Uncommon"}, {842684: {"trend": 0.04}})
-    assert n == 1
-    assert [z[0] for z in je_set["TEF"]["24"]] == ["normal", "reverse", "holo-stempel-1st-place-player-rewards-program", "stempel-play-pokemon"]
-    assert je_set["TEF"]["24"][-1][1] == 0.04
+    f = tmp_path / "folie.json"
+    f.write_text(_json.dumps(folie or {}), encoding="utf-8")
+    monkeypatch.setattr(B, "PRIZEPACK_FOLIE", f)
+
+
+def _tef24():
+    return {"TEF": {"24": [["normal", 0.06], ["reverse", 0.12],
+                           ["holo-cosmos-stempel-player-rewards-program", None],
+                           ["normal-stempel-player-rewards-program", None],
+                           ["holo-stempel-1st-place-player-rewards-program", None]]}}
+
+
+def test_serie_mit_folie_ersetzt_genau_die_passende_fassung(tmp_path, monkeypatch):
+    _pp(tmp_path, monkeypatch, {"TEF-24": {"geprueft": True, "idProduct": "842684", "name_en": "Rabsca", "series": "7"}},
+        {"7": {"TEF-24": "foil"}})
+    je_set = _tef24()
+    B.prizepack_dazu(je_set, {"TEF-24": "Uncommon"}, {842684: {"trend": 0.04}})
+    assert je_set["TEF"]["24"][2] == ["stempel-play-pokemon", 0.04, {"serie": "7", "folie": "holo-cosmos"}]
+    assert [z[0] for z in je_set["TEF"]["24"]][3:] == ["normal-stempel-player-rewards-program", "holo-stempel-1st-place-player-rewards-program"]
+
+
+def test_unklare_folie_laesst_alle_fassungen_und_haengt_die_serie_an(tmp_path, monkeypatch):
+    _pp(tmp_path, monkeypatch, {"TEF-24": {"geprueft": True, "idProduct": "842684", "name_en": "Rabsca", "series": "7"}},
+        {"7": {"TEF-24": "beide"}})
+    je_set = _tef24()
+    B.prizepack_dazu(je_set, {"TEF-24": "Uncommon"}, {842684: {"trend": 0.04}})
+    keys = [z[0] for z in je_set["TEF"]["24"]]
+    assert "holo-cosmos-stempel-player-rewards-program" in keys and "normal-stempel-player-rewards-program" in keys
+    assert je_set["TEF"]["24"][-1] == ["stempel-play-pokemon", 0.04, {"serie": "7"}]
+
+
+def test_gleiches_cardmarket_produkt_entscheidet_vor_der_liste(tmp_path, monkeypatch):
+    _pp(tmp_path, monkeypatch, {"ASC-39": {"geprueft": True, "idProduct": "111", "name_en": "Psyduck", "series": "9"}},
+        {"9": {"ASC-39": "beide"}})
+    je_set = {"ASC": {"39": [["normal", 0.08], ["normal-stempel-player-rewards-program", 0.47],
+                             ["holo-cosmos-stempel-player-rewards-program", 2.28]]}}
+    B.prizepack_dazu(je_set, {"ASC-39": "Common"}, {111: {"trend": 0.47}},
+                     {"ASC-39": {"normal-stempel-player-rewards-program": 111, "holo-cosmos-stempel-player-rewards-program": 222}})
+    assert je_set["ASC"]["39"][1] == ["stempel-play-pokemon", 0.47, {"serie": "9", "folie": "normal"}]
+    assert je_set["ASC"]["39"][2][0] == "holo-cosmos-stempel-player-rewards-program"
 
 
 def test_ohne_prize_pack_bleiben_die_tcgdex_play_zeilen(tmp_path, monkeypatch):
-    import json as _json
-    datei = tmp_path / "pp.json"
-    datei.write_text(_json.dumps({}), encoding="utf-8")
-    monkeypatch.setattr(B, "PRIZEPACK", datei)
+    _pp(tmp_path, monkeypatch, {})
     je_set = {"TEF": {"24": [["normal", 0.06], ["normal-stempel-player-rewards-program", None]]}}
     B.prizepack_dazu(je_set, {"TEF-24": "Uncommon"}, {})
     assert [z[0] for z in je_set["TEF"]["24"]] == ["normal", "normal-stempel-player-rewards-program"]

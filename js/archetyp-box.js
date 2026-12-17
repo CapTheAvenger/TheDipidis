@@ -1482,7 +1482,7 @@
     const MUSTER_DE = { energy: 'Energie', 'team-rocket': 'Team Rocket', pokeball: 'Pokéball', masterball: 'Meisterball',
         duskball: 'Finsterball', loveball: 'Sympaball', friendball: 'Freundesball', quickball: 'Flottball', cosmos: 'Cosmos',
         rainbow: 'Regenbogen', gold: 'Gold', 'cracked-ice': 'Cracked Ice', firework: 'Feuerwerk', league: 'Liga' };
-    const STEMPEL_DE = { 'set-logo': 'Set-Logo', '1st-edition': '1. Edition', 'player-rewards-program': 'Play! Pokémon',  // FE-105: TCGdex-Name fuer den Play!-Stempel der Prize Packs
+    const STEMPEL_DE = { 'set-logo': 'Set-Logo', '1st-edition': '1. Edition', 'player-rewards-program': 'Play! Pokémon',  // TCGdex-Name fuer den Play!-Stempel der Prize Packs
         '30th-anniversary': '30 Jahre', '25th-celebration': '25 Jahre', 'pre-release': 'Prerelease', staff: 'Staff',
         'set-logo-staff': 'Set-Logo Staff', 'pokemon-center': 'Pokémon Center', 'play-pokemon': 'Play! Pokémon',
         'professor-program': 'Professor', 'regional-championships': 'Regionals',
@@ -1504,7 +1504,11 @@
         if (muster) name += ' ' + (deutsch ? (MUSTER_DE[muster] || wortGross(muster)) : wortGross(muster));
         if (stempel !== null) {
             const art = stempel ? (deutsch ? (STEMPEL_DE[stempel] || wortGross(stempel)) : wortGross(stempel)) : '';
-            const st = (deutsch ? 'Stempel' : 'Stamp') + (art ? ' ' + art : '');
+            // FE-107: Play!-, Prize-Pack- und Halloween-Stempel heissen so, wie Sammler sie
+            // nennen: „Play! Pokémon Stempel“, nicht „Stempel Player Rewards“.
+            const nachgestellt = /^(player-rewards-program|play-pokemon|trick-or-trade-)/.test(stempel || '');
+            const st = nachgestellt && art ? art + ' ' + (deutsch ? 'Stempel' : 'Stamp')
+                : (deutsch ? 'Stempel' : 'Stamp') + (art ? ' ' + art : '');
             name = name ? name + ' · ' + st : (art ? art + ' ' + (deutsch ? 'Stempel' : 'Stamp') : st);
         }
         return name.trim();
@@ -1526,6 +1530,11 @@
             daten.forEach(function (z) {
                 const sch = String(z[0] || '');
                 const preis = typeof z[1] === 'number' ? z[1] : null;
+                const meta = z[2] && typeof z[2] === 'object' ? z[2] : null;
+                if (meta && sch !== 'normal' && sch !== 'holo' && sch !== 'reverse') {
+                    zeilen.push({ key: sch, schluessel: sch, preis: preis, gesperrt: false, serie: meta.serie || null, folie: meta.folie || null });
+                    return;
+                }
                 if (!grund && (sch === 'normal' || sch === 'holo')) { grund = true; zeilen.push({ key: 'n', schluessel: sch, preis: preis, gesperrt: false }); }
                 else if (!rev && sch === 'reverse') { rev = true; zeilen.push({ key: 'r', schluessel: sch, preis: preis, gesperrt: false }); }
                 else zeilen.push({ key: sch, schluessel: sch, preis: preis, gesperrt: false });
@@ -1538,7 +1547,10 @@
         zeilen.forEach(function (z, i) { z.pos = i; });
         zeilen.sort(function (a, b) { return rang(a) - rang(b) || a.pos - b.pos; });
         zeilen.forEach(function (z) {
-            z.name = z.ohneMuster ? (deutsch ? 'Reverse ohne Muster' : 'Reverse (no pattern)') : variantenName(z.schluessel, deutsch);
+            z.name = z.ohneMuster ? (deutsch ? 'Reverse ohne Muster' : 'Reverse (no pattern)')
+                : variantenName(z.folie ? z.folie + '-' + z.schluessel : z.schluessel, deutsch);
+            // FE-107: aus welcher Prize-Pack-Serie der Druck stammt (wo bekannt)
+            if (z.serie) z.name += ' · ' + (deutsch ? 'Serie ' : 'Series ') + z.serie;
         });
         return zeilen;
     }

@@ -1,0 +1,43 @@
+{
+ "_meta": {
+  "quelle": "Bulbapedia: Play! Pokémon Prize Pack Series Seven/Eight/Nine (TCG), Spalte Promotion („Standard Set Foil“ = foil, „Standard Set“ = normal, beides = beide), abgerufen 17.12.2026",
+  "zweck": "nur fuer Karten, bei denen TCGdex mehrere Play!-Stempel-Fassungen fuehrt (FE-107): welche gehoert zum Cardmarket-Produkt der Serie aus prizepack_official_images.json"
+ },
+ "7": {
+  "SVE-9": "beide",
+  "SVE-10": "beide",
+  "SVE-11": "beide",
+  "SVE-12": "beide",
+  "SVE-13": "beide",
+  "SVE-14": "beide",
+  "SVE-15": "beide",
+  "SVE-16": "beide",
+  "TEF-24": "foil",
+  "TEF-144": "beide"
+ },
+ "8": {
+  "JTG-67": "beide",
+  "JTG-116": "beide",
+  "JTG-117": "beide",
+  "JTG-153": "beide",
+  "MEG-28": "beide",
+  "MEG-74": "beide",
+  "MEG-75": "beide",
+  "MEG-116": "beide",
+  "MEG-117": "beide",
+  "MEG-118": "beide",
+  "MEG-121": "beide"
+ },
+ "9": {
+  "ASC-39": "beide",
+  "ASC-155": "beide",
+  "ASC-183": "beide",
+  "JTG-150": "foil",
+  "MEG-119": "beide",
+  "MEG-122": "foil",
+  "MEG-124": "foil",
+  "POR-86": "beide",
+  "POR-87": "beide",
+  "POR-88": "beide"
+ }
+}

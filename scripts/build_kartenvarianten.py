@@ -44,6 +44,7 @@ KARTEN = WURZEL / "data" / "all_cards_database.csv"
 PREISE = WURZEL / "data" / "price_guide_6.json"
 PRIZEPACK = WURZEL / "data" / "prizepack_official_images.json"
 TRICK_OR_TRADE = WURZEL / "data" / "trick_or_trade.json"
+PRIZEPACK_FOLIE = WURZEL / "data" / "prizepack_folie.json"
 CM_EINZEL = WURZEL / "data" / "products_singles_6.json"
 REVERSE_SELTENHEIT = {"common", "uncommon", "rare", "rare holo"}
 NAMEN: dict[str, str] = {}
@@ -175,6 +176,7 @@ def bauen(karten: dict[str, list[dict]]) -> dict[str, dict[str, list]]:
             NAMEN[f"{r['set'].upper()}-{nummer(r['number'])}"] = str(r.get("name_en") or r.get("name") or "")
     idx = preisindex()
     je_set: dict[str, dict[str, list]] = {}
+    cm_je_zeile: dict[str, dict[str, int]] = {}
     for kid, liste in karten.items():
         if kid not in unsere:
             continue
@@ -187,19 +189,22 @@ def bauen(karten: dict[str, list[dict]]) -> dict[str, dict[str, list]]:
                 continue
             gesehen.add(s)
             zeilen.append([s, preis_fuer(v, grund_cm, idx)])
+            cm = (v.get("thirdParty") or {}).get("cardmarket")
+            if cm:
+                cm_je_zeile.setdefault(kid, {})[s] = int(cm)
         if zeilen:
             setcode, nr = kid.rsplit("-", 1)
             je_set.setdefault(setcode, {})[nr] = zeilen
-    prizepack_dazu(je_set, unsere, idx)
+    prizepack_dazu(je_set, unsere, idx, cm_je_zeile)
     halloween_dazu(je_set, unsere, idx)
     return je_set
 
 
-def prizepack_dazu(je_set, unsere: dict[str, str], idx: dict) -> int:
+def prizepack_dazu(je_set, unsere: dict[str, str], idx: dict, cm_je_zeile: dict | None = None) -> int:
     """Play! Pokémon Stempel (Prize Packs) aus unserer geprueften Liste.
 
     TCGdex fuehrt sie als „player-rewards-program“ (normal/Cosmos-Holo, ohne
-    Cardmarket-Produkt); diese Zeilen ersetzt unsere (FE-105). data/prizepack_official_images.json
+    Cardmarket-Produkt); unsere Zeile ersetzt die passende Fassung (FE-107). data/prizepack_official_images.json
     nennt je (Set, Nummer) das Cardmarket-Produkt des gestempelten Drucks
     (siehe prizepack_belegt). Fehlt die Karte bei TCGdex, steht davor die
     Grundfassung und — wenn die Seltenheit einen kennt — der Reverse.
@@ -207,6 +212,7 @@ def prizepack_dazu(je_set, unsere: dict[str, str], idx: dict) -> int:
     if not PRIZEPACK.exists():
         return 0
     daten = json.loads(PRIZEPACK.read_text(encoding="utf-8"))
+    folie = json.loads(PRIZEPACK_FOLIE.read_text(encoding="utf-8")) if PRIZEPACK_FOLIE.exists() else {}
     n = 0
     for kid, e in daten.items():
         if not isinstance(e, dict):
@@ -225,16 +231,41 @@ def prizepack_dazu(je_set, unsere: dict[str, str], idx: dict) -> int:
             if unsere[kid].strip().lower() in REVERSE_SELTENHEIT:
                 zeilen.append(["reverse", None])
             je_set[setcode][nr] = zeilen
-        # FE-105 (Hausi 17.12.2026, Skarabaks TEF 24 in der Hand): TCGdex nennt den
-        # Play!-Pokémon-Stempel der Prize Packs „player-rewards-program“ (normal und
-        # Cosmos-Holo). Das ist DERSELBE Stempel wie unsere Prize-Pack-Zeile — mit ihr
-        # stuenden zwei bis drei Zeilen fuer eine Karte da. Unsere Zeile bleibt (sie
-        # traegt das Cardmarket-Produkt und den Sammlungsschluessel), die TCGdex-Zeilen
-        # ohne Platzierung fallen weg.
-        zeilen[:] = [z for z in zeilen if not str(z[0]).endswith("stempel-player-rewards-program")]
-        if not any(z[0] == "stempel-play-pokemon" for z in zeilen):
-            zeilen.append(["stempel-play-pokemon", preis])
-            n += 1
+        # FE-107 (Hausi 17.12.2026): TCGdex fuehrt den Play!-Pokémon-Stempel der Prize
+        # Packs als „player-rewards-program“, teils in zwei Fassungen (normal und
+        # Cosmos-Holo). Alle Fassungen bleiben sichtbar. Unsere Zeile (Cardmarket-
+        # Produkt einer Serie, Sammlungsschluessel PPS) ersetzt GENAU die Fassung, die
+        # zu ihrer Serie gehoert — eindeutig, wenn TCGdex nur eine Fassung kennt, sonst
+        # laut data/prizepack_folie.json (Bulbapedia). Unklar: eigene Zeile mit Serie.
+        serie = str(e.get("series") or "").strip() or None
+        meta = {"serie": serie} if serie else {}
+        prp = [z for z in zeilen if str(z[0]).endswith("stempel-player-rewards-program") and "place" not in str(z[0])]
+        if any(z[0] == "stempel-play-pokemon" for z in zeilen):
+            continue
+        ziel = None
+        pid = int(e["idProduct"]) if str(e.get("idProduct") or "").isdigit() else None
+        cms = (cm_je_zeile or {}).get(kid, {})
+        gleich = [z for z in prp if pid is not None and cms.get(z[0]) == pid]
+        if len(gleich) == 1:
+            ziel = gleich[0]          # dasselbe Cardmarket-Produkt: sicher dieselbe Fassung
+        elif len(prp) == 1:
+            ziel = prp[0]
+        elif len(prp) > 1:
+            art = folie.get(serie or "", {}).get(kid)
+            if art == "foil":
+                k = [z for z in prp if not str(z[0]).startswith("normal-")]
+            elif art == "normal":
+                k = [z for z in prp if str(z[0]).startswith("normal-")]
+            else:
+                k = []
+            ziel = k[0] if len(k) == 1 else None
+        if ziel is not None:
+            meta["folie"] = str(ziel[0]).split("-stempel")[0]
+            i = zeilen.index(ziel)
+            zeilen[i] = ["stempel-play-pokemon", preis if preis is not None else ziel[1], meta]
+        else:
+            zeilen.append(["stempel-play-pokemon", preis, meta] if meta else ["stempel-play-pokemon", preis])
+        n += 1
     return n
 
 
@@ -301,7 +332,7 @@ def schreiben(je_set: dict[str, dict[str, list]], quelle: str) -> None:
             "erzeugt_am": _dt.date.today().isoformat(),
             "preise": "data/price_guide_6.json (trend; Reverse ohne eigenes Produkt oder ohne trend: trend-holo)",
             "drucke": sum(len(v) for v in je_set.values()),
-            "schluessel": "typ[-muster][-stempel[-art]]; typ normal|holo|reverse; stempel-play-pokemon aus data/prizepack_official_images.json (Prize Packs: bildgeprueft oder Cardmarket-Produkt mit passendem Namen); ersetzt dann die TCGdex-Zeilen *-stempel-player-rewards-program (derselbe Play!-Stempel)",
+            "schluessel": "typ[-muster][-stempel[-art]]; typ normal|holo|reverse; stempel-play-pokemon aus data/prizepack_official_images.json (Prize Packs: bildgeprueft oder Cardmarket-Produkt mit passendem Namen); ersetzt die passende TCGdex-Fassung *-stempel-player-rewards-program (Serie/Folie aus data/prizepack_folie.json), dritte Spalte {serie, folie}",
         },
         "sets": {s: len(v) for s, v in sorted(je_set.items())},
     }

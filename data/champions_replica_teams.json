@@ -2,7 +2,7 @@
   "_meta": {
     "title": "Pokémon Champions — Current Top Doubles Teams",
     "subtitle": "Replica codes from top tournament finishes. Tap a code to copy.",
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-17",
     "source": "VGCPastes Champions spreadsheet (auto-discovered tabs: M-D=gid1931060032, M-C=gid2001945654, M-B=gid1458357160, M-A=gid791705272)",
     "source_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTXHOfUSKTZyVoxF7BO-XIEqtbrsq1OSh_4bSaO0bhAMHqtsvYqM_4eZWIMqdZ--SKCb86EXuk75o1i/pub?gid=1458357160&single=true&output=csv",
     "current_regulation": "M-D",
@@ -17,105 +17,6 @@
   "teams": [
     {
       "rank": 1,
-      "replica_code": "8G6XNCXUB3",
-      "team_name": "Tey_vgc's Local Cup Champion Team",
-      "tournament": "Local Cup",
-      "trainer": "Tey_vgc",
-      "format": "VGC Champions",
-      "regulation": "M-D",
-      "sheet_rank": "Champion",
-      "date_shared": "13 Dec 2026",
-      "pokepaste_url": "https://pokepast.es/df3bb3227f21bc1d",
-      "pokemon": [
-        {
-          "name": "Blaziken",
-          "item": "Blazikenite",
-          "ability": "Speed Boost",
-          "tera_type": "",
-          "evs": "2 HP / 32 Atk / 32 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Flare Blitz",
-            "Close Combat",
-            "Rock Slide",
-            "Detect"
-          ]
-        },
-        {
-          "name": "Latios",
-          "item": "Choice Scarf",
-          "ability": "Levitate",
-          "tera_type": "",
-          "evs": "8 HP / 32 SpA / 1 SpD / 25 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Draco Meteor",
-            "Luster Purge",
-            "Ice Beam",
-            "Mystical Fire"
-          ]
-        },
-        {
-          "name": "Rillaboom",
-          "item": "Assault Vest",
-          "ability": "Grassy Surge",
-          "tera_type": "",
-          "evs": "32 HP / 15 Atk / 16 SpD / 3 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Fake Out",
-            "Wood Hammer",
-            "Grassy Glide",
-            "High Horsepower"
-          ]
-        },
-        {
-          "name": "Farigiraf",
-          "item": "Sitrus Berry",
-          "ability": "Armor Tail",
-          "tera_type": "",
-          "evs": "29 HP / 14 Def / 23 SpD",
-          "nature": "Calm",
-          "moves": [
-            "Psychic",
-            "Thunderbolt",
-            "Helping Hand",
-            "Trick Room"
-          ]
-        },
-        {
-          "name": "Primarina",
-          "item": "Life Orb",
-          "ability": "Liquid Voice",
-          "tera_type": "",
-          "evs": "29 HP / 32 SpA / 5 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Hyper Voice",
-            "Moonblast",
-            "Dazzling Gleam",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Kingambit",
-          "item": "Chople Berry",
-          "ability": "Defiant",
-          "tera_type": "",
-          "evs": "32 HP / 32 Atk / 2 Def",
-          "nature": "Adamant",
-          "moves": [
-            "Kowtow Cleave",
-            "Sucker Punch",
-            "Iron Head",
-            "Low Kick"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 2,
       "replica_code": "HUMB0Q26C6",
       "team_name": "Hmaz77_'s Local Cup Champion Team",
       "tournament": "Local Cup",
@@ -214,7 +115,7 @@
       "strategy": []
     },
     {
-      "rank": 3,
+      "rank": 2,
       "replica_code": "V8CQ9QM69N",
       "team_name": "VSimont95's Local Cup Champion Team",
       "tournament": "Local Cup",
@@ -313,7 +214,7 @@
       "strategy": []
     },
     {
-      "rank": 4,
+      "rank": 3,
       "replica_code": "2RDN9HPJVG",
       "team_name": "DiaIingA's r/VGC Regulation M-D Kickoff Cup Champion Team",
       "tournament": "r/VGC Regulation M-D Kickoff Cup",
@@ -412,7 +313,7 @@
       "strategy": []
     },
     {
-      "rank": 5,
+      "rank": 4,
       "replica_code": "9JU3S33VSJ",
       "team_name": "FuiYnb's Yuunagi Off #1 Runner Up Team",
       "tournament": "Yuunagi Off #1",
@@ -511,7 +412,7 @@
       "strategy": []
     },
     {
-      "rank": 6,
+      "rank": 5,
       "replica_code": "7RK144RWYP",
       "team_name": "Scraftita's Local Cup Runner Up Team",
       "tournament": "Local Cup",
@@ -610,7 +511,7 @@
       "strategy": []
     },
     {
-      "rank": 7,
+      "rank": 6,
       "replica_code": "GPGHU2C4GY",
       "team_name": "PokeReplaysVGC's Local Cup Runner Up Team",
       "tournament": "Local Cup",
@@ -709,7 +610,7 @@
       "strategy": []
     },
     {
-      "rank": 8,
+      "rank": 7,
       "replica_code": "V8UV8MD96D",
       "team_name": "Wolfey's r/VGC Regulation M-D Kickoff Cup Runner Up Team",
       "tournament": "r/VGC Regulation M-D Kickoff Cup",
@@ -808,7 +709,7 @@
       "strategy": []
     },
     {
-      "rank": 9,
+      "rank": 8,
       "replica_code": "D10L8DB49M",
       "team_name": "pika_unite333's TeraSquare #100 Top 4 Team",
       "tournament": "TeraSquare #100",
@@ -907,7 +808,7 @@
       "strategy": []
     },
     {
-      "rank": 10,
+      "rank": 9,
       "replica_code": "WXWEHA9B1V",
       "team_name": "Korudan_'s TeraSquare #100 Top 4 Team",
       "tournament": "TeraSquare #100",
@@ -1006,205 +907,7 @@
       "strategy": []
     },
     {
-      "rank": 11,
-      "replica_code": "8WWHC9HK2N",
-      "team_name": "Heavy_Bubbles' Singapore PBL 2027 Top 8 Team",
-      "tournament": "Singapore PBL 2027",
-      "trainer": "Heavy_Bubbles",
-      "format": "VGC Champions",
-      "regulation": "M-D",
-      "sheet_rank": "Top 8",
-      "date_shared": "12 Dec 2026",
-      "pokepaste_url": "https://pokepast.es/0becf2f20babba94",
-      "pokemon": [
-        {
-          "name": "Raichu",
-          "item": "Raichunite Y",
-          "ability": "Lightning Rod",
-          "tera_type": "",
-          "evs": "26 HP / 14 Def / 2 SpA / 24 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Fake Out",
-            "Zap Cannon",
-            "Focus Blast",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Incineroar",
-          "item": "Sitrus Berry",
-          "ability": "Intimidate",
-          "tera_type": "",
-          "evs": "30 HP / 10 Def / 21 SpD / 5 Spe",
-          "nature": "Careful",
-          "moves": [
-            "Flare Blitz",
-            "Fake Out",
-            "Parting Shot",
-            "Throat Chop"
-          ]
-        },
-        {
-          "name": "Rillaboom",
-          "item": "Assault Vest",
-          "ability": "Grassy Surge",
-          "tera_type": "",
-          "evs": "26 HP / 15 Atk / 10 SpD / 15 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Fake Out",
-            "Grassy Glide",
-            "Wood Hammer",
-            "High Horsepower"
-          ]
-        },
-        {
-          "name": "Floette-Eternal",
-          "item": "Floettite",
-          "ability": "Flower Veil",
-          "tera_type": "",
-          "evs": "28 HP / 14 Def / 15 SpA / 9 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Moonblast",
-            "Dazzling Gleam",
-            "Calm Mind",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Volcarona",
-          "item": "Leftovers",
-          "ability": "Flame Body",
-          "tera_type": "",
-          "evs": "32 HP / 15 Def / 1 SpD / 18 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Flamethrower",
-            "Struggle Bug",
-            "Quiver Dance",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Basculegion",
-          "item": "Choice Scarf",
-          "ability": "Adaptability",
-          "tera_type": "",
-          "evs": "20 Atk / 14 Def / 32 Spe",
-          "nature": "Jolly",
-          "moves": [
-            "Wave Crash",
-            "Last Respects",
-            "Aqua Jet",
-            "Flip Turn"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 12,
-      "replica_code": "CLF9QKPMTL",
-      "team_name": "michaelsgvgc's Singapore PBL 2027 Top 8 Team",
-      "tournament": "Singapore PBL 2027",
-      "trainer": "michaelsgvgc",
-      "format": "VGC Champions",
-      "regulation": "M-D",
-      "sheet_rank": "Top 8",
-      "date_shared": "13 Dec 2026",
-      "pokepaste_url": "https://pokepast.es/5e2d21e240e2172e",
-      "pokemon": [
-        {
-          "name": "Floette-Eternal",
-          "item": "Floettite",
-          "ability": "Flower Veil",
-          "tera_type": "",
-          "evs": "28 HP / 11 Def / 5 SpA / 22 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Moonblast",
-            "Dazzling Gleam",
-            "Calm Mind",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Incineroar",
-          "item": "Sitrus Berry",
-          "ability": "Intimidate",
-          "tera_type": "",
-          "evs": "31 HP / 20 Def / 12 SpD / 3 Spe",
-          "nature": "Impish",
-          "moves": [
-            "Flare Blitz",
-            "Snarl",
-            "Parting Shot",
-            "Fake Out"
-          ]
-        },
-        {
-          "name": "Rillaboom",
-          "item": "Assault Vest",
-          "ability": "Grassy Surge",
-          "tera_type": "",
-          "evs": "32 HP / 5 Atk / 29 SpD",
-          "nature": "Adamant",
-          "moves": [
-            "Wood Hammer",
-            "High Horsepower",
-            "Grassy Glide",
-            "Fake Out"
-          ]
-        },
-        {
-          "name": "Basculegion",
-          "item": "Life Orb",
-          "ability": "Adaptability",
-          "tera_type": "",
-          "evs": "4 HP / 18 Atk / 7 Def / 14 SpD / 23 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Wave Crash",
-            "Last Respects",
-            "Aqua Jet",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Regieleki",
-          "item": "Focus Sash",
-          "ability": "Transistor",
-          "tera_type": "",
-          "evs": "2 HP / 32 SpA / 32 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Thunderbolt",
-            "Electroweb",
-            "Reflect",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Sneasler",
-          "item": "White Herb",
-          "ability": "Unburden",
-          "tera_type": "",
-          "evs": "32 HP / 16 Atk / 18 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Gunk Shot",
-            "Close Combat",
-            "Fake Out",
-            "Protect"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 13,
+      "rank": 10,
       "replica_code": "CHS89DQ6B9",
       "team_name": "lix12_poke's TeraSquare #100 Top 8 Team",
       "tournament": "TeraSquare #100",
@@ -1303,7 +1006,7 @@
       "strategy": []
     },
     {
-      "rank": 14,
+      "rank": 11,
       "replica_code": "YMKQ1HSSTW",
       "team_name": "paperrr748's TeraSquare #100 Top 8 Team",
       "tournament": "TeraSquare #100",
@@ -1402,7 +1105,7 @@
       "strategy": []
     },
     {
-      "rank": 15,
+      "rank": 12,
       "replica_code": "6WSELM9JTX",
       "team_name": "Redluc2's Hora do Matcha! Top 8 Team",
       "tournament": "Hora do Matcha!",
@@ -1501,7 +1204,7 @@
       "strategy": []
     },
     {
-      "rank": 16,
+      "rank": 13,
       "replica_code": "R7M553CRNB",
       "team_name": "minoPoke813's TeraSquare #100 Top 16 Team",
       "tournament": "TeraSquare #100",
@@ -1600,502 +1303,7 @@
       "strategy": []
     },
     {
-      "rank": 17,
-      "replica_code": "HB1MBEAKG7",
-      "team_name": "CoachFiivee's VR December Challenge Top 16 Team",
-      "tournament": "VR December Challenge",
-      "trainer": "CoachFiivee",
-      "format": "VGC Champions",
-      "regulation": "M-D",
-      "sheet_rank": "12th",
-      "date_shared": "13 Dec 2026",
-      "pokepaste_url": "https://pokepast.es/94a7c371427506ca",
-      "pokemon": [
-        {
-          "name": "Regieleki",
-          "item": "Choice Specs",
-          "ability": "Transistor",
-          "tera_type": "",
-          "evs": "25 Def / 21 SpA / 20 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Volt Switch",
-            "Electro Ball",
-            "Electroweb",
-            "Thunderbolt"
-          ]
-        },
-        {
-          "name": "Incineroar",
-          "item": "Sitrus Berry",
-          "ability": "Intimidate",
-          "tera_type": "",
-          "evs": "31 HP / 12 Def / 20 SpD / 3 Spe",
-          "nature": "Careful",
-          "moves": [
-            "Fake Out",
-            "Parting Shot",
-            "Flare Blitz",
-            "Helping Hand"
-          ]
-        },
-        {
-          "name": "Rillaboom",
-          "item": "Assault Vest",
-          "ability": "Grassy Surge",
-          "tera_type": "",
-          "evs": "32 HP / 15 Atk / 5 Def / 10 SpD / 4 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Fake Out",
-            "Grassy Glide",
-            "Wood Hammer",
-            "High Horsepower"
-          ]
-        },
-        {
-          "name": "Basculegion",
-          "item": "Focus Sash",
-          "ability": "Adaptability",
-          "tera_type": "",
-          "evs": "32 Atk / 2 Def / 32 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Protect",
-            "Aqua Jet",
-            "Last Respects",
-            "Liquidation"
-          ]
-        },
-        {
-          "name": "Sneasler",
-          "item": "White Herb",
-          "ability": "Unburden",
-          "tera_type": "",
-          "evs": "27 HP / 5 Atk / 1 Def / 15 SpD / 18 Spe",
-          "nature": "Jolly",
-          "moves": [
-            "Protect",
-            "Fake Out",
-            "Dire Claw",
-            "Close Combat"
-          ]
-        },
-        {
-          "name": "Floette-Eternal",
-          "item": "Floettite",
-          "ability": "Flower Veil",
-          "tera_type": "",
-          "evs": "28 HP / 14 Def / 15 SpA / 9 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Moonblast",
-            "Draining Kiss",
-            "Calm Mind",
-            "Protect"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 18,
-      "replica_code": "AX9Y89H32K",
-      "team_name": "MichaelderBeste's VR December Challenge Top 16 Team",
-      "tournament": "VR December Challenge",
-      "trainer": "Michael Kelsch",
-      "format": "VGC Champions",
-      "regulation": "M-D",
-      "sheet_rank": "13th",
-      "date_shared": "13 Dec 2026",
-      "pokepaste_url": "https://pokepast.es/4f6043e9fd04e08a",
-      "pokemon": [
-        {
-          "name": "Tatsugiri",
-          "item": "Tatsugirinite",
-          "ability": "Storm Drain",
-          "tera_type": "",
-          "evs": "22 HP / 16 Def / 5 SpA / 1 SpD / 22 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Draco Meteor",
-            "Muddy Water",
-            "Hydro Pump",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Golurk",
-          "item": "Focus Sash",
-          "ability": "Iron Fist",
-          "tera_type": "",
-          "evs": "1 HP / 32 Atk / 1 Def / 32 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Headlong Rush",
-            "Poltergeist",
-            "Stone Edge",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Arcanine",
-          "item": "Assault Vest",
-          "ability": "Intimidate",
-          "tera_type": "",
-          "evs": "32 HP / 10 Atk / 7 Def / 12 SpD / 5 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Flare Blitz",
-            "Wild Charge",
-            "Extreme Speed",
-            "Snarl"
-          ]
-        },
-        {
-          "name": "Sneasler",
-          "item": "Life Orb",
-          "ability": "Poison Touch",
-          "tera_type": "",
-          "evs": "4 HP / 30 Atk / 32 Spe",
-          "nature": "Jolly",
-          "moves": [
-            "Close Combat",
-            "Dire Claw",
-            "Throat Chop",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Ninetales-Alola",
-          "item": "Never-Melt Ice",
-          "ability": "Snow Warning",
-          "tera_type": "",
-          "evs": "9 HP / 6 Def / 19 SpA / 32 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Blizzard",
-            "Freeze-Dry",
-            "Icy Wind",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Farigiraf",
-          "item": "Sitrus Berry",
-          "ability": "Armor Tail",
-          "tera_type": "",
-          "evs": "29 HP / 16 Def / 21 SpD",
-          "nature": "Calm",
-          "moves": [
-            "Psychic",
-            "Trick Room",
-            "Helping Hand",
-            "Protect"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 19,
-      "replica_code": "FE3736DPGQ",
-      "team_name": "AndreMMiV's VR December Challenge Top 64 Team",
-      "tournament": "VR December Challenge",
-      "trainer": "AndreMMiV",
-      "format": "VGC Champions",
-      "regulation": "M-D",
-      "sheet_rank": "33rd",
-      "date_shared": "13 Dec 2026",
-      "pokepaste_url": "https://pokepast.es/35d07615fca1f255",
-      "pokemon": [
-        {
-          "name": "Raichu",
-          "item": "Raichunite Y",
-          "ability": "Lighting Rod",
-          "tera_type": "",
-          "evs": "10 HP / 28 Def / 28 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Zap Cannon",
-            "Focus Blast",
-            "Fake Out",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Staraptor",
-          "item": "Staraptite",
-          "ability": "Intimidate",
-          "tera_type": "",
-          "evs": "27 HP / 7 Atk / 32 Spe",
-          "nature": "Jolly",
-          "moves": [
-            "Close Combat",
-            "Brave Bird",
-            "Tailwind",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Rillaboom",
-          "item": "Assault Vest",
-          "ability": "Grassy Surge",
-          "tera_type": "",
-          "evs": "32 HP / 15 Atk / 6 SpD / 13 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Grassy Glide",
-            "Wood Hammer",
-            "High Horsepower",
-            "Fake Out"
-          ]
-        },
-        {
-          "name": "Basculegion",
-          "item": "Focus Sash",
-          "ability": "Adaptability",
-          "tera_type": "",
-          "evs": "2 HP / 32 Atk / 32 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Liquidation",
-            "Aqua Jet",
-            "Last Respects",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Heatran",
-          "item": "Shuca Berry",
-          "ability": "Flash Fire",
-          "tera_type": "",
-          "evs": "31 HP / 10 Def / 10 SpA / 9 SpD / 6 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Heat Wave",
-            "Earth Power",
-            "Substitute",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Sylveon",
-          "item": "Fairy Feather",
-          "ability": "Pixilate",
-          "tera_type": "",
-          "evs": "7 HP / 24 Def / 20 SpA / 15 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Hyper Voice",
-            "Hyper Beam",
-            "Quick Attack",
-            "Detect"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 20,
-      "replica_code": "A2JYBXGQ34",
-      "team_name": "Jackg311111's VR December Challenge Top 64 Team",
-      "tournament": "VR December Challenge",
-      "trainer": "Jackg311111",
-      "format": "VGC Champions",
-      "regulation": "M-D",
-      "sheet_rank": "35th",
-      "date_shared": "14 Dec 2026",
-      "pokepaste_url": "https://pokepast.es/6d33d47e61bdfd9d",
-      "pokemon": [
-        {
-          "name": "Tatsugiri-Droopy",
-          "item": "Tatsugirinite",
-          "ability": "Commander",
-          "tera_type": "",
-          "evs": "20 HP / 12 Def / 5 SpA / 29 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Draco Meteor",
-            "Muddy Water",
-            "Nasty Plot",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Delphox",
-          "item": "Delphoxite",
-          "ability": "Blaze",
-          "tera_type": "",
-          "evs": "5 HP / 12 Def / 17 SpA / 32 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Heat Wave",
-            "Psychic",
-            "Nasty Plot",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Dondozo",
-          "item": "Leftovers",
-          "ability": "Unaware",
-          "tera_type": "",
-          "evs": "4 HP / 15 Atk / 15 SpD / 32 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Wave Crash",
-            "Order Up",
-            "Body Press",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Sinistcha",
-          "item": "Kasib Berry",
-          "ability": "Hospitality",
-          "tera_type": "",
-          "evs": "31 HP / 14 Def / 21 SpD",
-          "nature": "Bold",
-          "moves": [
-            "Matcha Gotcha",
-            "Rage Powder",
-            "Life Dew",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Sneasler",
-          "item": "Focus Sash",
-          "ability": "Poison Touch",
-          "tera_type": "",
-          "evs": "2 HP / 32 Atk / 32 Spe",
-          "nature": "Jolly",
-          "moves": [
-            "Close Combat",
-            "Poison Jab",
-            "Fake Out",
-            "Quick Guard"
-          ]
-        },
-        {
-          "name": "Kingambit",
-          "item": "Assault Vest",
-          "ability": "Defiant",
-          "tera_type": "",
-          "evs": "28 HP / 25 Atk / 13 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Kowtow Cleave",
-            "Sucker Punch",
-            "Iron Head",
-            "Low Kick"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 21,
-      "replica_code": "CAYXLAK75K",
-      "team_name": "ThePenglin's Maddo's Cup #14 Top 16 Team",
-      "tournament": "Maddo's Cup #14",
-      "trainer": "ThePenglin",
-      "format": "VGC Champions",
-      "regulation": "M-D",
-      "sheet_rank": "14th",
-      "date_shared": "13 Dec 2026",
-      "pokepaste_url": "https://pokepast.es/fc7e29ddd4302612",
-      "pokemon": [
-        {
-          "name": "Regieleki",
-          "item": "Focus Sash",
-          "ability": "Transistor",
-          "tera_type": "",
-          "evs": "2 HP / 32 SpA / 32 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Protect",
-            "Volt Switch",
-            "Rising Voltage",
-            "Electroweb"
-          ]
-        },
-        {
-          "name": "Raichu",
-          "item": "Raichunite X",
-          "ability": "Lightning Rod",
-          "tera_type": "",
-          "evs": "24 HP / 10 Atk / 32 Spe",
-          "nature": "Jolly",
-          "moves": [
-            "Fake Out",
-            "Volt Tackle",
-            "Reflect",
-            "Feint"
-          ]
-        },
-        {
-          "name": "Latias",
-          "item": "Latiasite",
-          "ability": "Levitate",
-          "tera_type": "",
-          "evs": "24 HP / 10 Def / 32 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Dragon Pulse",
-            "Mist Ball",
-            "Calm Mind",
-            "Recover"
-          ]
-        },
-        {
-          "name": "Heatran",
-          "item": "Shuca Berry",
-          "ability": "Flash Fire",
-          "tera_type": "",
-          "evs": "15 HP / 32 SpA / 1 SpD / 18 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Earth Power",
-            "Magma Storm",
-            "Dragon Pulse",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Incineroar",
-          "item": "Assault Vest",
-          "ability": "Intimidate",
-          "tera_type": "",
-          "evs": "28 HP / 20 Def / 14 SpD / 4 Spe",
-          "nature": "Impish",
-          "moves": [
-            "Snarl",
-            "Fake Out",
-            "Flare Blitz",
-            "Throat Chop"
-          ]
-        },
-        {
-          "name": "Ninetales-Alola",
-          "item": "Light Clay",
-          "ability": "Snow Warning",
-          "tera_type": "",
-          "evs": "23 HP / 9 Def / 2 SpA / 32 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Blizzard",
-            "Aurora Veil",
-            "Encore",
-            "Protect"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 22,
+      "rank": 14,
       "replica_code": "HL8SYBATQ4",
       "team_name": "MichaelderBeste's Alpensee Tour #87 Top 4 Team",
       "tournament": "Alpensee Tour #87",
@@ -2194,7 +1402,7 @@
       "strategy": []
     },
     {
-      "rank": 23,
+      "rank": 15,
       "replica_code": "V71K34CX95",
       "team_name": "IdkVgc19's Local Cup Top 4 Team",
       "tournament": "Local Cup",
@@ -2293,7 +1501,7 @@
       "strategy": []
     },
     {
-      "rank": 24,
+      "rank": 16,
       "replica_code": "73MWULSXDR",
       "team_name": "krlos_cb's Local Cup Team",
       "tournament": "Local Cup",
@@ -2392,7 +1600,7 @@
       "strategy": []
     },
     {
-      "rank": 25,
+      "rank": 17,
       "replica_code": "RVWYHK3CNX",
       "team_name": "moongiestbeams' Texas Throwdown #3 Top 8 Team",
       "tournament": "Texas Throwdown #3",
@@ -2491,1094 +1699,7 @@
       "strategy": []
     },
     {
-      "rank": 26,
-      "replica_code": "2FDEDXDMY9",
-      "team_name": "Dezk0z's Scovillain Flamigo Team",
-      "tournament": "-",
-      "trainer": "Dezk0z",
-      "format": "VGC Champions",
-      "regulation": "M-D",
-      "sheet_rank": "",
-      "date_shared": "14 Dec 2026",
-      "pokepaste_url": "https://pokepast.es/2e07324d43beb050",
-      "pokemon": [
-        {
-          "name": "Flamigo",
-          "item": "Life Orb",
-          "ability": "Scrappy",
-          "tera_type": "",
-          "evs": "2 HP / 32 Atk / 32 Spe",
-          "nature": "Jolly",
-          "moves": [
-            "Close Combat",
-            "Brave Bird",
-            "Feint",
-            "Detect"
-          ]
-        },
-        {
-          "name": "Whimsicott",
-          "item": "Focus Sash",
-          "ability": "Prankster",
-          "tera_type": "",
-          "evs": "1 HP / 32 SpA / 1 SpD / 32 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Moonblast",
-            "Tailwind",
-            "Encore",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Regidrago",
-          "item": "Dragon Fang",
-          "ability": "Dragon's Maw",
-          "tera_type": "",
-          "evs": "1 Def / 32 SpA / 1 SpD / 32 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Dragon Energy",
-            "Draco Meteor",
-            "Earth Power",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Gholdengo",
-          "item": "Choice Specs",
-          "ability": "Good as Gold",
-          "tera_type": "",
-          "evs": "3 HP / 1 Def / 32 SpA / 1 SpD / 29 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Make It Rain",
-            "Shadow Ball",
-            "Power Gem",
-            "Trick"
-          ]
-        },
-        {
-          "name": "Scovillain",
-          "item": "Scovillainite",
-          "ability": "Moody",
-          "tera_type": "",
-          "evs": "2 HP / 32 SpA / 32 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Overheat",
-            "Leaf Storm",
-            "Rage Powder",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Froslass",
-          "item": "Froslassite",
-          "ability": "Cursed Body",
-          "tera_type": "",
-          "evs": "1 HP / 1 Def / 32 SpA / 32 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Blizzard",
-            "Shadow Ball",
-            "Haze",
-            "Protect"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 27,
-      "replica_code": "B6YX5YLEFV",
-      "team_name": "Cdogp2's Salamence Heatran Team",
-      "tournament": "-",
-      "trainer": "Cdogp2",
-      "format": "VGC Champions",
-      "regulation": "M-D",
-      "sheet_rank": "",
-      "date_shared": "13 Dec 2026",
-      "pokepaste_url": "https://pokepast.es/994048037dbd3fca",
-      "pokemon": [
-        {
-          "name": "Salamence",
-          "item": "Salamencite",
-          "ability": "Intimidate",
-          "tera_type": "",
-          "evs": "13 HP / 15 SpA / 6 SpD / 32 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Hyper Voice",
-            "Draco Meteor",
-            "Tailwind",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Sneasler",
-          "item": "White Herb",
-          "ability": "Unburden",
-          "tera_type": "",
-          "evs": "25 HP / 10 Atk / 8 SpD / 23 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Close Combat",
-            "Dire Claw",
-            "Throat Chop",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Kingambit",
-          "item": "Focus Sash",
-          "ability": "Defiant",
-          "tera_type": "",
-          "evs": "32 Atk / 2 SpD / 32 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Kowtow Cleave",
-            "Iron Head",
-            "Sucker Punch",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Heatran",
-          "item": "Shuca Berry",
-          "ability": "Flash Fire",
-          "tera_type": "",
-          "evs": "32 HP / 1 Def / 20 SpA / 9 SpD / 4 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Heat Wave",
-            "Flash Cannon",
-            "Earth Power",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Rillaboom",
-          "item": "Assault Vest",
-          "ability": "Grassy Surge",
-          "tera_type": "",
-          "evs": "23 HP / 15 Atk / 14 SpD / 14 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Wood Hammer",
-            "Grassy Glide",
-            "Fake Out",
-            "High Horsepower"
-          ]
-        },
-        {
-          "name": "Basculegion",
-          "item": "Sitrus Berry",
-          "ability": "Adaptability",
-          "tera_type": "",
-          "evs": "24 HP / 18 Atk / 14 Def / 6 SpD / 4 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Wave Crash",
-            "Last Respects",
-            "Aqua Jet",
-            "Protect"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 28,
-      "replica_code": "G1KK7BL8CC",
-      "team_name": "RevZardVGC's Charizard-Y Terrakion Team",
-      "tournament": "-",
-      "trainer": "RevZardVGC",
-      "format": "VGC Champions",
-      "regulation": "M-D",
-      "sheet_rank": "",
-      "date_shared": "14 Dec 2026",
-      "pokepaste_url": "https://pokepast.es/d0b51def6ae52d8d",
-      "pokemon": [
-        {
-          "name": "Whimsicott",
-          "item": "Focus Sash",
-          "ability": "Prankster",
-          "tera_type": "",
-          "evs": "2 HP / 32 SpA / 32 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Moonblast",
-            "Tailwind",
-            "Encore",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Terrakion",
-          "item": "Choice Band",
-          "ability": "Justified",
-          "tera_type": "",
-          "evs": "2 HP / 32 Atk / 32 Spe",
-          "nature": "Jolly",
-          "moves": [
-            "Rock Slide",
-            "Close Combat",
-            "High Horsepower",
-            "Poison Jab"
-          ]
-        },
-        {
-          "name": "Rillaboom",
-          "item": "Assault Vest",
-          "ability": "Grassy Surge",
-          "tera_type": "",
-          "evs": "32 HP / 15 Atk / 19 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Wood Hammer",
-            "Grassy Glide",
-            "High Horsepower",
-            "Fake Out"
-          ]
-        },
-        {
-          "name": "Registeel",
-          "item": "Leftovers",
-          "ability": "Clear Body",
-          "tera_type": "",
-          "evs": "26 HP / 7 Atk / 22 Def / 11 SpD",
-          "nature": "Careful",
-          "moves": [
-            "Iron Head",
-            "Iron Defense",
-            "Body Press",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Milotic",
-          "item": "Sitrus Berry",
-          "ability": "Competitive",
-          "tera_type": "",
-          "evs": "30 HP / 18 Def / 6 SpA / 12 Spe",
-          "nature": "Bold",
-          "moves": [
-            "Muddy Water",
-            "Coil",
-            "Hypnosis",
-            "Recover"
-          ]
-        },
-        {
-          "name": "Charizard",
-          "item": "Charizardite Y",
-          "ability": "Blaze",
-          "tera_type": "",
-          "evs": "14 HP / 28 Def / 11 SpA / 13 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Heat Wave",
-            "Solar Beam",
-            "Weather Ball",
-            "Protect"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 29,
-      "replica_code": "FLCKG028C1",
-      "team_name": "keitei115's Staraptor Regieleki Team",
-      "tournament": "-",
-      "trainer": "keitei115",
-      "format": "VGC Champions",
-      "regulation": "M-D",
-      "sheet_rank": "",
-      "date_shared": "13 Dec 2026",
-      "pokepaste_url": "https://pokepast.es/a5b7b24be90796db",
-      "pokemon": [
-        {
-          "name": "Staraptor",
-          "item": "Staraptite",
-          "ability": "Intimidate",
-          "tera_type": "",
-          "evs": "23 HP / 11 Atk / 32 Spe",
-          "nature": "Jolly",
-          "moves": [
-            "Close Combat",
-            "Brave Bird",
-            "Tailwind",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Regieleki",
-          "item": "Choice Specs",
-          "ability": "Transistor",
-          "tera_type": "",
-          "evs": "3 HP / 21 Def / 32 SpA / 6 SpD / 4 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Thunderbolt",
-            "Electroweb",
-            "Electro Ball",
-            "Volt Switch"
-          ]
-        },
-        {
-          "name": "Farigiraf",
-          "item": "Sitrus Berry",
-          "ability": "Armor Tail",
-          "tera_type": "",
-          "evs": "29 HP / 14 Def / 23 SpD",
-          "nature": "Calm",
-          "moves": [
-            "Psychic",
-            "Thunderbolt",
-            "Helping Hand",
-            "Trick Room"
-          ]
-        },
-        {
-          "name": "Arcanine",
-          "item": "Life Orb",
-          "ability": "Intimidate",
-          "tera_type": "",
-          "evs": "32 HP / 32 Atk / 2 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Flare Blitz",
-            "Close Combat",
-            "Psychic Fangs",
-            "Extreme Speed"
-          ]
-        },
-        {
-          "name": "Sylveon",
-          "item": "Fairy Feather",
-          "ability": "Pixilate",
-          "tera_type": "",
-          "evs": "32 HP / 2 Def / 32 SpA",
-          "nature": "Modest",
-          "moves": [
-            "Hyper Voice",
-            "Quick Attack",
-            "Yawn",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Rillaboom",
-          "item": "Assault Vest",
-          "ability": "Grassy Surge",
-          "tera_type": "",
-          "evs": "30 HP / 32 Atk / 4 SpD",
-          "nature": "Adamant",
-          "moves": [
-            "Fake Out",
-            "Wood Hammer",
-            "Grassy Glide",
-            "High Horsepower"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 30,
-      "replica_code": "56C7W1S838",
-      "team_name": "Ez_ThFlores' Lucario-Z Camerupt Team",
-      "tournament": "-",
-      "trainer": "Ez_ThFlores",
-      "format": "VGC Champions",
-      "regulation": "M-D",
-      "sheet_rank": "",
-      "date_shared": "13 Dec 2026",
-      "pokepaste_url": "https://pokepast.es/52a892eba706319e",
-      "pokemon": [
-        {
-          "name": "Farigiraf",
-          "item": "Sitrus Berry",
-          "ability": "Armor Tail",
-          "tera_type": "",
-          "evs": "32 HP / 18 Def / 16 SpD",
-          "nature": "Quiet",
-          "moves": [
-            "Expanding Force",
-            "Hyper Voice",
-            "Trick Room",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Indeedee",
-          "item": "Choice Scarf",
-          "ability": "Psychic Surge",
-          "tera_type": "",
-          "evs": "1 HP / 32 SpA / 11 SpD / 22 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Expanding Force",
-            "Hyper Voice",
-            "Trick",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Lucario",
-          "item": "Lucarionite Z",
-          "ability": "Inner Focus",
-          "tera_type": "",
-          "evs": "2 Def / 32 SpA / 32 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Aura Sphere",
-            "Detect",
-            "Steel Beam",
-            "Copycat"
-          ]
-        },
-        {
-          "name": "Sylveon",
-          "item": "Choice Specs",
-          "ability": "Pixilate",
-          "tera_type": "",
-          "evs": "32 HP / 32 SpA / 2 SpD",
-          "nature": "Modest",
-          "moves": [
-            "Hyper Voice",
-            "Hyper Beam",
-            "Copycat",
-            "Moonblast"
-          ]
-        },
-        {
-          "name": "Camerupt",
-          "item": "Cameruptite",
-          "ability": "Solid Rock",
-          "tera_type": "",
-          "evs": "32 HP / 4 Def / 30 SpA",
-          "nature": "Quiet",
-          "moves": [
-            "Heat Wave",
-            "Protect",
-            "Earth Power",
-            "Ancient Power"
-          ]
-        },
-        {
-          "name": "Manectric",
-          "item": "Focus Sash",
-          "ability": "Lightning Rod",
-          "tera_type": "",
-          "evs": "1 Def / 32 SpA / 1 SpD / 32 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Protect",
-            "Thunderbolt",
-            "Thunder Wave",
-            "Snarl"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 31,
-      "replica_code": "GA3DNNJWGR",
-      "team_name": "LJ_Darkrai's Charizard-Y Rhyperior Team",
-      "tournament": "-",
-      "trainer": "LJ_Darkrai",
-      "format": "VGC Champions",
-      "regulation": "M-D",
-      "sheet_rank": "",
-      "date_shared": "13 Dec 2026",
-      "pokepaste_url": "https://pokepast.es/34a9f644269a206f",
-      "pokemon": [
-        {
-          "name": "Charizard",
-          "item": "Charizardite Y",
-          "ability": "Blaze",
-          "tera_type": "",
-          "evs": "20 HP / 18 Def / 11 SpA / 17 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Heat Wave",
-            "Weather Ball",
-            "Scorching Sands",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Venusaur",
-          "item": "Focus Sash",
-          "ability": "Chlorophyll",
-          "tera_type": "",
-          "evs": "2 Def / 32 SpA / 32 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Sludge Bomb",
-            "Leaf Storm",
-            "Sleep Powder",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Rhyperior",
-          "item": "Weakness Policy",
-          "ability": "Solid Rock",
-          "tera_type": "",
-          "evs": "32 HP / 20 Atk / 1 Def / 13 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "High Horsepower",
-            "Protect",
-            "Rock Slide",
-            "Ice Punch"
-          ]
-        },
-        {
-          "name": "Farigiraf",
-          "item": "Sitrus Berry",
-          "ability": "Armor Tail",
-          "tera_type": "",
-          "evs": "31 HP / 10 Def / 25 SpD",
-          "nature": "Relaxed",
-          "moves": [
-            "Psychic",
-            "Bulldoze",
-            "Protect",
-            "Trick Room"
-          ]
-        },
-        {
-          "name": "Rillaboom",
-          "item": "Assault Vest",
-          "ability": "Grassy Surge",
-          "tera_type": "",
-          "evs": "30 HP / 25 Atk / 1 Def / 10 SpD",
-          "nature": "Adamant",
-          "moves": [
-            "Wood Hammer",
-            "High Horsepower",
-            "Grassy Glide",
-            "Fake Out"
-          ]
-        },
-        {
-          "name": "Sylveon",
-          "item": "Fairy Feather",
-          "ability": "Pixilate",
-          "tera_type": "",
-          "evs": "19 HP / 27 Def / 20 SpA",
-          "nature": "Quiet",
-          "moves": [
-            "Hyper Voice",
-            "Hyper Beam",
-            "Quick Attack",
-            "Detect"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 32,
-      "replica_code": "URS87AJFC9",
-      "team_name": "pocoyo's Sceptile Dozogiri Team",
-      "tournament": "-",
-      "trainer": "Kenny Ongkojoyo",
-      "format": "VGC Champions",
-      "regulation": "M-D",
-      "sheet_rank": "",
-      "date_shared": "13 Dec 2026",
-      "pokepaste_url": "https://pokepast.es/287505dd688348bf",
-      "pokemon": [
-        {
-          "name": "Tatsugiri-Stretchy",
-          "item": "Focus Sash",
-          "ability": "Commander",
-          "tera_type": "",
-          "evs": "2 Def / 32 SpA / 32 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Protect",
-            "Muddy Water",
-            "Draco Meteor",
-            "Taunt"
-          ]
-        },
-        {
-          "name": "Dondozo",
-          "item": "Leftovers",
-          "ability": "Unaware",
-          "tera_type": "",
-          "evs": "20 Atk / 16 SpD / 30 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Protect",
-            "Wave Crash",
-            "Order Up",
-            "Earthquake"
-          ]
-        },
-        {
-          "name": "Sceptile",
-          "item": "Sceptilite",
-          "ability": "Overgrow",
-          "tera_type": "",
-          "evs": "2 HP / 32 SpA / 32 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Protect",
-            "Leaf Storm",
-            "Dragon Pulse",
-            "Earth Power"
-          ]
-        },
-        {
-          "name": "Froslass",
-          "item": "Froslassite",
-          "ability": "Cursed Body",
-          "tera_type": "",
-          "evs": "12 HP / 1 Def / 20 SpA / 1 SpD / 32 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Blizzard",
-            "Shadow Ball",
-            "Aurora Veil",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Glimmora",
-          "item": "Assault Vest",
-          "ability": "Toxic Debris",
-          "tera_type": "",
-          "evs": "11 HP / 17 Def / 10 SpA / 1 SpD / 27 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Sludge Bomb",
-            "Power Gem",
-            "Earth Power",
-            "Mortal Spin"
-          ]
-        },
-        {
-          "name": "Heatran",
-          "item": "Shuca Berry",
-          "ability": "Flash Fire",
-          "tera_type": "",
-          "evs": "32 HP / 7 Def / 10 SpA / 1 SpD / 16 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Protect",
-            "Magma Storm",
-            "Earth Power",
-            "Substitute"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 33,
-      "replica_code": "SNUFYRQ3HE",
-      "team_name": "Riggsze1's Froslass Regice Team",
-      "tournament": "-",
-      "trainer": "Riggsze1",
-      "format": "VGC Champions",
-      "regulation": "M-D",
-      "sheet_rank": "",
-      "date_shared": "13 Dec 2026",
-      "pokepaste_url": "https://pokepast.es/189d0226df02fa92",
-      "pokemon": [
-        {
-          "name": "Froslass",
-          "item": "Froslassite",
-          "ability": "Cursed Body",
-          "tera_type": "",
-          "evs": "2 HP / 32 SpA / 32 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Blizzard",
-            "Shadow Ball",
-            "Aurora Veil",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Regice",
-          "item": "Sitrus Berry",
-          "ability": "Ice Body",
-          "tera_type": "",
-          "evs": "32 HP / 2 Def / 32 SpA",
-          "nature": "Modest",
-          "moves": [
-            "Blizzard",
-            "Mirror Coat",
-            "Flash Cannon",
-            "Focus Blast"
-          ]
-        },
-        {
-          "name": "Kangaskhan",
-          "item": "Silk Scarf",
-          "ability": "Scrappy",
-          "tera_type": "",
-          "evs": "2 HP / 32 Atk / 32 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Last Resort",
-            "Fake Out"
-          ]
-        },
-        {
-          "name": "Basculegion",
-          "item": "Life Orb",
-          "ability": "Adaptability",
-          "tera_type": "",
-          "evs": "4 HP / 31 Atk / 11 Def / 20 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Last Respects",
-            "Aqua Jet",
-            "Wave Crash",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Garchomp",
-          "item": "Garchompite Z",
-          "ability": "Rough Skin",
-          "tera_type": "",
-          "evs": "2 HP / 32 SpA / 32 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Draco Meteor",
-            "Earth Power",
-            "Protect",
-            "Dragon Pulse"
-          ]
-        },
-        {
-          "name": "Whimsicott",
-          "item": "Focus Sash",
-          "ability": "Prankster",
-          "tera_type": "",
-          "evs": "2 HP / 32 SpA / 32 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Moonblast",
-            "Tailwind",
-            "Encore",
-            "Protect"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 34,
-      "replica_code": "L9LDRHF9EF",
-      "team_name": "Elise's Froslass Regice Team",
-      "tournament": "-",
-      "trainer": "Naoyuki Matsuhashi",
-      "format": "VGC Champions",
-      "regulation": "M-D",
-      "sheet_rank": "",
-      "date_shared": "13 Dec 2026",
-      "pokepaste_url": "https://pokepast.es/34d9b3ef35047972",
-      "pokemon": [
-        {
-          "name": "Froslass",
-          "item": "Froslassite",
-          "ability": "Cursed Body",
-          "tera_type": "",
-          "evs": "32 HP / 1 Def / 9 SpD / 24 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Blizzard",
-            "Shadow Ball",
-            "Aurora Veil",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Regice",
-          "item": "Choice Specs",
-          "ability": "Clear Body",
-          "tera_type": "",
-          "evs": "32 HP / 12 Def / 20 SpA / 2 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Blizzard",
-            "Thunderbolt",
-            "Ice Beam",
-            "Focus Blast"
-          ]
-        },
-        {
-          "name": "Heatran",
-          "item": "Shuca Berry",
-          "ability": "Flash Fire",
-          "tera_type": "",
-          "evs": "19 HP / 20 SpA / 27 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Heat Wave",
-            "Earth Power",
-            "Substitute",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Garchomp",
-          "item": "Assault Vest",
-          "ability": "Rough Skin",
-          "tera_type": "",
-          "evs": "14 HP / 20 Atk / 32 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Dragon Claw",
-            "Stomping Tantrum",
-            "Rock Tomb",
-            "Poison Jab"
-          ]
-        },
-        {
-          "name": "Rillaboom",
-          "item": "Life Orb",
-          "ability": "Grassy Surge",
-          "tera_type": "",
-          "evs": "24 HP / 25 Atk / 1 Def / 6 SpD / 10 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Wood Hammer",
-            "High Horsepower",
-            "Grassy Glide",
-            "Fake Out"
-          ]
-        },
-        {
-          "name": "Sneasler",
-          "item": "White Herb",
-          "ability": "Unburden",
-          "tera_type": "",
-          "evs": "2 HP / 32 Atk / 32 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Dire Claw",
-            "Close Combat",
-            "Fake Out",
-            "Protect"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 35,
-      "replica_code": "NT31HFBB8M",
-      "team_name": "mizusa_poke's Gengar Metagross Rain Team",
-      "tournament": "-",
-      "trainer": "mizusa_poke",
-      "format": "VGC Champions",
-      "regulation": "M-D",
-      "sheet_rank": "",
-      "date_shared": "13 Dec 2026",
-      "pokepaste_url": "https://pokepast.es/9d35721a2d533b21",
-      "pokemon": [
-        {
-          "name": "Dragonite",
-          "item": "Assault Vest",
-          "ability": "Multiscale",
-          "tera_type": "",
-          "evs": "28 HP / 32 Atk / 6 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Extreme Speed",
-            "Thunder Punch",
-            "Ice Spinner",
-            "Stomping Tantrum"
-          ]
-        },
-        {
-          "name": "Metagross",
-          "item": "Metagrossite",
-          "ability": "Clear Body",
-          "tera_type": "",
-          "evs": "10 HP / 32 Atk / 1 SpD / 23 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Bullet Punch",
-            "Psychic Fangs",
-            "Iron Head",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Meowscarada",
-          "item": "Focus Sash",
-          "ability": "Overgrow",
-          "tera_type": "",
-          "evs": "2 HP / 32 Atk / 32 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Flower Trick",
-            "Knock Off",
-            "Sucker Punch",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Gengar",
-          "item": "Gengarite",
-          "ability": "Cursed Body",
-          "tera_type": "",
-          "evs": "2 HP / 32 SpA / 32 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Shadow Ball",
-            "Sludge Bomb",
-            "Destiny Bond",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Archaludon",
-          "item": "Leftovers",
-          "ability": "Stamina",
-          "tera_type": "",
-          "evs": "32 HP / 32 SpD / 2 Spe",
-          "nature": "Calm",
-          "moves": [
-            "Protect",
-            "Flash Cannon",
-            "Dragon Pulse",
-            "Electro Shot"
-          ]
-        },
-        {
-          "name": "Pelipper",
-          "item": "Choice Scarf",
-          "ability": "Drizzle",
-          "tera_type": "",
-          "evs": "2 HP / 32 SpA / 32 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Hurricane",
-            "Muddy Water",
-            "Ice Beam",
-            "Icy Wind"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 36,
-      "replica_code": "AH84JKBM2X",
-      "team_name": "sconet's Heatran Scovillain Team",
-      "tournament": "-",
-      "trainer": "sconet",
-      "format": "VGC Champions",
-      "regulation": "M-D",
-      "sheet_rank": "",
-      "date_shared": "13 Dec 2026",
-      "pokepaste_url": "https://pokepast.es/0ce41437b7cd6a1f",
-      "pokemon": [
-        {
-          "name": "Regieleki",
-          "item": "Magnet",
-          "ability": "Transistor",
-          "tera_type": "",
-          "evs": "2 HP / 32 SpA / 32 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Electroweb",
-            "Thunderbolt",
-            "Substitute",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Clefable",
-          "item": "Leftovers",
-          "ability": "Unaware",
-          "tera_type": "",
-          "evs": "32 HP / 12 Def / 21 SpD / 1 Spe",
-          "nature": "Calm",
-          "moves": [
-            "Moonblast",
-            "Flamethrower",
-            "Follow Me",
-            "Moonlight"
-          ]
-        },
-        {
-          "name": "Dragapult",
-          "item": "Mirror Herb",
-          "ability": "Clear Body",
-          "tera_type": "",
-          "evs": "2 HP / 32 Atk / 32 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Dragon Darts",
-            "Acrobatics",
-            "Phantom Force",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Scovillain",
-          "item": "Scovillainite",
-          "ability": "Moody",
-          "tera_type": "",
-          "evs": "32 HP / 19 Def / 15 SpD",
-          "nature": "Bold",
-          "moves": [
-            "Giga Drain",
-            "Spicy Extract",
-            "Leech Seed",
-            "Rage Powder"
-          ]
-        },
-        {
-          "name": "Ninetales-Alola",
-          "item": "Focus Sash",
-          "ability": "Snow Warning",
-          "tera_type": "",
-          "evs": "5 HP / 3 Def / 32 SpA / 26 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Blizzard",
-            "Aurora Veil",
-            "Moonblast",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Heatran",
-          "item": "Heatranite",
-          "ability": "Flash Fire",
-          "tera_type": "",
-          "evs": "14 HP / 18 Def / 5 SpA / 29 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Heat Wave",
-            "Earth Power",
-            "Power Gem",
-            "Protect"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 37,
+      "rank": 18,
       "replica_code": "T83EX9C40P",
       "team_name": "nerd of now's Kangaskhan Dozogiri Team",
       "tournament": "-",
@@ -3677,7 +1798,7 @@
       "strategy": []
     },
     {
-      "rank": 38,
+      "rank": 19,
       "replica_code": "PYBMH0BBC6",
       "team_name": "amikam_lm's Charizard-Y Kingambit Team",
       "tournament": "-",
@@ -3776,7 +1897,7 @@
       "strategy": []
     },
     {
-      "rank": 39,
+      "rank": 20,
       "replica_code": "CUYYNBTSYK",
       "team_name": "RixohbambinoGo's Staraptor Glimmora Team",
       "tournament": "-",
@@ -3875,7 +1996,7 @@
       "strategy": []
     },
     {
-      "rank": 40,
+      "rank": 21,
       "replica_code": "WKUMTUACBQ",
       "team_name": "Trick Room's Dragonite Golisopod Team",
       "tournament": "-",
@@ -3974,7 +2095,7 @@
       "strategy": []
     },
     {
-      "rank": 41,
+      "rank": 22,
       "replica_code": "QB5SCXDUCU",
       "team_name": "Trick Room's Heatran Aromatisse Team",
       "tournament": "-",
@@ -4073,7 +2194,7 @@
       "strategy": []
     },
     {
-      "rank": 42,
+      "rank": 23,
       "replica_code": "894H3LSF4J",
       "team_name": "Ghiso's Raichu-Y Mamoswine Team",
       "tournament": "-",
@@ -4172,7 +2293,7 @@
       "strategy": []
     },
     {
-      "rank": 43,
+      "rank": 24,
       "replica_code": "SDDAGSNHX1",
       "team_name": "Sahil's Raichu-Y Heatran Team",
       "tournament": "-",
@@ -4271,7 +2392,7 @@
       "strategy": []
     },
     {
-      "rank": 44,
+      "rank": 25,
       "replica_code": "AM4GQ63V79",
       "team_name": "renijou_'s Glimmora Regidrago Team",
       "tournament": "-",
@@ -4370,7 +2491,7 @@
       "strategy": []
     },
     {
-      "rank": 45,
+      "rank": 26,
       "replica_code": "BHVKX0R8G3",
       "team_name": "Tsubaki's Froslass Regieleki Team",
       "tournament": "-",
@@ -4469,7 +2590,7 @@
       "strategy": []
     },
     {
-      "rank": 46,
+      "rank": 27,
       "replica_code": "J4U22L3EL9",
       "team_name": "MichaelderBeste's Tatsugiri Volcarona Team",
       "tournament": "Video",
@@ -4568,7 +2689,7 @@
       "strategy": []
     },
     {
-      "rank": 47,
+      "rank": 28,
       "replica_code": "J71RJ9N7D8",
       "team_name": "queirozeco's Raichu-Y Dozogiri Team",
       "tournament": "-",
@@ -4667,7 +2788,7 @@
       "strategy": []
     },
     {
-      "rank": 48,
+      "rank": 29,
       "replica_code": "XNJ8A5Q4F4",
       "team_name": "zazido02's Garchomp-Z Heatran Team",
       "tournament": "-",
@@ -4766,7 +2887,7 @@
       "strategy": []
     },
     {
-      "rank": 49,
+      "rank": 30,
       "replica_code": "7KN8V36VQ0",
       "team_name": "yw_tatsu's Charizard-Y Whimsicott Team",
       "tournament": "-",
@@ -4865,7 +2986,7 @@
       "strategy": []
     },
     {
-      "rank": 50,
+      "rank": 31,
       "replica_code": "G1RD50XAA2",
       "team_name": "Krebs' Charizard-Y Mamoswine Team",
       "tournament": "-",
@@ -4964,7 +3085,7 @@
       "strategy": []
     },
     {
-      "rank": 51,
+      "rank": 32,
       "replica_code": "PRUCHGD52L",
       "team_name": "Ste's Charizard-Y Grumpig Team",
       "tournament": "-",
@@ -5063,7 +3184,7 @@
       "strategy": []
     },
     {
-      "rank": 52,
+      "rank": 33,
       "replica_code": "4GYT5TA7R3",
       "team_name": "BrokenLegge's Froslass Gliscor Team",
       "tournament": "-",
@@ -5162,7 +3283,7 @@
       "strategy": []
     },
     {
-      "rank": 53,
+      "rank": 34,
       "replica_code": "RDWD86SM96",
       "team_name": "itsDrew_K's Garchomp-Z Porygon-Z Team",
       "tournament": "-",
@@ -5261,7 +3382,7 @@
       "strategy": []
     },
     {
-      "rank": 54,
+      "rank": 35,
       "replica_code": "60293Q166U",
       "team_name": "KitWiller's Garchomp-Z Floette Team",
       "tournament": "-",
@@ -5360,7 +3481,7 @@
       "strategy": []
     },
     {
-      "rank": 55,
+      "rank": 36,
       "replica_code": "M8VT1BQ6CX",
       "team_name": "Desu's Froslass Regice Team",
       "tournament": "-",
@@ -5459,7 +3580,7 @@
       "strategy": []
     },
     {
-      "rank": 56,
+      "rank": 37,
       "replica_code": "DP8TGX98C0",
       "team_name": "UB_SLOW's Salamence Heatran Team",
       "tournament": "-",
@@ -5558,7 +3679,7 @@
       "strategy": []
     },
     {
-      "rank": 57,
+      "rank": 38,
       "replica_code": "WL66CTDT93",
       "team_name": "MaxKetchum_'s Sceptile Regidrago Team",
       "tournament": "-",
@@ -5657,7 +3778,7 @@
       "strategy": []
     },
     {
-      "rank": 58,
+      "rank": 39,
       "replica_code": "X2L2UK64KC",
       "team_name": "Shuuka's Froslass Dozogiri Team",
       "tournament": "-",
@@ -5756,7 +3877,7 @@
       "strategy": []
     },
     {
-      "rank": 59,
+      "rank": 40,
       "replica_code": "TCM9K6N1DM",
       "team_name": "Shuuka's Lopunny Dozogiri Team",
       "tournament": "-",
@@ -5855,7 +3976,7 @@
       "strategy": []
     },
     {
-      "rank": 60,
+      "rank": 41,
       "replica_code": "MR1RKKGU6D",
       "team_name": "barudoru's Froslass Regice Team",
       "tournament": "-",
@@ -5954,7 +4075,7 @@
       "strategy": []
     },
     {
-      "rank": 61,
+      "rank": 42,
       "replica_code": "XQSPQ64A4P",
       "team_name": "Gardevoir_377's Floette Tatsugiri Team",
       "tournament": "-",
@@ -6053,7 +4174,7 @@
       "strategy": []
     },
     {
-      "rank": 62,
+      "rank": 43,
       "replica_code": "KK70HCJXLP",
       "team_name": "spy_anya11's Metagross Regieleki Team",
       "tournament": "-",
@@ -6152,7 +4273,7 @@
       "strategy": []
     },
     {
-      "rank": 63,
+      "rank": 44,
       "replica_code": "BBH9HTU61W",
       "team_name": "ribe88's Raichu-Y Dozogiri Team",
       "tournament": "-",
@@ -6251,7 +4372,7 @@
       "strategy": []
     },
     {
-      "rank": 64,
+      "rank": 45,
       "replica_code": "3X2AAUQ57V",
       "team_name": "BTrickroomZ's Charizard-Y Regidrago Team",
       "tournament": "-",
@@ -6350,7 +4471,7 @@
       "strategy": []
     },
     {
-      "rank": 65,
+      "rank": 46,
       "replica_code": "75LJ9MRVQH",
       "team_name": "JustJack_21's Regidrago Heatran Team",
       "tournament": "-",
@@ -6449,7 +4570,7 @@
       "strategy": []
     },
     {
-      "rank": 66,
+      "rank": 47,
       "replica_code": "93STDHDK8M",
       "team_name": "Jip's Sceptile Dozogiri Team",
       "tournament": "-",
@@ -6548,7 +4669,7 @@
       "strategy": []
     },
     {
-      "rank": 67,
+      "rank": 48,
       "replica_code": "ANLQ869925",
       "team_name": "KewlTheo's Gardevoir Tatsugiri Team",
       "tournament": "-",
@@ -6647,7 +4768,7 @@
       "strategy": []
     },
     {
-      "rank": 68,
+      "rank": 49,
       "replica_code": "6QG96A63D9",
       "team_name": "Poke_Sky39's Metagross Regidrago Team",
       "tournament": "-",
@@ -6746,7 +4867,7 @@
       "strategy": []
     },
     {
-      "rank": 69,
+      "rank": 50,
       "replica_code": "WFMQT9JBAW",
       "team_name": "RoarBoy_Yami's Froslass Heatran Team",
       "tournament": "-",
@@ -6845,7 +4966,7 @@
       "strategy": []
     },
     {
-      "rank": 70,
+      "rank": 51,
       "replica_code": "DYRYMR0VQL",
       "team_name": "Gworf's Meganium Arcanine Team",
       "tournament": "-",
@@ -6944,7 +5065,7 @@
       "strategy": []
     },
     {
-      "rank": 71,
+      "rank": 52,
       "replica_code": "9199SJSYUA",
       "team_name": "roasis2802's Froslass Regice Team",
       "tournament": "-",
@@ -7043,7 +5164,7 @@
       "strategy": []
     },
     {
-      "rank": 72,
+      "rank": 53,
       "replica_code": "DJXJEHR118",
       "team_name": "Ghiso's Froslass Regice Team",
       "tournament": "-",
@@ -7142,7 +5263,7 @@
       "strategy": []
     },
     {
-      "rank": 73,
+      "rank": 54,
       "replica_code": "W52QG2J5M2",
       "team_name": "ogura_anon's Golisopod Regidrago Team",
       "tournament": "-",
@@ -7241,7 +5362,7 @@
       "strategy": []
     },
     {
-      "rank": 74,
+      "rank": 55,
       "replica_code": "E3E7KDJFKN",
       "team_name": "Yanagi's Metagross Heatran Team",
       "tournament": "-",
@@ -7340,7 +5461,7 @@
       "strategy": []
     },
     {
-      "rank": 75,
+      "rank": 56,
       "replica_code": "BXFXMCQBD1",
       "team_name": "PaccheDifa's Gardevoir Armarouge Team",
       "tournament": "-",
@@ -7439,7 +5560,7 @@
       "strategy": []
     },
     {
-      "rank": 76,
+      "rank": 57,
       "replica_code": "836BXVVW31",
       "team_name": "Sarapoke0914's Mawile Regidrago Team",
       "tournament": "-",
@@ -7538,7 +5659,7 @@
       "strategy": []
     },
     {
-      "rank": 77,
+      "rank": 58,
       "replica_code": "1029W2QWCQ",
       "team_name": "Sarapoke0914's Latias Latios Team",
       "tournament": "-",
@@ -7637,7 +5758,7 @@
       "strategy": []
     },
     {
-      "rank": 78,
+      "rank": 59,
       "replica_code": "A4DXET79V9",
       "team_name": "TanobaumVGC's Salamence Regirock Team",
       "tournament": "-",
@@ -7736,7 +5857,7 @@
       "strategy": []
     },
     {
-      "rank": 79,
+      "rank": 60,
       "replica_code": "1CN8TG310X",
       "team_name": "dubiousbulb1033's Metagross Regidrago Team",
       "tournament": "-",
@@ -7835,7 +5956,7 @@
       "strategy": []
     },
     {
-      "rank": 80,
+      "rank": 61,
       "replica_code": "KDXHL1HP3A",
       "team_name": "KantoClark's Raichu-Y Regidrago Team",
       "tournament": "Video",
@@ -7934,7 +6055,7 @@
       "strategy": []
     },
     {
-      "rank": 81,
+      "rank": 62,
       "replica_code": "LP594PV8S3",
       "team_name": "Eesoch's Raichu-Y Regidrago Team",
       "tournament": "-",
@@ -8033,106 +6154,7 @@
       "strategy": []
     },
     {
-      "rank": 82,
-      "replica_code": "8SX1H8YNJG",
-      "team_name": "cona's Charizard-Y Regidrago Team",
-      "tournament": "-",
-      "trainer": "Hiroshi Onishi",
-      "format": "VGC Champions",
-      "regulation": "M-D",
-      "sheet_rank": "",
-      "date_shared": "2 Dec 2026",
-      "pokepaste_url": "https://pokepast.es/cb1ffff6c46458ea",
-      "pokemon": [
-        {
-          "name": "Regidrago",
-          "item": "Dragon Fang",
-          "ability": "Dragon's Maw",
-          "tera_type": "",
-          "evs": "2 Def / 32 SpA / 32 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Dragon Energy",
-            "Draco Meteor",
-            "Earth Power",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Indeedee",
-          "item": "Choice Specs",
-          "ability": "Psychic Surge",
-          "tera_type": "",
-          "evs": "2 HP / 32 SpA / 32 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Expanding Force",
-            "Hyper Voice",
-            "Dazzling Gleam",
-            "Trick"
-          ]
-        },
-        {
-          "name": "Whimsicott",
-          "item": "Focus Sash",
-          "ability": "Prankster",
-          "tera_type": "",
-          "evs": "1 HP / 1 Def / 32 SpA / 32 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Moonblast",
-            "Encore",
-            "Tailwind",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Sneasler",
-          "item": "Life Orb",
-          "ability": "Poison Touch",
-          "tera_type": "",
-          "evs": "4 HP / 30 Atk / 32 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Close Combat",
-            "Dire Claw",
-            "Rock Tomb",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Charizard",
-          "item": "Charizardite Y",
-          "ability": "Blaze",
-          "tera_type": "",
-          "evs": "22 HP / 17 Def / 1 SpA / 26 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Weather Ball",
-            "Heat Wave",
-            "Solar Beam",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Gardevoir",
-          "item": "Gardevoirite",
-          "ability": "Trace",
-          "tera_type": "",
-          "evs": "18 HP / 1 Def / 15 SpA / 32 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Hyper Voice",
-            "Expanding Force",
-            "Shadow Ball",
-            "Protect"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 83,
+      "rank": 63,
       "replica_code": "5QBF937RED",
       "team_name": "TraductorPeron's Regidrago Zangoose Team",
       "tournament": "-",
@@ -8231,7 +6253,7 @@
       "strategy": []
     },
     {
-      "rank": 84,
+      "rank": 64,
       "replica_code": "36DPYD9TW6",
       "team_name": "prodsbyfran's Staraptor Zangoose Team",
       "tournament": "-",
@@ -8330,7 +6352,7 @@
       "strategy": []
     },
     {
-      "rank": 85,
+      "rank": 65,
       "replica_code": "REA2QA1XL6",
       "team_name": "Chompy's Recreation of The_Andrw's Froslass Regice Team",
       "tournament": "-",
@@ -8429,7 +6451,7 @@
       "strategy": []
     },
     {
-      "rank": 86,
+      "rank": 66,
       "replica_code": "C8PHW0KSX1",
       "team_name": "Nicco3003's Raichu-Y Heatran Team",
       "tournament": "-",
@@ -8528,7 +6550,7 @@
       "strategy": []
     },
     {
-      "rank": 87,
+      "rank": 67,
       "replica_code": "VCAYWC0AVD",
       "team_name": "MichaelderBeste's Ampharos Zangoose Team",
       "tournament": "-",
@@ -8627,7 +6649,7 @@
       "strategy": []
     },
     {
-      "rank": 88,
+      "rank": 68,
       "replica_code": "7YVJ4WB5TD",
       "team_name": "Ayasakura_V's Camerupt Regidrago Team",
       "tournament": "-",
@@ -8726,7 +6748,7 @@
       "strategy": []
     },
     {
-      "rank": 89,
+      "rank": 69,
       "replica_code": "5YFWJ3QDF8",
       "team_name": "cynthmiloticvgc's Camerupt Regieleki Team",
       "tournament": "-",
@@ -8825,7 +6847,7 @@
       "strategy": []
     },
     {
-      "rank": 90,
+      "rank": 70,
       "replica_code": "U9YD6YLFBA",
       "team_name": "VoidVGC's Floette Tatsugiri Team",
       "tournament": "-",
@@ -8924,7 +6946,7 @@
       "strategy": []
     },
     {
-      "rank": 91,
+      "rank": 71,
       "replica_code": "TEYWYAYM29",
       "team_name": "FedeCampoVGC's Froslass Regice Team",
       "tournament": "-",
@@ -9023,7 +7045,7 @@
       "strategy": []
     },
     {
-      "rank": 92,
+      "rank": 72,
       "replica_code": "ALCFLQLD48",
       "team_name": "FedeCampoVGC's Scovillain Zangoose Team",
       "tournament": "-",
@@ -9122,7 +7144,7 @@
       "strategy": []
     },
     {
-      "rank": 93,
+      "rank": 73,
       "replica_code": "K50P17XF2G",
       "team_name": "PathogenVGC's Baxcalibur Regieleki Team",
       "tournament": "-",
@@ -9221,7 +7243,7 @@
       "strategy": []
     },
     {
-      "rank": 94,
+      "rank": 74,
       "replica_code": "335663PKHB",
       "team_name": "MichaelderBeste's Latias Meganium Team",
       "tournament": "-",
@@ -9320,7 +7342,7 @@
       "strategy": []
     },
     {
-      "rank": 95,
+      "rank": 75,
       "replica_code": "BS04W7CUY2",
       "team_name": "MichaelderBeste's Glimmora Heatran Team",
       "tournament": "Video",
@@ -9419,7 +7441,7 @@
       "strategy": []
     },
     {
-      "rank": 96,
+      "rank": 76,
       "replica_code": "CSX9QULB4P",
       "team_name": "ogura_anon's Golisopod Regidrago Team",
       "tournament": "-",
@@ -9518,7 +7540,7 @@
       "strategy": []
     },
     {
-      "rank": 97,
+      "rank": 77,
       "replica_code": "W4XR53UD08",
       "team_name": "StaxRigatoni & jude_division's Starmie Flygon Team",
       "tournament": "-",
@@ -9617,7 +7639,7 @@
       "strategy": []
     },
     {
-      "rank": 98,
+      "rank": 78,
       "replica_code": "AMD4FBAK7Y",
       "team_name": "Whitezero2000's Malamar Regigigas Team",
       "tournament": "Video",
@@ -9716,7 +7738,7 @@
       "strategy": []
     },
     {
-      "rank": 99,
+      "rank": 79,
       "replica_code": "KS9H612GMJ",
       "team_name": "dodoriosiriru's Venusaur Regidrago Team",
       "tournament": "-",
@@ -9815,7 +7837,7 @@
       "strategy": []
     },
     {
-      "rank": 100,
+      "rank": 80,
       "replica_code": "U2SD2AW29A",
       "team_name": "Justin's Raichu-X Golisopod Rain Team",
       "tournament": "-",
@@ -9914,7 +7936,7 @@
       "strategy": []
     },
     {
-      "rank": 101,
+      "rank": 81,
       "replica_code": "DN3DJR2YUF",
       "team_name": "doriangray_jpg's Meganium Heatran Team",
       "tournament": "-",
@@ -10013,7 +8035,7 @@
       "strategy": []
     },
     {
-      "rank": 102,
+      "rank": 82,
       "replica_code": "800S4YK84G",
       "team_name": "Sahil's Charizard-Y Liepard Team",
       "tournament": "-",
@@ -10112,7 +8134,7 @@
       "strategy": []
     },
     {
-      "rank": 103,
+      "rank": 83,
       "replica_code": "DKJ6RSYT9V",
       "team_name": "Sidi I. Haidala's Salamence Heatran Team",
       "tournament": "-",
@@ -10211,7 +8233,7 @@
       "strategy": []
     },
     {
-      "rank": 104,
+      "rank": 84,
       "replica_code": "16461RYY9M",
       "team_name": "0602Yuya's Froslass Regice Team",
       "tournament": "-",
@@ -10310,7 +8332,7 @@
       "strategy": []
     },
     {
-      "rank": 105,
+      "rank": 85,
       "replica_code": "DQ6EFN16PG",
       "team_name": "Krebs' Raichu-Y Mamoswine Team",
       "tournament": "-",
@@ -10409,7 +8431,7 @@
       "strategy": []
     },
     {
-      "rank": 106,
+      "rank": 86,
       "replica_code": "72FVSJ31E8",
       "team_name": "ChaelVGC's Hawlucha Snorlax Team",
       "tournament": "-",
@@ -10508,7 +8530,7 @@
       "strategy": []
     },
     {
-      "rank": 107,
+      "rank": 87,
       "replica_code": "4EQ9V4FDBF",
       "team_name": "Rod's Tyranitar Cobalion Team",
       "tournament": "-",
@@ -10607,7 +8629,7 @@
       "strategy": []
     },
     {
-      "rank": 108,
+      "rank": 88,
       "replica_code": "T6BN55H2M4",
       "team_name": "Huyubare's Froslass Heatran Team",
       "tournament": "-",
@@ -10706,7 +8728,7 @@
       "strategy": []
     },
     {
-      "rank": 109,
+      "rank": 89,
       "replica_code": "K9ECFVV8G4",
       "team_name": "Genius' Charizard-Y Regidrago Team",
       "tournament": "-",
@@ -10805,7 +8827,7 @@
       "strategy": []
     },
     {
-      "rank": 110,
+      "rank": 90,
       "replica_code": "UAJKJGCS4H",
       "team_name": "hammockpokemon's Gengar Dozogiri Team",
       "tournament": "-",
@@ -10904,7 +8926,7 @@
       "strategy": []
     },
     {
-      "rank": 111,
+      "rank": 91,
       "replica_code": "NXF8GLCWVA",
       "team_name": "yamasho's Camerupt Zangoose Team",
       "tournament": "-",
@@ -11003,7 +9025,7 @@
       "strategy": []
     },
     {
-      "rank": 112,
+      "rank": 92,
       "replica_code": "X1QMV5HRMV",
       "team_name": "Kurotama's Camerupt Dragapult Team",
       "tournament": "-",
@@ -11102,7 +9124,7 @@
       "strategy": []
     },
     {
-      "rank": 113,
+      "rank": 93,
       "replica_code": "2UYJJ3P3LY",
       "team_name": "micr0_macra's TeraSquare #100 Team",
       "tournament": "TeraSquare #100",
@@ -11201,7 +9223,7 @@
       "strategy": []
     },
     {
-      "rank": 114,
+      "rank": 94,
       "replica_code": "HF10L4NGUN",
       "team_name": "Sarapoke0914's TeraSquare #100 Team",
       "tournament": "TeraSquare #100",
@@ -11300,7 +9322,7 @@
       "strategy": []
     },
     {
-      "rank": 115,
+      "rank": 95,
       "replica_code": "VGT9RQPPB8",
       "team_name": "Narsus' Camerupt Zangoose Team",
       "tournament": "-",
@@ -11399,7 +9421,7 @@
       "strategy": []
     },
     {
-      "rank": 116,
+      "rank": 96,
       "replica_code": "PJSAWUN08V",
       "team_name": "barudoru's Raichu-Y Greninja Team",
       "tournament": "-",
@@ -11498,7 +9520,7 @@
       "strategy": []
     },
     {
-      "rank": 117,
+      "rank": 97,
       "replica_code": "QYB5UAUKBU",
       "team_name": "Trick Room's Typhlosion Tsareena Team",
       "tournament": "-",
@@ -11597,7 +9619,7 @@
       "strategy": []
     },
     {
-      "rank": 118,
+      "rank": 98,
       "replica_code": "B93PG2PVFW",
       "team_name": "Kuro_lilligant's Raichu-X Regieleki Team",
       "tournament": "-",
@@ -11696,7 +9718,7 @@
       "strategy": []
     },
     {
-      "rank": 119,
+      "rank": 99,
       "replica_code": "NL21FCKADQ",
       "team_name": "Whitezero2000's Froslass Regieleki Team",
       "tournament": "Video",
@@ -11795,7 +9817,7 @@
       "strategy": []
     },
     {
-      "rank": 120,
+      "rank": 100,
       "replica_code": "NLNNXPFRKY",
       "team_name": "tomato_onion01's Froslass Regieleki Team",
       "tournament": "-",
@@ -11887,6 +9909,1986 @@
             "Thunderbolt",
             "Volt Switch",
             "Electroweb",
+            "Protect"
+          ]
+        }
+      ],
+      "strategy": []
+    },
+    {
+      "rank": 101,
+      "replica_code": "06431K9YFP",
+      "team_name": "vi0ra_Pokemon's Salamence Floette Team",
+      "tournament": "-",
+      "trainer": "vi0ra_Pokemon",
+      "format": "VGC Champions",
+      "regulation": "M-D",
+      "sheet_rank": "",
+      "date_shared": "5 Dec 2026",
+      "pokepaste_url": "https://pokepast.es/6a9919122cb49f94",
+      "pokemon": [
+        {
+          "name": "Floette-Eternal",
+          "item": "Floettite",
+          "ability": "Flower Veil",
+          "tera_type": "",
+          "evs": "28 HP / 19 Def / 15 SpA / 4 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Moonblast",
+            "Dazzling Gleam",
+            "Calm Mind",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "tera_type": "",
+          "evs": "31 HP / 12 Def / 21 SpD / 2 Spe",
+          "nature": "Careful",
+          "moves": [
+            "Flare Blitz",
+            "Snarl",
+            "Parting Shot",
+            "Fake Out"
+          ]
+        },
+        {
+          "name": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "tera_type": "",
+          "evs": "32 HP / 5 Atk / 29 SpD",
+          "nature": "Adamant",
+          "moves": [
+            "Wood Hammer",
+            "Grassy Glide",
+            "High Horsepower",
+            "Fake Out"
+          ]
+        },
+        {
+          "name": "Basculegion",
+          "item": "Focus Sash",
+          "ability": "Adaptability",
+          "tera_type": "",
+          "evs": "32 Atk / 2 Def / 32 Spe",
+          "nature": "Jolly",
+          "moves": [
+            "Liquidation",
+            "Last Respects",
+            "Aqua Jet",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Salamence",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "tera_type": "",
+          "evs": "5 HP / 32 SpA / 11 SpD / 18 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Hyper Voice",
+            "Flamethrower",
+            "Tailwind",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Sneasler",
+          "item": "White Herb",
+          "ability": "Unburden",
+          "tera_type": "",
+          "evs": "2 HP / 32 Atk / 32 Spe",
+          "nature": "Adamant",
+          "moves": [
+            "Dire Claw",
+            "Close Combat",
+            "Fake Out",
+            "Protect"
+          ]
+        }
+      ],
+      "strategy": []
+    },
+    {
+      "rank": 102,
+      "replica_code": "0CGYCDW60Y",
+      "team_name": "tomato_onion01's Froslass Heatran Team",
+      "tournament": "-",
+      "trainer": "tomato_onion01",
+      "format": "VGC Champions",
+      "regulation": "M-D",
+      "sheet_rank": "",
+      "date_shared": "5 Dec 2026",
+      "pokepaste_url": "https://pokepast.es/e7442d767c89c62b",
+      "pokemon": [
+        {
+          "name": "Froslass",
+          "item": "Froslassite",
+          "ability": "Cursed Body",
+          "tera_type": "",
+          "evs": "30 HP / 4 SpA / 32 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Blizzard",
+            "Shadow Ball",
+            "Aurora Veil",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Heatran",
+          "item": "Life Orb",
+          "ability": "Flash Fire",
+          "tera_type": "",
+          "evs": "2 HP / 32 SpA / 32 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Heat Wave",
+            "Earth Power",
+            "Power Gem",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "tera_type": "",
+          "evs": "25 HP / 11 Atk / 10 Def / 20 SpD",
+          "nature": "Adamant",
+          "moves": [
+            "Fake Out",
+            "Wood Hammer",
+            "Grassy Glide",
+            "U-turn"
+          ]
+        },
+        {
+          "name": "Garchomp",
+          "item": "Choice Scarf",
+          "ability": "Rough Skin",
+          "tera_type": "",
+          "evs": "2 HP / 32 Atk / 32 Spe",
+          "nature": "Adamant",
+          "moves": [
+            "Dragon Claw",
+            "Stomping Tantrum",
+            "Rock Slide",
+            "Iron Head"
+          ]
+        },
+        {
+          "name": "Sneasler",
+          "item": "Grassy Seed",
+          "ability": "Unburden",
+          "tera_type": "",
+          "evs": "4 HP / 30 Atk / 32 Spe",
+          "nature": "Adamant",
+          "moves": [
+            "Close Combat",
+            "Dire Claw",
+            "Rock Tomb",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Whimsicott",
+          "item": "Focus Sash",
+          "ability": "Prankster",
+          "tera_type": "",
+          "evs": "1 HP / 1 Def / 32 SpA / 32 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Moonblast",
+            "Encore",
+            "Tailwind",
+            "Protect"
+          ]
+        }
+      ],
+      "strategy": []
+    },
+    {
+      "rank": 103,
+      "replica_code": "DAH6VW29DT",
+      "team_name": "MrbozzSSB's Salamence Venusaur Team",
+      "tournament": "-",
+      "trainer": "MrbozzSSB",
+      "format": "VGC Champions",
+      "regulation": "M-D",
+      "sheet_rank": "",
+      "date_shared": "5 Dec 2026",
+      "pokepaste_url": "https://pokepast.es/70d70415803ee115",
+      "pokemon": [
+        {
+          "name": "Venusaur",
+          "item": "Venusaurite",
+          "ability": "Chlorophyll",
+          "tera_type": "",
+          "evs": "16 HP / 18 SpA / 32 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Sludge Bomb",
+            "Giga Drain",
+            "Earth Power",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "tera_type": "",
+          "evs": "31 HP / 4 Def / 31 SpD",
+          "nature": "Modest",
+          "moves": [
+            "Psychic",
+            "Thunderbolt",
+            "Trick Room",
+            "Helping Hand"
+          ]
+        },
+        {
+          "name": "Incineroar",
+          "item": "Passho Berry",
+          "ability": "Intimidate",
+          "tera_type": "",
+          "evs": "22 HP / 9 Atk / 5 Def / 20 SpD / 10 Spe",
+          "nature": "Careful",
+          "moves": [
+            "Fake Out",
+            "Flare Blitz",
+            "Darkest Lariat",
+            "Parting Shot"
+          ]
+        },
+        {
+          "name": "Primarina",
+          "item": "Life Orb",
+          "ability": "Liquid Voice",
+          "tera_type": "",
+          "evs": "24 HP / 12 Def / 14 SpA / 4 SpD / 12 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Hyper Voice",
+            "Moonblast",
+            "Calm Mind",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Salamence",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "tera_type": "",
+          "evs": "16 HP / 32 SpA / 18 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Hyper Voice",
+            "Draco Meteor",
+            "Tailwind",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Kingambit",
+          "item": "Assault Vest",
+          "ability": "Defiant",
+          "tera_type": "",
+          "evs": "17 HP / 32 Atk / 11 SpD / 6 Spe",
+          "nature": "Adamant",
+          "moves": [
+            "Kowtow Cleave",
+            "Iron Head",
+            "Sucker Punch",
+            "Low Kick"
+          ]
+        }
+      ],
+      "strategy": []
+    },
+    {
+      "rank": 104,
+      "replica_code": "PUCQRPHFW4",
+      "team_name": "BiggieCSSBU's Froslass Regidrago Team",
+      "tournament": "-",
+      "trainer": "BiggieCSSBU",
+      "format": "VGC Champions",
+      "regulation": "M-D",
+      "sheet_rank": "",
+      "date_shared": "5 Dec 2026",
+      "pokepaste_url": "https://pokepast.es/328cce0115c0f4e0",
+      "pokemon": [
+        {
+          "name": "Froslass",
+          "item": "Froslassite",
+          "ability": "Cursed Body",
+          "tera_type": "",
+          "evs": "2 HP / 32 SpA / 32 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Blizzard",
+            "Shadow Ball",
+            "Aurora Veil",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Regidrago",
+          "item": "Choice Scarf",
+          "ability": "Dragon's Maw",
+          "tera_type": "",
+          "evs": "2 HP / 32 SpA / 32 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Dragon Energy",
+            "Earth Power",
+            "Draco Meteor",
+            "Dragon Pulse"
+          ]
+        },
+        {
+          "name": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "tera_type": "",
+          "evs": "32 HP / 5 Atk / 8 Def / 11 SpD / 10 Spe",
+          "nature": "Adamant",
+          "moves": [
+            "Flare Blitz",
+            "Darkest Lariat",
+            "Parting Shot",
+            "Fake Out"
+          ]
+        },
+        {
+          "name": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "tera_type": "",
+          "evs": "32 HP / 15 Atk / 19 SpD",
+          "nature": "Adamant",
+          "moves": [
+            "Fake Out",
+            "Wood Hammer",
+            "Grassy Glide",
+            "High Horsepower"
+          ]
+        },
+        {
+          "name": "Talonflame",
+          "item": "Focus Sash",
+          "ability": "Gale Wings",
+          "tera_type": "",
+          "evs": "2 HP / 32 Atk / 32 Spe",
+          "nature": "Jolly",
+          "moves": [
+            "Quick Guard",
+            "Tailwind",
+            "Dual Wingbeat",
+            "Will-O-Wisp"
+          ]
+        },
+        {
+          "name": "Gholdengo",
+          "item": "Life Orb",
+          "ability": "Good as Gold",
+          "tera_type": "",
+          "evs": "29 HP / 17 SpA / 8 SpD / 12 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Protect",
+            "Shadow Ball",
+            "Nasty Plot",
+            "Make It Rain"
+          ]
+        }
+      ],
+      "strategy": []
+    },
+    {
+      "rank": 105,
+      "replica_code": "5VE967H6NM",
+      "team_name": "ChuftiB's Heatran Gliscor Team",
+      "tournament": "-",
+      "trainer": "ChuftiB",
+      "format": "VGC Champions",
+      "regulation": "M-D",
+      "sheet_rank": "",
+      "date_shared": "5 Dec 2026",
+      "pokepaste_url": "https://pokepast.es/84a7556d4ff1c9da",
+      "pokemon": [
+        {
+          "name": "Tyranitar",
+          "item": "Choice Scarf",
+          "ability": "Sand Stream",
+          "tera_type": "",
+          "evs": "32 HP / 24 Atk / 10 Spe",
+          "nature": "Jolly",
+          "moves": [
+            "Rock Slide",
+            "Ice Punch",
+            "Knock Off",
+            "High Horsepower"
+          ]
+        },
+        {
+          "name": "Gliscor",
+          "item": "Toxic Orb",
+          "ability": "Poison Heal",
+          "tera_type": "",
+          "evs": "32 HP / 2 Atk / 32 Def",
+          "nature": "Adamant",
+          "moves": [
+            "Protect",
+            "Tailwind",
+            "Dual Wingbeat",
+            "High Horsepower"
+          ]
+        },
+        {
+          "name": "Garchomp",
+          "item": "Garchompite",
+          "ability": "Sand Veil",
+          "tera_type": "",
+          "evs": "2 HP / 32 SpA / 32 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Dragon Pulse",
+            "Earth Power",
+            "Power Gem",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Klefki",
+          "item": "Light Clay",
+          "ability": "Prankster",
+          "tera_type": "",
+          "evs": "32 HP / 12 Def / 14 SpA / 8 SpD",
+          "nature": "Bold",
+          "moves": [
+            "Dazzling Gleam",
+            "Light Screen",
+            "Reflect",
+            "Sandstorm"
+          ]
+        },
+        {
+          "name": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "tera_type": "",
+          "evs": "32 HP / 32 Atk / 2 SpD",
+          "nature": "Brave",
+          "moves": [
+            "Grassy Glide",
+            "Fake Out",
+            "High Horsepower",
+            "Wood Hammer"
+          ]
+        },
+        {
+          "name": "Heatran",
+          "item": "Heatranite",
+          "ability": "Flash Fire",
+          "tera_type": "",
+          "evs": "10 HP / 32 SpA / 8 SpD / 16 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Earth Power",
+            "Protect",
+            "Heat Wave",
+            "Flash Cannon"
+          ]
+        }
+      ],
+      "strategy": []
+    },
+    {
+      "rank": 106,
+      "replica_code": "UWT1SBDUNB",
+      "team_name": "NatusPKMN's Meganium Heatran Team",
+      "tournament": "-",
+      "trainer": "Nate Innocenti",
+      "format": "VGC Champions",
+      "regulation": "M-D",
+      "sheet_rank": "",
+      "date_shared": "5 Dec 2026",
+      "pokepaste_url": "https://pokepast.es/cd00f98ced735f4b",
+      "pokemon": [
+        {
+          "name": "Meganium",
+          "item": "Meganiumite",
+          "ability": "Overgrow",
+          "tera_type": "",
+          "evs": "8 HP / 27 SpA / 31 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Solar Beam",
+            "Dazzling Gleam",
+            "Weather Ball",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Tatsugiri-Stretchy",
+          "item": "Choice Scarf",
+          "ability": "Storm Drain",
+          "tera_type": "",
+          "evs": "12 HP / 2 Def / 20 SpA / 32 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Muddy Water",
+            "Icy Wind",
+            "Draco Meteor",
+            "Soak"
+          ]
+        },
+        {
+          "name": "Aerodactyl",
+          "item": "Focus Sash",
+          "ability": "Unnerve",
+          "tera_type": "",
+          "evs": "2 HP / 32 Atk / 32 Spe",
+          "nature": "Jolly",
+          "moves": [
+            "Rock Slide",
+            "Wide Guard",
+            "Tailwind",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Sneasler",
+          "item": "Psychic Seed",
+          "ability": "Unburden",
+          "tera_type": "",
+          "evs": "16 HP / 20 Atk / 9 SpD / 21 Spe",
+          "nature": "Adamant",
+          "moves": [
+            "Dire Claw",
+            "Close Combat",
+            "Swords Dance",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Indeedee-F",
+          "item": "Sitrus Berry",
+          "ability": "Psychic Surge",
+          "tera_type": "",
+          "evs": "31 HP / 25 Def / 10 SpD",
+          "nature": "Bold",
+          "moves": [
+            "Psychic",
+            "Follow Me",
+            "Fake Out",
+            "Trick Room"
+          ]
+        },
+        {
+          "name": "Heatran",
+          "item": "Life Orb",
+          "ability": "Flash Fire",
+          "tera_type": "",
+          "evs": "14 HP / 20 SpA / 32 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Heat Wave",
+            "Flash Cannon",
+            "Earth Power",
+            "Protect"
+          ]
+        }
+      ],
+      "strategy": []
+    },
+    {
+      "rank": 107,
+      "replica_code": "3JS6NEP9UK",
+      "team_name": "Desu's Delphox Cobalion Team",
+      "tournament": "-",
+      "trainer": "Nico Davide Cognetta",
+      "format": "VGC Champions",
+      "regulation": "M-D",
+      "sheet_rank": "",
+      "date_shared": "5 Dec 2026",
+      "pokepaste_url": "https://pokepast.es/8fa024309848ef90",
+      "pokemon": [
+        {
+          "name": "Cobalion",
+          "item": "Psychic Seed",
+          "ability": "Justified",
+          "tera_type": "",
+          "evs": "25 HP / 11 Def / 28 SpD / 2 Spe",
+          "nature": "Impish",
+          "moves": [
+            "Iron Defense",
+            "Body Press",
+            "Iron Head",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Indeedee-F",
+          "item": "Sitrus Berry",
+          "ability": "Psychic Surge",
+          "tera_type": "",
+          "evs": "32 HP / 32 Def / 2 SpD",
+          "nature": "Relaxed",
+          "moves": [
+            "Psychic",
+            "Trick Room",
+            "Follow Me",
+            "Heal Pulse"
+          ]
+        },
+        {
+          "name": "Delphox",
+          "item": "Delphoxite",
+          "ability": "Blaze",
+          "tera_type": "",
+          "evs": "1 HP / 1 Def / 32 SpA / 32 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Heat Wave",
+            "Expanding Force",
+            "Protect",
+            "Encore"
+          ]
+        },
+        {
+          "name": "Torkoal",
+          "item": "Leftovers",
+          "ability": "Drought",
+          "tera_type": "",
+          "evs": "32 HP / 10 Def / 24 SpD",
+          "nature": "Relaxed",
+          "moves": [
+            "Burning Jealousy",
+            "Yawn",
+            "Helping Hand",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "tera_type": "",
+          "evs": "32 HP / 15 Atk / 8 SpD / 11 Spe",
+          "nature": "Adamant",
+          "moves": [
+            "Grassy Glide",
+            "Wood Hammer",
+            "Fake Out",
+            "High Horsepower"
+          ]
+        },
+        {
+          "name": "Garchomp",
+          "item": "Garchompite Z",
+          "ability": "Rough Skin",
+          "tera_type": "",
+          "evs": "1 Def / 32 SpA / 1 SpD / 32 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Protect",
+            "Draco Meteor",
+            "Power Gem",
+            "Earth Power"
+          ]
+        }
+      ],
+      "strategy": []
+    },
+    {
+      "rank": 108,
+      "replica_code": "KRHPYW3GBH",
+      "team_name": "yuriquars' Gengar Mamoswine Team",
+      "tournament": "-",
+      "trainer": "yuriquars",
+      "format": "VGC Champions",
+      "regulation": "M-D",
+      "sheet_rank": "",
+      "date_shared": "5 Dec 2026",
+      "pokepaste_url": "https://pokepast.es/db0e857295af0e8a",
+      "pokemon": [
+        {
+          "name": "Primarina",
+          "item": "Leftovers",
+          "ability": "Liquid Voice",
+          "tera_type": "",
+          "evs": "21 HP / 24 Def / 5 SpA / 16 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Hyper Voice",
+            "Moonblast",
+            "Calm Mind",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "tera_type": "",
+          "evs": "32 HP / 15 Atk / 6 SpD / 13 Spe",
+          "nature": "Adamant",
+          "moves": [
+            "Fake Out",
+            "U-turn",
+            "Wood Hammer",
+            "Grassy Glide"
+          ]
+        },
+        {
+          "name": "Heatran",
+          "item": "Shuca Berry",
+          "ability": "Flash Fire",
+          "tera_type": "",
+          "evs": "14 HP / 18 Def / 10 SpA / 24 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Heat Wave",
+            "Flash Cannon",
+            "Earth Power",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Raichu",
+          "item": "Raichunite Y",
+          "ability": "Lightning Rod",
+          "tera_type": "",
+          "evs": "26 HP / 14 Def / 26 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Zap Cannon",
+            "Fake Out",
+            "Focus Blast",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Gengar",
+          "item": "Gengarite",
+          "ability": "Cursed Body",
+          "tera_type": "",
+          "evs": "1 Def / 32 SpA / 1 SpD / 32 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Shadow Ball",
+            "Sludge Bomb",
+            "Psychic",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Mamoswine",
+          "item": "Focus Sash",
+          "ability": "Oblivious",
+          "tera_type": "",
+          "evs": "2 HP / 32 Atk / 32 Spe",
+          "nature": "Adamant",
+          "moves": [
+            "High Horsepower",
+            "Icicle Crash",
+            "Ice Shard",
+            "Protect"
+          ]
+        }
+      ],
+      "strategy": []
+    },
+    {
+      "rank": 109,
+      "replica_code": "1Y0TP5Y3YF",
+      "team_name": "ExtraCriDri's Blaziken Tatsugiri Team",
+      "tournament": "-",
+      "trainer": "ExtraCriDri",
+      "format": "VGC Champions",
+      "regulation": "M-D",
+      "sheet_rank": "",
+      "date_shared": "5 Dec 2026",
+      "pokepaste_url": "https://pokepast.es/1668d674492e2189",
+      "pokemon": [
+        {
+          "name": "Blaziken",
+          "item": "Blazikenite",
+          "ability": "Speed Boost",
+          "tera_type": "",
+          "evs": "2 HP / 32 SpA / 32 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Heat Wave",
+            "Aura Sphere",
+            "Baton Pass",
+            "Detect"
+          ]
+        },
+        {
+          "name": "Tatsugiri",
+          "item": "Tatsugirinite",
+          "ability": "Storm Drain",
+          "tera_type": "",
+          "evs": "10 HP / 3 Def / 31 SpA / 1 SpD / 21 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Muddy Water",
+            "Dragon Pulse",
+            "Baton Pass",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Gholdengo",
+          "item": "Choice Specs",
+          "ability": "Good as Gold",
+          "tera_type": "",
+          "evs": "2 HP / 32 SpA / 32 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Make It Rain",
+            "Shadow Ball",
+            "Power Gem",
+            "Trick"
+          ]
+        },
+        {
+          "name": "Regieleki",
+          "item": "Focus Sash",
+          "ability": "Transistor",
+          "tera_type": "",
+          "evs": "2 HP / 32 SpA / 32 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Electroweb",
+            "Thunderbolt",
+            "Volt Switch",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Sinistcha",
+          "item": "Kasib Berry",
+          "ability": "Hospitality",
+          "tera_type": "",
+          "evs": "29 HP / 15 Def / 22 SpD",
+          "nature": "Bold",
+          "moves": [
+            "Matcha Gotcha",
+            "Trick Room",
+            "Rage Powder",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Ninetales-Alola",
+          "item": "Never-Melt Ice",
+          "ability": "Snow Warning",
+          "tera_type": "",
+          "evs": "2 HP / 32 SpA / 32 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Blizzard",
+            "Freeze-Dry",
+            "Aurora Veil",
+            "Protect"
+          ]
+        }
+      ],
+      "strategy": []
+    },
+    {
+      "rank": 110,
+      "replica_code": "NR16C97X4A",
+      "team_name": "Abelpoke49R's Charizard-Y Heatran Team",
+      "tournament": "-",
+      "trainer": "Abelpoke49R",
+      "format": "VGC Champions",
+      "regulation": "M-D",
+      "sheet_rank": "",
+      "date_shared": "5 Dec 2026",
+      "pokepaste_url": "https://pokepast.es/40f2f91f8a852812",
+      "pokemon": [
+        {
+          "name": "Charizard",
+          "item": "Charizardite Y",
+          "ability": "Solar Power",
+          "tera_type": "",
+          "evs": "6 HP / 7 Def / 21 SpA / 32 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Heat Wave",
+            "Weather Ball",
+            "Solar Beam",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Heatran",
+          "item": "Choice Scarf",
+          "ability": "Flash Fire",
+          "tera_type": "",
+          "evs": "1 HP / 32 SpA / 1 SpD / 32 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Overheat",
+            "Heat Wave",
+            "Earth Power",
+            "Flash Cannon"
+          ]
+        },
+        {
+          "name": "Torkoal",
+          "item": "Charcoal",
+          "ability": "Drought",
+          "tera_type": "",
+          "evs": "32 HP / 1 Def / 32 SpA / 1 SpD",
+          "nature": "Quiet",
+          "moves": [
+            "Eruption",
+            "Heat Wave",
+            "Weather Ball",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "tera_type": "",
+          "evs": "29 HP / 12 Def / 25 SpD",
+          "nature": "Sassy",
+          "moves": [
+            "Psychic",
+            "Thunderbolt",
+            "Trick Room",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Garchomp",
+          "item": "Life Orb",
+          "ability": "Rough Skin",
+          "tera_type": "",
+          "evs": "2 HP / 32 Atk / 32 Spe",
+          "nature": "Jolly",
+          "moves": [
+            "Dragon Claw",
+            "Stomping Tantrum",
+            "Rock Slide",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Milotic",
+          "item": "Leftovers",
+          "ability": "Competitive",
+          "tera_type": "",
+          "evs": "31 HP / 21 Def / 10 SpA / 2 SpD / 2 Spe",
+          "nature": "Bold",
+          "moves": [
+            "Scald",
+            "Ice Beam",
+            "Haze",
+            "Protect"
+          ]
+        }
+      ],
+      "strategy": []
+    },
+    {
+      "rank": 111,
+      "replica_code": "BR5ANM2A1V",
+      "team_name": "mothalbete's Froslass Regieleki Team",
+      "tournament": "-",
+      "trainer": "mothalbete",
+      "format": "VGC Champions",
+      "regulation": "M-D",
+      "sheet_rank": "",
+      "date_shared": "5 Dec 2026",
+      "pokepaste_url": "https://pokepast.es/75fe3f74b4370230",
+      "pokemon": [
+        {
+          "name": "Regieleki",
+          "item": "Focus Sash",
+          "ability": "Transistor",
+          "tera_type": "",
+          "evs": "2 HP / 32 SpA / 32 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Protect",
+            "Electroweb",
+            "Volt Switch",
+            "Thunderbolt"
+          ]
+        },
+        {
+          "name": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "tera_type": "",
+          "evs": "19 HP / 22 SpD / 25 Spe",
+          "nature": "Jolly",
+          "moves": [
+            "U-turn",
+            "Fake Out",
+            "Grassy Glide",
+            "Wood Hammer"
+          ]
+        },
+        {
+          "name": "Froslass",
+          "item": "Froslassite",
+          "ability": "Cursed Body",
+          "tera_type": "",
+          "evs": "2 HP / 32 SpA / 32 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Protect",
+            "Blizzard",
+            "Aurora Veil",
+            "Shadow Ball"
+          ]
+        },
+        {
+          "name": "Primarina",
+          "item": "Leftovers",
+          "ability": "Liquid Voice",
+          "tera_type": "",
+          "evs": "32 HP / 15 Def / 14 SpA / 5 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Protect",
+            "Moonblast",
+            "Haze",
+            "Hyper Voice"
+          ]
+        },
+        {
+          "name": "Heatran",
+          "item": "Life Orb",
+          "ability": "Flash Fire",
+          "tera_type": "",
+          "evs": "29 HP / 15 SpA / 22 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Protect",
+            "Flash Cannon",
+            "Earth Power",
+            "Heat Wave"
+          ]
+        },
+        {
+          "name": "Garchomp",
+          "item": "Garchompite Z",
+          "ability": "Rough Skin",
+          "tera_type": "",
+          "evs": "22 HP / 12 SpA / 32 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Protect",
+            "Power Gem",
+            "Flamethrower",
+            "Draco Meteor"
+          ]
+        }
+      ],
+      "strategy": []
+    },
+    {
+      "rank": 112,
+      "replica_code": "YSEC0CLJS0",
+      "team_name": "Ling's Gengar Dozogiri Team",
+      "tournament": "-",
+      "trainer": "Ling",
+      "format": "VGC Champions",
+      "regulation": "M-D",
+      "sheet_rank": "",
+      "date_shared": "5 Dec 2026",
+      "pokepaste_url": "https://pokepast.es/ca47fc9daaed6cd3",
+      "pokemon": [
+        {
+          "name": "Gengar",
+          "item": "Gengarite",
+          "ability": "Cursed Body",
+          "tera_type": "",
+          "evs": "1 Def / 32 SpA / 1 SpD / 32 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Shadow Ball",
+            "Sludge Bomb",
+            "Perish Song",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Dondozo",
+          "item": "Leftovers",
+          "ability": "Unaware",
+          "tera_type": "",
+          "evs": "32 Atk / 1 Def / 1 SpD / 32 Spe",
+          "nature": "Adamant",
+          "moves": [
+            "Wave Crash",
+            "Order Up",
+            "Earthquake",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Tatsugiri",
+          "item": "Focus Sash",
+          "ability": "Commander",
+          "tera_type": "",
+          "evs": "2 Def / 32 SpA / 32 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Muddy Water",
+            "Draco Meteor",
+            "Icy Wind",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Floette-Eternal",
+          "item": "Floettite",
+          "ability": "Flower Veil",
+          "tera_type": "",
+          "evs": "31 HP / 14 Def / 21 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Light of Ruin",
+            "Dazzling Gleam",
+            "Calm Mind",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "tera_type": "",
+          "evs": "32 HP / 3 Def / 30 SpD / 1 Spe",
+          "nature": "Careful",
+          "moves": [
+            "Flare Blitz",
+            "Parting Shot",
+            "Fake Out",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "tera_type": "",
+          "evs": "26 HP / 15 Atk / 2 Def / 10 SpD / 13 Spe",
+          "nature": "Adamant",
+          "moves": [
+            "Grassy Glide",
+            "Wood Hammer",
+            "U-turn",
+            "Fake Out"
+          ]
+        }
+      ],
+      "strategy": []
+    },
+    {
+      "rank": 113,
+      "replica_code": "SE8PQHU1VL",
+      "team_name": "johnnychiou36's Raichu-Y Camerupt Team",
+      "tournament": "-",
+      "trainer": "johnnychiou36",
+      "format": "VGC Champions",
+      "regulation": "M-D",
+      "sheet_rank": "",
+      "date_shared": "5 Dec 2026",
+      "pokepaste_url": "https://pokepast.es/d0c256ab2eb82aba",
+      "pokemon": [
+        {
+          "name": "Raichu-Mega-Y",
+          "item": "Raichunite Y",
+          "ability": "Lightning Rod",
+          "tera_type": "",
+          "evs": "26 HP / 14 Def / 26 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Zap Cannon",
+            "Focus Blast",
+            "Fake Out",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Camerupt-Mega",
+          "item": "Cameruptite",
+          "ability": "Solid Rock",
+          "tera_type": "",
+          "evs": "32 HP / 2 Def / 32 SpA",
+          "nature": "Quiet",
+          "moves": [
+            "Heat Wave",
+            "Earth Power",
+            "Ancient Power",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Incineroar",
+          "item": "White Herb",
+          "ability": "Intimidate",
+          "tera_type": "",
+          "evs": "32 HP / 25 Atk / 5 Def / 4 SpD",
+          "nature": "Brave",
+          "moves": [
+            "Flare Blitz",
+            "Darkest Lariat",
+            "Parting Shot",
+            "Fake Out"
+          ]
+        },
+        {
+          "name": "Rillaboom",
+          "item": "Life Orb",
+          "ability": "Grassy Surge",
+          "tera_type": "",
+          "evs": "32 HP / 25 Atk / 5 Def / 3 SpD / 1 Spe",
+          "nature": "Adamant",
+          "moves": [
+            "Wood Hammer",
+            "Grassy Glide",
+            "U-turn",
+            "Fake Out"
+          ]
+        },
+        {
+          "name": "Primarina",
+          "item": "Mystic Water",
+          "ability": "Liquid Voice",
+          "tera_type": "",
+          "evs": "32 HP / 13 Def / 14 SpA / 7 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Hyper Voice",
+            "Moonblast",
+            "Calm Mind",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "tera_type": "",
+          "evs": "29 HP / 20 Def / 17 SpD",
+          "nature": "Bold",
+          "moves": [
+            "Psychic",
+            "Trick Room",
+            "Helping Hand",
+            "Protect"
+          ]
+        }
+      ],
+      "strategy": []
+    },
+    {
+      "rank": 114,
+      "replica_code": "WPH4N2V37W",
+      "team_name": "akerubii64's Charizard-Y Regidrago Team",
+      "tournament": "Video",
+      "trainer": "akerubii64",
+      "format": "VGC Champions",
+      "regulation": "M-D",
+      "sheet_rank": "",
+      "date_shared": "5 Dec 2026",
+      "pokepaste_url": "https://pokepast.es/2b890dddcf0336e8",
+      "pokemon": [
+        {
+          "name": "Regidrago",
+          "item": "Dragon Fang",
+          "ability": "Dragon's Maw",
+          "tera_type": "",
+          "evs": "1 Def / 32 SpA / 1 SpD / 32 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Dragon Energy",
+            "Draco Meteor",
+            "Earth Power",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Whimsicott",
+          "item": "Focus Sash",
+          "ability": "Prankster",
+          "tera_type": "",
+          "evs": "2 HP / 32 SpA / 32 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Moonblast",
+            "Tailwind",
+            "Fake Tears",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Charizard",
+          "item": "Charizardite Y",
+          "ability": "Solar Power",
+          "tera_type": "",
+          "evs": "2 HP / 32 SpA / 32 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Heat Wave",
+            "Weather Ball",
+            "Scorching Sands",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Kingambit",
+          "item": "Life Orb",
+          "ability": "Defiant",
+          "tera_type": "",
+          "evs": "16 HP / 25 Atk / 25 Spe",
+          "nature": "Adamant",
+          "moves": [
+            "Kowtow Cleave",
+            "Sucker Punch",
+            "Iron Head",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "tera_type": "",
+          "evs": "17 HP / 32 Atk / 4 Def / 6 SpD / 7 Spe",
+          "nature": "Adamant",
+          "moves": [
+            "Wood Hammer",
+            "Grassy Glide",
+            "High Horsepower",
+            "Fake Out"
+          ]
+        },
+        {
+          "name": "Sneasler",
+          "item": "Grassy Seed",
+          "ability": "Unburden",
+          "tera_type": "",
+          "evs": "16 HP / 32 Atk / 3 Def / 15 Spe",
+          "nature": "Adamant",
+          "moves": [
+            "Dire Claw",
+            "Close Combat",
+            "Rock Tomb",
+            "Protect"
+          ]
+        }
+      ],
+      "strategy": []
+    },
+    {
+      "rank": 115,
+      "replica_code": "WMCSEPS68A",
+      "team_name": "James Baek's Heatran Latias Team",
+      "tournament": "Video",
+      "trainer": "James Baek",
+      "format": "VGC Champions",
+      "regulation": "M-D",
+      "sheet_rank": "",
+      "date_shared": "4 Dec 2026",
+      "pokepaste_url": "https://pokepast.es/e621e41aad120776",
+      "pokemon": [
+        {
+          "name": "Latias",
+          "item": "Haban Berry",
+          "ability": "Levitate",
+          "tera_type": "",
+          "evs": "32 HP / 16 Def / 2 SpA / 3 SpD / 13 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Mist Ball",
+            "Tailwind",
+            "Sunny Day"
+          ]
+        },
+        {
+          "name": "Heatran-Mega",
+          "item": "Heatranite",
+          "ability": "Water Compaction",
+          "tera_type": "",
+          "evs": "31 HP / 10 SpA / 9 SpD / 16 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Magma Storm",
+            "Flash Cannon",
+            "Earth Power",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Ninetales-Alola",
+          "item": "Focus Sash",
+          "ability": "Snow Warning",
+          "tera_type": "",
+          "evs": "1 HP / 32 SpA / 1 SpD / 32 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Blizzard",
+            "Freeze-Dry",
+            "Aurora Veil",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "tera_type": "",
+          "evs": "32 HP / 19 Atk / 3 Def / 10 SpD / 2 Spe",
+          "nature": "Adamant",
+          "moves": [
+            "Wood Hammer",
+            "Grassy Glide",
+            "High Horsepower",
+            "Fake Out"
+          ]
+        },
+        {
+          "name": "Basculegion",
+          "item": "Choice Scarf",
+          "ability": "Adaptability",
+          "tera_type": "",
+          "evs": "21 Atk / 13 Def / 32 Spe",
+          "nature": "Jolly",
+          "moves": [
+            "Wave Crash",
+            "Last Respects",
+            "Flip Turn",
+            "Aqua Jet"
+          ]
+        },
+        {
+          "name": "Pawmot",
+          "item": "Life Orb",
+          "ability": "Iron Fist",
+          "tera_type": "",
+          "evs": "2 HP / 32 Atk / 32 Spe",
+          "nature": "Jolly",
+          "moves": [
+            "Double Shock",
+            "Close Combat",
+            "Fake Out",
+            "Protect"
+          ]
+        }
+      ],
+      "strategy": []
+    },
+    {
+      "rank": 116,
+      "replica_code": "UJ2HP189U6",
+      "team_name": "alcana's Charizard-Y Terrakion Team",
+      "tournament": "Video",
+      "trainer": "Kiwamu Endo",
+      "format": "VGC Champions",
+      "regulation": "M-D",
+      "sheet_rank": "",
+      "date_shared": "4 Dec 2026",
+      "pokepaste_url": "https://pokepast.es/5bb030d940aba7ec",
+      "pokemon": [
+        {
+          "name": "Dragapult",
+          "item": "Focus Sash",
+          "ability": "Clear Body",
+          "tera_type": "",
+          "evs": "2 HP / 32 SpA / 32 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Shadow Ball",
+            "Beat Up",
+            "Will-O-Wisp"
+          ]
+        },
+        {
+          "name": "Terrakion",
+          "item": "Choice Scarf",
+          "ability": "Justified",
+          "tera_type": "",
+          "evs": "23 HP / 32 Atk / 1 Def / 10 Spe",
+          "nature": "Adamant",
+          "moves": [
+            "Close Combat",
+            "Rock Slide",
+            "Sacred Sword",
+            "High Horsepower"
+          ]
+        },
+        {
+          "name": "Charizard",
+          "item": "Charizardite Y",
+          "ability": "Blaze",
+          "tera_type": "",
+          "evs": "32 HP / 19 Def / 1 SpA / 14 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Heat Wave",
+            "Weather Ball",
+            "Solar Beam",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Kingambit",
+          "item": "Assault Vest",
+          "ability": "Defiant",
+          "tera_type": "",
+          "evs": "32 HP / 31 Atk / 2 Def / 1 SpD",
+          "nature": "Brave",
+          "moves": [
+            "Kowtow Cleave",
+            "Iron Head",
+            "Sucker Punch",
+            "Low Kick"
+          ]
+        },
+        {
+          "name": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "tera_type": "",
+          "evs": "29 HP / 17 Def / 20 SpD",
+          "nature": "Calm",
+          "moves": [
+            "Psychic",
+            "Thunderbolt",
+            "Trick Room",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Primarina",
+          "item": "Life Orb",
+          "ability": "Liquid Voice",
+          "tera_type": "",
+          "evs": "24 HP / 10 Def / 24 SpA / 8 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Hyper Voice",
+            "Moonblast",
+            "Haze",
+            "Protect"
+          ]
+        }
+      ],
+      "strategy": []
+    },
+    {
+      "rank": 117,
+      "replica_code": "JVJKWQY4HC",
+      "team_name": "alcana's Salamence Heatran Team",
+      "tournament": "Video",
+      "trainer": "Kiwamu Endo",
+      "format": "VGC Champions",
+      "regulation": "M-D",
+      "sheet_rank": "",
+      "date_shared": "4 Dec 2026",
+      "pokepaste_url": "https://pokepast.es/3c743683c69743ba",
+      "pokemon": [
+        {
+          "name": "Heatran",
+          "item": "Heatranite",
+          "ability": "Flash Fire",
+          "tera_type": "",
+          "evs": "31 HP / 32 Def / 3 Spe",
+          "nature": "Bold",
+          "moves": [
+            "Magma Storm",
+            "Body Press",
+            "Iron Defense",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "tera_type": "",
+          "evs": "32 HP / 25 Atk / 2 Def / 6 SpD / 1 Spe",
+          "nature": "Adamant",
+          "moves": [
+            "Wood Hammer",
+            "Grassy Glide",
+            "U-turn",
+            "Fake Out"
+          ]
+        },
+        {
+          "name": "Salamence",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "tera_type": "",
+          "evs": "1 HP / 1 Def / 32 SpA / 32 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Hyper Voice",
+            "Draco Meteor",
+            "Tailwind",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "tera_type": "",
+          "evs": "29 HP / 17 Def / 20 SpD",
+          "nature": "Calm",
+          "moves": [
+            "Psychic",
+            "Thunderbolt",
+            "Trick Room",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Primarina",
+          "item": "Life Orb",
+          "ability": "Liquid Voice",
+          "tera_type": "",
+          "evs": "24 HP / 13 Def / 24 SpA / 5 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Hyper Voice",
+            "Moonblast",
+            "Haze",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Sneasler",
+          "item": "Focus Sash",
+          "ability": "Poison Touch",
+          "tera_type": "",
+          "evs": "2 HP / 32 Atk / 32 Spe",
+          "nature": "Jolly",
+          "moves": [
+            "Close Combat",
+            "Poison Jab",
+            "Fake Out",
+            "Protect"
+          ]
+        }
+      ],
+      "strategy": []
+    },
+    {
+      "rank": 118,
+      "replica_code": "KW3TK46M5P",
+      "team_name": "Cybertron's Tyranitar Zangoose Team",
+      "tournament": "Video",
+      "trainer": "Aaron Zheng",
+      "format": "VGC Champions",
+      "regulation": "M-D",
+      "sheet_rank": "",
+      "date_shared": "4 Dec 2026",
+      "pokepaste_url": "https://pokepast.es/3b7c8ad2e1099f2b",
+      "pokemon": [
+        {
+          "name": "Salamence",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "tera_type": "",
+          "evs": "2 HP / 32 SpA / 32 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Hyper Voice",
+            "Tailwind",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Tyranitar",
+          "item": "Tyranitarite",
+          "ability": "Sand Stream",
+          "tera_type": "",
+          "evs": "18 HP / 16 Atk / 32 Spe",
+          "nature": "Jolly",
+          "moves": [
+            "Rock Slide",
+            "Knock Off",
+            "Dragon Dance",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Excadrill",
+          "item": "Focus Sash",
+          "ability": "Sand Rush",
+          "tera_type": "",
+          "evs": "32 Atk / 2 Def / 32 Spe",
+          "nature": "Jolly",
+          "moves": [
+            "Iron Head",
+            "High Horsepower",
+            "Rock Slide",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Zangoose",
+          "item": "Toxic Orb",
+          "ability": "Toxic Boost",
+          "tera_type": "",
+          "evs": "29 HP / 25 Atk / 8 Def / 4 Spe",
+          "nature": "Adamant",
+          "moves": [
+            "Fake Out",
+            "Facade",
+            "Close Combat",
+            "Knock Off"
+          ]
+        },
+        {
+          "name": "Heatran",
+          "item": "Life Orb",
+          "ability": "Flash Fire",
+          "tera_type": "",
+          "evs": "17 HP / 30 SpA / 19 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Heat Wave",
+            "Flash Cannon",
+            "Earth Power",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Milotic",
+          "item": "Rindo Berry",
+          "ability": "Competitive",
+          "tera_type": "",
+          "evs": "30 HP / 27 Def / 5 SpA / 4 Spe",
+          "nature": "Calm",
+          "moves": [
+            "Scald",
+            "Ice Beam",
+            "Icy Wind",
+            "Protect"
+          ]
+        }
+      ],
+      "strategy": []
+    },
+    {
+      "rank": 119,
+      "replica_code": "0C950WN6F9",
+      "team_name": "Panda's Recreation of Olymak's Sitrus-Series #85 Top 8 Team",
+      "tournament": "Video",
+      "trainer": "Justin Tang",
+      "format": "VGC Champions",
+      "regulation": "M-D",
+      "sheet_rank": "",
+      "date_shared": "4 Dec 2026",
+      "pokepaste_url": "https://pokepast.es/eaac0f5a536e743e",
+      "pokemon": [
+        {
+          "name": "Sylveon",
+          "item": "Fairy Feather",
+          "ability": "Pixilate",
+          "tera_type": "",
+          "evs": "7 HP / 23 Def / 20 SpA / 16 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Hyper Voice",
+            "Hyper Beam",
+            "Calm Mind",
+            "Detect"
+          ]
+        },
+        {
+          "name": "Basculegion",
+          "item": "Choice Scarf",
+          "ability": "Adaptability",
+          "tera_type": "",
+          "evs": "20 Atk / 14 Def / 32 Spe",
+          "nature": "Jolly",
+          "moves": [
+            "Wave Crash",
+            "Aqua Jet",
+            "Last Respects",
+            "Flip Turn"
+          ]
+        },
+        {
+          "name": "Indeedee-F",
+          "item": "Psychic Seed",
+          "ability": "Psychic Surge",
+          "tera_type": "",
+          "evs": "32 HP / 32 Def / 2 SpD",
+          "nature": "Bold",
+          "moves": [
+            "Follow Me",
+            "Helping Hand",
+            "Psychic",
+            "Trick Room"
+          ]
+        },
+        {
+          "name": "Armarouge",
+          "item": "Weakness Policy",
+          "ability": "Weak Armor",
+          "tera_type": "",
+          "evs": "2 HP / 32 SpA / 32 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Aura Sphere",
+            "Expanding Force",
+            "Armor Cannon",
+            "Endure"
+          ]
+        },
+        {
+          "name": "Salamence",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "tera_type": "",
+          "evs": "2 HP / 32 SpA / 32 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Earthquake",
+            "Hyper Voice",
+            "Tailwind",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Sneasler",
+          "item": "White Herb",
+          "ability": "Unburden",
+          "tera_type": "",
+          "evs": "12 HP / 24 Atk / 12 SpD / 18 Spe",
+          "nature": "Jolly",
+          "moves": [
+            "Close Combat",
+            "Fake Out",
+            "Gunk Shot",
+            "Protect"
+          ]
+        }
+      ],
+      "strategy": []
+    },
+    {
+      "rank": 120,
+      "replica_code": "G8KN2UQTNQ",
+      "team_name": "MichaelderBeste's Raichu-Y Heatran Team",
+      "tournament": "Video",
+      "trainer": "Michael Kelsch",
+      "format": "VGC Champions",
+      "regulation": "M-D",
+      "sheet_rank": "",
+      "date_shared": "4 Dec 2026",
+      "pokepaste_url": "https://pokepast.es/9b887a06ce0d749b",
+      "pokemon": [
+        {
+          "name": "Latios",
+          "item": "Life Orb",
+          "ability": "Levitate",
+          "tera_type": "",
+          "evs": "2 HP / 32 SpA / 32 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Draco Meteor",
+            "Luster Purge",
+            "Tailwind",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Annihilape",
+          "item": "Sitrus Berry",
+          "ability": "Defiant",
+          "tera_type": "",
+          "evs": "29 HP / 1 Atk / 30 SpD / 6 Spe",
+          "nature": "Careful",
+          "moves": [
+            "Drain Punch",
+            "Rage Fist",
+            "Bulk Up",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Raichu-Mega-Y",
+          "item": "Raichunite Y",
+          "ability": "Lightning Rod",
+          "tera_type": "",
+          "evs": "29 HP / 8 Def / 29 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Zap Cannon",
+            "Focus Blast",
+            "Fake Out",
+            "Protect"
+          ]
+        },
+        {
+          "name": "Rillaboom",
+          "item": "Assault Vest",
+          "ability": "Grassy Surge",
+          "tera_type": "",
+          "evs": "30 HP / 15 Atk / 14 SpD / 7 Spe",
+          "nature": "Adamant",
+          "moves": [
+            "Wood Hammer",
+            "Grassy Glide",
+            "High Horsepower",
+            "Fake Out"
+          ]
+        },
+        {
+          "name": "Ninetales-Alola",
+          "item": "Light Clay",
+          "ability": "Snow Warning",
+          "tera_type": "",
+          "evs": "29 HP / 7 Def / 1 SpA / 29 Spe",
+          "nature": "Timid",
+          "moves": [
+            "Blizzard",
+            "Aurora Veil",
+            "Encore",
+            "Disable"
+          ]
+        },
+        {
+          "name": "Heatran-Mega",
+          "item": "Heatranite",
+          "ability": "Flash Fire",
+          "tera_type": "",
+          "evs": "32 HP / 5 Def / 20 SpA / 1 SpD / 8 Spe",
+          "nature": "Modest",
+          "moves": [
+            "Heat Wave",
+            "Earth Power",
+            "Heavy Slam",
             "Protect"
           ]
         }

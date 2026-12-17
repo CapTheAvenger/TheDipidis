@@ -1830,6 +1830,19 @@
             hinzu.push(eintrag);
             geaendert = true;
         });
+        // Notfall 17.12.2026: eine Karte, die schon (teilweise) in der Box liegt,
+        // faellt beim Abgleich NIE heraus — sonst gehen ihre Prints verloren, wenn
+        // die Liste einmal kuerzer ist (Formatdaten noch nicht geladen). Sie bleibt
+        // und ist als „nicht mehr gespielt“ markiert; entfernen geht von Hand (✕).
+        basis.karten.forEach(function (k) {
+            if (karten.indexOf(k) >= 0) return;
+            if (!(drin(k) > 0) && (k.status || 'fehlt') === 'fehlt') return;
+            if (k.inDaten !== false) { k.inDaten = false; geaendert = true; }
+            karten.push(k);
+        });
+        karten.forEach(function (k) {
+            if (k.inDaten === false && liste.some(function (g) { return gleicheKarte(k, g.k); })) { k.inDaten = true; geaendert = true; }
+        });
         const raus = basis.karten.filter(function (k) { return karten.indexOf(k) < 0; });
         if (raus.length) geaendert = true;
         const box = Object.assign({}, basis, { karten: karten, id: zielId });
@@ -3041,6 +3054,8 @@
         // FE-96: dieselben Boxen, dieselben Formatdaten -> dieselbe Spielbox (nicht je Klick neu rechnen).
         if (spielboxMerker && autoBox && spielboxMerker.stand === boxenStand && spielboxMerker.manifest === manifestDaten
             && spielboxMerker.fenster === formatFenster) return autoBox;
+        // Notfall 17.12.2026: ohne Manifest ist keine Box „gespielt“ -> die Liste waere zu kurz.
+        if (!manifestDaten) return null;
         const kontext = formatKontext();
         if (!kontext || !kontext.legalBekannt) return null;
         const alle = [];
@@ -3058,6 +3073,7 @@
         if (!nutzer() || !geladenFuer) return null;
         if (rotMerker && autoBoxRot && rotMerker.stand === boxenStand && rotMerker.manifest === manifestDaten
             && rotMerker.fenster === formatFenster) return autoBoxRot;
+        if (!manifestDaten) return null;
         const kontext = formatKontext();
         if (!kontext || !kontext.legalBekannt) return null;
         const alle = [];

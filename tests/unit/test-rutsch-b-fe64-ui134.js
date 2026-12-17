@@ -62,7 +62,7 @@ describe('FE-64: Artwork festlegen zaehlt nicht als vorhanden', () => {
         assert.match(QUELLE, /druckeSetzen\(b, fenster\.kartenId, neu\)/);
         assert.match(QUELLE, /artworkSetzen\(b, fenster\.kartenId, schonGewaehlt \? null : x\)/);
         assert.match(QUELLE, /ArchetypBox\._artwork\(/);
-        assert.match(QUELLE, /const bildUrl = \(art && art\.bild\) \|\| k\.bild;/);
+        assert.match(QUELLE, /const bildUrl = \(art && art\.bild\) \|\| \(oben && oben\.id !== k\.id && druckBild\(oben\)\) \|\| k\.bild;/);
         assert.match(QUELLE, /abx\.artworkZeile/);
     });
 });

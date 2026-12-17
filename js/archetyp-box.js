@@ -1841,7 +1841,7 @@
     const Logik = {
         auswahlUmfang: auswahlUmfang,
         deckzeilenAus: deckzeilenAus,
-        istBasisEnergie: istBasisEnergie, groessteAnzahl: groessteAnzahl, standardEintraege: standardEintraege, basisEnergieNummer: basisEnergieNummer, BASIS_ENERGIE_SVE: BASIS_ENERGIE_SVE, artVon: artVon, markenVonKarte: markenVonKarte, istSpielbox: istSpielbox, spielboxBefuellen: spielboxBefuellen, spielboxAbgleichen: spielboxAbgleichen, istAutoSpielbox: istAutoSpielbox, SPIELBOX_AUTO_ID: SPIELBOX_AUTO_ID, SPIELBOX_ROT_ID: SPIELBOX_ROT_ID, istRotSpielbox: istRotSpielbox, rotierteEintraege: rotierteEintraege, ALLE_ROTIERT: ALLE_ROTIERT, SPIELBOX_NAME: SPIELBOX_NAME, preisVon: preisVon, markenIndex: markenIndex, KOPIEN_MAX: KOPIEN_MAX, ALLE_KARTEN: ALLE_KARTEN,
+        istBasisEnergie: istBasisEnergie, groessteAnzahl: groessteAnzahl, standardEintraege: standardEintraege, basisEnergieNummer: basisEnergieNummer, BASIS_ENERGIE_SVE: BASIS_ENERGIE_SVE, artVon: artVon, markenVonKarte: markenVonKarte, istSpielbox: istSpielbox, spielboxBefuellen: spielboxBefuellen, spielboxAbgleichen: spielboxAbgleichen, istAutoSpielbox: istAutoSpielbox, SPIELBOX_AUTO_ID: SPIELBOX_AUTO_ID, SPIELBOX_ROT_ID: SPIELBOX_ROT_ID, istRotSpielbox: istRotSpielbox, rotierteEintraege: rotierteEintraege, ALLE_ROTIERT: ALLE_ROTIERT, raritaetRang: raritaetRang, druckeNachRaritaet: druckeNachRaritaet, hoechsterDruck: hoechsterDruck, druckVariante: druckVariante, SPIELBOX_NAME: SPIELBOX_NAME, preisVon: preisVon, markenIndex: markenIndex, KOPIEN_MAX: KOPIEN_MAX, ALLE_KARTEN: ALLE_KARTEN,
         kartenId, gleicheKarte, neueBox, abgleichen, rubriken, zaehlen, proxyListe,
         statusSetzen, drinSetzen, auffuellen, reinlegen, zusammenfassen, verschiedeneKarten, sammlungsBedarf, druckeSetzen, artworkSetzen, drin, normiert, gefordertVon, umfang, anzeigeName,
         manuellHinzufuegen, neueEigeneBox, istEigen, zusatzVon, boxArchetypen, zusatzSetzen, frischeZusammenlegen, verwaisteWeg, zusatzTreffer, deckzeilenLesen, listeEinlegen, namenVertragen, entfernen, wiederAufnehmen, draussenLassen, filterPasst, sortieren, suchePasst, druckVariante, ELEMENTE, reverseMoeglich, artName, entwicklungsFamilie, bestandSumme, variantenName, variantenZeilen, teileKappen,
@@ -2765,7 +2765,58 @@
         return '';
     }
 
+    /*
+     * FE-100 (Hausi 17.12.2026): die Spielbox zeigt standardmaessig den
+     * Print mit der hoechsten Raritaet, der in der Box liegt; „Alle Prints“
+     * zeigt jeden Print als eigene Kachel (Entwurf A). Raritaet aus der
+     * Kartendatenbank (Set, Nummer); unbekannt = 0. Gleich hoch: Reihenfolge
+     * der Box bleibt. Ein von Hand festgelegtes Artwork geht vor.
+     */
+    // als Funktion: die Logik wird auch ohne Oberflaeche (Tests) aufgerufen, bevor diese Zeile laeuft
+    function raritaetTabelle() { return { 'Common': 1, 'Uncommon': 2, 'Rare': 3, 'Promo': 4, 'Holo Rare': 5,
+        'Double Rare': 6, 'Triple Rare': 6, 'Radiant Rare': 6, 'Ultra Rare': 7, 'Character Holo Rare': 7,
+        'Shiny Rare': 7, 'Amazing Rare': 7, 'Art Rare': 8, 'Character Super Rare': 8, 'Shiny Ultra Rare': 9,
+        'Rainbow Rare': 9, 'Special Art Rare': 10, 'Secret Rare': 11 }; }
+    function raritaetRang(seltenheit) { return raritaetTabelle()[String(seltenheit || '').trim()] || 0; }
+    function druckeNachRaritaet(k, raritaetVon) {
+        const von = raritaetVon || function (d) { const r = rec(d.set, d.number); return r && r.rarity; };
+        return ((k && k.drucke) || []).filter(function (d) { return nullBis(d.n) > 0; })
+            .map(function (d, i) { return { d: d, i: i, r: raritaetRang(von(d)) }; })
+            .sort(function (a, b) { return b.r - a.r || a.i - b.i; })
+            .map(function (x) { return x.d; });
+    }
+    function hoechsterDruck(k, raritaetVon) { return druckeNachRaritaet(k, raritaetVon)[0] || null; }
+    function druckBild(d) { const r = rec(d.set, d.number); return (r && r.image_url) || d.bild || ''; }
+
+    /** FE-100: eine Kachel fuer EINEN Print einer Karte (Ansicht „Alle Prints“). */
+    function druckKachel(eintrag) {
+        const b = eintrag.box;
+        const k = eintrag.k;
+        const d = eintrag.druck;
+        const arg = '\'' + esc(b.id) + '\',\'' + esc(k.id) + '\',\'' + esc(d.id) + '\'';
+        const bildUrl = druckBild(d);
+        const bild = bildUrl
+            ? '<img src="' + esc(bildUrl) + '" alt="' + esc(k.name) + '" loading="lazy" referrerpolicy="no-referrer">'
+            : '<div class="abx-kein-bild">' + esc(d.set + ' ' + d.number) + '</div>';
+        const r = rec(d.set, d.number);
+        return '<div class="abx-karte abx-karte-druck abx-karte-' + (STATUS.indexOf(k.status) >= 0 ? k.status : 'fehlt') + '" data-karte="' + esc(k.id) + '" data-druck="' + esc(d.id) + '" data-box="' + esc(b.id) + '">'
+            + '<div class="abx-bild">' + bild + '<span class="abx-anzahl is-voll" title="' + esc(tx('abx.anzahlDruckTitel', null, 'Kopien dieses Prints in der Box')) + '">' + esc(nullBis(d.n)) + '</span></div>'
+            + '<div class="abx-text">' + nameHtml(k)
+            + '<div class="abx-druck"><span>' + esc(d.set + ' ' + d.number) + '</span>' + legalMarke(k) + '</div>'
+            + (r && r.rarity ? '<div class="abx-formatzeile">' + esc(r.rarity) + '</div>' : '') + '</div>'
+            + '<div class="abx-zeile2">'
+            + '<button type="button" class="abx-mini" onclick="ArchetypBox.druckAnzahl(' + arg + ',-1)" aria-label="'
+            + esc(tx('abx.wenigerAria', null, 'Eine Kopie weniger')) + '">−</button>'
+            + '<button type="button" class="abx-mini" onclick="ArchetypBox.druckAnzahl(' + arg + ',1)" aria-label="'
+            + esc(tx('abx.mehrAria', null, 'Eine Kopie mehr')) + '">+</button>'
+            + '<button type="button" class="abx-mini abx-drucke-btn" onclick="ArchetypBox.druckeOeffnen(\'' + esc(b.id) + '\',\'' + esc(k.id) + '\')" title="'
+            + esc(tx('abx.druckeTitel', null, 'Prints: welcher Print wie oft in der Box liegt')) + '" aria-label="'
+            + esc(tx('abx.druckeTitel', null, 'Prints: welcher Print wie oft in der Box liegt')) + '">★</button>'
+            + '</div></div>';
+    }
+
     function kachel(eintrag, mitBoxName) {
+        if (eintrag.druck) return druckKachel(eintrag);
         const b = eintrag.box;
         const k = eintrag.k;
         const status = STATUS.indexOf(k.status) >= 0 ? k.status : 'fehlt';
@@ -2786,7 +2837,8 @@
         }).join('');
         // FE-64: ein festgelegtes Artwork zeigt sein Bild; der Status bleibt davon unberuehrt.
         const art = k.artwork && k.artwork.id ? k.artwork : null;
-        const bildUrl = (art && art.bild) || k.bild;
+        const oben = !art && eintrag.hoechste ? hoechsterDruck(k) : null;
+        const bildUrl = (art && art.bild) || (oben && oben.id !== k.id && druckBild(oben)) || k.bild;
         const bild = bildUrl
             ? '<img src="' + esc(bildUrl) + '" alt="' + esc(k.name) + '" loading="lazy" referrerpolicy="no-referrer">'
             : '<div class="abx-kein-bild">' + esc(k.set + ' ' + k.number) + '</div>';
@@ -2820,7 +2872,7 @@
             + '<div class="abx-bild">' + bild + sollKnopf + herz + drinPlakette
             + (marken.length ? '<div class="abx-marken">' + marken.join('') + '</div>' : '') + '</div>'
             + '<div class="abx-text">' + boxZeile + nameHtml(k)
-            + '<div class="abx-druck"><span>' + esc(k.set + ' ' + k.number) + druckZusatz + '</span>' + legalMarke(k) + anteil + '</div>'
+            + '<div class="abx-druck"><span>' + esc(oben && oben.id !== k.id ? oben.set + ' ' + oben.number : k.set + ' ' + k.number) + druckZusatz + '</span>' + legalMarke(k) + anteil + '</div>'
             + artZeile
             + (eintrag.formatZeile ? '<div class="abx-formatzeile">' + esc(eintrag.formatZeile) + '</div>' : '') + sammlungZeile(bestand) + '</div>'
             + '<div class="abx-segmente" role="group" aria-label="' + esc(tx('abx.statusAria', null, 'Status in der Box')) + '">' + knoepfe + '</div>'
@@ -2838,7 +2890,31 @@
             + '</div></div>';
     }
 
+    function spielboxKacheln(eintraege) {
+        if (ansicht.prints === 'alle') {
+            const aus = [];
+            eintraege.forEach(function (e) {
+                const ds = druckeNachRaritaet(e.k);
+                if (!ds.length) { aus.push(e); return; }
+                ds.forEach(function (d) { aus.push(Object.assign({}, e, { druck: d })); });
+            });
+            return aus;
+        }
+        return eintraege.map(function (e) { return Object.assign({}, e, { hoechste: true }); });
+    }
+    function printsUmschalter() {
+        const alle = ansicht.prints === 'alle';
+        const knopf = function (wert, text, an) {
+            return '<button type="button" class="abx-seg' + (an ? ' is-active' : '') + '" aria-pressed="' + (an ? 'true' : 'false')
+                + '" onclick="ArchetypBox.ansicht(\'prints\',\'' + wert + '\')">' + esc(text) + '</button>';
+        };
+        return '<div class="abx-segmente abx-prints-umschalter" role="group" aria-label="' + esc(tx('abx.printsAria', null, 'Welche Prints zeigen')) + '">'
+            + knopf('hoechste', tx('abx.printsHoechste', null, 'Höchste Rarität'), !alle)
+            + knopf('alle', tx('abx.printsAlle', null, 'Alle Prints'), alle) + '</div>';
+    }
+
     function rubrik(schluessel, titel, eintraege, mitBoxName) {
+        if (spielboxRubrik) eintraege = spielboxKacheln(eintraege);
         return '<section class="abx-rubrik abx-rubrik-' + schluessel + '">'
             + '<div class="abx-rubrik-kopf"><h3>' + esc(titel) + ' <span class="abx-rubrik-zahl">' + eintraege.length + '</span></h3></div>'
             + (eintraege.length
@@ -3242,10 +3318,12 @@
                 + gruppenRubrik('raus', tx('abx.rubrikRaus', null, 'Noch raussuchen'), raus)
                 + gruppenRubrik('fertig', tx('abx.rubrikFertig', null, 'Überall drin'), fertig);
         } else {
-            hauptteil = summe
+            spielboxRubrik = !!spielboxJetzt;
+            hauptteil = summe + (spielboxJetzt ? printsUmschalter() : '')
                 + rubrik('fehlt', tx('abx.rubrikFehlt', null, 'Noch nicht in der Box'), r.fehlt, mitBoxName)
                 + rubrik('original', tx('abx.rubrikOriginal', null, 'Schon drin (Original)'), r.original, mitBoxName)
                 + rubrik('proxy', tx('abx.rubrikProxy', null, 'Als Proxy drin'), r.proxy, mitBoxName);
+            spielboxRubrik = false;
         }
         // N-23 (07.10.2026): eine leere Box zeigte alle Filter und dreimal „Keine Karten.“ —
         // jetzt nur der Weg hinein (Deckliste einfuegen, Karte von Hand).
@@ -3258,6 +3336,8 @@
         wurzel.innerHTML = kopf + hinweis + aktionen + eigeneBoxBlock() + erg + liste + suche + (alleKarten ? '' : wiederBereich(gewaehlt, mitBoxName))
             + (leereBox ? '' : filterLeiste(kontext, ohneFormate, gewaehlt, mitBoxName && !alleKarten) + umfangZeile) + hauptteil;
     }
+
+    let spielboxRubrik = false;
 
     function boxVon(boxId) {
         if (autoBox && autoBox.id === boxId) return autoBox;
@@ -3283,6 +3363,21 @@
             const k = (b.karten || []).find(function (x) { return x.id === id; });
             if (!k) return b;
             return drinSetzen(b, id, drin(k) + delta);
+        });
+    }
+
+    /** FE-100: −/+ auf einer Print-Kachel aendert nur diesen Print (zuerst Normal, sonst Reverse). */
+    function druckAnzahl(boxId, id, druckId, delta) {
+        aendern(boxId, function (b) {
+            const k = (b.karten || []).find(function (x) { return x.id === id; });
+            if (!k) return b;
+            const liste = (normiert(k).drucke || []);
+            const i = liste.findIndex(function (d) { return d.id === druckId; });
+            if (i < 0) return b;
+            const d = liste[i];
+            const normal = nullBis(d.n) - nullBis(d.r) - variantenSumme(d.v);
+            const art = delta < 0 && normal <= 0 && nullBis(d.r) > 0 ? 'r' : 'n';
+            return druckeSetzen(b, id, druckVariante(liste, i, art, delta));
         });
     }
 
@@ -4400,6 +4495,7 @@
         waehlen: waehlen,
         status: status,
         anzahl: anzahl,
+        druckAnzahl: druckAnzahl,
         auffuellen: fuellen,
         wunsch: wunsch,
         kopieren: kopieren,

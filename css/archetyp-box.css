@@ -457,3 +457,8 @@
     border: 1px solid var(--line); border-radius: var(--r-md); background: var(--surface-1); }
 .abx-umzug-text { flex: 1 1 260px; margin: 0; font-size: var(--fs-sm); color: var(--ink); }
 .abx-umgezogen { margin: var(--s-1) 0; font-size: var(--fs-xs); color: var(--ink-3); }
+.abx-umzug-karten { display: flex; flex-wrap: wrap; gap: var(--s-2); flex-basis: 100%; }
+.abx-umzug-karte { display: flex; gap: var(--s-2); align-items: center; min-width: 0; max-width: 260px; font-size: var(--fs-xs); color: var(--ink-2); }
+.abx-umzug-karte img { width: 48px; aspect-ratio: 63 / 88; object-fit: cover; border-radius: 4px; flex: none; }
+.abx-umzug-karte b { color: var(--ink); }
+.abx-umzug-mehr { align-self: center; font-size: var(--fs-sm); color: var(--ink-3); }

@@ -451,3 +451,9 @@
 .abx-fenster-text .abx-artwork-btn:hover { color: var(--ink); border-color: var(--ink-3); }
 .abx-fenster-text .abx-artwork-btn.is-an { border-color: var(--brand); color: var(--brand-ink); }
 .abx-artwork-zeile { color: var(--brand-ink); font-size: var(--fs-xs); font-weight: 600; }
+
+/* FE-108: Hinweis „Umziehen“ in den Spielboxen */
+.abx-umzug { display: flex; flex-wrap: wrap; gap: var(--s-2); align-items: center; margin: var(--s-2) 0; padding: var(--s-2) var(--s-3);
+    border: 1px solid var(--line); border-radius: var(--r-md); background: var(--surface-1); }
+.abx-umzug-text { flex: 1 1 260px; margin: 0; font-size: var(--fs-sm); color: var(--ink); }
+.abx-umgezogen { margin: var(--s-1) 0; font-size: var(--fs-xs); color: var(--ink-3); }

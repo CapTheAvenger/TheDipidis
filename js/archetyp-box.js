@@ -1659,6 +1659,7 @@
     /** Virtuelle Box "Alle Karten" (Hausi, 03.10.2026): kein gespeicherter Eintrag, nur eine Ansicht. */
     const ALLE_KARTEN = '__alle_karten__';
     const ALLE_ROTIERT = '__alle_rotiert__';   // FE-99: Chip der Spielbox mit den rotierten Karten
+    const ALLE_LEGAL = '__alle_legal__';       // FE-108: Chip „Legal · nicht im Meta“
 
     /**
      * Basis-Energien haben viele Drucke (SVE, MEE, Jubilaeums-Drucke ...); in der
@@ -1719,22 +1720,42 @@
      * raten). Ohne Formatdaten bleibt die Liste leer. Liefert die Eintraege und
      * die Zahl der beteiligten Boxen.
      */
-    function standardEintraege(eintraege, kontext) {
+    function standardEintraege(eintraege, kontext, art) {
         const c = kontext || {};
-        const stufen = new Map();
         const boxen = new Set();
+        const nurLegal = art === 'legal';
         const aus = (eintraege || []).filter(function (e) {
             if (!e || !e.box || !e.k) return false;
             if (istSpielbox(e.box)) return false;   // FE-54: die Spielbox ist das Ziel, nie die Quelle
-            if (!stufen.has(e.box)) stufen.set(e.box, boxStufe(e.box, c));
-            const st = stufen.get(e.box);
-            if (st !== 'gespielt' && st !== 'legal' && st !== 'eigen') return false;
+            // FE-104/FE-108 (Hausi 17.12.2026): JEDE Box liefert, auch graue und eigene —
+            // die Stufe der Box zaehlt nicht, nur die Karte.
             if (!c.legalBekannt || typeof c.legal !== 'function') return false;
             if (c.legal(e.k) !== true) return false;
+            // FE-108: Spielbox = im aktuellen Meta gespielt, „Legal · nicht im Meta“ = der Rest.
+            // Ohne Meta-Daten: Spielbox wie bisher (alle legalen), die Legal-Box leer.
+            const meta = typeof c.imMeta === 'function' ? c.imMeta(e.k) : null;
+            if (nurLegal ? meta !== false : meta === false) return false;
             boxen.add(e.box.id);
             return true;
         });
         return { eintraege: aus, boxen: boxen.size };
+    }
+    function legalEintraege(eintraege, kontext) { return standardEintraege(eintraege, kontext, 'legal'); }
+    /** FE-108: Kennungen (Set-Nummer) aller Drucke, die in einer Turnierliste stehen, aus einer CSV (;-getrennt). */
+    function metaIdsAusCsv(text, ziel) {
+        const aus = ziel || new Set();
+        const zeilen = String(text || '').replace(/^\uFEFF/, '').split(/\r?\n/);
+        if (!zeilen.length) return aus;
+        const kopf = zeilen[0].split(';');
+        const iSet = kopf.indexOf('set_code');
+        const iNr = kopf.indexOf('set_number');
+        if (iSet < 0 || iNr < 0) return aus;
+        for (let i = 1; i < zeilen.length; i++) {
+            const t = zeilen[i].split(';');
+            const id = kartenId(t[iSet], t[iNr]);
+            if (id) aus.add(id);
+        }
+        return aus;
     }
 
     /**
@@ -1793,6 +1814,29 @@
     const SPIELBOX_ROT_ID = 'spielbox-rotiert';
     const SPIELBOX_ROT_NAME = 'Spielbox Rotiert';
     function istRotSpielbox(box) { return !!(box && box.id === SPIELBOX_ROT_ID && istAutoSpielbox(box)); }
+    const SPIELBOX_LEGAL_ID = 'spielbox-legal';
+    const SPIELBOX_LEGAL_NAME = 'Legal · nicht im Meta';
+    function istLegalSpielbox(box) { return !!(box && box.id === SPIELBOX_LEGAL_ID && istAutoSpielbox(box)); }
+    /**
+     * FE-108 (Hausi 17.12.2026): eingepackte Karten einer Auto-Spielbox, die laut
+     * Abgleich nicht mehr hierher gehoeren (inDaten === false), und wohin sie
+     * gehoeren. ziel = 'meta' | 'legal' | 'rot' | null (unbekannt).
+     */
+    function umzugsKandidaten(box, kontext) {
+        const c = kontext || {};
+        return ((box && box.karten) || []).map(normiert).filter(function (k) {
+            return k.inDaten === false && (drin(k) > 0 || (k.status || 'fehlt') !== 'fehlt');
+        }).map(function (k) {
+            let ziel = null;
+            const l = typeof c.legal === 'function' ? c.legal(k) : null;
+            if (l === false) ziel = 'rot';
+            else if (l === true) {
+                const m = typeof c.imMeta === 'function' ? c.imMeta(k) : null;
+                ziel = m === true ? 'meta' : (m === false ? 'legal' : null);
+            }
+            return { k: k, ziel: ziel };
+        });
+    }
     function rotierteEintraege(eintraege, kontext) {
         const c = kontext || {};
         const boxen = new Set();
@@ -1861,6 +1905,8 @@
         if (raus.length) geaendert = true;
         const box = Object.assign({}, basis, { karten: karten, id: zielId });
         if (geaendert) box.aktualisiert = heute;
+        // FE-108: nicht eingepackte Karten ziehen automatisch um — die Zahl steht im Kopf.
+        if (auto && raus.length) box.umgezogen = { am: heute, n: raus.length };
         if (JSON.stringify(box).length > BOX_BYTES_MAX) return { box: auto || null, hinzu: [], raus: [], geaendert: false, zuGross: true };
         return { box: box, hinzu: hinzu, raus: raus, geaendert: geaendert, zuGross: false };
     }
@@ -1868,7 +1914,9 @@
     const Logik = {
         auswahlUmfang: auswahlUmfang,
         deckzeilenAus: deckzeilenAus,
-        istBasisEnergie: istBasisEnergie, groessteAnzahl: groessteAnzahl, standardEintraege: standardEintraege, basisEnergieNummer: basisEnergieNummer, BASIS_ENERGIE_SVE: BASIS_ENERGIE_SVE, artVon: artVon, markenVonKarte: markenVonKarte, istSpielbox: istSpielbox, spielboxBefuellen: spielboxBefuellen, spielboxAbgleichen: spielboxAbgleichen, istAutoSpielbox: istAutoSpielbox, SPIELBOX_AUTO_ID: SPIELBOX_AUTO_ID, SPIELBOX_ROT_ID: SPIELBOX_ROT_ID, istRotSpielbox: istRotSpielbox, rotierteEintraege: rotierteEintraege, ALLE_ROTIERT: ALLE_ROTIERT, raritaetRang: raritaetRang, druckeNachRaritaet: druckeNachRaritaet, hoechsterDruck: hoechsterDruck, druckVariante: druckVariante, SPIELBOX_NAME: SPIELBOX_NAME, preisVon: preisVon, markenIndex: markenIndex, KOPIEN_MAX: KOPIEN_MAX, ALLE_KARTEN: ALLE_KARTEN,
+        istBasisEnergie: istBasisEnergie, groessteAnzahl: groessteAnzahl, standardEintraege: standardEintraege,
+        legalEintraege: legalEintraege, metaIdsAusCsv: metaIdsAusCsv, umzugsKandidaten: umzugsKandidaten,
+        SPIELBOX_LEGAL_ID: SPIELBOX_LEGAL_ID, istLegalSpielbox: istLegalSpielbox, ALLE_LEGAL: ALLE_LEGAL, basisEnergieNummer: basisEnergieNummer, BASIS_ENERGIE_SVE: BASIS_ENERGIE_SVE, artVon: artVon, markenVonKarte: markenVonKarte, istSpielbox: istSpielbox, spielboxBefuellen: spielboxBefuellen, spielboxAbgleichen: spielboxAbgleichen, istAutoSpielbox: istAutoSpielbox, SPIELBOX_AUTO_ID: SPIELBOX_AUTO_ID, SPIELBOX_ROT_ID: SPIELBOX_ROT_ID, istRotSpielbox: istRotSpielbox, rotierteEintraege: rotierteEintraege, ALLE_ROTIERT: ALLE_ROTIERT, raritaetRang: raritaetRang, druckeNachRaritaet: druckeNachRaritaet, hoechsterDruck: hoechsterDruck, druckVariante: druckVariante, SPIELBOX_NAME: SPIELBOX_NAME, preisVon: preisVon, markenIndex: markenIndex, KOPIEN_MAX: KOPIEN_MAX, ALLE_KARTEN: ALLE_KARTEN,
         kartenId, gleicheKarte, neueBox, abgleichen, rubriken, zaehlen, proxyListe,
         statusSetzen, drinSetzen, auffuellen, reinlegen, zusammenfassen, verschiedeneKarten, sammlungsBedarf, druckeSetzen, artworkSetzen, drin, normiert, gefordertVon, umfang, anzeigeName,
         manuellHinzufuegen, neueEigeneBox, istEigen, zusatzVon, boxArchetypen, zusatzSetzen, frischeZusammenlegen, verwaisteWeg, zusatzTreffer, deckzeilenLesen, listeEinlegen, namenVertragen, entfernen, wiederAufnehmen, draussenLassen, filterPasst, sortieren, suchePasst, druckVariante, ELEMENTE, reverseMoeglich, artName, entwicklungsFamilie, bestandSumme, variantenName, variantenZeilen, teileKappen,
@@ -1944,6 +1992,8 @@
     let boxenStand = 0;        // FE-96: zaehlt jede Aenderung an `boxen` (Merker der Spielbox)
     let autoBox = null;        // FE-63: die Spielbox hinter "Alle Standard-Karten" (nie in `boxen`)
     let autoBoxRot = null;     // FE-99: die Spielbox mit den rotierten Karten (nie in `boxen`)
+    let autoBoxLegal = null;   // FE-108: „Legal · nicht im Meta“ (nie in `boxen`)
+    let metaIds = null;        // FE-108: Kennungen aller im aktuellen Meta gespielten Drucke
     let geladenFuer = null;    // uid, fuer die `boxen` gilt
     let ladeLauf = null;
     let aktiveId = null;
@@ -1962,7 +2012,7 @@
 
     function spiegelSchreiben() {
         if (!geladenFuer) return;
-        try { localStorage.setItem(SPIEGEL_SCHLUESSEL + ':' + geladenFuer, JSON.stringify(boxen.concat([autoBox, autoBoxRot].filter(Boolean)))); }
+        try { localStorage.setItem(SPIEGEL_SCHLUESSEL + ':' + geladenFuer, JSON.stringify(boxen.concat([autoBox, autoBoxLegal, autoBoxRot].filter(Boolean)))); }
         catch (_) { /* voll oder gesperrt */ }
         // UI-55: die Haken in der Archetyp-Auswahl folgen jeder Aenderung der Boxen.
         if (typeof window._pmBoxMarkenAktualisieren === 'function') {
@@ -1972,7 +2022,7 @@
 
     async function laden(erzwingen) {
         const u = nutzer();
-        if (!u) { boxen = []; boxenStand++; autoBox = null; autoBoxRot = null; geladenFuer = null; return boxen; }
+        if (!u) { boxen = []; boxenStand++; autoBox = null; autoBoxRot = null; autoBoxLegal = null; geladenFuer = null; return boxen; }
         if (geladenFuer === u.uid && !erzwingen) return boxen;
         if (ladeLauf) return ladeLauf;
         ladeLauf = (async function () {
@@ -1991,8 +2041,9 @@
                 geladenFuer = u.uid;
             }
             // FE-63: die automatische Spielbox ist keine Box in der Liste, nur die Haken hinter der Ansicht.
-            autoBox = boxen.find(function (b) { return istAutoSpielbox(b) && !istRotSpielbox(b); }) || null;
+            autoBox = boxen.find(function (b) { return istAutoSpielbox(b) && !istRotSpielbox(b) && !istLegalSpielbox(b); }) || null;
             autoBoxRot = boxen.find(istRotSpielbox) || null;
+            autoBoxLegal = boxen.find(istLegalSpielbox) || null;
             boxen = boxen.filter(function (b) { return !istAutoSpielbox(b); });
             boxenStand++;
             boxen.sort(function (a, b) { return nameVon(a).localeCompare(nameVon(b)); });
@@ -2004,6 +2055,7 @@
     /** Schreiben: sofort in der Liste, im Hintergrund ins Konto. Fehler werden gemeldet. */
     function schreiben(box) {
         if (istRotSpielbox(box)) autoBoxRot = box;
+        else if (istLegalSpielbox(box)) autoBoxLegal = box;
         else if (istAutoSpielbox(box)) autoBox = box;
         else {
             const i = boxen.findIndex(function (b) { return b.id === box.id; });
@@ -2500,6 +2552,31 @@
         formatFenster = erg[1];
         if (!markenDaten) markenDaten = await jsonHolen('regulation_marks.json');
         manifestDatum = neuestesDatumImManifest(manifestDaten);
+        if (!metaIds) metaIds = await metaIdsHolen();
+    }
+    /**
+     * FE-108: „im aktuellen Meta“ = der Druck steht in einer Turnierliste des
+     * aktuellen Meta (Meta Live + Meta Play!, current_meta_card_data.csv) oder des
+     * neuesten Formats mit Turnierdaten (dessen Stueck aus dem Manifest).
+     * Verbunden ueber (Set, Nummer), nie ueber den Namen. Fehlt beides: null.
+     */
+    async function textHolen(datei) {
+        try {
+            const basis = (typeof BASE_PATH !== 'undefined') ? BASE_PATH : './data/';
+            const r = await fetch(basis + datei + '?t=' + Date.now());
+            return r.ok ? await r.text() : null;
+        } catch (_) { return null; }
+    }
+    async function metaIdsHolen() {
+        const reihe = formateNachDatum(manifestDaten);
+        const keys = (manifestDaten && manifestDaten.meta_keys) || [];
+        const chunks = (manifestDaten && manifestDaten.chunks) || [];
+        const i = reihe[0] ? keys.indexOf(reihe[0].key) : -1;
+        const dateien = ['current_meta_card_data.csv'].concat(i >= 0 && chunks[i] ? [chunks[i]] : []);
+        const texte = await Promise.all(dateien.map(textHolen));
+        const ids = new Set();
+        texte.forEach(function (t) { if (t) metaIdsAusCsv(t, ids); });
+        return ids.size ? ids : null;
     }
 
     /** Kontext fuer formatPasst: welche Formate "aktuell"/"vorher" sind und was legal ist. */
@@ -2531,6 +2608,12 @@
             vorBlock: vorBlock || null,
             fensterSet: fw.current_set || null,
             legalBekannt: !!jetzt,
+            metaBekannt: !!(metaIds && metaIds.size),
+            imMeta: function (k) {
+                if (!metaIds || !metaIds.size) return null;
+                if (istBasisEnergie(k)) return true;   // Basis-Energie gehoert immer in die Spielbox
+                return ids(k).some(function (id) { const t = String(id).split('-'); return metaIds.has(kartenId(t[0], t.slice(1).join('-'))); });
+            },
             legal: function (k) {
                 const e = energieRegel(k);
                 return e !== null ? e : druckLegal(ids(k), jetzt, anteilIn(k, reihe[0] && reihe[0].key) > 0, markeJetzt);
@@ -2764,8 +2847,18 @@
                 tx('abx.chipAlleKarten', { karten: ru.karten, stueck: ru.stueck, max: KOPIEN_MAX }, '{karten} Karten · {stueck} Stück'),
                 tx('abx.rotChipZeile', { max: KOPIEN_MAX }, 'nicht mehr Standard-legal, aus allen Boxen, höchstens {max} je Karte')]);
         }
+        let legalChip = '';
+        if (boxen.length > 1 && kontext && kontext.legalBekannt && kontext.metaBekannt) {
+            const alleL = [];
+            boxen.forEach(function (b) { (b.karten || []).forEach(function (roh) { alleL.push({ box: b, k: normiert(roh) }); }); });
+            const lk = groessteAnzahl(legalEintraege(alleL, kontext).eintraege, einheitsEnergie);
+            const lu = auswahlUmfang(lk.map(function (g) { return g.k; }));
+            if (lu.karten) legalChip = chip(ALLE_LEGAL, tx('abx.legalChip', null, 'Legal · nicht im Meta'), { karten: lu.karten, stueck: lu.stueck }, null, null, [
+                tx('abx.chipAlleKarten', { karten: lu.karten, stueck: lu.stueck, max: KOPIEN_MAX }, '{karten} Karten · {stueck} Stück'),
+                tx('abx.legalChipZeile', { max: KOPIEN_MAX }, 'legal, im aktuellen Meta nicht gespielt, aus allen Boxen, höchstens {max} je Karte')]);
+        }
         leiste.innerHTML = '<div class="abx-leiste-fest">' + (boxen.length > 1 ? chip(null, tx('abx.alleBoxen', null, 'Alle Boxen'), alle) : '')
-            + alleKartenChip + rotChip + '</div>' + gruppenHtml;
+            + alleKartenChip + legalChip + rotChip + '</div>' + gruppenHtml;
     }
 
     /** Einheitsdruck einer Basis-Energie als Box-Eintrag (SVE, siehe BASIS_ENERGIE_SVE), sonst null. */
@@ -3143,19 +3236,37 @@
         if (!nutzer() || !geladenFuer) return null;
         // FE-96: dieselben Boxen, dieselben Formatdaten -> dieselbe Spielbox (nicht je Klick neu rechnen).
         if (spielboxMerker && autoBox && spielboxMerker.stand === boxenStand && spielboxMerker.manifest === manifestDaten
-            && spielboxMerker.fenster === formatFenster) return autoBox;
+            && spielboxMerker.fenster === formatFenster && spielboxMerker.meta === metaIds) return autoBox;
         // Notfall 17.12.2026: ohne Manifest ist keine Box „gespielt“ -> die Liste waere zu kurz.
         if (!manifestDaten) return null;
         const kontext = formatKontext();
-        if (!kontext || !kontext.legalBekannt) return null;
+        if (!kontext || !kontext.legalBekannt || !kontext.metaBekannt) return null;   // FE-108: ohne Meta-Daten kein Abgleich
         const alle = [];
         boxen.forEach(function (b) { (b.karten || []).forEach(function (roh) { alle.push({ box: b, k: normiert(roh) }); }); });
         const ak = groessteAnzahl(standardEintraege(alle, kontext).eintraege, einheitsEnergie);
         const erg = spielboxAbgleichen(ak, autoBox, boxen.find(istSpielbox) || null, heuteIso());
         if (erg.zuGross) return null;
         if (erg.geaendert) schreiben(erg.box);
-        spielboxMerker = { stand: boxenStand, manifest: manifestDaten, fenster: formatFenster };
+        spielboxMerker = { stand: boxenStand, manifest: manifestDaten, fenster: formatFenster, meta: metaIds };
         return autoBox;
+    }
+
+    let legalMerker = null;
+    function legalBereitstellen() {
+        if (!nutzer() || !geladenFuer) return null;
+        if (legalMerker && autoBoxLegal && legalMerker.stand === boxenStand && legalMerker.manifest === manifestDaten
+            && legalMerker.fenster === formatFenster && legalMerker.meta === metaIds) return autoBoxLegal;
+        if (!manifestDaten) return null;
+        const kontext = formatKontext();
+        if (!kontext || !kontext.legalBekannt || !kontext.metaBekannt) return null;
+        const alle = [];
+        boxen.forEach(function (b) { (b.karten || []).forEach(function (roh) { alle.push({ box: b, k: normiert(roh) }); }); });
+        const ak = groessteAnzahl(legalEintraege(alle, kontext).eintraege, einheitsEnergie);
+        const erg = spielboxAbgleichen(ak, autoBoxLegal, null, heuteIso(), { id: SPIELBOX_LEGAL_ID, name: SPIELBOX_LEGAL_NAME });
+        if (erg.zuGross) return null;
+        if (erg.geaendert) schreiben(erg.box);
+        legalMerker = { stand: boxenStand, manifest: manifestDaten, fenster: formatFenster, meta: metaIds };
+        return autoBoxLegal;
     }
 
     let rotMerker = null;
@@ -3190,8 +3301,9 @@
         // Eine Box gilt als gewaehlt, wenn es nur eine gibt oder eine angetippt wurde.
         // FE-63: "Alle Standard-Karten" ist die Spielbox — angemeldet mit Haken, sonst nur Ansicht.
         const rotAnsicht = aktiveId === ALLE_ROTIERT && boxen.length > 1;
-        const sbAnsicht = (aktiveId === ALLE_KARTEN || rotAnsicht) && boxen.length > 1;
-        const spielboxJetzt = rotAnsicht ? rotiertBereitstellen() : (sbAnsicht ? spielboxBereitstellen() : null);
+        const legalAnsicht = aktiveId === ALLE_LEGAL && boxen.length > 1;
+        const sbAnsicht = (aktiveId === ALLE_KARTEN || rotAnsicht || legalAnsicht) && boxen.length > 1;
+        const spielboxJetzt = rotAnsicht ? rotiertBereitstellen() : (legalAnsicht ? legalBereitstellen() : (sbAnsicht ? spielboxBereitstellen() : null));
         const eine = spielboxJetzt || (aktiveId ? boxen.find(function (b) { return b.id === aktiveId; }) : (boxen.length === 1 ? boxen[0] : null));
         const gewaehlt = eine ? [eine] : boxen.slice();
         const mitBoxName = !eine;
@@ -3208,7 +3320,7 @@
         let standardBoxen = 0;
         let standardGruppen = [];
         if (alleKarten) {
-            const st = rotAnsicht ? rotierteEintraege(eintraege, kontext) : standardEintraege(eintraege, kontext);
+            const st = rotAnsicht ? rotierteEintraege(eintraege, kontext) : (legalAnsicht ? legalEintraege(eintraege, kontext) : standardEintraege(eintraege, kontext));
             eintraege = st.eintraege;
             standardBoxen = st.boxen;
             standardGruppen = groessteAnzahl(st.eintraege, einheitsEnergie);   // ungefiltert: Grundlage der Spielbox
@@ -3253,14 +3365,18 @@
         const proxyKopien = r.proxy.reduce(function (a, e) { return a + drin(e.k); }, 0);
 
         let kopf;
-        if (rotAnsicht) {
+        if (legalAnsicht) {
+            kopf = '<div class="abx-kopf"><h3 class="abx-titel">' + esc(tx('abx.legalTitel', null, 'Legal · nicht im Meta')) + '</h3>'
+                + '<p class="abx-meta">' + esc(tx('abx.legalMeta', { max: KOPIEN_MAX },
+                    'Alle noch Standard-legalen Karten deiner Boxen, die im aktuellen Meta nicht gespielt werden — größte gespielte Anzahl (höchstens {max}), aktualisiert sich selbst.')) + '</p></div>';
+        } else if (rotAnsicht) {
             kopf = '<div class="abx-kopf"><h3 class="abx-titel">' + esc(tx('abx.rotTitel', null, 'Spielbox Rotiert')) + '</h3>'
                 + '<p class="abx-meta">' + esc(tx('abx.rotMeta', { max: KOPIEN_MAX },
                     'Alle nicht mehr Standard-legalen Karten deiner Boxen in der größten gespielten Anzahl (höchstens {max}) — aktualisiert sich selbst.')) + '</p></div>';
         } else if (spielboxJetzt) {
             kopf = '<div class="abx-kopf"><h3 class="abx-titel">' + esc(tx('abx.spielboxTitel', null, 'Spielbox')) + '</h3>'
                 + '<p class="abx-meta">' + esc(tx('abx.spielboxMeta', { max: KOPIEN_MAX },
-                    'Alle Standard-Karten deiner Boxen in der größten gespielten Anzahl (höchstens {max}) — aktualisiert sich selbst.')) + '</p></div>';
+                    'Alle legalen Karten deiner Boxen, die im aktuellen Meta gespielt werden, in der größten gespielten Anzahl (höchstens {max}) — aktualisiert sich selbst.')) + '</p></div>';
         } else if (eine) {
             kopf = '<div class="abx-kopf"><h3 class="abx-titel">' + esc(nameVon(eine)) + '</h3>'
                 + '<p class="abx-meta">' + esc(istEigen(eine)
@@ -3279,6 +3395,7 @@
             // Keine Namensliste mehr (Hausi, 03.10.2026: "viel zu viel Text"): die Chips oben nennen jede Box.
             kopf = '<div class="abx-kopf"><h3 class="abx-titel">' + esc(tx('abx.alleBoxen', null, 'Alle Boxen')) + '</h3></div>';
         }
+        if (spielboxJetzt) kopf += umzugsBand(spielboxJetzt, kontext);
         const alt = gewaehlt.filter(function (b) { return !istEigen(b) && neueDatenDa(b, manifestDatum); });
         const hinweis = alt.length
             ? '<p class="abx-neudaten">' + esc(eine
@@ -3369,9 +3486,69 @@
 
     let spielboxRubrik = false;
 
+    /* FE-108 (Hausi 17.12.2026): eingepackte Karten ziehen nie von selbst um —
+       ein Hinweis nennt sie, „Umziehen“ nimmt die Prints mit. Nicht eingepackte
+       ziehen beim Abgleich automatisch um; die Zahl steht hier. */
+    const ZIEL_CHIP = { meta: 'abx.spielboxChip', legal: 'abx.legalChip', rot: 'abx.rotChip' };
+    const ZIEL_NAME = { meta: 'Spielbox', legal: 'Legal · nicht im Meta', rot: 'Spielbox Rotiert' };
+    function umzugsBand(box, kontext) {
+        const liste = umzugsKandidaten(box, kontext).filter(function (u) { return u.ziel; });
+        let html = '';
+        if (liste.length) {
+            const namen = liste.slice(0, 6).map(function (u) { return kartenName(u.k) + ' ' + u.k.set + ' ' + u.k.number + ' → ' + tx(ZIEL_CHIP[u.ziel], null, ZIEL_NAME[u.ziel]); });
+            html += '<div class="abx-umzug" role="status"><p class="abx-umzug-text">'
+                + esc(liste.length === 1 ? tx('abx.umzugSatz1', null, 'Eine eingepackte Karte gehört jetzt in eine andere Spielbox:')
+                    : tx('abx.umzugSatz', { n: liste.length }, '{n} eingepackte Karten gehören jetzt in eine andere Spielbox:')) + ' '
+                + esc(namen.join(' · ') + (liste.length > 6 ? ' …' : '')) + '</p>'
+                + '<button type="button" class="btn btn-primary abx-umzug-btn" onclick="ArchetypBox.umziehen(\'' + esc(box.id) + '\')">'
+                + esc(tx('abx.umzugKnopf', { n: liste.length }, 'Umziehen ({n})')) + '</button></div>';
+        }
+        if (box.umgezogen && box.umgezogen.n) {
+            html += '<p class="abx-umgezogen">' + esc(tx('abx.umgezogen', { n: box.umgezogen.n, datum: datumLesbar(box.umgezogen.am) },
+                'Am {datum} automatisch umgezogen: {n} Karten, die noch nicht eingepackt waren.')) + '</p>';
+        }
+        return html;
+    }
+    function umziehen(vonId) {
+        const von = boxVon(vonId);
+        if (!von || !istAutoSpielbox(von)) return;
+        const kontext = formatKontext();
+        const ziele = { meta: spielboxBereitstellen(), legal: legalBereitstellen(), rot: rotiertBereitstellen() };
+        const liste = umzugsKandidaten(von, kontext).filter(function (u) { return u.ziel && ziele[u.ziel] && ziele[u.ziel].id !== von.id; });
+        if (!liste.length) return;
+        const geaendert = {};
+        let rest = (von.karten || []).map(normiert);
+        liste.forEach(function (u) {
+            const zb = geaendert[u.ziel] || Object.assign({}, ziele[u.ziel], { karten: (ziele[u.ziel].karten || []).map(normiert) });
+            const da = zb.karten.find(function (k) { return gleicheKarte(k, u.k); });
+            if (da) {
+                // Prints zusammenlegen, Status uebernehmen, wenn das Ziel noch „fehlt“
+                const drucke = (da.drucke || []).map(function (d) { return Object.assign({}, d); });
+                (u.k.drucke || []).forEach(function (d) {
+                    const gleich = drucke.find(function (x) { return x.id === d.id; });
+                    if (gleich) { gleich.n = nullBis(gleich.n) + nullBis(d.n); gleich.r = nullBis(gleich.r) + nullBis(d.r); }
+                    else drucke.push(Object.assign({}, d));
+                });
+                da.drucke = drucke;
+                if ((da.status || 'fehlt') === 'fehlt') da.status = u.k.status;
+                if (!da.artwork && u.k.artwork) da.artwork = Object.assign({}, u.k.artwork);
+            } else {
+                zb.karten.push(Object.assign({}, u.k, { inDaten: true }));
+            }
+            geaendert[u.ziel] = zb;
+            rest = rest.filter(function (k) { return !gleicheKarte(k, u.k); });
+        });
+        const heute = heuteIso();
+        Object.keys(geaendert).forEach(function (z) { schreiben(Object.assign(geaendert[z], { aktualisiert: heute })); });
+        schreiben(Object.assign({}, von, { karten: rest, aktualisiert: heute }));
+        spielboxMerker = null; legalMerker = null; rotMerker = null;
+        zeichnen();
+    }
+
     function boxVon(boxId) {
         if (autoBox && autoBox.id === boxId) return autoBox;
         if (autoBoxRot && autoBoxRot.id === boxId) return autoBoxRot;
+        if (autoBoxLegal && autoBoxLegal.id === boxId) return autoBoxLegal;
         return boxen.find(function (b) { return b.id === boxId; }) || null;
     }
 
@@ -3548,9 +3725,11 @@
     function fensterBoxen() {
         let sb = null;
         let rot = null;
+        let lg = null;
         try { sb = spielboxBereitstellen(); } catch (_) { sb = null; }
+        try { lg = legalBereitstellen(); } catch (_) { lg = null; }
         try { rot = rotiertBereitstellen(); } catch (_) { rot = null; }
-        return [sb, rot].filter(Boolean).concat(boxen);
+        return [sb, lg, rot].filter(Boolean).concat(boxen);
     }
     function fensterEintraege() {
         const alle = [];
@@ -3575,10 +3754,11 @@
     }
     function fensterName(b) {
         if (istRotSpielbox(b)) return tx('abx.rotChip', null, 'Spielbox Rotiert');
+        if (istLegalSpielbox(b)) return tx('abx.legalChip', null, 'Legal · nicht im Meta');
         return istAutoSpielbox(b) ? tx('abx.spielboxChip', null, 'Spielbox') : nameVon(b);
     }
     function spielboxZuerst(g) {
-        const rang = function (box) { return istRotSpielbox(box) ? 1 : (istAutoSpielbox(box) ? 2 : 0); };
+        const rang = function (box) { return istRotSpielbox(box) ? 1 : (istLegalSpielbox(box) ? 2 : (istAutoSpielbox(box) ? 3 : 0)); };
         if (g) g.teile.sort(function (a, b) { return rang(b.box) - rang(a.box); });
         return g;
     }
@@ -4523,7 +4703,7 @@
     }
 
     // Wer sich ab- oder ummeldet, sieht nicht die Boxen des Vorgaengers.
-    function abmelden() { boxen = []; boxenStand++; autoBox = null; autoBoxRot = null; geladenFuer = null; aktiveId = null; letztesErgebnis = null; }
+    function abmelden() { boxen = []; boxenStand++; autoBox = null; autoBoxRot = null; autoBoxLegal = null; geladenFuer = null; aktiveId = null; letztesErgebnis = null; }
     if (window.auth && typeof window.auth.onAuthStateChanged === 'function') {
         try { window.auth.onAuthStateChanged(function (u) { if (!u || u.uid !== geladenFuer) abmelden(); }); }
         catch (_) { /* kein Beobachter */ }
@@ -4565,6 +4745,7 @@
         _fzSetzen: fensterZahlSetzen,
         _fWunsch: fensterWunsch,
         _fTausch: fensterTausch,
+        umziehen: umziehen,
         _fTauschPlus: fensterTauschPlus,
         tauschId: tauschId,
         variantenName: variantenName,

@@ -106,8 +106,8 @@ describe('FE-91: Zahl eintippen, Spielbox im Fenster', () => {
     });
     it('das Fenster nimmt die Spielbox dazu und nennt sie zuerst', () => {
         assert.match(q, /sb = spielboxBereitstellen\(\)/);
-        assert.match(q, /return \[sb, rot\]\.filter\(Boolean\)\.concat\(boxen\)/);
-        assert.match(q, /istRotSpielbox\(box\) \? 1 : \(istAutoSpielbox\(box\) \? 2 : 0\)/);
+        assert.match(q, /return \[sb, lg, rot\]\.filter\(Boolean\)\.concat\(boxen\)/);
+        assert.match(q, /istRotSpielbox\(box\) \? 1 : \(istLegalSpielbox\(box\) \? 2 : \(istAutoSpielbox\(box\) \? 3 : 0\)\)/);
     });
 });
 

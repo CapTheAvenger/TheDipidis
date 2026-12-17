@@ -4,7 +4,7 @@
   "quelle": "https://github.com/flibustier/pokemon-tcg-pocket-database",
   "quelle_url": "https://raw.githubusercontent.com/flibustier/pokemon-tcg-pocket-database/main/dist/sets.json",
   "hinweis": "Nichts hier ist geraten. Wofür die Seite keinen Namen führt, steht in ohne_namen und bleibt in der Oberfläche die blanke Kennung.",
-  "anzahl": 27,
+  "anzahl": 28,
   "in_kartenlisten": [
    "A1",
    "A2",
@@ -63,6 +63,7 @@
   "B4a": "Team Rocket's Ambition",
   "B4b": "Deluxe Pack: Mega",
   "C1": "Dual Fusion",
+  "C2": "Legend of the Silver Ocean",
   "P-A": "Promo A",
   "P-B": "Promo B",
   "PROMO-C": "Promo C",

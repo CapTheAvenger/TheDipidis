@@ -3689,6 +3689,26 @@
         fensterZeichnen();
     }
 
+    /*
+     * FE-101 (Hausi 17.12.2026): Tradeliste je Print im Sammlungsfenster,
+     * dieselbe Liste und derselbe Schluessel wie der Tausch-Knopf auf den
+     * Kacheln der Kartendatenbank (Name|SET|Nr).
+     */
+    function tauschKnopf(sk, i) {
+        const drauf = !!(window.userTradelist && window.userTradelist.has(sk));
+        return '<button type="button" class="abx-artwork-btn abx-tausch-btn' + (drauf ? ' is-an' : '') + '" aria-pressed="' + (drauf ? 'true' : 'false')
+            + '" onclick="ArchetypBox._fTausch(' + i + ')">&#8644; ' + esc(drauf ? tx('abx.tauschDrauf', null, 'auf der Tradeliste') : tx('abx.tauschKurz', null, 'Tradeliste')) + '</button>';
+    }
+    async function fensterTausch(i) {
+        if (!fenster || !fenster.liste || !fenster.liste[i]) return;
+        const sk = fenster.liste[i].sk;
+        if (!sk) return;
+        try {
+            if (typeof window.toggleTradelist === 'function') await window.toggleTradelist(sk);
+        } catch (e) { console.warn('[ArchetypBox] Tradeliste:', e && e.message); }
+        fensterZeichnen();
+    }
+
     function sammlungOhneAnmeldung() {
         try { return !(window.auth && window.auth.currentUser); } catch (_) { return true; }
     }
@@ -3824,7 +3844,7 @@
                 + (x.bild ? '<img src="' + esc(x.bild) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : '<div class="abx-dialog-ohne"></div>')
                 + '<div class="abx-fenster-text"><div class="abx-fenster-kopf"><strong>' + esc(x.set + ' ' + x.number) + '</strong>'
                 + (x.rarity ? '<span>' + esc(x.rarity) + '</span>' : '') + '</div>'
-                + '<div class="abx-fenster-knoepfe">' + wunschKnopf(sk, 1, i, true)
+                + '<div class="abx-fenster-knoepfe">' + wunschKnopf(sk, 1, i, true) + tauschKnopf(sk, i)
                 + '<a class="abx-artwork-btn abx-knopf-limitless" href="' + esc(lim) + '" target="_blank" rel="noopener noreferrer">Limitless</a>'
                 + '<button type="button" class="abx-artwork-btn abx-knopf-proxy" onclick="ArchetypBox._fAktion(\'proxy\',' + i + ')">'
                 + esc(tx('abx.knopfProxy', null, 'Proxy')) + '</button>'
@@ -4397,6 +4417,7 @@
         _fz: fensterZaehler,
         _fzSetzen: fensterZahlSetzen,
         _fWunsch: fensterWunsch,
+        _fTausch: fensterTausch,
         _fAktion: fensterAktion,
         sammlungOeffnen: sammlungOeffnen,
         sammlungsZahl: sammlungsZahl,

@@ -1707,14 +1707,14 @@
      */
     function standardEintraege(eintraege, kontext) {
         const c = kontext || {};
-        const stufen = new Map();
         const boxen = new Set();
         const aus = (eintraege || []).filter(function (e) {
             if (!e || !e.box || !e.k) return false;
             if (istSpielbox(e.box)) return false;   // FE-54: die Spielbox ist das Ziel, nie die Quelle
-            if (!stufen.has(e.box)) stufen.set(e.box, boxStufe(e.box, c));
-            const st = stufen.get(e.box);
-            if (st !== 'gespielt' && st !== 'legal' && st !== 'eigen') return false;
+            // FE-104 (Hausi 17.12.2026): JEDE Box liefert ihre Standard-legalen
+            // Karten in die Spielbox — auch Boxen, deren Archetyp grau oder
+            // unbekannt ist (z. B. „United Wings“ mit Bauz SFA 3). Die Stufe der
+            // Box spielt keine Rolle mehr, nur die Legalitaet der Karte.
             if (!c.legalBekannt || typeof c.legal !== 'function') return false;
             if (c.legal(e.k) !== true) return false;
             boxen.add(e.box.id);

@@ -301,12 +301,16 @@ describe('Rutsch T: Alle Standard-Karten, ein Energie-Druck, ACE-SPEC-Stadien (H
     aktuell: 'TEF-30C', legalBekannt: true,
     legal: (k) => (nichtLegal || []).indexOf(k.id) >= 0 ? false : (k.id === 'XXX-0' ? null : true)
   });
-  it('nur Boxen, die im Standard gespielt werden oder legal sind, dazu eigene Boxen', () => {
+  it('FE-104 (Hausi 17.12.2026): JEDE Box liefert ihre legalen Karten, auch eine graue (rotierter Archetyp)', () => {
     const k = kontext(['OBF-3']);
     const alle = [E(gespielt, gespielt.karten[0]), E(legalBox, legalBox.karten[0]), E(rausBox, rausBox.karten[0]), E(rausBox, rausBox.karten[1]), E(eigen, kk('SFA', '4', 1))];
     const r = L.standardEintraege(alle, k);
-    assert.deepEqual(r.eintraege.map((e) => e.k.id), ['TWM-1', 'TWM-2', 'SFA-4']);
-    assert.equal(r.boxen, 3);
+    assert.deepEqual(r.eintraege.map((e) => e.k.id), ['TWM-1', 'TWM-2', 'TWM-9', 'SFA-4']);
+    assert.equal(r.boxen, 4);
+  });
+  it('FE-104: eine Box ohne bekannte Stufe (ohne Turnierdaten) liefert ebenfalls', () => {
+    const r = L.standardEintraege([E(rausBox, rausBox.karten[1])], { legalBekannt: true, legal: () => true });
+    assert.deepEqual(r.eintraege.map((e) => e.k.id), ['TWM-9']);
   });
   it('innerhalb einer Standard-Box faellt eine rotierte Karte heraus, eine mit unbekannter Legalitaet auch', () => {
     const k = kontext(['SVI-9']);

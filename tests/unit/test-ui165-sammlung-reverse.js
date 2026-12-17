@@ -108,14 +108,16 @@ describe('Besitzfilter zaehlt nach der Ansicht', () => {
         assert.strictEqual(r.besitzFilterPasst(MIT, 'fehlt', 'reverse', l), true);
         const l2 = listen({ reverse: [[id, 1]] });
         assert.strictEqual(r.besitzFilterPasst(MIT, 'besitz', 'reverse', l2), true);
-        assert.strictEqual(r.besitzFilterPasst(MIT, 'besitz', 'normal', l2), false);
+        // FE-111: in Normal zaehlt jede Fassung, also auch die Reverse
+        assert.strictEqual(r.besitzFilterPasst(MIT, 'besitz', 'normal', l2), true);
+        assert.strictEqual(r.besitzFilterPasst(MIT, 'fehlt', 'normal', l2), false);
     });
-    it('Varianten (17.12.2026): Reverse-Muster zaehlen in Reverse, Holo/Stempel in Normal', () => {
+    it('Varianten (FE-111): Normal zaehlt jede Fassung, Reverse nur Reverse-Muster', () => {
         const r = regeln();
         const l = listen({ variante: [[id, { 'reverse-pokeball': 1, 'reverse-masterball': 3 }]] });
         assert.strictEqual(r.besitzFilterPasst(MIT, 'besitz', 'reverse', l), true);
         assert.strictEqual(r.besitzFilterPasst(MIT, 'fehlt', 'reverse', l), false);
-        assert.strictEqual(r.besitzFilterPasst(MIT, 'besitz', 'normal', l), false);
+        assert.strictEqual(r.besitzFilterPasst(MIT, 'besitz', 'normal', l), true);
         const l2 = listen({ variante: [[id, { 'stempel-play-pokemon': 2 }]] });
         assert.strictEqual(r.besitzFilterPasst(MIT, 'besitz', 'normal', l2), true);
         assert.strictEqual(r.besitzFilterPasst(MIT, 'besitz', 'reverse', l2), false);

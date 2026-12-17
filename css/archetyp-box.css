@@ -294,9 +294,9 @@
 .abx-vt.is-sammlung { grid-template-columns: minmax(0, 1fr) auto auto; }
 /* FE-103: Tauschliste je Variante — ⇄ an/aus, mit Anzahl und + wenn an */
 .abx-tausch-zelle { display: inline-flex; gap: 4px; align-items: center; justify-content: flex-end; }
-.abx-tausch-z, .abx-tausch-plus { min-width: 40px; height: 36px; border-radius: 18px; border: 1px solid var(--line-2, rgba(255,255,255,.2)); background: transparent; color: var(--ink-2); font-weight: 700; cursor: pointer; }
+.abx-tausch-z, .abx-tausch-plus { min-width: 40px; height: 36px; border-radius: 18px; border: 1px solid var(--line); background: transparent; color: var(--ink-2); font-weight: 700; cursor: pointer; }
 .abx-tausch-plus { min-width: 32px; }
-.abx-tausch-z.is-an { background: #3fbfa4; border-color: #3fbfa4; color: #10231f; }
+.abx-tausch-z.is-an { background: var(--tint-ok); border-color: var(--tint-ok-ink); color: var(--tint-ok-ink); }
 .abx-tausch-z:disabled { opacity: .35; cursor: default; }
 .abx-fenster-knoepfe a.abx-artwork-btn { display: inline-flex; align-items: center; text-decoration: none; }
 .abx-vt-k { color: var(--ink-3); font-size: var(--fs-xs); font-weight: 700; }

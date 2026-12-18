@@ -4,17 +4,17 @@
   "quelle": "play.limitlesstcg.com",
   "quelle_url": "https://play.limitlesstcg.com/tournaments?game=POCKET&format=STANDARD",
   "quelle_hinweis": "Anteil und Siegquote sind gezählt, aus den Standings der Standardturniere auf Limitless. Die Stufe ist UNSERE Regel über diese beiden Zahlen (stufenregel), keine Einschätzung von Limitless. Die Oberfläche muss das anschreiben.",
-  "abgerufen": "2026-12-17T05:24:34+00:00",
+  "abgerufen": "2026-12-18T05:24:04+00:00",
   "fenster": {
-   "von": "2026-12-03",
-   "bis": "2026-12-17",
+   "von": "2026-12-04",
+   "bis": "2026-12-18",
    "tage": 14
   },
   "min_spieler": 16,
   "min_listen": 10,
-  "turniere": 19,
-  "spieler": 1084,
-  "listen": 682,
+  "turniere": 21,
+  "spieler": 1124,
+  "listen": 824,
   "listen_hinweis": "Nenner des Anteils: alle Listen mit Archetyp in den Turnieren des Fensters. Limitless führt nicht zu jedem Spieler eine Liste, deshalb ist die Zahl kleiner als die Spielerzahl.",
   "stufenregel": [
    {
@@ -43,24 +43,138 @@
   "liste_hinweis": "Je Deck die gespielte Liste mit der besten Bilanz im Fenster (Siege minus Niederlagen, dann Siege, dann die jüngere). Ergibt sie keinen gültigen Code, die nächste — dann steht der Grund in liste_von.warum_nicht_die_beste.",
   "code_hinweis": "Der Scan-Code ist aus genau dieser Liste gebaut, mit ihrer Energie, in der Kodierung von js/pocket-deckcode.js und mit den Kennungen aus data/pocket_karten_ids.json.",
   "unter_min_listen": {
-   "archetypen": 112,
-   "listen": 249
+   "archetypen": 145,
+   "listen": 285
   },
-  "ohne_code": [],
+  "ohne_code": [
+   {
+    "name": "Suicune ex Blastoise",
+    "grund": "die Liste nennt keine Energie"
+   }
+  ],
   "offene_turniere": []
  },
  "decks": [
   {
+   "id": "mega-altaria-ex-b1-espeon-b3a",
+   "name": "Mega Altaria ex Espeon",
+   "tier": "S",
+   "anteil": 0.0655,
+   "listen": 54,
+   "siege": 176,
+   "niederlagen": 162,
+   "unentschieden": 12,
+   "quote": 0.5029,
+   "turniere": 12,
+   "liste_von": {
+    "turnier": "Umbreon99's Aura Sphere #16: $20 USD + Top 4 FA",
+    "datum": "2026-12-11",
+    "platz": 3,
+    "bilanz": [
+     9,
+     1,
+     1
+    ],
+    "rang": 1
+   },
+   "pokemon": [
+    {
+     "anzahl": 2,
+     "name": "Swablu",
+     "nummer": "196",
+     "set": "B1"
+    },
+    {
+     "anzahl": 1,
+     "name": "Mega Altaria ex",
+     "nummer": "102",
+     "set": "B1"
+    },
+    {
+     "anzahl": 2,
+     "name": "Eevee",
+     "nummer": "184",
+     "set": "B1"
+    },
+    {
+     "anzahl": 2,
+     "name": "Espeon",
+     "nummer": "020",
+     "set": "B3a"
+    },
+    {
+     "anzahl": 2,
+     "name": "Darkrai",
+     "nummer": "040",
+     "set": "B2b"
+    },
+    {
+     "anzahl": 1,
+     "name": "Igglybuff",
+     "nummer": "059",
+     "set": "A4a"
+    }
+   ],
+   "trainer": [
+    {
+     "anzahl": 2,
+     "name": "Professor's Research",
+     "nummer": "007",
+     "set": "P-A"
+    },
+    {
+     "anzahl": 2,
+     "name": "Copycat",
+     "nummer": "225",
+     "set": "B1"
+    },
+    {
+     "anzahl": 1,
+     "name": "Sabrina",
+     "nummer": "225",
+     "set": "A1"
+    },
+    {
+     "anzahl": 2,
+     "name": "Poké Ball",
+     "nummer": "005",
+     "set": "P-A"
+    },
+    {
+     "anzahl": 1,
+     "name": "Field Blower",
+     "nummer": "147",
+     "set": "B3"
+    },
+    {
+     "anzahl": 1,
+     "name": "Small Balloon",
+     "nummer": "064",
+     "set": "B3b"
+    },
+    {
+     "anzahl": 1,
+     "name": "Training Area",
+     "nummer": "153",
+     "set": "B2"
+    }
+   ],
+   "energie": [
+    "Psychic"
+   ],
+   "code": "CpiWqJiWqJiaXpiaXpiXKpiWnpiWnpibgJicFpia9AoAMewAMewALkAAMXQAMXQAR64AR64AQDgAQDgAKfQBBQ=="
+  },
+  {
    "id": "dedenne-ex-b3b-indeedee-ex-b1",
    "name": "Dedenne ex Indeedee ex",
-   "tier": "S",
-   "anteil": 0.0601,
-   "listen": 41,
-   "siege": 133,
-   "niederlagen": 123,
+   "tier": "A",
+   "anteil": 0.0558,
+   "listen": 46,
+   "siege": 144,
+   "niederlagen": 137,
    "unentschieden": 10,
-   "quote": 0.5,
-   "turniere": 11,
+   "quote": 0.4948,
+   "turniere": 13,
    "liste_von": {
     "turnier": "The Dark League | Pop Up Tournament | $5",
     "datum": "2026-12-16",
@@ -74,78 +188,78 @@
    },
    "pokemon": [
     {
+     "anzahl": 2,
      "name": "Dedenne ex",
-     "anzahl": 2,
-     "set": "B3b",
-     "nummer": "024"
+     "nummer": "024",
+     "set": "B3b"
     },
     {
+     "anzahl": 2,
      "name": "Indeedee ex",
-     "anzahl": 2,
-     "set": "B1",
-     "nummer": "121"
+     "nummer": "121",
+     "set": "B1"
     },
     {
-     "name": "Oricorio",
      "anzahl": 2,
-     "set": "A3",
-     "nummer": "066"
+     "name": "Oricorio",
+     "nummer": "066",
+     "set": "A3"
     }
    ],
    "trainer": [
     {
+     "anzahl": 2,
      "name": "Copycat",
-     "anzahl": 2,
-     "set": "B1",
-     "nummer": "225"
+     "nummer": "225",
+     "set": "B1"
     },
     {
+     "anzahl": 2,
      "name": "Professor's Research",
-     "anzahl": 2,
-     "set": "P-A",
-     "nummer": "007"
+     "nummer": "007",
+     "set": "P-A"
     },
     {
+     "anzahl": 1,
      "name": "Cyrus",
-     "anzahl": 1,
-     "set": "A2",
-     "nummer": "150"
+     "nummer": "150",
+     "set": "A2"
     },
     {
+     "anzahl": 2,
      "name": "Poké Ball",
-     "anzahl": 2,
-     "set": "P-A",
-     "nummer": "005"
+     "nummer": "005",
+     "set": "P-A"
     },
     {
+     "anzahl": 2,
      "name": "Eviolite",
-     "anzahl": 2,
-     "set": "C1",
-     "nummer": "123"
+     "nummer": "123",
+     "set": "C1"
     },
     {
+     "anzahl": 2,
      "name": "Small Balloon",
-     "anzahl": 2,
-     "set": "B3b",
-     "nummer": "064"
+     "nummer": "064",
+     "set": "B3b"
     },
     {
+     "anzahl": 1,
      "name": "Clear Veil",
-     "anzahl": 1,
-     "set": "B4",
-     "nummer": "149"
+     "nummer": "149",
+     "set": "B4"
     },
     {
+     "anzahl": 1,
      "name": "Giant Cape",
-     "anzahl": 1,
-     "set": "A2",
-     "nummer": "147"
+     "nummer": "147",
+     "set": "A2"
     },
     {
-     "name": "Starting Plains",
      "anzahl": 1,
-     "set": "B2",
-     "nummer": "154"
+     "name": "Starting Plains",
+     "nummer": "154",
+     "set": "B2"
     }
    ],
    "energie": [
@@ -156,14 +270,14 @@
   {
    "id": "magnezone-b1a-miraidon-ex-b3a",
    "name": "Magnezone Miraidon ex",
-   "tier": "S",
-   "anteil": 0.0513,
-   "listen": 35,
-   "siege": 109,
-   "niederlagen": 99,
+   "tier": "A",
+   "anteil": 0.0498,
+   "listen": 41,
+   "siege": 126,
+   "niederlagen": 117,
    "unentschieden": 7,
-   "quote": 0.507,
-   "turniere": 6,
+   "quote": 0.504,
+   "turniere": 8,
    "liste_von": {
     "turnier": "Umbreon99's Aura Sphere #16: $20 USD + Top 4 FA",
     "datum": "2026-12-11",
@@ -269,125 +383,16 @@
    "code": "C5iWqJiWqJidTJiaXpiaaJiahpicApiXwJiWnpiWnpiXogkAM+oAM+oAA9QAA9QAM/4AM/4AGUYAGUYAR6QBBA=="
   },
   {
-   "id": "mega-altaria-ex-b1-espeon-b3a",
-   "name": "Mega Altaria ex Espeon",
-   "tier": "A",
-   "anteil": 0.0674,
-   "listen": 46,
-   "siege": 148,
-   "niederlagen": 141,
-   "unentschieden": 11,
-   "quote": 0.4933,
-   "turniere": 10,
-   "liste_von": {
-    "turnier": "Umbreon99's Aura Sphere #16: $20 USD + Top 4 FA",
-    "datum": "2026-12-11",
-    "platz": 3,
-    "bilanz": [
-     9,
-     1,
-     1
-    ],
-    "rang": 1
-   },
-   "pokemon": [
-    {
-     "anzahl": 2,
-     "name": "Swablu",
-     "nummer": "196",
-     "set": "B1"
-    },
-    {
-     "anzahl": 1,
-     "name": "Mega Altaria ex",
-     "nummer": "102",
-     "set": "B1"
-    },
-    {
-     "anzahl": 2,
-     "name": "Eevee",
-     "nummer": "184",
-     "set": "B1"
-    },
-    {
-     "anzahl": 2,
-     "name": "Espeon",
-     "nummer": "020",
-     "set": "B3a"
-    },
-    {
-     "anzahl": 2,
-     "name": "Darkrai",
-     "nummer": "040",
-     "set": "B2b"
-    },
-    {
-     "anzahl": 1,
-     "name": "Igglybuff",
-     "nummer": "059",
-     "set": "A4a"
-    }
-   ],
-   "trainer": [
-    {
-     "anzahl": 2,
-     "name": "Professor's Research",
-     "nummer": "007",
-     "set": "P-A"
-    },
-    {
-     "anzahl": 2,
-     "name": "Copycat",
-     "nummer": "225",
-     "set": "B1"
-    },
-    {
-     "anzahl": 1,
-     "name": "Sabrina",
-     "nummer": "225",
-     "set": "A1"
-    },
-    {
-     "anzahl": 2,
-     "name": "Poké Ball",
-     "nummer": "005",
-     "set": "P-A"
-    },
-    {
-     "anzahl": 1,
-     "name": "Field Blower",
-     "nummer": "147",
-     "set": "B3"
-    },
-    {
-     "anzahl": 1,
-     "name": "Small Balloon",
-     "nummer": "064",
-     "set": "B3b"
-    },
-    {
-     "anzahl": 1,
-     "name": "Training Area",
-     "nummer": "153",
-     "set": "B2"
-    }
-   ],
-   "energie": [
-    "Psychic"
-   ],
-   "code": "CpiWqJiWqJiaXpiaXpiXKpiWnpiWnpibgJicFpia9AoAMewAMewALkAAMXQAMXQAR64AR64AQDgAQDgAKfQBBQ=="
-  },
-  {
    "id": "mega-lucario-ex-b3-lucario-a2",
    "name": "Mega Lucario ex Lucario",
    "tier": "A",
-   "anteil": 0.0469,
-   "listen": 32,
-   "siege": 85,
-   "niederlagen": 84,
-   "unentschieden": 5,
-   "quote": 0.4885,
-   "turniere": 7,
+   "anteil": 0.0425,
+   "listen": 35,
+   "siege": 94,
+   "niederlagen": 90,
+   "unentschieden": 6,
+   "quote": 0.4947,
+   "turniere": 9,
    "liste_von": {
     "turnier": "❄️ TBC × ØM# | The AfterMads: Allinvitational🔥",
     "datum": "2026-12-06",
@@ -506,16 +511,119 @@
    "code": "DZiWqJiWqJiaXpiaXpiXKpiXwJiYLpiblJiWnpiWnpiapJicFpibxgcAE84ARCAARDQARDQADpIABgQARBYBBg=="
   },
   {
+   "id": "mega-altaria-ex-b1-greninja-a1",
+   "name": "Mega Altaria ex Greninja",
+   "tier": "A",
+   "anteil": 0.0303,
+   "listen": 25,
+   "siege": 72,
+   "niederlagen": 76,
+   "unentschieden": 2,
+   "quote": 0.48,
+   "turniere": 10,
+   "liste_von": {
+    "turnier": "Umbreon99's Aura Sphere #16: $20 USD + Top 4 FA",
+    "datum": "2026-12-11",
+    "platz": 2,
+    "bilanz": [
+     9,
+     2,
+     1
+    ],
+    "rang": 1
+   },
+   "pokemon": [
+    {
+     "anzahl": 2,
+     "name": "Swablu",
+     "nummer": "196",
+     "set": "B1"
+    },
+    {
+     "anzahl": 1,
+     "name": "Mega Altaria ex",
+     "nummer": "102",
+     "set": "B1"
+    },
+    {
+     "anzahl": 2,
+     "name": "Froakie",
+     "nummer": "087",
+     "set": "A1"
+    },
+    {
+     "anzahl": 2,
+     "name": "Greninja",
+     "nummer": "089",
+     "set": "A1"
+    },
+    {
+     "anzahl": 2,
+     "name": "Chingling",
+     "nummer": "109",
+     "set": "B1"
+    }
+   ],
+   "trainer": [
+    {
+     "anzahl": 2,
+     "name": "Professor's Research",
+     "nummer": "007",
+     "set": "P-A"
+    },
+    {
+     "anzahl": 2,
+     "name": "Copycat",
+     "nummer": "225",
+     "set": "B1"
+    },
+    {
+     "anzahl": 1,
+     "name": "Cyrus",
+     "nummer": "150",
+     "set": "A2"
+    },
+    {
+     "anzahl": 2,
+     "name": "Poké Ball",
+     "nummer": "005",
+     "set": "P-A"
+    },
+    {
+     "anzahl": 2,
+     "name": "Rare Candy",
+     "nummer": "144",
+     "set": "A3"
+    },
+    {
+     "anzahl": 1,
+     "name": "Small Balloon",
+     "nummer": "064",
+     "set": "B3b"
+    },
+    {
+     "anzahl": 1,
+     "name": "Lucky Egg",
+     "nummer": "148",
+     "set": "B3"
+    }
+   ],
+   "energie": [
+    "Psychic"
+   ],
+   "code": "C5iWqJiWqJiaXpiaXpiXwJiWnpiWnpiYYJiYYJicFpibigkAMewAMewALkAAA2YAA2YAA3oAA3oALoYALoYBBQ=="
+  },
+  {
    "id": "hydreigon-mega-absol-ex-b1",
    "name": "Hydreigon Mega Absol ex",
    "tier": "A",
-   "anteil": 0.0249,
-   "listen": 17,
-   "siege": 48,
-   "niederlagen": 46,
-   "unentschieden": 1,
-   "quote": 0.5053,
-   "turniere": 7,
+   "anteil": 0.0279,
+   "listen": 23,
+   "siege": 74,
+   "niederlagen": 61,
+   "unentschieden": 2,
+   "quote": 0.5401,
+   "turniere": 9,
    "liste_von": {
     "turnier": "The TCGP Arena #12| Prizing £50",
     "datum": "2026-12-05",
@@ -525,7 +633,8 @@
      3,
      0
     ],
-    "rang": 1
+    "rang": 2,
+    "warum_nicht_die_beste": "die Liste nennt keine Energie"
    },
    "pokemon": [
     {
@@ -621,16 +730,126 @@
    "code": "DpiaXpiaXpidTJiWqJiXwJiYYJiYYJiWnpiWnpiapJibgJiccJiccJibdgYAMFIAMFIAMGYAMGYAMCoARYgBBw=="
   },
   {
+   "id": "miraidon-ex-b3a-magnezone-b1a",
+   "name": "Miraidon ex Magnezone",
+   "tier": "A",
+   "anteil": 0.0231,
+   "listen": 19,
+   "siege": 73,
+   "niederlagen": 51,
+   "unentschieden": 2,
+   "quote": 0.5794,
+   "turniere": 4,
+   "liste_von": {
+    "turnier": "Umbreon99's Aura Sphere #15: $10 USD + Top 2 FA",
+    "datum": "2026-12-04",
+    "platz": 7,
+    "bilanz": [
+     6,
+     2,
+     1
+    ],
+    "rang": 2,
+    "warum_nicht_die_beste": "die Liste nennt keine Energie"
+   },
+   "pokemon": [
+    {
+     "anzahl": 2,
+     "name": "Magnemite",
+     "nummer": "024",
+     "set": "B1a"
+    },
+    {
+     "anzahl": 2,
+     "name": "Magneton",
+     "nummer": "098",
+     "set": "A1"
+    },
+    {
+     "anzahl": 1,
+     "name": "Magnezone",
+     "nummer": "026",
+     "set": "B1a"
+    },
+    {
+     "anzahl": 2,
+     "name": "Iron Jugulis",
+     "nummer": "046",
+     "set": "B3a"
+    },
+    {
+     "anzahl": 2,
+     "name": "Miraidon ex",
+     "nummer": "019",
+     "set": "B3a"
+    },
+    {
+     "anzahl": 1,
+     "name": "Iron Thorns",
+     "nummer": "018",
+     "set": "B3a"
+    }
+   ],
+   "trainer": [
+    {
+     "anzahl": 2,
+     "name": "Professor's Research",
+     "nummer": "007",
+     "set": "P-A"
+    },
+    {
+     "anzahl": 2,
+     "name": "Professor Turo",
+     "nummer": "073",
+     "set": "B3a"
+    },
+    {
+     "anzahl": 1,
+     "name": "Sabrina",
+     "nummer": "225",
+     "set": "A1"
+    },
+    {
+     "anzahl": 1,
+     "name": "Serena's Choice",
+     "nummer": "127",
+     "set": "C1"
+    },
+    {
+     "anzahl": 1,
+     "name": "Clemont",
+     "nummer": "068",
+     "set": "B1a"
+    },
+    {
+     "anzahl": 1,
+     "name": "Lisia",
+     "nummer": "226",
+     "set": "B1"
+    },
+    {
+     "anzahl": 2,
+     "name": "Poké Ball",
+     "nummer": "005",
+     "set": "P-A"
+    }
+   ],
+   "energie": [
+    "Lightning"
+   ],
+   "code": "CpiWqJiWqJicApicApiXKpidTJiahpiaaJiWnpiWngoAM+oAM+oAA9QAA9QAM/4ASLIASLIAR6QAR6QAR5oBBA=="
+  },
+  {
    "id": "mega-charizard-y-ex-b1a-entei-ex-a4a",
    "name": "Mega Charizard Y ex Entei ex",
    "tier": "B",
-   "anteil": 0.0924,
-   "listen": 63,
-   "siege": 142,
-   "niederlagen": 198,
-   "unentschieden": 11,
-   "quote": 0.4046,
-   "turniere": 11,
+   "anteil": 0.0837,
+   "listen": 69,
+   "siege": 160,
+   "niederlagen": 219,
+   "unentschieden": 12,
+   "quote": 0.4092,
+   "turniere": 13,
    "liste_von": {
     "turnier": "Umbreon99's Aura Sphere #16: $20 USD + Top 4 FA",
     "datum": "2026-12-11",
@@ -640,7 +859,7 @@
      3,
      1
     ],
-    "rang": 3,
+    "rang": 4,
     "warum_nicht_die_beste": "die Liste nennt keine Energie"
    },
    "pokemon": [
@@ -740,7 +959,7 @@
    "id": "suicune-ex-a4a-baxcalibur-b2a",
    "name": "Suicune ex Baxcalibur",
    "tier": "B",
-   "anteil": 0.063,
+   "anteil": 0.0522,
    "listen": 43,
    "siege": 126,
    "niederlagen": 128,
@@ -846,10 +1065,114 @@
    "code": "DZiWqJiWqJidTJidTJiYLpiWnpiWnpiYYJiYYJidJJidJJiZtJicrAcAPEYAPnYAPFoAPFoAKKAAKKAAPGQBAw=="
   },
   {
+   "id": "entei-ex-a4a-charizard-c1",
+   "name": "Entei ex Charizard",
+   "tier": "B",
+   "anteil": 0.0413,
+   "listen": 34,
+   "siege": 91,
+   "niederlagen": 93,
+   "unentschieden": 6,
+   "quote": 0.4789,
+   "turniere": 10,
+   "liste_von": {
+    "turnier": "Umbreon99's Aura Sphere #15: $10 USD + Top 2 FA",
+    "datum": "2026-12-04",
+    "platz": 9,
+    "bilanz": [
+     6,
+     2,
+     0
+    ],
+    "rang": 3,
+    "warum_nicht_die_beste": "die Liste nennt keine Energie"
+   },
+   "pokemon": [
+    {
+     "anzahl": 2,
+     "name": "Charmander",
+     "nummer": "007",
+     "set": "B2b"
+    },
+    {
+     "anzahl": 2,
+     "name": "Charmeleon",
+     "nummer": "008",
+     "set": "B2b"
+    },
+    {
+     "anzahl": 2,
+     "name": "Charizard",
+     "nummer": "018",
+     "set": "C1"
+    },
+    {
+     "anzahl": 2,
+     "name": "Entei ex",
+     "nummer": "010",
+     "set": "A4a"
+    }
+   ],
+   "trainer": [
+    {
+     "anzahl": 2,
+     "name": "Professor's Research",
+     "nummer": "007",
+     "set": "P-A"
+    },
+    {
+     "anzahl": 2,
+     "name": "Blue's Provocation",
+     "nummer": "126",
+     "set": "C1"
+    },
+    {
+     "anzahl": 1,
+     "name": "Serena's Choice",
+     "nummer": "127",
+     "set": "C1"
+    },
+    {
+     "anzahl": 1,
+     "name": "Copycat",
+     "nummer": "225",
+     "set": "B1"
+    },
+    {
+     "anzahl": 2,
+     "name": "Poké Ball",
+     "nummer": "005",
+     "set": "P-A"
+    },
+    {
+     "anzahl": 2,
+     "name": "Flame Patch",
+     "nummer": "217",
+     "set": "B1"
+    },
+    {
+     "anzahl": 1,
+     "name": "Rare Candy",
+     "nummer": "144",
+     "set": "A3"
+    },
+    {
+     "anzahl": 1,
+     "name": "Rainbow Cave",
+     "nummer": "155",
+     "set": "B4"
+    }
+   ],
+   "energie": [
+    "Fire"
+   ],
+   "code": "DJiWqJiWqJidQpidQpidTJiaXpiWnpiWnpiaDpiaDpiYYJictggAPwIAPwIAPwwAPwwAVb4AVb4AJ+IAJ+IBAg=="
+  },
+  {
    "id": "hoopa-ex-b4-mega-absol-ex-b1",
    "name": "Hoopa ex Mega Absol ex",
    "tier": "B",
-   "anteil": 0.0469,
+   "anteil": 0.0388,
    "listen": 32,
    "siege": 81,
    "niederlagen": 100,
@@ -961,223 +1284,16 @@
    "code": "EJiXwJiXwJiWqJiWqJiX8piYLpiaXpiapJiapJiWnpiWnpibgJiY4piWlJiccJiccAQAUKAAUKAAMCoAD0YBBw=="
   },
   {
-   "id": "entei-ex-a4a-charizard-c1",
-   "name": "Entei ex Charizard",
-   "tier": "B",
-   "anteil": 0.0455,
-   "listen": 31,
-   "siege": 80,
-   "niederlagen": 86,
-   "unentschieden": 6,
-   "quote": 0.4651,
-   "turniere": 8,
-   "liste_von": {
-    "turnier": "Umbreon99's Aura Sphere #15: $10 USD + Top 2 FA",
-    "datum": "2026-12-04",
-    "platz": 9,
-    "bilanz": [
-     6,
-     2,
-     0
-    ],
-    "rang": 2,
-    "warum_nicht_die_beste": "die Liste nennt keine Energie"
-   },
-   "pokemon": [
-    {
-     "anzahl": 2,
-     "name": "Charmander",
-     "nummer": "007",
-     "set": "B2b"
-    },
-    {
-     "anzahl": 2,
-     "name": "Charmeleon",
-     "nummer": "008",
-     "set": "B2b"
-    },
-    {
-     "anzahl": 2,
-     "name": "Charizard",
-     "nummer": "018",
-     "set": "C1"
-    },
-    {
-     "anzahl": 2,
-     "name": "Entei ex",
-     "nummer": "010",
-     "set": "A4a"
-    }
-   ],
-   "trainer": [
-    {
-     "anzahl": 2,
-     "name": "Professor's Research",
-     "nummer": "007",
-     "set": "P-A"
-    },
-    {
-     "anzahl": 2,
-     "name": "Blue's Provocation",
-     "nummer": "126",
-     "set": "C1"
-    },
-    {
-     "anzahl": 1,
-     "name": "Serena's Choice",
-     "nummer": "127",
-     "set": "C1"
-    },
-    {
-     "anzahl": 1,
-     "name": "Copycat",
-     "nummer": "225",
-     "set": "B1"
-    },
-    {
-     "anzahl": 2,
-     "name": "Poké Ball",
-     "nummer": "005",
-     "set": "P-A"
-    },
-    {
-     "anzahl": 2,
-     "name": "Flame Patch",
-     "nummer": "217",
-     "set": "B1"
-    },
-    {
-     "anzahl": 1,
-     "name": "Rare Candy",
-     "nummer": "144",
-     "set": "A3"
-    },
-    {
-     "anzahl": 1,
-     "name": "Rainbow Cave",
-     "nummer": "155",
-     "set": "B4"
-    }
-   ],
-   "energie": [
-    "Fire"
-   ],
-   "code": "DJiWqJiWqJidQpidQpidTJiaXpiWnpiWnpiaDpiaDpiYYJictggAPwIAPwIAPwwAPwwAVb4AVb4AJ+IAJ+IBAg=="
-  },
-  {
-   "id": "mega-altaria-ex-b1-greninja-a1",
-   "name": "Mega Altaria ex Greninja",
-   "tier": "B",
-   "anteil": 0.0352,
-   "listen": 24,
-   "siege": 69,
-   "niederlagen": 73,
-   "unentschieden": 2,
-   "quote": 0.4792,
-   "turniere": 9,
-   "liste_von": {
-    "turnier": "Umbreon99's Aura Sphere #16: $20 USD + Top 4 FA",
-    "datum": "2026-12-11",
-    "platz": 2,
-    "bilanz": [
-     9,
-     2,
-     1
-    ],
-    "rang": 1
-   },
-   "pokemon": [
-    {
-     "anzahl": 2,
-     "name": "Swablu",
-     "nummer": "196",
-     "set": "B1"
-    },
-    {
-     "anzahl": 1,
-     "name": "Mega Altaria ex",
-     "nummer": "102",
-     "set": "B1"
-    },
-    {
-     "anzahl": 2,
-     "name": "Froakie",
-     "nummer": "087",
-     "set": "A1"
-    },
-    {
-     "anzahl": 2,
-     "name": "Greninja",
-     "nummer": "089",
-     "set": "A1"
-    },
-    {
-     "anzahl": 2,
-     "name": "Chingling",
-     "nummer": "109",
-     "set": "B1"
-    }
-   ],
-   "trainer": [
-    {
-     "anzahl": 2,
-     "name": "Professor's Research",
-     "nummer": "007",
-     "set": "P-A"
-    },
-    {
-     "anzahl": 2,
-     "name": "Copycat",
-     "nummer": "225",
-     "set": "B1"
-    },
-    {
-     "anzahl": 1,
-     "name": "Cyrus",
-     "nummer": "150",
-     "set": "A2"
-    },
-    {
-     "anzahl": 2,
-     "name": "Poké Ball",
-     "nummer": "005",
-     "set": "P-A"
-    },
-    {
-     "anzahl": 2,
-     "name": "Rare Candy",
-     "nummer": "144",
-     "set": "A3"
-    },
-    {
-     "anzahl": 1,
-     "name": "Small Balloon",
-     "nummer": "064",
-     "set": "B3b"
-    },
-    {
-     "anzahl": 1,
-     "name": "Lucky Egg",
-     "nummer": "148",
-     "set": "B3"
-    }
-   ],
-   "energie": [
-    "Psychic"
-   ],
-   "code": "C5iWqJiWqJiaXpiaXpiXwJiWnpiWnpiYYJiYYJicFpibigkAMewAMewALkAAA2YAA2YAA3oAA3oALoYALoYBBQ=="
-  },
-  {
    "id": "vespiquen-ex-b4-shuckle-ex-a4",
    "name": "Vespiquen ex Shuckle ex",
    "tier": "B",
-   "anteil": 0.0191,
-   "listen": 13,
-   "siege": 33,
-   "niederlagen": 42,
+   "anteil": 0.0206,
+   "listen": 17,
+   "siege": 45,
+   "niederlagen": 53,
    "unentschieden": 0,
-   "quote": 0.44,
-   "turniere": 6,
+   "quote": 0.4592,
+   "turniere": 7,
    "liste_von": {
     "turnier": "The TCGP Arena #12| Prizing £50",
     "datum": "2026-12-05",
@@ -1277,10 +1393,119 @@
    "code": "DJiaXpiaXpiWqJiXKpidTJiWlJiWlJibgJiYfpiYfpibvJibvAgATP4ATP4ATQgATQgAC64AIkIAIkIANgYBAQ=="
   },
   {
+   "id": "mega-diancie-ex-carbink-b3b",
+   "name": "Mega Diancie ex Carbink",
+   "tier": "B",
+   "anteil": 0.017,
+   "listen": 14,
+   "siege": 50,
+   "niederlagen": 38,
+   "unentschieden": 4,
+   "quote": 0.5435,
+   "turniere": 9,
+   "liste_von": {
+    "turnier": "The TCGP Arena #12| Prizing £50",
+    "datum": "2026-12-05",
+    "platz": 4,
+    "bilanz": [
+     8,
+     3,
+     0
+    ],
+    "rang": 1
+   },
+   "pokemon": [
+    {
+     "anzahl": 2,
+     "name": "Carbink",
+     "nummer": "031",
+     "set": "B3b"
+    },
+    {
+     "anzahl": 2,
+     "name": "Mega Diancie ex",
+     "nummer": "032",
+     "set": "B3b"
+    },
+    {
+     "anzahl": 1,
+     "name": "Flutter Mane",
+     "nummer": "035",
+     "set": "B3b"
+    }
+   ],
+   "trainer": [
+    {
+     "anzahl": 2,
+     "name": "Professor's Research",
+     "nummer": "007",
+     "set": "P-A"
+    },
+    {
+     "anzahl": 2,
+     "name": "Copycat",
+     "nummer": "225",
+     "set": "B1"
+    },
+    {
+     "anzahl": 1,
+     "name": "Serena's Choice",
+     "nummer": "127",
+     "set": "C1"
+    },
+    {
+     "anzahl": 1,
+     "name": "Pokémon Center Lady",
+     "nummer": "070",
+     "set": "A2b"
+    },
+    {
+     "anzahl": 1,
+     "name": "Sabrina",
+     "nummer": "225",
+     "set": "A1"
+    },
+    {
+     "anzahl": 2,
+     "name": "Poké Ball",
+     "nummer": "005",
+     "set": "P-A"
+    },
+    {
+     "anzahl": 1,
+     "name": "Lucky Ice Pop",
+     "nummer": "145",
+     "set": "B2"
+    },
+    {
+     "anzahl": 1,
+     "name": "Field Blower",
+     "nummer": "147",
+     "set": "B3"
+    },
+    {
+     "anzahl": 2,
+     "name": "Eviolite",
+     "nummer": "123",
+     "set": "C1"
+    },
+    {
+     "anzahl": 2,
+     "name": "Peculiar Plaza",
+     "nummer": "155",
+     "set": "B2"
+    }
+   ],
+   "energie": [
+    "Psychic"
+   ],
+   "code": "D5iWqJiWqJiaXpiaXpidTJiYLpiXKpiWnpiWnpiapJibgJidJJidJJibCJibCAUAS1oAS1oAS2QAS2QAS4IBBQ=="
+  },
+  {
    "id": "mega-lucario-ex-b3-greninja-a1",
    "name": "Mega Lucario ex Greninja",
    "tier": "B",
-   "anteil": 0.0176,
+   "anteil": 0.0146,
    "listen": 12,
    "siege": 42,
    "niederlagen": 34,
@@ -1389,7 +1614,7 @@
    "id": "umbreon-c1-greninja-a1",
    "name": "Umbreon Greninja",
    "tier": "B",
-   "anteil": 0.0176,
+   "anteil": 0.0146,
    "listen": 12,
    "siege": 35,
    "niederlagen": 31,
@@ -1489,22 +1714,22 @@
    "code": "C5iWqJiWqJiaXpiaXpiXwJiYYJiYYJiWnpiWnpiWlJibdgkAMXQAMXQAWFIAWFIAA2YAA2YAA3oAA3oAMCoBBw=="
   },
   {
-   "id": "mega-diancie-ex-carbink-b3b",
-   "name": "Mega Diancie ex Carbink",
+   "id": "suicune-ex-a4a-blastoise-c1",
+   "name": "Suicune ex Blastoise",
    "tier": "B",
-   "anteil": 0.0161,
+   "anteil": 0.0133,
    "listen": 11,
-   "siege": 44,
-   "niederlagen": 31,
-   "unentschieden": 3,
-   "quote": 0.5641,
-   "turniere": 7,
+   "siege": 30,
+   "niederlagen": 35,
+   "unentschieden": 0,
+   "quote": 0.4615,
+   "turniere": 2,
    "liste_von": {
-    "turnier": "The TCGP Arena #12| Prizing £50",
-    "datum": "2026-12-05",
-    "platz": 4,
+    "turnier": "Underground Pocket Pop Up | $20",
+    "datum": "2026-12-17",
+    "platz": 19,
     "bilanz": [
-     8,
+     5,
      3,
      0
     ],
@@ -1512,22 +1737,131 @@
    },
    "pokemon": [
     {
+     "name": "Squirtle",
      "anzahl": 2,
-     "name": "Carbink",
-     "nummer": "031",
-     "set": "B3b"
+     "set": "B1a",
+     "nummer": "017"
     },
     {
+     "name": "Blastoise",
      "anzahl": 2,
-     "name": "Mega Diancie ex",
-     "nummer": "032",
-     "set": "B3b"
+     "set": "C1",
+     "nummer": "031"
     },
     {
+     "name": "Suicune ex",
+     "anzahl": 2,
+     "set": "A4a",
+     "nummer": "020"
+    },
+    {
+     "name": "Lugia ex",
      "anzahl": 1,
-     "name": "Flutter Mane",
-     "nummer": "035",
-     "set": "B3b"
+     "set": "C2",
+     "nummer": "079"
+    }
+   ],
+   "trainer": [
+    {
+     "name": "Professor's Research",
+     "anzahl": 2,
+     "set": "P-A",
+     "nummer": "007"
+    },
+    {
+     "name": "Serena's Choice",
+     "anzahl": 2,
+     "set": "C1",
+     "nummer": "127"
+    },
+    {
+     "name": "Ilima",
+     "anzahl": 1,
+     "set": "A3",
+     "nummer": "149"
+    },
+    {
+     "name": "Blue's Provocation",
+     "anzahl": 1,
+     "set": "C1",
+     "nummer": "126"
+    },
+    {
+     "name": "Poké Ball",
+     "anzahl": 2,
+     "set": "P-A",
+     "nummer": "005"
+    },
+    {
+     "name": "Rare Candy",
+     "anzahl": 2,
+     "set": "A3",
+     "nummer": "144"
+    },
+    {
+     "name": "Silver Feather",
+     "anzahl": 2,
+     "set": "C2",
+     "nummer": "083"
+    },
+    {
+     "name": "Elemental Switch",
+     "anzahl": 1,
+     "set": "A4",
+     "nummer": "151"
+    }
+   ],
+   "energie": [],
+   "code": null,
+   "code_fehlt": "die Liste nennt keine Energie"
+  },
+  {
+   "id": "umbreon-c1-hydreigon-b1",
+   "name": "Umbreon Hydreigon",
+   "tier": "B",
+   "anteil": 0.0133,
+   "listen": 11,
+   "siege": 23,
+   "niederlagen": 31,
+   "unentschieden": 0,
+   "quote": 0.4259,
+   "turniere": 6,
+   "liste_von": {
+    "turnier": "The TCGP Arena #12| Prizing £50",
+    "datum": "2026-12-05",
+    "platz": 26,
+    "bilanz": [
+     3,
+     5,
+     0
+    ],
+    "rang": 6,
+    "warum_nicht_die_beste": "die Liste nennt keine Energie"
+   },
+   "pokemon": [
+    {
+     "anzahl": 2,
+     "name": "Deino",
+     "nummer": "155",
+     "set": "B1"
+    },
+    {
+     "anzahl": 2,
+     "name": "Hydreigon",
+     "nummer": "157",
+     "set": "B1"
+    },
+    {
+     "anzahl": 2,
+     "name": "Eevee",
+     "nummer": "184",
+     "set": "B1"
+    },
+    {
+     "anzahl": 2,
+     "name": "Umbreon",
+     "nummer": "084",
+     "set": "C1"
     }
    ],
    "trainer": [
@@ -1538,12 +1872,6 @@
      "set": "P-A"
     },
     {
-     "anzahl": 2,
-     "name": "Copycat",
-     "nummer": "225",
-     "set": "B1"
-    },
-    {
      "anzahl": 1,
      "name": "Serena's Choice",
      "nummer": "127",
@@ -1551,15 +1879,27 @@
     },
     {
      "anzahl": 1,
-     "name": "Pokémon Center Lady",
-     "nummer": "070",
-     "set": "A2b"
+     "name": "Cyrus",
+     "nummer": "150",
+     "set": "A2"
     },
     {
      "anzahl": 1,
      "name": "Sabrina",
      "nummer": "225",
      "set": "A1"
+    },
+    {
+     "anzahl": 1,
+     "name": "Copycat",
+     "nummer": "225",
+     "set": "B1"
+    },
+    {
+     "anzahl": 2,
+     "name": "Rare Candy",
+     "nummer": "144",
+     "set": "A3"
     },
     {
      "anzahl": 2,
@@ -1575,33 +1915,21 @@
     },
     {
      "anzahl": 1,
-     "name": "Field Blower",
-     "nummer": "147",
-     "set": "B3"
-    },
-    {
-     "anzahl": 2,
-     "name": "Eviolite",
-     "nummer": "123",
-     "set": "C1"
-    },
-    {
-     "anzahl": 2,
-     "name": "Peculiar Plaza",
-     "nummer": "155",
-     "set": "B2"
+     "name": "Deceptive Needle",
+     "nummer": "148",
+     "set": "B4"
     }
    ],
    "energie": [
-    "Psychic"
+    "Darkness"
    ],
-   "code": "D5iWqJiWqJiaXpiaXpidTJiYLpiXKpiWnpiWnpiapJibgJidJJidJJibCJibCAUAS1oAS1oAS2QAS2QAS4IBBQ=="
+   "code": "DJiWqJiWqJidTJiXwJiXKpiaXpiYYJiYYJiWnpiWnpiapJiccAgAMFIAMFIAMGYAMGYAMXQAMXQAWFIAWFIBBw=="
   },
   {
    "id": "umbreon-ex-a4-umbreon-c1",
    "name": "Umbreon ex Umbreon",
    "tier": "B",
-   "anteil": 0.0161,
+   "anteil": 0.0133,
    "listen": 11,
    "siege": 12,
    "niederlagen": 37,
@@ -1716,7 +2044,7 @@
    "id": "dragonair-mega-rayquaza-ex-b4",
    "name": "Dragonair Mega Rayquaza ex",
    "tier": "B",
-   "anteil": 0.0147,
+   "anteil": 0.0121,
    "listen": 10,
    "siege": 24,
    "niederlagen": 36,
@@ -1828,6 +2156,236 @@
     "Lightning"
    ],
    "code": "DZiaXpiaXpiWqJib+JiXKpiYLpidTJiWnpiWnpib2picFpictpictgcAWN4AWN4AUSwAUSwASQIASQIAUUoCAgQ="
+  },
+  {
+   "id": "hoopa-ex-b4-mega-sableye-ex-b3b",
+   "name": "Hoopa ex Mega Sableye ex",
+   "tier": "B",
+   "anteil": 0.0121,
+   "listen": 10,
+   "siege": 25,
+   "niederlagen": 29,
+   "unentschieden": 3,
+   "quote": 0.4386,
+   "turniere": 5,
+   "liste_von": {
+    "turnier": "Umbreon99's Aura Sphere #15: $10 USD + Top 2 FA",
+    "datum": "2026-12-04",
+    "platz": 10,
+    "bilanz": [
+     5,
+     1,
+     2
+    ],
+    "rang": 1
+   },
+   "pokemon": [
+    {
+     "anzahl": 2,
+     "name": "Hoopa ex",
+     "nummer": "103",
+     "set": "B4"
+    },
+    {
+     "anzahl": 1,
+     "name": "Darkrai ex",
+     "nummer": "110",
+     "set": "A2"
+    },
+    {
+     "anzahl": 1,
+     "name": "Mega Sableye ex",
+     "nummer": "041",
+     "set": "B3b"
+    }
+   ],
+   "trainer": [
+    {
+     "anzahl": 2,
+     "name": "Cyrus",
+     "nummer": "150",
+     "set": "A2"
+    },
+    {
+     "anzahl": 2,
+     "name": "Professor's Research",
+     "nummer": "007",
+     "set": "P-A"
+    },
+    {
+     "anzahl": 1,
+     "name": "Mars",
+     "nummer": "155",
+     "set": "A2"
+    },
+    {
+     "anzahl": 1,
+     "name": "Pokémon Center Lady",
+     "nummer": "070",
+     "set": "A2b"
+    },
+    {
+     "anzahl": 1,
+     "name": "Serena's Choice",
+     "nummer": "127",
+     "set": "C1"
+    },
+    {
+     "anzahl": 2,
+     "name": "Lucky Ice Pop",
+     "nummer": "145",
+     "set": "B2"
+    },
+    {
+     "anzahl": 2,
+     "name": "Poké Ball",
+     "nummer": "005",
+     "set": "P-A"
+    },
+    {
+     "anzahl": 1,
+     "name": "Field Blower",
+     "nummer": "147",
+     "set": "B3"
+    },
+    {
+     "anzahl": 1,
+     "name": "Repel",
+     "nummer": "064",
+     "set": "A3a"
+    },
+    {
+     "anzahl": 1,
+     "name": "X Speed",
+     "nummer": "002",
+     "set": "P-A"
+    },
+    {
+     "anzahl": 2,
+     "name": "Deceptive Needle",
+     "nummer": "148",
+     "set": "B4"
+    }
+   ],
+   "energie": [
+    "Darkness"
+   ],
+   "code": "EJiXwJiXwJiWqJiWqJiX8piYLpidTJiapJiapJiWnpiWnpibgJiY4piWlJiccJiccAQAUKAAUKAAD0YAS74BBw=="
+  },
+  {
+   "id": "hydreigon-b1-mega-sableye-ex-b3b",
+   "name": "Hydreigon Mega Sableye ex",
+   "tier": "B",
+   "anteil": 0.0121,
+   "listen": 10,
+   "siege": 21,
+   "niederlagen": 34,
+   "unentschieden": 2,
+   "quote": 0.3684,
+   "turniere": 5,
+   "liste_von": {
+    "turnier": "Umbreon99's Aura Sphere #16: $20 USD + Top 4 FA",
+    "datum": "2026-12-11",
+    "platz": 26,
+    "bilanz": [
+     4,
+     3,
+     1
+    ],
+    "rang": 1
+   },
+   "pokemon": [
+    {
+     "anzahl": 2,
+     "name": "Deino",
+     "nummer": "155",
+     "set": "B1"
+    },
+    {
+     "anzahl": 2,
+     "name": "Hydreigon",
+     "nummer": "157",
+     "set": "B1"
+    },
+    {
+     "anzahl": 1,
+     "name": "Mega Sableye ex",
+     "nummer": "041",
+     "set": "B3b"
+    },
+    {
+     "anzahl": 1,
+     "name": "Absol",
+     "nummer": "120",
+     "set": "A4"
+    },
+    {
+     "anzahl": 1,
+     "name": "Bombirdier",
+     "nummer": "115",
+     "set": "B3"
+    }
+   ],
+   "trainer": [
+    {
+     "anzahl": 2,
+     "name": "Copycat",
+     "nummer": "225",
+     "set": "B1"
+    },
+    {
+     "anzahl": 1,
+     "name": "Professor's Research",
+     "nummer": "007",
+     "set": "P-A"
+    },
+    {
+     "anzahl": 1,
+     "name": "Serena's Choice",
+     "nummer": "127",
+     "set": "C1"
+    },
+    {
+     "anzahl": 1,
+     "name": "Cyrus",
+     "nummer": "150",
+     "set": "A2"
+    },
+    {
+     "anzahl": 2,
+     "name": "Rare Candy",
+     "nummer": "144",
+     "set": "A3"
+    },
+    {
+     "anzahl": 2,
+     "name": "Poké Ball",
+     "nummer": "005",
+     "set": "P-A"
+    },
+    {
+     "anzahl": 1,
+     "name": "Field Blower",
+     "nummer": "147",
+     "set": "B3"
+    },
+    {
+     "anzahl": 2,
+     "name": "Deceptive Needle",
+     "nummer": "148",
+     "set": "B4"
+    },
+    {
+     "anzahl": 1,
+     "name": "Hiking Trail",
+     "nummer": "069",
+     "set": "B2b"
+    }
+   ],
+   "energie": [
+    "Darkness"
+   ],
+   "code": "DZiaXpiaXpiWqJidTJiXwJiYYJiYYJiWnpiWnpibgJiccJiccJibdgcAMFIAMFIAMGYAMGYAS74AJiAARYgBBw=="
   }
  ]
 }

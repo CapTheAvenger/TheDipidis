@@ -1817,10 +1817,10 @@ async function clearWishlist() {
 //     version for the manual scroll-through case.
 //
 //   buildTradelistUnderpricedPill(cmPrice, userMinPrice)
-//     Red "⚠ 10 %+ unter Markt" when the live Cardmarket trend price
-//     is at least 10 % above the user's listed trade price — i.e. the
-//     user is underselling. Same threshold as the bot's trade-list
-//     notification trigger (TRADELIST_NOTIFY_THRESHOLD_PCT = 10).
+//     Red "⚠ Preis Check" when the live Cardmarket trend price is far
+//     enough above the user's listed trade price — staffelt seit FE-121
+//     nach dem eigenen Preis (preisCheckSchwelle). Der Bot-Alarm
+//     (scripts/send_price_alerts.py) hat seine eigene Nutzerschwelle.
 const TRADELIST_NOTIFY_THRESHOLD_PCT = 10;
 
 // (2026-06-10 audit) Wraps window.parseLocaleNumber with the
@@ -1845,11 +1845,25 @@ function buildWishlistTargetPill(cmPriceRaw, userMaxRaw) {
   return `<div style="margin-top:4px;display:inline-flex;align-items:center;gap:4px;padding:2px 8px;background:linear-gradient(135deg,var(--solid-ok),#15803d);color:#fff;border-radius:999px;font-size:0.70em;font-weight:800;letter-spacing:0.02em;box-shadow:0 1px 4px rgba(22,163,74,0.35);" title="${escapeHtml(titel)}">${escapeHtml(t('preis.zielPill').replace('{cm}', `${cm.toFixed(2).replace('.', ',')} €`))}</div>`;
 }
 
+/*
+ * FE-121 (Hausi 18.12.2026): der Preis Check staffelt nach DEINEM Preis.
+ * Unter 3 € kein Check; ab 3 € erst bei 20 % Abstand zum Markt; ab 10 € bei 10 %.
+ * Liefert die Schwelle in Prozent oder null (kein Check).
+ */
+function preisCheckSchwelle(eigenerPreis) {
+  const p = Number(eigenerPreis);
+  if (!(p >= 3)) return null;
+  return p < 10 ? 20 : 10;
+}
+window.preisCheckSchwelle = preisCheckSchwelle;
+
 function buildTradelistUnderpricedPill(cmPriceRaw, userMinRaw) {
   const cm = _parsePriceNum(cmPriceRaw);
   const min = _parsePriceNum(userMinRaw);
   if (cm === null || min === null) return '';
-  const threshold = min * (1 + TRADELIST_NOTIFY_THRESHOLD_PCT / 100);
+  const pct = preisCheckSchwelle(min);
+  if (pct === null) return '';
+  const threshold = min * (1 + pct / 100);
   if (cm < threshold) return '';
   const deltaPct = ((cm - min) / min) * 100;
   // Pill text reads "⚠ Preis Check" rather than "+N % über Markt"

@@ -2217,7 +2217,7 @@
         const aus = {};
         Object.keys(gruppen).forEach(function (fmt) {
             let karten = [];
-            try { karten = _pmAggregiereDecks(gruppen[fmt]).aggregatedCards || []; } catch (_) { karten = []; }
+            try { karten = _pmAggregiereDecks(gruppen[fmt], { jeKarte: true }).aggregatedCards || []; } catch (_) { karten = []; }
             aus[fmt] = karten.map(function (c) {
                 const sn = setNummerVon(c);
                 const id = kartenId(sn.set, sn.nummer);
@@ -2448,8 +2448,10 @@
         const schwelle = vorhanden ? String(vorhanden.schwelle || 'all') : z.schwelle;
         const datenStand = isoTag(stichtagFuer(z.archetyp));
         const decks = (typeof _pmDeckAuswahl === 'function') ? (_pmDeckAuswahl('all', 'all', z.archetyp).matchingDecks || []) : [];
-        const frische = formateZuordnen(eintraegeAus(gefilterteKarten(z.karten, schwelle), z.umfang && z.umfang.totalDecklists),
-            jeFormatAus(decks));
+        // FE-118: dieselbe Zaehlung je Karte wie beim Aktualisieren — nicht die Namensliste der Uebersicht.
+        const jeKarte = decks.length && typeof _pmAggregiereDecks === 'function' ? frischeFuerArchetyp(z.archetyp, schwelle) : null;
+        const frische = jeKarte ? jeKarte.frische
+            : formateZuordnen(eintraegeAus(gefilterteKarten(z.karten, schwelle), z.umfang && z.umfang.totalDecklists), jeFormatAus(decks));
         if (frische.length === 0) {
             toast(tx('abx.keineKarten', null, 'Keine Karten mit Set und Nummer gefunden.'), 'warning');
             return;
@@ -2529,7 +2531,7 @@
     function frischeFuerArchetyp(archetyp, schwelle) {
         const auswahl = _pmDeckAuswahl('all', 'all', archetyp);
         if (!auswahl.matchingDecks.length) return null;
-        const summe = _pmAggregiereDecks(auswahl.matchingDecks);
+        const summe = _pmAggregiereDecks(auswahl.matchingDecks, { jeKarte: true });   // FE-118: je Karte, nicht je Name
         const karten = gefilterteKarten(summe.aggregatedCards, String(schwelle || 'all'));
         return {
             frische: formateZuordnen(eintraegeAus(karten, summe.totalDecklists), jeFormatAus(auswahl.matchingDecks)),

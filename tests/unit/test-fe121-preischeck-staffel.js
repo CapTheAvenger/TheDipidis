@@ -24,14 +24,18 @@ function schneide(src, name) {
 const ctx = { window: {}, t: (k) => k, escapeHtml: (s) => String(s), TRADELIST_NOTIFY_THRESHOLD_PCT: 10 };
 vm.createContext(ctx);
 vm.runInContext([schneide(UT, 'parseLocaleNumber'), 'window.parseLocaleNumber = parseLocaleNumber;',
-    schneide(FC, '_parsePriceNum'), schneide(FC, 'preisCheckSchwelle'), schneide(FC, 'buildTradelistUnderpricedPill')].join('\n'), ctx);
+    schneide(FC, '_parsePriceNum'), schneide(FC, 'preisCheckSchwelle'), schneide(FC, 'preisCheckNoetig'), schneide(FC, 'buildTradelistUnderpricedPill')].join('\n'), ctx);
 const pille = (markt, eigen) => ctx.buildTradelistUnderpricedPill(markt, eigen) !== '';
 
 describe('FE-121: Preis Check staffelt nach dem eigenen Preis', () => {
-    it('unter 3 €: nie, auch bei grossem Abstand (Chespin 2,00 € gegen 3,34 €)', () => {
-        assert.strictEqual(pille('3,34', '2,00'), false);
+    it('unter 3 €: nur ab 5 € Markt UND mindestens doppelt so viel (FE-122)', () => {
+        assert.strictEqual(pille('3,34', '2,00'), false);   // Chespin: unter 5 €
         assert.strictEqual(pille('0,55', '0,30'), false);
-        assert.strictEqual(pille('2,99', '2,99'), false);
+        assert.strictEqual(pille('4,99', '0,50'), false);   // knapp unter 5 €
+        assert.strictEqual(pille('5,00', '0,50'), true);
+        assert.strictEqual(pille('5,50', '2,90'), false);   // ab 5 €, aber nicht doppelt
+        assert.strictEqual(pille('5,80', '2,90'), true);    // genau doppelt
+        assert.strictEqual(pille('20,00', '2,00'), true);
     });
     it('3 bis unter 10 €: ab 20 %', () => {
         assert.strictEqual(pille('3,59', '3,00'), false);   // 19,7 %

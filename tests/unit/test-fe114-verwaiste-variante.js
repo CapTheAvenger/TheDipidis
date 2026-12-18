@@ -79,7 +79,7 @@ describe('FE-115 unklare Play!-Zeile', () => {
     it('die Tabelle ruft sie auf, die Zeile hat kein „+“', () => {
         const t = ohneKommentare(SRC);
         assert.ok(/unklareAusblenden\(zeilen, x, sk\);/.test(t));
-        assert.ok(/const alt = z\.ohneMuster \|\| z\.verwaist \|\| z\.unklar;/.test(t));
+        assert.ok(/const alt = z\.ohneMuster \|\| z\.verwaist \|\| z\.unklar( \|\| z\.ersatz)?;/.test(t));
         assert.ok(/unklar: !!meta\.unklar/.test(t), 'variantenZeilen liest unklar nicht');
     });
 });

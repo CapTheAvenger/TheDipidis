@@ -3899,6 +3899,29 @@
         if (key === 'n') return Math.max(0, x.n - nullBis(x.r) - variantenSumme(x.v));
         return nullBis(x.v && x.v[key]);
     }
+    /**
+     * FE-114 (Hausi 18.12.2026, Skarabaks TEF 24 „6 in der Box, obwohl ich nur
+     * 4 drin habe“): Bestand unter einem Variantenschluessel, den die Daten nicht
+     * mehr fuehren (z. B. „holo-cosmos-stempel-player-rewards-program“ vor der
+     * Umbenennung in FE-107), zaehlte mit, hatte aber keine Zeile. Er bekommt eine
+     * eigene Zeile — nur „−“, nichts wird von selbst umgebucht oder geloescht.
+     */
+    function verwaisteZeilen(zeilen, x, sk, deutsch) {
+        const bekannt = new Set(zeilen.map(function (z) { return z.key; }));
+        bekannt.add('n'); bekannt.add('r');
+        const dazu = [];
+        const box = (x && x.v) || {};
+        Object.keys(box).forEach(function (k) { if (nullBis(box[k]) > 0 && !bekannt.has(k)) dazu.push(k); });
+        const m = (window.userCollectionVariantCounts instanceof Map && window.userCollectionVariantCounts.get(sk)) || {};
+        Object.keys(m).forEach(function (k) {
+            if (nullBis(m[k]) > 0 && !bekannt.has(k) && dazu.indexOf(k) < 0) dazu.push(k);
+        });
+        dazu.forEach(function (k) {
+            zeilen.push({ key: k, schluessel: k, preis: null, gesperrt: false, verwaist: true,
+                name: variantenName(k, deutsch) + ' ' + (deutsch ? '(alt)' : '(old)') });
+        });
+        return zeilen;
+    }
     function variantenTabelle(x, i, sk, revOk, p, rp, nurSammlung) {
         const daten = variantenVon(x.set, x.number);
         playStempelUmziehen(x, sk);
@@ -3908,6 +3931,7 @@
         if (!daten) {
             zeilen.forEach(function (z) { z.preis = z.key === 'n' ? (p ? p.trend : null) : rp; });
         }
+        verwaisteZeilen(zeilen, x, sk, deutsch);
         const kopf = '<span class="abx-vt-k">' + esc(tx('abx.variante', null, 'Variante')) + '</span><span class="abx-vt-k">'
             + esc(tx('abx.fensterSammlung', null, 'Sammlung')) + '</span>'
             + (nurSammlung ? '<span class="abx-vt-k">' + esc(tx('abx.tauschSpalte', null, 'Tausch')) + '</span>'
@@ -3915,12 +3939,14 @@
         return '<div class="abx-vt' + (nurSammlung ? ' is-sammlung' : '') + '">' + kopf + zeilen.map(function (z) {
             const sw = sammlungWert(sk, z.key, x);
             const bw = boxWert(x, z.key);
-            const unter = z.ohneMuster ? tx('abx.ohneMusterHinweis', null, 'bitte einem Muster zuordnen')
+            const unter = z.verwaist ? tx('abx.verwaistHinweis', null, 'alter Eintrag — bitte prüfen, ob doppelt')
+                : z.ohneMuster ? tx('abx.ohneMusterHinweis', null, 'bitte einem Muster zuordnen')
                 : (z.preis != null ? euro(z.preis) : (z.gesperrt ? tx('abx.keinReverse', null, 'kein Reverse') : tx('abx.preisKein', null, 'kein Preis')));
-            return '<span class="abx-vt-name' + (z.ohneMuster ? ' is-alt' : '') + '">' + esc(z.name) + '<small>' + esc(unter) + '</small></span>'
-                + zaehlerHtml('s', i, sw, z.name, z.gesperrt && !sw, z.key, z.ohneMuster)
-                + (nurSammlung ? tauschZeile(tauschId(sk, z.key), i, z.name, z.gesperrt && !sw)
-                    : zaehlerHtml('b', i, bw, z.name, z.gesperrt && !bw, z.key, z.ohneMuster));
+            const alt = z.ohneMuster || z.verwaist;
+            return '<span class="abx-vt-name' + (alt ? ' is-alt' : '') + '">' + esc(z.name) + '<small>' + esc(unter) + '</small></span>'
+                + zaehlerHtml('s', i, sw, z.name, (z.gesperrt || z.verwaist) && !sw, z.key, alt)
+                + (nurSammlung ? tauschZeile(tauschId(sk, z.key), i, z.name, z.gesperrt || z.verwaist)
+                    : zaehlerHtml('b', i, bw, z.name, (z.gesperrt || z.verwaist) && !bw, z.key, alt));
         }).join('') + '</div>';
     }
 

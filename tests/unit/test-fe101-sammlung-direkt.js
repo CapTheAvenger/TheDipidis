@@ -67,7 +67,7 @@ describe('FE-103: Tauschliste je Variante im Sammlungsfenster', () => {
         assert.equal(tauschId('', 'n'), '');
     });
     it('je Variantenzeile ein Tausch-Knopf, kein Knopf mehr je Print', () => {
-        assert.match(q, /tauschZeile\(tauschId\(sk, z\.key\), i, z\.name, z\.gesperrt && !sw\)/);
+        assert.match(q, /tauschZeile\(tauschId\(sk, z\.key\), i, z\.name, \(?z\.gesperrt/);
         assert.doesNotMatch(q, /tauschKnopf\(sk, i\)/);
     });
     it('Texte in DE und EN', () => {

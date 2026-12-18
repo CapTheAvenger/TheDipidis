@@ -1,0 +1,4474 @@
+{
+ "_meta": {
+  "quelle": "Bulbapedia: Play! Pokémon Prize Pack Series One bis Nine (TCG), Rohtext (action=raw), je Setlist-Eintrag Set und Nummer aus {{TCG ID}} bzw. dem Kartenlink, Spalte Promotion („Standard Set Foil“ = foil, „Standard Set“ = normal); Basis-Energien nicht erfasst; abgerufen 18.12.2026",
+  "zweck": "FE-113: je (Set, Nummer) die Prize-Pack-Serien und ob dort Folie oder normal — damit jede Play!-Stempel-Fassung im Sammlungsfenster ihre Serien nennt",
+  "sets": {
+   "SWSH Promo": "SP",
+   "Sword & Shield": "SSH",
+   "Rebel Clash": "RCL",
+   "Darkness Ablaze": "DAA",
+   "Champion's Path": "CPA",
+   "Vivid Voltage": "VIV",
+   "Shining Fates": "SHF",
+   "Battle Styles": "BST",
+   "Chilling Reign": "CRE",
+   "Evolving Skies": "EVS",
+   "Fusion Strike": "FST",
+   "Brilliant Stars": "BRS",
+   "Astral Radiance": "ASR",
+   "Pokémon GO": "PGO",
+   "Lost Origin": "LOR",
+   "Silver Tempest": "SIT",
+   "Crown Zenith": "CRZ",
+   "SVP Promo": "SVP",
+   "Scarlet & Violet": "SVI",
+   "Paldea Evolved": "PAL",
+   "Obsidian Flames": "OBF",
+   "151": "MEW",
+   "Paradox Rift": "PAR",
+   "Paldean Fates": "PAF",
+   "Temporal Forces": "TEF",
+   "Twilight Masquerade": "TWM",
+   "Shrouded Fable": "SFA",
+   "Stellar Crown": "SCR",
+   "Surging Sparks": "SSP",
+   "Prismatic Evolutions": "PRE",
+   "Journey Together": "JTG",
+   "Destined Rivals": "DRI",
+   "Black Bolt": "BLK",
+   "White Flare": "WHT",
+   "Mega Evolution": "MEG",
+   "Phantasmal Flames": "PFL",
+   "Ascended Heroes": "ASC",
+   "Perfect Order": "POR"
+  }
+ },
+ "ASC-150": {
+  "9": [
+   "normal"
+  ]
+ },
+ "ASC-151": {
+  "9": [
+   "normal"
+  ]
+ },
+ "ASC-152": {
+  "9": [
+   "foil"
+  ]
+ },
+ "ASC-155": {
+  "9": [
+   "normal",
+   "foil"
+  ]
+ },
+ "ASC-183": {
+  "9": [
+   "normal",
+   "foil"
+  ]
+ },
+ "ASC-185": {
+  "9": [
+   "foil"
+  ]
+ },
+ "ASC-22": {
+  "9": [
+   "foil"
+  ]
+ },
+ "ASC-39": {
+  "9": [
+   "normal",
+   "foil"
+  ]
+ },
+ "ASC-61": {
+  "9": [
+   "foil"
+  ]
+ },
+ "ASC-86": {
+  "9": [
+   "normal"
+  ]
+ },
+ "ASR-108": {
+  "3": [
+   "normal"
+  ]
+ },
+ "ASR-113": {
+  "3": [
+   "foil"
+  ]
+ },
+ "ASR-114": {
+  "3": [
+   "foil"
+  ]
+ },
+ "ASR-118": {
+  "3": [
+   "normal"
+  ]
+ },
+ "ASR-130": {
+  "3": [
+   "normal"
+  ]
+ },
+ "ASR-136": {
+  "3": [
+   "foil",
+   "normal"
+  ]
+ },
+ "ASR-138": {
+  "3": [
+   "normal"
+  ]
+ },
+ "ASR-139": {
+  "3": [
+   "normal"
+  ]
+ },
+ "ASR-141": {
+  "3": [
+   "foil",
+   "normal"
+  ]
+ },
+ "ASR-142": {
+  "3": [
+   "normal"
+  ]
+ },
+ "ASR-143": {
+  "3": [
+   "normal"
+  ]
+ },
+ "ASR-144": {
+  "3": [
+   "normal"
+  ]
+ },
+ "ASR-145": {
+  "3": [
+   "foil",
+   "normal"
+  ]
+ },
+ "ASR-146": {
+  "3": [
+   "foil",
+   "normal"
+  ]
+ },
+ "ASR-147": {
+  "3": [
+   "normal"
+  ]
+ },
+ "ASR-150": {
+  "3": [
+   "normal"
+  ]
+ },
+ "ASR-154": {
+  "3": [
+   "foil"
+  ]
+ },
+ "ASR-155": {
+  "3": [
+   "normal"
+  ]
+ },
+ "ASR-27": {
+  "3": [
+   "foil"
+  ]
+ },
+ "ASR-30": {
+  "3": [
+   "foil"
+  ]
+ },
+ "ASR-37": {
+  "3": [
+   "normal"
+  ]
+ },
+ "ASR-39": {
+  "3": [
+   "foil"
+  ]
+ },
+ "ASR-40": {
+  "3": [
+   "foil"
+  ]
+ },
+ "ASR-43": {
+  "3": [
+   "foil"
+  ]
+ },
+ "ASR-46": {
+  "3": [
+   "foil"
+  ]
+ },
+ "ASR-51": {
+  "3": [
+   "normal"
+  ]
+ },
+ "ASR-62": {
+  "3": [
+   "normal"
+  ]
+ },
+ "ASR-68": {
+  "3": [
+   "normal"
+  ]
+ },
+ "ASR-75": {
+  "3": [
+   "normal"
+  ]
+ },
+ "ASR-81": {
+  "3": [
+   "foil"
+  ]
+ },
+ "BLK-28": {
+  "8": [
+   "foil"
+  ]
+ },
+ "BLK-30": {
+  "9": [
+   "foil"
+  ]
+ },
+ "BLK-31": {
+  "8": [
+   "foil"
+  ]
+ },
+ "BLK-34": {
+  "8": [
+   "foil"
+  ],
+  "9": [
+   "foil"
+  ]
+ },
+ "BLK-49": {
+  "8": [
+   "normal"
+  ]
+ },
+ "BLK-67": {
+  "8": [
+   "foil"
+  ]
+ },
+ "BLK-79": {
+  "8": [
+   "foil"
+  ]
+ },
+ "BRS-10": {
+  "2": [
+   "normal"
+  ]
+ },
+ "BRS-105": {
+  "2": [
+   "foil"
+  ]
+ },
+ "BRS-109": {
+  "2": [
+   "normal"
+  ]
+ },
+ "BRS-121": {
+  "2": [
+   "foil",
+   "normal"
+  ],
+  "3": [
+   "foil",
+   "normal"
+  ]
+ },
+ "BRS-122": {
+  "2": [
+   "foil"
+  ],
+  "3": [
+   "foil"
+  ]
+ },
+ "BRS-123": {
+  "2": [
+   "foil"
+  ],
+  "3": [
+   "foil"
+  ]
+ },
+ "BRS-126": {
+  "2": [
+   "normal"
+  ],
+  "3": [
+   "normal"
+  ]
+ },
+ "BRS-13": {
+  "2": [
+   "foil"
+  ]
+ },
+ "BRS-132": {
+  "2": [
+   "foil",
+   "normal"
+  ],
+  "3": [
+   "foil",
+   "normal"
+  ]
+ },
+ "BRS-134": {
+  "2": [
+   "normal"
+  ],
+  "3": [
+   "normal"
+  ]
+ },
+ "BRS-135": {
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "BRS-137": {
+  "2": [
+   "normal"
+  ],
+  "3": [
+   "normal"
+  ]
+ },
+ "BRS-138": {
+  "2": [
+   "normal"
+  ],
+  "3": [
+   "normal"
+  ]
+ },
+ "BRS-14": {
+  "2": [
+   "foil"
+  ]
+ },
+ "BRS-141": {
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "BRS-143": {
+  "2": [
+   "normal"
+  ]
+ },
+ "BRS-144": {
+  "2": [
+   "foil",
+   "normal"
+  ],
+  "3": [
+   "foil",
+   "normal"
+  ]
+ },
+ "BRS-146": {
+  "3": [
+   "foil"
+  ]
+ },
+ "BRS-147": {
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "BRS-148": {
+  "2": [
+   "normal"
+  ],
+  "3": [
+   "normal"
+  ]
+ },
+ "BRS-149": {
+  "2": [
+   "normal"
+  ]
+ },
+ "BRS-150": {
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "BRS-151": {
+  "2": [
+   "foil",
+   "normal"
+  ],
+  "3": [
+   "foil",
+   "normal"
+  ]
+ },
+ "BRS-17": {
+  "2": [
+   "foil"
+  ]
+ },
+ "BRS-18": {
+  "2": [
+   "foil"
+  ]
+ },
+ "BRS-21": {
+  "2": [
+   "normal"
+  ],
+  "3": [
+   "normal"
+  ]
+ },
+ "BRS-22": {
+  "2": [
+   "foil"
+  ],
+  "3": [
+   "foil"
+  ]
+ },
+ "BRS-40": {
+  "2": [
+   "foil"
+  ],
+  "3": [
+   "foil"
+  ]
+ },
+ "BRS-41": {
+  "2": [
+   "foil",
+   "normal"
+  ],
+  "3": [
+   "foil",
+   "normal"
+  ]
+ },
+ "BRS-44": {
+  "2": [
+   "normal"
+  ]
+ },
+ "BRS-45": {
+  "3": [
+   "foil"
+  ]
+ },
+ "BRS-48": {
+  "2": [
+   "foil"
+  ],
+  "3": [
+   "foil"
+  ]
+ },
+ "BRS-52": {
+  "2": [
+   "normal"
+  ]
+ },
+ "BRS-62": {
+  "2": [
+   "normal"
+  ]
+ },
+ "BRS-64": {
+  "2": [
+   "foil"
+  ]
+ },
+ "BRS-65": {
+  "2": [
+   "foil"
+  ]
+ },
+ "BRS-7": {
+  "2": [
+   "normal"
+  ],
+  "3": [
+   "foil"
+  ]
+ },
+ "BRS-77": {
+  "2": [
+   "normal"
+  ]
+ },
+ "BRS-79": {
+  "2": [
+   "normal"
+  ]
+ },
+ "BRS-8": {
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "BRS-88": {
+  "2": [
+   "foil"
+  ]
+ },
+ "BRS-91": {
+  "2": [
+   "normal"
+  ],
+  "3": [
+   "normal"
+  ]
+ },
+ "BRS-98": {
+  "2": [
+   "normal"
+  ]
+ },
+ "BST-102": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "BST-109": {
+  "1": [
+   "foil"
+  ]
+ },
+ "BST-110": {
+  "1": [
+   "foil"
+  ]
+ },
+ "BST-121": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "BST-123": {
+  "1": [
+   "foil",
+   "normal"
+  ],
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "BST-125": {
+  "1": [
+   "foil",
+   "normal"
+  ],
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "BST-126": {
+  "1": [
+   "normal"
+  ]
+ },
+ "BST-127": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "BST-128": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "BST-129": {
+  "1": [
+   "foil",
+   "normal"
+  ],
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "BST-130": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "BST-136": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "BST-137": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "BST-138": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "BST-139": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "BST-140": {
+  "1": [
+   "foil",
+   "normal"
+  ],
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "BST-141": {
+  "1": [
+   "foil",
+   "normal"
+  ],
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "BST-22": {
+  "1": [
+   "foil"
+  ]
+ },
+ "BST-37": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "BST-40": {
+  "1": [
+   "foil"
+  ]
+ },
+ "BST-6": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "BST-65": {
+  "1": [
+   "normal"
+  ]
+ },
+ "BST-8": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "BST-85": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "BST-86": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "BST-87": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "BST-88": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "BST-91": {
+  "1": [
+   "normal"
+  ]
+ },
+ "BST-96": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "BST-97": {
+  "1": [
+   "foil"
+  ]
+ },
+ "CPA-22": {
+  "1": [
+   "foil"
+  ]
+ },
+ "CPA-23": {
+  "1": [
+   "foil"
+  ]
+ },
+ "CPA-49": {
+  "1": [
+   "normal"
+  ]
+ },
+ "CRE-103": {
+  "1": [
+   "foil"
+  ]
+ },
+ "CRE-108": {
+  "1": [
+   "normal"
+  ]
+ },
+ "CRE-119": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "CRE-130": {
+  "1": [
+   "normal"
+  ]
+ },
+ "CRE-136": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "CRE-140": {
+  "1": [
+   "foil",
+   "normal"
+  ],
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "CRE-145": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "CRE-146": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "CRE-148": {
+  "1": [
+   "foil",
+   "normal"
+  ],
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "CRE-149": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "CRE-150": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "CRE-157": {
+  "1": [
+   "normal"
+  ]
+ },
+ "CRE-159": {
+  "1": [
+   "normal"
+  ]
+ },
+ "CRE-20": {
+  "1": [
+   "foil"
+  ]
+ },
+ "CRE-21": {
+  "1": [
+   "foil"
+  ]
+ },
+ "CRE-36": {
+  "1": [
+   "normal"
+  ]
+ },
+ "CRE-43": {
+  "1": [
+   "foil",
+   "normal"
+  ],
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "CRE-45": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "CRE-46": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "CRE-53": {
+  "1": [
+   "foil"
+  ]
+ },
+ "CRE-58": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "CRE-61": {
+  "1": [
+   "normal"
+  ]
+ },
+ "CRE-64": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "CRE-70": {
+  "1": [
+   "foil",
+   "normal"
+  ],
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "CRE-74": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "CRE-75": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "CRE-80": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "CRE-87": {
+  "1": [
+   "normal"
+  ]
+ },
+ "CRE-88": {
+  "1": [
+   "foil",
+   "normal"
+  ],
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "CRE-97": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "CRZ-105": {
+  "3": [
+   "foil"
+  ]
+ },
+ "CRZ-107": {
+  "3": [
+   "normal"
+  ]
+ },
+ "CRZ-135": {
+  "3": [
+   "foil",
+   "normal"
+  ],
+  "4": [
+   "foil",
+   "normal"
+  ]
+ },
+ "CRZ-143": {
+  "3": [
+   "normal"
+  ],
+  "4": [
+   "normal"
+  ]
+ },
+ "CRZ-145": {
+  "3": [
+   "foil",
+   "normal"
+  ],
+  "4": [
+   "foil",
+   "normal"
+  ]
+ },
+ "CRZ-146": {
+  "3": [
+   "foil"
+  ],
+  "4": [
+   "foil"
+  ]
+ },
+ "CRZ-20": {
+  "3": [
+   "foil"
+  ]
+ },
+ "CRZ-36": {
+  "4": [
+   "foil"
+  ]
+ },
+ "CRZ-51": {
+  "3": [
+   "foil"
+  ]
+ },
+ "CRZ-62": {
+  "3": [
+   "normal"
+  ]
+ },
+ "CRZ-69": {
+  "3": [
+   "normal"
+  ]
+ },
+ "DAA-104": {
+  "1": [
+   "foil"
+  ]
+ },
+ "DAA-111": {
+  "1": [
+   "normal"
+  ]
+ },
+ "DAA-116": {
+  "1": [
+   "foil"
+  ]
+ },
+ "DAA-117": {
+  "1": [
+   "foil"
+  ]
+ },
+ "DAA-13": {
+  "1": [
+   "normal"
+  ]
+ },
+ "DAA-150": {
+  "1": [
+   "foil"
+  ]
+ },
+ "DAA-157": {
+  "1": [
+   "normal"
+  ]
+ },
+ "DAA-159": {
+  "1": [
+   "foil"
+  ]
+ },
+ "DAA-160": {
+  "1": [
+   "foil"
+  ]
+ },
+ "DAA-172": {
+  "1": [
+   "foil"
+  ]
+ },
+ "DAA-19": {
+  "1": [
+   "foil"
+  ]
+ },
+ "DAA-20": {
+  "1": [
+   "foil"
+  ]
+ },
+ "DAA-36": {
+  "1": [
+   "foil"
+  ]
+ },
+ "DAA-78": {
+  "1": [
+   "foil"
+  ]
+ },
+ "DAA-83": {
+  "1": [
+   "foil"
+  ]
+ },
+ "DRI-10": {
+  "8": [
+   "normal"
+  ]
+ },
+ "DRI-103": {
+  "8": [
+   "normal"
+  ]
+ },
+ "DRI-104": {
+  "8": [
+   "foil"
+  ]
+ },
+ "DRI-119": {
+  "8": [
+   "foil"
+  ]
+ },
+ "DRI-12": {
+  "9": [
+   "normal"
+  ]
+ },
+ "DRI-122": {
+  "8": [
+   "foil"
+  ]
+ },
+ "DRI-136": {
+  "9": [
+   "foil"
+  ]
+ },
+ "DRI-139": {
+  "8": [
+   "foil"
+  ]
+ },
+ "DRI-162": {
+  "8": [
+   "normal"
+  ]
+ },
+ "DRI-165": {
+  "8": [
+   "normal",
+   "foil"
+  ],
+  "9": [
+   "normal"
+  ]
+ },
+ "DRI-170": {
+  "8": [
+   "normal"
+  ]
+ },
+ "DRI-171": {
+  "8": [
+   "normal"
+  ]
+ },
+ "DRI-173": {
+  "8": [
+   "foil"
+  ]
+ },
+ "DRI-174": {
+  "8": [
+   "normal"
+  ]
+ },
+ "DRI-176": {
+  "8": [
+   "normal"
+  ]
+ },
+ "DRI-177": {
+  "8": [
+   "normal"
+  ]
+ },
+ "DRI-178": {
+  "8": [
+   "normal"
+  ]
+ },
+ "DRI-182": {
+  "8": [
+   "normal"
+  ]
+ },
+ "DRI-20": {
+  "8": [
+   "normal",
+   "foil"
+  ]
+ },
+ "DRI-3": {
+  "8": [
+   "foil"
+  ]
+ },
+ "DRI-33": {
+  "8": [
+   "normal"
+  ],
+  "9": [
+   "normal"
+  ]
+ },
+ "DRI-34": {
+  "8": [
+   "normal"
+  ],
+  "9": [
+   "normal",
+   "foil"
+  ]
+ },
+ "DRI-36": {
+  "8": [
+   "normal"
+  ]
+ },
+ "DRI-39": {
+  "8": [
+   "foil"
+  ]
+ },
+ "DRI-78": {
+  "9": [
+   "normal",
+   "foil"
+  ]
+ },
+ "DRI-8": {
+  "8": [
+   "normal",
+   "foil"
+  ]
+ },
+ "DRI-81": {
+  "8": [
+   "foil"
+  ]
+ },
+ "EVS-103": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "EVS-106": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "EVS-110": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "EVS-111": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "EVS-112": {
+  "1": [
+   "normal"
+  ]
+ },
+ "EVS-116": {
+  "1": [
+   "normal"
+  ]
+ },
+ "EVS-122": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "EVS-123": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "EVS-124": {
+  "1": [
+   "normal"
+  ]
+ },
+ "EVS-128": {
+  "1": [
+   "normal"
+  ]
+ },
+ "EVS-142": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "EVS-143": {
+  "1": [
+   "foil",
+   "normal"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "EVS-144": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "EVS-146": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "EVS-152": {
+  "1": [
+   "foil",
+   "normal"
+  ],
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "EVS-154": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "EVS-16": {
+  "1": [
+   "normal"
+  ]
+ },
+ "EVS-161": {
+  "1": [
+   "foil",
+   "normal"
+  ],
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "EVS-164": {
+  "1": [
+   "normal"
+  ]
+ },
+ "EVS-18": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "EVS-30": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "EVS-31": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "EVS-34": {
+  "2": [
+   "normal"
+  ]
+ },
+ "EVS-40": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "EVS-41": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "EVS-51": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "EVS-55": {
+  "1": [
+   "foil",
+   "normal"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "EVS-60": {
+  "1": [
+   "normal"
+  ]
+ },
+ "EVS-63": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "EVS-64": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "EVS-65": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "EVS-7": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "EVS-74": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "EVS-75": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "EVS-76": {
+  "1": [
+   "foil"
+  ]
+ },
+ "EVS-8": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "EVS-82": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "EVS-83": {
+  "2": [
+   "foil"
+  ]
+ },
+ "EVS-93": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "EVS-94": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "EVS-95": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "FST-103": {
+  "2": [
+   "foil"
+  ]
+ },
+ "FST-104": {
+  "2": [
+   "foil"
+  ]
+ },
+ "FST-113": {
+  "2": [
+   "foil"
+  ]
+ },
+ "FST-114": {
+  "2": [
+   "foil"
+  ]
+ },
+ "FST-124": {
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "FST-156": {
+  "2": [
+   "foil"
+  ]
+ },
+ "FST-157": {
+  "2": [
+   "foil"
+  ]
+ },
+ "FST-185": {
+  "2": [
+   "foil"
+  ]
+ },
+ "FST-193": {
+  "2": [
+   "normal"
+  ]
+ },
+ "FST-194": {
+  "2": [
+   "normal"
+  ]
+ },
+ "FST-207": {
+  "2": [
+   "normal"
+  ]
+ },
+ "FST-224": {
+  "2": [
+   "normal"
+  ]
+ },
+ "FST-225": {
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "FST-229": {
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "FST-233": {
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "FST-236": {
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "FST-244": {
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "FST-42": {
+  "2": [
+   "normal"
+  ]
+ },
+ "FST-78": {
+  "2": [
+   "foil"
+  ]
+ },
+ "FST-79": {
+  "2": [
+   "foil"
+  ]
+ },
+ "JTG-111": {
+  "7": [
+   "foil"
+  ],
+  "8": []
+ },
+ "JTG-116": {
+  "7": [
+   "normal"
+  ],
+  "8": [
+   "normal",
+   "foil"
+  ]
+ },
+ "JTG-117": {
+  "7": [
+   "normal"
+  ],
+  "8": [
+   "normal",
+   "foil"
+  ]
+ },
+ "JTG-136": {
+  "7": [
+   "normal"
+  ],
+  "8": [
+   "normal",
+   "foil"
+  ]
+ },
+ "JTG-146": {
+  "7": [
+   "normal"
+  ],
+  "9": [
+   "normal"
+  ]
+ },
+ "JTG-147": {
+  "7": [
+   "normal"
+  ]
+ },
+ "JTG-148": {
+  "7": [
+   "foil"
+  ],
+  "8": [
+   "foil"
+  ]
+ },
+ "JTG-149": {
+  "7": [
+   "normal"
+  ]
+ },
+ "JTG-150": {
+  "7": [
+   "foil",
+   "normal"
+  ],
+  "8": [
+   "normal",
+   "foil"
+  ],
+  "9": [
+   "foil"
+  ]
+ },
+ "JTG-151": {
+  "7": [
+   "foil"
+  ],
+  "8": [
+   "foil"
+  ]
+ },
+ "JTG-152": {
+  "7": [
+   "normal"
+  ]
+ },
+ "JTG-153": {
+  "7": [
+   "foil",
+   "normal"
+  ],
+  "8": [
+   "normal",
+   "foil"
+  ]
+ },
+ "JTG-154": {
+  "7": [
+   "foil"
+  ],
+  "8": [
+   "foil"
+  ]
+ },
+ "JTG-27": {
+  "7": [
+   "foil"
+  ],
+  "8": [
+   "foil"
+  ]
+ },
+ "JTG-47": {
+  "7": [
+   "foil"
+  ],
+  "8": [
+   "foil"
+  ]
+ },
+ "JTG-53": {
+  "7": [
+   "foil"
+  ],
+  "8": [
+   "foil"
+  ]
+ },
+ "JTG-55": {
+  "7": [
+   "normal"
+  ],
+  "8": [
+   "normal"
+  ],
+  "9": [
+   "normal"
+  ]
+ },
+ "JTG-56": {
+  "7": [
+   "foil"
+  ],
+  "8": [
+   "foil"
+  ]
+ },
+ "JTG-67": {
+  "7": [
+   "foil",
+   "normal"
+  ],
+  "8": [
+   "normal",
+   "foil"
+  ]
+ },
+ "JTG-79": {
+  "7": [
+   "foil"
+  ]
+ },
+ "JTG-95": {
+  "7": [
+   "normal"
+  ]
+ },
+ "JTG-97": {
+  "9": [
+   "foil"
+  ]
+ },
+ "JTG-98": {
+  "7": [
+   "foil"
+  ],
+  "8": [
+   "foil"
+  ],
+  "9": [
+   "foil"
+  ]
+ },
+ "LOR-118": {
+  "3": [
+   "foil"
+  ]
+ },
+ "LOR-119": {
+  "3": [
+   "foil"
+  ]
+ },
+ "LOR-123": {
+  "3": [
+   "foil"
+  ]
+ },
+ "LOR-124": {
+  "3": [
+   "foil"
+  ]
+ },
+ "LOR-130": {
+  "3": [
+   "foil"
+  ],
+  "4": [
+   "foil"
+  ]
+ },
+ "LOR-131": {
+  "3": [
+   "foil"
+  ],
+  "4": [
+   "foil"
+  ]
+ },
+ "LOR-135": {
+  "3": [
+   "foil"
+  ],
+  "4": [
+   "foil"
+  ]
+ },
+ "LOR-136": {
+  "3": [
+   "foil"
+  ],
+  "4": [
+   "foil"
+  ]
+ },
+ "LOR-143": {
+  "3": [
+   "normal"
+  ]
+ },
+ "LOR-146": {
+  "3": [
+   "foil"
+  ]
+ },
+ "LOR-147": {
+  "3": [
+   "foil"
+  ]
+ },
+ "LOR-153": {
+  "3": [
+   "normal"
+  ],
+  "4": [
+   "normal"
+  ]
+ },
+ "LOR-155": {
+  "3": [
+   "normal"
+  ]
+ },
+ "LOR-156": {
+  "3": [
+   "foil",
+   "normal"
+  ]
+ },
+ "LOR-160": {
+  "3": [
+   "normal"
+  ]
+ },
+ "LOR-161": {
+  "3": [
+   "normal"
+  ],
+  "4": [
+   "foil"
+  ]
+ },
+ "LOR-163": {
+  "3": [
+   "foil",
+   "normal"
+  ]
+ },
+ "LOR-167": {
+  "3": [
+   "normal"
+  ]
+ },
+ "LOR-168": {
+  "3": [
+   "normal"
+  ]
+ },
+ "LOR-48": {
+  "3": [
+   "foil"
+  ]
+ },
+ "LOR-49": {
+  "3": [
+   "foil"
+  ]
+ },
+ "LOR-50": {
+  "3": [
+   "foil"
+  ]
+ },
+ "LOR-62": {
+  "3": [
+   "normal"
+  ]
+ },
+ "LOR-66": {
+  "3": [
+   "normal"
+  ]
+ },
+ "LOR-69": {
+  "3": [
+   "foil"
+  ]
+ },
+ "LOR-70": {
+  "3": [
+   "foil",
+   "normal"
+  ]
+ },
+ "LOR-73": {
+  "3": [
+   "foil"
+  ]
+ },
+ "LOR-79": {
+  "3": [
+   "normal"
+  ]
+ },
+ "LOR-84": {
+  "3": [
+   "normal"
+  ]
+ },
+ "MEG-10": {
+  "9": [
+   "normal",
+   "foil"
+  ]
+ },
+ "MEG-100": {
+  "8": [
+   "foil"
+  ]
+ },
+ "MEG-101": {
+  "8": [
+   "foil"
+  ]
+ },
+ "MEG-104": {
+  "8": [
+   "foil"
+  ]
+ },
+ "MEG-113": {
+  "9": [
+   "normal"
+  ]
+ },
+ "MEG-114": {
+  "8": [
+   "foil"
+  ]
+ },
+ "MEG-116": {
+  "8": [
+   "normal",
+   "foil"
+  ]
+ },
+ "MEG-117": {
+  "8": [
+   "normal",
+   "foil"
+  ]
+ },
+ "MEG-118": {
+  "8": [
+   "normal",
+   "foil"
+  ]
+ },
+ "MEG-119": {
+  "8": [
+   "normal",
+   "foil"
+  ],
+  "9": [
+   "normal",
+   "foil"
+  ]
+ },
+ "MEG-121": {
+  "8": [
+   "normal",
+   "foil"
+  ]
+ },
+ "MEG-122": {
+  "8": [
+   "normal",
+   "foil"
+  ],
+  "9": [
+   "foil"
+  ]
+ },
+ "MEG-124": {
+  "8": [
+   "normal",
+   "foil"
+  ],
+  "9": [
+   "foil"
+  ]
+ },
+ "MEG-127": {
+  "8": [
+   "normal"
+  ]
+ },
+ "MEG-128": {
+  "8": [
+   "normal"
+  ]
+ },
+ "MEG-129": {
+  "8": [
+   "normal"
+  ]
+ },
+ "MEG-131": {
+  "9": [
+   "normal",
+   "foil"
+  ]
+ },
+ "MEG-132": {
+  "8": [
+   "foil"
+  ]
+ },
+ "MEG-22": {
+  "8": [
+   "foil"
+  ]
+ },
+ "MEG-28": {
+  "8": [
+   "normal",
+   "foil"
+  ]
+ },
+ "MEG-3": {
+  "8": [
+   "foil"
+  ]
+ },
+ "MEG-36": {
+  "8": [
+   "foil"
+  ]
+ },
+ "MEG-50": {
+  "8": [
+   "foil"
+  ]
+ },
+ "MEG-58": {
+  "9": [
+   "normal"
+  ]
+ },
+ "MEG-59": {
+  "9": [
+   "normal"
+  ]
+ },
+ "MEG-60": {
+  "8": [
+   "foil"
+  ]
+ },
+ "MEG-73": {
+  "8": [
+   "normal"
+  ]
+ },
+ "MEG-74": {
+  "8": [
+   "normal",
+   "foil"
+  ]
+ },
+ "MEG-75": {
+  "8": [
+   "normal",
+   "foil"
+  ]
+ },
+ "MEG-76": {
+  "9": [
+   "foil"
+  ]
+ },
+ "MEG-77": {
+  "8": [
+   "foil"
+  ],
+  "9": [
+   "foil"
+  ]
+ },
+ "MEG-86": {
+  "8": [
+   "foil"
+  ]
+ },
+ "MEG-94": {
+  "8": [
+   "foil"
+  ]
+ },
+ "MEW-132": {
+  "6": [
+   "foil"
+  ]
+ },
+ "MEW-151": {
+  "5": [
+   "foil"
+  ],
+  "6": [
+   "foil"
+  ]
+ },
+ "MEW-85": {
+  "5": [
+   "foil"
+  ]
+ },
+ "OBF-125": {
+  "4": [
+   "foil"
+  ],
+  "5": [
+   "foil"
+  ],
+  "6": [
+   "foil"
+  ]
+ },
+ "OBF-164": {
+  "4": [
+   "foil"
+  ],
+  "5": [
+   "foil"
+  ],
+  "6": [
+   "foil"
+  ]
+ },
+ "OBF-189": {
+  "4": [
+   "normal"
+  ]
+ },
+ "OBF-196": {
+  "6": [
+   "foil"
+  ]
+ },
+ "OBF-22": {
+  "4": [
+   "foil"
+  ]
+ },
+ "OBF-66": {
+  "4": [
+   "foil"
+  ]
+ },
+ "OBF-92": {
+  "4": [
+   "normal"
+  ]
+ },
+ "OBF-95": {
+  "4": [
+   "normal"
+  ]
+ },
+ "PAF-77": {
+  "5": [
+   "normal"
+  ]
+ },
+ "PAF-81": {
+  "5": [
+   "foil"
+  ]
+ },
+ "PAF-90": {
+  "6": [
+   "foil"
+  ]
+ },
+ "PAL-127": {
+  "4": [
+   "foil"
+  ]
+ },
+ "PAL-15": {
+  "4": [
+   "foil"
+  ]
+ },
+ "PAL-153": {
+  "4": [
+   "foil"
+  ]
+ },
+ "PAL-159": {
+  "4": [
+   "normal"
+  ]
+ },
+ "PAL-169": {
+  "4": [
+   "foil"
+  ],
+  "5": [
+   "foil"
+  ]
+ },
+ "PAL-171": {
+  "4": [
+   "foil",
+   "normal"
+  ]
+ },
+ "PAL-172": {
+  "4": [
+   "foil",
+   "normal"
+  ],
+  "5": [
+   "foil",
+   "normal"
+  ]
+ },
+ "PAL-173": {
+  "4": [
+   "foil",
+   "normal"
+  ]
+ },
+ "PAL-177": {
+  "4": [
+   "foil"
+  ]
+ },
+ "PAL-181": {
+  "4": [
+   "normal"
+  ]
+ },
+ "PAL-185": {
+  "4": [
+   "foil",
+   "normal"
+  ],
+  "5": [
+   "foil",
+   "normal"
+  ]
+ },
+ "PAL-188": {
+  "4": [
+   "foil",
+   "normal"
+  ],
+  "5": [
+   "foil",
+   "normal"
+  ]
+ },
+ "PAL-189": {
+  "4": [
+   "foil",
+   "normal"
+  ]
+ },
+ "PAL-190": {
+  "4": [
+   "foil",
+   "normal"
+  ],
+  "5": [
+   "foil",
+   "normal"
+  ]
+ },
+ "PAL-191": {
+  "4": [
+   "foil",
+   "normal"
+  ]
+ },
+ "PAL-192": {
+  "4": [
+   "foil",
+   "normal"
+  ],
+  "5": [
+   "foil",
+   "normal"
+  ]
+ },
+ "PAL-37": {
+  "4": [
+   "foil"
+  ]
+ },
+ "PAL-5": {
+  "4": [
+   "foil"
+  ],
+  "5": [
+   "foil"
+  ]
+ },
+ "PAL-60": {
+  "4": [
+   "normal"
+  ],
+  "5": [
+   "normal"
+  ]
+ },
+ "PAL-61": {
+  "4": [
+   "foil"
+  ],
+  "5": [
+   "foil"
+  ]
+ },
+ "PAL-71": {
+  "4": [
+   "normal"
+  ]
+ },
+ "PAL-89": {
+  "4": [
+   "foil"
+  ]
+ },
+ "PAL-93": {
+  "4": [
+   "foil"
+  ]
+ },
+ "PAL-97": {
+  "4": [
+   "normal"
+  ]
+ },
+ "PAR-104": {
+  "5": [
+   "normal"
+  ]
+ },
+ "PAR-108": {
+  "5": [
+   "foil"
+  ]
+ },
+ "PAR-121": {
+  "5": [
+   "foil",
+   "normal"
+  ],
+  "6": [
+   "normal"
+  ]
+ },
+ "PAR-123": {
+  "5": [
+   "normal"
+  ]
+ },
+ "PAR-124": {
+  "5": [
+   "foil"
+  ],
+  "6": [
+   "foil"
+  ]
+ },
+ "PAR-126": {
+  "5": [
+   "foil"
+  ]
+ },
+ "PAR-137": {
+  "5": [
+   "foil"
+  ]
+ },
+ "PAR-139": {
+  "5": [
+   "foil"
+  ]
+ },
+ "PAR-159": {
+  "5": [
+   "foil",
+   "normal"
+  ]
+ },
+ "PAR-160": {
+  "5": [
+   "foil",
+   "normal"
+  ],
+  "6": [
+   "foil",
+   "normal"
+  ]
+ },
+ "PAR-163": {
+  "5": [
+   "foil",
+   "normal"
+  ],
+  "6": [
+   "foil",
+   "normal"
+  ]
+ },
+ "PAR-164": {
+  "5": [
+   "foil",
+   "normal"
+  ]
+ },
+ "PAR-166": {
+  "5": [
+   "normal"
+  ]
+ },
+ "PAR-167": {
+  "5": [
+   "normal"
+  ]
+ },
+ "PAR-170": {
+  "5": [
+   "foil",
+   "normal"
+  ],
+  "6": [
+   "normal"
+  ]
+ },
+ "PAR-171": {
+  "5": [
+   "foil",
+   "normal"
+  ],
+  "6": [
+   "foil",
+   "normal"
+  ]
+ },
+ "PAR-176": {
+  "6": [
+   "foil"
+  ]
+ },
+ "PAR-177": {
+  "5": [
+   "foil"
+  ],
+  "6": [
+   "foil"
+  ]
+ },
+ "PAR-178": {
+  "5": [
+   "foil"
+  ],
+  "6": [
+   "foil"
+  ]
+ },
+ "PAR-179": {
+  "6": [
+   "foil"
+  ]
+ },
+ "PAR-180": {
+  "5": [
+   "foil",
+   "normal"
+  ],
+  "6": [
+   "foil",
+   "normal"
+  ]
+ },
+ "PAR-181": {
+  "5": [
+   "normal"
+  ]
+ },
+ "PAR-38": {
+  "5": [
+   "foil"
+  ]
+ },
+ "PAR-58": {
+  "5": [
+   "foil"
+  ]
+ },
+ "PAR-70": {
+  "5": [
+   "foil"
+  ],
+  "6": [
+   "foil"
+  ]
+ },
+ "PAR-72": {
+  "5": [
+   "normal"
+  ]
+ },
+ "PAR-89": {
+  "5": [
+   "foil"
+  ]
+ },
+ "PAR-93": {
+  "5": [
+   "normal"
+  ]
+ },
+ "PFL-11": {
+  "9": [
+   "normal",
+   "foil"
+  ]
+ },
+ "PFL-12": {
+  "9": [
+   "normal",
+   "foil"
+  ]
+ },
+ "PFL-13": {
+  "9": [
+   "foil"
+  ]
+ },
+ "PFL-14": {
+  "9": [
+   "normal",
+   "foil"
+  ]
+ },
+ "PFL-17": {
+  "9": [
+   "normal"
+  ]
+ },
+ "PFL-18": {
+  "9": [
+   "foil"
+  ]
+ },
+ "PFL-36": {
+  "9": [
+   "foil"
+  ]
+ },
+ "PFL-56": {
+  "9": [
+   "foil"
+  ]
+ },
+ "PFL-61": {
+  "9": [
+   "foil"
+  ]
+ },
+ "PFL-68": {
+  "9": [
+   "normal",
+   "foil"
+  ]
+ },
+ "PFL-85": {
+  "9": [
+   "normal"
+  ]
+ },
+ "PFL-86": {
+  "9": [
+   "normal"
+  ]
+ },
+ "PFL-87": {
+  "9": [
+   "normal",
+   "foil"
+  ]
+ },
+ "PFL-89": {
+  "9": [
+   "normal",
+   "foil"
+  ]
+ },
+ "PFL-90": {
+  "9": [
+   "normal",
+   "foil"
+  ]
+ },
+ "PFL-92": {
+  "9": [
+   "normal"
+  ]
+ },
+ "PFL-94": {
+  "9": [
+   "normal",
+   "foil"
+  ]
+ },
+ "PGO-30": {
+  "3": [
+   "foil"
+  ]
+ },
+ "PGO-31": {
+  "3": [
+   "foil"
+  ]
+ },
+ "POR-12": {
+  "9": [
+   "foil"
+  ]
+ },
+ "POR-19": {
+  "9": [
+   "normal"
+  ]
+ },
+ "POR-21": {
+  "9": [
+   "foil"
+  ]
+ },
+ "POR-47": {
+  "9": [
+   "foil"
+  ]
+ },
+ "POR-48": {
+  "9": [
+   "normal"
+  ]
+ },
+ "POR-49": {
+  "9": [
+   "normal"
+  ]
+ },
+ "POR-50": {
+  "9": [
+   "normal"
+  ]
+ },
+ "POR-53": {
+  "9": [
+   "foil"
+  ]
+ },
+ "POR-55": {
+  "9": [
+   "foil"
+  ]
+ },
+ "POR-62": {
+  "9": [
+   "foil"
+  ]
+ },
+ "POR-70": {
+  "9": [
+   "foil"
+  ]
+ },
+ "POR-81": {
+  "9": [
+   "foil"
+  ]
+ },
+ "POR-84": {
+  "9": [
+   "foil"
+  ]
+ },
+ "PRE-116": {
+  "7": [
+   "foil"
+  ],
+  "8": [
+   "foil"
+  ]
+ },
+ "PRE-129": {
+  "8": [
+   "foil"
+  ]
+ },
+ "PRE-14": {
+  "7": [
+   "foil"
+  ]
+ },
+ "PRE-23": {
+  "7": [
+   "foil"
+  ]
+ },
+ "PRE-26": {
+  "7": [
+   "foil"
+  ]
+ },
+ "PRE-30": {
+  "7": [
+   "foil"
+  ]
+ },
+ "PRE-34": {
+  "7": [
+   "foil"
+  ]
+ },
+ "PRE-4": {
+  "7": [
+   "foil",
+   "normal"
+  ],
+  "8": [
+   "foil"
+  ]
+ },
+ "PRE-6": {
+  "7": [
+   "foil"
+  ]
+ },
+ "PRE-60": {
+  "7": [
+   "foil"
+  ]
+ },
+ "PRE-75": {
+  "7": [
+   "foil"
+  ]
+ },
+ "PRE-86": {
+  "7": [
+   "normal"
+  ]
+ },
+ "RCL-109": {
+  "1": [
+   "foil"
+  ]
+ },
+ "RCL-113": {
+  "1": [
+   "normal"
+  ]
+ },
+ "RCL-156": {
+  "1": [
+   "normal"
+  ]
+ },
+ "RCL-165": {
+  "1": [
+   "foil",
+   "normal"
+  ]
+ },
+ "RCL-171": {
+  "1": [
+   "foil",
+   "normal"
+  ]
+ },
+ "RCL-174": {
+  "1": [
+   "foil",
+   "normal"
+  ]
+ },
+ "RCL-19": {
+  "1": [
+   "foil"
+  ]
+ },
+ "SCR-107": {
+  "6": [
+   "foil",
+   "normal"
+  ],
+  "7": [
+   "normal"
+  ],
+  "8": [
+   "normal"
+  ]
+ },
+ "SCR-111": {
+  "6": [
+   "normal"
+  ]
+ },
+ "SCR-115": {
+  "6": [
+   "foil",
+   "normal"
+  ],
+  "7": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SCR-118": {
+  "6": [
+   "foil"
+  ],
+  "7": [
+   "foil"
+  ]
+ },
+ "SCR-119": {
+  "6": [
+   "foil",
+   "normal"
+  ],
+  "7": [
+   "normal"
+  ]
+ },
+ "SCR-128": {
+  "6": [
+   "foil"
+  ],
+  "7": [
+   "foil"
+  ]
+ },
+ "SCR-131": {
+  "6": [
+   "foil",
+   "normal"
+  ],
+  "7": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SCR-132": {
+  "7": [
+   "foil"
+  ]
+ },
+ "SCR-133": {
+  "6": [
+   "normal"
+  ],
+  "7": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SCR-135": {
+  "6": [
+   "foil",
+   "normal"
+  ],
+  "7": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SCR-136": {
+  "6": [
+   "foil"
+  ]
+ },
+ "SCR-142": {
+  "6": [
+   "foil"
+  ],
+  "7": [
+   "foil"
+  ]
+ },
+ "SCR-3": {
+  "6": [
+   "normal"
+  ]
+ },
+ "SCR-50": {
+  "7": [
+   "foil"
+  ]
+ },
+ "SCR-51": {
+  "6": [
+   "foil"
+  ]
+ },
+ "SCR-71": {
+  "6": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SFA-19": {
+  "7": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SFA-2": {
+  "6": [
+   "foil"
+  ],
+  "7": [
+   "foil"
+  ]
+ },
+ "SFA-20": {
+  "7": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SFA-36": {
+  "6": [
+   "foil"
+  ]
+ },
+ "SFA-37": {
+  "6": [
+   "foil"
+  ]
+ },
+ "SFA-38": {
+  "6": [
+   "foil"
+  ],
+  "7": [
+   "foil"
+  ]
+ },
+ "SFA-39": {
+  "6": [
+   "foil"
+  ]
+ },
+ "SFA-40": {
+  "6": [
+   "foil"
+  ]
+ },
+ "SFA-42": {
+  "6": [
+   "foil"
+  ]
+ },
+ "SFA-55": {
+  "6": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SFA-57": {
+  "6": [
+   "foil",
+   "normal"
+  ],
+  "7": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SFA-59": {
+  "6": [
+   "normal"
+  ]
+ },
+ "SFA-60": {
+  "6": [
+   "foil"
+  ]
+ },
+ "SFA-61": {
+  "6": [
+   "foil",
+   "normal"
+  ],
+  "7": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SFA-63": {
+  "6": [
+   "normal"
+  ],
+  "7": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SHF-58": {
+  "1": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SHF-60": {
+  "1": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SIT-120": {
+  "3": [
+   "foil"
+  ]
+ },
+ "SIT-131": {
+  "3": [
+   "normal"
+  ],
+  "4": [
+   "normal"
+  ]
+ },
+ "SIT-135": {
+  "3": [
+   "foil"
+  ],
+  "4": [
+   "foil"
+  ]
+ },
+ "SIT-136": {
+  "3": [
+   "foil"
+  ],
+  "4": [
+   "foil"
+  ]
+ },
+ "SIT-138": {
+  "3": [
+   "foil"
+  ],
+  "4": [
+   "foil"
+  ]
+ },
+ "SIT-139": {
+  "3": [
+   "foil"
+  ],
+  "4": [
+   "foil"
+  ]
+ },
+ "SIT-140": {
+  "3": [
+   "foil"
+  ]
+ },
+ "SIT-147": {
+  "3": [
+   "normal"
+  ],
+  "4": [
+   "normal"
+  ]
+ },
+ "SIT-153": {
+  "4": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SIT-154": {
+  "3": [
+   "normal"
+  ]
+ },
+ "SIT-155": {
+  "4": [
+   "normal"
+  ]
+ },
+ "SIT-156": {
+  "3": [
+   "normal"
+  ],
+  "4": [
+   "normal"
+  ]
+ },
+ "SIT-159": {
+  "3": [
+   "normal"
+  ]
+ },
+ "SIT-16": {
+  "3": [
+   "foil"
+  ]
+ },
+ "SIT-160": {
+  "3": [
+   "normal"
+  ]
+ },
+ "SIT-164": {
+  "3": [
+   "normal"
+  ]
+ },
+ "SIT-167": {
+  "4": [
+   "foil"
+  ]
+ },
+ "SIT-169": {
+  "3": [
+   "normal"
+  ]
+ },
+ "SIT-33": {
+  "3": [
+   "foil"
+  ]
+ },
+ "SIT-34": {
+  "3": [
+   "foil"
+  ]
+ },
+ "SIT-38": {
+  "3": [
+   "foil"
+  ],
+  "4": [
+   "foil"
+  ]
+ },
+ "SIT-57": {
+  "3": [
+   "foil"
+  ],
+  "4": [
+   "foil"
+  ]
+ },
+ "SIT-58": {
+  "3": [
+   "foil"
+  ],
+  "4": [
+   "foil"
+  ]
+ },
+ "SIT-59": {
+  "3": [
+   "foil"
+  ]
+ },
+ "SIT-68": {
+  "3": [
+   "foil",
+   "normal"
+  ],
+  "4": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SIT-90": {
+  "3": [
+   "foil"
+  ]
+ },
+ "SP-111": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "SP-149": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "SP-150": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "SP-151": {
+  "1": [
+   "foil"
+  ],
+  "2": [
+   "foil"
+  ]
+ },
+ "SP-195": {
+  "2": [
+   "foil"
+  ]
+ },
+ "SP-197": {
+  "2": [
+   "foil"
+  ]
+ },
+ "SSH-117": {
+  "1": [
+   "foil"
+  ]
+ },
+ "SSH-138": {
+  "1": [
+   "foil"
+  ]
+ },
+ "SSH-139": {
+  "1": [
+   "foil"
+  ]
+ },
+ "SSH-14": {
+  "1": [
+   "normal"
+  ]
+ },
+ "SSH-147": {
+  "1": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SSH-148": {
+  "1": [
+   "normal"
+  ]
+ },
+ "SSH-156": {
+  "1": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SSH-158": {
+  "1": [
+   "normal"
+  ]
+ },
+ "SSH-159": {
+  "1": [
+   "foil",
+   "normal"
+  ],
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SSH-162": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "SSH-163": {
+  "1": [
+   "normal"
+  ]
+ },
+ "SSH-164": {
+  "1": [
+   "normal"
+  ],
+  "2": [
+   "normal"
+  ]
+ },
+ "SSH-169": {
+  "1": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SSH-170": {
+  "1": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SSH-171": {
+  "1": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SSH-179": {
+  "1": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SSH-180": {
+  "1": [
+   "foil",
+   "normal"
+  ],
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SSH-183": {
+  "1": [
+   "foil",
+   "normal"
+  ],
+  "2": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SSH-186": {
+  "1": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SSH-25": {
+  "1": [
+   "foil"
+  ]
+ },
+ "SSH-34": {
+  "1": [
+   "normal"
+  ]
+ },
+ "SSH-56": {
+  "1": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SSH-58": {
+  "1": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SSH-64": {
+  "1": [
+   "normal"
+  ]
+ },
+ "SSP-107": {
+  "7": [
+   "normal"
+  ]
+ },
+ "SSP-130": {
+  "7": [
+   "foil"
+  ]
+ },
+ "SSP-143": {
+  "7": [
+   "foil"
+  ]
+ },
+ "SSP-161": {
+  "7": [
+   "normal"
+  ]
+ },
+ "SSP-164": {
+  "7": [
+   "foil"
+  ],
+  "8": [
+   "foil"
+  ]
+ },
+ "SSP-169": {
+  "7": [
+   "normal"
+  ]
+ },
+ "SSP-176": {
+  "8": [
+   "foil"
+  ]
+ },
+ "SSP-177": {
+  "7": [
+   "foil"
+  ]
+ },
+ "SSP-185": {
+  "8": [
+   "foil"
+  ]
+ },
+ "SSP-186": {
+  "7": [
+   "foil"
+  ]
+ },
+ "SSP-189": {
+  "7": [
+   "foil"
+  ]
+ },
+ "SSP-19": {
+  "7": [
+   "normal"
+  ]
+ },
+ "SSP-36": {
+  "7": [
+   "foil"
+  ]
+ },
+ "SSP-57": {
+  "7": [
+   "foil"
+  ]
+ },
+ "SSP-59": {
+  "7": [
+   "normal"
+  ]
+ },
+ "SSP-65": {
+  "7": [
+   "normal"
+  ]
+ },
+ "SSP-74": {
+  "7": [
+   "normal"
+  ]
+ },
+ "SSP-76": {
+  "7": [
+   "foil"
+  ]
+ },
+ "SSP-86": {
+  "7": [
+   "foil"
+  ]
+ },
+ "SVI-109": {
+  "3": [
+   "normal"
+  ]
+ },
+ "SVI-114": {
+  "3": [
+   "normal"
+  ]
+ },
+ "SVI-118": {
+  "3": [
+   "normal"
+  ]
+ },
+ "SVI-123": {
+  "3": [
+   "foil"
+  ]
+ },
+ "SVI-125": {
+  "3": [
+   "foil"
+  ],
+  "4": [
+   "foil"
+  ]
+ },
+ "SVI-127": {
+  "3": [
+   "normal"
+  ]
+ },
+ "SVI-131": {
+  "3": [
+   "foil"
+  ]
+ },
+ "SVI-134": {
+  "3": [
+   "normal"
+  ]
+ },
+ "SVI-142": {
+  "3": [
+   "normal"
+  ],
+  "4": [
+   "normal"
+  ]
+ },
+ "SVI-143": {
+  "3": [
+   "foil"
+  ]
+ },
+ "SVI-151": {
+  "3": [
+   "normal"
+  ]
+ },
+ "SVI-158": {
+  "3": [
+   "foil"
+  ]
+ },
+ "SVI-166": {
+  "3": [
+   "foil",
+   "normal"
+  ],
+  "4": [
+   "foil",
+   "normal"
+  ],
+  "5": [
+   "foil"
+  ]
+ },
+ "SVI-167": {
+  "3": [
+   "foil",
+   "normal"
+  ],
+  "4": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SVI-169": {
+  "3": [
+   "normal"
+  ],
+  "4": [
+   "normal"
+  ]
+ },
+ "SVI-170": {
+  "3": [
+   "foil",
+   "normal"
+  ],
+  "4": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SVI-175": {
+  "3": [
+   "foil",
+   "normal"
+  ],
+  "4": [
+   "foil"
+  ]
+ },
+ "SVI-176": {
+  "4": [
+   "foil"
+  ],
+  "5": [
+   "foil"
+  ]
+ },
+ "SVI-179": {
+  "3": [
+   "normal"
+  ]
+ },
+ "SVI-181": {
+  "3": [
+   "foil",
+   "normal"
+  ],
+  "4": [
+   "foil",
+   "normal"
+  ],
+  "5": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SVI-182": {
+  "4": [
+   "foil"
+  ]
+ },
+ "SVI-183": {
+  "3": [
+   "normal"
+  ],
+  "4": [
+   "normal"
+  ]
+ },
+ "SVI-186": {
+  "3": [
+   "normal"
+  ]
+ },
+ "SVI-189": {
+  "3": [
+   "foil",
+   "normal"
+  ],
+  "4": [
+   "normal"
+  ],
+  "5": [
+   "normal"
+  ]
+ },
+ "SVI-19": {
+  "3": [
+   "foil"
+  ]
+ },
+ "SVI-190": {
+  "3": [
+   "foil",
+   "normal"
+  ],
+  "4": [
+   "normal"
+  ],
+  "5": [
+   "normal"
+  ]
+ },
+ "SVI-191": {
+  "3": [
+   "foil",
+   "normal"
+  ],
+  "4": [
+   "foil"
+  ],
+  "5": [
+   "foil"
+  ]
+ },
+ "SVI-194": {
+  "3": [
+   "foil",
+   "normal"
+  ],
+  "4": [
+   "foil"
+  ],
+  "5": [
+   "foil"
+  ]
+ },
+ "SVI-195": {
+  "3": [
+   "normal"
+  ]
+ },
+ "SVI-196": {
+  "3": [
+   "foil",
+   "normal"
+  ],
+  "4": [
+   "foil",
+   "normal"
+  ],
+  "5": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SVI-41": {
+  "3": [
+   "normal"
+  ],
+  "4": [
+   "normal"
+  ]
+ },
+ "SVI-43": {
+  "3": [
+   "normal"
+  ]
+ },
+ "SVI-54": {
+  "4": [
+   "normal"
+  ]
+ },
+ "SVI-61": {
+  "3": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SVI-62": {
+  "3": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SVI-65": {
+  "3": [
+   "foil"
+  ]
+ },
+ "SVI-76": {
+  "3": [
+   "normal"
+  ]
+ },
+ "SVI-81": {
+  "3": [
+   "foil"
+  ],
+  "4": [
+   "foil"
+  ],
+  "5": [
+   "foil"
+  ]
+ },
+ "SVI-86": {
+  "3": [
+   "foil"
+  ],
+  "4": [
+   "foil"
+  ],
+  "5": [
+   "foil"
+  ]
+ },
+ "SVI-88": {
+  "3": [
+   "foil"
+  ]
+ },
+ "SVI-89": {
+  "4": [
+   "foil"
+  ]
+ },
+ "SVI-96": {
+  "4": [
+   "foil",
+   "normal"
+  ]
+ },
+ "SVP-16": {
+  "3": [
+   "foil"
+  ]
+ },
+ "SVP-17": {
+  "3": [
+   "foil"
+  ]
+ },
+ "SVP-18": {
+  "3": [
+   "foil"
+  ]
+ },
+ "SVP-4": {
+  "3": [
+   "foil"
+  ]
+ },
+ "TEF-108": {
+  "5": [
+   "foil"
+  ]
+ },
+ "TEF-109": {
+  "5": [
+   "foil",
+   "normal"
+  ],
+  "6": [
+   "normal"
+  ]
+ },
+ "TEF-114": {
+  "6": [
+   "foil"
+  ],
+  "7": [
+   "foil"
+  ]
+ },
+ "TEF-119": {
+  "5": [
+   "normal"
+  ],
+  "6": [
+   "normal"
+  ]
+ },
+ "TEF-12": {
+  "5": [
+   "foil"
+  ]
+ },
+ "TEF-121": {
+  "5": [
+   "normal"
+  ],
+  "6": [
+   "normal"
+  ]
+ },
+ "TEF-123": {
+  "5": [
+   "foil"
+  ],
+  "6": [
+   "foil"
+  ]
+ },
+ "TEF-129": {
+  "7": [
+   "foil"
+  ]
+ },
+ "TEF-141": {
+  "5": [
+   "foil"
+  ]
+ },
+ "TEF-142": {
+  "7": [
+   "foil"
+  ]
+ },
+ "TEF-144": {
+  "5": [
+   "foil",
+   "normal"
+  ],
+  "6": [
+   "foil",
+   "normal"
+  ],
+  "7": [
+   "foil",
+   "normal"
+  ]
+ },
+ "TEF-145": {
+  "5": [
+   "foil",
+   "normal"
+  ],
+  "6": [
+   "foil",
+   "normal"
+  ]
+ },
+ "TEF-147": {
+  "5": [
+   "foil"
+  ],
+  "6": [
+   "foil"
+  ]
+ },
+ "TEF-148": {
+  "5": [
+   "foil"
+  ]
+ },
+ "TEF-151": {
+  "5": [
+   "normal"
+  ]
+ },
+ "TEF-152": {
+  "5": [
+   "foil"
+  ]
+ },
+ "TEF-154": {
+  "5": [
+   "foil"
+  ],
+  "6": [
+   "foil"
+  ]
+ },
+ "TEF-155": {
+  "5": [
+   "normal"
+  ],
+  "6": [
+   "normal"
+  ]
+ },
+ "TEF-156": {
+  "5": [
+   "foil"
+  ]
+ },
+ "TEF-157": {
+  "5": [
+   "foil"
+  ],
+  "6": [
+   "foil"
+  ],
+  "7": [
+   "foil"
+  ]
+ },
+ "TEF-158": {
+  "5": [
+   "foil"
+  ]
+ },
+ "TEF-159": {
+  "5": [
+   "foil",
+   "normal"
+  ],
+  "6": [
+   "foil",
+   "normal"
+  ]
+ },
+ "TEF-160": {
+  "5": [
+   "normal"
+  ]
+ },
+ "TEF-161": {
+  "5": [
+   "foil",
+   "normal"
+  ]
+ },
+ "TEF-162": {
+  "5": [
+   "foil"
+  ]
+ },
+ "TEF-21": {
+  "5": [
+   "normal"
+  ]
+ },
+ "TEF-24": {
+  "5": [
+   "normal"
+  ],
+  "7": [
+   "foil"
+  ]
+ },
+ "TEF-41": {
+  "5": [
+   "normal"
+  ]
+ },
+ "TEF-78": {
+  "5": [
+   "normal"
+  ]
+ },
+ "TEF-81": {
+  "5": [
+   "foil"
+  ],
+  "6": [
+   "foil"
+  ]
+ },
+ "TEF-85": {
+  "7": [
+   "foil"
+  ]
+ },
+ "TEF-97": {
+  "6": [
+   "normal"
+  ]
+ },
+ "TWM-105": {
+  "7": [
+   "foil"
+  ]
+ },
+ "TWM-106": {
+  "7": [
+   "foil"
+  ]
+ },
+ "TWM-111": {
+  "6": [
+   "normal"
+  ]
+ },
+ "TWM-112": {
+  "6": [
+   "foil"
+  ]
+ },
+ "TWM-123": {
+  "6": [
+   "foil"
+  ]
+ },
+ "TWM-129": {
+  "6": [
+   "foil"
+  ]
+ },
+ "TWM-130": {
+  "6": [
+   "foil"
+  ]
+ },
+ "TWM-131": {
+  "6": [
+   "normal"
+  ],
+  "7": [
+   "normal"
+  ]
+ },
+ "TWM-134": {
+  "7": [
+   "foil"
+  ]
+ },
+ "TWM-141": {
+  "6": [
+   "foil"
+  ],
+  "7": [
+   "foil"
+  ]
+ },
+ "TWM-143": {
+  "6": [
+   "normal"
+  ],
+  "7": [
+   "normal"
+  ]
+ },
+ "TWM-145": {
+  "6": [
+   "normal"
+  ],
+  "7": [
+   "normal"
+  ]
+ },
+ "TWM-148": {
+  "6": [
+   "normal"
+  ],
+  "7": [
+   "normal"
+  ]
+ },
+ "TWM-152": {
+  "6": [
+   "foil"
+  ]
+ },
+ "TWM-153": {
+  "6": [
+   "normal"
+  ],
+  "7": [
+   "normal"
+  ]
+ },
+ "TWM-159": {
+  "6": [
+   "foil"
+  ]
+ },
+ "TWM-162": {
+  "6": [
+   "foil"
+  ]
+ },
+ "TWM-164": {
+  "6": [
+   "foil"
+  ]
+ },
+ "TWM-165": {
+  "6": [
+   "foil"
+  ]
+ },
+ "TWM-167": {
+  "6": [
+   "foil"
+  ]
+ },
+ "TWM-25": {
+  "6": [
+   "foil"
+  ],
+  "7": [
+   "foil"
+  ]
+ },
+ "TWM-33": {
+  "6": [
+   "normal"
+  ]
+ },
+ "TWM-40": {
+  "6": [
+   "foil"
+  ]
+ },
+ "TWM-53": {
+  "6": [
+   "normal"
+  ],
+  "7": [
+   "normal"
+  ]
+ },
+ "TWM-64": {
+  "6": [
+   "foil"
+  ]
+ },
+ "TWM-72": {
+  "6": [
+   "normal"
+  ]
+ },
+ "TWM-77": {
+  "6": [
+   "foil"
+  ],
+  "7": [
+   "foil"
+  ]
+ },
+ "TWM-84": {
+  "6": [
+   "normal"
+  ]
+ },
+ "TWM-95": {
+  "6": [
+   "normal"
+  ],
+  "7": [
+   "normal"
+  ]
+ },
+ "TWM-96": {
+  "6": [
+   "normal"
+  ]
+ },
+ "VIV-131": {
+  "1": [
+   "foil",
+   "normal"
+  ]
+ },
+ "VIV-140": {
+  "1": [
+   "foil"
+  ]
+ },
+ "VIV-141": {
+  "1": [
+   "foil"
+  ]
+ },
+ "VIV-157": {
+  "1": [
+   "foil"
+  ]
+ },
+ "VIV-25": {
+  "1": [
+   "normal"
+  ]
+ },
+ "VIV-43": {
+  "1": [
+   "foil"
+  ]
+ },
+ "VIV-44": {
+  "1": [
+   "foil"
+  ]
+ },
+ "VIV-76": {
+  "1": [
+   "normal"
+  ]
+ },
+ "WHT-13": {
+  "8": [
+   "normal",
+   "foil"
+  ]
+ },
+ "WHT-20": {
+  "8": [
+   "foil"
+  ],
+  "9": [
+   "foil"
+  ]
+ },
+ "WHT-45": {
+  "9": [
+   "foil"
+  ]
+ },
+ "WHT-80": {
+  "9": [
+   "foil"
+  ]
+ },
+ "WHT-84": {
+  "9": [
+   "normal",
+   "foil"
+  ]
+ },
+ "WHT-85": {
+  "9": [
+   "foil"
+  ]
+ },
+ "WHT-86": {
+  "9": [
+   "normal"
+  ]
+ }
+}

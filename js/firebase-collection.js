@@ -2450,6 +2450,16 @@ async function copyWishlistForCardmarket() {
     showNotification(fcText('notif.wishlistEmpty', 'Wishlist is empty'), 'info');
     return;
   }
+  const eintraege = [];
+  window.userWishlist.forEach(cardId => {
+    eintraege.push({ cardId, count: window.userWishlistCounts ? (window.userWishlistCounts.get(cardId) || 1) : 1 });
+  });
+  return cardmarketWantsOeffnen(eintraege);
+}
+
+// FE-116 (18.12.2026): dasselbe Fenster fuer jede Liste [{cardId: "Name|SET|Nr", count}] —
+// die Wunschliste und die fehlenden Karten der Archetyp-Boxen.
+async function cardmarketWantsOeffnen(eintraege) {
   const allCards = window.allCardsDatabase || [];
   const cardText = await _loadPokemonCardText().catch(() => ({}));
 
@@ -2457,14 +2467,13 @@ async function copyWishlistForCardmarket() {
   // URL when available. Strip the `?utm_*` referral query so links
   // stay clean when the user pastes them into Cardmarket.
   const items = [];
-  window.userWishlist.forEach(cardId => {
-    const [cardName, cardSet, cardNumber] = cardId.split('|');
+  (eintraege || []).forEach(({ cardId, count }) => {
+    const [cardName, cardSet, cardNumber] = String(cardId || '').split('|');
     if (!cardName) return;
     // See the note on the wishlist copy export — index first so Prize Pack
     // prints resolve at all.
     const card = _lookupCardBySetNumber(cardSet, cardNumber)
       || allCards.find(c => c && c.name === cardName && c.set === cardSet && c.number === cardNumber);
-    const count = window.userWishlistCounts ? (window.userWishlistCounts.get(cardId) || 1) : 1;
     let url = '';
     if (card && card.cardmarket_url) url = String(card.cardmarket_url).split('?')[0];
     const disambiguation = (cardText && cardText[`${cardSet}|${cardNumber}`]) || '';
@@ -2509,6 +2518,8 @@ async function copyWishlistForCardmarket() {
   if (modal) modal.classList.add('show');
   if (window.HintergrundSperre) window.HintergrundSperre.sperren('wunschliste-cardmarket');
 }
+
+window.cardmarketWantsOeffnen = cardmarketWantsOeffnen;
 
 function closeCardmarketWishlistModal() {
   const modal = document.getElementById('wishlistCardmarketModal');

@@ -569,6 +569,41 @@
     }
 
     /**
+     * FE-116 (Hausi 18.12.2026): „gezielt raussuchen, was mir noch fehlt“.
+     * Je Karte (Gruppe ueber alle Boxen inkl. Spielboxen) die Werte fuer den
+     * Filter „Bestand“ und fuer den Export. istSb(box) sagt, ob ein Teil in einer
+     * der drei Spielboxen liegt; bestand ist der Sammlungsbestand (null = nicht
+     * angemeldet). drinOriginal zaehlt nur echte Karten (Proxys besitzt man nicht).
+     */
+    function bestandWerte(g, bestand, istSb) {
+        let sbOffen = 0;
+        let drinOriginal = 0;
+        (g.teile || []).forEach(function (t) {
+            if (istSb(t.box)) sbOffen += t.offen;
+            if (!t.k || t.k.status !== 'proxy') drinOriginal += t.drin;
+        });
+        return { offen: g.offen, sbOffen: sbOffen, drinOriginal: drinOriginal, bestand: bestand,
+            grau: bestand === 0 };
+    }
+    const BESTAND_WAHL = ['alle', 'grau', 'sb', 'offen', 'fertig'];
+    function bestandPasst(w, wahl) {
+        if (!wahl || wahl === 'alle') return true;
+        if (!w) return false;
+        if (wahl === 'grau') return w.grau;
+        if (wahl === 'sb') return w.sbOffen > 0;
+        if (wahl === 'offen') return w.offen > 0;
+        if (wahl === 'fertig') return w.offen === 0;
+        return true;
+    }
+    /** Menge „zu kaufen“ (Hausi: Variante A): was im Filter fehlt, minus was lose in der Sammlung liegt. */
+    function zuKaufen(w, wahl) {
+        if (!w) return 0;
+        const bedarf = wahl === 'sb' ? w.sbOffen : w.offen;
+        const lose = Math.max(0, (Number(w.bestand) || 0) - w.drinOriginal);
+        return Math.max(0, bedarf - lose);
+    }
+
+    /**
      * Sammlung nachziehen: je Druck, wie viele als ORIGINAL in den Boxen
      * liegen (Proxys zaehlen nicht, die besitzt man nicht). Vorgeschlagen wird
      * hoechstens ein Playset (4) und nie weniger als schon in der Sammlung
@@ -2019,6 +2054,7 @@
     let ladeLauf = null;
     let aktiveId = null;
     let letztesErgebnis = null; // {id, neu:[], nichtMehr:[]}
+    let bestandListe = [];      // FE-116: [{k, n}] — was im Filter zu kaufen ist (Cardmarket, Bild)
     let sichtbareKarten = [];   // Karten der aktuellen (gefilterten) Ansicht, fuer "Gefilterte kopieren"
     const offeneGruppen = new Set();  // aufgeklappte Gruppen der Boxliste (nur diese Sitzung)
     let ansichtKontext = null;  // Formatkontext der aktuellen Ansicht, fuer die Standard-Marke an der Kachel
@@ -2675,7 +2711,7 @@
     // ── Filter (je Betrachter gemerkt) ──
 
     const ANSICHT_SCHLUESSEL = 'archetypBoxAnsichtV1';
-    let ansicht = { gruppe: 'getrennt', format: 'alle', anteil: 'alle', art: 'alle', element: 'alle', marke: 'alle', sort: 'anteil' };
+    let ansicht = { gruppe: 'getrennt', format: 'alle', anteil: 'alle', art: 'alle', element: 'alle', marke: 'alle', sort: 'anteil', bestand: 'alle' };
     try {
         const g = JSON.parse(localStorage.getItem(ANSICHT_SCHLUESSEL) || 'null');
         if (g && typeof g === 'object') ansicht = Object.assign(ansicht, g);
@@ -3163,6 +3199,7 @@
     }
 
     const FORMAT_WAHL = ['alle', 'aktuell', 'standard', 'expanded', 'raus', 'neu', 'rotiert'];
+    const BESTAND_TEXT = { alle: 'Alle', grau: 'Nicht in der Sammlung', sb: 'Fehlt in der Spielbox', offen: 'Noch offen', fertig: 'Überall drin' };
 
     /** Erklaerzeile zur Formatwahl — nennt die Formate und Daten, auf die sie sich stuetzt. */
     function formatHinweis(wahl, c) {
@@ -3225,6 +3262,9 @@
             + (reiheHinweis ? '<p class="abx-filter-hinweis abx-reihe-hinweis">' + esc(reiheHinweis) + '</p>' : '') + '</div>';
         let html = suche + (mitBoxName ? reihe(tx('abx.fAnsicht', null, 'Ansicht'),
             knopf('gruppe', 'getrennt', tx('abx.gruppeGetrennt', null, 'Getrennt')) + knopf('gruppe', 'zusammen', tx('abx.gruppeZusammen', null, 'Zusammen'))) : '')
+            + (mitBoxName ? reihe(tx('abx.fBestand', null, 'Bestand'), BESTAND_WAHL.map(function (w) {
+                return knopf('bestand', w, tx('abx.bestand.' + w, null, BESTAND_TEXT[w]));
+            }).join('')) : '')
             + reihe(tx('abx.fFormat', null, 'Format'), FORMAT_WAHL.map(function (w) { return knopf('format', w, fmtText[w]); }).join(''))
             + (fmtZeile ? '<p class="abx-filter-hinweis">' + esc(fmtZeile) + '</p>' : '')
             + reihe(tx('abx.fAnteil', null, 'Share'), anteil.map(function (a) { return knopf('anteil', a[0], a[1]); }).join(''))
@@ -3358,10 +3398,33 @@
         const sucheOk = function (e) {
             return suchePasst(e.k, boxSuchText, suchH) || (familie !== null && e.k.typ === 'Pokemon' && familie.has(artName(e.k.name)));
         };
+        const vorFilter = eintraege;
         eintraege = eintraege.filter(function (e) {
             return filterPasst(e.k, ansicht, e.element, markenVonEintrag) && formatPasst(e.k, ansicht.format, kontext, e.box)
                 && sucheOk(e);
         });
+        // FE-116: Filter „Bestand“ nur in „Alle Boxen“ — gerechnet ueber ALLE Boxen der Karte.
+        const mitBestand = mitBoxName && !alleKarten;
+        bestandListe = [];
+        if (mitBestand) {
+            const werte = new Map();
+            zusammenfassen(vorFilter.concat(spielboxEintraege(vorFilter))).forEach(function (g) {
+                werte.set(g.id, { g: g, w: bestandWerte(g, sammlungsBestand(g.k), istAutoSpielbox) });
+            });
+            const idVon = function (e) { return kartenId(e.k.set, e.k.number) || e.k.id; };
+            if (ansicht.bestand && ansicht.bestand !== 'alle') {
+                eintraege = eintraege.filter(function (e) { const x = werte.get(idVon(e)); return bestandPasst(x && x.w, ansicht.bestand); });
+            }
+            const gesehen = new Set();
+            eintraege.forEach(function (e) {
+                const id = idVon(e);
+                if (gesehen.has(id)) return;
+                gesehen.add(id);
+                const x = werte.get(id);
+                const n = x ? zuKaufen(x.w, ansicht.bestand) : 0;
+                if (n > 0 && !istBasisEnergie(x.g.k)) bestandListe.push({ k: x.g.k, n: n });
+            });
+        }
         reiheHinweis = '';
         if (sucheAn && ansicht.reihe && !vorstufenDaten) reiheHinweis = vorstufenFehler ? tx('abx.reiheFehlt', null, 'Entwicklungsdaten nicht geladen.') : '';
         else if (familie && familie.size > 1) {
@@ -3445,6 +3508,13 @@
             + (deckzeilenAus(sichtbareKarten).length
                 ? '<button type="button" class="btn btn-outline abx-kopieren-btn" onclick="ArchetypBox.kopieren()">'
                     + esc(tx('abx.kopieren', { n: deckzeilenAus(sichtbareKarten).length }, 'Gefilterte Karten kopieren ({n})')) + '</button>'
+                : '')
+            + (mitBestand && bestandListe.length
+                ? '<button type="button" class="btn btn-outline abx-wants-btn" onclick="ArchetypBox.cardmarketWants()" title="'
+                    + esc(tx('abx.wantsTitel', null, 'Was im Filter fehlt, minus was lose in deiner Sammlung liegt')) + '">'
+                    + esc(tx('abx.wants', { n: bestandListe.length }, 'Cardmarket-Wants ({n})')) + '</button>'
+                    + '<button type="button" class="btn btn-outline abx-bild-btn" onclick="ArchetypBox.fehltBild()">'
+                    + esc(tx('abx.bildTeilen', null, 'Als Bild teilen')) + '</button>'
                 : '')
             + (eine && !spielboxJetzt ? '<button type="button" class="btn btn-outline" onclick="ArchetypBox.loeschen(\'' + esc(eine.id) + '\')">'
                 + esc(tx('abx.loeschen', null, 'Box löschen')) + '</button>' : '')
@@ -4682,6 +4752,91 @@
                  : tx('abx.kopierenFehler', null, 'Kopieren hat nicht geklappt.'), ok ? 'success' : 'error');
     }
 
+    /* FE-116: Export der gefilterten fehlenden Karten (Menge „zu kaufen“). */
+    function cardmarketWants() {
+        if (!bestandListe.length) { toast(tx('abx.kopierenLeer', null, 'Keine Karten zum Kopieren.'), 'warning'); return; }
+        if (typeof window.cardmarketWantsOeffnen !== 'function') return;
+        window.cardmarketWantsOeffnen(bestandListe.map(function (x) {
+            return { cardId: x.k.name + '|' + String(x.k.set).toUpperCase() + '|' + x.k.number, count: x.n };
+        }));
+    }
+    function bildVon(k) {
+        const r = rec(k.set, k.number);
+        return (r && r.image_url) || k.bild || '';
+    }
+    function ueberProxy(url) {
+        try { if (new URL(url, location.href).origin === location.origin) return url; } catch (_) { return url; }
+        return 'https://images.weserv.nl/?url=' + encodeURIComponent(url);
+    }
+    function bildLaden(url) {
+        return new Promise(function (fertig) {
+            if (!url) { fertig(null); return; }
+            const img = new Image();
+            let aus = false;
+            const t = setTimeout(function () { if (!aus) { aus = true; fertig(null); } }, 10000);
+            img.crossOrigin = 'anonymous';
+            img.onload = function () { if (!aus) { aus = true; clearTimeout(t); fertig(img); } };
+            img.onerror = function () { if (!aus) { aus = true; clearTimeout(t); fertig(null); } };
+            img.src = ueberProxy(url);
+        });
+    }
+    /** Maße des Bildes: Spalten nach Anzahl, hoechstens BILD_MAX Karten. */
+    const BILD_MAX = 60;
+    function bildRaster(n) {
+        const spalten = n <= 4 ? Math.max(1, n) : (n <= 10 ? 5 : (n <= 24 ? 6 : 8));
+        const breite = 1080, rand = 40, luecke = 14, kopf = 130, fuss = 70, text = 46;
+        const w = Math.floor((breite - 2 * rand - (spalten - 1) * luecke) / spalten);
+        const h = Math.round(w * 88 / 63);
+        const zeilen = Math.ceil(Math.min(n, BILD_MAX) / spalten);
+        return { spalten: spalten, breite: breite, rand: rand, luecke: luecke, kopf: kopf, fuss: fuss, text: text, w: w, h: h,
+            hoehe: kopf + zeilen * (h + text + luecke) + fuss };
+    }
+    async function fehltBild() {
+        if (!bestandListe.length) { toast(tx('abx.kopierenLeer', null, 'Keine Karten zum Kopieren.'), 'warning'); return; }
+        toast(tx('abx.bildBaut', null, 'Bild wird erstellt …'), 'info');
+        const c = await bildMalen(bestandListe);
+        if (window.DsBildvorschau && typeof window.DsBildvorschau.zeige === 'function') {
+            window.DsBildvorschau.zeige(c, { titel: tx('abx.bildTitel', null, 'Ich suche noch'), dateiname: 'fehlende-karten-' + heuteIso() + '.png' });
+        }
+    }
+    async function bildMalen(alle, bilderVorgabe) {
+        const bestandListe = alle;
+        const liste = alle.slice(0, BILD_MAX);
+        const r = bildRaster(liste.length);
+        const bilder = bilderVorgabe || await Promise.all(liste.map(function (x) { return bildLaden(bildVon(x.k)); }));
+        const c = document.createElement('canvas');
+        c.width = r.breite; c.height = r.hoehe;
+        const g = c.getContext('2d');
+        g.fillStyle = '#0b1024'; g.fillRect(0, 0, c.width, c.height);
+        const stueck = bestandListe.reduce(function (a, x) { return a + x.n; }, 0);
+        g.fillStyle = '#ffffff'; g.font = '700 44px system-ui, sans-serif'; g.textBaseline = 'top';
+        g.fillText(tx('abx.bildTitel', null, 'Ich suche noch'), r.rand, 34);
+        g.fillStyle = '#aab3d9'; g.font = '500 24px system-ui, sans-serif';
+        g.fillText(tx('abx.bildUnter', { karten: bestandListe.length, stueck: stueck }, '{karten} Karten · {stueck} Stück'), r.rand, 88);
+        liste.forEach(function (x, i) {
+            const sp = i % r.spalten, ze = Math.floor(i / r.spalten);
+            const px = r.rand + sp * (r.w + r.luecke), py = r.kopf + ze * (r.h + r.text + r.luecke);
+            if (bilder[i]) g.drawImage(bilder[i], px, py, r.w, r.h);
+            else { g.fillStyle = '#1c2450'; g.fillRect(px, py, r.w, r.h); }
+            const marke = x.n + '×';
+            g.font = '800 ' + Math.round(r.w * 0.16) + 'px system-ui, sans-serif';
+            const mb = g.measureText(marke).width + 16, mh = Math.round(r.w * 0.2);
+            g.fillStyle = '#e5484d'; g.fillRect(px + r.w - mb - 6, py + 6, mb, mh);
+            g.fillStyle = '#ffffff'; g.fillText(marke, px + r.w - mb + 2, py + 6 + Math.round(mh * 0.12));
+            g.fillStyle = '#ffffff'; g.font = '600 ' + Math.max(13, Math.round(r.w * 0.085)) + 'px system-ui, sans-serif';
+            const name = kartenName(x.k);
+            let t = name;
+            while (t.length > 3 && g.measureText(t).width > r.w) t = t.slice(0, -2);
+            g.fillText(t === name ? t : t + '…', px, py + r.h + 6);
+            g.fillStyle = '#aab3d9'; g.font = '500 ' + Math.max(12, Math.round(r.w * 0.075)) + 'px system-ui, sans-serif';
+            g.fillText(x.k.set + ' ' + x.k.number, px, py + r.h + 26);
+        });
+        g.fillStyle = '#aab3d9'; g.font = '500 22px system-ui, sans-serif';
+        const mehr = bestandListe.length > BILD_MAX ? tx('abx.bildMehr', { n: bestandListe.length - BILD_MAX }, '+ {n} weitere · ') : '';
+        g.fillText(mehr + 'thedipidis.app · ' + datumLesbar(heuteIso()), r.rand, r.hoehe - 48);
+        return c;
+    }
+
     async function eigeneAnlegen() {
         if (!nutzer()) {
             toast(tx('abx.anmelden', null, 'Bitte melde dich an — die Archetyp-Box liegt in deinem Konto.'), 'warning');
@@ -4801,6 +4956,9 @@
         auffuellen: fuellen,
         wunsch: wunsch,
         kopieren: kopieren,
+        cardmarketWants: cardmarketWants,
+        fehltBild: fehltBild,
+        _fe116: { bestandWerte: bestandWerte, bestandPasst: bestandPasst, zuKaufen: zuKaufen, bildRaster: bildRaster, bildMalen: bildMalen },
         wieder: wieder,
         wiederAlle: wiederAlle,
         ansicht: ansichtSetzen,

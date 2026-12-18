@@ -158,3 +158,69 @@ def test_die_liste_steht_vollstaendig_in_unserer_datenbank():
     assert len(alle) >= 90
     for s, nr, name in alle:
         assert paare.get((s, nr)) == name, (s, nr, name)
+
+
+# FE-113 (Hausi 18.12.2026, Skarabaks TEF 24): jede Play!-Stempel-Fassung nennt
+# ihre Serien aus data/prizepack_serien.json (Bulbapedia, Serie 1–9).
+_PPS = {5849: 5, 6214: 7}
+_PRODUKTE = [
+    {"idProduct": 760654, "idMetacard": 430090, "idExpansion": 5589},
+    {"idProduct": 782260, "idMetacard": 430090, "idExpansion": 5849},
+    {"idProduct": 842684, "idMetacard": 430090, "idExpansion": 6214},
+]
+
+
+def _tef24_fe113():
+    return {"TEF": {"24": [["normal", 0.06], ["reverse", 0.14],
+                           ["stempel-play-pokemon", 0.04, {"serie": "7", "folie": "holo-cosmos"}],
+                           ["normal-stempel-player-rewards-program", None]]}}
+
+
+def test_serien_jede_fassung_bekommt_ihre_serie_und_preis():
+    je_set = _tef24_fe113()
+    B.serien_dazu(je_set, {782260: {"trend": 0.02}}, {"TEF-24": {"normal": 760654}},
+                  serien={"TEF-24": {"5": ["normal"], "7": ["foil"]}}, produkte=_PRODUKTE, pps=_PPS)
+    z = {r[0]: r for r in je_set["TEF"]["24"]}
+    assert z["stempel-play-pokemon"][2]["serie"] == "7"
+    assert z["normal-stempel-player-rewards-program"][2]["serie"] == "5"
+    assert z["normal-stempel-player-rewards-program"][1] == 0.02
+    assert [r[0] for r in je_set["TEF"]["24"]] == ["normal", "reverse", "stempel-play-pokemon",
+                                                     "normal-stempel-player-rewards-program"]
+
+
+def test_serien_mehrere_serien_derselben_art_werden_zusammen_genannt():
+    je_set = _tef24_fe113()
+    B.serien_dazu(je_set, {}, {}, serien={"TEF-24": {"5": ["normal"], "7": ["foil"], "9": ["foil", "normal"]}},
+                  produkte=[], pps=_PPS)
+    z = {r[0]: r for r in je_set["TEF"]["24"]}
+    assert z["stempel-play-pokemon"][2]["serie"] == "7, 9"
+    assert z["normal-stempel-player-rewards-program"][2]["serie"] == "5, 9"
+
+
+def test_serien_fehlende_fassung_wird_als_eigene_zeile_ergaenzt():
+    je_set = {"ASR": {"108": [["normal", 0.12], ["reverse", 0.17]]}}
+    B.serien_dazu(je_set, {}, {}, serien={"ASR-108": {"3": ["normal"], "4": ["foil"]}}, produkte=[], pps={})
+    z = {r[0]: r for r in je_set["ASR"]["108"]}
+    assert z["normal-stempel-player-rewards-program"][2]["serie"] == "3"
+    assert z["holo-stempel-player-rewards-program"][2]["serie"] == "4"
+
+
+def test_serien_zwei_produkte_einer_serie_geben_keinen_preis():
+    je_set = _tef24_fe113()
+    produkte = _PRODUKTE + [{"idProduct": 999, "idMetacard": 430090, "idExpansion": 5849}]
+    B.serien_dazu(je_set, {782260: {"trend": 0.02}, 999: {"trend": 5.0}}, {"TEF-24": {"normal": 760654}},
+                  serien={"TEF-24": {"5": ["normal"]}}, produkte=produkte, pps=_PPS)
+    z = {r[0]: r for r in je_set["TEF"]["24"]}
+    assert z["normal-stempel-player-rewards-program"][1] is None
+
+
+def test_serienliste_deckt_die_offizielle_liste_und_tef24_fe113():
+    import json
+    s = json.loads((WURZEL / "data" / "prizepack_serien.json").read_text(encoding="utf-8"))
+    o = json.loads((WURZEL / "data" / "prizepack_official_images.json").read_text(encoding="utf-8"))
+    assert len([k for k in s if not k.startswith("_")]) >= 600
+    assert s["TEF-24"] == {"5": ["normal"], "7": ["foil"]}
+    # offizielle Liste (Serie 7–9) ohne Basis-Energien muss in der Serienliste stehen
+    fehlt = [k for k, v in o.items() if isinstance(v, dict) and v.get("series")
+             and not k.upper().startswith(("SVE-", "MEE-")) and v["series"] not in s.get(k.upper(), {})]
+    assert len(fehlt) <= 5, fehlt

@@ -46,6 +46,8 @@ PRIZEPACK = WURZEL / "data" / "prizepack_official_images.json"
 TRICK_OR_TRADE = WURZEL / "data" / "trick_or_trade.json"
 PRIZEPACK_FOLIE = WURZEL / "data" / "prizepack_folie.json"
 CM_EINZEL = WURZEL / "data" / "products_singles_6.json"
+PRIZEPACK_SERIEN = WURZEL / "data" / "prizepack_serien.json"
+CM_ERWEITERUNGEN = WURZEL / "data" / "cm_expansions.csv"
 REVERSE_SELTENHEIT = {"common", "uncommon", "rare", "rare holo"}
 NAMEN: dict[str, str] = {}
 
@@ -196,6 +198,7 @@ def bauen(karten: dict[str, list[dict]]) -> dict[str, dict[str, list]]:
             setcode, nr = kid.rsplit("-", 1)
             je_set.setdefault(setcode, {})[nr] = zeilen
     prizepack_dazu(je_set, unsere, idx, cm_je_zeile)
+    serien_dazu(je_set, idx, cm_je_zeile)
     halloween_dazu(je_set, unsere, idx)
     return je_set
 
@@ -268,6 +271,110 @@ def prizepack_dazu(je_set, unsere: dict[str, str], idx: dict, cm_je_zeile: dict 
         n += 1
     return n
 
+
+def _pps_erweiterungen() -> dict[int, int]:
+    """idExpansion -> Serie der Prize Packs (PPS1 … PPS9) aus data/cm_expansions.csv."""
+    aus: dict[int, int] = {}
+    if not CM_ERWEITERUNGEN.exists():
+        return aus
+    with CM_ERWEITERUNGEN.open(encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            m = re.fullmatch(r"PPS(\d+)", str(r.get("expansion_code") or "").strip())
+            if m and str(r.get("id_expansion") or "").isdigit():
+                aus[int(r["id_expansion"])] = int(m.group(1))
+    return aus
+
+
+def serien_dazu(je_set, idx: dict, cm_je_zeile: dict | None = None, serien=None, produkte=None, pps=None) -> int:
+    """FE-113 (Hausi 18.12.2026, Skarabaks TEF 24: „bei jeder Serie dran stehen“).
+
+    data/prizepack_serien.json (Bulbapedia, Serie 1–9) nennt je (Set, Nummer), in
+    welchen Serien der Druck als Folie oder normal im Prize Pack lag. Jede
+    Play!-Stempel-Zeile bekommt die Serien ihrer Art: „…-stempel-player-rewards-
+    program“ nach dem Schluessel (normal-… = normal, sonst Folie), unsere Zeile
+    „stempel-play-pokemon“ nach ihrer Folie. Schluessel bleiben unveraendert
+    (Sammlung und Boxen haengen daran). Ohne Preis bekommt die Zeile den Trend des
+    Cardmarket-Produkts der neuesten ihrer Serien — gefunden ueber idMetacard des
+    Grunddrucks in der Erweiterung PPS<n>, nur wenn es dort GENAU eines gibt.
+    """
+    if serien is None:
+        serien = json.loads(PRIZEPACK_SERIEN.read_text(encoding="utf-8")) if PRIZEPACK_SERIEN.exists() else {}
+    if produkte is None:
+        produkte = []
+        if CM_EINZEL.exists():
+            roh = json.loads(CM_EINZEL.read_text(encoding="utf-8"))
+            produkte = roh.get("products", roh) if isinstance(roh, dict) else roh
+    if pps is None:
+        pps = _pps_erweiterungen()
+    meta_von = {p.get("idProduct"): p.get("idMetacard") for p in produkte if isinstance(p, dict)}
+    je_meta_serie: dict[tuple, list] = {}
+    for p in produkte:
+        if isinstance(p, dict) and p.get("idExpansion") in pps:
+            je_meta_serie.setdefault((p.get("idMetacard"), pps[p["idExpansion"]]), []).append(p.get("idProduct"))
+    n = 0
+    neuer_schluessel = {"normal": "normal-stempel-player-rewards-program", "foil": "holo-stempel-player-rewards-program"}
+    for kid, je_serie in serien.items():
+        if kid.startswith("_") or not isinstance(je_serie, dict):
+            continue
+        setcode, _, nr = kid.rpartition("-")
+        zeilen = je_set.get(setcode, {}).get(nr)
+        if not zeilen:
+            continue
+        grund = next((v for k, v in (cm_je_zeile or {}).get(kid, {}).items()
+                      if "stempel" not in k and "place" not in k), None)
+        metakarte = meta_von.get(grund) if grund else None
+        je_art = {a: {int(s) for s, arten in je_serie.items() if str(s).isdigit() and a in (arten or [])}
+                  for a in ("normal", "foil")}
+        je_art = {a: v for a, v in je_art.items() if v}
+        if not je_art:
+            continue
+        getypt, offen = {}, None
+        for i, z in enumerate(zeilen):
+            sch = str(z[0])
+            meta = z[2] if len(z) > 2 and isinstance(z[2], dict) else {}
+            if sch == "stempel-play-pokemon":
+                f = str(meta.get("folie") or "")
+                if f:
+                    getypt.setdefault("normal" if f == "normal" else "foil", []).append(i)
+                else:
+                    offen = i
+            elif sch.endswith("stempel-player-rewards-program") and "place" not in sch:
+                getypt.setdefault("normal" if sch.startswith("normal-") else "foil", []).append(i)
+        ziel: dict[int, set] = {}
+        rest = [a for a in je_art if a not in getypt]
+        for a, idxe in getypt.items():
+            for i in idxe:
+                ziel.setdefault(i, set()).update(je_art.get(a, set()))
+        if offen is not None:
+            # unsere Zeile ohne bekannte Folie: sie gehoert zur Art, in der ihre
+            # offizielle Serie liegt; ist das nicht eindeutig, traegt sie alle offenen.
+            m = zeilen[offen][2] if len(zeilen[offen]) > 2 and isinstance(zeilen[offen][2], dict) else {}
+            o = int(m["serie"]) if str(m.get("serie") or "").isdigit() else None
+            arten_o = [a for a in rest if o is not None and o in je_art[a]]
+            nimmt = arten_o if len(arten_o) == 1 else rest
+            ziel.setdefault(offen, set()).update(*(je_art[a] for a in nimmt)) if nimmt else ziel.setdefault(offen, set())
+            rest = [a for a in rest if a not in nimmt]
+        for a in rest:
+            zeilen.append([neuer_schluessel[a], None, {}])
+            ziel[len(zeilen) - 1] = set(je_art[a])
+        for i, liste in ziel.items():
+            z = zeilen[i]
+            sch = str(z[0])
+            meta = dict(z[2]) if len(z) > 2 and isinstance(z[2], dict) else {}
+            if sch == "stempel-play-pokemon" and str(meta.get("serie") or "").isdigit():
+                liste = set(liste) | {int(meta["serie"])}
+            if not liste:
+                continue
+            meta["serie"] = ", ".join(str(x) for x in sorted(liste))
+            preis = z[1]
+            if preis is None and metakarte is not None:
+                ids = je_meta_serie.get((metakarte, max(liste)), [])
+                p = idx.get(ids[0]) if len(ids) == 1 else None
+                w = p.get("trend") if p else None
+                preis = round(float(w), 2) if isinstance(w, (int, float)) and w > 0 else None
+            zeilen[i] = [sch, preis, meta]
+            n += 1
+    return n
 
 def halloween_dazu(je_set, unsere: dict[str, str], idx: dict, produkte=None) -> int:
     """FE-106 (Hausi 17.12.2026): Halloween-Stempel (Trick or Trade 2022-2024).

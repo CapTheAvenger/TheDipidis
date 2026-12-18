@@ -198,7 +198,7 @@ def bauen(karten: dict[str, list[dict]]) -> dict[str, dict[str, list]]:
             setcode, nr = kid.rsplit("-", 1)
             je_set.setdefault(setcode, {})[nr] = zeilen
     prizepack_dazu(je_set, unsere, idx, cm_je_zeile)
-    serien_dazu(je_set, idx, cm_je_zeile)
+    serien_dazu(je_set, idx, cm_je_zeile, unsere=unsere)
     halloween_dazu(je_set, unsere, idx)
     return je_set
 
@@ -285,7 +285,11 @@ def _pps_erweiterungen() -> dict[int, int]:
     return aus
 
 
-def serien_dazu(je_set, idx: dict, cm_je_zeile: dict | None = None, serien=None, produkte=None, pps=None) -> int:
+UNKLAR: list[str] = []
+
+
+def serien_dazu(je_set, idx: dict, cm_je_zeile: dict | None = None, serien=None, produkte=None, pps=None,
+                unsere: dict[str, str] | None = None) -> int:
     """FE-113 (Hausi 18.12.2026, Skarabaks TEF 24: „bei jeder Serie dran stehen“).
 
     data/prizepack_serien.json (Bulbapedia, Serie 1–9) nennt je (Set, Nummer), in
@@ -312,12 +316,19 @@ def serien_dazu(je_set, idx: dict, cm_je_zeile: dict | None = None, serien=None,
         if isinstance(p, dict) and p.get("idExpansion") in pps:
             je_meta_serie.setdefault((p.get("idMetacard"), pps[p["idExpansion"]]), []).append(p.get("idProduct"))
     n = 0
-    neuer_schluessel = {"normal": "normal-stempel-player-rewards-program", "foil": "holo-stempel-player-rewards-program"}
     for kid, je_serie in serien.items():
         if kid.startswith("_") or not isinstance(je_serie, dict):
             continue
         setcode, _, nr = kid.rpartition("-")
         zeilen = je_set.get(setcode, {}).get(nr)
+        if not zeilen and unsere and kid in unsere:
+            # FE-115: TCGdex fuehrt fuer die Karte keine Varianten (aeltere Sets wie
+            # SSH, CPA, SWSH-Promos) — Grundfassung aus der Seltenheit, dann die Stempel
+            selten = str(unsere[kid] or "").strip().lower()
+            zeilen = [["normal" if selten in ("common", "uncommon", "rare") else "holo", None]]
+            if selten in REVERSE_SELTENHEIT or selten == "holo rare":
+                zeilen.append(["reverse", None])
+            je_set.setdefault(setcode, {})[nr] = zeilen
         if not zeilen:
             continue
         grund = next((v for k, v in (cm_je_zeile or {}).get(kid, {}).items()
@@ -328,6 +339,13 @@ def serien_dazu(je_set, idx: dict, cm_je_zeile: dict | None = None, serien=None,
         je_art = {a: v for a, v in je_art.items() if v}
         if not je_art:
             continue
+        # FE-115 (Hausi 18.12.2026, Knospi PRE 4 in der Hand): die Folie der Prize
+        # Packs ist bei einem nicht-holo Grunddruck Cosmos-Holo, bei einem Holo-
+        # Grunddruck das Holo des Sets.
+        grund_holo = any(str(z[0]) == "holo" for z in zeilen) and not any(str(z[0]) == "normal" for z in zeilen)
+        folie_von = {"normal": "normal", "foil": "holo" if grund_holo else "holo-cosmos"}
+        neuer_schluessel = {"normal": "normal-stempel-player-rewards-program",
+                            "foil": folie_von["foil"] + "-stempel-player-rewards-program"}
         getypt, offen = {}, None
         for i, z in enumerate(zeilen):
             sch = str(z[0])
@@ -351,9 +369,22 @@ def serien_dazu(je_set, idx: dict, cm_je_zeile: dict | None = None, serien=None,
             m = zeilen[offen][2] if len(zeilen[offen]) > 2 and isinstance(zeilen[offen][2], dict) else {}
             o = int(m["serie"]) if str(m.get("serie") or "").isdigit() else None
             arten_o = [a for a in rest if o is not None and o in je_art[a]]
-            nimmt = arten_o if len(arten_o) == 1 else rest
-            ziel.setdefault(offen, set()).update(*(je_art[a] for a in nimmt)) if nimmt else ziel.setdefault(offen, set())
-            rest = [a for a in rest if a not in nimmt]
+            if len(arten_o) == 1:
+                # FE-115: die Art ist eindeutig — dann traegt die Zeile auch die Folie im Namen
+                a = arten_o[0]
+                ziel.setdefault(offen, set()).update(je_art[a])
+                m = dict(m)
+                m["folie"] = folie_von[a]
+                zeilen[offen] = [zeilen[offen][0], zeilen[offen][1], m]
+                rest = [x for x in rest if x != a]
+            else:
+                # unklar, ob das Cardmarket-Produkt die Folie oder die normale Fassung ist:
+                # die Zeile behaelt nur ihre offizielle Serie, jede Art bekommt ihre Zeile
+                ziel.setdefault(offen, set())
+                m = dict(m)
+                m["unklar"] = True
+                zeilen[offen] = [zeilen[offen][0], zeilen[offen][1], m]
+                UNKLAR.append(kid)
         for a in rest:
             zeilen.append([neuer_schluessel[a], None, {}])
             ziel[len(zeilen) - 1] = set(je_art[a])

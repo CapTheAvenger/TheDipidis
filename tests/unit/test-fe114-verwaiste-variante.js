@@ -55,6 +55,31 @@ describe('FE-114 verwaiste Varianten', () => {
         const t = ohneKommentare(SRC);
         assert.ok(t.length > SRC.length * 0.3, 'das Ausschneiden hat zu viel entfernt');
         assert.ok(/verwaisteZeilen\(zeilen, x, sk, deutsch\);/.test(t), 'variantenTabelle ruft verwaisteZeilen nicht');
-        assert.ok(/const alt = z\.ohneMuster \|\| z\.verwaist;/.test(t), 'verwaiste Zeile hat ein „+“');
+        assert.ok(/const alt = z\.ohneMuster \|\| z\.verwaist/.test(t), 'verwaiste Zeile hat ein „+“');
+    });
+});
+
+// FE-115 (Hausi 18.12.2026): unklare Play!-Zeile (Folie unbekannt) nur mit Bestand
+function laufUnklar(werte) {
+    const ctx = { sammlungWert: (sk, key) => (werte.s[key] || 0), boxWert: (x, key) => (werte.b[key] || 0) };
+    vm.createContext(ctx);
+    vm.runInContext(schneide('unklareAusblenden') + '; this.f = unklareAusblenden;', ctx);
+    return ctx.f;
+}
+describe('FE-115 unklare Play!-Zeile', () => {
+    const zeilen = () => [{ key: 'n' }, { key: 'stempel-play-pokemon', unklar: true }, { key: 'normal-stempel-player-rewards-program' }];
+    it('ohne Bestand verschwindet sie', () => {
+        const z = laufUnklar({ s: {}, b: {} })(zeilen(), {}, 'X');
+        assert.deepStrictEqual(z.map((r) => r.key), ['n', 'normal-stempel-player-rewards-program']);
+    });
+    it('mit Bestand in Sammlung oder Box bleibt sie', () => {
+        assert.strictEqual(laufUnklar({ s: { 'stempel-play-pokemon': 2 }, b: {} })(zeilen(), {}, 'X').length, 3);
+        assert.strictEqual(laufUnklar({ s: {}, b: { 'stempel-play-pokemon': 1 } })(zeilen(), {}, 'X').length, 3);
+    });
+    it('die Tabelle ruft sie auf, die Zeile hat kein „+“', () => {
+        const t = ohneKommentare(SRC);
+        assert.ok(/unklareAusblenden\(zeilen, x, sk\);/.test(t));
+        assert.ok(/const alt = z\.ohneMuster \|\| z\.verwaist \|\| z\.unklar;/.test(t));
+        assert.ok(/unklar: !!meta\.unklar/.test(t), 'variantenZeilen liest unklar nicht');
     });
 });

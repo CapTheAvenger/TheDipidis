@@ -202,7 +202,9 @@ def test_serien_fehlende_fassung_wird_als_eigene_zeile_ergaenzt():
     B.serien_dazu(je_set, {}, {}, serien={"ASR-108": {"3": ["normal"], "4": ["foil"]}}, produkte=[], pps={})
     z = {r[0]: r for r in je_set["ASR"]["108"]}
     assert z["normal-stempel-player-rewards-program"][2]["serie"] == "3"
-    assert z["holo-stempel-player-rewards-program"][2]["serie"] == "4"
+    # FE-115: nicht-holo Grunddruck -> die Prize-Pack-Folie ist Cosmos-Holo
+    assert z["holo-cosmos-stempel-player-rewards-program"][2]["serie"] == "4"
+    assert "holo-stempel-player-rewards-program" not in z
 
 
 def test_serien_zwei_produkte_einer_serie_geben_keinen_preis():
@@ -224,3 +226,47 @@ def test_serienliste_deckt_die_offizielle_liste_und_tef24_fe113():
     fehlt = [k for k, v in o.items() if isinstance(v, dict) and v.get("series")
              and not k.upper().startswith(("SVE-", "MEE-")) and v["series"] not in s.get(k.upper(), {})]
     assert len(fehlt) <= 5, fehlt
+
+
+# FE-115 (Hausi 18.12.2026, Knospi PRE 4 in der Hand: Prize Pack ist Cosmos-Holo)
+def test_unsere_zeile_bekommt_die_folie_wenn_die_art_eindeutig_ist():
+    je_set = {"PRE": {"4": [["normal", 0.08], ["reverse", 0.17], ["stempel-play-pokemon", 0.28, {"serie": "8"}]]}}
+    B.serien_dazu(je_set, {}, {}, serien={"PRE-4": {"7": ["foil", "normal"], "8": ["foil"]}}, produkte=[], pps={})
+    z = {r[0]: r for r in je_set["PRE"]["4"]}
+    assert z["stempel-play-pokemon"][2] == {"serie": "7, 8", "folie": "holo-cosmos"}
+    assert z["normal-stempel-player-rewards-program"][2]["serie"] == "7"
+    assert len(je_set["PRE"]["4"]) == 4
+
+
+def test_holo_grunddruck_bekommt_holo_nicht_cosmos():
+    je_set = {"SSH": {"25": [["holo", None]]}}
+    B.serien_dazu(je_set, {}, {}, serien={"SSH-25": {"1": ["foil"]}}, produkte=[], pps={})
+    assert [r[0] for r in je_set["SSH"]["25"]] == ["holo", "holo-stempel-player-rewards-program"]
+
+
+def test_unklare_art_markiert_unsere_zeile_und_legt_beide_arten_an():
+    je_set = {"DRI": {"34": [["holo", 0.1], ["stempel-play-pokemon", 0.09, {"serie": "9"}]]}}
+    B.serien_dazu(je_set, {}, {}, serien={"DRI-34": {"9": ["normal", "foil"]}}, produkte=[], pps={})
+    z = {r[0]: r for r in je_set["DRI"]["34"]}
+    assert z["stempel-play-pokemon"][2].get("unklar") is True
+    assert "folie" not in z["stempel-play-pokemon"][2]
+    assert z["normal-stempel-player-rewards-program"][2]["serie"] == "9"
+    assert z["holo-stempel-player-rewards-program"][2]["serie"] == "9"
+
+
+def test_karte_ohne_tcgdex_varianten_bekommt_grundfassung_und_stempel():
+    je_set = {}
+    B.serien_dazu(je_set, {}, {}, serien={"SSH-14": {"1": ["normal"]}}, produkte=[], pps={},
+                  unsere={"SSH-14": "Holo Rare"})
+    assert [r[0] for r in je_set["SSH"]["14"]] == ["holo", "reverse", "normal-stempel-player-rewards-program"]
+
+
+def test_jede_prize_pack_fassung_hat_genau_eine_zeile_der_richtigen_art():
+    import importlib.util as _u
+    sp = _u.spec_from_file_location("pruefe_pp", WURZEL / "scripts" / "pruefe_prizepack_fassungen.py")
+    m = _u.module_from_spec(sp)
+    sp.loader.exec_module(m)
+    n, b = m.pruefen()
+    assert n >= 600
+    for k in ("ohne_zeile", "doppelt", "serie_fehlt", "ohne_art", "karte_fehlt"):
+        assert not b[k], (k, b[k][:10])

@@ -6481,6 +6481,26 @@ async function removeFromTradelist(cardId) {
   }
 }
 
+// FE-117 (Hausi 18.12.2026): Tauschliste auf eine Zahl setzen (0 = herausnehmen), ohne Meldung —
+// die Archetyp-Box ruft das, wenn eine Karte eingepackt wurde und nicht mehr frei ist.
+async function tauschlisteSetzen(cardId, n) {
+  const user = auth.currentUser;
+  if (!user || !cardId) return false;
+  const ziel = Math.max(0, Math.floor(Number(n)) || 0);
+  const ref = db.collection('users').doc(user.uid);
+  if (ziel <= 0) {
+    await ref.update('tradelist', firebase.firestore.FieldValue.arrayRemove(cardId),
+      countFieldRef('tradelistCounts', cardId), firebase.firestore.FieldValue.delete());
+    if (window.userTradelist) window.userTradelist.delete(cardId);
+    if (window.userTradelistCounts) window.userTradelistCounts.delete(cardId);
+  } else {
+    await ref.update(countFieldRef('tradelistCounts', cardId), ziel);
+    if (window.userTradelistCounts) window.userTradelistCounts.set(cardId, ziel);
+  }
+  return true;
+}
+window.tauschlisteSetzen = tauschlisteSetzen;
+
 // Toggle tradelist
 async function toggleTradelist(cardId) {
   if (!window.userTradelist) window.userTradelist = new Set();

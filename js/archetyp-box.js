@@ -1392,9 +1392,25 @@
            „entwickelt sich aus“. Ohne Pokédex-Nummer (Trainer, Energie) ans Ende. */
         const dex = function (e) { const n = h.dex ? Number(h.dex(e.k)) : NaN; return Number.isFinite(n) && n > 0 ? n : 1e9; };
         const stufe = function (e) { return h.stufe ? Number(h.stufe(e.k)) || 0 : 0; };
+        /* FE-117 (Hausi 18.12.2026, Knapfel/Sirapfel/Hydrapfel lagen auseinander):
+           mit den Vorstufen-Daten steht jede Entwicklungsreihe beisammen — an der
+           kleinsten Pokédex-Nummer der Reihe, darin nach Entwicklungstiefe. */
+        const fam = new Map();
+        const famDex = new Map();
+        if (art === 'entwicklung' && typeof h.familie === 'function') {
+            eintraege.forEach(function (e) {
+                const f = h.familie(e.k);
+                fam.set(e, f);
+                if (f) famDex.set(f.id, Math.min(famDex.has(f.id) ? famDex.get(f.id) : 1e9, dex(e)));
+            });
+        }
+        const fDex = function (e) { const f = fam.get(e); return f ? famDex.get(f.id) : dex(e); };
+        const fId = function (e) { const f = fam.get(e); return f ? f.id : ''; };
+        const fTiefe = function (e) { const f = fam.get(e); return f ? f.tiefe : stufe(e); };
         return eintraege.slice().sort(function (a, b) {
             if (art === 'entwicklung') {
-                return dex(a) - dex(b) || stufe(a) - stufe(b) || typRang(artVon(a.k)) - typRang(artVon(b.k))
+                return fDex(a) - fDex(b) || fId(a).localeCompare(fId(b)) || fTiefe(a) - fTiefe(b)
+                    || dex(a) - dex(b) || stufe(a) - stufe(b) || typRang(artVon(a.k)) - typRang(artVon(b.k))
                     || vergleich(zeigName(a), zeigName(b)) || setOrd(b) - setOrd(a) || nummer(a, b)
                     || boxName(a).localeCompare(boxName(b));
             }
@@ -1471,6 +1487,7 @@
     }
     let familienGraph = null;
     let familienGraphVon = null;
+    let reiheMerker = null;   // FE-117, fuer familieVon
     function entwicklungsFamilie(startNamen, vorstufen) {
         if (familienGraphVon !== vorstufen) {
             familienGraph = new Map();
@@ -1978,7 +1995,8 @@
         manuellHinzufuegen, neueEigeneBox, istEigen, zusatzVon, boxArchetypen, zusatzSetzen, frischeZusammenlegen, verwaisteWeg, zusatzTreffer, deckzeilenLesen, listeEinlegen, namenVertragen, entfernen, wiederAufnehmen, draussenLassen, filterPasst, sortieren, suchePasst, druckVariante, ELEMENTE, reverseMoeglich, artName, entwicklungsFamilie, bestandSumme, variantenName, variantenZeilen, teileKappen,
         markenKontext, basisEnergieRegel, formatPasst, imFormatGespielt, boxStufe, hauptkartenDerBox, chipReihe, KERN_SCHWELLE, formateNachDatum, blockVorRotation, druckIn, druckLegal, anteilIn, META_SCHWELLE, formateZuordnen,
         anzahlWieUebersicht, eintragAusUebersicht,
-        isoTag, neuestesDatumImManifest, neueDatenDa, anzahlBegrenzen, STATUS
+        isoTag, neuestesDatumImManifest, neueDatenDa, anzahlBegrenzen, STATUS,
+        familieVon, tauschKappen
     };
 
     // Im Test gibt es kein document: dann nur die Logik ausliefern.
@@ -2111,6 +2129,7 @@
 
     /** Schreiben: sofort in der Liste, im Hintergrund ins Konto. Fehler werden gemeldet. */
     function schreiben(box) {
+        tauschNachPackenPlanen();   // FE-117
         if (istRotSpielbox(box)) autoBoxRot = box;
         else if (istLegalSpielbox(box)) autoBoxLegal = box;
         else if (istAutoSpielbox(box)) autoBox = box;
@@ -2770,8 +2789,36 @@
                 const v = (typeof window.cardPokedexSearchValue === 'function') ? window.cardPokedexSearchValue(r || { name: k.name }) : (r && r.pokedex_number);
                 return parseInt(v, 10) || null;
             },
-            stufe: function (k) { const r = rec(k); return r && STUFE[r.type] != null ? STUFE[r.type] : 0; }
+            stufe: function (k) { const r = rec(k); return r && STUFE[r.type] != null ? STUFE[r.type] : 0; },
+            familie: vorstufenDaten ? function (k) { return k.typ === 'Pokemon' ? familieVon(k.name, vorstufenDaten.vorstufen) : null; } : null
         };
+    }
+    /** FE-117: Reihe einer Karte — {id: erster Name der Reihe, tiefe: Stufen bis zur Basis}. */
+    function familieVon(name, vorstufen) {
+        if (!reiheMerker || reiheMerker.von !== vorstufen) {
+            const vor = new Map();
+            Object.keys(vorstufen || {}).forEach(function (n) {
+                const v = (vorstufen[n] || [])[0];
+                if (v && artName(n) !== artName(v)) vor.set(artName(n), artName(v));
+            });
+            reiheMerker = { von: vorstufen, vor: vor, cache: new Map() };
+        }
+        const n = artName(name);
+        if (!n) return null;
+        if (reiheMerker.cache.has(n)) return reiheMerker.cache.get(n);
+        let tiefe = 0;
+        let x = n;
+        const gesehen = new Set([x]);
+        while (reiheMerker.vor.has(x) && tiefe < 5) {
+            x = reiheMerker.vor.get(x);
+            if (gesehen.has(x)) break;
+            gesehen.add(x);
+            tiefe++;
+        }
+        const id = Array.from(entwicklungsFamilie([n], vorstufen)).sort()[0] || n;
+        const f = { id: id, tiefe: tiefe };
+        reiheMerker.cache.set(n, f);
+        return f;
     }
     function boxSucheSetzen(wert) {
         boxSuchText = String(wert || '');
@@ -3350,6 +3397,7 @@
 
     function zeichnen() {
         leisteZeichnen();
+        tauschNachPackenPlanen();   // FE-117: auch fuer schon eingepackte Karten
         const wurzel = el('abxInhalt');
         if (!wurzel) return;
         if (!boxen.length) {
@@ -3439,6 +3487,7 @@
             eintraege.forEach(function (e) { e.formatZeile = formatZeileVon(e.k, ansicht.format, kontext); });
         }
         const ohneFormate = gewaehlt.some(function (b) { return !b.mitFormaten && !istEigen(b); });
+        if (ansicht.sort === 'entwicklung' && !vorstufenDaten && !vorstufenFehler) vorstufenLaden();   // FE-117
         eintraege = sortieren(eintraege, ansicht.sort, !!eine, sortHilfen());
         const groesste = alleKarten ? groessteAnzahl(eintraege, einheitsEnergie) : null;
         sichtbareKarten = groesste ? groesste.map(function (g) { return g.k; }) : eintraege.map(function (e) { return e.k; });
@@ -4174,6 +4223,83 @@
         try { if (typeof window.addToTradelist === 'function') await window.addToTradelist(id); }
         catch (e) { console.warn('[ArchetypBox] Tauschliste:', e && e.message); }
         fensterZeichnen();
+    }
+
+    /*
+     * FE-117 (Hausi 18.12.2026, Forstellka-ex PAF 2: auf der Tauschliste, dann in
+     * die Spielbox gepackt): „wenn ich sie in die Box packe, muss sie aus der
+     * Tauschliste rausfliegen — keine manuelle Arbeit“. Je Druck und Fassung
+     * gilt: tauschbar ist hoechstens, was in der Sammlung liegt minus was in
+     * irgendeiner Box steckt. Nur Eintraege mit eingepackten Karten werden
+     * angefasst; die Tauschliste wird nur gesenkt, nie erhoeht.
+     */
+    function tauschKappen(tausch, gepackt, besitz) {
+        const aus = [];
+        tausch.forEach(function (n, id) {
+            const p = gepackt.get(id) || 0;
+            if (!(p > 0)) return;
+            const frei = Math.max(0, (Number(besitz(id)) || 0) - p);
+            if (n > frei) aus.push({ id: id, neu: frei });
+        });
+        return aus;
+    }
+    function gepacktJeTausch(alleBoxen) {
+        const m = new Map();
+        const dazu = function (id, n) { if (id && n > 0) m.set(id, (m.get(id) || 0) + n); };
+        (alleBoxen || []).forEach(function (b) {
+            ((b && b.karten) || []).forEach(function (roh) {
+                const k = normiert(roh);
+                (k.drucke || []).forEach(function (d) {
+                    const sk = sammlungsSchluessel(d, k);
+                    const r = nullBis(d.r);
+                    const vs = variantenSumme(d.v);
+                    dazu(tauschId(sk, 'n'), Math.max(0, nullBis(d.n) - r - vs));
+                    dazu(tauschId(sk, 'r'), r);
+                    if (d.v) Object.keys(d.v).forEach(function (key) { dazu(tauschId(sk, key), nullBis(d.v[key])); });
+                });
+            });
+        });
+        return m;
+    }
+    function besitzVonTausch(id) {
+        const teile = String(id || '').split('|');
+        const sk = teile.slice(0, 3).join('|');
+        const key = teile[3];
+        if (!key) return besitzIn(sk);
+        if (key === 'reverse') return besitzReverseIn(sk);
+        return typeof window.sammlungVarianteVon === 'function' ? window.sammlungVarianteVon(sk, key) : 0;
+    }
+    let tauschTakt = null;
+    let tauschLaeuft = false;
+    function tauschNachPackenPlanen() {
+        clearTimeout(tauschTakt);
+        tauschTakt = setTimeout(tauschNachPacken, 1500);
+    }
+    async function tauschNachPacken() {
+        if (tauschLaeuft || sammlungOhneAnmeldung() || typeof window.tauschlisteSetzen !== 'function') return;
+        // Ohne geladene Sammlung wuerde alles als „nicht frei“ gelten — dann nichts tun.
+        if (!(window.userCollectionCounts instanceof Map) || !window.userCollectionCounts.size) return;
+        if (!(window.userTradelist instanceof Set) || !window.userTradelist.size || !geladenFuer) return;
+        const tausch = new Map();
+        window.userTradelist.forEach(function (id) {
+            tausch.set(id, (window.userTradelistCounts && window.userTradelistCounts.get(id)) || 1);
+        });
+        const alle = boxen.concat([autoBox, autoBoxLegal, autoBoxRot].filter(Boolean));
+        const liste = tauschKappen(tausch, gepacktJeTausch(alle), besitzVonTausch);
+        if (!liste.length) return;
+        tauschLaeuft = true;
+        let raus = 0;
+        try {
+            for (const x of liste) {
+                if (await window.tauschlisteSetzen(x.id, x.neu)) raus++;
+            }
+        } catch (e) { console.warn('[ArchetypBox] Tauschliste nach dem Packen:', e && e.message); }
+        tauschLaeuft = false;
+        if (raus) {
+            toast(raus === 1 ? tx('abx.tauschRaus1', null, 'Eine Karte liegt jetzt in einer Box und ist von der Tauschliste genommen.')
+                : tx('abx.tauschRaus', { n: raus }, '{n} Karten liegen jetzt in einer Box und sind von der Tauschliste genommen.'), 'info');
+            if (typeof window.updateTradelistUI === 'function') { try { window.updateTradelistUI(); } catch (_) { /* egal */ } }
+        }
     }
 
     function sammlungOhneAnmeldung() {
@@ -4958,6 +5084,7 @@
         kopieren: kopieren,
         cardmarketWants: cardmarketWants,
         fehltBild: fehltBild,
+        _fe117: { tauschKappen: tauschKappen },
         _fe116: { bestandWerte: bestandWerte, bestandPasst: bestandPasst, zuKaufen: zuKaufen, bildRaster: bildRaster, bildMalen: bildMalen },
         wieder: wieder,
         wiederAlle: wiederAlle,

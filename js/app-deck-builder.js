@@ -638,6 +638,61 @@ if (typeof window.addEventListener === 'function') {
         // This version adds cards WITHOUT triggering display updates
         // Use this for bulk operations, then call updateDeckDisplay() once at the end
         
+        /* FE-119 (Hausi 18.12.2026: „manchmal spielt man bewusst unterschiedliche Varianten“):
+           ein Deck haelt mehrere Drucke eines Namens nebeneinander (Glumanda PAF 7 + PFL 11).
+           Umgeschrieben wird ein vorhandener Eintrag nur auf einen Druck DERSELBEN Karte
+           (Nachdruck/Seltenheit); die 4er-Grenze zaehlt ueber alle Drucke eines Namens. */
+        /**
+         * FE-119: verteilt `anzahl` Kopien einer zusammengefassten Namensgruppe auf ihre
+         * verschiedenen Karten (Schluessel je Karte), nach total_count, Rest nach groesstem
+         * Bruchteil. Eine Gruppe aus nur einer Karte bleibt unveraendert.
+         */
+        function druckeAufteilen(card, anzahl) {
+            const n = Math.max(0, Math.round(Number(anzahl) || 0));
+            const glieder = Array.isArray(card && card._drucke) ? card._drucke : null;
+            if (!glieder || glieder.length < 2 || n === 0) return [{ card: card, n: n }];
+            const schl = (typeof kartenZeilenSchluessel === 'function') ? kartenZeilenSchluessel : (c => c.card_name);
+            const jeKarte = new Map();
+            glieder.forEach(g => {
+                const k = schl(g) || g.card_name;
+                const w = parseLocaleNumber(g.total_count || 0, 0);
+                if (!jeKarte.has(k)) jeKarte.set(k, { card: g, w: 0 });
+                const e = jeKarte.get(k);
+                e.w += w;
+                if (w > parseLocaleNumber(e.card.total_count || 0, 0)) e.card = g;
+            });
+            const liste = Array.from(jeKarte.values());
+            if (liste.length < 2) return [{ card: card, n: n }];
+            const summe = liste.reduce((a, x) => a + x.w, 0);
+            if (!(summe > 0)) return [{ card: card, n: n }];
+            liste.forEach(x => { x.roh = n * x.w / summe; x.n = Math.floor(x.roh); });
+            let rest = n - liste.reduce((a, x) => a + x.n, 0);
+            liste.slice().sort((a, b) => (b.roh - b.n) - (a.roh - a.n) || b.w - a.w).forEach(x => {
+                if (rest > 0) { x.n++; rest--; }
+            });
+            return liste.filter(x => x.n > 0).map(x => ({ card: x.card, n: x.n }));
+        }
+        window.druckeAufteilen = druckeAufteilen;
+
+        function _deckKeyTeile(key) {
+            const m = String(key || '').match(/^(.*) \(([A-Z0-9-]+) ([A-Z0-9-]+)\)$/i);
+            return m ? { name: m[1], set: m[2], nr: m[3] } : { name: String(key || ''), set: '', nr: '' };
+        }
+        function _deckGleicheKarte(key, cardName, setCode, setNumber) {
+            const t = _deckKeyTeile(key);
+            if (!t.set || !setCode || !setNumber || typeof kartenSchluesselJeKarte !== 'function') return true;
+            return kartenSchluesselJeKarte(t.name, t.set, t.nr) === kartenSchluesselJeKarte(cardName, setCode, setNumber);
+        }
+        function _deckAnzahlName(deck, cardName) {
+            const n = normalizeCardName(_deckKeyTeile(cardName).name);
+            let summe = 0;
+            Object.keys(deck || {}).forEach(function (k) {
+                if (normalizeCardName(_deckKeyTeile(k).name) === n) summe += Number(deck[k]) || 0;
+            });
+            return summe;
+        }
+        window._deckAnzahlName = _deckAnzahlName;
+
         function addCardToDeckBatch(source, cardName, setCode, setNumber) {
             if (source !== 'cityLeague' && source !== 'currentMeta' && source !== 'pastMeta') return false;
             
@@ -683,7 +738,7 @@ if (typeof window.addEventListener === 'function') {
                 existingKey = cardName;
             } else {
                 for (const key in deck) {
-                    if (key === cardName || key.startsWith(cardName + ' (')) {
+                    if ((key === cardName || key.startsWith(cardName + ' (')) && _deckGleicheKarte(key, cardName, setCode, setNumber)) {
                         existingKey = key;
                         break;
                     }
@@ -735,7 +790,7 @@ if (typeof window.addEventListener === 'function') {
             if (legendaryHaelfte && deck[deckKey] >= 2) {
                 return false;
             }
-            if (!isBaseEnergy && !isAceSpecCard && deck[deckKey] >= 4) {
+            if (!isBaseEnergy && !isAceSpecCard && _deckAnzahlName(deck, cardName) >= 4) {
                 return false;
             }
             if (isAceSpecCard && deck[deckKey] >= 1) {
@@ -905,7 +960,7 @@ if (typeof window.addEventListener === 'function') {
             } else {
                 // Check if any key starts with this card name
                 for (const key in deck) {
-                    if (key === cardName || key.startsWith(cardName + ' (')) {
+                    if ((key === cardName || key.startsWith(cardName + ' (')) && _deckGleicheKarte(key, cardName, setCode, setNumber)) {
                         existingKey = key;
                         break;
                     }
@@ -963,7 +1018,7 @@ if (typeof window.addEventListener === 'function') {
                 showToast(t('deck.maxCopies'), 'warning');
                 return;
             }
-            if (!isBaseEnergy && !isAceSpecCard && deck[deckKey] >= 4) {
+            if (!isBaseEnergy && !isAceSpecCard && _deckAnzahlName(deck, cardName) >= 4) {
                 showToast(t('deck.maxCopies'), 'warning');
                 return;
             }
@@ -2742,6 +2797,8 @@ if (typeof window.addEventListener === 'function') {
                 if (typeof istLegendaryStadion === 'function' && istLegendaryStadion(setCode, setNumber)) {
                     return nameKey + '|' + String(setCode).trim().toUpperCase() + ' ' + String(setNumber).trim().replace(/^0+(?=\d)/, '');
                 }
+                // FE-119: Pokémon je Karte (Druck + Nachdrucke), Trainer/Energie je Name.
+                if (typeof kartenZeilenSchluessel === 'function') return kartenZeilenSchluessel(card) || nameKey;
                 return nameKey;
             }
 
@@ -5583,7 +5640,8 @@ if (typeof window.addEventListener === 'function') {
             // Step 1: Aggregate cards by card_name (sum deck_count across all tournaments)
             const uniqueCards = {};
             for (const card of cards) {
-                const cardName = card.card_name;
+                // FE-119: je Karte, nicht je Name — sonst fallen Glumanda PAF 7 und OBF 26 zusammen.
+                const cardName = (typeof kartenZeilenSchluessel === 'function' && kartenZeilenSchluessel(card)) || card.card_name;
                 
                 if (!uniqueCards[cardName]) {
                     uniqueCards[cardName] = {
@@ -5608,7 +5666,7 @@ if (typeof window.addEventListener === 'function') {
             // Cap total_count at legal maximum (Ace Spec/Radiant = 1, Basic Energy = 59, else = 4)
             for (const cardName in uniqueCards) {
                 const card = uniqueCards[cardName];
-                const legalMaxCopies = getLegalMaxCopies(cardName, card);
+                const legalMaxCopies = getLegalMaxCopies(card.card_name, card);
                 card.total_count = Math.min(card.total_count, card.deck_count * legalMaxCopies);
                 const deckCount = card.deck_count;
                 const percentage = Math.min(100, Math.max(0, (deckCount / resolvedTotalDecks) * 100));
@@ -5622,7 +5680,7 @@ if (typeof window.addEventListener === 'function') {
             // ===================================================================
             const variantGroups = {};
             for (const cardName in uniqueCards) {
-                const baseName = getStrictBaseCardName(cardName);
+                const baseName = getStrictBaseCardName(uniqueCards[cardName].card_name);
                 if (!variantGroups[baseName]) variantGroups[baseName] = [];
                 variantGroups[baseName].push(uniqueCards[cardName]);
             }
@@ -5647,7 +5705,8 @@ if (typeof window.addEventListener === 'function') {
                         avgCountWhenUsed: stats.combinedAvgWhenUsed,
                         _recommendedCount: stats.recommendedCount,
                         _legalMax: stats.legalMax,
-                        _isMerged: group.length > 1
+                        _isMerged: group.length > 1,
+                        _drucke: group   // FE-119: die Menge wird beim Einlegen auf die Karten verteilt
                     };
                     devLog(`[autoComplete][CombinedVariants] Merged ${group.length} prints of "${baseName}" → share=${stats.combinedShare}%, avg=${stats.combinedAvgWhenUsed}, rec=${stats.recommendedCount}`);
                 }
@@ -5817,6 +5876,10 @@ if (typeof window.addEventListener === 'function') {
             devLog('[autoComplete] Summary:', summary);
             {
                 // Add all cards to deck using PREFERRED versions (newest low-rarity)
+                // FE-119: eine zusammengefasste Namensgruppe (Glumanda PAF 7 + OBF 26 …) wird
+                // nach ihrem Gewicht auf die einzelnen Karten verteilt.
+                cardsToAdd = cardsToAdd.flatMap(card => druckeAufteilen(card, card.addCount)
+                    .map(x => ({ ...x.card, addCount: x.n })));
                 cardsToAdd.forEach(card => {
                     // CRITICAL: Get preferred version for this card to match Grid View display
                     const originalSetCode = card.set_code || '';
@@ -8718,8 +8781,24 @@ if (typeof window.addEventListener === 'function') {
                     if (pref) { setCode = pref.set; setNumber = pref.number; }
                 }
                 const copies = Math.max(1, parseInt(entry.count, 10) || 0);
-                for (let i = 0; i < copies; i++) {
-                    addCardToDeckBatch(source, fixedName, setCode, setNumber);
+                // FE-119: werden mehrere Karten dieses Namens gespielt, die Kopien nach ihrem
+                // Gewicht in den Listen auf die Karten verteilen (Glumanda PAF 7 + OBF 26).
+                const _dr = (entry.card && Array.isArray(entry.card.drucke)) ? entry.card.drucke : [];
+                const _teile = _dr.length > 1
+                    ? druckeAufteilen({ _drucke: _dr.map(d => ({ ...d.variant, card_name: fixedName,
+                        total_count: d.gewicht })) }, copies)
+                    : [];
+                if (_teile.length > 1) {
+                    _teile.forEach(t => {
+                        let s2 = t.card.set_code || '', n2 = t.card.set_number || '';
+                        const p2 = typeof getPreferredVersionForCard === 'function' ? getPreferredVersionForCard(fixedName, s2, n2) : null;
+                        if (p2) { s2 = p2.set; n2 = p2.number; }
+                        for (let i = 0; i < t.n; i++) addCardToDeckBatch(source, fixedName, s2, n2);
+                    });
+                } else {
+                    for (let i = 0; i < copies; i++) {
+                        addCardToDeckBatch(source, fixedName, setCode, setNumber);
+                    }
                 }
                 totalApplied += copies;
             }
@@ -9692,8 +9771,11 @@ if (typeof window.addEventListener === 'function') {
             // ==========================================
             const uniqueCards = {};
             for (const card of cards) {
-                const cardName = fixCardNameEncoding((card.card_name || card.full_card_name || card.name || '').toString().trim());
-                if (!cardName) continue;
+                const echterName = fixCardNameEncoding((card.card_name || card.full_card_name || card.name || '').toString().trim());
+                if (!echterName) continue;
+                // FE-119: je Karte (Pokémon-Druck + Nachdrucke), nicht je Name.
+                const cardName = (typeof kartenZeilenSchluessel === 'function'
+                    && kartenZeilenSchluessel({ ...card, card_name: echterName })) || echterName;
 
                 const deckCountValue = parseInt(card.deck_count || card.deck_inclusion_count || 0) || 0;
                 const totalCountValue = parseFloat(card.total_count || 0) || 0;
@@ -9701,7 +9783,7 @@ if (typeof window.addEventListener === 'function') {
 
                 if (!uniqueCards[cardName]) {
                     uniqueCards[cardName] = { 
-                        ...card, card_name: cardName, deck_count: deckCountValue, total_count: totalCountValue,
+                        ...card, card_name: echterName, deck_count: deckCountValue, total_count: totalCountValue,
                         sum_avg_count: avgCountValue, count_entries: 1,
                         max_count: parseInt(card.max_count || 0)
                     };
@@ -9733,7 +9815,7 @@ if (typeof window.addEventListener === 'function') {
             // Cap total_count at legal maximum (Ace Spec/Radiant = 1, Basic Energy = 59, else = 4)
             for (const cardName in uniqueCards) {
                 const card = uniqueCards[cardName];
-                const legalMaxCopies = getLegalMaxCopies(cardName, card);
+                const legalMaxCopies = getLegalMaxCopies(card.card_name, card);
                 card.total_count = Math.min(card.total_count, card.deck_count * legalMaxCopies);
                 const percentage = Math.min(100, Math.max(0, (card.deck_count / resolvedTotalDecks) * 100));
                 card.total_decks_in_archetype = resolvedTotalDecks;
@@ -9768,7 +9850,8 @@ if (typeof window.addEventListener === 'function') {
                         percentage_in_archetype: stats.combinedShare.toFixed(2).replace('.', ','),
                         _recommendedCount: stats.recommendedCount,
                         _legalMax: stats.legalMax,
-                        _isMerged: true
+                        _isMerged: true,
+                        _drucke: group   // FE-119
                     });
                     devLog(`[autoCompleteConsistency][CombinedVariants] Merged ${group.length} prints of "${baseName}" → share=${stats.combinedShare}%, rec=${stats.recommendedCount}`);
                 }
@@ -12037,6 +12120,17 @@ if (typeof window.addEventListener === 'function') {
                     } else {
                         setCode = originalSetCode;
                         setNumber = originalSetNumber;
+                    }
+                    // FE-119: Namensgruppe auf die gespielten Karten verteilen
+                    const _teile = druckeAufteilen(card, card.addCount);
+                    if (_teile.length > 1) {
+                        _teile.forEach(t => {
+                            let s2 = t.card.set_code || '', n2 = t.card.set_number || '';
+                            const p2 = getPreferredVersionForCard(cardName, s2, n2);
+                            if (p2) { s2 = p2.set; n2 = p2.number; }
+                            for (let i = 0; i < t.n; i++) addCardToDeckBatch(source, cardName, s2, n2);
+                        });
+                        return;
                     }
                     for (let i = 0; i < card.addCount; i++) {
                         addCardToDeckBatch(source, cardName, setCode, setNumber);

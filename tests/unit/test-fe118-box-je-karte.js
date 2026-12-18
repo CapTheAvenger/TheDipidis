@@ -8,6 +8,7 @@ const path = require('path');
 const vm = require('vm');
 const { describe, it } = require('node:test');
 const PM = fs.readFileSync(path.join(__dirname, '../../js/app-past-meta.js'), 'utf8');
+const UT = fs.readFileSync(path.join(__dirname, '../../js/app-utils.js'), 'utf8');
 const CL = fs.readFileSync(path.join(__dirname, '../../js/app-city-league.js'), 'utf8');
 const AB = fs.readFileSync(path.join(__dirname, '../../js/archetyp-box.js'), 'utf8');
 const ohneKommentare = (s) => s.replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:])\/\/[^\n]*/g, '$1');
@@ -25,17 +26,23 @@ function schneide(src, name) {
 // Nachdrucke wie in der Kartendatenbank: PAF 7 = MEW 4 = MEW 168 = PAF 109; PFL 11 eigene Karte
 const GRUPPEN = [['PAF-7', 'MEW-4', 'MEW-168', 'PAF-109'], ['PFL-11'], ['OBF-26']];
 function schluesselFn() {
+    const TYP = (set, nr) => (set === 'MEG' && nr === '114') || (set === 'PAL' && nr === '172') ? 'Supporter' : 'Basic';
     const ctx = {
         window: {}, Map,
-        normalizeCardAggregationKey: (n) => String(n).toLowerCase().trim(),
-        getCardType: (name) => (/Orders|Ball/.test(name) ? 'Supporter' : 'Pokemon'),
+        cardsBySetNumberMap: { x: 1 },
+        normalizeCardName: (n) => String(n).toLowerCase().trim(),
+        normalizeSetCode: (s) => String(s || '').toUpperCase().trim(),
+        normalizeCardNumber: (n) => String(n || '').trim().replace(/^0+(?=\d)/, ''),
+        getCanonicalCardRecord: (set, nr) => ({ type: TYP(set, nr) }),
         getInternationalPrintsForCard: (set, nr) => {
             const g = GRUPPEN.find((x) => x.includes(set + '-' + nr)) || [];
             return g.map((id) => ({ set: id.split('-')[0], number: id.split('-')[1] }));
         }
     };
     vm.createContext(ctx);
-    vm.runInContext('const _pmKarteMerker = new Map();\n' + schneide(PM, '_pmKarteSchluessel') + '; this.f = _pmKarteSchluessel;', ctx);
+    vm.runInContext('const _kartenSchluesselMerker = new Map();\n' + schneide(UT, '_istPokemonTyp') + '\n'
+        + schneide(UT, 'kartenSchluesselJeKarte') + '\n' + schneide(UT, 'kartenZeilenSchluessel')
+        + '; this.f = kartenZeilenSchluessel;', ctx);
     return ctx.f;
 }
 const zeile = (name, set, nr) => ({ card_name: name, set_code: set, set_number: nr });
@@ -56,9 +63,10 @@ describe('FE-118 Boxen zaehlen je Karte', () => {
         assert.ok(t.length > CL.length * 0.3, 'das Ausschneiden hat zu viel entfernt');
         assert.ok(/typeof options\.schluessel === 'function'\s*\?\s*options\.schluessel\(row\)\s*:\s*normalizeCardAggregationKey\(cardNameRaw\)/.test(t));
     });
-    it('die Boxen rufen je Karte, die Uebersicht bleibt bei Namen', () => {
+    it('Boxen und Rotationen-Uebersicht zaehlen je Karte', () => {
         const p = ohneKommentare(PM), a = ohneKommentare(AB);
-        assert.ok(/opts\.jeKarte \? \{ schluessel: _pmKarteSchluessel \} : undefined/.test(p));
+        assert.ok(/aggregateCardStatsByDate\(selectedRows,\s*\{ schluessel: _pmKarteSchluessel \}\)/.test(p));
+        assert.ok(/return \(typeof kartenZeilenSchluessel === 'function'\) \? kartenZeilenSchluessel\(row\)/.test(p));
         assert.ok(/opts\.jeKarte \? aggregatedCardsRaw : deduplicateCards\(aggregatedCardsRaw\)/.test(p));
         assert.ok(/_pmAggregiereDecks\(auswahl\.matchingDecks, \{ jeKarte: true \}\)/.test(a), 'Aktualisieren zaehlt nicht je Karte');
         assert.ok(/_pmAggregiereDecks\(gruppen\[fmt\], \{ jeKarte: true \}\)/.test(a), 'Share je Format zaehlt nicht je Karte');

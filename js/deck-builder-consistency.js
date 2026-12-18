@@ -1040,6 +1040,17 @@
         }
         const e = perListByName.get(key);
         e.totalCount += c.count;
+        // FE-119: je Karte (Druck + Nachdrucke) mitzaehlen, damit das Deck die
+        // gespielten Drucke mischen kann (Glumanda PAF 7 + OBF 26).
+        if (c.set_code && c.set_number) {
+          const dk = (typeof kartenZeilenSchluessel === 'function')
+            ? kartenZeilenSchluessel({ card_name: c.name, set_code: c.set_code, set_number: c.set_number, type: c.type })
+            : `${c.set_code}-${c.set_number}`;
+          if (!e.drucke) e.drucke = new Map();
+          const d = e.drucke.get(dk) || { variant: c, count: 0 };
+          d.count += c.count;
+          e.drucke.set(dk, d);
+        }
         // Prefer the printing variant that carries set info — keeps
         // downstream rendering able to pick the right card art.
         if (!e.best_variant.set_code && c.set_code) {
@@ -1071,6 +1082,7 @@
             // placement gap. Cheap to track (one push per (card, list)
             // tuple) and easy to drop later if the diagnostic moves.
             perListCounts:  [],
+            drucke:         new Map(),   // FE-119: Kartenschluessel → { variant, gewicht }
             is_ace_spec:    e.is_ace_spec,
             is_energy:      e.is_energy,
             is_basic_energy: e.is_basic_energy,
@@ -1087,6 +1099,13 @@
         if (!a.type && e.type) a.type = e.type;
         a.shareNumerator += w;
         a.countNumerator += w * e.totalCount;
+        if (e.drucke) {
+          for (const [dk, d] of e.drucke.entries()) {
+            const x = a.drucke.get(dk) || { variant: d.variant, gewicht: 0 };
+            x.gewicht += w * d.count;
+            a.drucke.set(dk, x);
+          }
+        }
         a.n_lists_with   += 1;
         a.lists.push(l);
         a.perListCounts.push({ place: l.place, count: e.totalCount });
@@ -1111,6 +1130,7 @@
         key,
         name:               a.name,
         best_variant:       a.best_variant,
+        drucke:             Array.from(a.drucke.values()),
         weightedShare,
         weightedAvgCount,
         topCutFreq,

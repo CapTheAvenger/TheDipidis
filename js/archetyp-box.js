@@ -4200,6 +4200,14 @@
         if (key === 'n' || key == null) return sk;
         return sk + '|' + (key === 'r' ? 'reverse' : String(key));
     }
+    /*
+     * FE-120 (Hausi 18.12.2026, „Team Rockets Lavados-ex DRI 31 laesst sich nicht
+     * auf die Tauschliste setzen“): der Browser entschluesselt &#39; im Attribut
+     * zurueck zu ' und beendete damit die JS-Zeichenkette — jeder Name mit
+     * Apostroph warf einen Syntaxfehler. Das Argument geht deshalb als
+     * JSON-Zeichenkette in doppelten Anfuehrungszeichen hinein.
+     */
+    function jsArg(s) { return esc(JSON.stringify(String(s == null ? '' : s))); }
     function tauschZeile(id, i, label, gesperrt) {
         const n = (window.userTradelist && window.userTradelist.has(id))
             ? ((window.userTradelistCounts && window.userTradelistCounts.get(id)) || 1) : 0;
@@ -4207,9 +4215,9 @@
             : tx('abx.tauschAus', null, 'Auf die Tauschliste');
         return '<span class="abx-tausch-zelle"><button type="button" class="abx-tausch-z' + (n ? ' is-an' : '') + '"' + (gesperrt || !id ? ' disabled' : '')
             + ' aria-pressed="' + (n ? 'true' : 'false') + '" title="' + esc(titel) + '" aria-label="' + esc(label + ': ' + titel) + '"'
-            + ' onclick="ArchetypBox._fTausch(\'' + esc(id).replace(/'/g, '&#39;') + '\')">&#8644;' + (n ? ' ' + esc(n) : '') + '</button>'
+            + ' onclick="ArchetypBox._fTausch(' + jsArg(id) + ')">&#8644;' + (n ? ' ' + esc(n) : '') + '</button>'
             + (n ? '<button type="button" class="abx-tausch-plus" aria-label="' + esc(label + ': ' + tx('abx.tauschMehr', null, 'eine mehr tauschen')) + '"'
-                + ' onclick="ArchetypBox._fTauschPlus(\'' + esc(id).replace(/'/g, '&#39;') + '\')">+</button>' : '') + '</span>';
+                + ' onclick="ArchetypBox._fTauschPlus(' + jsArg(id) + ')">+</button>' : '') + '</span>';
     }
     async function fensterTausch(id) {
         if (!id) return;

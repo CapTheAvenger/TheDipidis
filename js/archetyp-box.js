@@ -1591,7 +1591,10 @@
                 else if (!rev && sch === 'reverse') { rev = true; zeilen.push({ key: 'r', schluessel: sch, preis: preis, gesperrt: false }); }
                 else zeilen.push({ key: sch, schluessel: sch, preis: preis, gesperrt: false });
             });
-            if (!grund) zeilen.unshift({ key: 'n', schluessel: 'normal', preis: null, gesperrt: false });
+            // FE-122 (Hausi 18.12.2026): ohne Grundfassung in den Daten (nur Cosmos, nur
+            // Stempel, nur Gold …) ist „Normal“ keine verfuegbare Version. Die Zeile bleibt
+            // nur als Ersatz fuer Bestand, der schon darauf liegt (ersatzAusblenden).
+            if (!grund) zeilen.unshift({ key: 'n', schluessel: 'normal', preis: null, gesperrt: false, ersatz: true });
             if (!rev && altR) zeilen.push({ key: 'r', schluessel: 'reverse', preis: null, gesperrt: false, ohneMuster: true });
         }
         // Grundfassung zuerst, dann der schlichte Reverse, dann Muster/Stempel; „ohne Muster“ ans Ende.
@@ -4058,6 +4061,20 @@
         }
         return zeilen;
     }
+    /**
+     * FE-122: die Ersatzzeile „Normal“ einer Karte ohne Grundfassung erscheint nur,
+     * solange in Sammlung oder Box noch Bestand darauf liegt — als alte Zeile mit
+     * Hinweis und nur „−“, damit er auf die echte Fassung umgebucht werden kann.
+     */
+    function ersatzAusblenden(zeilen, x, sk, deutsch) {
+        for (let j = zeilen.length - 1; j >= 0; j--) {
+            const z = zeilen[j];
+            if (!z.ersatz) continue;
+            if (!(sammlungWert(sk, z.key, x) > 0 || boxWert(x, z.key) > 0)) zeilen.splice(j, 1);
+            else z.name = z.name + ' ' + (deutsch ? '(alt)' : '(old)');
+        }
+        return zeilen;
+    }
     function variantenTabelle(x, i, sk, revOk, p, rp, nurSammlung) {
         const daten = variantenVon(x.set, x.number);
         playStempelUmziehen(x, sk);
@@ -4069,6 +4086,7 @@
         }
         verwaisteZeilen(zeilen, x, sk, deutsch);
         unklareAusblenden(zeilen, x, sk);
+        ersatzAusblenden(zeilen, x, sk, deutsch);
         const kopf = '<span class="abx-vt-k">' + esc(tx('abx.variante', null, 'Variante')) + '</span><span class="abx-vt-k">'
             + esc(tx('abx.fensterSammlung', null, 'Sammlung')) + '</span>'
             + (nurSammlung ? '<span class="abx-vt-k">' + esc(tx('abx.tauschSpalte', null, 'Tausch')) + '</span>'
@@ -4076,15 +4094,16 @@
         return '<div class="abx-vt' + (nurSammlung ? ' is-sammlung' : '') + '">' + kopf + zeilen.map(function (z) {
             const sw = sammlungWert(sk, z.key, x);
             const bw = boxWert(x, z.key);
-            const unter = z.verwaist ? tx('abx.verwaistHinweis', null, 'alter Eintrag — bitte prüfen, ob doppelt')
+            const unter = z.ersatz ? tx('abx.ersatzHinweis', null, 'diese Fassung gibt es nicht — bitte umbuchen')
+                : z.verwaist ? tx('abx.verwaistHinweis', null, 'alter Eintrag — bitte prüfen, ob doppelt')
                 : z.unklar ? tx('abx.unklarHinweis', null, 'Folie unbekannt — bitte auf Normal oder Holo umbuchen')
                 : z.ohneMuster ? tx('abx.ohneMusterHinweis', null, 'bitte einem Muster zuordnen')
                 : (z.preis != null ? euro(z.preis) : (z.gesperrt ? tx('abx.keinReverse', null, 'kein Reverse') : tx('abx.preisKein', null, 'kein Preis')));
-            const alt = z.ohneMuster || z.verwaist || z.unklar;
+            const alt = z.ohneMuster || z.verwaist || z.unklar || z.ersatz;
             return '<span class="abx-vt-name' + (alt ? ' is-alt' : '') + '">' + esc(z.name) + '<small>' + esc(unter) + '</small></span>'
-                + zaehlerHtml('s', i, sw, z.name, (z.gesperrt || z.verwaist || z.unklar) && !sw, z.key, alt)
-                + (nurSammlung ? tauschZeile(tauschId(sk, z.key), i, z.name, z.gesperrt || z.verwaist || z.unklar)
-                    : zaehlerHtml('b', i, bw, z.name, (z.gesperrt || z.verwaist || z.unklar) && !bw, z.key, alt));
+                + zaehlerHtml('s', i, sw, z.name, (z.gesperrt || z.verwaist || z.unklar || z.ersatz) && !sw, z.key, alt)
+                + (nurSammlung ? tauschZeile(tauschId(sk, z.key), i, z.name, z.gesperrt || z.verwaist || z.unklar || z.ersatz)
+                    : zaehlerHtml('b', i, bw, z.name, (z.gesperrt || z.verwaist || z.unklar || z.ersatz) && !bw, z.key, alt));
         }).join('') + '</div>';
     }
 

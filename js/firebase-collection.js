@@ -1847,24 +1847,30 @@ function buildWishlistTargetPill(cmPriceRaw, userMaxRaw) {
 
 /*
  * FE-121 (Hausi 18.12.2026): der Preis Check staffelt nach DEINEM Preis.
- * Unter 3 € kein Check; ab 3 € erst bei 20 % Abstand zum Markt; ab 10 € bei 10 %.
- * Liefert die Schwelle in Prozent oder null (kein Check).
+ * Unter 3 € nur, wenn der Markt mindestens 5 € UND mindestens das Doppelte
+ * deines Preises erreicht (FE-122, Hausi 23:46); ab 3 € ab 20 % Abstand zum
+ * Markt; ab 10 € ab 10 %.
  */
 function preisCheckSchwelle(eigenerPreis) {
   const p = Number(eigenerPreis);
   if (!(p >= 3)) return null;
   return p < 10 ? 20 : 10;
 }
+function preisCheckNoetig(markt, eigenerPreis) {
+  const m = Number(markt), p = Number(eigenerPreis);
+  if (!(m > 0) || !(p > 0)) return false;
+  const pct = preisCheckSchwelle(p);
+  if (pct === null) return m >= 5 && m >= 2 * p;
+  return m >= p * (1 + pct / 100);
+}
 window.preisCheckSchwelle = preisCheckSchwelle;
+window.preisCheckNoetig = preisCheckNoetig;
 
 function buildTradelistUnderpricedPill(cmPriceRaw, userMinRaw) {
   const cm = _parsePriceNum(cmPriceRaw);
   const min = _parsePriceNum(userMinRaw);
   if (cm === null || min === null) return '';
-  const pct = preisCheckSchwelle(min);
-  if (pct === null) return '';
-  const threshold = min * (1 + pct / 100);
-  if (cm < threshold) return '';
+  if (!preisCheckNoetig(cm, min)) return '';
   const deltaPct = ((cm - min) / min) * 100;
   // Pill text reads "⚠ Preis Check" rather than "+N % über Markt"
   // because the latter parsed visually as "(my price is) +43 % over

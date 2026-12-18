@@ -1532,7 +1532,7 @@
                 const preis = typeof z[1] === 'number' ? z[1] : null;
                 const meta = z[2] && typeof z[2] === 'object' ? z[2] : null;
                 if (meta && sch !== 'normal' && sch !== 'holo' && sch !== 'reverse') {
-                    zeilen.push({ key: sch, schluessel: sch, preis: preis, gesperrt: false, serie: meta.serie || null, folie: meta.folie || null });
+                    zeilen.push({ key: sch, schluessel: sch, preis: preis, gesperrt: false, serie: meta.serie || null, folie: meta.folie || null, unklar: !!meta.unklar });
                     return;
                 }
                 if (!grund && (sch === 'normal' || sch === 'holo')) { grund = true; zeilen.push({ key: 'n', schluessel: sch, preis: preis, gesperrt: false }); }
@@ -3922,6 +3922,21 @@
         });
         return zeilen;
     }
+    /**
+     * FE-115 (Hausi 18.12.2026): liegt eine Karte in derselben Prize-Pack-Serie
+     * normal UND als Folie, weiss niemand, welche der beiden das Cardmarket-
+     * Produkt unserer Play!-Zeile ist. Beide Arten haben ihre eigene Zeile; die
+     * unklare Zeile erscheint nur, solange dort noch Bestand liegt — mit Hinweis
+     * und nur „−“, damit er auf die richtige Zeile umgebucht werden kann.
+     */
+    function unklareAusblenden(zeilen, x, sk) {
+        for (let j = zeilen.length - 1; j >= 0; j--) {
+            const z = zeilen[j];
+            if (!z.unklar) continue;
+            if (!(sammlungWert(sk, z.key, x) > 0 || boxWert(x, z.key) > 0)) zeilen.splice(j, 1);
+        }
+        return zeilen;
+    }
     function variantenTabelle(x, i, sk, revOk, p, rp, nurSammlung) {
         const daten = variantenVon(x.set, x.number);
         playStempelUmziehen(x, sk);
@@ -3932,6 +3947,7 @@
             zeilen.forEach(function (z) { z.preis = z.key === 'n' ? (p ? p.trend : null) : rp; });
         }
         verwaisteZeilen(zeilen, x, sk, deutsch);
+        unklareAusblenden(zeilen, x, sk);
         const kopf = '<span class="abx-vt-k">' + esc(tx('abx.variante', null, 'Variante')) + '</span><span class="abx-vt-k">'
             + esc(tx('abx.fensterSammlung', null, 'Sammlung')) + '</span>'
             + (nurSammlung ? '<span class="abx-vt-k">' + esc(tx('abx.tauschSpalte', null, 'Tausch')) + '</span>'
@@ -3940,13 +3956,14 @@
             const sw = sammlungWert(sk, z.key, x);
             const bw = boxWert(x, z.key);
             const unter = z.verwaist ? tx('abx.verwaistHinweis', null, 'alter Eintrag — bitte prüfen, ob doppelt')
+                : z.unklar ? tx('abx.unklarHinweis', null, 'Folie unbekannt — bitte auf Normal oder Holo umbuchen')
                 : z.ohneMuster ? tx('abx.ohneMusterHinweis', null, 'bitte einem Muster zuordnen')
                 : (z.preis != null ? euro(z.preis) : (z.gesperrt ? tx('abx.keinReverse', null, 'kein Reverse') : tx('abx.preisKein', null, 'kein Preis')));
-            const alt = z.ohneMuster || z.verwaist;
+            const alt = z.ohneMuster || z.verwaist || z.unklar;
             return '<span class="abx-vt-name' + (alt ? ' is-alt' : '') + '">' + esc(z.name) + '<small>' + esc(unter) + '</small></span>'
-                + zaehlerHtml('s', i, sw, z.name, (z.gesperrt || z.verwaist) && !sw, z.key, alt)
-                + (nurSammlung ? tauschZeile(tauschId(sk, z.key), i, z.name, z.gesperrt || z.verwaist)
-                    : zaehlerHtml('b', i, bw, z.name, (z.gesperrt || z.verwaist) && !bw, z.key, alt));
+                + zaehlerHtml('s', i, sw, z.name, (z.gesperrt || z.verwaist || z.unklar) && !sw, z.key, alt)
+                + (nurSammlung ? tauschZeile(tauschId(sk, z.key), i, z.name, z.gesperrt || z.verwaist || z.unklar)
+                    : zaehlerHtml('b', i, bw, z.name, (z.gesperrt || z.verwaist || z.unklar) && !bw, z.key, alt));
         }).join('') + '</div>';
     }
 

@@ -3,7 +3,7 @@
   "quelle": "tcgdex/cards-database (data/**, Feld variants) + data/prizepack_official_images.json (Play! Pokémon Stempel)",
   "erzeugt_am": "2026-12-18",
   "preise": "data/price_guide_6.json (trend; Reverse ohne eigenes Produkt oder ohne trend: trend-holo)",
-  "drucke": 13692,
+  "drucke": 13725,
   "schluessel": "typ[-muster][-stempel[-art]]; typ normal|holo|reverse; stempel-play-pokemon aus data/prizepack_official_images.json (Prize Packs: bildgeprueft oder Cardmarket-Produkt mit passendem Namen); ersetzt die passende TCGdex-Fassung *-stempel-player-rewards-program (Serie/Folie aus data/prizepack_folie.json), dritte Spalte {serie, folie}"
  },
  "sets": {
@@ -21,7 +21,7 @@
   "BUS": 169,
   "CEL": 25,
   "CG": 100,
-  "CPA": 1,
+  "CPA": 4,
   "CRE": 233,
   "CRI": 122,
   "CRZ": 160,
@@ -103,8 +103,9 @@
   "SHF": 73,
   "SI": 18,
   "SIT": 215,
+  "SP": 6,
   "SS": 100,
-  "SSH": 2,
+  "SSH": 26,
   "SSP": 252,
   "SV": 153,
   "SVE": 24,

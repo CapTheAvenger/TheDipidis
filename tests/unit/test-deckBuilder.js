@@ -141,6 +141,9 @@ function baue(opts = {}) {
         funktion(UTILS, 'getTotalRadiantCopiesInDeck', 'app-utils.js'),
         funktion(CORE,  'isAceSpec', 'app-core.js'),
         // … und der Pruefgegenstand selbst.
+        funktion(BAUER, '_deckKeyTeile', 'app-deck-builder.js'),
+        funktion(BAUER, '_deckGleicheKarte', 'app-deck-builder.js'),
+        funktion(BAUER, '_deckAnzahlName', 'app-deck-builder.js'),
         funktion(BAUER, 'addCardToDeckBatch', 'app-deck-builder.js'),
         funktion(BAUER, 'getDeckRefBySource', 'app-deck-builder.js'),
         funktion(BAUER, 'getDeckTotalCards', 'app-deck-builder.js'),
@@ -455,5 +458,40 @@ describe('normalizeGeneratedDeckTo60 — auf genau 60 auffuellen', () => {
         assert.equal(F.normalizeGeneratedDeckTo60('cityLeague', plan, []), 60);
         assert.equal(F._w.cityLeagueDeck['Prime Catcher (TEF 157)'], 1);
         assert.equal(F._w.cityLeagueDeck['Fire Energy (SVE 10)'], 59);
+    });
+});
+
+
+// FE-119 (Hausi 18.12.2026): verschiedene Karten eines Namens nebeneinander, 4er-Regel je Name
+describe('addCardToDeckBatch — mehrere Glumanda-Drucke (FE-119)', () => {
+    const GRUPPE = { 'PAF-7': 'MEW-4', 'MEW-4': 'MEW-4', 'PFL-11': 'PFL-11', 'OBF-26': 'OBF-26' };
+    const mitKarten = () => {
+        const F = baue();
+        F.kartenSchluesselJeKarte = (name, set, nr) => String(name).toLowerCase() + '|' + (GRUPPE[set + '-' + nr] || set + '-' + nr);
+        return F;
+    };
+    it('PAF 7 und PFL 11 liegen nebeneinander, nichts wird umgeschrieben', () => {
+        const F = mitKarten();
+        F.addCardToDeckBatch('cityLeague', 'Charmander', 'PAF', '7');
+        F.addCardToDeckBatch('cityLeague', 'Charmander', 'PAF', '7');
+        F.addCardToDeckBatch('cityLeague', 'Charmander', 'PFL', '11');
+        const d = F._w.cityLeagueDeck;
+        assert.equal(d['Charmander (PAF 7)'], 2);
+        assert.equal(d['Charmander (PFL 11)'], 1);
+    });
+    it('ein Nachdruck derselben Karte schreibt den Eintrag weiter um', () => {
+        const F = mitKarten();
+        F.addCardToDeckBatch('cityLeague', 'Charmander', 'PAF', '7');
+        F.addCardToDeckBatch('cityLeague', 'Charmander', 'MEW', '4');
+        const d = F._w.cityLeagueDeck;
+        assert.equal(d['Charmander (MEW 4)'], 2);
+        assert.equal(d['Charmander (PAF 7)'], undefined);
+    });
+    it('hoechstens 4 je Name ueber alle Drucke', () => {
+        const F = mitKarten();
+        for (let i = 0; i < 3; i++) F.addCardToDeckBatch('cityLeague', 'Charmander', 'PAF', '7');
+        assert.equal(F.addCardToDeckBatch('cityLeague', 'Charmander', 'OBF', '26'), true);
+        assert.equal(F.addCardToDeckBatch('cityLeague', 'Charmander', 'PFL', '11'), false);
+        assert.equal(summe(F._w.cityLeagueDeck), 4);
     });
 });

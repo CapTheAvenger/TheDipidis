@@ -868,6 +868,52 @@ function showTableSkeleton(containerOrId, opts) {
         // VSTAR, V-UNION) so that e.g. "Lucario ex" and "Lucario" are NEVER
         // merged, while different set prints of the same card ARE merged.
         // ====================================================================
+        /* FE-118/FE-119 (Hausi 18.12.2026: „wenn verschiedene Glumanda gespielt werden, müssen
+           auch die verschiedenen Glumanda auftauchen“): EINE Karte ist bei Pokémon ein Druck samt
+           seinen internationalen Nachdrucken (gleiche Attacken: Glumanda PAF 7 = MEW 4), bei
+           Trainern und Energien der Name (jeder Nachdruck ist dieselbe Karte). Der Schlüssel fasst
+           Turnierzeilen in den Kartenübersichten, Boxen und im Deckbau zusammen. Ohne geladene
+           Kartendatenbank wird nicht gemerkt (sonst bliebe ein halber Schlüssel stehen). */
+        const _kartenSchluesselMerker = new Map();
+        function _istPokemonTyp(t) {
+            const x = String(t || '').toLowerCase();
+            if (!x) return null;
+            return !/energy|trainer|supporter|item|stadium|tool|ace spec/.test(x);
+        }
+        function kartenSchluesselJeKarte(cardName, setCode, setNumber, typHinweis) {
+            const nameKey = normalizeCardName(String(cardName || '').trim());
+            if (!nameKey) return '';
+            const set = normalizeSetCode(setCode);
+            const nr = normalizeCardNumber(setNumber);
+            if (!set || !nr) return nameKey;
+            const dbDa = !!(cardsBySetNumberMap && Object.keys(cardsBySetNumberMap).length);
+            const merk = nameKey + '|' + set + '-' + nr;
+            if (dbDa && _kartenSchluesselMerker.has(merk)) return _kartenSchluesselMerker.get(merk);
+            let rec = null;
+            try { rec = (typeof getCanonicalCardRecord === 'function') ? getCanonicalCardRecord(set, nr) : null; } catch (_) { rec = null; }
+            let pokemon = _istPokemonTyp(rec && rec.type);
+            if (pokemon === null) pokemon = _istPokemonTyp(typHinweis);
+            let schluessel = nameKey;
+            if (pokemon) {
+                let ids = [set + '-' + nr];
+                try {
+                    ids = ids.concat((getInternationalPrintsForCard(set, nr) || []).map(function (p) {
+                        return normalizeSetCode(p.set) + '-' + normalizeCardNumber(p.number);
+                    }));
+                } catch (_) { /* nur der eigene Druck */ }
+                schluessel = nameKey + '|' + ids.filter(function (x) { return x && x.length > 2; }).sort()[0];
+            }
+            if (dbDa) _kartenSchluesselMerker.set(merk, schluessel);
+            return schluessel;
+        }
+        function kartenZeilenSchluessel(row) {
+            if (!row) return '';
+            return kartenSchluesselJeKarte(row.card_name || row.full_card_name || row.name,
+                row.set_code || row.set, row.set_number || row.number, row.type || row.card_type);
+        }
+        window.kartenSchluesselJeKarte = kartenSchluesselJeKarte;
+        window.kartenZeilenSchluessel = kartenZeilenSchluessel;
+
         function getStrictBaseCardName(rawName) {
             let name = fixMojibake(String(rawName || '')).trim();
             if (!name) return '';

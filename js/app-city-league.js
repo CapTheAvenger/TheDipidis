@@ -3301,7 +3301,11 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
             
             filteredCards.forEach(row => {
                 const cardNameRaw = String(row.card_name || row.full_card_name || '').trim();
-                const cardNameKey = normalizeCardAggregationKey(cardNameRaw);
+                /* FE-118: wer je KARTE zaehlen will (Archetyp-Boxen), gibt einen eigenen Schluessel mit —
+                   sonst laufen Glumanda PAF 7 und PFL 11 (verschiedene Attacken) unter einem Namen zusammen. */
+                const cardNameKey = typeof options.schluessel === 'function'
+                    ? options.schluessel(row)
+                    : normalizeCardAggregationKey(cardNameRaw);
                 if (!cardNameKey) return;
                 /* UI-161: die beiden Haelften eines Legendary-Stadions tragen denselben Namen, sind aber zwei
                    Karten (je hoechstens 2). Ueber den Namen zusammengefasst wurde M6 75 nie gezeigt und die

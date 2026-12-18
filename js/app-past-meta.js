@@ -1394,7 +1394,38 @@
         /* Karten ueber alle gewaehlten Decks zusammenfassen (dieselbe
            Statistik wie City League/Global). Ebenfalls von der
            Archetyp-Box benutzt. */
-        function _pmAggregiereDecks(matchingDecks) {
+        /* FE-118 (Hausi 18.12.2026: „in allen Charizard-Boxen nur das eine Glumanda“):
+           die Kartenuebersicht fasst Karten ueber den NAMEN zusammen — fuer ein Deck richtig,
+           fuer eine Box falsch: Glumanda PAF 7 und PFL 11 sind zwei Karten. Je Karte heisst:
+           Pokemon ueber (Set, Nummer) samt ihren internationalen Nachdrucken (gleiche Karte),
+           Trainer und Energie ueber den Namen (gleicher Name = gleiche Karte). */
+        const _pmKarteMerker = new Map();
+        function _pmKarteSchluessel(row) {
+            const name = normalizeCardAggregationKey(String(row.card_name || row.full_card_name || '').trim());
+            if (!name) return '';
+            const set = String(row.set_code || '').trim().toUpperCase();
+            const nr = String(row.set_number || '').trim().toUpperCase().replace(/^0+(?=\w)/, '');
+            if (!set || !nr) return name;
+            const merk = set + '-' + nr;
+            if (_pmKarteMerker.has(merk)) return _pmKarteMerker.get(merk);
+            let typ = '';
+            try { typ = (typeof getCardType === 'function') ? getCardType(row.card_name, set, nr) : ''; } catch (_) { typ = ''; }
+            let schluessel = name;
+            if (typ === 'Pokemon') {
+                let ids = [merk];
+                try {
+                    ids = ids.concat((getInternationalPrintsForCard(set, nr) || []).map(p =>
+                        String(p.set || '').toUpperCase() + '-' + String(p.number || '').toUpperCase().replace(/^0+(?=\w)/, '')));
+                } catch (_) { /* nur der eigene Druck */ }
+                schluessel = name + '|' + ids.filter(x => x && x.length > 2).sort()[0];
+            }
+            _pmKarteMerker.set(merk, schluessel);
+            return schluessel;
+        }
+        window._pmKarteSchluessel = _pmKarteSchluessel;
+
+        function _pmAggregiereDecks(matchingDecks, opts) {
+            opts = opts || {};
             const uniqueTournamentKeys = new Set(matchingDecks.map(deck => getPastMetaDeckTournamentKey(deck)));
             const uniqueTournamentCount = uniqueTournamentKeys.size;
 
@@ -1430,7 +1461,8 @@
                 });
             });
 
-            const aggregatedCardsRaw = aggregateCardStatsByDate(selectedRows).map(card => ({
+            const aggregatedCardsRaw = aggregateCardStatsByDate(selectedRows,
+                opts.jeKarte ? { schluessel: _pmKarteSchluessel } : undefined).map(card => ({
                 ...card,
                 card_count: parsePastMetaNumber(card.average_count_overall, 0),
                 decklist_count: parseInt(card.total_decks_in_archetype || totalDecklists || 1, 10) || 1,
@@ -1438,7 +1470,7 @@
                 deck_count: parseInt(card.deck_count || card.deck_inclusion_count || 0, 10) || 0,
                 max_count: parseInt(card.max_count || 0, 10) || 0
             }));
-            const aggregatedCards = deduplicateCards(aggregatedCardsRaw);
+            const aggregatedCards = opts.jeKarte ? aggregatedCardsRaw : deduplicateCards(aggregatedCardsRaw);
             return {
                 aggregatedCards,
                 selectedRows,

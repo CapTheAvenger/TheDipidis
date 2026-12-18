@@ -1,7 +1,7 @@
 {
  "_meta": {
   "title": "Letztes Major — Teams zum Nachbauen",
-  "erzeugt_am": "2026-12-15",
+  "erzeugt_am": "2026-12-18",
   "quelle": "https://victoryroad.pro/2027-season-calendar/",
   "quelle_pastes": "https://www.vrpastes.com/",
   "tiefe": 32,
@@ -17,13 +17,4285 @@
     "mit_replica_code": 0,
     "mit_ots": 165,
     "gezogen": 32
+   },
+   {
+    "name": "Hong Kong Premier Ball League Wan Chai",
+    "url": "https://victoryroad.pro/2027-hong-kong-pbl/",
+    "beginn": "2026-12-05",
+    "ende": "2026-12-05",
+    "format": "M-C CTS (Swiss) OTS (Top Cut)",
+    "sieger": "Ng Shiu Chung",
+    "platzierungen_gesamt": 18,
+    "mit_replica_code": 0,
+    "mit_ots": 18,
+    "gezogen": 18
    }
   ],
-  "team_count": 32,
+  "team_count": 50,
   "hat_ev": false,
   "hinweis": "Open Team Lists fuehren keine EVs und IVs. Art, Item, Faehigkeit, Attacken und Wesen stehen so da, wie sie gespielt wurden; die Verteilung der Fleisspunkte nicht."
  },
  "teams": [
+  {
+   "turnier": "Hong Kong Premier Ball League Wan Chai",
+   "turnier_url": "https://victoryroad.pro/2027-hong-kong-pbl/",
+   "turnier_datum": "2026-12-05",
+   "platz": 1,
+   "swiss": "4-1",
+   "trainer": "Ng Shiu Chung",
+   "trainer_tag": "Ng Shiu Chung",
+   "preis": "2027 Worlds",
+   "replica_code": "",
+   "ots_url": "https://www.vrpastes.com/ZdeXv6dX",
+   "paste_id": "ZdeXv6dX",
+   "team_name": "Ng Shiu Chung's 2027 Hong Kong Premier Ball League OTS",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Charizard Mega Y",
+    "Rhyperior",
+    "Incineroar",
+    "Farigiraf",
+    "Sylveon",
+    "Venusaur"
+   ],
+   "pokemon": [
+    {
+     "name": "Venusaur",
+     "name_de": "Bisaflor",
+     "item": "Focus Sash",
+     "item_de": "Fokusgurt",
+     "ability": "Chlorophyll",
+     "ability_de": "Chlorophyll",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Leaf Storm",
+      "Sludge Bomb",
+      "Sleep Powder",
+      "Protect"
+     ],
+     "moves_de": [
+      "Blättersturm",
+      "Matschbombe",
+      "Schlafpuder",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Grass",
+      "Poison"
+     ],
+     "base_stats": {
+      "hp": 80,
+      "atk": 82,
+      "def": 83,
+      "spa": 100,
+      "spd": 100,
+      "spe": 80
+     },
+     "evs": ""
+    },
+    {
+     "name": "Charizard",
+     "name_de": "Glurak",
+     "item": "Charizardite Y",
+     "item_de": "Gluraknit Y",
+     "ability": "Blaze",
+     "ability_de": "Großbrand",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Heat Wave",
+      "Weather Ball",
+      "Ancient Power",
+      "Protect"
+     ],
+     "moves_de": [
+      "Hitzewelle",
+      "Meteorologe",
+      "Antik-Kraft",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fire",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 78,
+      "atk": 84,
+      "def": 78,
+      "spa": 109,
+      "spd": 85,
+      "spe": 100
+     },
+     "evs": ""
+    },
+    {
+     "name": "Sylveon",
+     "name_de": "Feelinara",
+     "item": "Fairy Feather",
+     "item_de": "Feendaune",
+     "ability": "Pixilate",
+     "ability_de": "Feenschicht",
+     "nature": "Quiet",
+     "nature_de": "Ruhig",
+     "moves": [
+      "Hyper Voice",
+      "Hyper Beam",
+      "Yawn",
+      "Detect"
+     ],
+     "moves_de": [
+      "Schallwelle",
+      "Hyperstrahl",
+      "Gähner",
+      "Scanner"
+     ],
+     "typen": [
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 65,
+      "def": 65,
+      "spa": 110,
+      "spd": 130,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Farigiraf",
+     "name_de": "Farigiraf",
+     "item": "Sitrus Berry",
+     "item_de": "Tsitrubeere",
+     "ability": "Armor Tail",
+     "ability_de": "Schweifrüstung",
+     "nature": "Calm",
+     "nature_de": "Still",
+     "moves": [
+      "Psychic",
+      "Helping Hand",
+      "Protect",
+      "Trick Room"
+     ],
+     "moves_de": [
+      "Psychokinese",
+      "Rechte Hand",
+      "Schutzschild",
+      "Bizarroraum"
+     ],
+     "typen": [
+      "Normal",
+      "Psychic"
+     ],
+     "base_stats": {
+      "hp": 120,
+      "atk": 90,
+      "def": 70,
+      "spa": 110,
+      "spd": 70,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Incineroar",
+     "name_de": "Fuegro",
+     "item": "Chople Berry",
+     "item_de": "Rospelbeere",
+     "ability": "Intimidate",
+     "ability_de": "Bedroher",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Flare Blitz",
+      "Darkest Lariat",
+      "Fake Out",
+      "Parting Shot"
+     ],
+     "moves_de": [
+      "Flammenblitz",
+      "Dark Lariat",
+      "Mogelhieb",
+      "Abgangstirade"
+     ],
+     "typen": [
+      "Fire",
+      "Dark"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 115,
+      "def": 90,
+      "spa": 80,
+      "spd": 90,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Rhyperior",
+     "name_de": "Rihornior",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Solid Rock",
+     "ability_de": "Felskern",
+     "nature": "Brave",
+     "nature_de": "Mutig",
+     "moves": [
+      "High Horsepower",
+      "Rock Slide",
+      "Rock Wrecker",
+      "Protect"
+     ],
+     "moves_de": [
+      "Pferdestärke",
+      "Steinhagel",
+      "Felswerfer",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Ground",
+      "Rock"
+     ],
+     "base_stats": {
+      "hp": 115,
+      "atk": 140,
+      "def": 130,
+      "spa": 55,
+      "spd": 55,
+      "spe": 40
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 1
+  },
+  {
+   "turnier": "Hong Kong Premier Ball League Wan Chai",
+   "turnier_url": "https://victoryroad.pro/2027-hong-kong-pbl/",
+   "turnier_datum": "2026-12-05",
+   "platz": 1,
+   "swiss": "–",
+   "trainer": "Chit Long T.",
+   "trainer_tag": "",
+   "preis": "2027 Worlds",
+   "replica_code": "",
+   "ots_url": "https://www.vrpastes.com/Jyz7dq1r",
+   "paste_id": "Jyz7dq1r",
+   "team_name": "鄧哲朗's 2027 Hong Kong Premier Ball League OTS",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Raichu Mega X",
+    "Golisopod Mega",
+    "Sneasler",
+    "Archaludon",
+    "Pelipper",
+    "Basculegion F"
+   ],
+   "pokemon": [
+    {
+     "name": "Golisopod",
+     "name_de": "Tectass",
+     "item": "Golisopite",
+     "item_de": "Tectassnit",
+     "ability": "Emergency Exit",
+     "ability_de": "Rückzug",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Protect",
+      "Leech Life",
+      "Sucker Punch",
+      "Iron Head"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Blutsauger",
+      "Tiefschlag",
+      "Eisenschädel"
+     ],
+     "typen": [
+      "Bug",
+      "Water"
+     ],
+     "base_stats": {
+      "hp": 75,
+      "atk": 125,
+      "def": 140,
+      "spa": 60,
+      "spd": 90,
+      "spe": 40
+     },
+     "evs": ""
+    },
+    {
+     "name": "Raichu",
+     "name_de": "Raichu",
+     "item": "Raichunite X",
+     "item_de": "Raichunit X",
+     "ability": "Lightning Rod",
+     "ability_de": "Blitzfänger",
+     "nature": "Jolly",
+     "nature_de": "Froh",
+     "moves": [
+      "Volt Tackle",
+      "Volt Switch",
+      "Fake Out",
+      "Feint"
+     ],
+     "moves_de": [
+      "Volttackle",
+      "Voltwechsel",
+      "Mogelhieb",
+      "Offenlegung"
+     ],
+     "typen": [
+      "Electric"
+     ],
+     "base_stats": {
+      "hp": 60,
+      "atk": 90,
+      "def": 55,
+      "spa": 90,
+      "spd": 80,
+      "spe": 110
+     },
+     "evs": ""
+    },
+    {
+     "name": "Sneasler",
+     "name_de": "Snieboss",
+     "item": "Electric Seed",
+     "item_de": "Elektro-Samen",
+     "ability": "Unburden",
+     "ability_de": "Entlastung",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Poison Jab",
+      "Close Combat",
+      "Fake Out",
+      "Acrobatics"
+     ],
+     "moves_de": [
+      "Gifthieb",
+      "Nahkampf",
+      "Mogelhieb",
+      "Akrobatik"
+     ],
+     "typen": [
+      "Fighting",
+      "Poison"
+     ],
+     "base_stats": {
+      "hp": 80,
+      "atk": 130,
+      "def": 60,
+      "spa": 40,
+      "spd": 80,
+      "spe": 120
+     },
+     "evs": ""
+    },
+    {
+     "name": "Basculegion-F",
+     "name_de": "Salmagnis [Weiblich]",
+     "item": "Focus Sash",
+     "item_de": "Fokusgurt",
+     "ability": "Swift Swim",
+     "ability_de": "Wassertempo",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Protect",
+      "Shadow Ball",
+      "Muddy Water",
+      "Ice Beam"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Spukball",
+      "Lehmbrühe",
+      "Eisstrahl"
+     ],
+     "typen": [
+      "Water",
+      "Ghost"
+     ],
+     "base_stats": {
+      "hp": 120,
+      "atk": 92,
+      "def": 65,
+      "spa": 100,
+      "spd": 75,
+      "spe": 78
+     },
+     "evs": ""
+    },
+    {
+     "name": "Archaludon",
+     "name_de": "Briduradon",
+     "item": "Leftovers",
+     "item_de": "Überreste",
+     "ability": "Stamina",
+     "ability_de": "Zähigkeit",
+     "nature": "Calm",
+     "nature_de": "Still",
+     "moves": [
+      "Protect",
+      "Snarl",
+      "Dragon Pulse",
+      "Electro Shot"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Standpauke",
+      "Drachenpuls",
+      "Stromstrahl"
+     ],
+     "typen": [
+      "Steel",
+      "Dragon"
+     ],
+     "base_stats": {
+      "hp": 90,
+      "atk": 105,
+      "def": 130,
+      "spa": 125,
+      "spd": 65,
+      "spe": 85
+     },
+     "evs": ""
+    },
+    {
+     "name": "Pelipper",
+     "name_de": "Pelipper",
+     "item": "Damp Rock",
+     "item_de": "Nassbrocken",
+     "ability": "Drizzle",
+     "ability_de": "Niesel",
+     "nature": "Bold",
+     "nature_de": "Kühn",
+     "moves": [
+      "Wide Guard",
+      "Hurricane",
+      "Weather Ball",
+      "Helping Hand"
+     ],
+     "moves_de": [
+      "Rundumschutz",
+      "Orkan",
+      "Meteorologe",
+      "Rechte Hand"
+     ],
+     "typen": [
+      "Water",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 60,
+      "atk": 50,
+      "def": 100,
+      "spa": 95,
+      "spd": 70,
+      "spe": 65
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 2
+  },
+  {
+   "turnier": "Hong Kong Premier Ball League Wan Chai",
+   "turnier_url": "https://victoryroad.pro/2027-hong-kong-pbl/",
+   "turnier_datum": "2026-12-05",
+   "platz": 2,
+   "swiss": "4-1",
+   "trainer": "Fu Chi Yuen",
+   "trainer_tag": "Fu Chi Yuen",
+   "preis": "2027 Worlds",
+   "replica_code": "",
+   "ots_url": "https://www.vrpastes.com/Hif5RHXB",
+   "paste_id": "Hif5RHXB",
+   "team_name": "符致遠's 2027 Hong Kong Premier Ball League OTS",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Raichu Mega Y",
+    "Camerupt Mega",
+    "Incineroar",
+    "Farigiraf",
+    "Sylveon",
+    "Rillaboom"
+   ],
+   "pokemon": [
+    {
+     "name": "Raichu",
+     "name_de": "Raichu",
+     "item": "Raichunite Y",
+     "item_de": "Raichunit Y",
+     "ability": "Lightning Rod",
+     "ability_de": "Blitzfänger",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Zap Cannon",
+      "Protect",
+      "Fake Out",
+      "Focus Blast"
+     ],
+     "moves_de": [
+      "Blitzkanone",
+      "Schutzschild",
+      "Mogelhieb",
+      "Fokusstoß"
+     ],
+     "typen": [
+      "Electric"
+     ],
+     "base_stats": {
+      "hp": 60,
+      "atk": 90,
+      "def": 55,
+      "spa": 90,
+      "spd": 80,
+      "spe": 110
+     },
+     "evs": ""
+    },
+    {
+     "name": "Camerupt",
+     "name_de": "Camerupt",
+     "item": "Cameruptite",
+     "item_de": "Cameruptnit",
+     "ability": "Solid Rock",
+     "ability_de": "Felskern",
+     "nature": "Quiet",
+     "nature_de": "Ruhig",
+     "moves": [
+      "Heat Wave",
+      "Protect",
+      "Ancient Power",
+      "Earth Power"
+     ],
+     "moves_de": [
+      "Hitzewelle",
+      "Schutzschild",
+      "Antik-Kraft",
+      "Erdkräfte"
+     ],
+     "typen": [
+      "Fire",
+      "Ground"
+     ],
+     "base_stats": {
+      "hp": 70,
+      "atk": 100,
+      "def": 70,
+      "spa": 105,
+      "spd": 75,
+      "spe": 40
+     },
+     "evs": ""
+    },
+    {
+     "name": "Farigiraf",
+     "name_de": "Farigiraf",
+     "item": "Sitrus Berry",
+     "item_de": "Tsitrubeere",
+     "ability": "Armor Tail",
+     "ability_de": "Schweifrüstung",
+     "nature": "Bold",
+     "nature_de": "Kühn",
+     "moves": [
+      "Psychic",
+      "Protect",
+      "Helping Hand",
+      "Trick Room"
+     ],
+     "moves_de": [
+      "Psychokinese",
+      "Schutzschild",
+      "Rechte Hand",
+      "Bizarroraum"
+     ],
+     "typen": [
+      "Normal",
+      "Psychic"
+     ],
+     "base_stats": {
+      "hp": 120,
+      "atk": 90,
+      "def": 70,
+      "spa": 110,
+      "spd": 70,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Incineroar",
+     "name_de": "Fuegro",
+     "item": "Charcoal",
+     "item_de": "Holzkohle",
+     "ability": "Intimidate",
+     "ability_de": "Bedroher",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Flare Blitz",
+      "Fake Out",
+      "Darkest Lariat",
+      "Parting Shot"
+     ],
+     "moves_de": [
+      "Flammenblitz",
+      "Mogelhieb",
+      "Dark Lariat",
+      "Abgangstirade"
+     ],
+     "typen": [
+      "Fire",
+      "Dark"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 115,
+      "def": 90,
+      "spa": 80,
+      "spd": 90,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Sylveon",
+     "name_de": "Feelinara",
+     "item": "Fairy Feather",
+     "item_de": "Feendaune",
+     "ability": "Pixilate",
+     "ability_de": "Feenschicht",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Hyper Voice",
+      "Detect",
+      "Calm Mind",
+      "Moonblast"
+     ],
+     "moves_de": [
+      "Schallwelle",
+      "Scanner",
+      "Gedankengut",
+      "Mondgewalt"
+     ],
+     "typen": [
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 65,
+      "def": 65,
+      "spa": 110,
+      "spd": 130,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Rillaboom",
+     "name_de": "Gortrom",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Grassy Surge",
+     "ability_de": "Gras-Erzeuger",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Grassy Glide",
+      "Fake Out",
+      "U-turn",
+      "Wood Hammer"
+     ],
+     "moves_de": [
+      "Grasrutsche",
+      "Mogelhieb",
+      "Kehrtwende",
+      "Holzhammer"
+     ],
+     "typen": [
+      "Grass"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 125,
+      "def": 90,
+      "spa": 60,
+      "spd": 70,
+      "spe": 85
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 3
+  },
+  {
+   "turnier": "Hong Kong Premier Ball League Wan Chai",
+   "turnier_url": "https://victoryroad.pro/2027-hong-kong-pbl/",
+   "turnier_datum": "2026-12-05",
+   "platz": 2,
+   "swiss": "–",
+   "trainer": "Po Nei L.",
+   "trainer_tag": "",
+   "preis": "2027 Worlds",
+   "replica_code": "",
+   "ots_url": "https://www.vrpastes.com/Mk9cblkq",
+   "paste_id": "Mk9cblkq",
+   "team_name": "黎寶妮's 2027 Hong Kong Premier Ball League OTS",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Salamence Mega",
+    "Whimsicott",
+    "Tyranitar",
+    "Excadrill",
+    "Sneasler",
+    "Indeedee"
+   ],
+   "pokemon": [
+    {
+     "name": "Tyranitar",
+     "name_de": "Despotar",
+     "item": "Chople Berry",
+     "item_de": "Rospelbeere",
+     "ability": "Sand Stream",
+     "ability_de": "Sandsturm",
+     "nature": "Jolly",
+     "nature_de": "Froh",
+     "moves": [
+      "Rock Slide",
+      "Knock Off",
+      "Protect",
+      "Low Kick"
+     ],
+     "moves_de": [
+      "Steinhagel",
+      "Abschlag",
+      "Schutzschild",
+      "Fußkick"
+     ],
+     "typen": [
+      "Rock",
+      "Dark"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 134,
+      "def": 110,
+      "spa": 95,
+      "spd": 100,
+      "spe": 61
+     },
+     "evs": ""
+    },
+    {
+     "name": "Salamence",
+     "name_de": "Brutalanda",
+     "item": "Salamencite",
+     "item_de": "Brutalandanit",
+     "ability": "Intimidate",
+     "ability_de": "Bedroher",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Hyper Voice",
+      "Flamethrower",
+      "Protect",
+      "Draco Meteor"
+     ],
+     "moves_de": [
+      "Schallwelle",
+      "Flammenwurf",
+      "Schutzschild",
+      "Draco Meteor"
+     ],
+     "typen": [
+      "Dragon",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 135,
+      "def": 80,
+      "spa": 110,
+      "spd": 80,
+      "spe": 100
+     },
+     "evs": ""
+    },
+    {
+     "name": "Excadrill",
+     "name_de": "Stalobor",
+     "item": "Focus Sash",
+     "item_de": "Fokusgurt",
+     "ability": "Sand Rush",
+     "ability_de": "Sandscharrer",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Protect",
+      "High Horsepower",
+      "Rock Slide",
+      "Iron Head"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Pferdestärke",
+      "Steinhagel",
+      "Eisenschädel"
+     ],
+     "typen": [
+      "Ground",
+      "Steel"
+     ],
+     "base_stats": {
+      "hp": 110,
+      "atk": 135,
+      "def": 60,
+      "spa": 50,
+      "spd": 65,
+      "spe": 88
+     },
+     "evs": ""
+    },
+    {
+     "name": "Whimsicott",
+     "name_de": "Elfun",
+     "item": "Coba Berry",
+     "item_de": "Kobabeere",
+     "ability": "Prankster",
+     "ability_de": "Strolch",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Tailwind",
+      "Energy Ball",
+      "Protect",
+      "Helping Hand"
+     ],
+     "moves_de": [
+      "Rückenwind",
+      "Energieball",
+      "Schutzschild",
+      "Rechte Hand"
+     ],
+     "typen": [
+      "Grass",
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 60,
+      "atk": 67,
+      "def": 85,
+      "spa": 77,
+      "spd": 75,
+      "spe": 116
+     },
+     "evs": ""
+    },
+    {
+     "name": "Indeedee",
+     "name_de": "Servol",
+     "item": "Choice Scarf",
+     "item_de": "Wahlschal",
+     "ability": "Psychic Surge",
+     "ability_de": "Psycho-Erzeuger",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Expanding Force",
+      "Mystical Fire",
+      "Trick",
+      "Psychic"
+     ],
+     "moves_de": [
+      "Flächenmacht",
+      "Magieflamme",
+      "Trickbetrug",
+      "Psychokinese"
+     ],
+     "typen": [
+      "Psychic",
+      "Normal"
+     ],
+     "base_stats": {
+      "hp": 60,
+      "atk": 65,
+      "def": 55,
+      "spa": 105,
+      "spd": 95,
+      "spe": 95
+     },
+     "evs": ""
+    },
+    {
+     "name": "Sneasler",
+     "name_de": "Snieboss",
+     "item": "Psychic Seed",
+     "item_de": "Psycho-Samen",
+     "ability": "Unburden",
+     "ability_de": "Entlastung",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Dire Claw",
+      "Protect",
+      "Close Combat",
+      "Throat Chop"
+     ],
+     "moves_de": [
+      "Unheilsklauen",
+      "Schutzschild",
+      "Nahkampf",
+      "Neck Strike"
+     ],
+     "typen": [
+      "Fighting",
+      "Poison"
+     ],
+     "base_stats": {
+      "hp": 80,
+      "atk": 130,
+      "def": 60,
+      "spa": 40,
+      "spd": 80,
+      "spe": 120
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 4
+  },
+  {
+   "turnier": "Hong Kong Premier Ball League Wan Chai",
+   "turnier_url": "https://victoryroad.pro/2027-hong-kong-pbl/",
+   "turnier_datum": "2026-12-05",
+   "platz": 3,
+   "swiss": "4-1",
+   "trainer": "Edward Fan",
+   "trainer_tag": "",
+   "preis": "2027 Worlds",
+   "replica_code": "",
+   "ots_url": "https://www.vrpastes.com/M03tqVnN",
+   "paste_id": "M03tqVnN",
+   "team_name": "Fan Edward Z's 2027 Hong Kong Premier Ball League OTS",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Charizard Mega Y",
+    "Garchomp",
+    "Incineroar",
+    "Toxapex",
+    "Sylveon",
+    "Venusaur"
+   ],
+   "pokemon": [
+    {
+     "name": "Sylveon",
+     "name_de": "Feelinara",
+     "item": "Fairy Feather",
+     "item_de": "Feendaune",
+     "ability": "Pixilate",
+     "ability_de": "Feenschicht",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Detect",
+      "Hyper Voice",
+      "Quick Attack",
+      "Yawn"
+     ],
+     "moves_de": [
+      "Scanner",
+      "Schallwelle",
+      "Ruckzuckhieb",
+      "Gähner"
+     ],
+     "typen": [
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 65,
+      "def": 65,
+      "spa": 110,
+      "spd": 130,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Venusaur",
+     "name_de": "Bisaflor",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Chlorophyll",
+     "ability_de": "Chlorophyll",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Protect",
+      "Leaf Storm",
+      "Sludge Bomb",
+      "Earth Power"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Blättersturm",
+      "Matschbombe",
+      "Erdkräfte"
+     ],
+     "typen": [
+      "Grass",
+      "Poison"
+     ],
+     "base_stats": {
+      "hp": 80,
+      "atk": 82,
+      "def": 83,
+      "spa": 100,
+      "spd": 100,
+      "spe": 80
+     },
+     "evs": ""
+    },
+    {
+     "name": "Garchomp",
+     "name_de": "Knakrack",
+     "item": "Choice Scarf",
+     "item_de": "Wahlschal",
+     "ability": "Rough Skin",
+     "ability_de": "Rauhaut",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Dragon Claw",
+      "Earthquake",
+      "Rock Slide",
+      "Stomping Tantrum"
+     ],
+     "moves_de": [
+      "Drachenklaue",
+      "Erdbeben",
+      "Steinhagel",
+      "Fruststampfer"
+     ],
+     "typen": [
+      "Dragon",
+      "Ground"
+     ],
+     "base_stats": {
+      "hp": 108,
+      "atk": 130,
+      "def": 95,
+      "spa": 80,
+      "spd": 85,
+      "spe": 102
+     },
+     "evs": ""
+    },
+    {
+     "name": "Incineroar",
+     "name_de": "Fuegro",
+     "item": "Sitrus Berry",
+     "item_de": "Tsitrubeere",
+     "ability": "Intimidate",
+     "ability_de": "Bedroher",
+     "nature": "Impish",
+     "nature_de": "Pfiffig",
+     "moves": [
+      "Protect",
+      "Flare Blitz",
+      "Parting Shot",
+      "Fake Out"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Flammenblitz",
+      "Abgangstirade",
+      "Mogelhieb"
+     ],
+     "typen": [
+      "Fire",
+      "Dark"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 115,
+      "def": 90,
+      "spa": 80,
+      "spd": 90,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Charizard",
+     "name_de": "Glurak",
+     "item": "Charizardite Y",
+     "item_de": "Gluraknit Y",
+     "ability": "Blaze",
+     "ability_de": "Großbrand",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Protect",
+      "Heat Wave",
+      "Weather Ball",
+      "Ancient Power"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Hitzewelle",
+      "Meteorologe",
+      "Antik-Kraft"
+     ],
+     "typen": [
+      "Fire",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 78,
+      "atk": 84,
+      "def": 78,
+      "spa": 109,
+      "spd": 85,
+      "spe": 100
+     },
+     "evs": ""
+    },
+    {
+     "name": "Toxapex",
+     "name_de": "Aggrostella",
+     "item": "Leftovers",
+     "item_de": "Überreste",
+     "ability": "Regenerator",
+     "ability_de": "Belebekraft",
+     "nature": "Relaxed",
+     "nature_de": "Locker",
+     "moves": [
+      "Baneful Bunker",
+      "Wide Guard",
+      "Toxic",
+      "Infestation"
+     ],
+     "moves_de": [
+      "Bunker",
+      "Rundumschutz",
+      "Toxin",
+      "Plage"
+     ],
+     "typen": [
+      "Poison",
+      "Water"
+     ],
+     "base_stats": {
+      "hp": 50,
+      "atk": 63,
+      "def": 152,
+      "spa": 53,
+      "spd": 142,
+      "spe": 35
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 5
+  },
+  {
+   "turnier": "Hong Kong Premier Ball League Wan Chai",
+   "turnier_url": "https://victoryroad.pro/2027-hong-kong-pbl/",
+   "turnier_datum": "2026-12-05",
+   "platz": 4,
+   "swiss": "4-1",
+   "trainer": "Angel Cheang",
+   "trainer_tag": "",
+   "preis": "2027 Worlds",
+   "replica_code": "",
+   "ots_url": "https://www.vrpastes.com/UpLbVgHT",
+   "paste_id": "UpLbVgHT",
+   "team_name": "鄭朗晴's 2027 Hong Kong Premier Ball League OTS",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Charizard Mega Y",
+    "Venusaur Mega",
+    "Grimmsnarl",
+    "Archaludon",
+    "Politoed",
+    "Runerigus"
+   ],
+   "pokemon": [
+    {
+     "name": "Grimmsnarl",
+     "name_de": "Olangaar",
+     "item": "Light Clay",
+     "item_de": "Lichtlehm",
+     "ability": "Prankster",
+     "ability_de": "Strolch",
+     "nature": "Impish",
+     "nature_de": "Pfiffig",
+     "moves": [
+      "Spirit Break",
+      "Parting Shot",
+      "Light Screen",
+      "Reflect"
+     ],
+     "moves_de": [
+      "Seelenbruch",
+      "Abgangstirade",
+      "Lichtschild",
+      "Reflektor"
+     ],
+     "typen": [
+      "Dark",
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 120,
+      "def": 65,
+      "spa": 95,
+      "spd": 75,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Venusaur",
+     "name_de": "Bisaflor",
+     "item": "Venusaurite",
+     "item_de": "Bisaflornit",
+     "ability": "Chlorophyll",
+     "ability_de": "Chlorophyll",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Giga Drain",
+      "Sludge Bomb",
+      "Sleep Powder",
+      "Earth Power"
+     ],
+     "moves_de": [
+      "Gigasauger",
+      "Matschbombe",
+      "Schlafpuder",
+      "Erdkräfte"
+     ],
+     "typen": [
+      "Grass",
+      "Poison"
+     ],
+     "base_stats": {
+      "hp": 80,
+      "atk": 82,
+      "def": 83,
+      "spa": 100,
+      "spd": 100,
+      "spe": 80
+     },
+     "evs": ""
+    },
+    {
+     "name": "Charizard",
+     "name_de": "Glurak",
+     "item": "Charizardite Y",
+     "item_de": "Gluraknit Y",
+     "ability": "Blaze",
+     "ability_de": "Großbrand",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Heat Wave",
+      "Weather Ball",
+      "Hurricane",
+      "Protect"
+     ],
+     "moves_de": [
+      "Hitzewelle",
+      "Meteorologe",
+      "Orkan",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fire",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 78,
+      "atk": 84,
+      "def": 78,
+      "spa": 109,
+      "spd": 85,
+      "spe": 100
+     },
+     "evs": ""
+    },
+    {
+     "name": "Runerigus",
+     "name_de": "Oghnatoll",
+     "item": "Sitrus Berry",
+     "item_de": "Tsitrubeere",
+     "ability": "Wandering Spirit",
+     "ability_de": "Rastlose Seele",
+     "nature": "Impish",
+     "nature_de": "Pfiffig",
+     "moves": [
+      "Earthquake",
+      "Will-O-Wisp",
+      "Trick Room",
+      "Poltergeist"
+     ],
+     "moves_de": [
+      "Erdbeben",
+      "Irrlicht",
+      "Bizarroraum",
+      "Poltergeist"
+     ],
+     "typen": [
+      "Ground",
+      "Ghost"
+     ],
+     "base_stats": {
+      "hp": 58,
+      "atk": 95,
+      "def": 145,
+      "spa": 50,
+      "spd": 105,
+      "spe": 30
+     },
+     "evs": ""
+    },
+    {
+     "name": "Archaludon",
+     "name_de": "Briduradon",
+     "item": "Leftovers",
+     "item_de": "Überreste",
+     "ability": "Stamina",
+     "ability_de": "Zähigkeit",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Electro Shot",
+      "Snarl",
+      "Dragon Pulse",
+      "Protect"
+     ],
+     "moves_de": [
+      "Stromstrahl",
+      "Standpauke",
+      "Drachenpuls",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Steel",
+      "Dragon"
+     ],
+     "base_stats": {
+      "hp": 90,
+      "atk": 105,
+      "def": 130,
+      "spa": 125,
+      "spd": 65,
+      "spe": 85
+     },
+     "evs": ""
+    },
+    {
+     "name": "Politoed",
+     "name_de": "Quaxo",
+     "item": "Mystic Water",
+     "item_de": "Zauberwasser",
+     "ability": "Drizzle",
+     "ability_de": "Niesel",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Muddy Water",
+      "Weather Ball",
+      "Ice Beam",
+      "Protect"
+     ],
+     "moves_de": [
+      "Lehmbrühe",
+      "Meteorologe",
+      "Eisstrahl",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Water"
+     ],
+     "base_stats": {
+      "hp": 90,
+      "atk": 75,
+      "def": 75,
+      "spa": 90,
+      "spd": 100,
+      "spe": 70
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 6
+  },
+  {
+   "turnier": "Hong Kong Premier Ball League Wan Chai",
+   "turnier_url": "https://victoryroad.pro/2027-hong-kong-pbl/",
+   "turnier_datum": "2026-12-05",
+   "platz": 5,
+   "swiss": "5-0",
+   "trainer": "Wong Siu Wah",
+   "trainer_tag": "",
+   "preis": "–",
+   "replica_code": "",
+   "ots_url": "https://www.vrpastes.com/vYERKh3p",
+   "paste_id": "vYERKh3p",
+   "team_name": "黃紹華's 2027 Hong Kong Premier Ball League OTS",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Camerupt Mega",
+    "Blastoise Mega",
+    "Armarouge",
+    "Indeedee F",
+    "Sneasler",
+    "Rillaboom"
+   ],
+   "pokemon": [
+    {
+     "name": "Armarouge",
+     "name_de": "Crimanzo",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Weak Armor",
+     "ability_de": "Bruchrüstung",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Armor Cannon",
+      "Expanding Force",
+      "Trick Room",
+      "Wide Guard"
+     ],
+     "moves_de": [
+      "Rüstungskanone",
+      "Flächenmacht",
+      "Bizarroraum",
+      "Rundumschutz"
+     ],
+     "typen": [
+      "Fire",
+      "Psychic"
+     ],
+     "base_stats": {
+      "hp": 85,
+      "atk": 60,
+      "def": 100,
+      "spa": 125,
+      "spd": 80,
+      "spe": 75
+     },
+     "evs": ""
+    },
+    {
+     "name": "Camerupt",
+     "name_de": "Camerupt",
+     "item": "Cameruptite",
+     "item_de": "Cameruptnit",
+     "ability": "Solid Rock",
+     "ability_de": "Felskern",
+     "nature": "Quiet",
+     "nature_de": "Ruhig",
+     "moves": [
+      "Heat Wave",
+      "Ancient Power",
+      "Earth Power",
+      "Protect"
+     ],
+     "moves_de": [
+      "Hitzewelle",
+      "Antik-Kraft",
+      "Erdkräfte",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fire",
+      "Ground"
+     ],
+     "base_stats": {
+      "hp": 70,
+      "atk": 100,
+      "def": 70,
+      "spa": 105,
+      "spd": 75,
+      "spe": 40
+     },
+     "evs": ""
+    },
+    {
+     "name": "Blastoise",
+     "name_de": "Turtok",
+     "item": "Blastoisinite",
+     "item_de": "Turtoknit",
+     "ability": "Torrent",
+     "ability_de": "Sturzbach",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Water Spout",
+      "Terrain Pulse",
+      "Shell Smash",
+      "Protect"
+     ],
+     "moves_de": [
+      "Fontränen",
+      "Feldimpuls",
+      "Hausbruch",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Water"
+     ],
+     "base_stats": {
+      "hp": 79,
+      "atk": 83,
+      "def": 100,
+      "spa": 85,
+      "spd": 105,
+      "spe": 78
+     },
+     "evs": ""
+    },
+    {
+     "name": "Sneasler",
+     "name_de": "Snieboss",
+     "item": "White Herb",
+     "item_de": "Schlohkraut",
+     "ability": "Unburden",
+     "ability_de": "Entlastung",
+     "nature": "Jolly",
+     "nature_de": "Froh",
+     "moves": [
+      "Fake Out",
+      "Dire Claw",
+      "Close Combat",
+      "Throat Chop"
+     ],
+     "moves_de": [
+      "Mogelhieb",
+      "Unheilsklauen",
+      "Nahkampf",
+      "Neck Strike"
+     ],
+     "typen": [
+      "Fighting",
+      "Poison"
+     ],
+     "base_stats": {
+      "hp": 80,
+      "atk": 130,
+      "def": 60,
+      "spa": 40,
+      "spd": 80,
+      "spe": 120
+     },
+     "evs": ""
+    },
+    {
+     "name": "Indeedee-F",
+     "name_de": "Servol [Weiblich]",
+     "item": "Psychic Seed",
+     "item_de": "Psycho-Samen",
+     "ability": "Psychic Surge",
+     "ability_de": "Psycho-Erzeuger",
+     "nature": "Relaxed",
+     "nature_de": "Locker",
+     "moves": [
+      "Psychic",
+      "Follow Me",
+      "Helping Hand",
+      "Trick Room"
+     ],
+     "moves_de": [
+      "Psychokinese",
+      "Spotlight",
+      "Rechte Hand",
+      "Bizarroraum"
+     ],
+     "typen": [
+      "Psychic",
+      "Normal"
+     ],
+     "base_stats": {
+      "hp": 70,
+      "atk": 55,
+      "def": 65,
+      "spa": 95,
+      "spd": 105,
+      "spe": 85
+     },
+     "evs": ""
+    },
+    {
+     "name": "Rillaboom",
+     "name_de": "Gortrom",
+     "item": "Miracle Seed",
+     "item_de": "Wundersaat",
+     "ability": "Grassy Surge",
+     "ability_de": "Gras-Erzeuger",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Grassy Glide",
+      "Wood Hammer",
+      "High Horsepower",
+      "Fake Out"
+     ],
+     "moves_de": [
+      "Grasrutsche",
+      "Holzhammer",
+      "Pferdestärke",
+      "Mogelhieb"
+     ],
+     "typen": [
+      "Grass"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 125,
+      "def": 90,
+      "spa": 60,
+      "spd": 70,
+      "spe": 85
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 7
+  },
+  {
+   "turnier": "Hong Kong Premier Ball League Wan Chai",
+   "turnier_url": "https://victoryroad.pro/2027-hong-kong-pbl/",
+   "turnier_datum": "2026-12-05",
+   "platz": 6,
+   "swiss": "5-0",
+   "trainer": "Cheung Man Fung",
+   "trainer_tag": "Cheung Man Fung",
+   "preis": "–",
+   "replica_code": "",
+   "ots_url": "https://www.vrpastes.com/TjC9DFin",
+   "paste_id": "TjC9DFin",
+   "team_name": "張文豐's 2027 Hong Kong Premier Ball League OTS",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Charizard Mega Y",
+    "Floette Mega",
+    "Basculegion",
+    "Kingambit",
+    "Whimsicott",
+    "Garchomp"
+   ],
+   "pokemon": [
+    {
+     "name": "Charizard",
+     "name_de": "Glurak",
+     "item": "Charizardite Y",
+     "item_de": "Gluraknit Y",
+     "ability": "Solar Power",
+     "ability_de": "Solarkraft",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Weather Ball",
+      "Heat Wave",
+      "Solar Beam",
+      "Protect"
+     ],
+     "moves_de": [
+      "Meteorologe",
+      "Hitzewelle",
+      "Solarstrahl",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fire",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 78,
+      "atk": 84,
+      "def": 78,
+      "spa": 109,
+      "spd": 85,
+      "spe": 100
+     },
+     "evs": ""
+    },
+    {
+     "name": "Floette-Eternal",
+     "name_de": "Floette [Ewigblütler]",
+     "item": "Floettite",
+     "item_de": "Floetteonit",
+     "ability": "Flower Veil",
+     "ability_de": "Blütenhülle",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Moonblast",
+      "Dazzling Gleam",
+      "Sunny Day",
+      "Protect"
+     ],
+     "moves_de": [
+      "Mondgewalt",
+      "Zauberschein",
+      "Sonnentag",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 74,
+      "atk": 65,
+      "def": 67,
+      "spa": 125,
+      "spd": 128,
+      "spe": 92
+     },
+     "evs": ""
+    },
+    {
+     "name": "Whimsicott",
+     "name_de": "Elfun",
+     "item": "Focus Sash",
+     "item_de": "Fokusgurt",
+     "ability": "Prankster",
+     "ability_de": "Strolch",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Moonblast",
+      "Tailwind",
+      "Encore",
+      "Protect"
+     ],
+     "moves_de": [
+      "Mondgewalt",
+      "Rückenwind",
+      "Zugabe",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Grass",
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 60,
+      "atk": 67,
+      "def": 85,
+      "spa": 77,
+      "spd": 75,
+      "spe": 116
+     },
+     "evs": ""
+    },
+    {
+     "name": "Garchomp",
+     "name_de": "Knakrack",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Rough Skin",
+     "ability_de": "Rauhaut",
+     "nature": "Jolly",
+     "nature_de": "Froh",
+     "moves": [
+      "Dragon Claw",
+      "Earthquake",
+      "Rock Slide",
+      "Protect"
+     ],
+     "moves_de": [
+      "Drachenklaue",
+      "Erdbeben",
+      "Steinhagel",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Dragon",
+      "Ground"
+     ],
+     "base_stats": {
+      "hp": 108,
+      "atk": 130,
+      "def": 95,
+      "spa": 80,
+      "spd": 85,
+      "spe": 102
+     },
+     "evs": ""
+    },
+    {
+     "name": "Basculegion",
+     "name_de": "Salmagnis",
+     "item": "Mystic Water",
+     "item_de": "Zauberwasser",
+     "ability": "Adaptability",
+     "ability_de": "Anpassung",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Wave Crash",
+      "Last Respects",
+      "Aqua Jet",
+      "Protect"
+     ],
+     "moves_de": [
+      "Wellentackle",
+      "Letzte Ehre",
+      "Wasserdüse",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Water",
+      "Ghost"
+     ],
+     "base_stats": {
+      "hp": 120,
+      "atk": 112,
+      "def": 65,
+      "spa": 80,
+      "spd": 75,
+      "spe": 78
+     },
+     "evs": ""
+    },
+    {
+     "name": "Kingambit",
+     "name_de": "Gladimperio",
+     "item": "Chople Berry",
+     "item_de": "Rospelbeere",
+     "ability": "Defiant",
+     "ability_de": "Siegeswille",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Kowtow Cleave",
+      "Iron Head",
+      "Sucker Punch",
+      "Low Kick"
+     ],
+     "moves_de": [
+      "Kniefallspalter",
+      "Eisenschädel",
+      "Tiefschlag",
+      "Fußkick"
+     ],
+     "typen": [
+      "Dark",
+      "Steel"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 135,
+      "def": 120,
+      "spa": 60,
+      "spd": 85,
+      "spe": 50
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 8
+  },
+  {
+   "turnier": "Hong Kong Premier Ball League Wan Chai",
+   "turnier_url": "https://victoryroad.pro/2027-hong-kong-pbl/",
+   "turnier_datum": "2026-12-05",
+   "platz": 7,
+   "swiss": "4-1",
+   "trainer": "Lai Chi Ho",
+   "trainer_tag": "Lai Chi Ho",
+   "preis": "–",
+   "replica_code": "",
+   "ots_url": "https://www.vrpastes.com/3m5pDzXP",
+   "paste_id": "3m5pDzXP",
+   "team_name": "黎智皓's 2027 Hong Kong Premier Ball League OTS",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Charizard Mega Y",
+    "Metagross Mega",
+    "Clefable",
+    "Archaludon",
+    "Pelipper",
+    "Garchomp"
+   ],
+   "pokemon": [
+    {
+     "name": "Charizard",
+     "name_de": "Glurak",
+     "item": "Charizardite Y",
+     "item_de": "Gluraknit Y",
+     "ability": "Blaze",
+     "ability_de": "Großbrand",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Protect",
+      "Heat Wave",
+      "Weather Ball",
+      "Solar Beam"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Hitzewelle",
+      "Meteorologe",
+      "Solarstrahl"
+     ],
+     "typen": [
+      "Fire",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 78,
+      "atk": 84,
+      "def": 78,
+      "spa": 109,
+      "spd": 85,
+      "spe": 100
+     },
+     "evs": ""
+    },
+    {
+     "name": "Clefable",
+     "name_de": "Pixi",
+     "item": "Fairy Feather",
+     "item_de": "Feendaune",
+     "ability": "Unaware",
+     "ability_de": "Unkenntnis",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Protect",
+      "Moonblast",
+      "Follow Me",
+      "Light Screen"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Mondgewalt",
+      "Spotlight",
+      "Lichtschild"
+     ],
+     "typen": [
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 70,
+      "def": 73,
+      "spa": 95,
+      "spd": 90,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Garchomp",
+     "name_de": "Knakrack",
+     "item": "Choice Scarf",
+     "item_de": "Wahlschal",
+     "ability": "Rough Skin",
+     "ability_de": "Rauhaut",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Stomping Tantrum",
+      "Dragon Claw",
+      "Earthquake",
+      "Rock Slide"
+     ],
+     "moves_de": [
+      "Fruststampfer",
+      "Drachenklaue",
+      "Erdbeben",
+      "Steinhagel"
+     ],
+     "typen": [
+      "Dragon",
+      "Ground"
+     ],
+     "base_stats": {
+      "hp": 108,
+      "atk": 130,
+      "def": 95,
+      "spa": 80,
+      "spd": 85,
+      "spe": 102
+     },
+     "evs": ""
+    },
+    {
+     "name": "Metagross",
+     "name_de": "Metagross",
+     "item": "Metagrossite",
+     "item_de": "Metagrossnit",
+     "ability": "Clear Body",
+     "ability_de": "Neutraltorso",
+     "nature": "Jolly",
+     "nature_de": "Froh",
+     "moves": [
+      "Bullet Punch",
+      "Ice Punch",
+      "Psychic Fangs",
+      "Stomping Tantrum"
+     ],
+     "moves_de": [
+      "Patronenhieb",
+      "Eishieb",
+      "Psychobeißer",
+      "Fruststampfer"
+     ],
+     "typen": [
+      "Steel",
+      "Psychic"
+     ],
+     "base_stats": {
+      "hp": 80,
+      "atk": 135,
+      "def": 130,
+      "spa": 95,
+      "spd": 90,
+      "spe": 70
+     },
+     "evs": ""
+    },
+    {
+     "name": "Pelipper",
+     "name_de": "Pelipper",
+     "item": "Sitrus Berry",
+     "item_de": "Tsitrubeere",
+     "ability": "Drizzle",
+     "ability_de": "Niesel",
+     "nature": "Calm",
+     "nature_de": "Still",
+     "moves": [
+      "Weather Ball",
+      "Hurricane",
+      "Wide Guard",
+      "Tailwind"
+     ],
+     "moves_de": [
+      "Meteorologe",
+      "Orkan",
+      "Rundumschutz",
+      "Rückenwind"
+     ],
+     "typen": [
+      "Water",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 60,
+      "atk": 50,
+      "def": 100,
+      "spa": 95,
+      "spd": 70,
+      "spe": 65
+     },
+     "evs": ""
+    },
+    {
+     "name": "Archaludon",
+     "name_de": "Briduradon",
+     "item": "Leftovers",
+     "item_de": "Überreste",
+     "ability": "Stamina",
+     "ability_de": "Zähigkeit",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Protect",
+      "Electro Shot",
+      "Flash Cannon",
+      "Draco Meteor"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Stromstrahl",
+      "Lichtkanone",
+      "Draco Meteor"
+     ],
+     "typen": [
+      "Steel",
+      "Dragon"
+     ],
+     "base_stats": {
+      "hp": 90,
+      "atk": 105,
+      "def": 130,
+      "spa": 125,
+      "spd": 65,
+      "spe": 85
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 9
+  },
+  {
+   "turnier": "Hong Kong Premier Ball League Wan Chai",
+   "turnier_url": "https://victoryroad.pro/2027-hong-kong-pbl/",
+   "turnier_datum": "2026-12-05",
+   "platz": 8,
+   "swiss": "4-1",
+   "trainer": "Pan Si Ming",
+   "trainer_tag": "Pan Si Ming",
+   "preis": "–",
+   "replica_code": "",
+   "ots_url": "https://www.vrpastes.com/lwnQrct2",
+   "paste_id": "lwnQrct2",
+   "team_name": "SIMING PAN's 2027 Hong Kong Premier Ball League OTS",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Pyroar Mega",
+    "Garchomp Mega Z",
+    "Incineroar",
+    "Torkoal",
+    "Sylveon",
+    "Farigiraf"
+   ],
+   "pokemon": [
+    {
+     "name": "Pyroar-F",
+     "name_de": "Pyroleo",
+     "item": "Pyroarite",
+     "item_de": "Pyroleonit",
+     "ability": "Unnerve",
+     "ability_de": "Anspannung",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Heat Wave",
+      "Overheat",
+      "Solar Beam",
+      "Protect"
+     ],
+     "moves_de": [
+      "Hitzewelle",
+      "Hitzekoller",
+      "Solarstrahl",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fire",
+      "Normal"
+     ],
+     "base_stats": {
+      "hp": 86,
+      "atk": 68,
+      "def": 72,
+      "spa": 109,
+      "spd": 66,
+      "spe": 106
+     },
+     "evs": ""
+    },
+    {
+     "name": "Farigiraf",
+     "name_de": "Farigiraf",
+     "item": "Sitrus Berry",
+     "item_de": "Tsitrubeere",
+     "ability": "Armor Tail",
+     "ability_de": "Schweifrüstung",
+     "nature": "Sassy",
+     "nature_de": "Forsch",
+     "moves": [
+      "Psychic",
+      "Trick Room",
+      "Helping Hand",
+      "Protect"
+     ],
+     "moves_de": [
+      "Psychokinese",
+      "Bizarroraum",
+      "Rechte Hand",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Normal",
+      "Psychic"
+     ],
+     "base_stats": {
+      "hp": 120,
+      "atk": 90,
+      "def": 70,
+      "spa": 110,
+      "spd": 70,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Sylveon",
+     "name_de": "Feelinara",
+     "item": "Fairy Feather",
+     "item_de": "Feendaune",
+     "ability": "Pixilate",
+     "ability_de": "Feenschicht",
+     "nature": "Quiet",
+     "nature_de": "Ruhig",
+     "moves": [
+      "Hyper Voice",
+      "Hyper Beam",
+      "Moonblast",
+      "Detect"
+     ],
+     "moves_de": [
+      "Schallwelle",
+      "Hyperstrahl",
+      "Mondgewalt",
+      "Scanner"
+     ],
+     "typen": [
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 65,
+      "def": 65,
+      "spa": 110,
+      "spd": 130,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Torkoal",
+     "name_de": "Qurtel",
+     "item": "Charcoal",
+     "item_de": "Holzkohle",
+     "ability": "Drought",
+     "ability_de": "Dürre",
+     "nature": "Quiet",
+     "nature_de": "Ruhig",
+     "moves": [
+      "Eruption",
+      "Heat Wave",
+      "Helping Hand",
+      "Protect"
+     ],
+     "moves_de": [
+      "Eruption",
+      "Hitzewelle",
+      "Rechte Hand",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fire"
+     ],
+     "base_stats": {
+      "hp": 70,
+      "atk": 85,
+      "def": 140,
+      "spa": 85,
+      "spd": 70,
+      "spe": 20
+     },
+     "evs": ""
+    },
+    {
+     "name": "Incineroar",
+     "name_de": "Fuegro",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Intimidate",
+     "ability_de": "Bedroher",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Flare Blitz",
+      "Fake Out",
+      "Darkest Lariat",
+      "Close Combat"
+     ],
+     "moves_de": [
+      "Flammenblitz",
+      "Mogelhieb",
+      "Dark Lariat",
+      "Nahkampf"
+     ],
+     "typen": [
+      "Fire",
+      "Dark"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 115,
+      "def": 90,
+      "spa": 80,
+      "spd": 90,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Garchomp",
+     "name_de": "Knakrack",
+     "item": "Garchompite Z",
+     "item_de": "Knakracknit Z",
+     "ability": "Rough Skin",
+     "ability_de": "Rauhaut",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Draco Meteor",
+      "Earth Power",
+      "Power Gem",
+      "Protect"
+     ],
+     "moves_de": [
+      "Draco Meteor",
+      "Erdkräfte",
+      "Juwelenkraft",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Dragon",
+      "Ground"
+     ],
+     "base_stats": {
+      "hp": 108,
+      "atk": 130,
+      "def": 95,
+      "spa": 80,
+      "spd": 85,
+      "spe": 102
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 10
+  },
+  {
+   "turnier": "Hong Kong Premier Ball League Wan Chai",
+   "turnier_url": "https://victoryroad.pro/2027-hong-kong-pbl/",
+   "turnier_datum": "2026-12-05",
+   "platz": 9,
+   "swiss": "4-1",
+   "trainer": "Wang Bingjie",
+   "trainer_tag": "Wang Bingjie",
+   "preis": "–",
+   "replica_code": "",
+   "ots_url": "https://www.vrpastes.com/PVmW61aH",
+   "paste_id": "PVmW61aH",
+   "team_name": "Bingjie Wang's 2027 Hong Kong Premier Ball League OTS",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Tyranitar Mega",
+    "Staraptor Mega",
+    "Basculegion",
+    "Kingambit",
+    "Sylveon",
+    "Farigiraf"
+   ],
+   "pokemon": [
+    {
+     "name": "Staraptor",
+     "name_de": "Staraptor",
+     "item": "Staraptite",
+     "item_de": "Staraptornit",
+     "ability": "Intimidate",
+     "ability_de": "Bedroher",
+     "nature": "Jolly",
+     "nature_de": "Froh",
+     "moves": [
+      "Brave Bird",
+      "Close Combat",
+      "Tailwind",
+      "Protect"
+     ],
+     "moves_de": [
+      "Sturzflug",
+      "Nahkampf",
+      "Rückenwind",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Normal",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 85,
+      "atk": 120,
+      "def": 70,
+      "spa": 50,
+      "spd": 60,
+      "spe": 100
+     },
+     "evs": ""
+    },
+    {
+     "name": "Tyranitar",
+     "name_de": "Despotar",
+     "item": "Tyranitarite",
+     "item_de": "Despotarnit",
+     "ability": "Sand Stream",
+     "ability_de": "Sandsturm",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Rock Slide",
+      "Ice Punch",
+      "Knock Off",
+      "High Horsepower"
+     ],
+     "moves_de": [
+      "Steinhagel",
+      "Eishieb",
+      "Abschlag",
+      "Pferdestärke"
+     ],
+     "typen": [
+      "Rock",
+      "Dark"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 134,
+      "def": 110,
+      "spa": 95,
+      "spd": 100,
+      "spe": 61
+     },
+     "evs": ""
+    },
+    {
+     "name": "Farigiraf",
+     "name_de": "Farigiraf",
+     "item": "Sitrus Berry",
+     "item_de": "Tsitrubeere",
+     "ability": "Armor Tail",
+     "ability_de": "Schweifrüstung",
+     "nature": "Calm",
+     "nature_de": "Still",
+     "moves": [
+      "Psychic",
+      "Ally Switch",
+      "Helping Hand",
+      "Trick Room"
+     ],
+     "moves_de": [
+      "Psychokinese",
+      "Seitentausch",
+      "Rechte Hand",
+      "Bizarroraum"
+     ],
+     "typen": [
+      "Normal",
+      "Psychic"
+     ],
+     "base_stats": {
+      "hp": 120,
+      "atk": 90,
+      "def": 70,
+      "spa": 110,
+      "spd": 70,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Sylveon",
+     "name_de": "Feelinara",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Pixilate",
+     "ability_de": "Feenschicht",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Hyper Beam",
+      "Mystical Fire",
+      "Detect",
+      "Hyper Voice"
+     ],
+     "moves_de": [
+      "Hyperstrahl",
+      "Magieflamme",
+      "Scanner",
+      "Schallwelle"
+     ],
+     "typen": [
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 65,
+      "def": 65,
+      "spa": 110,
+      "spd": 130,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Kingambit",
+     "name_de": "Gladimperio",
+     "item": "Focus Sash",
+     "item_de": "Fokusgurt",
+     "ability": "Defiant",
+     "ability_de": "Siegeswille",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Kowtow Cleave",
+      "Low Kick",
+      "Iron Head",
+      "Sucker Punch"
+     ],
+     "moves_de": [
+      "Kniefallspalter",
+      "Fußkick",
+      "Eisenschädel",
+      "Tiefschlag"
+     ],
+     "typen": [
+      "Dark",
+      "Steel"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 135,
+      "def": 120,
+      "spa": 60,
+      "spd": 85,
+      "spe": 50
+     },
+     "evs": ""
+    },
+    {
+     "name": "Basculegion",
+     "name_de": "Salmagnis",
+     "item": "Choice Scarf",
+     "item_de": "Wahlschal",
+     "ability": "Adaptability",
+     "ability_de": "Anpassung",
+     "nature": "Jolly",
+     "nature_de": "Froh",
+     "moves": [
+      "Last Respects",
+      "Wave Crash",
+      "Aqua Jet",
+      "Flip Turn"
+     ],
+     "moves_de": [
+      "Letzte Ehre",
+      "Wellentackle",
+      "Wasserdüse",
+      "Rollwende"
+     ],
+     "typen": [
+      "Water",
+      "Ghost"
+     ],
+     "base_stats": {
+      "hp": 120,
+      "atk": 112,
+      "def": 65,
+      "spa": 80,
+      "spd": 75,
+      "spe": 78
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 11
+  },
+  {
+   "turnier": "Hong Kong Premier Ball League Wan Chai",
+   "turnier_url": "https://victoryroad.pro/2027-hong-kong-pbl/",
+   "turnier_datum": "2026-12-05",
+   "platz": 10,
+   "swiss": "4-1",
+   "trainer": "Wong Ngai Fai",
+   "trainer_tag": "",
+   "preis": "–",
+   "replica_code": "",
+   "ots_url": "https://www.vrpastes.com/hRqseQN2",
+   "paste_id": "hRqseQN2",
+   "team_name": "黃毅暉's 2027 Hong Kong Premier Ball League OTS",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Raichu Mega Y",
+    "Golisopod Mega",
+    "Incineroar",
+    "Basculegion F",
+    "Politoed",
+    "Rillaboom"
+   ],
+   "pokemon": [
+    {
+     "name": "Politoed",
+     "name_de": "Quaxo",
+     "item": "Rindo Berry",
+     "item_de": "Grindobeere",
+     "ability": "Drizzle",
+     "ability_de": "Niesel",
+     "nature": "Bold",
+     "nature_de": "Kühn",
+     "moves": [
+      "Weather Ball",
+      "Perish Song",
+      "Helping Hand",
+      "Protect"
+     ],
+     "moves_de": [
+      "Meteorologe",
+      "Abgesang",
+      "Rechte Hand",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Water"
+     ],
+     "base_stats": {
+      "hp": 90,
+      "atk": 75,
+      "def": 75,
+      "spa": 90,
+      "spd": 100,
+      "spe": 70
+     },
+     "evs": ""
+    },
+    {
+     "name": "Raichu",
+     "name_de": "Raichu",
+     "item": "Raichunite Y",
+     "item_de": "Raichunit Y",
+     "ability": "Lightning Rod",
+     "ability_de": "Blitzfänger",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Zap Cannon",
+      "Focus Blast",
+      "Encore",
+      "Protect"
+     ],
+     "moves_de": [
+      "Blitzkanone",
+      "Fokusstoß",
+      "Zugabe",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Electric"
+     ],
+     "base_stats": {
+      "hp": 60,
+      "atk": 90,
+      "def": 55,
+      "spa": 90,
+      "spd": 80,
+      "spe": 110
+     },
+     "evs": ""
+    },
+    {
+     "name": "Golisopod",
+     "name_de": "Tectass",
+     "item": "Golisopite",
+     "item_de": "Tectassnit",
+     "ability": "Emergency Exit",
+     "ability_de": "Rückzug",
+     "nature": "Brave",
+     "nature_de": "Mutig",
+     "moves": [
+      "U-turn",
+      "Iron Head",
+      "First Impression",
+      "Sucker Punch"
+     ],
+     "moves_de": [
+      "Kehrtwende",
+      "Eisenschädel",
+      "Überrumpler",
+      "Tiefschlag"
+     ],
+     "typen": [
+      "Bug",
+      "Water"
+     ],
+     "base_stats": {
+      "hp": 75,
+      "atk": 125,
+      "def": 140,
+      "spa": 60,
+      "spd": 90,
+      "spe": 40
+     },
+     "evs": ""
+    },
+    {
+     "name": "Rillaboom",
+     "name_de": "Gortrom",
+     "item": "Miracle Seed",
+     "item_de": "Wundersaat",
+     "ability": "Grassy Surge",
+     "ability_de": "Gras-Erzeuger",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Wood Hammer",
+      "Grassy Glide",
+      "Superpower",
+      "Fake Out"
+     ],
+     "moves_de": [
+      "Holzhammer",
+      "Grasrutsche",
+      "Kraftkoloss",
+      "Mogelhieb"
+     ],
+     "typen": [
+      "Grass"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 125,
+      "def": 90,
+      "spa": 60,
+      "spd": 70,
+      "spe": 85
+     },
+     "evs": ""
+    },
+    {
+     "name": "Incineroar",
+     "name_de": "Fuegro",
+     "item": "Sitrus Berry",
+     "item_de": "Tsitrubeere",
+     "ability": "Intimidate",
+     "ability_de": "Bedroher",
+     "nature": "Impish",
+     "nature_de": "Pfiffig",
+     "moves": [
+      "Flare Blitz",
+      "Darkest Lariat",
+      "Parting Shot",
+      "Fake Out"
+     ],
+     "moves_de": [
+      "Flammenblitz",
+      "Dark Lariat",
+      "Abgangstirade",
+      "Mogelhieb"
+     ],
+     "typen": [
+      "Fire",
+      "Dark"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 115,
+      "def": 90,
+      "spa": 80,
+      "spd": 90,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Basculegion-F",
+     "name_de": "Salmagnis [Weiblich]",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Swift Swim",
+     "ability_de": "Wassertempo",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Muddy Water",
+      "Shadow Ball",
+      "Ice Beam",
+      "Protect"
+     ],
+     "moves_de": [
+      "Lehmbrühe",
+      "Spukball",
+      "Eisstrahl",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Water",
+      "Ghost"
+     ],
+     "base_stats": {
+      "hp": 120,
+      "atk": 92,
+      "def": 65,
+      "spa": 100,
+      "spd": 75,
+      "spe": 78
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 12
+  },
+  {
+   "turnier": "Hong Kong Premier Ball League Wan Chai",
+   "turnier_url": "https://victoryroad.pro/2027-hong-kong-pbl/",
+   "turnier_datum": "2026-12-05",
+   "platz": 11,
+   "swiss": "4-1",
+   "trainer": "Ma Chun Yeung",
+   "trainer_tag": "Ma Chun Yeung",
+   "preis": "–",
+   "replica_code": "",
+   "ots_url": "https://www.vrpastes.com/YuOKcZFU",
+   "paste_id": "YuOKcZFU",
+   "team_name": "MA Chun Yeung's 2027 Hong Kong Premier Ball League OTS",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Charizard Mega Y",
+    "Metagross Mega",
+    "Clefable",
+    "Archaludon",
+    "Pelipper",
+    "Garchomp"
+   ],
+   "pokemon": [
+    {
+     "name": "Charizard",
+     "name_de": "Glurak",
+     "item": "Charizardite Y",
+     "item_de": "Gluraknit Y",
+     "ability": "Blaze",
+     "ability_de": "Großbrand",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Weather Ball",
+      "Heat Wave",
+      "Solar Beam",
+      "Protect"
+     ],
+     "moves_de": [
+      "Meteorologe",
+      "Hitzewelle",
+      "Solarstrahl",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fire",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 78,
+      "atk": 84,
+      "def": 78,
+      "spa": 109,
+      "spd": 85,
+      "spe": 100
+     },
+     "evs": ""
+    },
+    {
+     "name": "Metagross",
+     "name_de": "Metagross",
+     "item": "Metagrossite",
+     "item_de": "Metagrossnit",
+     "ability": "Clear Body",
+     "ability_de": "Neutraltorso",
+     "nature": "Jolly",
+     "nature_de": "Froh",
+     "moves": [
+      "Psychic Fangs",
+      "Bullet Punch",
+      "Ice Punch",
+      "Stomping Tantrum"
+     ],
+     "moves_de": [
+      "Psychobeißer",
+      "Patronenhieb",
+      "Eishieb",
+      "Fruststampfer"
+     ],
+     "typen": [
+      "Steel",
+      "Psychic"
+     ],
+     "base_stats": {
+      "hp": 80,
+      "atk": 135,
+      "def": 130,
+      "spa": 95,
+      "spd": 90,
+      "spe": 70
+     },
+     "evs": ""
+    },
+    {
+     "name": "Clefable",
+     "name_de": "Pixi",
+     "item": "Fairy Feather",
+     "item_de": "Feendaune",
+     "ability": "Unaware",
+     "ability_de": "Unkenntnis",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Moonblast",
+      "Follow Me",
+      "Light Screen",
+      "Protect"
+     ],
+     "moves_de": [
+      "Mondgewalt",
+      "Spotlight",
+      "Lichtschild",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 70,
+      "def": 73,
+      "spa": 95,
+      "spd": 90,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Garchomp",
+     "name_de": "Knakrack",
+     "item": "Choice Scarf",
+     "item_de": "Wahlschal",
+     "ability": "Rough Skin",
+     "ability_de": "Rauhaut",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Stomping Tantrum",
+      "Earthquake",
+      "Rock Slide",
+      "Dragon Claw"
+     ],
+     "moves_de": [
+      "Fruststampfer",
+      "Erdbeben",
+      "Steinhagel",
+      "Drachenklaue"
+     ],
+     "typen": [
+      "Dragon",
+      "Ground"
+     ],
+     "base_stats": {
+      "hp": 108,
+      "atk": 130,
+      "def": 95,
+      "spa": 80,
+      "spd": 85,
+      "spe": 102
+     },
+     "evs": ""
+    },
+    {
+     "name": "Archaludon",
+     "name_de": "Briduradon",
+     "item": "Leftovers",
+     "item_de": "Überreste",
+     "ability": "Stamina",
+     "ability_de": "Zähigkeit",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Electro Shot",
+      "Flash Cannon",
+      "Draco Meteor",
+      "Protect"
+     ],
+     "moves_de": [
+      "Stromstrahl",
+      "Lichtkanone",
+      "Draco Meteor",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Steel",
+      "Dragon"
+     ],
+     "base_stats": {
+      "hp": 90,
+      "atk": 105,
+      "def": 130,
+      "spa": 125,
+      "spd": 65,
+      "spe": 85
+     },
+     "evs": ""
+    },
+    {
+     "name": "Pelipper",
+     "name_de": "Pelipper",
+     "item": "Sitrus Berry",
+     "item_de": "Tsitrubeere",
+     "ability": "Drizzle",
+     "ability_de": "Niesel",
+     "nature": "Calm",
+     "nature_de": "Still",
+     "moves": [
+      "Hurricane",
+      "Weather Ball",
+      "Tailwind",
+      "Wide Guard"
+     ],
+     "moves_de": [
+      "Orkan",
+      "Meteorologe",
+      "Rückenwind",
+      "Rundumschutz"
+     ],
+     "typen": [
+      "Water",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 60,
+      "atk": 50,
+      "def": 100,
+      "spa": 95,
+      "spd": 70,
+      "spe": 65
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 13
+  },
+  {
+   "turnier": "Hong Kong Premier Ball League Wan Chai",
+   "turnier_url": "https://victoryroad.pro/2027-hong-kong-pbl/",
+   "turnier_datum": "2026-12-05",
+   "platz": 12,
+   "swiss": "4-1",
+   "trainer": "Li Lik Wang",
+   "trainer_tag": "",
+   "preis": "–",
+   "replica_code": "",
+   "ots_url": "https://www.vrpastes.com/vrcUm9II",
+   "paste_id": "vrcUm9II",
+   "team_name": "LI LIK WANG's 2027 Hong Kong Premier Ball League OTS",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Charizard Mega Y",
+    "Froslass Mega",
+    "Sneasler",
+    "Kingambit",
+    "Whimsicott",
+    "Garchomp"
+   ],
+   "pokemon": [
+    {
+     "name": "Charizard",
+     "name_de": "Glurak",
+     "item": "Charizardite Y",
+     "item_de": "Gluraknit Y",
+     "ability": "Blaze",
+     "ability_de": "Großbrand",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Protect",
+      "Weather Ball",
+      "Heat Wave",
+      "Solar Beam"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Meteorologe",
+      "Hitzewelle",
+      "Solarstrahl"
+     ],
+     "typen": [
+      "Fire",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 78,
+      "atk": 84,
+      "def": 78,
+      "spa": 109,
+      "spd": 85,
+      "spe": 100
+     },
+     "evs": ""
+    },
+    {
+     "name": "Garchomp",
+     "name_de": "Knakrack",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Rough Skin",
+     "ability_de": "Rauhaut",
+     "nature": "Jolly",
+     "nature_de": "Froh",
+     "moves": [
+      "Protect",
+      "Dragon Claw",
+      "Earthquake",
+      "Rock Slide"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Drachenklaue",
+      "Erdbeben",
+      "Steinhagel"
+     ],
+     "typen": [
+      "Dragon",
+      "Ground"
+     ],
+     "base_stats": {
+      "hp": 108,
+      "atk": 130,
+      "def": 95,
+      "spa": 80,
+      "spd": 85,
+      "spe": 102
+     },
+     "evs": ""
+    },
+    {
+     "name": "Kingambit",
+     "name_de": "Gladimperio",
+     "item": "Chople Berry",
+     "item_de": "Rospelbeere",
+     "ability": "Defiant",
+     "ability_de": "Siegeswille",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Kowtow Cleave",
+      "Sucker Punch",
+      "Iron Head",
+      "Low Kick"
+     ],
+     "moves_de": [
+      "Kniefallspalter",
+      "Tiefschlag",
+      "Eisenschädel",
+      "Fußkick"
+     ],
+     "typen": [
+      "Dark",
+      "Steel"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 135,
+      "def": 120,
+      "spa": 60,
+      "spd": 85,
+      "spe": 50
+     },
+     "evs": ""
+    },
+    {
+     "name": "Sneasler",
+     "name_de": "Snieboss",
+     "item": "White Herb",
+     "item_de": "Schlohkraut",
+     "ability": "Unburden",
+     "ability_de": "Entlastung",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Protect",
+      "Close Combat",
+      "Dire Claw",
+      "Rock Tomb"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Nahkampf",
+      "Unheilsklauen",
+      "Felsgrab"
+     ],
+     "typen": [
+      "Fighting",
+      "Poison"
+     ],
+     "base_stats": {
+      "hp": 80,
+      "atk": 130,
+      "def": 60,
+      "spa": 40,
+      "spd": 80,
+      "spe": 120
+     },
+     "evs": ""
+    },
+    {
+     "name": "Whimsicott",
+     "name_de": "Elfun",
+     "item": "Focus Sash",
+     "item_de": "Fokusgurt",
+     "ability": "Prankster",
+     "ability_de": "Strolch",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Protect",
+      "Tailwind",
+      "Moonblast",
+      "Encore"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Rückenwind",
+      "Mondgewalt",
+      "Zugabe"
+     ],
+     "typen": [
+      "Grass",
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 60,
+      "atk": 67,
+      "def": 85,
+      "spa": 77,
+      "spd": 75,
+      "spe": 116
+     },
+     "evs": ""
+    },
+    {
+     "name": "Froslass",
+     "name_de": "Frosdedje",
+     "item": "Froslassite",
+     "item_de": "Frosdedjenit",
+     "ability": "Cursed Body",
+     "ability_de": "Tastfluch",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Protect",
+      "Shadow Ball",
+      "Blizzard",
+      "Aurora Veil"
+     ],
+     "moves_de": [
+      "Schutzschild",
+      "Spukball",
+      "Blizzard",
+      "Auroraschleier"
+     ],
+     "typen": [
+      "Ice",
+      "Ghost"
+     ],
+     "base_stats": {
+      "hp": 70,
+      "atk": 80,
+      "def": 70,
+      "spa": 80,
+      "spd": 70,
+      "spe": 110
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 14
+  },
+  {
+   "turnier": "Hong Kong Premier Ball League Wan Chai",
+   "turnier_url": "https://victoryroad.pro/2027-hong-kong-pbl/",
+   "turnier_datum": "2026-12-05",
+   "platz": 13,
+   "swiss": "4-1",
+   "trainer": "Wong Wai Kin",
+   "trainer_tag": "",
+   "preis": "–",
+   "replica_code": "",
+   "ots_url": "https://www.vrpastes.com/67geErhV",
+   "paste_id": "67geErhV",
+   "team_name": "黃偉健's 2027 Hong Kong Premier Ball League OTS",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Metagross Mega",
+    "Garchomp Mega Z",
+    "Incineroar",
+    "Kingambit",
+    "Farigiraf",
+    "Rillaboom"
+   ],
+   "pokemon": [
+    {
+     "name": "Garchomp",
+     "name_de": "Knakrack",
+     "item": "Garchompite Z",
+     "item_de": "Knakracknit Z",
+     "ability": "Rough Skin",
+     "ability_de": "Rauhaut",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Dragon Pulse",
+      "Earth Power",
+      "Power Gem",
+      "Protect"
+     ],
+     "moves_de": [
+      "Drachenpuls",
+      "Erdkräfte",
+      "Juwelenkraft",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Dragon",
+      "Ground"
+     ],
+     "base_stats": {
+      "hp": 108,
+      "atk": 130,
+      "def": 95,
+      "spa": 80,
+      "spd": 85,
+      "spe": 102
+     },
+     "evs": ""
+    },
+    {
+     "name": "Metagross",
+     "name_de": "Metagross",
+     "item": "Metagrossite",
+     "item_de": "Metagrossnit",
+     "ability": "Clear Body",
+     "ability_de": "Neutraltorso",
+     "nature": "Jolly",
+     "nature_de": "Froh",
+     "moves": [
+      "Psychic Fangs",
+      "Rock Slide",
+      "Iron Head",
+      "Ice Punch"
+     ],
+     "moves_de": [
+      "Psychobeißer",
+      "Steinhagel",
+      "Eisenschädel",
+      "Eishieb"
+     ],
+     "typen": [
+      "Steel",
+      "Psychic"
+     ],
+     "base_stats": {
+      "hp": 80,
+      "atk": 135,
+      "def": 130,
+      "spa": 95,
+      "spd": 90,
+      "spe": 70
+     },
+     "evs": ""
+    },
+    {
+     "name": "Incineroar",
+     "name_de": "Fuegro",
+     "item": "Chople Berry",
+     "item_de": "Rospelbeere",
+     "ability": "Intimidate",
+     "ability_de": "Bedroher",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Fake Out",
+      "Flare Blitz",
+      "Close Combat",
+      "Darkest Lariat"
+     ],
+     "moves_de": [
+      "Mogelhieb",
+      "Flammenblitz",
+      "Nahkampf",
+      "Dark Lariat"
+     ],
+     "typen": [
+      "Fire",
+      "Dark"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 115,
+      "def": 90,
+      "spa": 80,
+      "spd": 90,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Rillaboom",
+     "name_de": "Gortrom",
+     "item": "Miracle Seed",
+     "item_de": "Wundersaat",
+     "ability": "Grassy Surge",
+     "ability_de": "Gras-Erzeuger",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Fake Out",
+      "Grassy Glide",
+      "Wood Hammer",
+      "High Horsepower"
+     ],
+     "moves_de": [
+      "Mogelhieb",
+      "Grasrutsche",
+      "Holzhammer",
+      "Pferdestärke"
+     ],
+     "typen": [
+      "Grass"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 125,
+      "def": 90,
+      "spa": 60,
+      "spd": 70,
+      "spe": 85
+     },
+     "evs": ""
+    },
+    {
+     "name": "Kingambit",
+     "name_de": "Gladimperio",
+     "item": "Life Orb",
+     "item_de": "Leben-Orb",
+     "ability": "Defiant",
+     "ability_de": "Siegeswille",
+     "nature": "Brave",
+     "nature_de": "Mutig",
+     "moves": [
+      "Kowtow Cleave",
+      "Sucker Punch",
+      "Low Kick",
+      "Iron Head"
+     ],
+     "moves_de": [
+      "Kniefallspalter",
+      "Tiefschlag",
+      "Fußkick",
+      "Eisenschädel"
+     ],
+     "typen": [
+      "Dark",
+      "Steel"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 135,
+      "def": 120,
+      "spa": 60,
+      "spd": 85,
+      "spe": 50
+     },
+     "evs": ""
+    },
+    {
+     "name": "Farigiraf",
+     "name_de": "Farigiraf",
+     "item": "Sitrus Berry",
+     "item_de": "Tsitrubeere",
+     "ability": "Armor Tail",
+     "ability_de": "Schweifrüstung",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Psychic",
+      "Trick Room",
+      "Protect",
+      "Hyper Voice"
+     ],
+     "moves_de": [
+      "Psychokinese",
+      "Bizarroraum",
+      "Schutzschild",
+      "Schallwelle"
+     ],
+     "typen": [
+      "Normal",
+      "Psychic"
+     ],
+     "base_stats": {
+      "hp": 120,
+      "atk": 90,
+      "def": 70,
+      "spa": 110,
+      "spd": 70,
+      "spe": 60
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 15
+  },
+  {
+   "turnier": "Hong Kong Premier Ball League Wan Chai",
+   "turnier_url": "https://victoryroad.pro/2027-hong-kong-pbl/",
+   "turnier_datum": "2026-12-05",
+   "platz": 14,
+   "swiss": "3-2",
+   "trainer": "Lam Ka King",
+   "trainer_tag": "",
+   "preis": "–",
+   "replica_code": "",
+   "ots_url": "https://www.vrpastes.com/qeDDxw1d",
+   "paste_id": "qeDDxw1d",
+   "team_name": "LAM KA KING's 2027 Hong Kong Premier Ball League OTS",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Metagross Mega",
+    "Goodra Hisui",
+    "Arcanine",
+    "Grimmsnarl",
+    "Politoed",
+    "Rillaboom"
+   ],
+   "pokemon": [
+    {
+     "name": "Grimmsnarl",
+     "name_de": "Olangaar",
+     "item": "Light Clay",
+     "item_de": "Lichtlehm",
+     "ability": "Prankster",
+     "ability_de": "Strolch",
+     "nature": "Careful",
+     "nature_de": "Sacht",
+     "moves": [
+      "Taunt",
+      "Parting Shot",
+      "Reflect",
+      "Light Screen"
+     ],
+     "moves_de": [
+      "Verhöhner",
+      "Abgangstirade",
+      "Reflektor",
+      "Lichtschild"
+     ],
+     "typen": [
+      "Dark",
+      "Fairy"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 120,
+      "def": 65,
+      "spa": 95,
+      "spd": 75,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Rillaboom",
+     "name_de": "Gortrom",
+     "item": "Grassy Seed",
+     "item_de": "Gras-Samen",
+     "ability": "Grassy Surge",
+     "ability_de": "Gras-Erzeuger",
+     "nature": "Careful",
+     "nature_de": "Sacht",
+     "moves": [
+      "High Horsepower",
+      "Wood Hammer",
+      "Grassy Glide",
+      "Fake Out"
+     ],
+     "moves_de": [
+      "Pferdestärke",
+      "Holzhammer",
+      "Grasrutsche",
+      "Mogelhieb"
+     ],
+     "typen": [
+      "Grass"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 125,
+      "def": 90,
+      "spa": 60,
+      "spd": 70,
+      "spe": 85
+     },
+     "evs": ""
+    },
+    {
+     "name": "Arcanine",
+     "name_de": "Arkani",
+     "item": "Choice Scarf",
+     "item_de": "Wahlschal",
+     "ability": "Intimidate",
+     "ability_de": "Bedroher",
+     "nature": "Jolly",
+     "nature_de": "Froh",
+     "moves": [
+      "Snarl",
+      "Close Combat",
+      "Flare Blitz",
+      "Will-O-Wisp"
+     ],
+     "moves_de": [
+      "Standpauke",
+      "Nahkampf",
+      "Flammenblitz",
+      "Irrlicht"
+     ],
+     "typen": [
+      "Fire"
+     ],
+     "base_stats": {
+      "hp": 90,
+      "atk": 110,
+      "def": 80,
+      "spa": 100,
+      "spd": 80,
+      "spe": 95
+     },
+     "evs": ""
+    },
+    {
+     "name": "Politoed",
+     "name_de": "Quaxo",
+     "item": "Sitrus Berry",
+     "item_de": "Tsitrubeere",
+     "ability": "Drizzle",
+     "ability_de": "Niesel",
+     "nature": "Bold",
+     "nature_de": "Kühn",
+     "moves": [
+      "Weather Ball",
+      "Ice Beam",
+      "Encore",
+      "Protect"
+     ],
+     "moves_de": [
+      "Meteorologe",
+      "Eisstrahl",
+      "Zugabe",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Water"
+     ],
+     "base_stats": {
+      "hp": 90,
+      "atk": 75,
+      "def": 75,
+      "spa": 90,
+      "spd": 100,
+      "spe": 70
+     },
+     "evs": ""
+    },
+    {
+     "name": "Goodra-Hisui",
+     "name_de": "Viscogon [Hisui-Form]",
+     "item": "Leftovers",
+     "item_de": "Überreste",
+     "ability": "Shell Armor",
+     "ability_de": "Panzerhaut",
+     "nature": "Bold",
+     "nature_de": "Kühn",
+     "moves": [
+      "Flamethrower",
+      "Sludge Bomb",
+      "Life Dew",
+      "Protect"
+     ],
+     "moves_de": [
+      "Flammenwurf",
+      "Matschbombe",
+      "Lebenstropfen",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Steel",
+      "Dragon"
+     ],
+     "base_stats": {
+      "hp": 80,
+      "atk": 100,
+      "def": 100,
+      "spa": 110,
+      "spd": 150,
+      "spe": 60
+     },
+     "evs": ""
+    },
+    {
+     "name": "Metagross",
+     "name_de": "Metagross",
+     "item": "Metagrossite",
+     "item_de": "Metagrossnit",
+     "ability": "Clear Body",
+     "ability_de": "Neutraltorso",
+     "nature": "Jolly",
+     "nature_de": "Froh",
+     "moves": [
+      "Body Press",
+      "Psychic Fangs",
+      "Cosmic Power",
+      "Protect"
+     ],
+     "moves_de": [
+      "Body Press",
+      "Psychobeißer",
+      "Kosmik-Kraft",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Steel",
+      "Psychic"
+     ],
+     "base_stats": {
+      "hp": 80,
+      "atk": 135,
+      "def": 130,
+      "spa": 95,
+      "spd": 90,
+      "spe": 70
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 16
+  },
+  {
+   "turnier": "Hong Kong Premier Ball League Wan Chai",
+   "turnier_url": "https://victoryroad.pro/2027-hong-kong-pbl/",
+   "turnier_datum": "2026-12-05",
+   "platz": 15,
+   "swiss": "3-2",
+   "trainer": "Lo Tsz Kai",
+   "trainer_tag": "",
+   "preis": "–",
+   "replica_code": "",
+   "ots_url": "https://www.vrpastes.com/K7Lm28OD",
+   "paste_id": "K7Lm28OD",
+   "team_name": "Lo Tsz Kai's 2027 Hong Kong Premier Ball League OTS",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Charizard Mega Y",
+    "Raichu Mega X",
+    "Espathra",
+    "Archaludon",
+    "Pelipper",
+    "Venusaur"
+   ],
+   "pokemon": [
+    {
+     "name": "Espathra",
+     "name_de": "Psiopatra",
+     "item": "Electric Seed",
+     "item_de": "Elektro-Samen",
+     "ability": "Speed Boost",
+     "ability_de": "Temposchub",
+     "nature": "Bold",
+     "nature_de": "Kühn",
+     "moves": [
+      "Lumina Crash",
+      "Calm Mind",
+      "Baton Pass",
+      "Protect"
+     ],
+     "moves_de": [
+      "Lichteinschlag",
+      "Gedankengut",
+      "Stafette",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Psychic"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 60,
+      "def": 60,
+      "spa": 101,
+      "spd": 60,
+      "spe": 105
+     },
+     "evs": ""
+    },
+    {
+     "name": "Raichu",
+     "name_de": "Raichu",
+     "item": "Raichunite X",
+     "item_de": "Raichunit X",
+     "ability": "Lightning Rod",
+     "ability_de": "Blitzfänger",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Rising Voltage",
+      "Encore",
+      "Fake Out",
+      "Protect"
+     ],
+     "moves_de": [
+      "Hochspannung",
+      "Zugabe",
+      "Mogelhieb",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Electric"
+     ],
+     "base_stats": {
+      "hp": 60,
+      "atk": 90,
+      "def": 55,
+      "spa": 90,
+      "spd": 80,
+      "spe": 110
+     },
+     "evs": ""
+    },
+    {
+     "name": "Pelipper",
+     "name_de": "Pelipper",
+     "item": "Sitrus Berry",
+     "item_de": "Tsitrubeere",
+     "ability": "Drizzle",
+     "ability_de": "Niesel",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Weather Ball",
+      "Hurricane",
+      "Tailwind",
+      "Wide Guard"
+     ],
+     "moves_de": [
+      "Meteorologe",
+      "Orkan",
+      "Rückenwind",
+      "Rundumschutz"
+     ],
+     "typen": [
+      "Water",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 60,
+      "atk": 50,
+      "def": 100,
+      "spa": 95,
+      "spd": 70,
+      "spe": 65
+     },
+     "evs": ""
+    },
+    {
+     "name": "Archaludon",
+     "name_de": "Briduradon",
+     "item": "Leftovers",
+     "item_de": "Überreste",
+     "ability": "Stamina",
+     "ability_de": "Zähigkeit",
+     "nature": "Calm",
+     "nature_de": "Still",
+     "moves": [
+      "Electro Shot",
+      "Dragon Pulse",
+      "Flash Cannon",
+      "Protect"
+     ],
+     "moves_de": [
+      "Stromstrahl",
+      "Drachenpuls",
+      "Lichtkanone",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Steel",
+      "Dragon"
+     ],
+     "base_stats": {
+      "hp": 90,
+      "atk": 105,
+      "def": 130,
+      "spa": 125,
+      "spd": 65,
+      "spe": 85
+     },
+     "evs": ""
+    },
+    {
+     "name": "Charizard",
+     "name_de": "Glurak",
+     "item": "Charizardite Y",
+     "item_de": "Gluraknit Y",
+     "ability": "Blaze",
+     "ability_de": "Großbrand",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Heat Wave",
+      "Weather Ball",
+      "Hurricane",
+      "Protect"
+     ],
+     "moves_de": [
+      "Hitzewelle",
+      "Meteorologe",
+      "Orkan",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Fire",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 78,
+      "atk": 84,
+      "def": 78,
+      "spa": 109,
+      "spd": 85,
+      "spe": 100
+     },
+     "evs": ""
+    },
+    {
+     "name": "Venusaur",
+     "name_de": "Bisaflor",
+     "item": "Focus Sash",
+     "item_de": "Fokusgurt",
+     "ability": "Chlorophyll",
+     "ability_de": "Chlorophyll",
+     "nature": "Modest",
+     "nature_de": "Mäßig",
+     "moves": [
+      "Leaf Storm",
+      "Sludge Bomb",
+      "Sleep Powder",
+      "Protect"
+     ],
+     "moves_de": [
+      "Blättersturm",
+      "Matschbombe",
+      "Schlafpuder",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Grass",
+      "Poison"
+     ],
+     "base_stats": {
+      "hp": 80,
+      "atk": 82,
+      "def": 83,
+      "spa": 100,
+      "spd": 100,
+      "spe": 80
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 17
+  },
+  {
+   "turnier": "Hong Kong Premier Ball League Wan Chai",
+   "turnier_url": "https://victoryroad.pro/2027-hong-kong-pbl/",
+   "turnier_datum": "2026-12-05",
+   "platz": 16,
+   "swiss": "3-2",
+   "trainer": "James Johnson",
+   "trainer_tag": "",
+   "preis": "–",
+   "replica_code": "",
+   "ots_url": "https://www.vrpastes.com/BYnnM1Lv",
+   "paste_id": "BYnnM1Lv",
+   "team_name": "James Johnson's 2027 Hong Kong Premier Ball League OTS",
+   "format": "VGC Regulation Set M-C",
+   "team_vorschau": [
+    "Tyranitar Mega",
+    "Salamence Mega",
+    "Excadrill",
+    "Corviknight",
+    "Rotom Wash",
+    "Sinistcha"
+   ],
+   "pokemon": [
+    {
+     "name": "Salamence",
+     "name_de": "Brutalanda",
+     "item": "Salamencite",
+     "item_de": "Brutalandanit",
+     "ability": "Intimidate",
+     "ability_de": "Bedroher",
+     "nature": "Timid",
+     "nature_de": "Scheu",
+     "moves": [
+      "Hyper Voice",
+      "Draco Meteor",
+      "Flamethrower",
+      "Protect"
+     ],
+     "moves_de": [
+      "Schallwelle",
+      "Draco Meteor",
+      "Flammenwurf",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Dragon",
+      "Flying"
+     ],
+     "base_stats": {
+      "hp": 95,
+      "atk": 135,
+      "def": 80,
+      "spa": 110,
+      "spd": 80,
+      "spe": 100
+     },
+     "evs": ""
+    },
+    {
+     "name": "Rotom-Wash",
+     "name_de": "Rotom [Wasch-Rotom]",
+     "item": "Sitrus Berry",
+     "item_de": "Tsitrubeere",
+     "ability": "Levitate",
+     "ability_de": "Schwebe",
+     "nature": "Bold",
+     "nature_de": "Kühn",
+     "moves": [
+      "Will-O-Wisp",
+      "Hydro Pump",
+      "Thunderbolt",
+      "Protect"
+     ],
+     "moves_de": [
+      "Irrlicht",
+      "Hydropumpe",
+      "Donnerblitz",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Electric",
+      "Water"
+     ],
+     "base_stats": {
+      "hp": 50,
+      "atk": 65,
+      "def": 107,
+      "spa": 105,
+      "spd": 107,
+      "spe": 86
+     },
+     "evs": ""
+    },
+    {
+     "name": "Tyranitar",
+     "name_de": "Despotar",
+     "item": "Tyranitarite",
+     "item_de": "Despotarnit",
+     "ability": "Sand Stream",
+     "ability_de": "Sandsturm",
+     "nature": "Jolly",
+     "nature_de": "Froh",
+     "moves": [
+      "Rock Slide",
+      "Knock Off",
+      "Low Kick",
+      "Protect"
+     ],
+     "moves_de": [
+      "Steinhagel",
+      "Abschlag",
+      "Fußkick",
+      "Schutzschild"
+     ],
+     "typen": [
+      "Rock",
+      "Dark"
+     ],
+     "base_stats": {
+      "hp": 100,
+      "atk": 134,
+      "def": 110,
+      "spa": 95,
+      "spd": 100,
+      "spe": 61
+     },
+     "evs": ""
+    },
+    {
+     "name": "Corviknight",
+     "name_de": "Krarmor",
+     "item": "Leftovers",
+     "item_de": "Überreste",
+     "ability": "Mirror Armor",
+     "ability_de": "Spiegelrüstung",
+     "nature": "Careful",
+     "nature_de": "Sacht",
+     "moves": [
+      "Brave Bird",
+      "Bulk Up",
+      "Roost",
+      "Tailwind"
+     ],
+     "moves_de": [
+      "Sturzflug",
+      "Protzer",
+      "Ruheort",
+      "Rückenwind"
+     ],
+     "typen": [
+      "Flying",
+      "Steel"
+     ],
+     "base_stats": {
+      "hp": 98,
+      "atk": 87,
+      "def": 105,
+      "spa": 53,
+      "spd": 85,
+      "spe": 67
+     },
+     "evs": ""
+    },
+    {
+     "name": "Excadrill",
+     "name_de": "Stalobor",
+     "item": "Focus Sash",
+     "item_de": "Fokusgurt",
+     "ability": "Sand Rush",
+     "ability_de": "Sandscharrer",
+     "nature": "Adamant",
+     "nature_de": "Hart",
+     "moves": [
+      "Iron Head",
+      "High Horsepower",
+      "Protect",
+      "Rock Slide"
+     ],
+     "moves_de": [
+      "Eisenschädel",
+      "Pferdestärke",
+      "Schutzschild",
+      "Steinhagel"
+     ],
+     "typen": [
+      "Ground",
+      "Steel"
+     ],
+     "base_stats": {
+      "hp": 110,
+      "atk": 135,
+      "def": 60,
+      "spa": 50,
+      "spd": 65,
+      "spe": 88
+     },
+     "evs": ""
+    },
+    {
+     "name": "Sinistcha",
+     "name_de": "Fatalitcha",
+     "item": "Kasib Berry",
+     "item_de": "Zitarzbeere",
+     "ability": "Hospitality",
+     "ability_de": "Gastlichkeit",
+     "nature": "Bold",
+     "nature_de": "Kühn",
+     "moves": [
+      "Matcha Gotcha",
+      "Protect",
+      "Rage Powder",
+      "Shadow Ball"
+     ],
+     "moves_de": [
+      "Quirlschuss",
+      "Schutzschild",
+      "Wutpulver",
+      "Spukball"
+     ],
+     "typen": [
+      "Grass",
+      "Ghost"
+     ],
+     "base_stats": {
+      "hp": 71,
+      "atk": 60,
+      "def": 106,
+      "spa": 121,
+      "spd": 80,
+      "spe": 70
+     },
+     "evs": ""
+    }
+   ],
+   "hat_ev": false,
+   "quelle": "victory-road-major",
+   "rank": 18
+  },
   {
    "turnier": "Las Vegas Regional",
    "turnier_url": "https://victoryroad.pro/2027-las-vegas/",
@@ -259,7 +4531,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 1
+   "rank": 19
   },
   {
    "turnier": "Las Vegas Regional",
@@ -496,7 +4768,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 2
+   "rank": 20
   },
   {
    "turnier": "Las Vegas Regional",
@@ -733,7 +5005,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 3
+   "rank": 21
   },
   {
    "turnier": "Las Vegas Regional",
@@ -969,7 +5241,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 4
+   "rank": 22
   },
   {
    "turnier": "Las Vegas Regional",
@@ -1206,7 +5478,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 5
+   "rank": 23
   },
   {
    "turnier": "Las Vegas Regional",
@@ -1444,7 +5716,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 6
+   "rank": 24
   },
   {
    "turnier": "Las Vegas Regional",
@@ -1682,7 +5954,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 7
+   "rank": 25
   },
   {
    "turnier": "Las Vegas Regional",
@@ -1918,7 +6190,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 8
+   "rank": 26
   },
   {
    "turnier": "Las Vegas Regional",
@@ -2156,7 +6428,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 9
+   "rank": 27
   },
   {
    "turnier": "Las Vegas Regional",
@@ -2393,7 +6665,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 10
+   "rank": 28
   },
   {
    "turnier": "Las Vegas Regional",
@@ -2631,7 +6903,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 11
+   "rank": 29
   },
   {
    "turnier": "Las Vegas Regional",
@@ -2868,7 +7140,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 12
+   "rank": 30
   },
   {
    "turnier": "Las Vegas Regional",
@@ -3105,7 +7377,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 13
+   "rank": 31
   },
   {
    "turnier": "Las Vegas Regional",
@@ -3342,7 +7614,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 14
+   "rank": 32
   },
   {
    "turnier": "Las Vegas Regional",
@@ -3579,7 +7851,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 15
+   "rank": 33
   },
   {
    "turnier": "Las Vegas Regional",
@@ -3815,7 +8087,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 16
+   "rank": 34
   },
   {
    "turnier": "Las Vegas Regional",
@@ -4052,7 +8324,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 17
+   "rank": 35
   },
   {
    "turnier": "Las Vegas Regional",
@@ -4289,7 +8561,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 18
+   "rank": 36
   },
   {
    "turnier": "Las Vegas Regional",
@@ -4525,7 +8797,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 19
+   "rank": 37
   },
   {
    "turnier": "Las Vegas Regional",
@@ -4762,7 +9034,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 20
+   "rank": 38
   },
   {
    "turnier": "Las Vegas Regional",
@@ -5000,7 +9272,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 21
+   "rank": 39
   },
   {
    "turnier": "Las Vegas Regional",
@@ -5238,7 +9510,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 22
+   "rank": 40
   },
   {
    "turnier": "Las Vegas Regional",
@@ -5475,7 +9747,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 23
+   "rank": 41
   },
   {
    "turnier": "Las Vegas Regional",
@@ -5712,7 +9984,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 24
+   "rank": 42
   },
   {
    "turnier": "Las Vegas Regional",
@@ -5949,7 +10221,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 25
+   "rank": 43
   },
   {
    "turnier": "Las Vegas Regional",
@@ -6185,7 +10457,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 26
+   "rank": 44
   },
   {
    "turnier": "Las Vegas Regional",
@@ -6421,7 +10693,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 27
+   "rank": 45
   },
   {
    "turnier": "Las Vegas Regional",
@@ -6658,7 +10930,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 28
+   "rank": 46
   },
   {
    "turnier": "Las Vegas Regional",
@@ -6896,7 +11168,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 29
+   "rank": 47
   },
   {
    "turnier": "Las Vegas Regional",
@@ -7133,7 +11405,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 30
+   "rank": 48
   },
   {
    "turnier": "Las Vegas Regional",
@@ -7370,7 +11642,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 31
+   "rank": 49
   },
   {
    "turnier": "Las Vegas Regional",
@@ -7608,7 +11880,7 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-major",
-   "rank": 32
+   "rank": 50
   }
  ]
 }

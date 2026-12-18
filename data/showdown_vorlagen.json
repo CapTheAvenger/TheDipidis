@@ -195,12 +195,12 @@
    "archetyp": "Ogerpon Meganium Hydrapple",
    "tier": 1,
    "quelle": "online",
-   "turnier": "Oceania Open! | Season 4 - Week 10",
-   "datum": "2026-12-11",
+   "turnier": "🏆Moujii's Dojo🏆 (Late Registration Available!)",
+   "datum": "2026-12-17",
    "platz": 1,
-   "platz_text": "1st of 72",
-   "spieler": "raiderboy181",
-   "bilanz": "8 - 1 - 0",
+   "platz_text": "1st of 186",
+   "spieler": "Antonio_Bresolin",
+   "bilanz": "11 - 3 - 0",
    "titel": {
     "name": "Teal Mask Ogerpon ex",
     "set": "TWM",
@@ -251,21 +251,15 @@
     },
     {
      "anzahl": 2,
-     "name": "Meowth ex",
-     "set": "POR",
-     "nummer": "62"
-    },
-    {
-     "anzahl": 1,
-     "name": "Tapu Bulu",
-     "set": "SFA",
-     "nummer": "6"
-    },
-    {
-     "anzahl": 1,
      "name": "Celebi",
      "set": "MEG",
      "nummer": "12"
+    },
+    {
+     "anzahl": 2,
+     "name": "Meowth ex",
+     "set": "POR",
+     "nummer": "62"
     },
     {
      "anzahl": 1,
@@ -287,18 +281,6 @@
     },
     {
      "anzahl": 1,
-     "name": "Lana's Aid",
-     "set": "TWM",
-     "nummer": "155"
-    },
-    {
-     "anzahl": 1,
-     "name": "Team Rocket's Petrel",
-     "set": "DRI",
-     "nummer": "176"
-    },
-    {
-     "anzahl": 1,
      "name": "Judge",
      "set": "POR",
      "nummer": "76"
@@ -308,6 +290,12 @@
      "name": "Briar",
      "set": "SCR",
      "nummer": "132"
+    },
+    {
+     "anzahl": 1,
+     "name": "Lana's Aid",
+     "set": "TWM",
+     "nummer": "155"
     },
     {
      "anzahl": 4,
@@ -346,7 +334,7 @@
      "nummer": "117"
     },
     {
-     "anzahl": 13,
+     "anzahl": 14,
      "name": "Grass Energy",
      "set": "MEE",
      "nummer": "9"
@@ -1718,169 +1706,6 @@
    ]
   },
   {
-   "archetyp": "Mega Rayquaza",
-   "tier": 2,
-   "quelle": "major",
-   "turnier": "Regional Championship Las Vegas",
-   "datum": "2026-12-04",
-   "turnier_id": "0083",
-   "platz": 8,
-   "spieler": "Maxwell Wyatt",
-   "bilanz": "12-3-1",
-   "archetyp_turnier": "Mega Rayquaza",
-   "titel": {
-    "name": "Mega Rayquaza ex",
-    "set": "DLR",
-    "nummer": "84"
-   },
-   "karten": [
-    {
-     "anzahl": 4,
-     "name": "Mega Kangaskhan ex",
-     "set": "MEG",
-     "nummer": "104"
-    },
-    {
-     "anzahl": 2,
-     "name": "Mega Rayquaza ex",
-     "set": "DLR",
-     "nummer": "84"
-    },
-    {
-     "anzahl": 2,
-     "name": "Talonflame ex",
-     "set": "DLR",
-     "nummer": "88"
-    },
-    {
-     "anzahl": 2,
-     "name": "Ethan's Ho-Oh ex",
-     "set": "DRI",
-     "nummer": "39"
-    },
-    {
-     "anzahl": 2,
-     "name": "Latias ex",
-     "set": "SSP",
-     "nummer": "76"
-    },
-    {
-     "anzahl": 2,
-     "name": "Meowth ex",
-     "set": "POR",
-     "nummer": "62"
-    },
-    {
-     "anzahl": 1,
-     "name": "Fezandipiti ex",
-     "set": "ASC",
-     "nummer": "142"
-    },
-    {
-     "anzahl": 1,
-     "name": "Iron Thorns ex",
-     "set": "TWM",
-     "nummer": "77"
-    },
-    {
-     "anzahl": 3,
-     "name": "Boss's Orders",
-     "set": "MEG",
-     "nummer": "114"
-    },
-    {
-     "anzahl": 3,
-     "name": "Cyrano",
-     "set": "SSP",
-     "nummer": "170"
-    },
-    {
-     "anzahl": 2,
-     "name": "Crispin",
-     "set": "SCR",
-     "nummer": "133"
-    },
-    {
-     "anzahl": 2,
-     "name": "Lillie's Determination",
-     "set": "MEG",
-     "nummer": "119"
-    },
-    {
-     "anzahl": 2,
-     "name": "Judge",
-     "set": "POR",
-     "nummer": "76"
-    },
-    {
-     "anzahl": 4,
-     "name": "Energy Switch",
-     "set": "MEG",
-     "nummer": "115"
-    },
-    {
-     "anzahl": 4,
-     "name": "Ultra Ball",
-     "set": "MEG",
-     "nummer": "131"
-    },
-    {
-     "anzahl": 1,
-     "name": "Adventure Lantern",
-     "set": "DLR",
-     "nummer": "90"
-    },
-    {
-     "anzahl": 1,
-     "name": "Blowtorch",
-     "set": "PFL",
-     "nummer": "86"
-    },
-    {
-     "anzahl": 1,
-     "name": "Special Red Card",
-     "set": "CRI",
-     "nummer": "82"
-    },
-    {
-     "anzahl": 1,
-     "name": "Switch",
-     "set": "MEG",
-     "nummer": "130"
-    },
-    {
-     "anzahl": 1,
-     "name": "Hero's Cape",
-     "set": "TEF",
-     "nummer": "152"
-    },
-    {
-     "anzahl": 2,
-     "name": "Legendary Pyroduct",
-     "set": "DLR",
-     "nummer": "94"
-    },
-    {
-     "anzahl": 2,
-     "name": "Legendary Pyroduct",
-     "set": "DLR",
-     "nummer": "95"
-    },
-    {
-     "anzahl": 10,
-     "name": "Fire Energy",
-     "set": "MEE",
-     "nummer": "10"
-    },
-    {
-     "anzahl": 5,
-     "name": "Lightning Energy",
-     "set": "MEE",
-     "nummer": "12"
-    }
-   ]
-  },
-  {
    "archetyp": "Dragapult Blaziken",
    "tier": 2,
    "quelle": "major",
@@ -2058,6 +1883,169 @@
      "name": "Darkness Energy",
      "set": "MEE",
      "nummer": "15"
+    }
+   ]
+  },
+  {
+   "archetyp": "Mega Rayquaza",
+   "tier": 2,
+   "quelle": "major",
+   "turnier": "Regional Championship Las Vegas",
+   "datum": "2026-12-04",
+   "turnier_id": "0083",
+   "platz": 8,
+   "spieler": "Maxwell Wyatt",
+   "bilanz": "12-3-1",
+   "archetyp_turnier": "Mega Rayquaza",
+   "titel": {
+    "name": "Mega Rayquaza ex",
+    "set": "DLR",
+    "nummer": "84"
+   },
+   "karten": [
+    {
+     "anzahl": 4,
+     "name": "Mega Kangaskhan ex",
+     "set": "MEG",
+     "nummer": "104"
+    },
+    {
+     "anzahl": 2,
+     "name": "Mega Rayquaza ex",
+     "set": "DLR",
+     "nummer": "84"
+    },
+    {
+     "anzahl": 2,
+     "name": "Talonflame ex",
+     "set": "DLR",
+     "nummer": "88"
+    },
+    {
+     "anzahl": 2,
+     "name": "Ethan's Ho-Oh ex",
+     "set": "DRI",
+     "nummer": "39"
+    },
+    {
+     "anzahl": 2,
+     "name": "Latias ex",
+     "set": "SSP",
+     "nummer": "76"
+    },
+    {
+     "anzahl": 2,
+     "name": "Meowth ex",
+     "set": "POR",
+     "nummer": "62"
+    },
+    {
+     "anzahl": 1,
+     "name": "Fezandipiti ex",
+     "set": "ASC",
+     "nummer": "142"
+    },
+    {
+     "anzahl": 1,
+     "name": "Iron Thorns ex",
+     "set": "TWM",
+     "nummer": "77"
+    },
+    {
+     "anzahl": 3,
+     "name": "Boss's Orders",
+     "set": "MEG",
+     "nummer": "114"
+    },
+    {
+     "anzahl": 3,
+     "name": "Cyrano",
+     "set": "SSP",
+     "nummer": "170"
+    },
+    {
+     "anzahl": 2,
+     "name": "Crispin",
+     "set": "SCR",
+     "nummer": "133"
+    },
+    {
+     "anzahl": 2,
+     "name": "Lillie's Determination",
+     "set": "MEG",
+     "nummer": "119"
+    },
+    {
+     "anzahl": 2,
+     "name": "Judge",
+     "set": "POR",
+     "nummer": "76"
+    },
+    {
+     "anzahl": 4,
+     "name": "Energy Switch",
+     "set": "MEG",
+     "nummer": "115"
+    },
+    {
+     "anzahl": 4,
+     "name": "Ultra Ball",
+     "set": "MEG",
+     "nummer": "131"
+    },
+    {
+     "anzahl": 1,
+     "name": "Adventure Lantern",
+     "set": "DLR",
+     "nummer": "90"
+    },
+    {
+     "anzahl": 1,
+     "name": "Blowtorch",
+     "set": "PFL",
+     "nummer": "86"
+    },
+    {
+     "anzahl": 1,
+     "name": "Special Red Card",
+     "set": "CRI",
+     "nummer": "82"
+    },
+    {
+     "anzahl": 1,
+     "name": "Switch",
+     "set": "MEG",
+     "nummer": "130"
+    },
+    {
+     "anzahl": 1,
+     "name": "Hero's Cape",
+     "set": "TEF",
+     "nummer": "152"
+    },
+    {
+     "anzahl": 2,
+     "name": "Legendary Pyroduct",
+     "set": "DLR",
+     "nummer": "94"
+    },
+    {
+     "anzahl": 2,
+     "name": "Legendary Pyroduct",
+     "set": "DLR",
+     "nummer": "95"
+    },
+    {
+     "anzahl": 10,
+     "name": "Fire Energy",
+     "set": "MEE",
+     "nummer": "10"
+    },
+    {
+     "anzahl": 5,
+     "name": "Lightning Energy",
+     "set": "MEE",
+     "nummer": "12"
     }
    ]
   },
@@ -2430,8 +2418,304 @@
    ]
   },
   {
-   "archetyp": "Mega Lucario",
+   "archetyp": "Lucario Hariyama",
    "tier": 2,
+   "quelle": "major",
+   "turnier": "Regional Championship Las Vegas",
+   "datum": "2026-12-04",
+   "turnier_id": "0083",
+   "platz": 46,
+   "spieler": "Joseph Bjerg",
+   "bilanz": "10-3-1",
+   "archetyp_turnier": "Lucario Hariyama",
+   "titel": {
+    "name": "Mega Lucario ex",
+    "set": "MEG",
+    "nummer": "77"
+   },
+   "karten": [
+    {
+     "anzahl": 3,
+     "name": "Riolu",
+     "set": "MEG",
+     "nummer": "76"
+    },
+    {
+     "anzahl": 3,
+     "name": "Mega Lucario ex",
+     "set": "MEG",
+     "nummer": "77"
+    },
+    {
+     "anzahl": 2,
+     "name": "Makuhita",
+     "set": "MEG",
+     "nummer": "72"
+    },
+    {
+     "anzahl": 2,
+     "name": "Hariyama",
+     "set": "MEG",
+     "nummer": "73"
+    },
+    {
+     "anzahl": 2,
+     "name": "Solrock",
+     "set": "MEG",
+     "nummer": "75"
+    },
+    {
+     "anzahl": 2,
+     "name": "Lunatone",
+     "set": "MEG",
+     "nummer": "74"
+    },
+    {
+     "anzahl": 1,
+     "name": "Genesect",
+     "set": "SFA",
+     "nummer": "40"
+    },
+    {
+     "anzahl": 1,
+     "name": "Shaymin",
+     "set": "DRI",
+     "nummer": "10"
+    },
+    {
+     "anzahl": 1,
+     "name": "Meowth ex",
+     "set": "POR",
+     "nummer": "62"
+    },
+    {
+     "anzahl": 4,
+     "name": "Lillie's Determination",
+     "set": "MEG",
+     "nummer": "119"
+    },
+    {
+     "anzahl": 2,
+     "name": "Judge",
+     "set": "POR",
+     "nummer": "76"
+    },
+    {
+     "anzahl": 2,
+     "name": "Boss's Orders",
+     "set": "MEG",
+     "nummer": "114"
+    },
+    {
+     "anzahl": 1,
+     "name": "Wally's Compassion",
+     "set": "MEG",
+     "nummer": "132"
+    },
+    {
+     "anzahl": 4,
+     "name": "Fighting Gong",
+     "set": "MEG",
+     "nummer": "116"
+    },
+    {
+     "anzahl": 4,
+     "name": "Poké Pad",
+     "set": "POR",
+     "nummer": "81"
+    },
+    {
+     "anzahl": 4,
+     "name": "Ultra Ball",
+     "set": "MEG",
+     "nummer": "131"
+    },
+    {
+     "anzahl": 4,
+     "name": "Premium Power Pro",
+     "set": "MEG",
+     "nummer": "124"
+    },
+    {
+     "anzahl": 1,
+     "name": "Switch",
+     "set": "MEG",
+     "nummer": "130"
+    },
+    {
+     "anzahl": 1,
+     "name": "Secret Box",
+     "set": "TWM",
+     "nummer": "163"
+    },
+    {
+     "anzahl": 3,
+     "name": "Air Balloon",
+     "set": "ASC",
+     "nummer": "181"
+    },
+    {
+     "anzahl": 2,
+     "name": "Gravity Mountain",
+     "set": "SSP",
+     "nummer": "177"
+    },
+    {
+     "anzahl": 11,
+     "name": "Fighting Energy",
+     "set": "MEE",
+     "nummer": "14"
+    }
+   ]
+  },
+  {
+   "archetyp": "Mega Venusaur",
+   "tier": 3,
+   "quelle": "major",
+   "turnier": "Regional Championship Las Vegas",
+   "datum": "2026-12-04",
+   "turnier_id": "0083",
+   "platz": 17,
+   "spieler": "Grant Manley",
+   "bilanz": "11-2-1",
+   "archetyp_turnier": "Mega Venusaur",
+   "titel": {
+    "name": "Mega Venusaur ex",
+    "set": "MEG",
+    "nummer": "3"
+   },
+   "karten": [
+    {
+     "anzahl": 4,
+     "name": "Teal Mask Ogerpon ex",
+     "set": "TWM",
+     "nummer": "25"
+    },
+    {
+     "anzahl": 2,
+     "name": "Bulbasaur",
+     "set": "MEG",
+     "nummer": "1"
+    },
+    {
+     "anzahl": 2,
+     "name": "Ivysaur",
+     "set": "MEG",
+     "nummer": "2"
+    },
+    {
+     "anzahl": 2,
+     "name": "Mega Venusaur ex",
+     "set": "MEG",
+     "nummer": "3"
+    },
+    {
+     "anzahl": 1,
+     "name": "Celebi",
+     "set": "MEG",
+     "nummer": "12"
+    },
+    {
+     "anzahl": 1,
+     "name": "Tapu Bulu",
+     "set": "SFA",
+     "nummer": "6"
+    },
+    {
+     "anzahl": 1,
+     "name": "Regigigas",
+     "set": "PRE",
+     "nummer": "86"
+    },
+    {
+     "anzahl": 1,
+     "name": "Meowth ex",
+     "set": "POR",
+     "nummer": "62"
+    },
+    {
+     "anzahl": 1,
+     "name": "Fezandipiti ex",
+     "set": "ASC",
+     "nummer": "142"
+    },
+    {
+     "anzahl": 4,
+     "name": "Lillie's Determination",
+     "set": "MEG",
+     "nummer": "119"
+    },
+    {
+     "anzahl": 2,
+     "name": "Boss's Orders",
+     "set": "MEG",
+     "nummer": "114"
+    },
+    {
+     "anzahl": 1,
+     "name": "Judge",
+     "set": "POR",
+     "nummer": "76"
+    },
+    {
+     "anzahl": 1,
+     "name": "Dawn",
+     "set": "PFL",
+     "nummer": "87"
+    },
+    {
+     "anzahl": 4,
+     "name": "Ultra Ball",
+     "set": "MEG",
+     "nummer": "131"
+    },
+    {
+     "anzahl": 4,
+     "name": "Bug Catching Set",
+     "set": "TWM",
+     "nummer": "143"
+    },
+    {
+     "anzahl": 3,
+     "name": "Tera Orb",
+     "set": "SSP",
+     "nummer": "189"
+    },
+    {
+     "anzahl": 2,
+     "name": "Night Stretcher",
+     "set": "ASC",
+     "nummer": "196"
+    },
+    {
+     "anzahl": 1,
+     "name": "Scoop Up Cyclone",
+     "set": "TWM",
+     "nummer": "162"
+    },
+    {
+     "anzahl": 2,
+     "name": "Air Balloon",
+     "set": "ASC",
+     "nummer": "181"
+    },
+    {
+     "anzahl": 3,
+     "name": "Forest of Vitality",
+     "set": "MEG",
+     "nummer": "117"
+    },
+    {
+     "anzahl": 18,
+     "name": "Grass Energy",
+     "set": "MEE",
+     "nummer": "9"
+    }
+   ]
+  },
+  {
+   "archetyp": "Mega Lucario",
+   "tier": 3,
    "quelle": "major",
    "turnier": "Regional Championship Las Vegas",
    "datum": "2026-12-04",
@@ -2780,290 +3064,6 @@
    ]
   },
   {
-   "archetyp": "Sharpedo Toxtricity",
-   "tier": 3,
-   "quelle": "major",
-   "turnier": "Regional Championship Las Vegas",
-   "datum": "2026-12-04",
-   "turnier_id": "0083",
-   "platz": 25,
-   "spieler": "Justin Stites",
-   "bilanz": "11-3-0",
-   "archetyp_turnier": "Sharpedo Toxtricity",
-   "titel": {
-    "name": "Mega Sharpedo ex",
-    "set": "PFL",
-    "nummer": "61"
-   },
-   "karten": [
-    {
-     "anzahl": 3,
-     "name": "Carvanha",
-     "set": "PFL",
-     "nummer": "60"
-    },
-    {
-     "anzahl": 4,
-     "name": "Mega Sharpedo ex",
-     "set": "PFL",
-     "nummer": "61"
-    },
-    {
-     "anzahl": 3,
-     "name": "Pecharunt ex",
-     "set": "SFA",
-     "nummer": "39"
-    },
-    {
-     "anzahl": 2,
-     "name": "Toxel",
-     "set": "PFL",
-     "nummer": "67"
-    },
-    {
-     "anzahl": 2,
-     "name": "Toxtricity",
-     "set": "PFL",
-     "nummer": "68"
-    },
-    {
-     "anzahl": 2,
-     "name": "Munkidori",
-     "set": "TWM",
-     "nummer": "95"
-    },
-    {
-     "anzahl": 2,
-     "name": "Tatsugiri",
-     "set": "TWM",
-     "nummer": "131"
-    },
-    {
-     "anzahl": 1,
-     "name": "Fezandipiti ex",
-     "set": "ASC",
-     "nummer": "142"
-    },
-    {
-     "anzahl": 4,
-     "name": "Lillie's Determination",
-     "set": "MEG",
-     "nummer": "119"
-    },
-    {
-     "anzahl": 4,
-     "name": "Boss's Orders",
-     "set": "MEG",
-     "nummer": "114"
-    },
-    {
-     "anzahl": 3,
-     "name": "Judge",
-     "set": "POR",
-     "nummer": "76"
-    },
-    {
-     "anzahl": 1,
-     "name": "Team Rocket's Petrel",
-     "set": "DRI",
-     "nummer": "176"
-    },
-    {
-     "anzahl": 4,
-     "name": "Buddy-Buddy Poffin",
-     "set": "TEF",
-     "nummer": "144"
-    },
-    {
-     "anzahl": 4,
-     "name": "Poké Pad",
-     "set": "POR",
-     "nummer": "81"
-    },
-    {
-     "anzahl": 4,
-     "name": "Ultra Ball",
-     "set": "MEG",
-     "nummer": "131"
-    },
-    {
-     "anzahl": 1,
-     "name": "Unfair Stamp",
-     "set": "TWM",
-     "nummer": "165"
-    },
-    {
-     "anzahl": 3,
-     "name": "Binding Mochi",
-     "set": "PRE",
-     "nummer": "95"
-    },
-    {
-     "anzahl": 4,
-     "name": "Team Rocket's Watchtower",
-     "set": "DRI",
-     "nummer": "180"
-    },
-    {
-     "anzahl": 9,
-     "name": "Darkness Energy",
-     "set": "MEE",
-     "nummer": "15"
-    }
-   ]
-  },
-  {
-   "archetyp": "Lucario Hariyama",
-   "tier": 3,
-   "quelle": "major",
-   "turnier": "Regional Championship Las Vegas",
-   "datum": "2026-12-04",
-   "turnier_id": "0083",
-   "platz": 46,
-   "spieler": "Joseph Bjerg",
-   "bilanz": "10-3-1",
-   "archetyp_turnier": "Lucario Hariyama",
-   "titel": {
-    "name": "Mega Lucario ex",
-    "set": "MEG",
-    "nummer": "77"
-   },
-   "karten": [
-    {
-     "anzahl": 3,
-     "name": "Riolu",
-     "set": "MEG",
-     "nummer": "76"
-    },
-    {
-     "anzahl": 3,
-     "name": "Mega Lucario ex",
-     "set": "MEG",
-     "nummer": "77"
-    },
-    {
-     "anzahl": 2,
-     "name": "Makuhita",
-     "set": "MEG",
-     "nummer": "72"
-    },
-    {
-     "anzahl": 2,
-     "name": "Hariyama",
-     "set": "MEG",
-     "nummer": "73"
-    },
-    {
-     "anzahl": 2,
-     "name": "Solrock",
-     "set": "MEG",
-     "nummer": "75"
-    },
-    {
-     "anzahl": 2,
-     "name": "Lunatone",
-     "set": "MEG",
-     "nummer": "74"
-    },
-    {
-     "anzahl": 1,
-     "name": "Genesect",
-     "set": "SFA",
-     "nummer": "40"
-    },
-    {
-     "anzahl": 1,
-     "name": "Shaymin",
-     "set": "DRI",
-     "nummer": "10"
-    },
-    {
-     "anzahl": 1,
-     "name": "Meowth ex",
-     "set": "POR",
-     "nummer": "62"
-    },
-    {
-     "anzahl": 4,
-     "name": "Lillie's Determination",
-     "set": "MEG",
-     "nummer": "119"
-    },
-    {
-     "anzahl": 2,
-     "name": "Judge",
-     "set": "POR",
-     "nummer": "76"
-    },
-    {
-     "anzahl": 2,
-     "name": "Boss's Orders",
-     "set": "MEG",
-     "nummer": "114"
-    },
-    {
-     "anzahl": 1,
-     "name": "Wally's Compassion",
-     "set": "MEG",
-     "nummer": "132"
-    },
-    {
-     "anzahl": 4,
-     "name": "Fighting Gong",
-     "set": "MEG",
-     "nummer": "116"
-    },
-    {
-     "anzahl": 4,
-     "name": "Poké Pad",
-     "set": "POR",
-     "nummer": "81"
-    },
-    {
-     "anzahl": 4,
-     "name": "Ultra Ball",
-     "set": "MEG",
-     "nummer": "131"
-    },
-    {
-     "anzahl": 4,
-     "name": "Premium Power Pro",
-     "set": "MEG",
-     "nummer": "124"
-    },
-    {
-     "anzahl": 1,
-     "name": "Switch",
-     "set": "MEG",
-     "nummer": "130"
-    },
-    {
-     "anzahl": 1,
-     "name": "Secret Box",
-     "set": "TWM",
-     "nummer": "163"
-    },
-    {
-     "anzahl": 3,
-     "name": "Air Balloon",
-     "set": "ASC",
-     "nummer": "181"
-    },
-    {
-     "anzahl": 2,
-     "name": "Gravity Mountain",
-     "set": "SSP",
-     "nummer": "177"
-    },
-    {
-     "anzahl": 11,
-     "name": "Fighting Energy",
-     "set": "MEE",
-     "nummer": "14"
-    }
-   ]
-  },
-  {
    "archetyp": "Greninja",
    "tier": 3,
    "quelle": "major",
@@ -3281,69 +3281,63 @@
    ]
   },
   {
-   "archetyp": "Mega Venusaur",
+   "archetyp": "Sharpedo Toxtricity",
    "tier": 3,
    "quelle": "major",
    "turnier": "Regional Championship Las Vegas",
    "datum": "2026-12-04",
    "turnier_id": "0083",
-   "platz": 17,
-   "spieler": "Grant Manley",
-   "bilanz": "11-2-1",
-   "archetyp_turnier": "Mega Venusaur",
+   "platz": 25,
+   "spieler": "Justin Stites",
+   "bilanz": "11-3-0",
+   "archetyp_turnier": "Sharpedo Toxtricity",
    "titel": {
-    "name": "Mega Venusaur ex",
-    "set": "MEG",
-    "nummer": "3"
+    "name": "Mega Sharpedo ex",
+    "set": "PFL",
+    "nummer": "61"
    },
    "karten": [
     {
+     "anzahl": 3,
+     "name": "Carvanha",
+     "set": "PFL",
+     "nummer": "60"
+    },
+    {
      "anzahl": 4,
-     "name": "Teal Mask Ogerpon ex",
-     "set": "TWM",
-     "nummer": "25"
+     "name": "Mega Sharpedo ex",
+     "set": "PFL",
+     "nummer": "61"
     },
     {
-     "anzahl": 2,
-     "name": "Bulbasaur",
-     "set": "MEG",
-     "nummer": "1"
-    },
-    {
-     "anzahl": 2,
-     "name": "Ivysaur",
-     "set": "MEG",
-     "nummer": "2"
-    },
-    {
-     "anzahl": 2,
-     "name": "Mega Venusaur ex",
-     "set": "MEG",
-     "nummer": "3"
-    },
-    {
-     "anzahl": 1,
-     "name": "Celebi",
-     "set": "MEG",
-     "nummer": "12"
-    },
-    {
-     "anzahl": 1,
-     "name": "Tapu Bulu",
+     "anzahl": 3,
+     "name": "Pecharunt ex",
      "set": "SFA",
-     "nummer": "6"
+     "nummer": "39"
     },
     {
-     "anzahl": 1,
-     "name": "Regigigas",
-     "set": "PRE",
-     "nummer": "86"
+     "anzahl": 2,
+     "name": "Toxel",
+     "set": "PFL",
+     "nummer": "67"
     },
     {
-     "anzahl": 1,
-     "name": "Meowth ex",
-     "set": "POR",
-     "nummer": "62"
+     "anzahl": 2,
+     "name": "Toxtricity",
+     "set": "PFL",
+     "nummer": "68"
+    },
+    {
+     "anzahl": 2,
+     "name": "Munkidori",
+     "set": "TWM",
+     "nummer": "95"
+    },
+    {
+     "anzahl": 2,
+     "name": "Tatsugiri",
+     "set": "TWM",
+     "nummer": "131"
     },
     {
      "anzahl": 1,
@@ -3358,22 +3352,34 @@
      "nummer": "119"
     },
     {
-     "anzahl": 2,
+     "anzahl": 4,
      "name": "Boss's Orders",
      "set": "MEG",
      "nummer": "114"
     },
     {
-     "anzahl": 1,
+     "anzahl": 3,
      "name": "Judge",
      "set": "POR",
      "nummer": "76"
     },
     {
      "anzahl": 1,
-     "name": "Dawn",
-     "set": "PFL",
-     "nummer": "87"
+     "name": "Team Rocket's Petrel",
+     "set": "DRI",
+     "nummer": "176"
+    },
+    {
+     "anzahl": 4,
+     "name": "Buddy-Buddy Poffin",
+     "set": "TEF",
+     "nummer": "144"
+    },
+    {
+     "anzahl": 4,
+     "name": "Poké Pad",
+     "set": "POR",
+     "nummer": "81"
     },
     {
      "anzahl": 4,
@@ -3382,46 +3388,28 @@
      "nummer": "131"
     },
     {
-     "anzahl": 4,
-     "name": "Bug Catching Set",
-     "set": "TWM",
-     "nummer": "143"
-    },
-    {
-     "anzahl": 3,
-     "name": "Tera Orb",
-     "set": "SSP",
-     "nummer": "189"
-    },
-    {
-     "anzahl": 2,
-     "name": "Night Stretcher",
-     "set": "ASC",
-     "nummer": "196"
-    },
-    {
      "anzahl": 1,
-     "name": "Scoop Up Cyclone",
+     "name": "Unfair Stamp",
      "set": "TWM",
-     "nummer": "162"
-    },
-    {
-     "anzahl": 2,
-     "name": "Air Balloon",
-     "set": "ASC",
-     "nummer": "181"
+     "nummer": "165"
     },
     {
      "anzahl": 3,
-     "name": "Forest of Vitality",
-     "set": "MEG",
-     "nummer": "117"
+     "name": "Binding Mochi",
+     "set": "PRE",
+     "nummer": "95"
     },
     {
-     "anzahl": 18,
-     "name": "Grass Energy",
+     "anzahl": 4,
+     "name": "Team Rocket's Watchtower",
+     "set": "DRI",
+     "nummer": "180"
+    },
+    {
+     "anzahl": 9,
+     "name": "Darkness Energy",
      "set": "MEE",
-     "nummer": "9"
+     "nummer": "15"
     }
    ]
   },
@@ -4289,6 +4277,163 @@
    ]
   },
   {
+   "archetyp": "Mega Greninja",
+   "tier": 3,
+   "quelle": "major",
+   "turnier": "Regional Championship Las Vegas",
+   "datum": "2026-12-04",
+   "turnier_id": "0083",
+   "platz": 417,
+   "spieler": "Zeus Montalvo",
+   "bilanz": "6-4-4",
+   "archetyp_turnier": "Mega Greninja",
+   "titel": {
+    "name": "Mega Greninja ex",
+    "set": "CRI",
+    "nummer": "22"
+   },
+   "karten": [
+    {
+     "anzahl": 4,
+     "name": "Froakie",
+     "set": "CRI",
+     "nummer": "20"
+    },
+    {
+     "anzahl": 3,
+     "name": "Frogadier",
+     "set": "CRI",
+     "nummer": "21"
+    },
+    {
+     "anzahl": 3,
+     "name": "Mega Greninja ex",
+     "set": "CRI",
+     "nummer": "22"
+    },
+    {
+     "anzahl": 2,
+     "name": "Greninja ex",
+     "set": "TWM",
+     "nummer": "106"
+    },
+    {
+     "anzahl": 1,
+     "name": "Greninja ex",
+     "set": "30C",
+     "nummer": "21"
+    },
+    {
+     "anzahl": 3,
+     "name": "Mega Kangaskhan ex",
+     "set": "MEG",
+     "nummer": "104"
+    },
+    {
+     "anzahl": 2,
+     "name": "Latias ex",
+     "set": "SSP",
+     "nummer": "76"
+    },
+    {
+     "anzahl": 2,
+     "name": "Talonflame ex",
+     "set": "DLR",
+     "nummer": "88"
+    },
+    {
+     "anzahl": 2,
+     "name": "Meowth ex",
+     "set": "POR",
+     "nummer": "62"
+    },
+    {
+     "anzahl": 1,
+     "name": "Staryu",
+     "set": "POR",
+     "nummer": "20"
+    },
+    {
+     "anzahl": 1,
+     "name": "Mega Starmie ex",
+     "set": "POR",
+     "nummer": "21"
+    },
+    {
+     "anzahl": 1,
+     "name": "Fezandipiti ex",
+     "set": "ASC",
+     "nummer": "142"
+    },
+    {
+     "anzahl": 4,
+     "name": "Lillie's Determination",
+     "set": "MEG",
+     "nummer": "119"
+    },
+    {
+     "anzahl": 2,
+     "name": "Hilda",
+     "set": "WHT",
+     "nummer": "84"
+    },
+    {
+     "anzahl": 2,
+     "name": "Boss's Orders",
+     "set": "MEG",
+     "nummer": "114"
+    },
+    {
+     "anzahl": 4,
+     "name": "Ultra Ball",
+     "set": "MEG",
+     "nummer": "131"
+    },
+    {
+     "anzahl": 4,
+     "name": "Rare Candy",
+     "set": "MEG",
+     "nummer": "125"
+    },
+    {
+     "anzahl": 3,
+     "name": "Buddy-Buddy Poffin",
+     "set": "TEF",
+     "nummer": "144"
+    },
+    {
+     "anzahl": 1,
+     "name": "Special Red Card",
+     "set": "CRI",
+     "nummer": "82"
+    },
+    {
+     "anzahl": 3,
+     "name": "Surfing Beach",
+     "set": "MEG",
+     "nummer": "129"
+    },
+    {
+     "anzahl": 9,
+     "name": "Water Energy",
+     "set": "MEE",
+     "nummer": "11"
+    },
+    {
+     "anzahl": 2,
+     "name": "Ignition Energy",
+     "set": "WHT",
+     "nummer": "86"
+    },
+    {
+     "anzahl": 1,
+     "name": "Neo Upper Energy",
+     "set": "TEF",
+     "nummer": "162"
+    }
+   ]
+  },
+  {
    "archetyp": "Mega Golisopod",
    "tier": 3,
    "quelle": "online",
@@ -4483,163 +4628,6 @@
      "name": "Ignition Energy",
      "set": "WHT",
      "nummer": "86"
-    }
-   ]
-  },
-  {
-   "archetyp": "Mega Greninja",
-   "tier": 3,
-   "quelle": "major",
-   "turnier": "Regional Championship Las Vegas",
-   "datum": "2026-12-04",
-   "turnier_id": "0083",
-   "platz": 417,
-   "spieler": "Zeus Montalvo",
-   "bilanz": "6-4-4",
-   "archetyp_turnier": "Mega Greninja",
-   "titel": {
-    "name": "Mega Greninja ex",
-    "set": "CRI",
-    "nummer": "22"
-   },
-   "karten": [
-    {
-     "anzahl": 4,
-     "name": "Froakie",
-     "set": "CRI",
-     "nummer": "20"
-    },
-    {
-     "anzahl": 3,
-     "name": "Frogadier",
-     "set": "CRI",
-     "nummer": "21"
-    },
-    {
-     "anzahl": 3,
-     "name": "Mega Greninja ex",
-     "set": "CRI",
-     "nummer": "22"
-    },
-    {
-     "anzahl": 2,
-     "name": "Greninja ex",
-     "set": "TWM",
-     "nummer": "106"
-    },
-    {
-     "anzahl": 1,
-     "name": "Greninja ex",
-     "set": "30C",
-     "nummer": "21"
-    },
-    {
-     "anzahl": 3,
-     "name": "Mega Kangaskhan ex",
-     "set": "MEG",
-     "nummer": "104"
-    },
-    {
-     "anzahl": 2,
-     "name": "Latias ex",
-     "set": "SSP",
-     "nummer": "76"
-    },
-    {
-     "anzahl": 2,
-     "name": "Talonflame ex",
-     "set": "DLR",
-     "nummer": "88"
-    },
-    {
-     "anzahl": 2,
-     "name": "Meowth ex",
-     "set": "POR",
-     "nummer": "62"
-    },
-    {
-     "anzahl": 1,
-     "name": "Staryu",
-     "set": "POR",
-     "nummer": "20"
-    },
-    {
-     "anzahl": 1,
-     "name": "Mega Starmie ex",
-     "set": "POR",
-     "nummer": "21"
-    },
-    {
-     "anzahl": 1,
-     "name": "Fezandipiti ex",
-     "set": "ASC",
-     "nummer": "142"
-    },
-    {
-     "anzahl": 4,
-     "name": "Lillie's Determination",
-     "set": "MEG",
-     "nummer": "119"
-    },
-    {
-     "anzahl": 2,
-     "name": "Hilda",
-     "set": "WHT",
-     "nummer": "84"
-    },
-    {
-     "anzahl": 2,
-     "name": "Boss's Orders",
-     "set": "MEG",
-     "nummer": "114"
-    },
-    {
-     "anzahl": 4,
-     "name": "Ultra Ball",
-     "set": "MEG",
-     "nummer": "131"
-    },
-    {
-     "anzahl": 4,
-     "name": "Rare Candy",
-     "set": "MEG",
-     "nummer": "125"
-    },
-    {
-     "anzahl": 3,
-     "name": "Buddy-Buddy Poffin",
-     "set": "TEF",
-     "nummer": "144"
-    },
-    {
-     "anzahl": 1,
-     "name": "Special Red Card",
-     "set": "CRI",
-     "nummer": "82"
-    },
-    {
-     "anzahl": 3,
-     "name": "Surfing Beach",
-     "set": "MEG",
-     "nummer": "129"
-    },
-    {
-     "anzahl": 9,
-     "name": "Water Energy",
-     "set": "MEE",
-     "nummer": "11"
-    },
-    {
-     "anzahl": 2,
-     "name": "Ignition Energy",
-     "set": "WHT",
-     "nummer": "86"
-    },
-    {
-     "anzahl": 1,
-     "name": "Neo Upper Energy",
-     "set": "TEF",
-     "nummer": "162"
     }
    ]
   }

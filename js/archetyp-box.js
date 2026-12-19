@@ -925,7 +925,25 @@
     const ELEMENTE = ['Grass', 'Fire', 'Water', 'Lightning', 'Psychic', 'Fighting',
         'Darkness', 'Metal', 'Fairy', 'Dragon', 'Colorless'];
 
-    /** Passt eine Karte zu den Filtern? filter = {anteil, art, element}. */
+    /* FE-124 (Hausi 19.12.2026): Kartenart, Regulation Mark und Typ sind Mehrfachauswahl.
+       Gespeichert als Liste mit Komma ('G,keine'); 'alle' oder leer = keine Einschraenkung. */
+    const MEHRFACH = { art: true, marke: true, element: true };
+    function mehrfachListe(v) {
+        if (Array.isArray(v)) return v.filter(Boolean);
+        const s = String(v == null ? '' : v);
+        if (!s || s === 'alle') return [];
+        return s.split(',').filter(Boolean);
+    }
+    /** Ein Knopf einer Mehrfachreihe an/aus; 'alle' setzt zurueck. */
+    function mehrfachUmschalten(alt, wert) {
+        if (wert === 'alle') return 'alle';
+        const l = mehrfachListe(alt);
+        const i = l.indexOf(wert);
+        if (i >= 0) l.splice(i, 1); else l.push(wert);
+        return l.length ? l.join(',') : 'alle';
+    }
+
+    /** Passt eine Karte zu den Filtern? filter = {anteil, art, element, marke}. */
     function filterPasst(k, filter, element, markenVon) {
         const f = filter || {};
         const a = k.anteil == null ? null : Number(k.anteil);
@@ -933,12 +951,18 @@
             if (f.anteil === 'u10') { if (!(a != null && a < 10)) return false; }
             else if (!(a != null && a >= Number(f.anteil))) return false;
         }
-        if (f.art && f.art !== 'alle' && artVon(k) !== f.art) return false;
-        if (f.art === 'Pokemon' && f.element && f.element !== 'alle' && element !== f.element) return false;
-        if (f.marke && f.marke !== 'alle') {
+        const arten = mehrfachListe(f.art);
+        const art = artVon(k);
+        if (arten.length && arten.indexOf(art) < 0) return false;
+        // Typ greift nur, wenn Pokémon gewaehlt ist, und nur fuer Pokémon-Karten.
+        const elemente = mehrfachListe(f.element);
+        if (arten.indexOf('Pokemon') >= 0 && art === 'Pokemon' && elemente.length && elemente.indexOf(element) < 0) return false;
+        const marken = mehrfachListe(f.marke);
+        if (marken.length) {
             // FE-55: Regulation Mark. 'keine' = die Daten kennen keine Marke fuer den Druck.
             const ms = typeof markenVon === 'function' ? (markenVon(k) || []) : [];
-            if (f.marke === 'keine' ? ms.length > 0 : ms.indexOf(f.marke) < 0) return false;
+            const passt = marken.some(function (m) { return m === 'keine' ? ms.length === 0 : ms.indexOf(m) >= 0; });
+            if (!passt) return false;
         }
         return true;
     }
@@ -1999,7 +2023,7 @@
         markenKontext, basisEnergieRegel, formatPasst, imFormatGespielt, boxStufe, hauptkartenDerBox, chipReihe, KERN_SCHWELLE, formateNachDatum, blockVorRotation, druckIn, druckLegal, anteilIn, META_SCHWELLE, formateZuordnen,
         anzahlWieUebersicht, eintragAusUebersicht,
         isoTag, neuestesDatumImManifest, neueDatenDa, anzahlBegrenzen, STATUS,
-        familieVon, tauschKappen
+        familieVon, tauschKappen, mehrfachListe, mehrfachUmschalten
     };
 
     // Im Test gibt es kein document: dann nur die Logik ausliefern.
@@ -2855,8 +2879,15 @@
     }
 
     function ansichtSetzen(feld, wert) {
-        ansicht[feld] = wert;
-        if (feld === 'art' && wert !== 'Pokemon') ansicht.element = 'alle';
+        ansicht[feld] = MEHRFACH[feld] ? mehrfachUmschalten(ansicht[feld], wert) : wert;
+        if (feld === 'art' && mehrfachListe(ansicht.art).indexOf('Pokemon') < 0) ansicht.element = 'alle';
+        try { localStorage.setItem(ANSICHT_SCHLUESSEL, JSON.stringify(ansicht)); } catch (_) { /* egal */ }
+        zeichnen();
+    }
+
+    /** FE-124: Filterreihen ein-/ausklappen (gemerkt wie die uebrigen Filter). */
+    function filterKlappen() {
+        ansicht.zu = !ansicht.zu;
         try { localStorage.setItem(ANSICHT_SCHLUESSEL, JSON.stringify(ansicht)); } catch (_) { /* egal */ }
         zeichnen();
     }
@@ -3275,7 +3306,9 @@
 
     function filterLeiste(kontext, ohneFormate, gewaehlt, mitBoxName) {
         const knopf = function (feld, wert, text) {
-            const an = ansicht[feld] === wert;
+            const an = MEHRFACH[feld]
+                ? (wert === 'alle' ? !mehrfachListe(ansicht[feld]).length : mehrfachListe(ansicht[feld]).indexOf(wert) >= 0)
+                : ansicht[feld] === wert;
             return '<button type="button" class="abx-filter' + (an ? ' is-active' : '') + '" aria-pressed="' + (an ? 'true' : 'false')
                 + '" onclick="ArchetypBox.ansicht(\'' + feld + '\',\'' + esc(wert) + '\')">' + esc(text) + '</button>';
         };
@@ -3311,6 +3344,7 @@
             + '" oninput="ArchetypBox.boxSuche(this.value)">'
             + '<button type="button" class="abx-filter abx-reihe-knopf' + (ansicht.reihe ? ' is-active' : '') + '" aria-pressed="' + (ansicht.reihe ? 'true' : 'false')
             + '" onclick="ArchetypBox.reihe()">' + esc(tx('abx.reihe', null, '+ Entwicklungsreihe')) + '</button>'
+            + '__KLAPPKNOPF__'
             + (reiheHinweis ? '<p class="abx-filter-hinweis abx-reihe-hinweis">' + esc(reiheHinweis) + '</p>' : '') + '</div>';
         let html = suche + (mitBoxName ? reihe(tx('abx.fAnsicht', null, 'Ansicht'),
             knopf('gruppe', 'getrennt', tx('abx.gruppeGetrennt', null, 'Getrennt')) + knopf('gruppe', 'zusammen', tx('abx.gruppeZusammen', null, 'Zusammen'))) : '')
@@ -3327,7 +3361,7 @@
                 .concat(vorhanden.map(function (m) { return knopf('marke', m, m); }))
                 .concat([knopf('marke', 'keine', tx('abx.fMarkeKeine', null, 'Ohne Marke'))]).join(''));
         }
-        if (ansicht.art === 'Pokemon') {
+        if (mehrfachListe(ansicht.art).indexOf('Pokemon') >= 0) {
             html += reihe(tx('abx.fTyp', null, 'Typ'), [knopf('element', 'alle', tx('abx.fAlle', null, 'Alle'))].concat(
                 ELEMENTE.map(function (e) { return knopf('element', e, tx('abx.el.' + e, null, e)); })).join(''));
         }
@@ -3336,7 +3370,33 @@
             + knopf('sort', 'entwicklung', tx('abx.sortEntwicklung', null, 'Entwicklung'))
             + knopf('sort', 'art', tx('abx.sortArt', null, 'Kartenart und Typ')) + knopf('sort', 'set', tx('abx.sortSet', null, 'Set'))
             + knopf('sort', 'marke', tx('abx.sortMarke', null, 'Regulation Mark')));
-        return '<div class="abx-filterblock" role="group" aria-label="' + esc(tx('abx.fAria', null, 'Filter und Sortierung')) + '">' + html + '</div>';
+        // FE-124: was nicht auf der Vorgabe steht, als eine Zeile; eingeklappt bleibt nur die Suche.
+        const sortText = { anteil: tx('abx.sortAnteil', null, 'Share'), name: tx('abx.sortName', null, 'Name'),
+            entwicklung: tx('abx.sortEntwicklung', null, 'Entwicklung'), art: tx('abx.sortArt', null, 'Kartenart und Typ'),
+            set: tx('abx.sortSet', null, 'Set'), marke: tx('abx.sortMarke', null, 'Regulation Mark') };
+        const artText = {}; arten.forEach(function (a) { artText[a[0]] = a[1]; });
+        const anteilText = {}; anteil.forEach(function (a) { anteilText[a[0]] = a[1]; });
+        const aktiv = [];
+        if (mitBoxName && ansicht.gruppe === 'zusammen') aktiv.push(tx('abx.gruppeZusammen', null, 'Zusammen'));
+        if (mitBoxName && ansicht.bestand && ansicht.bestand !== 'alle') aktiv.push(tx('abx.bestand.' + ansicht.bestand, null, BESTAND_TEXT[ansicht.bestand] || ansicht.bestand));
+        if (ansicht.format && ansicht.format !== 'alle') aktiv.push(fmtText[ansicht.format] || ansicht.format);
+        if (ansicht.anteil && ansicht.anteil !== 'alle') aktiv.push(anteilText[ansicht.anteil] || ansicht.anteil);
+        mehrfachListe(ansicht.art).forEach(function (a) { aktiv.push(artText[a] || a); });
+        if (mehrfachListe(ansicht.art).indexOf('Pokemon') >= 0) mehrfachListe(ansicht.element).forEach(function (e) { aktiv.push(tx('abx.el.' + e, null, e)); });
+        mehrfachListe(ansicht.marke).forEach(function (m) { aktiv.push(m === 'keine' ? tx('abx.fMarkeKeine', null, 'Ohne Marke') : m); });
+        if (ansicht.sort && ansicht.sort !== 'anteil') aktiv.push(tx('abx.fSort', null, 'Sortierung') + ': ' + (sortText[ansicht.sort] || ansicht.sort));
+        const zu = !!ansicht.zu;
+        const klappKnopf = '<button type="button" class="abx-filter abx-klapp-knopf' + (zu ? '' : ' is-offen') + '" aria-expanded="' + (zu ? 'false' : 'true')
+            + '" onclick="ArchetypBox.filterKlappen()">' + esc(tx('abx.filterKnopf', null, 'Filter')) + ' ' + (zu ? '▾' : '▴')
+            + (aktiv.length ? ' <span class="abx-klapp-zahl">' + aktiv.length + '</span>' : '') + '</button>';
+        const zusammenfassung = zu && aktiv.length
+            ? '<p class="abx-filter-aktiv"><span class="abx-filter-aktiv-label">' + esc(tx('abx.filterAktiv', null, 'Aktiv:')) + '</span> '
+                + aktiv.map(function (a) { return '<span class="abx-filter-aktiv-chip">' + esc(a) + '</span>'; }).join('') + '</p>'
+            : '';
+        const sucheMitKnopf = suche.replace('__KLAPPKNOPF__', klappKnopf);
+        const rest = html.slice(suche.length);
+        const inhalt = zu ? sucheMitKnopf + zusammenfassung : sucheMitKnopf + rest;
+        return '<div class="abx-filterblock' + (zu ? ' is-zu' : '') + '" role="group" aria-label="' + esc(tx('abx.fAria', null, 'Filter und Sortierung')) + '">' + inhalt + '</div>';
     }
 
     /**
@@ -5118,6 +5178,7 @@
         wieder: wieder,
         wiederAlle: wiederAlle,
         ansicht: ansichtSetzen,
+        filterKlappen: filterKlappen,
         reihe: reiheUmschalten,
         boxSuche: boxSucheSetzen,
         gruppeKlappen: gruppeKlappen,

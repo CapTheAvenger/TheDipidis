@@ -346,7 +346,7 @@ describe('Rutsch T: Alle Standard-Karten, ein Energie-Druck, ACE-SPEC-Stadien (H
   });
   it('Sortierung und Filter rufen artVon, nicht k.typ', () => {
     assert.doesNotMatch(code, /typRang\(a\.k\.typ\)/);
-    assert.match(code, /artVon\(k\) !== f\.art/);
+    assert.match(code, /const art = artVon\(k\);\s*if \(arten\.length && arten\.indexOf\(art\) < 0\) return false;/);   // FE-124: Mehrfachauswahl
     assert.match(code, /groessteAnzahl\(eintraege, einheitsEnergie\)/);
     assert.match(code, /standardEintraege\(eintraege, kontext\)/);
   });

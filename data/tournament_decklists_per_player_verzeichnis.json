@@ -1,14 +1,15 @@
 {
   "quelle": "tournament_decklists_per_player",
-  "stand": "2026-12-18T07:09:57+00:00",
+  "stand": "2026-12-19T22:00:26+00:00",
   "schluessel": "<meta>_<jjjj-mm des tournament_date>; ohne Format: _unsorted",
   "meta_keys": [
     "TEF-30C",
     "TEF-CRI",
     "TEF-DLR",
-    "TEF-PBL"
+    "TEF-PBL",
+    "TEF-POR"
   ],
-  "zeilen": 1101340,
+  "zeilen": 1113483,
   "auszuege": [
     {
       "schluessel": "TEF-30C_2026-09",
@@ -73,6 +74,14 @@
       "datei": "tournament_decklists_per_player_TEF-PBL_2026-09.csv",
       "zeilen": 170170,
       "bytes": 38457753
+    },
+    {
+      "schluessel": "TEF-POR_2026-05",
+      "meta": "TEF-POR",
+      "monat": "2026-05",
+      "datei": "tournament_decklists_per_player_TEF-POR_2026-05.csv",
+      "zeilen": 12143,
+      "bytes": 2373109
     }
   ],
   "_hinweis": "Welche Auszuege der Decklisten je Spieler es gibt: je Format und Monat des Turnierdatums (SC-45, GitHub-100-MiB-Grenze). Das Frontend fragt hier nach, statt Dateien zu raten; Python-Leser nehmen scripts/per_player_auszuege.py. Gebaut aus demselben Ordner, in dem die Auszuege liegen."

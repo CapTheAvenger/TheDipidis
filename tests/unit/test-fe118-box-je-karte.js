@@ -40,7 +40,7 @@ function schluesselFn() {
         }
     };
     vm.createContext(ctx);
-    vm.runInContext('const _kartenSchluesselMerker = new Map();\n' + schneide(UT, '_istPokemonTyp') + '\n'
+    vm.runInContext('const _kartenSchluesselMerker = new Map();\nlet _kartenIndexGeprueft = null;\n' + schneide(UT, 'kartenIndexGeladen') + '\n' + schneide(UT, '_istPokemonTyp') + '\n'
         + schneide(UT, 'kartenSchluesselJeKarte') + '\n' + schneide(UT, 'kartenZeilenSchluessel')
         + '; this.f = kartenZeilenSchluessel;', ctx);
     return ctx.f;

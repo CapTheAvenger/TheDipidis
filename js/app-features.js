@@ -933,8 +933,8 @@
         function areSameInternationalPrint(set1, number1, set2, number2) {
             if (set1 === set2 && number1 === number2) return true;
             
-            // Check if cards database is loaded
-            if (!cardsBySetNumberMap || Object.keys(cardsBySetNumberMap).length === 0) {
+            // Check if cards database is loaded (FE-123: ohne Object.keys über alle Karten)
+            if (!(typeof kartenIndexGeladen === 'function' ? kartenIndexGeladen() : (cardsBySetNumberMap && Object.keys(cardsBySetNumberMap).length))) {
                 console.warn('[areSameInternationalPrint] cardsBySetNumberMap not loaded yet!');
                 return false;
             }

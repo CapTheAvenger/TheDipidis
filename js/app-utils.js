@@ -162,8 +162,21 @@ function showTableSkeleton(containerOrId, opts) {
         }
 
         // Get international prints for a specific card (set + number)
+        /* FE-123 (Hausi 19.12.2026: „alle Boxen aktualisieren“ nach 5 Minuten erst bei 11 von 87):
+           Object.keys() (und auch for-in) über die ganze Kartendatenbank kostet je Aufruf ~0,5 ms
+           und lief seit FE-118 für JEDE Turnierzeile. Einmal gefüllt, wird dasselbe Objekt gemerkt. */
+        let _kartenIndexGeprueft = null;
+        function kartenIndexGeladen() {
+            const m = cardsBySetNumberMap;
+            if (!m) return false;
+            if (m === _kartenIndexGeprueft) return true;   // dasselbe gefüllte Objekt: nicht neu zählen
+            if (Object.keys(m).length === 0) return false;
+            _kartenIndexGeprueft = m;
+            return true;
+        }
+        window.kartenIndexGeladen = kartenIndexGeladen;
         function getInternationalPrintsForCard(set, number) {
-            if (!cardsBySetNumberMap || Object.keys(cardsBySetNumberMap).length === 0) {
+            if (!kartenIndexGeladen()) {
                 debugVersionSelectionLog('[getInternationalPrintsForCard] Index not loaded yet');
                 return [];
             }
@@ -886,7 +899,7 @@ function showTableSkeleton(containerOrId, opts) {
             const set = normalizeSetCode(setCode);
             const nr = normalizeCardNumber(setNumber);
             if (!set || !nr) return nameKey;
-            const dbDa = !!(cardsBySetNumberMap && Object.keys(cardsBySetNumberMap).length);
+            const dbDa = kartenIndexGeladen();
             const merk = nameKey + '|' + set + '-' + nr;
             if (dbDa && _kartenSchluesselMerker.has(merk)) return _kartenSchluesselMerker.get(merk);
             let rec = null;

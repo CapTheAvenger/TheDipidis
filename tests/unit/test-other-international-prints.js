@@ -100,6 +100,8 @@ function baue(opts = {}) {
     vm.createContext(kasten);
     vm.runInContext([
         funktion('_intlCacheSet'),
+        'let _kartenIndexGeprueft = null;',   // FE-123: Pruefung je Objekt gemerkt
+        funktion('kartenIndexGeladen'),
         funktion('getInternationalPrintsForCard'),
         funktion('getOtherInternationalPrintOwnedCount'),
     ].join('\n'), kasten);

@@ -1,0 +1,46 @@
+{
+ "erzeugt_am": "2026-12-19T22:20:37.537Z",
+ "quelle": "tournament_decklists_per_player_* (quelle=papier)",
+ "metas": [
+  {
+   "meta": "TEF-DLR",
+   "datei": "TEF-DLR.json",
+   "turniere": 3,
+   "von": "2026-11-20",
+   "bis": "2026-12-03",
+   "listen": 1489
+  },
+  {
+   "meta": "TEF-30C",
+   "datei": "TEF-30C.json",
+   "turniere": 8,
+   "von": "2026-09-26",
+   "bis": "2026-11-14",
+   "listen": 2614
+  },
+  {
+   "meta": "TEF-PBL",
+   "datei": "TEF-PBL.json",
+   "turniere": 2,
+   "von": "2026-08-28",
+   "bis": "2026-09-18",
+   "listen": 702
+  },
+  {
+   "meta": "TEF-CRI",
+   "datei": "TEF-CRI.json",
+   "turniere": 2,
+   "von": "2026-06-06",
+   "bis": "2026-06-12",
+   "listen": 1058
+  },
+  {
+   "meta": "TEF-POR",
+   "datei": "TEF-POR.json",
+   "turniere": 2,
+   "von": "2026-05-16",
+   "bis": "2026-05-23",
+   "listen": 483
+  }
+ ]
+}

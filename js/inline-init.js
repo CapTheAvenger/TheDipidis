@@ -49,7 +49,7 @@ function toggleMenuCluster(clusterId) {
 
 const MENU_CLUSTERS = {
     meta:  ['city-league', 'city-league-analysis',
-            'current-meta', 'current-analysis', 'past-meta'],
+            'current-meta', 'current-analysis', 'past-meta', 'hall-of-fame'],
     tools: ['proxy', 'calculator'],
 };
 
@@ -685,6 +685,7 @@ try { document.documentElement.classList.add('is-signed-out'); } catch (e) {}
         'current-analysis':      'current-analysis',
         'deck-analysis':         'current-analysis', // friendly alias for the bot's "Auf Website öffnen" CTA
         'past-meta':             'past-meta',
+        'hall-of-fame':          'hall-of-fame',
         'cards':                 'cards',
         'proxy':                 'proxy',
         // Selbstverweis, sonst schreibt kanonischerHash() keinen Hash

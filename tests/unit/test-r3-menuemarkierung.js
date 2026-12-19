@@ -202,9 +202,10 @@ function erwartung() {
 
 describe('R3 — Menuemarkierung je Reiter', () => {
 
-    it('das Markup hat die 15 Reiter, mit denen hier gerechnet wird', () => {
+    it('das Markup hat die 16 Reiter, mit denen hier gerechnet wird', () => {
         // V2-15 (07.10.2026): 16 -> 15, die Kachelseite ist weg.
-        assert.equal(REITER.length, 15,
+        // FE-125 (19.12.2026): 15 -> 16, Hall of Fame (mit Menuepunkt).
+        assert.equal(REITER.length, 16,
             'Die Zahl der Reiter hat sich geaendert (' + REITER.length + '): '
             + REITER.join(', ') + '. Dann muss die Erwartung unten neu '
             + 'gemessen werden, statt still weiterzulaufen.');

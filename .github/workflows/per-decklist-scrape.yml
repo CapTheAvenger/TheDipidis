@@ -322,6 +322,8 @@ jobs:
             python3 scripts/per_player_auszuege.py stand data
             # UI-166: Major-Mengen je Karte fuer die Wunschliste (nicht blockierend)
             python3 scripts/build_major_kartenmengen.py data || echo "::warning::build_major_kartenmengen.py fehlgeschlagen — major_kartenmengen.json unveraendert"
+            # FE-125: Hall of Fame (beste Major-Listen je Meta + Konsens), nicht blockierend
+            NODE_OPTIONS=--max-old-space-size=4096 node scripts/build_hall_of_fame.js || echo "::warning::build_hall_of_fame.js fehlgeschlagen — data/hall_of_fame unveraendert"
           fi
 
       # No bump here. deploy-pages.yml rewrites ?v=, APP_VERSION, the service
@@ -394,6 +396,7 @@ jobs:
           git add -A -- 'data/tournament_decklists_per_player_*'
           git add data/data_stand.json data/datenluecken.json
           git add data/major_kartenmengen.json 2>/dev/null || true
+          git add -A -- data/hall_of_fame 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "No changes — skipping push."
             echo "pushed=false" >> "$GITHUB_OUTPUT"

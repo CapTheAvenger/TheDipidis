@@ -1,12 +1,12 @@
 // Service Worker for Pokemon TCG Analysis PWA
-// v202612191250
+// v202612192155
 // Strategies:
 //   HTML / navigation → Network-first  (users always see latest version)
 //   JS / CSS          → Network-first  (always serve fresh; fall back to cache offline)
 //   Images            → Cache-first    (rarely change)
 //   Data files        → Network-first  (fresh scraper output; fall back to cache offline)
 
-const CACHE_NAME = 'tcg-analysis-v202612191250';
+const CACHE_NAME = 'tcg-analysis-v202612192155';
 
 // Static shell — cached on install.
 //
@@ -68,6 +68,7 @@ const SHELL_ASSETS = [
   './css/side-quest.css',
   './css/ds-pocket.css',
   './css/archetyp-box.css',
+  './css/hall-of-fame.css',
   './css/quellen.css',
   './css/admin.css',
   './css/statuszustaende.css',
@@ -111,6 +112,7 @@ const SHELL_ASSETS = [
   './js/app-meta-cards.js',
   './js/app-current-meta.js',
   './js/app-past-meta.js',
+  './js/hall-of-fame.js',
   './js/app-cards-db.js',
   './js/app-init.js',
   './js/app-current-meta-analysis.js',

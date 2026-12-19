@@ -54,7 +54,7 @@
     // keinen einzigen sichtbaren Weg dorthin.
     var GROUPS = [
         { id: 'meta',      go: 'current-meta',      gl: '▦',
-          tabs: ['current-meta', 'city-league', 'past-meta', 'meta-analysis-hub'] },
+          tabs: ['current-meta', 'city-league', 'past-meta', 'hall-of-fame', 'meta-analysis-hub'] },
         { id: 'decks',     go: 'current-analysis',  gl: '▤',
           tabs: ['current-analysis', 'city-league-analysis'] },
         /* "Turnier" / "Event" HIESS FALSCH (15.09.2026).

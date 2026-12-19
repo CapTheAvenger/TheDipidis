@@ -3714,6 +3714,9 @@ if (typeof window.addEventListener === 'function') {
         }
 
         window.openShareImageModal = openShareImageModal;
+        // FE-125: die Hall of Fame baut ihr Listenbild mit demselben Raster-Bildbauer.
+        window._buildDeckCanvas = _buildDeckCanvas;
+        window.exportDeckAsImage = exportDeckAsImage;
         window.closeShareImageModal = closeShareImageModal;
         window.shareImageDownload = shareImageDownload;
         window.shareImageNative = shareImageNative;

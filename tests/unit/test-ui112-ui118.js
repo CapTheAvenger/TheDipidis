@@ -38,12 +38,12 @@ describe('UI-112 Etappe 3: Raumwahl ueber der Deck-Analyse (ausgefuehrt)', () =>
             const z = u.zeile();
             assert.ok(z, 'keine Raumwahl ueber der Deck-Analyse');
             const kn = z.querySelectorAll('.ds-filter-btn');
-            assert.deepEqual(kn.map(b => b.getAttribute('data-space')), ['jp', 'gl', 'past']);
+            assert.deepEqual(kn.map(b => b.getAttribute('data-space')), ['jp', 'gl', 'past', 'hof']);
             assert.deepEqual(kn.filter(b => b.classList.contains('is-on')).map(b => b.getAttribute('data-space')), [an]);
             assert.equal(z.querySelectorAll('.ds-filter-group').length, 1, 'keine zweite Formatwahl');
             kn.forEach(b => b.click());
-            const soll = { jp: 'city-league-analysis', gl: 'current-analysis', past: 'past-meta' };
-            assert.deepEqual(u.ziele, ['jp', 'gl', 'past'].filter(k => k !== an).map(k => soll[k]));
+            const soll = { jp: 'city-league-analysis', gl: 'current-analysis', past: 'past-meta', hof: 'hall-of-fame' };
+            assert.deepEqual(u.ziele, ['jp', 'gl', 'past', 'hof'].filter(k => k !== an).map(k => soll[k]));
         });
     }
 });

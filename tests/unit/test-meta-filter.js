@@ -43,13 +43,14 @@ describe('Filter — Aufbau', () => {
         assert.match(SW, /'\.\/js\/ds-filter\.js'/);
     });
 
-    it('drei Datenraeume, jeder auf genau einen Reiter', () => {
+    it('drei Datenraeume plus Hall of Fame, jeder auf genau einen Reiter', () => {
         const block = /var RAEUME = \[([\s\S]*?)\n    \];/.exec(CODE);
         assert.ok(block, 'RAEUME nicht gefunden');
         const keys = [...block[1].matchAll(/key:\s*'([^']+)'/g)].map(m => m[1]);
         const tabs = [...block[1].matchAll(/tab:\s*'([^']+)'/g)].map(m => m[1]);
-        assert.deepStrictEqual(keys, ['jp', 'gl', 'past']);
-        assert.deepStrictEqual(tabs, ['city-league', 'current-meta', 'past-meta']);
+        // FE-126 (20.12.2026): Hall of Fame steht als vierter Knopf in der Zeile.
+        assert.deepStrictEqual(keys, ['jp', 'gl', 'past', 'hof']);
+        assert.deepStrictEqual(tabs, ['city-league', 'current-meta', 'past-meta', 'hall-of-fame']);
     });
 
     it('die Zeile sitzt in allen drei Reitern an derselben Stelle', () => {
@@ -57,7 +58,7 @@ describe('Filter — Aufbau', () => {
         // als dieselbe Zeile.
         const a = /var ANKER = \{([\s\S]*?)\n    \};/.exec(CODE);
         assert.ok(a);
-        for (const t of ['city-league', 'current-meta', 'past-meta']) {
+        for (const t of ['city-league', 'current-meta', 'past-meta', 'hall-of-fame']) {
             assert.ok(a[1].includes("'" + t + "'"), t + ' fehlt');
         }
         assert.match(a[1], /header/);

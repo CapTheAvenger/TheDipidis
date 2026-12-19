@@ -1747,6 +1747,9 @@ const BASE_PATH = './data/';
                     case 'past-meta':
                         if (!window.pastMetaLoaded) loadPastMeta();
                         break;
+                    case 'hall-of-fame':
+                        if (window.HallOfFame) window.HallOfFame.init();
+                        break;
                     case 'cards':
                         if (!window.cardsLoaded) loadCards();
                         break;

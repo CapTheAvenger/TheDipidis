@@ -72,7 +72,7 @@ FAMILIEN = [
     # (vgl. SC-29). Sie gehen nur gemeinsam zurueck.
     ("turnierdaten", re.compile(r"^data/(labs_[^/]+|tournament_decklists_per_player[^/]*"
                                 r"|player_continuity[^/]*|deckempfehlung[^/]*"
-                                r"|masterclass[^/]*(/.+)?)$")),
+                                r"|masterclass[^/]*(/.+)?|hall_of_fame/.+)$")),
     # SC-42 (27.10.2026): das Online-Fenster und seine Kopfdaten. Wochenlauf
     # #189 hielt die CSV zurueck und lieferte die Meta-Datei — auf main stand
     # die Tabelle fuer 09.–23.10. unter dem Kopf 13.–27.10.

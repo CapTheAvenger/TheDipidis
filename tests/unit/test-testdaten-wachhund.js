@@ -157,6 +157,7 @@ function gleichheiten(datei) { return zeilenMit(datei, GLEICHHEIT); }
  * Eintrag laesst diesen Test fallen — genau das ist der Zweck.
  */
 const REGISTER = {
+    'test-fe125-hall-of-fame.js': 'FE-125 (19.12.2026): liest data/hall_of_fame/ nur auf FORM — jedes Meta im Index hat seine Datei, Turniere stehen absteigend nach Datum, Archetypen nach bester Platzierung, je Archetyp 1 bis 3 Listen (Regel der Seite: Top 3), die erste Liste traegt den besten Platz, eine Konsens-Liste hat hoechstens 60 Karten (Deckgrenze). Kein Name, kein Turnier und keine Zahl aus den Daten; das Verhalten laeuft auf gesetzten Zeilen. Ungleichungen: mindestens ein Meta (Vorpruefung gegen ein leeres Bestehen), 1..3 Listen und 1..60 Karten (Regeln, keine Wochenwerte).',
     'test-fe94-kartenvarianten.js': 'FE-94 (16.12.2026): liest data/kartenvarianten/ nur auf FORM — der Index nennt genau die vorhandenen Setdateien mit ihrer Zahl an Drucken, jede Zeile ist [Schluessel, Preis|null] mit bekanntem Typ. Kein Name, kein Preis und keine Anzahl aus der Quelle als feste Zahl; die Untergrenze gegen eine umgebaute Quelle steht im Erzeuger (scripts/build_kartenvarianten.py). Alle Verhaltensregeln laufen auf gesetzten Daten.',
     'test-fe93-reihe-sammlung-wunsch.js': 'FE-93 (16.12.2026): liest data/pokemon_vorstufen.json nur auf FORM — jede Vorstufe ist eine nicht leere Liste, keine Fossil-Kante, _meta.namen gleich der Zahl der Schluessel, die Datei ist nicht leer. Kein Name und keine Zahl aus der Quelle; die Untergrenze gegen eine umgebaute Quelle steht im Erzeuger (scripts/build_pokemon_vorstufen.py). Alle Verhaltensregeln laufen auf gesetzten Daten.',
     'test-referenz-major-namensbruecke.js': 'Referenz-Major-Bruecke (06.12.2026): liest aus data/archetype_aliases.json NUR den einen geprueften Eintrag decklisten_zu_labs.Hydrapple und prueft, dass er auf Ogerpon Meganium Hydrapple zeigt — eine gepflegte Zuordnung, kein Wochenwert. Alle anderen Zusicherungen laufen auf gesetzten Listen.',
@@ -698,7 +699,10 @@ const REGISTER = {
  * mindestens EINE Faehigkeit nur im Nachtrag (champions_ability_overrides.json)
  * steht — sonst prueft die Zusicherung „Nachtrag ist nachschlagbar“ nichts.
  * Untergrenze gegen ein leeres Bestehen, kein Wochenwert. */
-const OBERGRENZE = 393 + 1 + 2 + 13 + 2 + 92 + 1 + 1 + 1 + 6 + 1;
+/* +3 am 19.12.2026 (FE-125): test-fe125-hall-of-fame.js — mindestens ein Meta im Index
+ * (Vorpruefung gegen ein leeres Bestehen), 1 bis 3 Listen je Archetyp (Regel der Seite)
+ * und 1 bis 60 Karten je Konsens-Liste (Deckgrenze). Keine Zahl aus den Daten. */
+const OBERGRENZE = 393 + 1 + 2 + 13 + 2 + 92 + 1 + 1 + 1 + 6 + 1 + 3;
 
 /* Die zweite Sperrklinke, eingezogen am 22.09.2026: so viele
    Gleichheiten gegen eine zweistellige Zahl stehen heute in Dateien,
@@ -734,7 +738,9 @@ const OBERGRENZE = 393 + 1 + 2 + 13 + 2 + 92 + 1 + 1 + 1 + 6 + 1;
 /* +3 am 10.11.2026: test-ui161-neues-set-haelften.js — die Zahlen kommen aus dem Test selbst (gesetzte Karten:
  * 30 Kacheln, Nummern 94/95/96/97, Name der Haelften), nicht aus data/. Aus data/ liest die Datei nur die
  * Namensgleichheit der Haelften DLR 94 bis 99. */
-const OBERGRENZE_GLEICHHEIT = 162 + 2 + 1 + 1 + 3;
+/* +1 am 19.12.2026 (FE-125): test-fe125-hall-of-fame.js vergleicht die Feldgroesse 2692 und
+ * die Zahl der Karten einer Liste — beide aus GESETZTEN Zeilen im Test, nicht aus data/. */
+const OBERGRENZE_GLEICHHEIT = 162 + 2 + 1 + 1 + 3 + 1;
 
 describe('kein Unit-Test behauptet etwas ueber die Daten dieser Woche', () => {
 

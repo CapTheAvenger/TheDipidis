@@ -446,6 +446,8 @@ def run():
                 'cards.ansichtNormal', 'cards.ansichtReverse',
                 // FE-88 (15.12.2026): Szenebegriffe der Box-Sortierung
                 'abx.sortAnteil', 'abx.sortMarke', 'abx.normal', 'abx.knopfProxy',
+                // FE-125 (19.12.2026): Name des Reiters ist in beiden Sprachen derselbe
+                'menu.hallOfFame', 'hof.titel',
             ]);
             for (const key of Object.keys(translations.en)) {
                 if (skip.has(key)) continue;

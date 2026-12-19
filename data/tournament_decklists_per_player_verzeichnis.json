@@ -1,16 +1,133 @@
 {
   "quelle": "tournament_decklists_per_player",
-  "stand": "2026-12-19T22:00:26+00:00",
+  "stand": "2026-12-19T23:27:02+00:00",
   "schluessel": "<meta>_<jjjj-mm des tournament_date>; ohne Format: _unsorted",
   "meta_keys": [
+    "BRS-SCR",
+    "BRS-SFA",
+    "BRS-TEF",
+    "BRS-TWM",
+    "BST-PAR",
     "TEF-30C",
     "TEF-CRI",
     "TEF-DLR",
     "TEF-PBL",
     "TEF-POR"
   ],
-  "zeilen": 1113483,
+  "zeilen": 1220503,
   "auszuege": [
+    {
+      "schluessel": "BRS-SCR_2024-09",
+      "meta": "BRS-SCR",
+      "monat": "2024-09",
+      "datei": "tournament_decklists_per_player_BRS-SCR_2024-09.csv",
+      "zeilen": 6219,
+      "bytes": 1202304
+    },
+    {
+      "schluessel": "BRS-SCR_2024-10",
+      "meta": "BRS-SCR",
+      "monat": "2024-10",
+      "datei": "tournament_decklists_per_player_BRS-SCR_2024-10.csv",
+      "zeilen": 9326,
+      "bytes": 1817998
+    },
+    {
+      "schluessel": "BRS-SCR_2024-11",
+      "meta": "BRS-SCR",
+      "monat": "2024-11",
+      "datei": "tournament_decklists_per_player_BRS-SCR_2024-11.csv",
+      "zeilen": 3813,
+      "bytes": 733305
+    },
+    {
+      "schluessel": "BRS-SFA_2024-08",
+      "meta": "BRS-SFA",
+      "monat": "2024-08",
+      "datei": "tournament_decklists_per_player_BRS-SFA_2024-08.csv",
+      "zeilen": 3460,
+      "bytes": 678070
+    },
+    {
+      "schluessel": "BRS-SFA_2024-09",
+      "meta": "BRS-SFA",
+      "monat": "2024-09",
+      "datei": "tournament_decklists_per_player_BRS-SFA_2024-09.csv",
+      "zeilen": 3538,
+      "bytes": 695372
+    },
+    {
+      "schluessel": "BRS-TEF_2024-04",
+      "meta": "BRS-TEF",
+      "monat": "2024-04",
+      "datei": "tournament_decklists_per_player_BRS-TEF_2024-04.csv",
+      "zeilen": 18070,
+      "bytes": 3512314
+    },
+    {
+      "schluessel": "BRS-TEF_2024-05",
+      "meta": "BRS-TEF",
+      "monat": "2024-05",
+      "datei": "tournament_decklists_per_player_BRS-TEF_2024-05.csv",
+      "zeilen": 19008,
+      "bytes": 3752355
+    },
+    {
+      "schluessel": "BRS-TEF_2024-06",
+      "meta": "BRS-TEF",
+      "monat": "2024-06",
+      "datei": "tournament_decklists_per_player_BRS-TEF_2024-06.csv",
+      "zeilen": 4030,
+      "bytes": 789692
+    },
+    {
+      "schluessel": "BRS-TWM_2024-06",
+      "meta": "BRS-TWM",
+      "monat": "2024-06",
+      "datei": "tournament_decklists_per_player_BRS-TWM_2024-06.csv",
+      "zeilen": 7940,
+      "bytes": 1552588
+    },
+    {
+      "schluessel": "BST-PAR_2024-01",
+      "meta": "BST-PAR",
+      "monat": "2024-01",
+      "datei": "tournament_decklists_per_player_BST-PAR_2024-01.csv",
+      "zeilen": 14011,
+      "bytes": 2691179
+    },
+    {
+      "schluessel": "BST-PAR_2024-02",
+      "meta": "BST-PAR",
+      "monat": "2024-02",
+      "datei": "tournament_decklists_per_player_BST-PAR_2024-02.csv",
+      "zeilen": 9063,
+      "bytes": 1730450
+    },
+    {
+      "schluessel": "BST-PAR_2024-03",
+      "meta": "BST-PAR",
+      "monat": "2024-03",
+      "datei": "tournament_decklists_per_player_BST-PAR_2024-03.csv",
+      "zeilen": 7242,
+      "bytes": 1375894
+    },
+    {
+      "schluessel": "TEF-30C_2024-05",
+      "meta": "TEF-30C",
+      "monat": "2024-05",
+      "datei": "tournament_decklists_per_player_TEF-30C_2024-05.csv",
+      "zeilen": 905,
+      "bytes": 184272
+    },
+    {
+      "schluessel": "TEF-30C_2024-06",
+      "meta": "TEF-30C",
+      "monat": "2024-06",
+      "datei": "tournament_decklists_per_player_TEF-30C_2024-06.csv",
+      "zeilen": 395,
+      "bytes": 77935
+    },
     {
       "schluessel": "TEF-30C_2026-09",
       "meta": "TEF-30C",

@@ -68,6 +68,12 @@
              das Original ohnehin. Die Zeile oben traegt nur noch die
              Raumwahl; das Original bleibt sichtbar. */
           formatInSteuerung: true },
+        /* FE-126 (Hausi 20.12.2026): die Hall of Fame direkt neben
+           „Vergangene Formate“, damit sie von der Startseite mit einem
+           Tipp erreichbar ist. Kein eigener Kartenpool — sie hat keine
+           Formatwahl in dieser Zeile (die Metas waehlt der Reiter selbst). */
+        { key: 'hof',  tab: 'hall-of-fame', de: '🏆 Hall of Fame', en: '🏆 Hall of Fame',
+          quelle: null, zweiteDe: 'Meta', zweiteEn: 'Meta' },
     ];
 
     // Wo die Zeile in den jeweiligen Reiter kommt. Sie sitzt direkt
@@ -78,6 +84,7 @@
         'city-league':  '#city-league .city-league-header',
         'current-meta': '#current-meta .header',
         'past-meta':    '#past-meta .header',
+        'hall-of-fame': '#hall-of-fame .header',
     };
 
     /* UI-112 Etappe 3 (Hausi 06.10.2026: „Ja, so bauen“): dieselbe Raumwahl
@@ -89,7 +96,7 @@
         'city-league-analysis': { raum: 'jp', anker: '#city-league-analysis #tab-decks > .header' },
         'current-analysis':     { raum: 'gl', anker: '#current-analysis .header' },
     };
-    var ZIEL_ANALYSE = { jp: 'city-league-analysis', gl: 'current-analysis', past: 'past-meta' };
+    var ZIEL_ANALYSE = { jp: 'city-league-analysis', gl: 'current-analysis', past: 'past-meta', hof: 'hall-of-fame' };
 
     function de() {
         return (typeof window.getLang === 'function' && window.getLang() === 'de');

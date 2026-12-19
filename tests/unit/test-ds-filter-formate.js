@@ -605,8 +605,9 @@ describe('UI-33 — Rotationen zeigt das Format bei Turnier, Archetyp und Karten
     it('die Zeile oben traegt nur die Raumwahl, keine Formatkopie', () => {
         const u = rotationen();
         assert.ok(u.zeile(), 'die Zeile fehlt ganz');
-        assert.ok(u.zeile().querySelectorAll('.ds-filter-btn').filter(b => b.getAttribute('data-space')).length === 3,
-            'die Raumwahl Japan/Global/Rotationen fehlt');
+        // FE-126 (20.12.2026): vierter Knopf Hall of Fame
+        assert.ok(u.zeile().querySelectorAll('.ds-filter-btn').filter(b => b.getAttribute('data-space')).length === 4,
+            'die Raumwahl Japan/Global/Rotationen/Hall of Fame fehlt');
         assert.ok(!u.zeile().querySelector('.ds-filter-select'), 'oben steht wieder eine Formatkopie');
         assert.equal(u.zeile().querySelectorAll('.ds-filter-lab').length, 0);
     });

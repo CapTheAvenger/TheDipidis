@@ -21,8 +21,8 @@ id_expansion,expansion_code,name,release_date,code_source,n_singles
 5212,,Pokémon Card Gym Promo Scarlet & Violet Vol. 1,2022-11-29,,304
 5241,SVP,World Championships 2023 Paradise Resort Full Set,2023-01-06,tcg,304
 4382,FST,Fusion Strike,2021-08-30,tcg,303
+6455,,,2026-01-28,,303
 6127,,,2025-05-02,,302
-6455,,,2026-01-28,,302
 6395,ASC,Ascended Heroes,2025-11-20,tcg,295
 2487,UNM,Unified Minds,2019-06-13,tcg,294
 4390,,VMAX Climax,2021-10-04,,293
@@ -30,7 +30,7 @@ id_expansion,expansion_code,name,release_date,code_source,n_singles
 2644,CEC,Cosmic Eclipse,2019-09-03,tcg,286
 5879,SSP,Surging Sparks,2024-08-23,tcg,281
 2370,LOT,Lost Thunder,2018-08-28,tcg,278
-1612,,,0000-00-00,,273
+1612,,,0000-00-00,,274
 4979,ASR,Astral Radiance,2022-03-09,tcg,271
 5385,OBF,Obsidian Flames,2023-05-26,tcg,271
 5546,PAF,Paldean Fates,2023-11-16,tcg,270
@@ -65,7 +65,7 @@ id_expansion,expansion_code,name,release_date,code_source,n_singles
 6310,,CSVE2C: Battle Party Shining Dream Set 1,2025-09-30,,232
 1745,SUM,Sun & Moon,2016-11-09,tcg,228
 3199,DAA,Darkness Ablaze,2020-05-20,tcg,227
-3484,VIV,Vivid Voltage,2020-09-01,tcg,225
+3484,VIV,Vivid Voltage,2020-09-01,tcg,226
 6999,,Shiny VMAX Collection,2026-12-03,,223
 1824,BUS,Burning Shadows,2017-06-29,tcg,222
 6408,,CS1DC: Dynamax Clash V Starter Deck,2024-07-24,,222
@@ -87,9 +87,9 @@ id_expansion,expansion_code,name,release_date,code_source,n_singles
 6604,,30th Celebration Indonesian & Thai,2026-06-02,,207
 3675,BST,Battle Styles,2020-12-15,tcg,206
 6342,,CSM1bC: Storming Emergence - Verdant,2024-11-14,,204
+6391,,,2025-11-19,,204
 6311,,CSVE1C: Battle Party Dream Together Set 1,2025-04-24,,202
 5431,PPS3,Play! Pokémon Prize Pack Series Three,2023-08-02,pps,201
-6391,,,2025-11-19,,200
 6298,,CS1bC: Dynamax Clash - Flame,2024-07-24,,199
 6925,,CBB7C: Gem Pack Vol. 7,2026-10-20,,197
 5313,PPS2,Play! Pokémon Prize Pack Series Two,2023-03-20,pps,196
@@ -123,10 +123,10 @@ id_expansion,expansion_code,name,release_date,code_source,n_singles
 6287,,Black & White ID/TH,2025-08-28,,176
 6602,,30th Celebration JP,2026-06-02,,176
 6603,,30th Celebration Simplified Chinese,2026-06-02,,176
+1687,BKP,BREAKpoint,2016-01-04,tcg,175
 5927,,Generations Start Decks: Pikachu ex & Snorlax ex,2024-10-25,,175
 6232,MEP,First Partner Illustration,2025-09-25,tcg,175
 6928,,CSV10.5C: Black Bolt S-Ch Jumbo,2026-10-21,,175
-1687,BKP,BREAKpoint,2016-01-04,tcg,174
 6130,,Black Bolt JP,2025-05-05,,174
 6131,,White Flare JP,2025-05-05,,174
 6929,,CSV10.6C: White Flare S-Ch,2026-10-21,,174
@@ -143,12 +143,12 @@ id_expansion,expansion_code,name,release_date,code_source,n_singles
 6110,,CSV3C: Fearless Terastal,2025-04-16,,165
 6169,,CSV4C: Bonus Round,2025-06-11,,165
 6237,,CSV5C: Dark Crystal Blaze,2025-07-30,,164
+1706,FCO,Fates Collide,2016-03-22,tcg,163
 6121,,CSV2C: Miracle Journey,2025-03-07,,163
 6197,,,2025-07-17,,163
 6362,,CSV6C: True Mystery,2025-10-28,,163
 6397,,CS5DC: Brave Stars V Starter Deck,2025-11-21,,163
 1577,BCR,Boundaries Crossed,0000-00-00,tcg,162
-1706,FCO,Fates Collide,2016-03-22,tcg,162
 5021,,Base Expansion Pack,2022-03-24,,157
 4341,,,2021-06-23,,154
 1560,LA,Legends Awakened,0000-00-00,tcg,153
@@ -157,6 +157,7 @@ id_expansion,expansion_code,name,release_date,code_source,n_singles
 1521,PHF,Phantom Forces,0000-00-00,tcg,151
 4168,,Pokémon Card VS Grass/Lightning,2021-03-23,,151
 6543,,CSVH4C: Happy Set Decidueye & Melmetal & Koraidon & Miraidon Box Set,2026-03-31,,151
+7009,,,2026-12-14,,151
 1566,HS,HeartGold & SoulSilver,0000-00-00,tcg,150
 1843,CIN,Crimson Invasion,2017-08-25,tcg,150
 1548,UF,EX Unseen Forces,0000-00-00,tcg,148
@@ -186,11 +187,11 @@ id_expansion,expansion_code,name,release_date,code_source,n_singles
 1557,SW,Secret Wonders,0000-00-00,tcg,136
 6292,,CBB3C: Gem Pack Vol. 3,2025-09-01,,136
 6703,,Legends Awakened ID/TH,2026-09-28,,136
+1660,AOR,Ancient Origins,2015-08-05,tcg,135
 5782,,Stellar Miracle,2024-06-03,,135
 1556,MT,Mysterious Treasures,0000-00-00,tcg,134
 1529,G1,Gym Heroes,0000-00-00,tcg,133
 1576,DRX,Dragons Exalted,0000-00-00,tcg,133
-1660,AOR,Ancient Origins,2015-08-05,tcg,133
 5690,,Mask of Change,2024-03-16,,133
 1530,G2,Gym Challenge,0000-00-00,tcg,132
 1742,EVO,Evolutions,2016-10-21,tcg,132
@@ -251,13 +252,13 @@ id_expansion,expansion_code,name,release_date,code_source,n_singles
 5620,PPS4,Play! Pokémon Prize Pack Series Four,2024-02-02,pps,114
 6932,,Aura Seeker,2026-10-23,,114
 1534,N4,Neo Destiny,0000-00-00,tcg,113
+1545,TRR,EX Team Rocket Returns,0000-00-00,tcg,113
 1546,DX,EX Deoxys,0000-00-00,tcg,113
 1551,HP,EX Holon Phantoms,0000-00-00,tcg,113
 1567,UL,Unleashed,0000-00-00,tcg,113
 1573,NVI,Noble Victories,0000-00-00,tcg,113
 4509,,"Darkness, and to Light...",2022-01-25,,113
 6636,,Storm Emeralda,2026-07-02,,113
-1545,TRR,EX Team Rocket Returns,0000-00-00,tcg,112
 1547,EM,EX Emerald,0000-00-00,tcg,112
 3881,,Sky-Splitting Charisma,2021-03-17,,112
 1558,GE,Great Encounters,0000-00-00,tcg,111
@@ -733,7 +734,7 @@ id_expansion,expansion_code,name,release_date,code_source,n_singles
 5728,,Deoxys Constructed Starter Deck,2024-04-08,,15
 5978,,McDonald's Dragon Discovery,2024-12-04,,15
 6369,,Shining Pokémon Poké Ball Gift Box,2024-11-14,,15
-6940,,,2026-11-02,,15
+6940,,McDonald's Collection 2026,2026-11-02,,15
 4267,,,2022-07-22,,14
 4292,,,2022-10-04,,14
 4300,,,2023-01-03,,14

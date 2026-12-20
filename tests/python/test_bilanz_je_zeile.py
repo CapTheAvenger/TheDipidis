@@ -257,8 +257,46 @@ def test_eine_echte_null_bilanz_gibt_es_nicht():
 # 4. Der Bestand
 # ─────────────────────────────────────────────────────────────────────
 
+def _abdeckungsbeginn():
+    """Erster Turniertag in player_continuity.csv — ab hier gibt es eine
+    Quelle fuer Bilanzen und Labs-Kennungen."""
+    if not os.path.exists(KONTINUITAET):
+        return ""
+    with open(KONTINUITAET, newline="", encoding="utf-8") as f:
+        daten = [(r.get("tournament_date") or "").strip() for r in csv.DictReader(f)]
+    daten = [d for d in daten if d]
+    return min(daten) if daten else ""
+
+
+def _in_abdeckung(schluessel):
+    """FE-127 (20.12.2026): die nachgeholten Day-2-Listen alter Formate
+    (2024/2025) haben keine Labs-Kennung und keine Bilanz-Quelle; Day 2
+    ist dort das Ergebnis, die Bilanz wird nicht gebraucht (Entscheidung
+    Hausi). Geprueft werden die Listen MIT Kennung. Dass eine Liste ohne
+    Kennung wirklich alt ist, haelt der naechste Test fest."""
+    return bool(schluessel[0])
+
+
+def test_ohne_kennung_nur_vor_der_abdeckung(decklisten):
+    """Die Ausnahme oben darf kein aktuelles Turnier verstecken (SC-33):
+    eine Papierliste ohne Labs-Kennung muss VOR dem ersten Turnier in
+    player_continuity.csv liegen."""
+    beginn = _abdeckungsbeginn()
+    assert beginn, "player_continuity.csv ohne Datum — die Grenze fehlt"
+    ohne = [k for k in decklisten if not _in_abdeckung(k)]
+    zu_neu = sorted({(z["tournament_date"], z["limitless_tournament_id"])
+                     for k, z in decklisten.items()
+                     if not _in_abdeckung(k)
+                     and (z.get("tournament_date") or "") >= beginn})
+    assert zu_neu == [], (
+        f"Papierlisten ohne Labs-Kennung ab {beginn} (Datum, Limitless): "
+        f"{zu_neu[:10]} — die Aufloesung auf die Labs-Kennung greift nicht")
+    assert len(ohne) < len(decklisten), "keine einzige Liste mit Kennung"
+
+
 def test_keine_deckliste_traegt_mehr_null_null_null(decklisten):
-    genullt = [k for k, z in decklisten.items() if _ist_genullt(z)]
+    genullt = [k for k, z in decklisten.items()
+               if _in_abdeckung(k) and _ist_genullt(z)]
     je_turnier = collections.Counter(k[0] for k in genullt)
     assert genullt == [], (
         f"{len(genullt)} von {len(decklisten)} Decklisten tragen 0-0-0 "
@@ -313,6 +351,8 @@ def test_jede_bilanz_im_bestand_steht_so_in_player_continuity(decklisten):
                               []).append(r)
     erfunden = []
     for (tid, platz, name), z in decklisten.items():
+        if not _in_abdeckung((tid, platz, name)):
+            continue                       # alte Day-2-Liste, siehe oben
         if any(str(z[s]).strip() == "" for s in BILANZSPALTEN):
             continue                       # als "keine Quelle" gekennzeichnet
         kand = quelle.get((tid, platz)) or []

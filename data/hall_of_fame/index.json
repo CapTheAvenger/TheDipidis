@@ -1,5 +1,5 @@
 {
- "erzeugt_am": "2026-12-20T00:58:35.584Z",
+ "erzeugt_am": "2026-12-20T06:51:27.125Z",
  "quelle": "tournament_decklists_per_player_* (quelle=papier)",
  "metas": [
   {
@@ -13,10 +13,10 @@
   {
    "meta": "TEF-30C",
    "datei": "TEF-30C.json",
-   "turniere": 10,
-   "von": "2024-05-11",
+   "turniere": 8,
+   "von": "2026-09-26",
    "bis": "2026-11-14",
-   "listen": 2662
+   "listen": 2614
   },
   {
    "meta": "TEF-PBL",

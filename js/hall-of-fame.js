@@ -48,7 +48,7 @@
         const t = String(typ || '').toLowerCase();
         if (/ energy$/i.test(String(name || '')) || /energy/.test(t)) return 'energie';
         if (/supporter|item|tool|stadium|trainer/.test(t)) return 'trainer';
-        if (/basic|stage|mega|vstar|vmax|ex|^v$|pokemon|pokémon|break|legend|restored/.test(t)) return 'pokemon';
+        if (/basic|stage|mega|vstar|vmax|v-union|vunion|level up|ex|^v$|pokemon|pokémon|break|legend|restored/.test(t)) return 'pokemon';
         return 'trainer';
     }
     const GRUPPEN = [['pokemon', 'Pokémon'], ['trainer', 'Trainer'], ['energie', 'Energy']];
@@ -122,6 +122,18 @@
     let listenIndex = {};
 
     function icon(name) {
+        // FE-127: Archetypen alter Formate bringen ihre Bilder in der
+        // Datei mit (aus den Pokemon ihrer Listen); eine leere Liste heisst
+        // "kein Bild", dann bleibt der Anfangsbuchstabe — nie geraten.
+        const eigene = daten && daten.icons ? daten.icons[name] : undefined;
+        if (Array.isArray(eigene)) {
+            const ai = global.ArchetypeIcons;
+            if (eigene.length && ai && typeof ai.slugIconHtml === 'function') {
+                const h = eigene.map((s) => ai.slugIconHtml(s, { size: 'sm' })).join('');
+                if (h) return '<span class="hof-icon"><span class="tcg-pokemon-icon-group tcg-pokemon-icon-group--inline">' + h + '</span></span>';
+            }
+            return '<span class="hof-icon hof-icon-leer" aria-hidden="true">' + esc(String(name || '?').trim().charAt(0)) + '</span>';
+        }
         try {
             if (global.ArchetypeIcons && typeof global.ArchetypeIcons.getIconHtml === 'function') {
                 const h = global.ArchetypeIcons.getIconHtml(name, { size: 'sm', layout: 'inline' });
@@ -288,7 +300,7 @@
         modus(sch, m) { ansicht[sch] = m; zeichnen(); },
         textKopieren,
         bildKopieren,
-        _logik: { listeAlsText, gruppe, gruppiert, datumDe }
+        _logik: { listeAlsText, gruppe, gruppiert, datumDe, icon, _setDaten: (d) => { daten = d; } }
     };
     if (typeof module !== 'undefined' && module.exports) module.exports = global.HallOfFame;
 })(typeof window !== 'undefined' ? window : globalThis);

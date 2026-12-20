@@ -263,7 +263,19 @@ describe('Deck-Builder: die Turniergroesse wird auch unter der Limitless-ID gefu
         assert.ok(papier.length > 0 && online.length > 0,
             `Datei fuehrt nicht mehr beide Herkuenfte: papier=${papier.length}, `
             + `online=${online.length}`);
-        const leer = papier.filter(f => f[iTid] === '');
+        /* FE-127 (20.12.2026): die nachgeholten Day-2-Listen alter
+           Formate (2024/2025) liegen VOR der Labs-Abdeckung und haben
+           keine Kennung — dort gibt es keine. Verlangt wird die Kennung
+           ab dem ersten Turniertag in player_continuity.csv; davor nicht. */
+        const iDat = kopf.indexOf('tournament_date');
+        assert.ok(iDat >= 0);
+        const kont = lies('data/player_continuity.csv').split('\n');
+        const kKopf = kont[0].replace(/^\uFEFF/, '').split(',');
+        const kDat = kKopf.indexOf('tournament_date');
+        const beginn = kont.slice(1).map(z => (z.split(',')[kDat] || '').trim())
+            .filter(Boolean).sort()[0];
+        assert.ok(beginn, 'player_continuity.csv ohne Datum — die Grenze fehlt');
+        const leer = papier.filter(f => f[iTid] === '' && f[iDat] >= beginn);
         assert.equal(leer.length, 0,
             `${leer.length} PAPIER-Zeile(n) ohne tournament_id — der Rueckfall `
             + `auf limitless_tournament_id ist zurueck und _sizeWeight vergibt `

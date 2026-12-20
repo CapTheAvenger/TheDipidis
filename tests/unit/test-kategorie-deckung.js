@@ -172,3 +172,25 @@ describe('Der Bau selbst bleibt unveraendert', () => {
             + 'verschwunden — dann baut der naechste Durchgang sie neu');
     });
 });
+
+describe('FE-127: alte Pokemon-Typen werden ausgefuehrt einsortiert', () => {
+    it('VMAX, VSTAR, V-UNION zaehlen als Pokemon, ein Supporter nicht', () => {
+        const vm = require('vm');
+        const quelle = fs.readFileSync(path.join(__dirname, '..', '..', 'js', 'deck-builder-consistency.js'), 'utf8');
+        const i = quelle.indexOf('function _kategorieDeckung');
+        assert.ok(i > 0);
+        // bis zur naechsten Funktion auf derselben Einrueckung schneiden
+        let tiefe = 0, j = quelle.indexOf('{', i);
+        for (; j < quelle.length; j++) {
+            if (quelle[j] === '{') tiefe++;
+            else if (quelle[j] === '}' && --tiefe === 0) break;
+        }
+        const fn = vm.runInNewContext('(' + quelle.slice(i, j + 1) + ')', { _getCardDb: () => null });
+        const kategorien = (typ) => Object.keys(
+            fn([{ cards: [{ type: typ }, { type: 'Item' }] }], [])).filter(k => k[0] !== '_').sort();
+        for (const typ of ['VMAX', 'VSTAR', 'V-UNION']) {
+            assert.deepEqual(kategorien(typ), ['Item', 'Pokemon'], typ);
+        }
+        assert.deepEqual(kategorien('Supporter'), ['Item', 'Supporter']);
+    });
+});

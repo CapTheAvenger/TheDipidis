@@ -111,7 +111,16 @@ def test_eine_ueberschneidung_kommt_nur_ueber_online_zustande():
 
 
 def test_der_namensverbund_traegt():
-    archetypen = _menge(DECKLISTEN, "deck_archetype")
+    # FE-127 (20.12.2026): gemessen wird nur, wo es ein Gegenstueck geben
+    # KANN. Die nachgeholten Day-2-Listen alter Formate (2024/2025) liegen
+    # vor der Labs-Abdeckung und tragen keine Labs-Kennung; ihre
+    # Limitless-Archetypnamen ("Decklist", "Charizard Box", "Arceus
+    # Rayquaza") hat Labs nie gefuehrt. Online-Zeilen haben ebenfalls
+    # keine Kennung, ihr Verbund laeuft ueber den Namen und bleibt drin.
+    archetypen = _menge([z for z in DECKLISTEN
+                         if (z.get("tournament_id") or "").strip()
+                         or (z.get("quelle") or "").strip() == "online"],
+                        "deck_archetype")
     namen = _menge(LABS, "deck_name")
     assert archetypen, "deck_archetype ist leer"
     treffer = archetypen & namen

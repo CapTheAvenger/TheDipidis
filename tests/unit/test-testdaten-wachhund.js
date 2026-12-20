@@ -702,7 +702,12 @@ const REGISTER = {
 /* +3 am 19.12.2026 (FE-125): test-fe125-hall-of-fame.js — mindestens ein Meta im Index
  * (Vorpruefung gegen ein leeres Bestehen), 1 bis 3 Listen je Archetyp (Regel der Seite)
  * und 1 bis 60 Karten je Konsens-Liste (Deckgrenze). Keine Zahl aus den Daten. */
-const OBERGRENZE = 393 + 1 + 2 + 13 + 2 + 92 + 1 + 1 + 1 + 6 + 1 + 3;
+/* +3 am 20.12.2026 (FE-127): test-fe125-hall-of-fame.js — hoechstens zwei
+ * Bilder je Archetyp (Regel der Seite) und mindestens eine mitgelieferte
+ * Bildliste (gegen ein leeres Bestehen); test-schluessel-und-schreibweg.js —
+ * die Kennungspflicht gilt ab dem ERSTEN Datum in player_continuity.csv
+ * (aus der Datei gelesen, keine Handzahl). */
+const OBERGRENZE = 393 + 1 + 2 + 13 + 2 + 92 + 1 + 1 + 1 + 6 + 1 + 3 + 3;
 
 /* Die zweite Sperrklinke, eingezogen am 22.09.2026: so viele
    Gleichheiten gegen eine zweistellige Zahl stehen heute in Dateien,

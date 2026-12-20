@@ -65,6 +65,9 @@ const ppa = require(path.join(WURZEL, 'scripts', 'per-player-auszuege.js'));
    aus dem Speicher (PR #1062, beide Durchlaeufe). Die Nachzaehlung braucht
    je Spieler genau drei Felder — eine Zeile je (Turnier, Platz, Archetyp). */
 const PER_FELDER = ['tournament_id', 'place', 'deck_archetype'];
+/* FE-127: das Turnierdatum wird je Turnier EINMAL gemerkt (fuer die
+   Abdeckungsgrenze), nicht je Zeile — der Speicher bleibt wie oben. */
+const PER_DATUM = new Map();
 function liesPerPlayer() {
     const aus = [];
     const gesehen = new Set();
@@ -73,6 +76,8 @@ function liesPerPlayer() {
             header: true, skipEmptyLines: true,
             step: (r) => {
                 const z = r.data;
+                const tz = String(z.tournament_id || '').trim();
+                if (tz && !PER_DATUM.has(tz)) PER_DATUM.set(tz, String(z.tournament_date || '').slice(0, 10));
                 const k = PER_FELDER.map((f) => z[f]).join('\u0001');
                 if (gesehen.has(k)) return;
                 gesehen.add(k);
@@ -111,8 +116,18 @@ const norm = (s) => String(s || '').trim().toLowerCase();
 const zahl = (x) => parseInt(String(x || '0').trim(), 10) || 0;
 
 /** Die Turniere, die die Listen-CSV ueberhaupt fuehrt. */
-const TURNIERE = [...new Set(PER.map(r => String(r.tournament_id || '').trim()))]
+/* FE-127 (20.12.2026): nur Turniere, die player_continuity.csv KENNT.
+   Die nachgeholten Day-2-Listen alter Formate (ab 0001, Baltimore
+   14.09.2024) tragen eine Labs-Kennung, aber player_continuity.csv
+   beginnt erst bei 0060 — fuer sie gibt es keine Day-2-Zeilen, gegen die
+   man zaehlen koennte. Dass dabei kein AKTUELLES Turnier herausfaellt,
+   haelt die Zusicherung "nur alte Turniere fehlen in player_continuity"
+   unten fest. */
+const CONT_TIDS = new Set(CONT.map(r => String(r.tournament_id || '').trim()).filter(Boolean));
+const CONT_BEGINN = CONT.map(r => String(r.tournament_date || '').trim()).filter(Boolean).sort()[0] || '';
+const TURNIERE_ALLE = [...new Set(PER.map(r => String(r.tournament_id || '').trim()))]
     .filter(Boolean).sort();
+const TURNIERE = TURNIERE_ALLE.filter(t => CONT_TIDS.has(t));
 
 /** Je Turnier: Plaetze mit Liste, day2-Zeilen, Feldgroesse. */
 function erhebe(tid) {
@@ -292,6 +307,15 @@ before(async () => {
 
 // ════════════════════════════════════════════════════════════════════
 describe('Die Listen-CSV fuehrt genau das Day-2-Feld', () => {
+
+    it('nur alte Turniere fehlen in player_continuity (FE-127)', () => {
+        assert.ok(CONT_BEGINN, 'player_continuity.csv ohne Datum — die Grenze fehlt');
+        const datum = PER_DATUM;
+        assert.ok([...datum.values()].some(Boolean), 'kein Turnierdatum gelesen — die Grenze prueft nichts');
+        const zuNeu = TURNIERE_ALLE.filter(t => !CONT_TIDS.has(t) && (datum.get(t) || '') >= CONT_BEGINN);
+        assert.deepEqual(zuNeu, [], `Turniere ab ${CONT_BEGINN} ohne Eintrag in player_continuity.csv: ${zuNeu.join(', ')}`);
+        assert.ok(TURNIERE.length > 0, 'kein einziges Turnier im Abgleich');
+    });
 
     it('jedes Turnier: Zahl der Listen = Zahl der day2-Zeilen mit Platz', () => {
         assert.ok(ERHEBUNG.length > 0, 'Vorpruefung: die Listen-CSV fuehrt Turniere');

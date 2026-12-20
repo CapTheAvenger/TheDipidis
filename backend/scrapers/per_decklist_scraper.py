@@ -809,9 +809,15 @@ def scrape_one_tournament(
     t_date_iso = _parse_iso_date(t_date_raw)
 
     # Meta: prefer the scraped format, fall back to date-based JH helper
-    api_format = info.get('format') or ''
-    if not api_format:
-        api_format = _derive_meta_from_date_JH(t_date_iso or t_date_raw)
+    api_format = meta_ohne_seitenformat(info.get('format') or '',
+                                        t_date_iso or t_date_raw,
+                                        get_data_dir())
+    if api_format is None:
+        logger.info("  Kein Format auf der Turnierseite und das Datum %s liegt "
+                    "vor dem Vorformat — Turnier %s wird uebersprungen "
+                    "(JP-Format-Nationals, FE-127)", t_date_iso or t_date_raw,
+                    tid_lim)
+        return []
     meta = normalize_tournament_format(api_format) if api_format else ''
 
     # Resolve labs-canonical 4-digit tid (matches labs_tournament_decks
@@ -1010,6 +1016,34 @@ def _vorformat_fenster(data_dir):
     if not grenze:
         return None, schluessel
     return grenze, schluessel
+
+
+def meta_ohne_seitenformat(seitenformat, datum, data_dir):
+    """Das Meta eines Turniers — oder None, wenn es nicht hineingehoert.
+
+    Fuehrt die Turnierseite ein Format (`?format=TEF-POR`), gilt es.
+    Fehlt es, leitet `_derive_meta_from_date_JH` das Meta aus dem Datum
+    ab — und kennt nur zwei Antworten: das laufende Format oder
+    previous_format_key. Fuer ein Turnier VOR dem Vorformat ist beides
+    falsch. FE-127 (20.12.2026): die Thailand Championships 2024 (443)
+    und die Japan Championships 2024 (444) sind JP-Format-Nationals ohne
+    Format-Link; beim Nachholen der alten Day-2-Listen landeten sie mit
+    1.300 Zeilen im Meta TEF-30C — in der Hall of Fame und in der
+    Deckbau-Konsistenz eines Formats, in dem sie nie gespielt wurden.
+
+    Die Bedingung steht direkt da: ohne Seitenformat wird nur ein Turnier
+    eingeordnet, das NICHT vor dem Beginn des Vorformats liegt. Ist der
+    Beginn unbekannt, wird nichts geraten (None)."""
+    if seitenformat:
+        return seitenformat
+    abgeleitet = _derive_meta_from_date_JH(datum)
+    if not abgeleitet:
+        return ''
+    iso = _parse_iso_date(datum) if datum else ''
+    beginn, _ = _vorformat_fenster(data_dir)
+    if not beginn or not iso or iso < beginn:
+        return None
+    return abgeleitet
 
 
 def _schreibe_atomar(pfad: str, kopf: List[str], zeilen: List[Dict]) -> None:

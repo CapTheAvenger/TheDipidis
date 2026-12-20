@@ -100,6 +100,76 @@ function turniereBauen(zeilen, feldgroessen) {
     }).sort((a, b) => b.datum.localeCompare(a.datum) || b.id.localeCompare(a.id));
 }
 
+const TRAINER_ODER_ENERGIE = /supporter|item|tool|stadium|energy/i;
+const FORMVORSILBE = /^(Radiant|Bloodmoon|Teal Mask|Hearthflame Mask|Wellspring Mask|Cornerstone Mask|Origin Forme|Single Strike|Rapid Strike|Hisuian|Galarian|Alolan|Paldean|Shining|Dark|Light)\s+/;
+const ZUSATZ = /\s+(ex|EX|GX|V|VMAX|VSTAR|V-UNION|BREAK|LV\.X)$/;
+
+/** Sprite-Kennungen eines Archetyps, abgelesen an den POKEMON SEINER LISTEN.
+
+    FE-127 (20.12.2026): die Archetypen alter Formate ("Roaring Moon
+    Dudunsparce", "Raging Bolt LZ Box") stehen nicht in
+    data/archetype_icons.json; der Rateweg im Frontend zerlegt den Namen
+    in Woerter und baut daraus "roaring" und "moon" — zwei Bilder, die es
+    nicht gibt. Hier wird nicht geraten: ein Wort des Namens wird nur dann
+    ein Bild, wenn eine Karte DIESER Listen so heisst ("Roaring Moon ex"
+    -> roaring-moon). Woerter ohne Karte ("Box", "LZ", "Future") fallen
+    weg; bleibt nichts, ist die Liste leer und die Seite zeigt den
+    Anfangsbuchstaben. Hoechstens zwei Bilder, wie ueberall. */
+function iconsAusListen(name, karten) {
+    const kandidaten = new Map();
+    for (const k of karten || []) {
+        const typ = String(k[0] || ''), kname = String(k[1] || '').trim();
+        if (!kname || TRAINER_ODER_ENERGIE.test(typ) || / energy$/i.test(kname)) continue;
+        let basis = kname;
+        while (ZUSATZ.test(basis)) basis = basis.replace(ZUSATZ, '');
+        // "Origin Forme Palkia V" trifft auch "Palkia", "Radiant Greninja"
+        // auch "Greninja" — aber "Iron Thorns ex" NICHT "Thorns": nur
+        // benannte Formvorsilben fallen weg, sonst entstuende ein Bild
+        // einer Art, die es nicht gibt.
+        const formen = [basis, basis.replace(FORMVORSILBE, '')];
+        for (const f of formen) {
+            const schl = f.toLowerCase();
+            if (f && !kandidaten.has(schl)) kandidaten.set(schl, f.split(/\s+/).join('-').toLowerCase().replace(/['.’:]/g, '').replace(/é/g, 'e'));
+        }
+    }
+    const tokens = String(name || '').split(/\s+/).filter(Boolean);
+    const raus = [];
+    for (let i = 0; i < tokens.length && raus.length < 2;) {
+        let treffer = 0;
+        for (let k = Math.min(3, tokens.length - i); k >= 1; k--) {
+            const schl = tokens.slice(i, i + k).join(' ').toLowerCase();
+            if (kandidaten.has(schl)) {
+                const slug = kandidaten.get(schl);
+                if (!raus.includes(slug)) raus.push(slug);
+                treffer = k;
+                break;
+            }
+        }
+        i += treffer || 1;
+    }
+    return raus;
+}
+
+/** Fuer jeden Archetyp OHNE Eintrag in archetype_icons.json die Bilder aus den Listen. */
+function iconsFuerUnbekannte(turniere, iconDaten, normalize) {
+    const bekannt = new Set();
+    for (const k of Object.keys((iconDaten && iconDaten.archetypes) || {})) {
+        bekannt.add(k);
+        if (normalize) bekannt.add(normalize(k));
+    }
+    const karten = new Map();
+    for (const t of turniere) {
+        for (const a of t.archetypen) {
+            if (bekannt.has(a.name) || (normalize && bekannt.has(normalize(a.name)))) continue;
+            if (!karten.has(a.name)) karten.set(a.name, []);
+            for (const l of a.top) karten.get(a.name).push(...l.karten);
+        }
+    }
+    const raus = {};
+    for (const [name, k] of karten) raus[name] = iconsAusListen(name, k);
+    return raus;
+}
+
 /** Konsens je Archetyp mit dem echten Deckbau-Motor, nur aus diesen Listen. */
 async function konsensRechnen(meta, zeilen, archetypen, kartenDb) {
     const src = fs.readFileSync(path.join(ROOT, 'js', 'deck-builder-consistency.js'), 'utf8');
@@ -192,6 +262,13 @@ async function main() {
             .map((c) => ({ set_code: c.set, set_number: c.number, type: c.type }));
     } catch (e) { /* Motor faellt auf die Typspalte der Listen zurueck */ }
 
+    let iconDaten = null, normalize = null;
+    try {
+        iconDaten = JSON.parse(fs.readFileSync(path.join(DATEN, 'archetype_icons.json'), 'utf8'));
+        require('../js/archetype-icons.js');
+        normalize = globalThis.ArchetypeIcons && globalThis.ArchetypeIcons.normalize;
+    } catch (e) { /* ohne Datei: jeder Archetyp bekommt Bilder aus seinen Listen */ }
+
     fs.mkdirSync(ZIEL, { recursive: true });
     const index = { erzeugt_am: new Date().toISOString(), quelle: 'tournament_decklists_per_player_* (quelle=papier)', metas: [] };
     for (const [meta, zeilen] of jeMeta) {
@@ -199,7 +276,8 @@ async function main() {
         const archetypen = Array.from(new Set(turniere.flatMap((t) => t.archetypen.map((a) => a.name)))).sort();
         const konsens = await konsensRechnen(meta, zeilen, archetypen, kartenDb);
         const datei = meta + '.json';
-        fs.writeFileSync(path.join(ZIEL, datei), JSON.stringify({ meta, turniere, konsens }));
+        const icons = iconsFuerUnbekannte(turniere, iconDaten, normalize);
+        fs.writeFileSync(path.join(ZIEL, datei), JSON.stringify({ meta, turniere, konsens, icons }));
         index.metas.push({
             meta, datei, turniere: turniere.length,
             von: turniere.length ? turniere[turniere.length - 1].datum : '', bis: turniere.length ? turniere[0].datum : '',
@@ -214,4 +292,4 @@ async function main() {
 if (require.main === module) {
     main().catch((e) => { console.error(e); process.exit(1); });
 }
-module.exports = { csvLesen, turniereBauen, platzZahl };
+module.exports = { csvLesen, turniereBauen, platzZahl, iconsAusListen, iconsFuerUnbekannte };

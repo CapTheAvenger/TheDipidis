@@ -1,5 +1,5 @@
 {
- "erzeugt_am": "2026-12-19T22:20:37.537Z",
+ "erzeugt_am": "2026-12-20T00:58:35.584Z",
  "quelle": "tournament_decklists_per_player_* (quelle=papier)",
  "metas": [
   {
@@ -13,10 +13,10 @@
   {
    "meta": "TEF-30C",
    "datei": "TEF-30C.json",
-   "turniere": 8,
-   "von": "2026-09-26",
+   "turniere": 10,
+   "von": "2024-05-11",
    "bis": "2026-11-14",
-   "listen": 2614
+   "listen": 2662
   },
   {
    "meta": "TEF-PBL",
@@ -41,6 +41,46 @@
    "von": "2026-05-16",
    "bis": "2026-05-23",
    "listen": 483
+  },
+  {
+   "meta": "BRS-SCR",
+   "datei": "BRS-SCR.json",
+   "turniere": 7,
+   "von": "2024-09-28",
+   "bis": "2024-11-09",
+   "listen": 685
+  },
+  {
+   "meta": "BRS-SFA",
+   "datei": "BRS-SFA.json",
+   "turniere": 2,
+   "von": "2024-08-16",
+   "bis": "2024-09-14",
+   "listen": 256
+  },
+  {
+   "meta": "BRS-TWM",
+   "datei": "BRS-TWM.json",
+   "turniere": 1,
+   "von": "2024-06-07",
+   "bis": "2024-06-07",
+   "listen": 289
+  },
+  {
+   "meta": "BRS-TEF",
+   "datei": "BRS-TEF.json",
+   "turniere": 19,
+   "von": "2024-04-05",
+   "bis": "2024-06-01",
+   "listen": 1503
+  },
+  {
+   "meta": "BST-PAR",
+   "datei": "BST-PAR.json",
+   "turniere": 9,
+   "von": "2024-01-06",
+   "bis": "2024-03-23",
+   "listen": 1120
   }
  ]
 }

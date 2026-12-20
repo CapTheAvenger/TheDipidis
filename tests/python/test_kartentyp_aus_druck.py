@@ -157,8 +157,14 @@ def test_jeder_typwert_wird_vom_frontend_einsortiert(css):
     pfad = os.path.join(WURZEL, 'data')   # SC-45: Ordner mit den Auszuegen
     if not _ppa.quelle_vorhanden(pfad):
         pytest.skip('Zeilendatei nicht vorhanden')
+    # FE-127 (20.12.2026): die nachgeholten Day-2-Listen alter Formate
+    # bringen VMAX, VSTAR und V-UNION. kat() hat dafuer keinen eigenen
+    # Zweig und braucht keinen: alles, was weder Energie noch einer der
+    # vier Trainertypen ist, faellt dort in 'Pokemon' — fuer diese drei
+    # genau richtig. Der Test fuehrt kat() unten aus, statt das zu glauben.
     erlaubt = {'Basic', 'Stage 1', 'Stage 2', 'Supporter', 'Item', 'Tool',
-               'Stadium', 'Basic Energy', 'Special Energy'}
+               'Stadium', 'Basic Energy', 'Special Energy',
+               'VMAX', 'VSTAR', 'V-UNION'}
     gesehen = set()
     if True:
         for r in _ppa.quelle_zeilen(pfad):

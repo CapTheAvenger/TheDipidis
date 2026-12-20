@@ -87,3 +87,65 @@ describe('FE-125: ausgelieferte Daten', () => {
         }
     });
 });
+
+describe('FE-127: alte Pokemon-Typen landen unter Pokemon', () => {
+    it('VMAX, VSTAR, V-UNION und Level Up sind Pokemon, nicht Trainer', () => {
+        for (const typ of ['VMAX', 'VSTAR', 'V-UNION', 'Level Up', 'Basic', 'Stage 2']) {
+            assert.equal(HOF._logik.gruppe(typ, 'Irgendwas'), 'pokemon', typ);
+        }
+        assert.equal(HOF._logik.gruppe('Supporter', 'Iono'), 'trainer');
+        assert.equal(HOF._logik.gruppe('Basic Energy', 'Darkness Energy'), 'energie');
+    });
+});
+
+describe('FE-127: Sprites alter Archetypen kommen aus den Pokemon ihrer Listen', () => {
+    const k = (typ, name) => [typ, name, 'XXX', '1', 1];
+    it('ein Name aus mehreren Woertern wird EIN Bild, wenn eine Karte so heisst', () => {
+        assert.deepEqual(B.iconsAusListen('Roaring Moon Dudunsparce',
+            [k('Basic', 'Roaring Moon ex'), k('Basic', 'Dunsparce'), k('Stage 1', 'Dudunsparce'), k('Supporter', 'Penny')]),
+            ['roaring-moon', 'dudunsparce']);
+    });
+    it('Woerter ohne Karte fallen weg, ohne Treffer bleibt die Liste leer', () => {
+        assert.deepEqual(B.iconsAusListen('Raging Bolt LZ Box', [k('Basic', 'Raging Bolt ex'), k('Basic', 'Comfey')]), ['raging-bolt']);
+        assert.deepEqual(B.iconsAusListen('Lost Zone Box', [k('Basic', 'Comfey'), k('Basic', 'Sableye')]), []);
+    });
+    it('kein Bild fuer eine halbe Art: "Iron Thorns" ergibt nicht "thorns"', () => {
+        assert.deepEqual(B.iconsAusListen('Future Thorns', [k('Basic', 'Iron Thorns ex')]), []);
+        assert.deepEqual(B.iconsAusListen('Palkia Noctowl', [k('Basic', 'Origin Forme Palkia VSTAR'), k('Stage 1', 'Noctowl')]), ['palkia', 'noctowl']);
+    });
+    it('ein Archetyp MIT Eintrag in archetype_icons.json bekommt keine eigenen Bilder', () => {
+        const t = [{ archetypen: [
+            { name: 'Dragapult', top: [{ karten: [k('Stage 2', 'Dragapult ex')] }] },
+            { name: 'Roaring Moon Dudunsparce', top: [{ karten: [k('Basic', 'Roaring Moon ex')] }] }] }];
+        const r = B.iconsFuerUnbekannte(t, { archetypes: { Dragapult: ['dragapult'] } }, null);
+        assert.deepEqual(Object.keys(r), ['Roaring Moon Dudunsparce']);
+    });
+    it('die Seite zeigt die mitgelieferten Bilder statt zu raten', () => {
+        global.ArchetypeIcons = {
+            slugIconHtml: (s) => '<img data-s="' + s + '">',
+            getIconHtml: () => '<img data-s="geraten">'
+        };
+        HOF._logik._setDaten({ icons: { 'Roaring Moon Dudunsparce': ['roaring-moon', 'dudunsparce'], 'Lost Zone Box': [] } });
+        const h = HOF._logik.icon('Roaring Moon Dudunsparce');
+        assert.ok(h.includes('data-s="roaring-moon"') && h.includes('data-s="dudunsparce"') && !h.includes('geraten'), h);
+        assert.ok(HOF._logik.icon('Lost Zone Box').includes('hof-icon-leer'));
+        assert.ok(HOF._logik.icon('Dragapult').includes('geraten'), 'bekannte Archetypen laufen weiter ueber archetype_icons.json');
+        delete global.ArchetypeIcons;
+        HOF._logik._setDaten(null);
+    });
+    it('der Bestand: kein Archetyp einer Hall-of-Fame-Datei hat ein Bild aus zwei Wortstuecken', () => {
+        const dir = path.join(__dirname, '..', '..', 'data', 'hall_of_fame');
+        let n = 0;
+        for (const f of fs.readdirSync(dir)) {
+            if (f === 'index.json') continue;
+            const d = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
+            assert.ok(d.icons && typeof d.icons === 'object', f + ' ohne icons');
+            for (const [name, s] of Object.entries(d.icons)) {
+                n++;
+                assert.ok(s.length <= 2, name);
+                for (const x of s) assert.match(x, /^[a-z0-9-]+$/, name + ': ' + x);
+            }
+        }
+        assert.ok(n > 0, 'keine einzige mitgelieferte Bildliste — die Probe prueft nichts');
+    });
+});

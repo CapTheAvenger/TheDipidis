@@ -65,11 +65,13 @@ export function mountOffice(app, webhookBase) {
         const z = zerlege(data);
         if (!z) return ctx.answerCbQuery().catch(() => {});
         const zeit = uhrzeit();
+        // Zuordnung VOR dem ersten await: die naechste Nachricht kann eintreffen,
+        // waehrend die Telegram-Aufrufe unten noch laufen.
+        korrekturFuer = z.wahl === 'fix' ? z.teil : null;
+        await merke({ art: 'entscheidung', teil: z.teil, status: z.wahl === 'ok' ? 'ok' : 'korrektur', message_id: ctx.callbackQuery.message?.message_id || null });
         await ctx.answerCbQuery(z.wahl === 'ok' ? 'Freigabe angekommen ✅' : 'Korrektur notiert ✏️').catch(() => {});
         await ctx.editMessageReplyMarkup(statusKnopf(z.wahl, zeit)).catch(() => {});
-        await merke({ art: 'entscheidung', teil: z.teil, status: z.wahl === 'ok' ? 'ok' : 'korrektur', message_id: ctx.callbackQuery.message?.message_id || null });
         if (z.wahl === 'fix') {
-            korrekturFuer = z.teil;
             await ctx.reply(`✏️ Was soll an „${z.teil}“ anders sein? Schreib oder sprich es einfach hier – es geht direkt ans Team.`, {
                 reply_markup: { force_reply: true, input_field_placeholder: 'Deine Korrektur …' },
             }).catch(() => {});
@@ -79,8 +81,8 @@ export function mountOffice(app, webhookBase) {
     bot.on('message', async (ctx) => {
         const e = nachrichtEreignis(ctx.message || {}, korrekturFuer);
         if (!e) return;
-        await merke(e);
         korrekturFuer = null;
+        await merke(e);
         await ctx.reply(e.fuer ? `📥 Angekommen – Korrektur zu „${e.fuer}“ ist beim Team.` : '📥 Angekommen – ist beim Team.').catch(() => {});
     });
 

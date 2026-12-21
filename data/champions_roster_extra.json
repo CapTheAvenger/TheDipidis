@@ -56,9 +56,10 @@
    "Runerigus",
    "Sableye",
    "Tatsugiri-Stretchy",
+   "Tsareena",
    "Zoroark-Hisui"
   ],
-  "aus_teams_count": 35,
+  "aus_teams_count": 36,
   "aus_teams_ohne_werte": [],
   "geschlechtsformen": [
    "Meowstic-F"
@@ -138,10 +139,9 @@
    "Absol-Mega-Z",
    "Baxcalibur-Mega",
    "Lucario-Mega-Z",
-   "Tatsugiri-Droopy-Mega",
    "Tatsugiri-Stretchy-Mega"
   ],
-  "aus_stein_count": 5
+  "aus_stein_count": 4
  },
  "smogonKeys": [
   "Aerodactyl",
@@ -165,6 +165,7 @@
   "Dondozo",
   "Dragapult",
   "Dragonite",
+  "Dragonite-Mega",
   "Excadrill",
   "Farigiraf",
   "Flamigo",
@@ -217,7 +218,6 @@
   "Salamence",
   "Salamence-Mega",
   "Sceptile",
-  "Sceptile-Mega",
   "Scovillain",
   "Scovillain-Mega",
   "Sinistcha",
@@ -231,9 +231,9 @@
   "Tatsugiri",
   "Tatsugiri-Curly-Mega",
   "Tatsugiri-Droopy",
+  "Tatsugiri-Droopy-Mega",
   "Terrakion",
   "Torkoal",
-  "Tsareena",
   "Typhlosion-Hisui",
   "Tyranitar",
   "Tyranitar-Mega",
@@ -277,6 +277,7 @@
   "Meowscarada",
   "Kangaskhan-Mega",
   "Aromatisse",
+  "Tsareena",
   "Gliscor",
   "Porygon-Z",
   "Rotom-Heat",
@@ -290,7 +291,6 @@
   "Absol-Mega-Z",
   "Baxcalibur-Mega",
   "Lucario-Mega-Z",
-  "Tatsugiri-Droopy-Mega",
   "Tatsugiri-Stretchy-Mega",
   "Absol",
   "Aegislash",
@@ -358,6 +358,7 @@
   "Virizion",
   "Weavile",
   "Wigglytuff",
+  "Sceptile-Mega",
   "Mawile-Mega",
   "Scolipede-Mega",
   "Scrafty-Mega",

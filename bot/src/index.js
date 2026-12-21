@@ -29,6 +29,7 @@ import { registerMatchups } from './commands/matchups.js';
 import { handleAccessRequest, registerAccess } from './commands/access.js';
 import { registerMyId } from './commands/myid.js';
 import { registerChampions } from './commands/champions.js';
+import { mountOffice } from './office.js';
 
 const BOT_TOKEN = process.env.BOT_TOKEN;
 const PORT = parseInt(process.env.PORT || '3000', 10);
@@ -154,6 +155,9 @@ if (WEBHOOK_URL) {
     app.use(bot.webhookCallback(path));
 }
 
+// Office-Bot (@DipidisRedaktionBot): Sofort-Quittung für Freigaben, eigener Token.
+const office = mountOffice(app, WEBHOOK_URL);
+
 const server = app.listen(PORT, () => {
     console.info(`[boot] HTTP listening on :${PORT}`);
 });
@@ -173,6 +177,7 @@ async function start() {
     // idempotent — Telegram only stores the new list, no per-user
     // state — so it's safe to call on every boot.
     await installBotCommands(bot);
+    if (office) await office.start().catch((err) => console.warn('[office] Start fehlgeschlagen:', err?.message || err));
     // Restore durably-persisted grants (Firestore) so button-approved users
     // survive restarts / Render Free idle spin-down. No-op without a service acct.
     const _restored = await loadPersistedWhitelist();

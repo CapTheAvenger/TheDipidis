@@ -52,6 +52,11 @@ function doc() {
     return d ? d.collection('bot').doc('whitelist') : null;
 }
 
+/** Firestore-Instanz oder null — auch für den Office-Bot (office.js). */
+export function firestore() {
+    return db();
+}
+
 export function persistenceEnabled() {
     return !!db();
 }

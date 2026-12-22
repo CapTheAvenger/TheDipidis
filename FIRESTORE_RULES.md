@@ -35,7 +35,7 @@ service cloud.firestore {
     // Shared decks — the ?sharedDeck=<id> short links. Had no rule at all
     // until 2026-08-17, so both the write and the read hit the default deny.
     // read is open because the link IS the capability; create is bounded so
-    // an open endpoint can't be used as free storage; update/delete denied.
+    // an open endpoint can't be used as free storage; update denied, delete for the creator only.
     // ─────────────────────────────────────────────────────────
     match /shared_decks/{shareId} {
       allow read: if true;
@@ -43,7 +43,27 @@ service cloud.firestore {
         && request.resource.data.keys().hasOnly(['deck', 'order', 'archetype', 'source', 'timestamp'])
         && request.resource.data.deck is map
         && request.resource.data.deck.size() <= 120;
-      allow update, delete: if false;
+      // VP-37 (Hausi 22.12.2026): loeschen darf, wer angemeldet geteilt hat. Wem ein
+      // Link gehoert, steht im nicht lesbaren Unterdokument besitz/konto — die
+      // Konto-Kennung steht damit nie im oeffentlichen Dokument. Links ohne
+      // Besitzer (ohne Anmeldung geteilt, oder aelter) bleiben unloeschbar.
+      allow delete: if request.auth != null
+        && exists(/databases/$(database)/documents/shared_decks/$(shareId)/besitz/konto)
+        && get(/databases/$(database)/documents/shared_decks/$(shareId)/besitz/konto).data.uid == request.auth.uid;
+      allow update: if false;
+
+      match /besitz/{eintrag} {
+        allow get, list, update: if false;
+        // Nur zusammen mit dem Link selbst (ein Batch): wer eine fremde Kennung
+        // kennt, kann sich nicht nachtraeglich zum Besitzer machen.
+        allow create: if request.auth != null
+          && eintrag == 'konto'
+          && request.resource.data.keys().hasOnly(['uid'])
+          && request.resource.data.uid == request.auth.uid
+          && !exists(/databases/$(database)/documents/shared_decks/$(shareId))
+          && existsAfter(/databases/$(database)/documents/shared_decks/$(shareId));
+        allow delete: if request.auth != null && resource.data.uid == request.auth.uid;
+      }
     }
 
     // ─────────────────────────────────────────────────────────
@@ -166,7 +186,7 @@ Changes propagate within a minute.
 |---|---|---|
 | `users/{uid}/**` | Owner only | Owner only |
 | `publicProfiles/{uid}` | Any signed-in user | Owner only |
-| `shared_decks/{shareId}` | Anyone with the link | Create only, bounded; no update/delete |
+| `shared_decks/{shareId}` | Anyone with the link | Create only, bounded; delete only by the signed-in creator (owner in `besitz/konto`, never readable) |
 | `testingGroups/{id}` | Members only | Owner (full) / Editor (data only) / Viewer (none) |
 | `testingGroups/{id}/activity/{id}` | Members only | Append-only by any member |
 

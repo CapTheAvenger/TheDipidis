@@ -4143,6 +4143,7 @@ function formatProfileDate(timestamp) {
 
 // Switch profile tabs
 function switchProfileTab(tabName) {
+  if (tabName === 'decks' && typeof window.geteilteLinksZeigen === 'function') window.geteilteLinksZeigen();   // VP-37
   // Hide all tabs
   document.querySelectorAll('.profile-tab-content').forEach(tab => {
     tab.classList.add('d-none');

@@ -51,8 +51,8 @@ service cloud.firestore {
     // create is open to match: sharing works without an account today, same as
     // the rest of the deck builder. It is bounded instead — one write, capped
     // size, required shape — so an open endpoint can't be used as free storage.
-    // update and delete are denied outright: a link, once handed out, must not
-    // change under the recipient.
+    // update is denied outright: a link, once handed out, must not change under
+    // the recipient. delete is for the signed-in creator only (see below).
     //
     // `list` ausdruecklich gesperrt (21.08.2026). `read` umfasst `get` UND
     // `list`, und mit offenem `list` haette man die ganze Collection
@@ -73,7 +73,27 @@ service cloud.firestore {
         // "< 200000" clause would read like a size limit and enforce nothing.
         // The 120-entry deck cap is the real bound (a legal deck is 60 cards);
         // Firestore's own 1 MiB document limit backs it up.
-      allow update, delete: if false;
+      // VP-37 (Hausi 22.12.2026): loeschen darf, wer angemeldet geteilt hat. Wem ein
+      // Link gehoert, steht im nicht lesbaren Unterdokument besitz/konto — die
+      // Konto-Kennung steht damit nie im oeffentlichen Dokument. Links ohne
+      // Besitzer (ohne Anmeldung geteilt, oder aelter) bleiben unloeschbar.
+      allow delete: if request.auth != null
+        && exists(/databases/$(database)/documents/shared_decks/$(shareId)/besitz/konto)
+        && get(/databases/$(database)/documents/shared_decks/$(shareId)/besitz/konto).data.uid == request.auth.uid;
+      allow update: if false;
+
+      match /besitz/{eintrag} {
+        allow get, list, update: if false;
+        // Nur zusammen mit dem Link selbst (ein Batch): wer eine fremde Kennung
+        // kennt, kann sich nicht nachtraeglich zum Besitzer machen.
+        allow create: if request.auth != null
+          && eintrag == 'konto'
+          && request.resource.data.keys().hasOnly(['uid'])
+          && request.resource.data.uid == request.auth.uid
+          && !exists(/databases/$(database)/documents/shared_decks/$(shareId))
+          && existsAfter(/databases/$(database)/documents/shared_decks/$(shareId));
+        allow delete: if request.auth != null && resource.data.uid == request.auth.uid;
+      }
     }
 
     // ─────────────────────────────────────────────────────────

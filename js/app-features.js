@@ -1078,7 +1078,7 @@
                     let shareId = geteilteDecks.get(inhalt);
                     if (!shareId) {
                         shareId = generateShortId();
-                        await window.db.collection('shared_decks').doc(shareId).set(payload);
+                        await geteiltenLinkAnlegen(shareId, payload, total);
                         geteilteDecks.set(inhalt, shareId);
                     }
                     
@@ -1102,6 +1102,72 @@
                 showDeckShareToast(t('deck.shareCopiedLong', { n: total }));
             }).catch(() => { showInputModal({ title: t('deck.shareTitle'), message: t('deck.shareMessage'), defaultValue: url.toString(), readonly: true }); });
         }
+
+        /**
+         * VP-37 (Hausi 22.12.2026): wer angemeldet teilt, darf den Link wieder
+         * loeschen. Besitzer (nicht lesbar) und die eigene Liste entstehen im
+         * selben Batch wie der Link. Lehnt die Datenbank das ab, weil dort noch
+         * die alten Regeln gelten, wird geteilt wie bisher — ohne Loeschrecht.
+         */
+        async function geteiltenLinkAnlegen(shareId, payload, total) {
+            const link = window.db.collection('shared_decks').doc(shareId);
+            const user = window.auth && window.auth.currentUser;
+            if (user && typeof window.db.batch === 'function') {
+                try {
+                    const b = window.db.batch();
+                    b.set(link, payload);
+                    b.set(link.collection('besitz').doc('konto'), { uid: user.uid });
+                    b.set(window.db.collection('users').doc(user.uid).collection('geteilteDecks').doc(shareId),
+                        { archetype: payload.archetype || '', karten: total, timestamp: payload.timestamp });
+                    await b.commit();
+                    geteilteLinksZeigen();
+                    return;
+                } catch (err) {
+                    if (!err || err.code !== 'permission-denied') throw err;
+                }
+            }
+            await link.set(payload);
+        }
+
+        /** Meine Decks: die eigenen geteilten Links, je mit „Löschen". Ohne Links bleibt die Stelle leer. */
+        async function geteilteLinksZeigen() {
+            const ort = document.getElementById('geteilte-links');
+            const user = window.auth && window.auth.currentUser;
+            if (!ort) return;
+            if (!user || !window.db) { ort.innerHTML = ''; return; }
+            let links = [];
+            try {
+                const snap = await window.db.collection('users').doc(user.uid).collection('geteilteDecks').get();
+                links = snap.docs.map(d => Object.assign({ id: d.id }, d.data())).sort((a, b) => (b.timestamp || 0) - (a.timestamp || 0));
+            } catch (err) { console.warn('[geteilteLinks]', err && err.message); return; }
+            const offen = !!(ort.querySelector('details') || {}).open;
+            ort.innerHTML = !links.length ? '' : `<details class="geteilte-links"${offen ? ' open' : ''}><summary>${escapeHtml(t('deck.linksTitel', { n: links.length }))}</summary>
+                <p>${escapeHtml(t('deck.linksText'))}</p><ul>${links.map(l => `<li><span>${escapeHtml(l.archetype || t('deck.linksOhneName'))} <small>${escapeHtml(t('deck.linksZeile', {
+                    n: l.karten || 0, datum: new Date(l.timestamp || 0).toLocaleDateString(getLang() === 'de' ? 'de-DE' : 'en-GB') }))}</small></span>
+                <button type="button" class="btn btn-outline" data-geteilt="${escapeHtml(l.id)}">${escapeHtml(t('deck.linksLoeschen'))}</button></li>`).join('')}</ul></details>`;
+            ort.querySelectorAll('[data-geteilt]').forEach(k => k.addEventListener('click', () => geteiltenLinkLoeschen(k.getAttribute('data-geteilt'))));
+        }
+
+        async function geteiltenLinkLoeschen(shareId) {
+            const user = window.auth && window.auth.currentUser;
+            if (!user || !window.db || !shareId) return;
+            if (!(await window.zeigeBestaetigung({ text: t('deck.linksFrage'), ok: t('deck.linksLoeschen'), gefaehrlich: true }))) return;
+            const link = window.db.collection('shared_decks').doc(shareId);
+            try {
+                const b = window.db.batch();
+                b.delete(link);
+                b.delete(link.collection('besitz').doc('konto'));
+                b.delete(window.db.collection('users').doc(user.uid).collection('geteilteDecks').doc(shareId));
+                await b.commit();
+                geteilteDecks.forEach((id, inhalt) => { if (id === shareId) geteilteDecks.delete(inhalt); });
+                showDeckShareToast(t('deck.linksWeg'));
+            } catch (err) {
+                console.warn('[geteilteLinks] nicht geloescht:', err && err.message);
+                showToast(t('deck.linksFehler'), 'error');
+            }
+            geteilteLinksZeigen();
+        }
+        window.geteilteLinksZeigen = geteilteLinksZeigen;
 
         function generateShortId() {
             const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghjkmnpqrstuvwxyz23456789';

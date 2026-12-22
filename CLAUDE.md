@@ -36,10 +36,10 @@ way; each one exists because breaking it cost real time.
    `main`, passes CI, and reaches nobody. Found 31.08.2026 while fixing
    ten broken icon slugs; grep for `CACHE_TOKEN` before assuming any
    other data file is bump-free.
-5. **If `git push` is blocked, ship onto a branch and merge — never a series
-   of commits straight to `main`.** Some sessions cannot push (the git proxy
-   answers 403 for this repo) and have to use the GitHub web upload UI, which
-   commits **one directory at a time**. Code and its tests live in different
+5. **Ship onto a branch and merge — never a series of commits straight to
+   `main`.** Pushing works after `add_repo` (see "Arbeitsort und Schreibweg").
+   Only if that is refused: the GitHub web upload UI commits **one directory
+   at a time**. Code and its tests live in different
    directories, so every intermediate commit is an inconsistent tree: CI goes
    red, the deploy job is skipped, and the owner gets a failure mail per
    commit. Measured 20.08.2026: six red runs for two green deploys, all
@@ -52,7 +52,7 @@ way; each one exists because breaking it cost real time.
    **Kein PAT.** Frueher stand hier, ein Token mit Schreibrecht sei die
    saubere Alternative. Das ist falsch und wurde am 21.08.2026 gemessen:
    der Proxy blockt **repo-basiert**, nicht credential-basiert — ein
-   Token aendert nichts. Siehe „Der Schreibweg — und die Sackgassen".
+   Token aendert nichts. Siehe „Arbeitsort und Schreibweg".
 
 ## Meldungstexte sind verdrahtet — ueber Sprachgrenzen hinweg
 
@@ -431,132 +431,41 @@ Agentenrunden und der Browser.
    Am 12.09. ist ein Auftrag ohne diese Regel auf sieben PRs
    angewachsen.
 
-### ARBEITSORT UND SCHREIBWEG SEIT 01.10.2026: DER LOKALE KLON (Aufraeumprojekt)
+### Arbeitsort und Schreibweg (Stand 22.12.2026)
 
-Gemessen am 30.09./01.10.2026, nicht angenommen. Der Klon liegt auf dem Rechner
-des Betreibers unter `C:\TheDipidis\repo` (aus der Sitzung: `$HOME/mnt/TheDipidis/repo`).
-Er ersetzt fuer neue Rutsche den Patch-Weg und den Browser-Upload; beides
-bleibt darunter stehen und ist jetzt NOTLOESUNG.
+**Gebaut wird im Cloud-Klon, Claude pusht selbst** (Freigabe Hausi
+09.10.2026). Gemessen am 09.10., 13.10., 05.12. und 22.12.2026:
 
-- **Was in der Sitzung geht:** `git fetch`, Commit, alle Suiten (Python 3.12 —
-  die Suiten brauchen die CI-Version, 3.10 scheitert an f-Strings), Browser
-  fuer Quellen. **Was nicht geht:** `git push` aus der Sitzung (kein Login:
-  „could not read Username"), limitlesstcg.com ueber `device_bash` (403 am
-  Proxy; im eingebauten Browser der Desktop-App erreichbar).
-- **Push macht der Betreiber** — im Ordner `C:\TheDipidis\repo`
-  `git push -u origin <zweig>` (gemessen 01.10.2026: klappt, auch mit
-  Aenderungen unter `.github/workflows/`). Claude liefert dafuer jedes Mal den
-  fertigen Befehl bzw. einen Claude-Code-Prompt, damit nichts von Hand
-  getippt wird.
-- **Zu Sitzungsbeginn** `git fetch` und `git pull --ff-only` auf `main`, dazu
-  ein Blick auf geaenderte Datendateien (Scraper schreiben weiter auf GitHub).
-- **Vor jedem Push** `git fetch` und Abgleich mit `origin/main`: nur Daten
-  geaendert → rebase und Suiten neu; Ueberschneidung → anhalten und melden.
-- **Freigaberegel „bereit zum Push":** alle Suiten komplett gruen (JS-Kern,
-  JS-Neben, Py-Kern, Py-Neben), `./bump-version.sh` gelaufen, lokal angesehen,
-  Abgleich mit `main`. Danach pusht der Betreiber, Claude eroeffnet den PR,
-  wartet auf die CI, mergt (`merge_pull_request`, `squash`) und prueft
-  `version.json` live. Rueckfrage vor dem Merge nur bei Aenderungen an
-  Nutzerdaten.
-- **Python-Kern in der Geraete-VM:** passt nicht in ein 180-s-Fenster → in zwei
-  Haelften laufen lassen (`ls tests/python/test_*.py`, Zeilen 1–90 und Rest).
+1. `add_repo` (owner `CapTheAvenger`, repo `TheDipidis`, access `push`) haengt
+   das Repo an die Sitzung; danach `git clone --depth 1`, vor Rebase oder Merge
+   einmal `git fetch --unshallow origin main`.
+2. Zweig, alle Suiten, `git fetch` und Abgleich mit `origin/main` (nur Daten
+   neu → rebase, Suiten neu; Ueberschneidung im Code → anhalten),
+   `git push -u origin <zweig>`. **Auch Ablaufdateien** unter
+   `.github/workflows/` gehen auf diesem Weg.
+3. PR, gruene Pruefungen, Squash-Merge mit voller 40-stelliger SHA, dann
+   `version.json` live lesen.
 
-### Der Schreibweg — und die Sackgassen
+Laeufe lesen und starten: `gh api repos/CapTheAvenger/TheDipidis/actions/runs`,
+`…/runs/<id>/jobs`, `check-runs/<job>/annotations`, `workflow_dispatch`.
+Abbrechen macht nur Hausi. Job-Protokolle (`…/logs`) liegen auf
+`*.blob.core.windows.net`, das der Proxy sperrt — die Zusammenfassung zeigt
+Chrome auf der Laufseite.
 
-**Ausliefern geht NUR ueber die GitHub-Weboberflaeche in Chrome.** Das
-ist seit dem 21.08.2026 mehrfach geprueft und steht in mindestens drei
-Projektdokumenten. Es ist keine offene Frage.
+Der Klon auf dem Laptop (`C:\TheDipidis\repo`) ist Hausis Ansicht, kein
+Arbeitsort: er haengt hinter `main` (gemessen 21.12.2026: `4bffd236` vom
+19.12.).
 
-```
-git push                    -> 403
-mcp__Github__create_branch  -> 403 Resource not accessible by integration
-mcp__Github__push_files     -> 403
-mcp__Github__merge_pull_request -> 403
-```
+**Lehnt `add_repo` oder der Push ab,** ist das eine Freigabe dieser Sitzung,
+keine Einstellung des Betreibers: woertlich melden, nicht umgehen. Notloesung
+ist der Patch-Weg unten. Nicht erneut vorschlagen (alles gemessen tot):
+Berechtigungen der GitHub-App aendern, Zugangsdaten in der Push-URL, ein Token
+anlegen (macht der Assistent nie), Push aus der Geraete-VM (kein Login).
 
-**Die Ursache ist die Freigabeliste DIESER SITZUNG**, nicht eine
-Einstellung des Betreibers. Die Fehlermeldung sagt es woertlich:
-*„not in this session's authorized repository set"*. **In Cowork laesst
-sich das nicht einstellen.**
+MCP (`mcp__Github__*`) traegt den Dateiinhalt im Aufruf und schreibt keine
+Ablaufdateien; brauchbar fuer PR anlegen und mergen.
 
-Am 13.09.2026 hat der Betreiber einen Screenshot seiner
-GitHub-App-Einstellungen geschickt: die App „Claude" hat
-*Read and **write** access to actions, checks, **code**, discussions,
-issues, **pull requests**, repository hooks, and **workflows**«* und
-Zugriff auf *All repositories*. **Die Rechte sind erteilt. Trotzdem 403.**
-
-#### Diese vier Wege sind geprueft und tot — nicht erneut vorschlagen
-
-| Weg | warum er nicht geht |
-| --- | --- |
-| Berechtigungen der GitHub-App aendern | schon auf *read and write*, Screenshot 13.09.2026 |
-| Eigene Zugangsdaten in der Push-URL | der Proxy blockt **repo-basiert**, nicht credential-basiert |
-| Token anlegen und ueber Chrome injizieren | vom Sicherheits-Klassifikator geblockt — und der Assistent legt ohnehin **nie** Tokens an |
-| `device_bash` auf dem Rechner des Betreibers | kein Netzzugang von dort, also kein git-Remote |
-
-**Der Einzeiler, der diese Regel traegt:** die Fehlermeldung 403 beweist
-*dass* Schreiben nicht geht — sie beweist **nicht warum**. Wer aus ihr
-eine Ursache ableitet, ohne sie zu messen, produziert genau die
-Diskussion, die dieses Projekt am 13.09.2026 zum zehnten Mal gefuehrt
-hat.
-
-#### NACHGEMESSEN 25.09.2026: DIE MCP-WEGE GEHEN WIEDER
-
-Der Absatz darueber stammt vom 21.08.2026 und war an diesem Tag richtig.
-Am 25.09.2026 nachgemessen, in dieser Reihenfolge und mit diesem
-Ergebnis:
-
-| Weg | gemessen 21.08.2026 | gemessen 25.09.2026 |
-| --- | --- | --- |
-| `git push` | 403 | **403** (unveraendert) |
-| `curl api.github.com` | 403 | **403** (unveraendert) |
-| `git fetch` | — | **geht** |
-| `mcp__Github__create_branch` | 403 | **geht** |
-| `mcp__Github__push_files` | 403 | **geht** |
-| `mcp__Github__create_pull_request` | 403 | **geht** |
-| `mcp__Github__merge_pull_request` | 403 | **geht** |
-
-Die Fehlermeldung von `curl` nennt inzwischen auch den Grund und den
-Ausweg: *„GitHub access to this repository is not enabled for this
-session. Use add_repo to request access."* Ein `add_repo`-Werkzeug stand
-in dieser Sitzung nicht in der Werkzeugliste — deshalb bleibt es bei dem,
-was gemessen geht.
-
-**NACHGEMESSEN 09.10.2026 (SC-29/WZ-39): `add_repo` gibt es in der
-Cloud-Sitzung, und es traegt.** `mcp__claude-code-remote__add_repo`
-(owner `CapTheAvenger`, repo `TheDipidis`, access `push`) haengt das Repo an
-die Sitzung; danach: `gh api repos/CapTheAvenger/TheDipidis/actions/runs`,
-`.../runs/<id>/jobs`, `check-runs/<job>/annotations` → **200, 15.000
-Aufrufe/h** (vorher 403), `git clone --depth 1` → geht (145 MB, ~3 min),
-`git push --dry-run origin <zweig>` → **geht**. Grenzen: das Job-Protokoll
-(`.../jobs/<id>/logs`) leitet auf `*.blob.core.windows.net` um, das der
-Proxy blockt (auch aus der Geraete-VM) — die Zusammenfassung eines Laufs
-liest Chrome auf `github.com/.../actions/runs/<id>` (mit `<details>`
-aufgeklappt); die unauthentifizierte API aus Chrome/Geraete-VM hat 60
-Aufrufe/h je IP und ist nach einer Inventur erschoepft. Ob der Push
-Ablaufdateien schreiben darf, zeigt der erste echte Push (NICHT GEPRUEFT).
-
-**Was daraus folgt — die Reihenfolge, nicht die Religion:**
-
-1. `mcp__Github__create_branch` gegen einen Wegwerf-Namen. Ein Aufruf.
-2. Geht das, dann Zweig + PR + Merge ueber MCP. `push_files` traegt den
-   Inhalt aber **im Aufruf selbst** — bei grossen Dateien
-   (`index.html` 363 KB, `js/app-city-league.js` 327 KB) kostet das ein
-   Vielfaches einer Browser-Runde. Faustregel, gemessen: **bis ~30 KB
-   je Datei `push_files`, darueber der Browser.**
-3. Geht `create_branch` nicht, **ohne weitere Diskussion** ueber die
-   Weboberflaeche ausliefern. Kein dritter Weg, keine Tokens.
-
-Der Browser-Weg ist damit nicht abgeschafft, sondern der **zuverlaessige
-Weg fuer grosse Dateien**. Am 25.09.2026 sind so 17 Dateien in acht
-Runden gelandet, alle byte-gleich nachgeprueft
-(`git hash-object` gegen `git rev-parse <zweig>:<datei>`).
-
-Billiger wird der Weg nur ueber **weniger PRs**, nicht ueber ein anderes
-Werkzeug: die Kosten haengen an der Zahl der beruehrten Verzeichnisse
-je PR.
-
-#### DER PATCH-WEG (seit 27.09.2026; seit 01.10.2026 NOTLOESUNG — Standard ist der Klon, s. o.)
+#### DER PATCH-WEG (27.09.2026, NOTLOESUNG — Standard ist der Cloud-Klon, s. o.)
 
 `push_files` traegt den ganzen Dateiinhalt im Aufruf — bei `index.html`
 (363 KB) nicht machbar. Der Patch-Weg schickt stattdessen nur den DIFF:
@@ -595,36 +504,10 @@ open). Das startet alle Pruefungen auf dem neuen Kopf.
 deshalb nie in den Patch. `merge_pull_request` braucht die volle
 40-stellige SHA in `expectedHeadSha`.
 
-**Push und Merge im Alltag, gemessen 30.09./01.10.2026 (WZ-25):**
-
-- Die Geraete-VM hat keinen git-Login (`git push` → „could not read
-  Username"). Claude committet im Klon, der Betreiber pusht den Zweig aus
-  PowerShell (`cd C:\TheDipidis\repo`, `git push -u origin <zweig>`). Erst
-  wenn der Zweig auf origin steht, wird der PR eroeffnet.
-- Commits in der VM brauchen Namen und Adresse am Aufruf:
-  `git -c user.name=... -c user.email=... commit`.
-- Die Pruefungen eines PR brauchen rund 21 Minuten: nicht pollen, den Turn
-  beenden und beim naechsten Anstoss nachsehen. Gemerged wird mit Squash und
-  der vollen 40-stelligen SHA in `expectedHeadSha`.
-- Fertig ist es erst, wenn `thedipidis.app/version.json` den neuen Stempel
-  (`JJJJMMTTHHMM-<sha>`) zeigt — Deploy-Lauf gruen heisst noch nicht live.
-- Gestapelte Zweige (D auf C): nach dem Merge des unteren Zweigs den oberen
-  auf `main` neu aufsetzen und die Version noch einmal anheben.
-
-**Ablaufaenderungen — zwei Wege, in dieser Reihenfolge (28.09.2026):**
-
-1. **Chrome auf dem Rechner des Betreibers**, wenn er an ist. ERST
-   `list_connected_browsers` aufrufen — ohne diesen Aufruf gibt es keine
-   Aussage „Chrome ist nicht verbunden" (am 27.09. stand genau das im
-   Bericht, ohne dass ein Chrome-Werkzeug je aufgerufen worden war; Chrome
-   war die ganze Zeit verbunden). Dann im GitHub-Web-Editor des Betreibers
-   die Aenderung auf einem Zweig vorbereiten. Der Web-Editor mit seiner
-   Anmeldung schreibt Ablaufdateien (gemessen 27.09.: so sind
-   `patch-einspielen.yml` und die WZ-8-Zeile entstanden). Den Klick auf
-   „Commit changes" gibt der Betreiber im Chat frei — Warten auf ein „ja"
-   statt auf einen Handgriff.
-2. Sonst ein vorausgefuellter **Bearbeiten-Link** auf GitHub.com, den der
-   Betreiber am Handy abschickt.
+**Im Alltag:** die Pruefungen eines PR brauchen 12 bis 21 Minuten — nicht
+pollen. Fertig ist es erst, wenn `thedipidis.app/version.json` den neuen Stempel
+(`JJJJMMTTHHMM-<sha>`) zeigt. Gestapelte Zweige: nach dem Merge des unteren den
+oberen auf `main` neu aufsetzen und die Version noch einmal anheben.
 
 **Live-Abnahme:** die Sandkiste erreicht `thedipidis.app` nicht (403 am
 Proxy). Gemessen geht Chrome auf dem Rechner des Betreibers (Claude in

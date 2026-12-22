@@ -120,6 +120,8 @@
        „META CALL“. Engere Laufweite statt kleinerer Schrift: 11 px ist der
        Boden der 390-px-Pruefung im Deploy (WZ-31, 22.12.2026). */
     .ds-tabbar-btn { font-size: 11px; letter-spacing: 0em; overflow-wrap: anywhere; }
+    /* Bei 320 px hat eine Spalte 64 px, „CHAMPIONS“ braucht 68: dort ohne Versalien, sonst bricht das Wort. */
+    @media (max-width: 345px) { .ds-tabbar-btn { text-transform: none; } }
     .ds-tabbar-btn[aria-current="page"] { color: var(--brand-ink); }
 
     /* Damit die Leiste den letzten Inhalt nicht verdeckt.

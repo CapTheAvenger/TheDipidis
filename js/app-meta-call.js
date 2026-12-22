@@ -12955,7 +12955,7 @@ window.MetaCall = (function () {
       </div>` : '';
 
     const day2Section = split.day2.length ? `
-      <p class="mc-rec-hint">${esc(t('mc.recHintZiel').replace('{ziel}', _zielKurz()))}</p>
+      <p class="mc-rec-hint">${esc(t(split.day2.some(e => e.day2Gemessen) ? 'mc.recHintZiel' : 'mc.recHintZielOhneMajors').replace('{ziel}', _zielKurz()))}</p>
       <table class="mc-rec-table">
         <thead><tr>
           <th>#</th>

@@ -81,7 +81,7 @@ describe('VP-34: der eigene Binder schreibt dieselbe Kennung wie die Kartendaten
 });
 
 describe('VP-38: Listen mit Set-Kuerzeln, die mit einer Ziffer beginnen', () => {
-    const TEXT = 'Pokémon: 2\n4 Dreepy TWM 128\n1 Meowth ex M2a 61\nTrainer: 2\n4 Poké Pad 30C 126\n4 Ultra Ball 30C 128\n';
+    const TEXT = 'Pokémon: 2\n4 Dreepy TWM 128\n1 Meowth ex M2a 61\n1 Pikachu PRE 146a\nTrainer: 2\n4 Poké Pad 30C 126\n4 Ultra Ball 30C 128\n';
     it('Deck-Vergleich', () => {
         const q = lies('app-features.js');
         const ctx = { normalizeDeckCardName: (n) => n, console };
@@ -89,7 +89,7 @@ describe('VP-38: Listen mit Set-Kuerzeln, die mit einer Ziffer beginnen', () => 
         vm.runInContext(schneide(q, 'parseDeckList') + '\nthis.f = parseDeckList;', ctx);
         const roh = ctx.f(TEXT);
         const deck = Array.isArray(roh) ? roh : roh.deck || roh.cards || roh.entries;
-        assert.deepEqual([...deck].map((k) => k.key), ['TWM-128', 'M2a-61', '30C-126', '30C-128']);
+        assert.deepEqual([...deck].map((k) => k.key), ['TWM-128', 'M2a-61', 'PRE-146', '30C-126', '30C-128']);
     });
     it('Profil-Deck-Builder', () => {
         const ctx = {};
@@ -98,5 +98,33 @@ describe('VP-38: Listen mit Set-Kuerzeln, die mit einer Ziffer beginnen', () => 
         const r = ctx.f('4 Poké Pad 30C 126\n4 Dreepy TWM 128\n2 Pikachu 25\n1 N');
         assert.deepEqual([...r.entries].map((e) => [e.name, e.set, e.number]), [
             ['Poké Pad', '30C', '126'], ['Dreepy', 'TWM', '128'], ['Pikachu 25', '', ''], ['N', '', '']]);
+    });
+});
+
+describe('VP-34: „Gedruckt" laesst sich bei Bestandskarten abwaehlen', () => {
+    const q = lies('custom-binder.js');
+    function baue(attr, bestand) {
+        const set = new Set(bestand);
+        const ctx = {
+            _cbPrintedSet: set, String, mb: () => ({ buildCardId: (n, s, nr) => `${n}|${s}|${nr}` }),
+            cbPersistPrintedSet() {}, cbApplyFilter() {}, cbRenderPrintStats() {}, cbUpdatePrintChipCounts() {},
+        };
+        vm.createContext(ctx);
+        vm.runInContext(['cbPrintedIdsForCard', 'cbIsPrinted', 'cbTogglePrintedBtn'].map((n) => schneide(q, n)).join('\n')
+            + '\nthis.f = cbTogglePrintedBtn;', ctx);
+        const kachel = { getAttribute: (a) => (a in attr ? attr[a] : null) };
+        return { set, klick: () => ctx.f({ closest: () => kachel }) };
+    }
+    // Die Attribute kommen aus der Vorlage der Kachel, nicht aus diesem Test.
+    const vorlage = q.match(/<div class="meta-binder-card \$\{statusClass\}"[^\n]*/)[0];
+    it('die Kachel traegt den Binder-Schluessel neben der Kartenkennung', () => {
+        assert.match(vorlage, /data-druck-id="\$\{escapeHtml\(card\.cardId/);
+    });
+    it('zweimal klicken fuehrt zum Ausgangsstand zurueck', () => {
+        const druckId = 'intl:ASC-247|ASC-158|TWM-128';
+        const b = baue({ 'data-card-id': 'Dreepy|ASC|158', 'data-druck-id': druckId, 'data-name': 'Dreepy',
+            'data-family-refs': 'ASC-247,ASC-158,TWM-128' }, [druckId]);
+        b.klick(); assert.deepEqual([...b.set], []);
+        b.klick(); assert.deepEqual([...b.set], [druckId]);
     });
 });

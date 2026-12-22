@@ -126,8 +126,9 @@ const BASE_PATH = './data/';
                 cancelBtn.onclick = () => close(null);
                 okBtn.onclick = () => close(opts.readonly ? null : input.value);
                 overlay.onclick = e => { if (e.target === overlay) close(null); };
-                input.addEventListener('keydown', e => { if (e.key === 'Enter' && !opts.textarea) { e.preventDefault(); close(opts.readonly ? null : input.value); } if (e.key === 'Escape') close(null); });
-                document.addEventListener('keydown', function esc(e) { if (e.key === 'Escape') { document.removeEventListener('keydown', esc); close(null); } });
+                input.addEventListener('keydown', e => { if (e.key === 'Enter' && !opts.textarea) { e.preventDefault(); close(opts.readonly ? null : input.value); } if (e.key === 'Escape') { e.preventDefault(); close(null); } });
+                // preventDefault: sonst schliesst dieselbe Taste das Fenster darunter mit (VP-43).
+                document.addEventListener('keydown', function esc(e) { if (e.key === 'Escape') { document.removeEventListener('keydown', esc); if (!_zu) { e.preventDefault(); close(null); } } });
 
                 if (!opts.readonly) btnRow.appendChild(cancelBtn);
                 btnRow.appendChild(okBtn);

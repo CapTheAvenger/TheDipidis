@@ -1693,7 +1693,7 @@
                     </div>`;
 
             return { name: card.name, html: `
-                <div class="meta-binder-card ${statusClass}" data-type="${escapeHtml(typeMeta.type)}" data-set="${escapeHtml(String(card.set || ''))}" data-supertype="${escapeHtml(typeMeta.supertype)}" data-is-ace-spec="${typeMeta.isAceSpec ? 'true' : 'false'}" data-name="${safeName}" data-pokedex="${String(dexNumber)}" data-set-order="${String(setOrder)}" data-number-sort="${String(numberSort)}" data-card-id="${safeCardId}" data-family-refs="${escapeHtml((Array.isArray(card.familyRefs) ? card.familyRefs : []).join(','))}" data-max-count="${String(card.maxCount || 0)}" title="Decks: ${deckList}">
+                <div class="meta-binder-card ${statusClass}" data-type="${escapeHtml(typeMeta.type)}" data-set="${escapeHtml(String(card.set || ''))}" data-supertype="${escapeHtml(typeMeta.supertype)}" data-is-ace-spec="${typeMeta.isAceSpec ? 'true' : 'false'}" data-name="${safeName}" data-pokedex="${String(dexNumber)}" data-set-order="${String(setOrder)}" data-number-sort="${String(numberSort)}" data-card-id="${safeCardId}" data-druck-id="${escapeHtml(card.cardId || kartenId)}" data-family-refs="${escapeHtml((Array.isArray(card.familyRefs) ? card.familyRefs : []).join(','))}" data-max-count="${String(card.maxCount || 0)}" title="Decks: ${deckList}">
                     ${imageUrl
                         ? `<img src="${safeImage}" alt="${safeName}" class="meta-binder-card-img" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
                            <div class="meta-binder-card-fallback" style="display:none">${safeName}</div>`
@@ -1846,7 +1846,10 @@
     function cbTogglePrintedBtn(btn) {
         const cardEl = btn.closest('.meta-binder-card');
         if (!cardEl || !_cbPrintedSet) return;
-        const cardId = cardEl.getAttribute('data-card-id') || '';
+        // Der Druckstand fuehrt den Schluessel des Binders („intl:ASC-247|…"),
+        // nicht die Kartenkennung der Sammlung (VP-34) — sonst liesse sich
+        // „Gedruckt" bei Bestandskarten nicht mehr abwaehlen.
+        const cardId = cardEl.getAttribute('data-druck-id') || cardEl.getAttribute('data-card-id') || '';
         const name = cardEl.getAttribute('data-name') || '';
         const familyRefs = (cardEl.getAttribute('data-family-refs') || '').split(',').filter(Boolean);
         const card = { cardId, name, familyRefs };

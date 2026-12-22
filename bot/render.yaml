@@ -42,5 +42,9 @@ services:
         sync: false             # comma-separated Telegram user IDs
       - key: ADMIN_USER_IDS
         sync: false             # admin IDs — can approve /start requests in chat
+      - key: TEAMLEITER_FIRE_URL
+        sync: false             # optional (OF-17): API-Ausloeser der Aufgabe „Teamleiter“
+      - key: TEAMLEITER_FIRE_TOKEN
+        sync: false             # optional (OF-17): zugehoeriger Schluessel, nur im Dashboard
       - key: NODE_VERSION
         value: 22

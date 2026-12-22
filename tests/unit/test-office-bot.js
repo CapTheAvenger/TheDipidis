@@ -79,3 +79,94 @@ describe('Office-Bot: Erledigtes verschwindet sofort (Hausi 22.12.)', () => {
         assert.equal(L.nachrichtEreignis({ message_id: 42, text: 'so' }, 't').message_id, 42);
     });
 });
+
+describe('Bot-Speicher: Firestore startet unter der festgeschriebenen firebase-admin-Fassung (OF-12)', () => {
+    const fs = require('fs');
+    const BOT = path.join(__dirname, '..', '..', 'bot');
+    it('store.js nimmt die Einzelpakete, nicht den Sammelnamen', () => {
+        const code = fs.readFileSync(path.join(BOT, 'src', 'store.js'), 'utf8')
+            .replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:])\/\/[^\n]*/g, '$1');
+        assert.match(code, /from 'firebase-admin\/app'/);
+        assert.match(code, /from 'firebase-admin\/firestore'/);
+        assert.doesNotMatch(code, /from 'firebase-admin'|\badmin\./);
+    });
+    it('ausgefuehrt: mit einem Wegwerf-Schluessel ist die Persistenz an', (t) => {
+        if (!fs.existsSync(path.join(BOT, 'node_modules', 'firebase-admin'))) return t.skip('bot/node_modules fehlt (npm ci in bot/)');
+        const { generateKeyPairSync } = require('crypto');
+        const { execFileSync } = require('child_process');
+        const { privateKey } = generateKeyPairSync('rsa', {
+            modulusLength: 2048,
+            privateKeyEncoding: { type: 'pkcs8', format: 'pem' },
+            publicKeyEncoding: { type: 'spki', format: 'pem' },
+        });
+        const aus = execFileSync(process.execPath, ['--input-type=module', '-e',
+            "const s = await import('./src/store.js'); console.log('AN=' + s.persistenceEnabled()); process.exit(0);"], {
+            cwd: BOT, encoding: 'utf8',
+            env: { ...process.env, FIREBASE_SERVICE_ACCOUNT: JSON.stringify({ type: 'service_account',
+                project_id: 'zz-test', client_email: 'zz@zz-test.iam.gserviceaccount.com', private_key: privateKey }) },
+        });
+        assert.match(aus, /AN=true/);
+    });
+});
+
+describe('Office-Bot: Rueckmeldung startet den Teamleiter sofort (OF-17)', () => {
+    it('mehrere Nachrichten kurz nacheinander ergeben einen Start mit allen Teilen', async () => {
+        const gesendet = []; const uhr = []; const gestoppt = [];
+        const a = L.anstosser(async (t) => { gesendet.push(t); }, {
+            timer: (f, ms) => { uhr.push({ f, ms }); return uhr.length; }, stopp: (id) => gestoppt.push(id),
+        });
+        a('teil-a'); a('teil-b'); a(null);
+        assert.deepEqual(gestoppt, [1, 2]);
+        assert.equal(gesendet.length, 0, 'nicht vor Ablauf der Ruhezeit');
+        await uhr[2].f();
+        assert.equal(gesendet.length, 1);
+        assert.match(gesendet[0], /teil-a, teil-b, allgemein/);
+        a('teil-c'); await uhr[3].f();
+        assert.doesNotMatch(gesendet[1], /teil-a/);
+    });
+    it('ein fehlgeschlagener Start wird gemeldet und reisst den Bot nicht mit', async () => {
+        const fehler = []; let f;
+        const a = L.anstosser(async () => { throw new Error('HTTP 429'); }, { timer: (g) => { f = g; return 1; }, stopp: () => {}, melde: (e) => fehler.push(e.message) });
+        a('x'); await f();
+        assert.deepEqual(fehler, ['HTTP 429']);
+    });
+});
+
+describe('Office-Bot: Ausloeser nur zu Anthropic, Token nie im Log (Abnahme 22.12.2026)', () => {
+    const gut = 'https://api.anthropic.com/v1/claude_code/routines/trig_01Abc/fire';
+    it('fremde Adresse, http oder Token mit Umbruch werden abgelehnt', () => {
+        assert.equal(L.ausloeser('', ''), null);
+        assert.deepEqual(L.ausloeser(gut, ' sk-ant-oat01-x_Y\n'), { url: gut, token: 'sk-ant-oat01-x_Y' });
+        for (const [u, t] of [['http://boese.example/x', 'a'], [gut.replace('https', 'http'), 'a'],
+            [gut + '?x', 'a'], [gut, 'sk\nzwei'], [gut, '']]) assert.ok(L.ausloeser(u, t).fehler, u);
+        assert.doesNotMatch(L.ausloeser(gut, 'GEHEIM\nzwei').fehler, /GEHEIM/);
+    });
+    it('das Log nennt Status oder Art, nie die Meldung', () => {
+        assert.equal(L.fehlerKurz(Object.assign(new Error('Bearer GEHEIM'), { status: 401 })), 'HTTP 401');
+        assert.equal(L.fehlerKurz(new TypeError('Bearer GEHEIM')), 'TypeError');
+    });
+});
+
+describe('Office-Bot: jedes Ereignis genau einmal, keins verloren', () => {
+    const datenbank = (docs, kaputt) => ({
+        collection: () => ({ where: () => 'offen' }),
+        runTransaction: async (f) => {
+            if (kaputt) throw new Error('weg');
+            const t = { get: async () => ({ forEach: (g) => docs.filter((d) => !d.abgeholt).forEach((d) => g({ data: () => ({ ...d }), ref: d })) }),
+                update: (ref, x) => Object.assign(ref, x) };
+            return f(t);
+        },
+    });
+    it('Speicher und Firestore zusammen, zeitlich sortiert, beim zweiten Mal leer', async () => {
+        const db = datenbank([{ zeit: '2', a: 'db', abgeholt: false }]);
+        const speicher = [{ zeit: '3', a: 'sp' }];
+        assert.deepEqual((await L.holeEreignisse(speicher, db)).map((e) => e.a), ['db', 'sp']);
+        assert.deepEqual(await L.holeEreignisse(speicher, db), []);
+    });
+    it('faellt Firestore aus, kommt der Speicher trotzdem an', async () => {
+        const warn = [];
+        assert.equal((await L.holeEreignisse([{ zeit: '1' }], datenbank([], true), (m) => warn.push(m))).length, 1);
+        assert.deepEqual(warn, ['weg']);
+        await assert.rejects(L.holeEreignisse([], datenbank([], true), () => {}));
+    });
+});

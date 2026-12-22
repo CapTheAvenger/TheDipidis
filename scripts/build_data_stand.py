@@ -159,6 +159,8 @@ DATEIEN_GLOB = (
     # daneben (tournament_decklists_per_player_verzeichnis.json) traegt kein
     # Turnierdatum und bleibt draussen.
     "tournament_decklists_per_player_*_*.csv",
+    # SC-76: Paarungen je Spieler, je Format eine Datei.
+    "major_paarungen_*.csv",
 )
 
 
@@ -229,7 +231,8 @@ def inhalt_bis_tabelle():
         if name.startswith(("online_api_cards_", "online_api_matchups_")):
             heraus[name] = "date"
         elif name.startswith(("labs_tournament_decks_",
-                              "tournament_decklists_per_player_")):
+                              "tournament_decklists_per_player_",
+                              "major_paarungen_")):
             heraus[name] = "tournament_date"
     return heraus
 

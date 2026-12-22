@@ -533,6 +533,15 @@ CITY_LEAGUE_ROTATION_DATEIEN = (
     'city_league_archetypes_past_comparison.csv',
     'city_league_archetypes_past_deck_stats.csv',
 )
+# SC-68 (22.12.2026): die Rotation setzt auch die Merkliste des
+# Vergangenheits-Scrapers zurueck. Sie wird nicht auf eine Kopfzeile
+# gekuerzt, sondern auf eine leere Liste geschrieben — deshalb eine eigene
+# Liste. Der Schrumpf-Waechter liest sie ebenfalls: hielt er die alte
+# Merkliste fest, uebersprang der naechste Lauf jedes Turnier als „schon
+# geholt" und city_league_analysis_past.csv blieb leer.
+CITY_LEAGUE_ROTATION_MERKLISTEN = (
+    'city_league_analysis_past_scraped.json',
+)
 CURRENT_META_ROTATION_DATEIEN = (
     'current_meta_card_data.csv',
     'online_tournament_dated_cards.csv',
@@ -1712,14 +1721,14 @@ def apply_format_window_to_scraper_settings(format_window_path: str,
         # run rebuilds the full window from scratch instead of skipping
         # everything as "already done". (Past-archetype scraper has no
         # such state file — it always processes all listing tournaments.)
-        past_scraped_path = os.path.join(data_dir, 'city_league_analysis_past_scraped.json')
-        try:
-            with open(past_scraped_path, 'w', encoding='utf-8') as f:
-                json.dump({'scraped_tournament_ids': []}, f, indent=2)
-                f.write('\n')
-            changes.append("city_league_analysis_past_scraped.json reset to empty")
-        except OSError as e:
-            print(f"[Update Sets] ! could not reset past scraped.json: {e}")
+        for merkliste in CITY_LEAGUE_ROTATION_MERKLISTEN:
+            try:
+                with open(os.path.join(data_dir, merkliste), 'w', encoding='utf-8') as f:
+                    json.dump({'scraped_tournament_ids': []}, f, indent=2)
+                    f.write('\n')
+                changes.append(f"{merkliste} reset to empty")
+            except OSError as e:
+                print(f"[Update Sets] ! could not reset {merkliste}: {e}")
 
     # ── Current-meta start-date overwrite (existing behaviour) ───────
     if cla.get('start_date') != jp_de:

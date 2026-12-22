@@ -12,6 +12,8 @@
  *   ppa.pfade(DATA)             // alle Auszuege, Schluessel sortiert
  *   ppa.pfade(DATA, 'TEF-30C')  // nur dieses Format
  *   ppa.text(DATA, 'TEF-30C')   // EIN CSV-Text mit einer Kopfzeile
+ *   for (const z of ppa.zeilen(DATA, ['quelle', 'place'])) …
+ *                               // Zeile fuer Zeile, nur diese Felder
  */
 const fs = require('fs');
 const path = require('path');
@@ -75,6 +77,53 @@ function text(dataDir, meta) {
     return teile.join('');
 }
 
+/** Eine CSV-Zeile in Felder zerlegen; Anfuehrungszeichen werden beachtet. */
+function felderDerZeile(zeile) {
+    if (zeile.indexOf('"') < 0) return zeile.split(',');
+    const aus = [];
+    let feld = '';
+    let innen = false;
+    for (let i = 0; i < zeile.length; i++) {
+        const c = zeile[i];
+        if (innen) {
+            if (c !== '"') feld += c;
+            else if (zeile[i + 1] === '"') { feld += '"'; i++; } else innen = false;
+        } else if (c === '"') innen = true;
+        else if (c === ',') { aus.push(feld); feld = ''; } else feld += c;
+    }
+    aus.push(feld);
+    return aus;
+}
+
+/** SC-64 (22.12.2026): alle Datenzeilen nacheinander, EIN Auszug zugleich im
+ *  Speicher. `text()` baut den ganzen Bestand (ueber 280 MB) als einen String —
+ *  wer nur ein paar Spalten zaehlt, nimmt diese Funktion. Die Spalten werden
+ *  je Datei ueber die Kopfzeile gesucht; fehlt eine, ist das ein Fehler und
+ *  kein stilles undefined. */
+function* zeilen(dataDir, felder, meta) {
+    for (const p of pfade(dataDir, meta)) {
+        const inhalt = fs.readFileSync(p, 'utf8').replace(/^\uFEFF/, '');
+        let von = inhalt.indexOf('\n');
+        if (von < 0) continue;
+        const kopf = felderDerZeile(inhalt.slice(0, von).replace(/\r$/, ''));
+        const stellen = felder.map((f) => {
+            const i = kopf.indexOf(f);
+            if (i < 0) throw new Error(`${path.basename(p)}: Spalte ${f} fehlt`);
+            return i;
+        });
+        while (von >= 0 && von + 1 < inhalt.length) {
+            const bis = inhalt.indexOf('\n', von + 1);
+            const zeile = inhalt.slice(von + 1, bis < 0 ? inhalt.length : bis).replace(/\r$/, '');
+            von = bis;
+            if (!zeile) continue;
+            const teile = felderDerZeile(zeile);
+            const o = {};
+            for (let i = 0; i < felder.length; i++) o[felder[i]] = teile[stellen[i]] || '';
+            yield o;
+        }
+    }
+}
+
 function anzahlZeilen(dataDir, meta) {
     let n = 0;
     for (const p of pfade(dataDir, meta)) {
@@ -88,4 +137,4 @@ function anzahlZeilen(dataDir, meta) {
 }
 
 module.exports = { PRAEFIX, MONOLITH, VERZEICHNIS, UNSORTIERT, metaAusSchluessel, dateiname,
-    istAuszug, verzeichnis, pfade, metas, text, anzahlZeilen };
+    istAuszug, verzeichnis, pfade, metas, text, zeilen, felderDerZeile, anzahlZeilen };

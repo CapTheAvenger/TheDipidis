@@ -13,15 +13,35 @@
  * Jedes Ereignis landet in einer Warteschlange (Firestore `office_events`,
  * sonst Speicher), die das Office über GET /office/abholen?key=… abholt.
  *
+ * Sofort-Start (OF-17): Sind TEAMLEITER_FIRE_URL und TEAMLEITER_FIRE_TOKEN gesetzt (API-Ausloeser
+ * der geplanten Aufgabe „Dipidis Office · Teamleiter“, claude.ai/code/routines), startet jede
+ * Text-, Sprach- oder Foto-Rueckmeldung den Teamleiter nach 45 s Ruhe. Ohne die zwei Werte bleibt
+ * es beim stuendlichen Abholen.
+ *
  * Aktiv nur, wenn OFFICE_BOT_TOKEN, OFFICE_CHAT_ID und OFFICE_API_KEY gesetzt sind.
  */
 import { Telegraf } from 'telegraf';
 import { firestore } from './store.js';
-import { loeschIds, nachrichtEreignis, statusKnopf, uhrzeit, zerlege } from './office-logik.js';
+import { anstosser, ausloeser, fehlerKurz, holeEreignisse, loeschIds, nachrichtEreignis, statusKnopf, uhrzeit, zerlege } from './office-logik.js';
 
 const TOKEN = process.env.OFFICE_BOT_TOKEN || '';
 const CHAT = String(process.env.OFFICE_CHAT_ID || '');
 const KEY = process.env.OFFICE_API_KEY || '';
+
+const FIRE = ausloeser(process.env.TEAMLEITER_FIRE_URL, process.env.TEAMLEITER_FIRE_TOKEN);
+if (FIRE?.fehler) console.warn('[office]', FIRE.fehler, '— es bleibt beim stuendlichen Abholen.');
+
+const anstoss = anstosser(async (text) => {
+    if (!FIRE?.url) return;
+    const r = await fetch(FIRE.url, {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${FIRE.token}`, 'anthropic-version': '2023-06-01', 'Content-Type': 'application/json' },
+        body: JSON.stringify({ text }),
+        signal: AbortSignal.timeout(20000),
+    });
+    if (!r.ok) throw Object.assign(new Error('Teamleiter-Start'), { status: r.status });
+    console.info('[office] Teamleiter gestartet.');
+}, { melde: (err) => console.warn('[office] Teamleiter-Start fehlgeschlagen:', fehlerKurz(err)) });
 
 const speicher = [];          // Rückfall ohne Firestore
 let korrekturFuer = null;     // Teil, zu dem die nächste Nachricht gehört
@@ -53,15 +73,7 @@ async function merke(ereignis) {
 }
 
 export async function abholen() {
-    const aus = speicher.splice(0, speicher.length);
-    const db = firestore();
-    if (db) {
-        const snap = await db.collection('office_events').where('abgeholt', '==', false).get();
-        const batch = db.batch();
-        snap.forEach((d) => { aus.push(d.data()); batch.update(d.ref, { abgeholt: true }); });
-        if (!snap.empty) await batch.commit();
-    }
-    return aus.sort((a, b) => String(a.zeit).localeCompare(String(b.zeit)));
+    return holeEreignisse(speicher, firestore());
 }
 
 export function mountOffice(app, webhookBase) {
@@ -106,6 +118,7 @@ export function mountOffice(app, webhookBase) {
         korrekturFuer = null;
         offen = null;
         await merke(e);
+        anstoss(e.fuer);
         const q = await ctx.reply(e.fuer ? `📥 Angekommen – Korrektur zu „${e.fuer}“ ist beim Team.` : '📥 Angekommen – ist beim Team.').catch(() => null);
         if (zuLoeschen) {
             // ✏️ erledigt: Bilder, Knopf, Frage und Hausis Antwort sofort weg; die Quittung nach 4 s.

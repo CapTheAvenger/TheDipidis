@@ -7,7 +7,7 @@ japanische Format, und der Schrumpf-Waechter hielt danach die Rotation fest.
    die "M<n>" erwarten, brachen ab. Jetzt dreht nur eine JP-Erweiterung.
 2. Der Schrumpf-Waechter setzte die von der Rotation geleerten Dateien
    zurueck — er haette es bei jeder Rotation getan, wochenlang. Ebenso die
-   Victory-Road-Replika (80 Teams nach der 28-Tage-Frist entfallen). Beides
+   Victory-Road-Replika (80 Teams auf einmal entfallen). Beides
    ist jetzt erlaubt, aber nur, wenn der Lauf selbst den Grund belegt.
 3. Das Tor gibt die Fehlerzeilen als Hinweis aus, nicht nur den Dateinamen.
 
@@ -116,7 +116,7 @@ def _baum(tmp_path):
     teams = [{"replica_code": f"C{i}", "pokemon": ["x"] * 30,
               "zuletzt_gesehen": "2026-10-02"} for i in range(86)]
     (b / "data" / "victory_road_replika_teams.json").write_text(json.dumps(
-        {"_meta": {"team_count": 86, "entfallen_nach_frist": 0}, "teams": teams}))
+        {"_meta": {"team_count": 86, "entfallen_formatwechsel": 0}, "teams": teams}))
     git(b, "init", "-q", "-b", "main")
     git(b, "config", "user.email", "t@t")
     git(b, "config", "user.name", "t")
@@ -176,12 +176,47 @@ def test_eine_rotation_erlaubt_nur_ihre_eigenen_dateien(tmp_path):
     assert "STOPP: data/victory_road_replika_teams.json" in aus, aus
 
 
+MERKLISTE = "city_league_analysis_past_scraped.json"
+
+
+def _merkliste_im_baum(tmp_path):
+    b = _baum(tmp_path)
+    (b / "data" / MERKLISTE).write_text(json.dumps(
+        {"scraped_tournament_ids": [str(i) for i in range(4000, 4500)]}))
+    git(b, "add", "-A")
+    git(b, "commit", "-qm", "merkliste")
+    return b
+
+
+def _leere_merkliste(b):
+    (b / "data" / MERKLISTE).write_text(json.dumps({"scraped_tournament_ids": []}))
+
+
+def test_die_rotation_darf_die_merkliste_zuruecksetzen(tmp_path):
+    """SC-68: hielt der Waechter die Merkliste fest, uebersprang der
+    Vergangenheits-Scraper nach der Rotation jedes Turnier."""
+    b = _merkliste_im_baum(tmp_path)
+    _rotation(b)
+    _leere_merkliste(b)
+    aus = _waechter(b)
+    assert f"WARNUNG: data/{MERKLISTE}" in aus and "STOPP" not in aus, aus
+    assert json.loads((b / "data" / MERKLISTE).read_text())["scraped_tournament_ids"] == []
+
+
+def test_ohne_rotation_bleibt_die_merkliste(tmp_path):
+    b = _merkliste_im_baum(tmp_path)
+    _leere_merkliste(b)
+    aus = _waechter(b)
+    assert f"STOPP: data/{MERKLISTE}" in aus, aus
+    assert len(json.loads((b / "data" / MERKLISTE).read_text())["scraped_tournament_ids"]) == 500
+
+
 def _vr(b, bleiben, entfallen, team_count=None):
     vr = b / "data" / "victory_road_replika_teams.json"
     d = json.loads(vr.read_text())
     d["teams"] = d["teams"][:bleiben]
     d["_meta"] = {"team_count": bleiben if team_count is None else team_count,
-                  "entfallen_nach_frist": entfallen}
+                  "entfallen_formatwechsel": entfallen}
     vr.write_text(json.dumps(d))
 
 
@@ -190,7 +225,7 @@ def test_die_frist_erklaert_den_schwund(tmp_path):
     _vr(b, 6, 80)
     aus = _waechter(b)
     assert "WARNUNG: data/victory_road_replika_teams.json" in aus, aus
-    assert "28-Tage-Frist" in aus
+    assert "Formatwechsel im Replika-Scraper" in aus
     assert len(json.loads((b / "data" / "victory_road_replika_teams.json")
                           .read_text())["teams"]) == 6
 
@@ -217,9 +252,10 @@ def test_die_liste_des_waechters_ist_die_von_update_sets(tmp_path):
             "sw_wz51", os.path.join(WURZEL, "scripts", "schrumpf_waechter.py"))
         sw = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(sw)
-        for _, name in sw.ROTATION_SCHLUESSEL:
-            assert sw._rotationsdateien(name) == getattr(us, name), name
-            assert sw._rotationsdateien(name), f"{name} leer"
+        for _, namen in sw.ROTATION_SCHLUESSEL:
+            for name in namen:
+                assert sw._rotationsdateien(name) == getattr(us, name), name
+                assert sw._rotationsdateien(name), f"{name} leer"
     finally:
         os.chdir(alt)
 

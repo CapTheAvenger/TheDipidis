@@ -250,38 +250,45 @@ describe('Deck-Builder: die Turniergroesse wird auch unter der Limitless-ID gefu
          * Die Zusicherung gilt deshalb je Herkunft: Papier MUSS eine
          * Kennung tragen (das war der NAIC-Fehler), Online DARF keine
          * haben (sonst waere eine erfunden worden). */
-        // SC-45: Auszuege je Format und Monat, als ein Text
-        const zeilen = require(path.join(ROOT, 'scripts', 'per-player-auszuege.js')).text(path.join(ROOT, 'data')).split('\n');
-        const kopf = zeilen[0].replace(/^﻿/, '').split(',');
-        const iTid = kopf.indexOf('tournament_id');
-        const iLim = kopf.indexOf('limitless_tournament_id');
-        const iQue = kopf.indexOf('quelle');
-        assert.ok(iTid >= 0 && iLim >= 0 && iQue >= 0);
-        const daten = zeilen.slice(1).filter(z => z).map(z => z.split(','));
-        const papier = daten.filter(f => f[iQue] === 'papier');
-        const online = daten.filter(f => f[iQue] === 'online');
-        assert.ok(papier.length > 0 && online.length > 0,
-            `Datei fuehrt nicht mehr beide Herkuenfte: papier=${papier.length}, `
-            + `online=${online.length}`);
+        // SC-64: Zeile fuer Zeile statt als ein Text; gezaehlt wird im
+        // Durchlauf, behalten werden nur Verstoesse und je Turnier eine Kennung.
+        const ppa = require(path.join(ROOT, 'scripts', 'per-player-auszuege.js'));
         /* FE-127 (20.12.2026): die nachgeholten Day-2-Listen alter
            Formate (2024/2025) liegen VOR der Labs-Abdeckung und haben
            keine Kennung — dort gibt es keine. Verlangt wird die Kennung
            ab dem ersten Turniertag in player_continuity.csv; davor nicht. */
-        const iDat = kopf.indexOf('tournament_date');
-        assert.ok(iDat >= 0);
         const kont = lies('data/player_continuity.csv').split('\n');
         const kKopf = kont[0].replace(/^\uFEFF/, '').split(',');
         const kDat = kKopf.indexOf('tournament_date');
         const beginn = kont.slice(1).map(z => (z.split(',')[kDat] || '').trim())
             .filter(Boolean).sort()[0];
         assert.ok(beginn, 'player_continuity.csv ohne Datum — die Grenze fehlt');
-        const leer = papier.filter(f => f[iTid] === '' && f[iDat] >= beginn);
+        let papier = 0;
+        let online = 0;
+        const leer = [];
+        const erfunden = [];
+        const kennungJe = new Map();
+        for (const z of ppa.zeilen(path.join(ROOT, 'data'),
+            ['tournament_id', 'limitless_tournament_id', 'quelle', 'tournament_date'])) {
+            if (z.quelle === 'papier') {
+                papier++;
+                if (z.tournament_id === '' && z.tournament_date >= beginn) leer.push(z.limitless_tournament_id);
+            } else if (z.quelle === 'online') {
+                online++;
+                if (z.tournament_id !== '') erfunden.push(z.tournament_id);
+            }
+            if (!kennungJe.has(z.limitless_tournament_id)) {
+                kennungJe.set(z.limitless_tournament_id, z.tournament_id);
+            }
+        }
+        assert.ok(papier > 0 && online > 0,
+            `Datei fuehrt nicht mehr beide Herkuenfte: papier=${papier}, `
+            + `online=${online}`);
         assert.equal(leer.length, 0,
             `${leer.length} PAPIER-Zeile(n) ohne tournament_id — der Rueckfall `
             + `auf limitless_tournament_id ist zurueck und _sizeWeight vergibt `
             + `wieder still 0,5. Erste betroffene Limitless-ID: `
-            + (leer.length ? leer[0][iLim] : '-'));
-        const erfunden = online.filter(f => f[iTid] !== '');
+            + (leer.length ? leer[0] : '-'));
         assert.equal(erfunden.length, 0,
             `${erfunden.length} ONLINE-Zeile(n) tragen eine Labs-Kennung. `
             + `Online-Turniere haben keine — die waere geraten.`);
@@ -297,10 +304,9 @@ describe('Deck-Builder: die Turniergroesse wird auch unter der Limitless-ID gefu
         let geprueft = 0;
         for (const [lim, o] of Object.entries(ov.overrides || {})) {
             if (!o || !o.labs_tournament_id) continue;
-            const z = zeilen.slice(1).find(x => x && x.split(',')[iLim] === String(lim));
-            if (!z) continue;   // aus dem Fenster gerollt — kein Fehler
+            if (!kennungJe.has(String(lim))) continue;   // aus dem Fenster gerollt — kein Fehler
             geprueft++;
-            assert.equal(z.split(',')[iTid], String(o.labs_tournament_id),
+            assert.equal(kennungJe.get(String(lim)), String(o.labs_tournament_id),
                 `Limitless ${lim} traegt eine andere Labs-Kennung als `
                 + `${o.labs_tournament_id} — die hinterlegte Uebersetzung greift nicht`);
         }

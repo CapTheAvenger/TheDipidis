@@ -248,6 +248,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2   # WZ-31: HEAD^ entscheidet, ob Code oder nur Daten kamen
 
       - name: Setup Node.js with cache
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v6
@@ -562,18 +564,31 @@ jobs:
           npm ci --no-audit --no-fund --omit=optional
           node prerender-meta-call.js ../_site
 
-      - name: 390-px-Pruefung (Warnung, haelt nichts an)
-        # WZ-31 (Hausi 07.10.2026: erst als Warnung). Misst die gebaute Seite
-        # bei 390 x 844: seitlicher Bildlauf und Text unter 11 px je Ansicht.
-        # continue-on-error + Skript gibt immer 0 zurueck: ein Befund ist eine
-        # ::warning:: und eine Zeile in der Zusammenfassung, kein roter Deploy.
+      - name: 390-px-Pruefung (Code sperrt, Datenlauf warnt)
+        # WZ-31 (Festlegung 07.10.2026: erst Warnung, dann Sperre; scharf seit
+        # 22.12.2026). Misst die gebaute Seite bei 390 x 844: seitlicher
+        # Bildlauf und Text unter 11 px je Ansicht. Reine Datenpushes und
+        # Handstarts warnen nur. Dieselbe Pruefung laeuft vorher im PR
+        # (visual-nonmeta.yml) — hier greift sie, wenn sie dort uebergangen wurde.
         working-directory: prerender
-        continue-on-error: true
         timeout-minutes: 10
         env:
           PUPPETEER_SKIP_DOWNLOAD: 'true'
           PUPPETEER_EXECUTABLE_PATH: /usr/bin/google-chrome-stable
-        run: node pruefe-390.js ../_site
+        run: |
+          export PRUEF_390_SPERRE=0
+          if [ "${{ github.event_name }}" = "push" ] \
+             && geaendert=$(git diff --name-only HEAD^ HEAD 2>/dev/null) \
+             && echo "$geaendert" | grep -qvE '^(data|images)/'; then
+            export PRUEF_390_SPERRE=1
+          fi
+          set +e  # der Fehlercode wird unten behandelt (SC-35)
+          rc=0
+          timeout 300 node pruefe-390.js ../_site || rc=$?
+          if [ "$rc" = "124" ]; then echo "::warning::390-px-Pruefung nach 5 Minuten abgebrochen - NICHT GEPRUEFT"; rc=0; fi
+          # Ohne Sperre haelt auch ein Absturz der Messung nichts an.
+          [ "$PRUEF_390_SPERRE" = "1" ] || rc=0
+          exit "$rc"
 
       - name: Run cross-surface consistency tests against the built artifacts
         # The bot-deck-index.json only exists after generate-bot-deck-index.py

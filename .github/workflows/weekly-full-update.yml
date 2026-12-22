@@ -828,6 +828,25 @@ jobs:
           fi
           exit 0
 
+      - name: Paarungen je Spieler fuer Majors (SC-76)
+        # Liest data/player_continuity.csv (eben zurueckgesichert) und holt je
+        # neuem Major Standings plus eine Seite je Runde. Schreibt direkt nach
+        # data/major_paarungen_<FORMAT>.csv. Nicht blockierend: ein Fehler ist
+        # eine Warnung und ein FAIL im Herzschlag, der Lauf bleibt gruen.
+        env:
+          PYTHONPATH: ${{ github.workspace }}/backend/core
+        run: |
+          set +e
+          python3 backend/scrapers/labs_paarungen_scraper.py
+          rc=$?
+          if [ "$rc" -ne 0 ]; then
+              echo "::warning::labs_paarungen_scraper exited with $rc — mindestens ein Major fehlt noch, siehe Protokoll"
+              echo "FAIL scrapers/labs_paarungen_scraper.py (rc=$rc)" >> "$RUNNER_TEMP/rc_extra.txt"
+          else
+              echo "OK   scrapers/labs_paarungen_scraper.py" >> "$RUNNER_TEMP/rc_extra.txt"
+          fi
+          exit 0
+
       # Die drei Top-Cut-Quoten stehen im Scraper-Schema, werden von der
       # Quelle aber nicht geliefert (die Ansicht ?conversion fuehrt sie
       # nicht mehr). Bis zum 09.09.2026 blieb deshalb in allen 4.713

@@ -87,17 +87,17 @@ def test_ergebnisse_aus_beiden_sichten(m):
     assert z[0]["deck_archetype"] == "Slowking" and z[0]["place"] == 1 and z[0]["player_id"] == "9001"
 
 
-def test_passt_die_bilanz_nicht_wird_nichts_geschrieben(m, capsys):
+def test_passt_die_bilanz_nicht_wird_nichts_geschrieben(m):
     falsch = {1: RUNDEN[1].replace("winner", ""), 2: RUNDEN[2]}   # Klasse umbenannt
-    assert m.hole_turnier("0083", "", "TEF-DLR", {}, hole=_hole(_standings(spieler=_passend()), falsch), pause=0) is None
-    assert "passt bei" in capsys.readouterr().out
+    with pytest.raises(m.BilanzPasstNicht, match="passt bei"):
+        m.hole_turnier("0083", "", "TEF-DLR", {}, hole=_hole(_standings(spieler=_passend()), falsch), pause=0)
 
 
-def test_fehlende_standings_sind_eine_abweichung(m, capsys):
+def test_fehlende_standings_sind_eine_abweichung(m):
     """Abnahme 22.12.: 1 von 4 Spielern in den Standings galt als „weicht bei 0 ab“."""
     halb = _passend()[:1]
-    assert m.hole_turnier("0083", "", "TEF-DLR", {}, hole=_hole(_standings(spieler=halb), RUNDEN), pause=0) is None
-    assert "passt bei 3 von 4" in capsys.readouterr().out
+    with pytest.raises(m.BilanzPasstNicht, match="passt bei 3 von 4"):
+        m.hole_turnier("0083", "", "TEF-DLR", {}, hole=_hole(_standings(spieler=halb), RUNDEN), pause=0)
     with pytest.raises(m.NichtLesbar, match="nur 1 von 4"):
         m.hole_turnier("0083", "", "TEF-DLR", {}, hole=_hole(_standings(spieler=halb), RUNDEN), pause=0, erwartet=4)
 
@@ -160,3 +160,41 @@ def test_der_bestand_ist_in_sich_stimmig():
                   if (k[0], k[1], g) not in spiele
                   or (spiele[(k[0], k[1], g)][1] != spiegel[e] and not e == spiele[(k[0], k[1], g)][1] == "L")]
         assert not falsch, (pfad, falsch[:3])
+
+
+# ── Der Weg in die Ablaeufe (Abnahme 22.12.: entfernte Schritte blieben gruen) ──
+
+def _schritte(datei, job):
+    import yaml
+    with open(os.path.join(WURZEL, ".github", "workflows", datei), encoding="utf-8") as f:
+        return yaml.safe_load(f)["jobs"][job]["steps"]
+
+
+def test_wochenlauf_holt_nach_dem_zurueckkopieren_und_vor_dem_commit():
+    import yaml
+    with open(os.path.join(WURZEL, ".github", "workflows", "weekly-full-update.yml"), encoding="utf-8") as f:
+        jobs = yaml.safe_load(f)["jobs"]
+    schritte = next(j["steps"] for j in jobs.values()
+                    if any("labs_paarungen_scraper.py" in str(s.get("run")) for s in j["steps"]))
+    laeufe = [str(s.get("run") or "") for s in schritte]
+    hier = next(i for i, r in enumerate(laeufe) if "backend/scrapers/labs_paarungen_scraper.py" in r)
+    kopie = next(i for i, r in enumerate(laeufe) if "player_continuity.csv; do" in r and 'cp "backend/core/data/$f" "data/$f"' in r)
+    commit = max(i for i, r in enumerate(laeufe) if "git add -A" in r)
+    assert kopie < hier < commit
+    assert "rc_extra.txt" in laeufe[hier] and "OK   scrapers/labs_paarungen_scraper.py" in laeufe[hier]
+
+
+def test_handlauf_pusht_die_paarungen_auf_den_gestarteten_zweig():
+    s = _schritte("player-continuity-scrape.yml", "scrape")
+    push = next(x["run"] for x in s if "push_nach_rebase.sh" in str(x.get("run")))
+    zeilen = [z.strip() for z in push.splitlines() if not z.strip().startswith("#")]
+    assert any("major_paarungen_*.csv" in z and "git add" in z for z in zeilen)
+    assert zeilen.index('export ZWEIG="$GITHUB_REF_NAME"') < zeilen.index("bash scripts/push_nach_rebase.sh kern")
+    letzter = s[-1]
+    assert "steps.paarungen.outputs.rc" in letzter["if"] and "exit 1" in letzter["run"]
+
+
+def test_unbekannte_auswahl_ist_ein_fehler(m, monkeypatch, capsys):
+    monkeypatch.setattr(m.sys, "argv", ["x", "--turnier", "9999"])
+    assert m.main() == 1
+    assert "kein fertiges Major" in capsys.readouterr().out

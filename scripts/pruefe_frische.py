@@ -82,6 +82,7 @@ RHYTHMUS = {
     "scrapers/labs_tournament_scraper.py": "zweimal_woechentlich",
     "scrapers/per_decklist_scraper.py": "zweimal_woechentlich",
     "scrapers/player_continuity_scraper.py": "zweimal_woechentlich",
+    "scrapers/labs_paarungen_scraper.py": "zweimal_woechentlich",
     "scrapers/limitless_online_decklist_scraper.py": "zweimal_woechentlich",
     "scrapers/city_league_analysis_scraper.py": "zweimal_woechentlich",
     "scrapers/city_league_archetype_scraper.py": "zweimal_woechentlich",

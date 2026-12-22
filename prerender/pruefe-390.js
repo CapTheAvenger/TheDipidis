@@ -4,9 +4,12 @@
 //   quer     documentElement.scrollWidth > clientWidth (Festlegung A: am Handy
 //            nirgends seitlich scrollen) und die verursachenden Elemente
 //   klein    sichtbare Texte unter 11 px (Schriftboden der Seite)
-// Ergebnis als ::warning:: und in der Schrittzusammenfassung. Rueckgabe IMMER 0:
-// eine Warnung haelt den Deploy nicht an. Wird sie zur Sperre, ist das eine
-// neue Entscheidung von Hausi.
+// Ergebnis als Annotation und in der Schrittzusammenfassung. Mit PRUEF_390_SPERRE=1
+// haelt ein Befund an (Rueckgabe 1) — im PR und beim Deploy eines Code-Pushs
+// (WZ-31, Festlegung B 07.10.2026: „nach einer Woche ohne Fehlalarm als Sperre“,
+// scharf seit 22.12.2026). Datenlaeufe warnen nur: sonst hielte ein langer
+// Deckname den Deploy an (dieselbe Trennung wie SC-50). Eine Messung, die nicht
+// zustande kam, ist nie eine Sperre, sondern steht als Warnung da.
 //
 // Textueberlappung (dritter Wunsch aus M3 Premium 1) misst dieses Skript NICHT —
 // das braucht eine eigene Regel, sonst meldet es jede absichtlich ueberlagerte
@@ -19,6 +22,9 @@ import { fileURLToPath } from 'node:url';
 export const ANSICHTEN = ['current-meta', 'current-analysis', 'city-league', 'past-meta',
     'meta-call', 'cards', 'quellen', 'side-quest', 'profile'];
 export const SCHRIFTBODEN = 11;
+// Unter der Schrittgrenze im Ablauf (PR 6, Deploy 10 Minuten): eine haengende
+// Messung endet als Warnung, nicht als abgebrochener Schritt.
+const GESAMT_MS = 4 * 60 * 1000;
 
 /** Messung einer Ansicht -> Warnzeilen (rein, ohne Browser; getestet). */
 export function befunde(ansicht, m) {
@@ -28,6 +34,11 @@ export function befunde(ansicht, m) {
     if (m.quer) zeilen.push(`${ansicht}: seitlicher Bildlauf (${m.scrollBreite} > 390) — ${m.querVerursacher.slice(0, 3).join(', ')}`);
     if (m.klein.length) zeilen.push(`${ansicht}: ${m.klein.length} Text(e) unter ${SCHRIFTBODEN} px — ${m.klein.slice(0, 3).join(', ')}`);
     return zeilen;
+}
+
+/** Haelt der Befund an? Nur echte Funde, nicht „nicht gemessen“. */
+export function sperrt(zeilen, sperre) {
+    return !!sperre && zeilen.some((z) => /: seitlicher Bildlauf \(|Text\(e\) unter/.test(z));
 }
 
 /** Laeuft im Browser. Muss ohne Abhaengigkeiten auskommen. */
@@ -76,7 +87,8 @@ const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'application/javascri
 
 function server(dir, port) {
     const s = http.createServer((req, res) => {
-        let p = decodeURIComponent((req.url || '/').split('?')[0]);
+        let p;
+        try { p = decodeURIComponent((req.url || '/').split('?')[0]); } catch (e) { res.writeHead(400).end(); return; }
         if (p.endsWith('/')) p += 'index.html';
         const f = path.join(dir, p);
         if (!f.startsWith(dir) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) {
@@ -85,7 +97,7 @@ function server(dir, port) {
         res.writeHead(200, { 'Content-Type': MIME[path.extname(f)] || 'application/octet-stream' });
         fs.createReadStream(f).pipe(res);
     });
-    return new Promise((ok) => s.listen(port, '127.0.0.1', () => ok(s)));
+    return new Promise((ok, fehl) => { s.once('error', fehl); s.listen(port, '127.0.0.1', () => ok(s)); });
 }
 
 async function main() {
@@ -105,10 +117,12 @@ async function main() {
         page.on('request', (r) => (/^http:\/\/127\.0\.0\.1/.test(r.url()) || r.url().startsWith('data:'))
             ? r.continue() : r.abort());
         await page.evaluateOnNewDocument(() => { try { localStorage.setItem('app_lang', 'de'); } catch (e) { /* egal */ } });
+        const bis = Date.now() + GESAMT_MS;
         for (const a of ANSICHTEN) {
             let m = null;
+            if (Date.now() > bis) { alle.push(`${a}: nicht gemessen (Zeitgrenze)`); continue; }
             try {
-                await page.goto(`http://127.0.0.1:${port}/index.html#${a}`, { waitUntil: 'domcontentloaded', timeout: 60000 });
+                await page.goto(`http://127.0.0.1:${port}/index.html#${a}`, { waitUntil: 'domcontentloaded', timeout: 30000 });
                 await new Promise((r) => setTimeout(r, 8000));
                 m = await page.evaluate(messeImBrowser, SCHRIFTBODEN);
             } catch (e) {
@@ -124,14 +138,15 @@ async function main() {
         if (browser) await browser.close().catch(() => {});
         if (srv) srv.close();
     }
-    for (const z of alle) console.log(`::warning::390 px ${z}`);
+    const halt = sperrt(alle, process.env.PRUEF_390_SPERRE === '1');
+    for (const z of alle) console.log(`::${halt ? 'error' : 'warning'}::390 px ${z}`);
     if (zusammenfassung) {
-        fs.appendFileSync(zusammenfassung, `\n## 390-px-Pruefung (Warnung, haelt nichts an)\n\n`
+        fs.appendFileSync(zusammenfassung, `\n## 390-px-Pruefung (${halt ? 'Sperre' : 'Warnung'})\n\n`
             + (alle.length ? alle.map((z) => `- ${z}`).join('\n') : `Alle ${ANSICHTEN.length} Ansichten ohne Befund.`) + '\n');
     }
-    return 0;
+    return halt ? 1 : 0;
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-    main().then(() => process.exit(0), () => process.exit(0));
+    main().then((rc) => process.exit(rc), () => process.exit(0));
 }

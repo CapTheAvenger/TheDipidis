@@ -2,7 +2,8 @@ name: Per-Decklist Scrape
 
 # Per-decklist scraper — preserves per-(tournament × player × card)
 # resolution that the existing aggregated pipeline collapses into
-# archetype-level averages. Output: data/tournament_decklists_per_player.csv
+# archetype-level averages. Output: data/tournament_decklists_per_player_*.csv
+# (Auszuege je Format und Monat, SC-45).
 #
 # Three trigger modes:
 #   1. workflow_dispatch (manual) — pass a single tournament_id OR
@@ -44,14 +45,14 @@ on:
         default: '0'
       # ── ZWEI REPARATUREN OHNE NETZ (22.09.2026) ────────────────────
       #
-      # Beide arbeiten nur auf der vorhandenen Datei. Sie muessen hier
-      # ausloesbar sein, weil data/tournament_decklists_per_player.csv
-      # 35 MB gross ist — ueber die GitHub-Weboberflaeche laesst sie
-      # sich nicht ausliefern. Ohne diesen Eingang war die Reparatur am
+      # Sie arbeiten nur auf dem vorhandenen Bestand. Sie muessen hier
+      # ausloesbar sein, weil der Bestand (Auszuege unter data/, zusammen
+      # ueber 250 MB) sich ueber die GitHub-Weboberflaeche nicht
+      # ausliefern laesst. Ohne diesen Eingang war die Reparatur am
       # 22.09.2026 nicht erreichbar, obwohl der Schalter im Scraper
       # seit dem 07.09.2026 existiert.
       #
-      # Ist einer der beiden gesetzt, wird NICHT gescrapt.
+      # Ist einer davon gesetzt, wird NICHT gescrapt.
       turnier_id_nachtragen:
         description: 'Nur reparieren: leere tournament_id aufloesen (kein Netz, kein Scrape)'
         type: boolean
@@ -62,6 +63,10 @@ on:
         default: false
       bilanzen_nachtragen:
         description: 'Nur reparieren: 0-0-0-Bilanzen aus player_continuity.csv fuellen (kein Netz, kein Scrape)'
+        type: boolean
+        default: false
+      labs_datum_abgleichen:
+        description: 'Nur reparieren: tournament_date auf das Labs-Datum setzen (kein Netz, kein Scrape)'
         type: boolean
         default: false
       trocken:
@@ -198,6 +203,9 @@ jobs:
           fi
           if [ "${{ github.event.inputs.bilanzen_nachtragen }}" = "true" ]; then
               REP="$REP --bilanzen-nachtragen"
+          fi
+          if [ "${{ github.event.inputs.labs_datum_abgleichen }}" = "true" ]; then
+              REP="$REP --labs-datum-abgleichen"
           fi
           if [ -n "$REP" ]; then
               TROCKEN=""

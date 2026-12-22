@@ -220,7 +220,7 @@ describe('slugIconHtml erkennt einen Namen als Namen', () => {
         const norm = (n) => (n || '').toLowerCase()
             .replace(/[\s\-'‘’‛`´ʼ]/g, '');
         for (const k of Object.keys(daten.archetypes)) idx.set(norm(k), daten.archetypes[k]);
-        return new Function('_data', '_normalizedIndex', 'normalize',
+        return new Function('_data', '_normalizedIndex', 'normalize', '_altIndex',
             chunk(/  const _NOISE_TOKENS = new Set\(\[[\s\S]*?\]\);\n/, '_NOISE_TOKENS')
             + chunk(/  const _FORM_PREFIX_SUFFIX = \{[\s\S]*?\n  \};\n/, '_FORM_PREFIX_SUFFIX')
             + chunk(/  const _MIN_SLUG_LAENGE = \d+;\n/, '_MIN_SLUG_LAENGE')
@@ -233,7 +233,7 @@ describe('slugIconHtml erkennt einen Namen als Namen', () => {
             + chunk(/  function getIconHtml\(archetypeName, opts\) \{[\s\S]*?\n  \}\n/, 'getIconHtml')
             + chunk(/  const _IST_SLUG = [^\n]*\n/, '_IST_SLUG')
             + chunk(/  function slugIconHtml\(slug, opts\) \{[\s\S]*?\n  \}\n/, 'slugIconHtml')
-            + 'return slugIconHtml;')(daten, idx, norm);
+            + 'return slugIconHtml;')(daten, idx, norm, new Map());
     }
 
     const quellen = (html) => [...html.matchAll(/src="([^"]*)"/g)].map(m => m[1]);

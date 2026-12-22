@@ -96,6 +96,13 @@
             gleichLuecke: (fehlt, ganz) => `${fehlt} der ${ganz} Arten aus der Nutzungsanalyse `
                 + 'stehen nicht im Pokédex (keine Basiswerte) und bleiben in dieser Rechnung außen vor.',
             gleichAus: 'Rechner nicht geladen — dieser Block bleibt leer.',
+            abdText: (von) => `von ${von} Top-Pokémon triffst du sehr effektiv`,
+            abdKeine: 'Keine Antwort auf:',
+            abdFehlt: (typen) => `(${typen.length > 1 ? typen.slice(0, -1).join(', ') + ' oder ' + typen[typen.length - 1] : typen.join('')} fehlt)`,
+            abdInfoTitel: 'Wie viele Top-Pokémon trifft dein Team?',
+            abdInfo: 'Gezählt wird, gegen wie viele der meistgespielten Pokémon mindestens eine deiner eingetragenen Attacken sehr effektiv trifft. Es zählen nur Typen und Attacken, nicht Schaden, Tempo, Fähigkeiten oder Mega-Formen.',
+            abdInfoGegner: 'Verglichen wird mit:',
+            abdQuelle: (q, tag) => `Quelle: ${q}, Anteil an Turnierteams, Stand ${tag.split('-').reverse().join('.')}.`,
             freeTitle: 'Weitere Treffer',
             freeHint: 'Diese stehen auf keiner Partner-Liste deiner Auswahl — dort ist je Pokémon nur Platz für acht. Wählbar sind sie trotzdem.',
             freeNone: 'Kein Pokémon dieses Namens gefunden.',
@@ -172,6 +179,13 @@
             gleichLuecke: (fehlt, ganz) => `${fehlt} of the ${ganz} species in the usage analysis `
                 + 'are missing from the Pokédex (no base stats) and are left out of this calculation.',
             gleichAus: 'Calculator not loaded — this block stays empty.',
+            abdText: (von) => `of ${von} top Pokémon take super-effective damage from you`,
+            abdKeine: 'No answer to:',
+            abdFehlt: (typen) => `(${typen.length > 1 ? typen.slice(0, -1).join(', ') + ' or ' + typen[typen.length - 1] : typen.join('')} missing)`,
+            abdInfoTitel: 'How many top Pokémon does your team hit?',
+            abdInfo: 'Counts how many of the most-played Pokémon take super-effective damage from at least one of your moves. Only types and moves count, not damage, speed, abilities or Mega forms.',
+            abdInfoGegner: 'Compared with:',
+            abdQuelle: (q, tag) => `Source: ${q}, share of tournament teams, as of ${tag}.`,
             freeTitle: 'Other matches',
             freeHint: 'These are on none of your picks\' partner lists — each Pokémon only has eight slots there. You can still pick them.',
             freeNone: 'No Pokémon of that name found.',
@@ -323,6 +337,59 @@
     let _gleichLaeuft = '';     // Schlüssel der laufenden Rechnung
     const GLEICH_MAX = 12;      // so viele Ausgleicher werden gezeigt
 
+    // ── FE-133: wie viele der Top 20 trifft das Team sehr effektiv? ──
+    let _chart = null;          // Typentabelle als Funktion (loadKader)
+    let _typen = [];
+    let _erfolg = null;         // data/champions_team_erfolg.json
+    const TOP_GEGNER = 20;
+
+    async function loadErfolg() {
+        const TE = window.ChampionsTeamerfolg;
+        if (!_erfolg && TE && typeof TE.laden === 'function') _erfolg = await TE.laden();
+    }
+
+    /** Die meistgespielten Pokémon der Turnierteams mit ihren Typen (Showdown-Tabelle:
+     *  dort hat jede Form ihre eigenen Typen, Alola-Vulnona ist Eis/Fee, nicht Feuer). */
+    function topGegner() {
+        const arten = (_erfolg && _erfolg.arten) || {};
+        const bySchluessel = {};
+        Object.keys(_raw).forEach(s => { bySchluessel[s.replace(/[^a-z0-9]/g, '')] = s; });
+        return Object.keys(arten)
+            .sort((a, b) => arten[b].anteil - arten[a].anteil || a.localeCompare(b))
+            .slice(0, TOP_GEGNER)
+            .map(k => {
+                const slug = bySchluessel[k];
+                const dex = slug && nameSicher(slug) ? _dex[showdownName(slug)] : null;
+                return dex && dex.types ? { slug: slug, types: dex.types } : null;
+            }).filter(Boolean);
+    }
+
+    function abdeckungHtml(l) {
+        if (!_chart || !_erfolg || !_mv || !window.ChampionsSchwaechen) return '';
+        const gegner = topGegner();
+        if (!gegner.length) return '';
+        const attacken = [];
+        _team.forEach(slug => (((_sets[slug] || standardSet(slug)).moves) || []).filter(Boolean)
+            .forEach(en => { if (_mv[en]) attacken.push(_mv[en]); }));
+        const a = window.ChampionsSchwaechen.abdeckung(attacken, gegner, _chart, _typen);
+        const CN = window.ChampionsNamen;
+        const typName = en => (uiLang() === 'de' && CN && CN.TYPEN_DE && CN.TYPEN_DE[en]) || en;
+        const offen = a.offen.map(o => `<b>${escapeHtml(displayName(o.slug))}</b> ${escapeHtml(l.abdFehlt(o.typen.map(typName)))}`).join(' · ');
+        const AI = window.DsAbschnittInfo;
+        let info = '';
+        if (AI) {
+            const m = _erfolg._meta || {};
+            AI.melde('sqb-abdeckung', { titel: l.abdInfoTitel, html: `<p>${escapeHtml(l.abdInfo)}</p><p>${escapeHtml(l.abdInfoGegner)} `
+                + `${escapeHtml(gegner.map(g => displayName(g.slug)).join(', '))}.</p><p>${escapeHtml(l.abdQuelle(m.quelle || '', m.abgerufen_am || ''))}</p>` });
+            info = AI.knopfHtml('sqb-abdeckung', l.abdInfoTitel);
+        }
+        return `<div class="sqb-abd">
+            <p class="sqb-abd-kopf"><span><strong>${a.trifft}</strong> ${escapeHtml(l.abdText(a.von))}</span>${info}</p>
+            <div class="sqb-abd-balken" aria-hidden="true"><div style="width:${(a.trifft / a.von * 100).toFixed(1)}%"></div></div>
+            ${offen ? `<p class="sqb-abd-offen">${escapeHtml(l.abdKeine)} ${offen}</p>` : ''}
+        </div>`;
+    }
+
     function gleichKey() { return _team.slice().sort().join('|'); }
 
     async function loadKader() {
@@ -353,6 +420,8 @@
                     : _mv[en];
             });
             const chart = window.ChampionsDamage.makeChart(jc);
+            _typen = ((jc && jc._meta && jc._meta.types) || Object.keys((jc && jc.chart) || {})).slice();
+            _chart = chart;
             _kader = window.ChampionsSchwaechen.baueKader(_raw, dexEntries, moves, chart);
         } catch (err) {
             console.warn('[SideQuest/builder] Schwächen-Analyse nicht ladbar', err);
@@ -916,6 +985,7 @@
                 <h4 class="sqb-sec">${escapeHtml(l.bauTitel)}</h4>
             </div>
             <div class="sqb-sets">${_team.map(sl => setKarte(sl, l)).join('')}</div>
+            ${abdeckungHtml(l)}
             <div class="sqb-save">
                 <input type="text" class="sqb-name" placeholder="${escapeHtml(l.namePh)}"
                        value="${escapeHtml(_teamName)}" maxlength="60" aria-label="${escapeHtml(l.namePh)}">
@@ -1242,7 +1312,7 @@
            die Attackenwerte aus loadRes() und drei weitere Dateien, und
            der Builder ist ohne ihn voll bedienbar. Ist er da, wird nur
            nachgezeichnet, wenn ueberhaupt etwas gewaehlt ist. */
-        loadKader().then(() => { if (_team.length) render(); });
+        Promise.all([loadKader(), loadErfolg()]).then(() => { if (_team.length) render(); });
     }
 
     document.addEventListener('languageChanged', () => {
@@ -1267,6 +1337,9 @@
             _kader = kader; _gleich = gleich; _kaderFertig = fertig !== false;
         },
         gleichInnenHtml: function (l) { return gleichInnenHtml(l); },
-        gleichKey: function () { return gleichKey(); }
+        gleichKey: function () { return gleichKey(); },
+        setAbdeckung: function (chart, typen, erfolg, mv) { _chart = chart; _typen = typen; _erfolg = erfolg; _mv = mv; },
+        topGegner: topGegner,
+        abdeckungHtml: function (sprache) { return abdeckungHtml(LABELS[sprache || 'de']); }
     };
 })();

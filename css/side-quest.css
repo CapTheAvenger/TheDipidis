@@ -2626,6 +2626,15 @@
     padding: 7px 10px; margin: 10px 0 0;
 }
 
+/* FE-133: wie viele der Top 20 trifft das Team sehr effektiv */
+.sqb-abd { margin-top: 18px; max-width: 560px; }
+.sqb-abd p { margin: 0; font-size: 14px; color: var(--ink-2); }
+.sqb-abd .sqb-abd-kopf { display: flex; align-items: center; justify-content: space-between; gap: 10px; color: var(--ink); }
+.sqb-abd-kopf strong { font-size: 24px; font-variant-numeric: tabular-nums; }
+.sqb-abd-balken { height: 8px; margin: 8px 0; border-radius: 4px; background: var(--line); overflow: hidden; }
+.sqb-abd-balken div { height: 100%; background: var(--solid-ok); }
+.sqb-abd-offen b { color: var(--ink); }
+
 .sqb-save {
     display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
     margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line);

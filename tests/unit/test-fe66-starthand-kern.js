@@ -88,7 +88,7 @@ test('ohne Suchkarte im Deck sind die drei Spalten dieselbe Rechnung', () => {
 });
 
 test('die Starthand steht in allen drei Spalten mit derselben Zahl', () => {
-    const r = K.tabelle(deck([['A', 4, BASIS], ['Poffin', 4, { such: 'poffin' }]]), ['A'], 3000);
+    const r = K.tabelle(deck([['A', 4, BASIS], ['B', 6, BASIS], ['Poffin', 4, { such: 'poffin' }]]), ['A'], 3001);
     assert.equal(r.first[0], r.gezogen[0]);
     assert.equal(r.second[0], r.gezogen[0]);
 });

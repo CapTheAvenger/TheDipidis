@@ -75,6 +75,7 @@ jobs:
         run: |
           # Faellt EIN Turnier aus, gehen die uebrigen trotzdem raus; der letzte
           # Schritt faerbt den Lauf dann rot.
+          set +e  # der Fehlercode wird unten behandelt (SC-35)
           rc=0
           if [[ "$WAHL" =~ ^[0-9]{4}$ ]]; then
             python backend/scrapers/labs_paarungen_scraper.py --turnier "$WAHL" || rc=$?

@@ -44,6 +44,7 @@ jobs:
         run: |
           npm ci --no-audit --no-fund --omit=optional
           # Haengt der Browser, ist das ein Messausfall und kein Fund: Warnung, kein Rot.
+          set +e  # der Fehlercode wird unten behandelt (SC-35)
           rc=0
           timeout 300 node pruefe-390.js .. || rc=$?
           if [ "$rc" = "124" ]; then echo "::warning::390-px-Pruefung nach 5 Minuten abgebrochen - NICHT GEPRUEFT"; rc=0; fi

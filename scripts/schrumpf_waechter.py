@@ -41,6 +41,14 @@ DARF_SCHRUMPFEN = {
     "data/masterclass_online_listen.json":
         "DA-26 (Hausi 30.09.2026): genau die Listen des 7-Tage-Fensters, 0 bis 5 — "
         "eine leere Gruppe ist richtig, nicht kaputt",
+    # WZ-67 (Lauf-Waechter 22.12.2026, Wochenlauf 50987799164): das Inventar
+    # wird aus den Quellen neu GERECHNET. Schrumpft es, sind Luecken
+    # geschlossen (am 22.12.: 8 MEE-Energien bekamen ihren Kartentyp,
+    # 3938 -> 977 Bytes). Hielt der Waechter es fest, widersprach es dem
+    # Erzeuger und tests/python/test_datenluecken.py wurde in jedem Lauf rot.
+    "data/datenluecken.json":
+        "WZ-67: abgeleitetes Inventar aus scripts/datenluecken.py — Schwund heisst "
+        "geschlossene Luecken; test_datenluecken.py haelt es gegen den Erzeuger",
 }
 
 
@@ -205,6 +213,16 @@ def zuruecksetzen(basis, dateien):
             stand_nachziehen(basis, dateien)
         except Exception as e:  # noqa: BLE001
             print(f"::warning::schrumpf_waechter: data_stand.json nicht nachgezogen ({e})")
+        # WZ-67 (Pruefagent 22.12.2026): das Lueckeninventar ist aus den
+        # Daten abgeleitet. Geht eine seiner Quellen zurueck, passt es nicht
+        # mehr — tor_vor_dem_push.sh nimmt es danach als "neu erzeugt" in den
+        # Commit, also hier wirklich neu erzeugen (wie tor_rollback nach
+        # jedem Umschalten, SC-29).
+        try:
+            from tor_rollback import luecken_neu  # noqa: PLC0415
+            luecken_neu()
+        except Exception as e:  # noqa: BLE001
+            print(f"::warning::schrumpf_waechter: datenluecken.json nicht neu erzeugt ({e})")
 
 
 def main():

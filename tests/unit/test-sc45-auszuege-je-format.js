@@ -11,7 +11,7 @@
  * Dateien Papa.parse anfordert.
  *
  * Verfaelschungsproben (gemessen 04.11.): Filter nach meta entfernt -> 1
- * und 3 rot; Rueckfall "alle" entfernt -> 2 rot.
+ * und 3 rot; Rueckfall aufs Vorformat entfernt -> rot (22.12.2026).
  */
 'use strict';
 const { describe, it } = require('node:test');
@@ -79,10 +79,27 @@ describe('SC-45: der Deck-Builder laedt nur die Auszuege des laufenden Formats',
         ]);
     });
 
-    it('Format ohne Auszug (Rotation): alle Auszuege, damit das Formattor wie bisher entscheidet', async () => {
-        const s = laden({ fensterDatei: { oldest_legal_set: 'TEF', current_set: 'NEU' } });
+    /* SC-57/WZ-62 (Entscheidung Hausi 22.12.2026): bis dahin luden die Tage nach
+       einem neuen Set ALLE Auszuege — 269 MB im Browser, Speicherabbruch in der Probe. */
+    it('Format ohne Auszug (neues Set): die Auszuege des Vorformats, nicht alle', async () => {
+        const s = laden({ fensterDatei: { oldest_legal_set: 'TEF', current_set: 'NEU', previous_format_key: 'TEF-PBL' } });
         await s.ctx.MostConsistencyBuilder.loadData();
-        assert.equal(nurBestand(s.geparst).length, 5);
+        assert.deepEqual(nurBestand(s.geparst), [
+            'data/tournament_decklists_per_player_TEF-PBL_2026-08.csv',
+            'data/tournament_decklists_per_player_TEF-PBL_2026-09.csv',
+        ]);
+    });
+
+    it('auch das Vorformat fehlt: die Formate des juengsten Monats, mit allen ihren Monaten', () => {
+        const w = laden().ctx.MostConsistencyBuilder.auszuegeWaehlen;
+        for (const vor of [null, 'TEF-WEG']) {
+            assert.deepEqual([...w(VERZEICHNIS, 'TEF-NEU', vor).map((a) => a.schluessel)], ['TEF-30C_2026-09', 'TEF-30C_2026-10']);
+        }
+    });
+
+    it('mit eigenem Auszug zaehlt das Vorformat nicht mit', () => {
+        const w = laden().ctx.MostConsistencyBuilder.auszuegeWaehlen;
+        assert.ok([...w(VERZEICHNIS, 'TEF-30C', 'TEF-PBL')].every((a) => a.meta === 'TEF-30C'));
     });
 
     it('window._formatWindow ist schon da: kein zweiter Abruf von format_window.json', async () => {
@@ -103,7 +120,8 @@ describe('SC-45: der Deck-Builder laedt nur die Auszuege des laufenden Formats',
     it('auszuegeWaehlen sortiert nach Schluessel und filtert nach Format', () => {
         const w = laden().ctx.MostConsistencyBuilder.auszuegeWaehlen;
         assert.deepEqual([...w(VERZEICHNIS, 'TEF-PBL').map((a) => a.schluessel)], ['TEF-PBL_2026-08', 'TEF-PBL_2026-09']);
-        assert.equal(w(VERZEICHNIS, null).length, 5);
+        assert.ok([...w(VERZEICHNIS, null)].every((a) => a.meta === 'TEF-30C'), 'ohne Formatfenster nur das juengste Format');
+        assert.equal(w({ auszuege: [{ datei: 'x.csv' }] }, 'TEF-30C').length, 1, 'ein Bestand ohne Format wird genommen');
         assert.equal(w({ auszuege: [] }, 'TEF-30C').length, 0);
     });
 });

@@ -31,6 +31,20 @@ jobs:
       - name: Run non-meta visual suite
         run: npm run test:visual:nonmeta:ci
 
+      # WZ-31: die Sperre gehoert vor den Merge. Misst den Zweig so, wie er im
+      # Repo liegt (ohne Cache-Stempel und erzeugte Dateien des Deploys).
+      - name: 390-px-Pruefung (Sperre)
+        if: ${{ github.event_name == 'pull_request' }}
+        working-directory: prerender
+        timeout-minutes: 6
+        env:
+          PUPPETEER_SKIP_DOWNLOAD: 'true'
+          PUPPETEER_EXECUTABLE_PATH: /usr/bin/google-chrome-stable
+          PRUEF_390_SPERRE: '1'
+        run: |
+          npm ci --no-audit --no-fund --omit=optional
+          node pruefe-390.js ..
+
       - name: Print summary
         if: always()
         run: npm run test:visual:nonmeta:report

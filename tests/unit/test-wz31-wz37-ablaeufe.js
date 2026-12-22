@@ -25,14 +25,44 @@ describe('WZ-37: alle Ablaeufe auf ubuntu-24.04 festgelegt', () => {
     });
 });
 
-describe('WZ-31: 390-px-Pruefung im Deploy, nur Warnung', () => {
-    const DEPLOY = ohneKommentare(fs.readFileSync(path.join(W, '.github', 'workflows', 'deploy-pages.yml'), 'utf8'));
-    it('Schritt steht im Deploy, mit continue-on-error', () => {
-        const i = DEPLOY.indexOf('node pruefe-390.js ../_site');
-        assert.ok(i > 0, 'Schritt fehlt');
-        const block = DEPLOY.slice(DEPLOY.lastIndexOf('- name:', i), i);
-        assert.match(block, /continue-on-error:\s*true/);
-        assert.match(block, /working-directory:\s*prerender/);
+describe('WZ-31: 390-px-Pruefung sperrt Code, warnt bei Daten', () => {
+    const lies = (f) => ohneKommentare(fs.readFileSync(path.join(W, '.github', 'workflows', f), 'utf8'));
+    const schritt = (yml, aufruf) => {
+        const i = yml.indexOf(aufruf);
+        assert.ok(i > 0, 'Schritt fehlt: ' + aufruf);
+        return yml.slice(yml.lastIndexOf('- name:', i), i + aufruf.length);
+    };
+    it('im PR scharf, vor dem Merge', () => {
+        const b = schritt(lies('visual-nonmeta.yml'), 'node pruefe-390.js ..');
+        assert.match(b, /PRUEF_390_SPERRE:\s*'1'/);
+        assert.match(b, /github\.event_name == 'pull_request'/);
+        assert.doesNotMatch(b, /continue-on-error/);
+    });
+    it('im Deploy: die Bedingung wird ausgefuehrt — Code sperrt, reiner Datenpush warnt', () => {
+        const { execFileSync } = require('child_process');
+        const deploy = lies('deploy-pages.yml');
+        const b = schritt(deploy, 'node pruefe-390.js ../_site');
+        assert.doesNotMatch(b, /continue-on-error/);
+        assert.match(deploy.slice(deploy.indexOf('\n  build:'), deploy.indexOf('node pruefe-390.js')), /fetch-depth: 2/);
+        const skript = b.slice(b.indexOf('export PRUEF_390_SPERRE=0'), b.indexOf('node pruefe-390.js'));
+        const fahre = (ereignis, dateien) => execFileSync('bash', ['-c',
+            `git() { [ -n "${'$'}DATEIEN" ] && printf '%s\\n' ${'$'}DATEIEN; }\n`
+            + skript.replace('${{ github.event_name }}', ereignis) + '\necho $PRUEF_390_SPERRE'],
+            { env: { ...process.env, DATEIEN: dateien } }).toString().trim();
+        assert.equal(fahre('push', 'css/a.css data/x.csv'), '1');
+        assert.equal(fahre('push', 'data/x.csv images/b.png'), '0');
+        assert.equal(fahre('push', ''), '0');
+        assert.equal(fahre('workflow_dispatch', 'css/a.css'), '0');
+    });
+    it('gesperrt wird nur bei einem echten Fund', async () => {
+        const m = await import(path.join(W, 'prerender', 'pruefe-390.js'));
+        const quer = m.befunde('x', { breite: 390, quer: true, scrollBreite: 420, querVerursacher: [], klein: [] });
+        const klein = m.befunde('x', { breite: 390, quer: false, scrollBreite: 390, querVerursacher: [], klein: ['span 10.0 px'] });
+        assert.equal(m.sperrt(quer, true), true);
+        assert.equal(m.sperrt(klein, true), true);
+        assert.equal(m.sperrt(klein, false), false);
+        assert.equal(m.sperrt(m.befunde('y', null), true), false);
+        assert.equal(m.sperrt([], true), false);
     });
     it('Befundregel: seitlicher Bildlauf und kleine Schrift werden gemeldet', async () => {
         const m = await import(path.join(W, 'prerender', 'pruefe-390.js'));

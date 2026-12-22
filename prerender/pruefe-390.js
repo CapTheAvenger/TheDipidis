@@ -4,9 +4,12 @@
 //   quer     documentElement.scrollWidth > clientWidth (Festlegung A: am Handy
 //            nirgends seitlich scrollen) und die verursachenden Elemente
 //   klein    sichtbare Texte unter 11 px (Schriftboden der Seite)
-// Ergebnis als ::warning:: und in der Schrittzusammenfassung. Rueckgabe IMMER 0:
-// eine Warnung haelt den Deploy nicht an. Wird sie zur Sperre, ist das eine
-// neue Entscheidung von Hausi.
+// Ergebnis als Annotation und in der Schrittzusammenfassung. Mit PRUEF_390_SPERRE=1
+// haelt ein Befund an (Rueckgabe 1) — im PR und beim Deploy eines Code-Pushs
+// (WZ-31, Festlegung B 07.10.2026: „nach einer Woche ohne Fehlalarm als Sperre“,
+// scharf seit 22.12.2026). Datenlaeufe warnen nur: sonst hielte ein langer
+// Deckname den Deploy an (dieselbe Trennung wie SC-50). Eine Messung, die nicht
+// zustande kam, ist nie eine Sperre, sondern steht als Warnung da.
 //
 // Textueberlappung (dritter Wunsch aus M3 Premium 1) misst dieses Skript NICHT —
 // das braucht eine eigene Regel, sonst meldet es jede absichtlich ueberlagerte
@@ -28,6 +31,11 @@ export function befunde(ansicht, m) {
     if (m.quer) zeilen.push(`${ansicht}: seitlicher Bildlauf (${m.scrollBreite} > 390) — ${m.querVerursacher.slice(0, 3).join(', ')}`);
     if (m.klein.length) zeilen.push(`${ansicht}: ${m.klein.length} Text(e) unter ${SCHRIFTBODEN} px — ${m.klein.slice(0, 3).join(', ')}`);
     return zeilen;
+}
+
+/** Haelt der Befund an? Nur echte Funde, nicht „nicht gemessen“. */
+export function sperrt(zeilen, sperre) {
+    return !!sperre && zeilen.some((z) => /: seitlicher Bildlauf \(|Text\(e\) unter/.test(z));
 }
 
 /** Laeuft im Browser. Muss ohne Abhaengigkeiten auskommen. */
@@ -124,14 +132,15 @@ async function main() {
         if (browser) await browser.close().catch(() => {});
         if (srv) srv.close();
     }
-    for (const z of alle) console.log(`::warning::390 px ${z}`);
+    const halt = sperrt(alle, process.env.PRUEF_390_SPERRE === '1');
+    for (const z of alle) console.log(`::${halt ? 'error' : 'warning'}::390 px ${z}`);
     if (zusammenfassung) {
-        fs.appendFileSync(zusammenfassung, `\n## 390-px-Pruefung (Warnung, haelt nichts an)\n\n`
+        fs.appendFileSync(zusammenfassung, `\n## 390-px-Pruefung (${halt ? 'Sperre' : 'Warnung'})\n\n`
             + (alle.length ? alle.map((z) => `- ${z}`).join('\n') : `Alle ${ANSICHTEN.length} Ansichten ohne Befund.`) + '\n');
     }
-    return 0;
+    return halt ? 1 : 0;
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-    main().then(() => process.exit(0), () => process.exit(0));
+    main().then((rc) => process.exit(rc), () => process.exit(0));
 }

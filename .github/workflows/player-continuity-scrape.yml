@@ -20,6 +20,10 @@ on:
         description: 'Skip tids already in player_continuity.csv'
         type: boolean
         default: true
+      paarungen:
+        description: 'Statt der Platzierungen nur die Paarungen je Spieler holen (SC-76): Format, z. B. TEF-DLR, oder eine Labs-Nummer, z. B. 0083'
+        type: string
+        default: ''
 
 permissions:
   contents: write
@@ -62,7 +66,22 @@ jobs:
             fi
           done
 
+      - name: Paarungen je Spieler holen (SC-76)
+        if: ${{ github.event.inputs.paarungen != '' }}
+        env:
+          PYTHONPATH: ${{ github.workspace }}/backend/core
+          WAHL: ${{ github.event.inputs.paarungen }}
+        run: |
+          if [[ "$WAHL" =~ ^[0-9]{4}$ ]]; then
+            python backend/scrapers/labs_paarungen_scraper.py --turnier "$WAHL"
+          elif [[ "$WAHL" =~ ^[A-Z0-9]+-[A-Z0-9]+$ ]]; then
+            python backend/scrapers/labs_paarungen_scraper.py --meta "$WAHL"
+          else
+            echo "::error::Eingabe '$WAHL' ist weder Labs-Nummer noch Format"; exit 1
+          fi
+
       - name: Run player-continuity scraper
+        if: ${{ github.event.inputs.paarungen == '' }}
         env:
           PYTHONPATH: ${{ github.workspace }}/backend/core
         run: |
@@ -130,8 +149,9 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name  "github-actions[bot]"
           git add data/player_continuity.csv data/data_stand.json
+          for f in data/major_paarungen_*.csv; do [ -f "$f" ] && git add "$f"; done
           if git diff --cached --quiet; then
-            echo "No changes to player_continuity.csv — skipping push."
+            echo "Keine neuen Daten — nichts zu pushen."
             exit 0
           fi
           ts="$(date -u +'%Y-%m-%d %H:%M UTC')"
@@ -143,4 +163,7 @@ jobs:
           # Push ueber scripts/push_nach_rebase.sh (30.09.2026): im Konflikt gewinnt
           # dieser Lauf, data_stand.json wird neu gebaut, ein Push ohne eigenen
           # Inhalt heisst pushed=false, nach dem Rebase laeuft das Tor noch einmal.
+          # Auf einem Zweig gestartet, geht der Commit auf den Zweig (CLAUDE.md,
+          # „Ein Arbeitsablauf, der Dateien holt, gehoert auf den Zweig“).
+          export ZWEIG="$GITHUB_REF_NAME"
           bash scripts/push_nach_rebase.sh kern

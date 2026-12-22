@@ -847,6 +847,25 @@ jobs:
       # Deckzeilen sind die Nutzlast: faellt das Skript um, bleiben die
       # frischen Dateien stehen, die Quoten darin sind dann leer oder alt,
       # und das Tor prueft den Stand wie jeden anderen.
+      - name: Paarungen je Spieler fuer Majors (SC-76)
+        # Liest data/player_continuity.csv (eben zurueckgesichert) und holt je
+        # neuem Major Standings plus eine Seite je Runde. Schreibt direkt nach
+        # data/major_paarungen_<FORMAT>.csv. Nicht blockierend: ein Fehler ist
+        # eine Warnung und ein FAIL im Herzschlag, der Lauf bleibt gruen.
+        env:
+          PYTHONPATH: ${{ github.workspace }}/backend/core
+        run: |
+          set +e
+          python3 backend/scrapers/labs_paarungen_scraper.py
+          rc=$?
+          if [ "$rc" -ne 0 ]; then
+              echo "::warning::labs_paarungen_scraper exited with $rc — Paarungen unveraendert"
+              echo "FAIL scrapers/labs_paarungen_scraper.py (rc=$rc)" >> "$RUNNER_TEMP/rc_extra.txt"
+          else
+              echo "OK   scrapers/labs_paarungen_scraper.py" >> "$RUNNER_TEMP/rc_extra.txt"
+          fi
+          exit 0
+
       - name: Top-Cut-Quoten aus den Platzierungen fuellen
         run: |
           set +e

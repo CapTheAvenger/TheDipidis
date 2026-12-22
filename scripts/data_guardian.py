@@ -380,6 +380,7 @@ HERZSCHLAG = {
     "scrapers/labs_tournament_scraper.py":   (5,  "weekly-full-update Di+Fr -> max. Luecke 4 Tage"),
     "scrapers/per_decklist_scraper.py":      (5,  "weekly-full-update Di+Fr + per-decklist-scrape Di"),
     "scrapers/player_continuity_scraper.py": (5,  "weekly-full-update Di+Fr"),
+    "scrapers/labs_paarungen_scraper.py":    (5,  "weekly-full-update Di+Fr"),
 
     # NACHTRAG 07.09.2026 — die gesamte ONLINE-Seite der Datengrundlage stand
     # bis heute in keiner Bewachung. Vier Jobs, deren Ausgaben zusammen den

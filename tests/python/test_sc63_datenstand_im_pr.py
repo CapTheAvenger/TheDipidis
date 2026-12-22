@@ -1,0 +1,43 @@
+"""SC-63: Datendatei im PR geaendert, data_stand.json vergessen -> rot vor dem Merge."""
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+W = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(W / "scripts"))
+import pruefe_data_stand_pr as p  # noqa: E402
+
+
+def test_nur_gefuehrte_dateien_mit_altem_stempel():
+    alt = {"a.csv": "1", "b.csv": "1"}
+    neu = {"a.csv": "1", "b.csv": "2"}
+    assert p.fehlende({"a.csv", "b.csv", "fremd.json"}, {"a.csv", "b.csv"}, alt, neu) == ["a.csv"]
+    assert p.fehlende(set(), {"a.csv"}, alt, neu) == []
+
+
+def test_gegen_ein_echtes_repo(tmp_path):
+    def git(*a):
+        subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", *a], cwd=tmp_path, check=True, capture_output=True)
+    (tmp_path / "data").mkdir()
+    name = sorted(p.gefuehrte_dateien())[0]
+    stand = tmp_path / "data" / "data_stand.json"
+    stand.write_text(json.dumps({"dateien": {name: "alt"}}))
+    (tmp_path / "data" / name).write_text("x\n")
+    git("init", "-q", "-b", "main"); git("add", "-A"); git("commit", "-qm", "a")
+    git("checkout", "-qb", "zweig")
+    (tmp_path / "data" / name).write_text("y\n"); git("commit", "-qam", "b")
+
+    def lauf():
+        return subprocess.run([sys.executable, str(W / "scripts" / "pruefe_data_stand_pr.py"), "main"],
+                              cwd=tmp_path, capture_output=True, text=True)
+    r = lauf()
+    assert r.returncode == 1 and name in r.stdout, r.stdout + r.stderr
+    stand.write_text(json.dumps({"dateien": {name: "neu"}})); git("commit", "-qam", "c")
+    assert lauf().returncode == 0
+
+
+def test_steht_im_pr_ablauf_mit_ganzer_historie():
+    y = (W / ".github/workflows/data-consistency.yml").read_text(encoding="utf-8")
+    assert "scripts/pruefe_data_stand_pr.py" in y
+    assert "fetch-depth: ${{ github.event_name == 'pull_request' && 0 || 1 }}" in y

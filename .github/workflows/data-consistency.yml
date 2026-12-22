@@ -34,11 +34,20 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # SC-63: der Abgleich unten braucht die Abzweigung von main.
+          fetch-depth: ${{ github.event_name == 'pull_request' && 0 || 1 }}
 
       - name: Setup Python
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
+
+      # SC-63 (22.12.2026): eine Datendatei von Hand geaendert, data_stand.json
+      # vergessen — das fiel erst nach dem Merge im Data Guardian auf.
+      - name: Datenstand zu geaenderten Dateien
+        if: ${{ github.event_name == 'pull_request' }}
+        run: python3 scripts/pruefe_data_stand_pr.py "origin/${{ github.base_ref }}"
 
       - name: Install dependencies
         run: |

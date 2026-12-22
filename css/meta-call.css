@@ -646,6 +646,13 @@
   gap: 12px;
   flex-wrap: wrap;
 }
+/* VP-47: nur ein Blick auf ein fremdes Deck */
+.mc-deck-vorschau { margin: 8px 0 0; font-size: 14px; color: var(--ink-2); }
+.mc-deck-vorschau strong { color: var(--tint-warn-ink); }
+.mc-deck-vorschau button {
+  min-height: 32px; padding: 0; border: 0; background: none;
+  color: var(--brand-ink); font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer;
+}
 .mc-deck-select-row select {
   padding: 9px 12px;
   border: 1px solid var(--mc-border-strong);

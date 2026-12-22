@@ -1284,6 +1284,12 @@ window.MetaCall = (function () {
       else localStorage.removeItem(MEIN_DECK_KEY);
     } catch (_e) { /* privater Modus */ }
   }
+  /* VP-47 (Hausi 22.12.2026): true, solange „Mein Deck“ nur ein Blick auf ein
+     fremdes Deck ist („Gegen das Meta“ an einer Tier-Karte). */
+  let _deckVorschau = false;
+  function _gemerktesDeck() {
+    try { return localStorage.getItem(MEIN_DECK_KEY) || ''; } catch (_e) { return ''; }
+  }
   try {
     const gemerkt = localStorage.getItem(MEIN_DECK_KEY);
     if (gemerkt) _settings.myDeck = gemerkt;
@@ -11922,6 +11928,19 @@ window.MetaCall = (function () {
     if (el) el.textContent = text;
   }
 
+  /** Die Zeile unter dem Feld, solange nur ein fremdes Deck angesehen wird — sonst leer. */
+  function _deckVorschauHtml() {
+    const gemerkt = _gemerktesDeck();
+    if (!_deckVorschau || !_settings.myDeck || !gemerkt || normalize(gemerkt) === normalize(_settings.myDeck)) return '';
+    return `<p class="mc-deck-vorschau"><strong>${esc(t('mc.nurAnsehen'))}</strong> ${esc(t('mc.gemerktBleibt', { deck: gemerkt }))} `
+      + `<button type="button" onclick="MetaCall._zurueckZuMeinDeck()">${esc(t('mc.zurueckZu', { deck: gemerkt }))}</button></p>`;
+  }
+
+  function _zurueckZuMeinDeck() {
+    const gemerkt = _gemerktesDeck();
+    if (gemerkt) _onMyDeck(gemerkt);
+  }
+
   function renderMyDeckPanel() {
     const decks   = (_shareList || []).map(d => d.name);
     const currentDeck = _settings.myDeck || '';
@@ -11955,6 +11974,7 @@ window.MetaCall = (function () {
       </select>
     </div>
   </div>
+  ${_deckVorschauHtml()}
   ${renderJournalZuordnung()}
   <p class="mc-my-deck-status" id="mc-my-deck-status" role="status" aria-live="polite"
      style="margin:6px 0 0;font-size:0.85rem;color:var(--ink-2,#667)">${_myDeckStatusText()}</p>
@@ -12646,9 +12666,10 @@ window.MetaCall = (function () {
       }
       return;
     }
-    let _gemerkt = '';
-    try { _gemerkt = localStorage.getItem(MEIN_DECK_KEY) || ''; } catch (_e) { /* privater Modus */ }
+    const _gemerkt = _gemerktesDeck();
     _onMyDeck(treffer.name, { vorschau: true });
+    /* Die Ansicht springt gleich zum Block weiter unten; der Hinweis kommt mit,
+       die Zeile unter „Mein Deck“ (VP-47) bleibt stehen. */
     if (_gemerkt && normalize(_gemerkt) !== normalize(treffer.name) && typeof window.showToast === 'function') {
       const de = _mcIstDeutsch();
       window.showToast(de
@@ -16029,7 +16050,7 @@ window.MetaCall = (function () {
   function _onJournalAn(an) {
     _journalAn = !!an;
     _journalSpeichern();
-    _onMyDeck(_settings.myDeck);
+    _onMyDeck(_settings.myDeck, { vorschau: _deckVorschau });
   }
 
   function _onJournalZuordnen(name, ziel) {
@@ -16037,7 +16058,7 @@ window.MetaCall = (function () {
     if (!k) return;
     if (ziel) _journalManuell[k] = String(ziel); else delete _journalManuell[k];
     _journalSpeichern();
-    _onMyDeck(_settings.myDeck);
+    _onMyDeck(_settings.myDeck, { vorschau: _deckVorschau });
   }
 
   /* Je Gegner mit Journalpartien: Meta-Quote, Mischquote, Partien, Gewicht. */
@@ -16088,6 +16109,7 @@ window.MetaCall = (function () {
        ein Blick, keine Wahl — er ueberschrieb still das gemerkte „Mein Deck“.
        Mit {vorschau:true} wird nichts gemerkt. */
     if (!(opts && opts.vorschau)) _meinDeckMerken(val);
+    _deckVorschau = !!(opts && opts.vorschau);
     _winRateOverrides = {};
     _ladeJournal(val);
     // Preserve scroll so the user stays where they were picking the deck
@@ -16300,7 +16322,7 @@ window.MetaCall = (function () {
   function _onBrickFilter(val) {
     _settings.excludeBricks = (val === 'exclude');
     // Reload journal stats with new filter
-    _onMyDeck(_settings.myDeck);
+    _onMyDeck(_settings.myDeck, { vorschau: _deckVorschau });
   }
 
   function _onPersonalShare(deckName, val) {
@@ -17189,6 +17211,7 @@ window.MetaCall = (function () {
     _customVorschlaege,
     _myDeckVorschlaege,
     _onMyDeckCommit,
+    _zurueckZuMeinDeck,
     _onPersonalShare,
     _onWrOverride,
     _onBrickFilter,

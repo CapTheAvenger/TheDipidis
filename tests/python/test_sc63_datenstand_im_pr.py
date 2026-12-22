@@ -14,6 +14,7 @@ def test_nur_gefuehrte_dateien_mit_altem_stempel():
     neu = {"a.csv": "1", "b.csv": "2"}
     assert p.fehlende({"a.csv", "b.csv", "fremd.json"}, {"a.csv", "b.csv"}, alt, neu) == ["a.csv"]
     assert p.fehlende(set(), {"a.csv"}, alt, neu) == []
+    assert p.fehlende({"neu.csv"}, {"neu.csv"}, alt, neu) == ["neu.csv"], "neue Datei ganz ohne Stempel"
 
 
 def test_gegen_ein_echtes_repo(tmp_path):
@@ -38,6 +39,9 @@ def test_gegen_ein_echtes_repo(tmp_path):
 
 
 def test_steht_im_pr_ablauf_mit_ganzer_historie():
-    y = (W / ".github/workflows/data-consistency.yml").read_text(encoding="utf-8")
-    assert "scripts/pruefe_data_stand_pr.py" in y
-    assert "fetch-depth: ${{ github.event_name == 'pull_request' && 0 || 1 }}" in y
+    import yaml
+    y = yaml.safe_load((W / ".github/workflows/data-consistency.yml").read_text(encoding="utf-8"))
+    s = y["jobs"]["cross-surface"]["steps"]
+    lauf = [x for x in s if str(x.get("run", "")).startswith("python3 scripts/pruefe_data_stand_pr.py")]
+    assert len(lauf) == 1 and "pull_request" in lauf[0]["if"]
+    assert s[0]["with"]["fetch-depth"] == "${{ github.event_name == 'pull_request' && 0 || 1 }}"

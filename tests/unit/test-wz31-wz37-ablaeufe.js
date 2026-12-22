@@ -44,7 +44,7 @@ describe('WZ-31: 390-px-Pruefung sperrt Code, warnt bei Daten', () => {
         const b = schritt(deploy, 'node pruefe-390.js ../_site');
         assert.doesNotMatch(b, /continue-on-error/);
         assert.match(deploy.slice(deploy.indexOf('\n  build:'), deploy.indexOf('node pruefe-390.js')), /fetch-depth: 2/);
-        const skript = b.slice(b.indexOf('export PRUEF_390_SPERRE=0'), b.indexOf('node pruefe-390.js'));
+        const skript = b.slice(b.indexOf('export PRUEF_390_SPERRE=0'), b.indexOf('rc=0'));
         const fahre = (ereignis, dateien) => execFileSync('bash', ['-c',
             `git() { [ -n "${'$'}DATEIEN" ] && printf '%s\\n' ${'$'}DATEIEN; }\n`
             + skript.replace('${{ github.event_name }}', ereignis) + '\necho $PRUEF_390_SPERRE'],
@@ -53,6 +53,12 @@ describe('WZ-31: 390-px-Pruefung sperrt Code, warnt bei Daten', () => {
         assert.equal(fahre('push', 'data/x.csv images/b.png'), '0');
         assert.equal(fahre('push', ''), '0');
         assert.equal(fahre('workflow_dispatch', 'css/a.css'), '0');
+        // Das Ende: ein Absturz der Messung haelt nur mit Sperre an.
+        const ab = deploy.indexOf('rc=0', deploy.indexOf('export PRUEF_390_SPERRE=0'));
+        const ende = deploy.slice(ab, deploy.indexOf('exit "$rc"', ab) + 10);
+        const rc = (sperre) => { try { execFileSync('bash', ['-ec', 'node() { return 7; }\n' + ende], { env: { ...process.env, PRUEF_390_SPERRE: sperre } }); return 0; } catch (e) { return e.status; } };
+        assert.equal(rc('0'), 0);
+        assert.equal(rc('1'), 7);
     });
     it('gesperrt wird nur bei einem echten Fund', async () => {
         const m = await import(path.join(W, 'prerender', 'pruefe-390.js'));

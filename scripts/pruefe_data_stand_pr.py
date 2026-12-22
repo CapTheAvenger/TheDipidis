@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """SC-63: Wer in einem PR eine gefuehrte Datendatei von Hand aendert, muss
-data/data_stand.json mitziehen (python3 scripts/build_data_stand.py).
+data/data_stand.json mitziehen (python3 scripts/build_data_stand.py, VOR dem Commit: das Skript stempelt, was
+`git status` als geaendert zeigt).
 
 Ohne das zeigt die Seite ein Datum, das nicht zu den Zahlen gehoert, und der
 Data Guardian wird erst nach dem Merge rot.
@@ -21,7 +22,7 @@ from build_data_stand import gefuehrte_dateien  # noqa: E402
 
 def fehlende(geaendert, gefuehrt, alt, neu):
     """Gefuehrte Dateien, die sich geaendert haben, deren Stempel aber gleich blieb."""
-    return sorted(f for f in geaendert if f in gefuehrt and f in neu and neu.get(f) == alt.get(f))
+    return sorted(f for f in geaendert if f in gefuehrt and neu.get(f) == alt.get(f))
 
 
 def git(*a):
@@ -40,7 +41,7 @@ def main() -> int:
     fehlt = fehlende(geaendert, set(gefuehrte_dateien()), alt, neu)
     for f in fehlt:
         print("::error file=data/%s::Geaendert, aber data_stand.json traegt noch den alten Stand (%s). "
-              "Vor dem Commit: python3 scripts/build_data_stand.py" % (f, alt.get(f)))
+              "Beheben: git reset --soft HEAD~1, python3 scripts/build_data_stand.py, neu committen" % (f, alt.get(f)))
     if not fehlt:
         print("Datenstand stimmt (%d Dateien unter data/ geaendert)." % len(geaendert))
     return 1 if fehlt else 0

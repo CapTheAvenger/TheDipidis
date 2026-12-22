@@ -582,7 +582,11 @@ jobs:
              && echo "$geaendert" | grep -qvE '^(data|images)/'; then
             export PRUEF_390_SPERRE=1
           fi
-          node pruefe-390.js ../_site
+          rc=0
+          node pruefe-390.js ../_site || rc=$?
+          # Ohne Sperre haelt auch ein Absturz der Messung nichts an.
+          [ "$PRUEF_390_SPERRE" = "1" ] || rc=0
+          exit "$rc"
 
       - name: Run cross-surface consistency tests against the built artifacts
         # The bot-deck-index.json only exists after generate-bot-deck-index.py

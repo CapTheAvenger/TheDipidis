@@ -22,6 +22,9 @@ import { fileURLToPath } from 'node:url';
 export const ANSICHTEN = ['current-meta', 'current-analysis', 'city-league', 'past-meta',
     'meta-call', 'cards', 'quellen', 'side-quest', 'profile'];
 export const SCHRIFTBODEN = 11;
+// Unter der Schrittgrenze im Ablauf (PR 6, Deploy 10 Minuten): eine haengende
+// Messung endet als Warnung, nicht als abgebrochener Schritt.
+const GESAMT_MS = 4 * 60 * 1000;
 
 /** Messung einer Ansicht -> Warnzeilen (rein, ohne Browser; getestet). */
 export function befunde(ansicht, m) {
@@ -84,7 +87,8 @@ const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'application/javascri
 
 function server(dir, port) {
     const s = http.createServer((req, res) => {
-        let p = decodeURIComponent((req.url || '/').split('?')[0]);
+        let p;
+        try { p = decodeURIComponent((req.url || '/').split('?')[0]); } catch (e) { res.writeHead(400).end(); return; }
         if (p.endsWith('/')) p += 'index.html';
         const f = path.join(dir, p);
         if (!f.startsWith(dir) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) {
@@ -93,7 +97,7 @@ function server(dir, port) {
         res.writeHead(200, { 'Content-Type': MIME[path.extname(f)] || 'application/octet-stream' });
         fs.createReadStream(f).pipe(res);
     });
-    return new Promise((ok) => s.listen(port, '127.0.0.1', () => ok(s)));
+    return new Promise((ok, fehl) => { s.once('error', fehl); s.listen(port, '127.0.0.1', () => ok(s)); });
 }
 
 async function main() {
@@ -113,10 +117,12 @@ async function main() {
         page.on('request', (r) => (/^http:\/\/127\.0\.0\.1/.test(r.url()) || r.url().startsWith('data:'))
             ? r.continue() : r.abort());
         await page.evaluateOnNewDocument(() => { try { localStorage.setItem('app_lang', 'de'); } catch (e) { /* egal */ } });
+        const bis = Date.now() + GESAMT_MS;
         for (const a of ANSICHTEN) {
             let m = null;
+            if (Date.now() > bis) { alle.push(`${a}: nicht gemessen (Zeitgrenze)`); continue; }
             try {
-                await page.goto(`http://127.0.0.1:${port}/index.html#${a}`, { waitUntil: 'domcontentloaded', timeout: 60000 });
+                await page.goto(`http://127.0.0.1:${port}/index.html#${a}`, { waitUntil: 'domcontentloaded', timeout: 30000 });
                 await new Promise((r) => setTimeout(r, 8000));
                 m = await page.evaluate(messeImBrowser, SCHRIFTBODEN);
             } catch (e) {

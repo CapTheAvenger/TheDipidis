@@ -67,18 +67,23 @@ jobs:
           done
 
       - name: Paarungen je Spieler holen (SC-76)
+        id: paarungen
         if: ${{ github.event.inputs.paarungen != '' }}
         env:
           PYTHONPATH: ${{ github.workspace }}/backend/core
           WAHL: ${{ github.event.inputs.paarungen }}
         run: |
+          # Faellt EIN Turnier aus, gehen die uebrigen trotzdem raus; der letzte
+          # Schritt faerbt den Lauf dann rot.
+          rc=0
           if [[ "$WAHL" =~ ^[0-9]{4}$ ]]; then
-            python backend/scrapers/labs_paarungen_scraper.py --turnier "$WAHL"
+            python backend/scrapers/labs_paarungen_scraper.py --turnier "$WAHL" || rc=$?
           elif [[ "$WAHL" =~ ^[A-Z0-9]+-[A-Z0-9]+$ ]]; then
-            python backend/scrapers/labs_paarungen_scraper.py --meta "$WAHL"
+            python backend/scrapers/labs_paarungen_scraper.py --meta "$WAHL" || rc=$?
           else
             echo "::error::Eingabe '$WAHL' ist weder Labs-Nummer noch Format"; exit 1
           fi
+          echo "rc=$rc" >> "$GITHUB_OUTPUT"
 
       - name: Run player-continuity scraper
         if: ${{ github.event.inputs.paarungen == '' }}
@@ -167,3 +172,9 @@ jobs:
           # „Ein Arbeitsablauf, der Dateien holt, gehoert auf den Zweig“).
           export ZWEIG="$GITHUB_REF_NAME"
           bash scripts/push_nach_rebase.sh kern
+
+      - name: Teilausfall der Paarungen melden
+        if: ${{ steps.paarungen.outputs.rc != '' && steps.paarungen.outputs.rc != '0' }}
+        run: |
+          echo "::error::Mindestens ein Major nicht geholt (rc=${{ steps.paarungen.outputs.rc }}), die uebrigen sind gepusht"
+          exit 1

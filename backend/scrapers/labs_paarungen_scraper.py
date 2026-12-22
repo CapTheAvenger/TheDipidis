@@ -79,6 +79,10 @@ def dateiname(meta: str) -> str:
     return 'major_paarungen_%s.csv' % meta
 
 
+class BilanzPasstNicht(NichtLesbar):
+    """Gelesen, aber die Gegenprobe gegen die Standings schlaegt fehl."""
+
+
 def lies_teilnehmer(soup) -> Tuple[Dict[str, Dict], Dict]:
     """({tp_id: Eintrag}, Turnierkopf) aus der Nutzlast der Standings-Seite."""
     spieler, kopf = {}, {}
@@ -186,8 +190,8 @@ def baue_zeilen(tid: str, datum: str, meta: str, runden: Dict[int, List[Dict]],
 
 def hole_turnier(tid: str, datum: str, meta: str, decknamen: Dict[str, str],
                  hole=fetch_page_bs4, pause: float = PAUSE, erwartet: int = 0) -> Optional[List[Dict]]:
-    """Alle Zeilen eines Turniers; None, wenn es noch laeuft oder die Bilanz nicht
-    passt; NichtLesbar, wenn eine Seite fehlt."""
+    """Alle Zeilen eines Turniers; None, wenn es noch laeuft;
+    NichtLesbar, wenn eine Seite fehlt oder die Bilanz nicht passt."""
     s = hole("%s/%s/standings" % (BASE_URL, tid))
     teilnehmer, kopf = lies_teilnehmer(s) if s else ({}, {})
     if not teilnehmer:
@@ -214,9 +218,7 @@ def hole_turnier(tid: str, datum: str, meta: str, decknamen: Dict[str, str],
     logger.info("%s: %d Runden, %d Spiele, Bilanz weicht bei %d von %d Spielern ab",
                 tid, letzte, sum(len(p) for p in runden.values()), ab, n)
     if ab > n * ABWEICHUNG_MAX:
-        print("::warning::labs_paarungen: %s — Bilanz aus den Paarungen passt bei %d von %d "
-              "Spielern nicht zu den Standings, Turnier nicht geschrieben" % (tid, ab, n))
-        return None
+        raise BilanzPasstNicht("%s — Bilanz passt bei %d von %d Spielern nicht" % (tid, ab, n))
     return baue_zeilen(tid, datum, meta, runden, teilnehmer, decknamen)
 
 
@@ -277,7 +279,12 @@ def main() -> int:
     decknamen = lade_decknamen()
     spielerzahl = lade_spielerzahl()
     gescheitert = 0
-    for tid, datum, meta in turniere(args.meta or None, args.turnier or None):
+    wahl = turniere(args.meta or None, args.turnier or None)
+    if not wahl:
+        print("::error::labs_paarungen: kein fertiges Major zu %r in player_continuity.csv"
+              % (args.turnier or args.meta or 'juengstes Format'))
+        return 1
+    for tid, datum, meta in wahl:
         pfad = os.path.join(DATA, dateiname(meta))
         bestand = lade_datei(pfad)
         if not args.turnier and any(z['tournament_id'] == tid for z in bestand):

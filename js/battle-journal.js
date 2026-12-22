@@ -574,8 +574,18 @@
         return 0;
     }
 
+    /* VP-33 (22.12.2026): bei BO3 stehen Brick, Mulligan und Notiz an jedem
+       Game. Die Match-Felder darunter gelten dann nicht — sichtbar geblieben,
+       tippte man hinein und die Eingabe landete nirgends. Bei einem No-Show
+       gibt es keine Games, also bleiben sie dort stehen. */
+    function matchFelderSetzen() {
+        const felder = document.querySelector('.bj-extra-fields');
+        if (felder) felder.hidden = getGameCount() > 1 && !noShowAn();
+    }
+
     function renderGameRows() {
         const els = battleJournalElements();
+        matchFelderSetzen();
         if (!els.gameDetails) return;
         const count = getGameCount();
 
@@ -603,7 +613,6 @@
         // games. BO1 has a single game so the match-level inputs already
         // cover that case — adding them per-game would just duplicate.
         const showPerGameExtras = count > 1;
-
         let html = `<span class="battle-journal-label">${escapeHtml(headerLabel)}</span>`;
         for (let i = 1; i <= count; i++) {
             const extrasHtml = showPerGameExtras ? `
@@ -941,6 +950,7 @@
         }
         if (els.bestOfRow) els.bestOfRow.classList.toggle('d-none', an);
         if (els.gameDetails && an) els.gameDetails.classList.add('d-none');
+        matchFelderSetzen();
         if (!an) setBattleJournalChoice('bestOf', els.bestOfInput?.value || '');
     }
 
@@ -1076,14 +1086,13 @@
         // bo3Games[i]). The match-level fields still get stored — for BO3
         // they roll up to "any game flagged" and "concatenated notes" so
         // legacy code paths (history badges, summaries) keep working.
-        const matchBrick = isBo3
-            ? games.some(g => g && g.brick)
-            : !!values.brick;
-        const matchMulligan = isBo3
-            ? games.some(g => g && g.mulligan)
-            : !!values.mulligan;
+        // VP-33: was vor dem Umschalten auf BO3 schon im Match-Feld stand, geht
+        // mit — verworfen wird keine Eingabe.
+        const matchBrick = !!values.brick || (isBo3 && games.some(g => g && g.brick));
+        const matchMulligan = !!values.mulligan || (isBo3 && games.some(g => g && g.mulligan));
         const matchNotes = isBo3
-            ? games.map((g, i) => g && g.notes ? `G${i + 1}: ${g.notes}` : '').filter(Boolean).join(' | ')
+            ? games.map((g, i) => g && g.notes ? `G${i + 1}: ${g.notes}` : '')
+                .concat(String(values.notes || '').trim()).filter(Boolean).join(' | ')
             : (values.notes || '');
         return {
             id: `bj_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`,

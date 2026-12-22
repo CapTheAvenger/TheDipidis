@@ -356,7 +356,9 @@
         if (!text) return out;
         const lines = String(text).split(/\r?\n/);
         // Tight pattern: count, then everything (name), then SET + number.
-        const lineRe = /^\s*(\d+)\s+(.+?)\s+([A-Z][A-Z0-9]+)\s+([A-Za-z0-9]+)\s*$/;
+        // VP-38: Set-Kuerzel duerfen mit einer Ziffer beginnen (30C) — mindestens
+        // zwei Zeichen, mindestens ein Buchstabe.
+        const lineRe = /^\s*(\d+)\s+(.+?)\s+(?=[A-Z0-9]{2})([A-Z0-9]*[A-Z][A-Z0-9]*)\s+([A-Za-z0-9]+)\s*$/;
         // Loose fallback: just "count Card Name" (no set/number).
         const looseRe = /^\s*(\d+)\s+(.+?)\s*$/;
         for (const raw of lines) {

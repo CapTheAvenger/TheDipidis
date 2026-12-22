@@ -1686,24 +1686,25 @@ if (typeof window.addEventListener === 'function') {
             const _geleertesDeck = Object.assign({}, (source === 'cityLeague') ? window.cityLeagueDeck
                 : (source === 'currentMeta') ? window.currentMetaDeck : window.pastMetaDeck);
 
+            /* VP-39 (22.12.2026): geleert wird das DECK, nicht die Auswahl. Der
+               Archetyp steht weiter im Dropdown; ihn hier auf null zu setzen
+               liess den 3-Wege-Vergleich „Erst ein Archetyp …" melden und
+               Speichern unter „Custom" ablegen. */
             if (source === 'cityLeague') {
                 window.cityLeagueDeck = {};
                 window.cityLeagueDeckOrder = [];
-                window.currentCityLeagueArchetype = null;
                 // CRITICAL: Remove from localStorage completely
                 localStorage.removeItem('cityLeagueDeck');
                 devLog('[clearDeck] City League deck cleared and removed from localStorage');
             } else if (source === 'currentMeta') {
                 window.currentMetaDeck = {};
                 window.currentMetaDeckOrder = [];
-                window.currentMetaArchetype = null;
                 // CRITICAL: Remove from localStorage completely
                 localStorage.removeItem('currentMetaDeck');
                 devLog('[clearDeck] Current Meta deck cleared and removed from localStorage');
             } else if (source === 'pastMeta') {
                 window.pastMetaDeck = {};
                 window.pastMetaDeckOrder = [];
-                window.pastMetaCurrentArchetype = null;
                 // CRITICAL: Remove from localStorage completely
                 localStorage.removeItem('pastMetaDeck');
                 devLog('[clearDeck] Past Meta deck cleared and removed from localStorage');

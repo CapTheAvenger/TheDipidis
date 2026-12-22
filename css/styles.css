@@ -9535,6 +9535,7 @@ html:not([lang="de"]):not([lang="en"]) .lang-de { display: none; }
     padding: 10px 0 4px;
     border-top: 1px solid var(--line);
 }
+.bj-extra-fields[hidden] { display: none; }
 
 /* Brick checkbox label */
 .bj-brick-label {

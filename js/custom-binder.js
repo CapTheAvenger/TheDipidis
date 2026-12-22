@@ -1657,9 +1657,13 @@
                     ? `<span class="meta-binder-count-intl">${card.ownedIntlTotal}/${card.maxCount} ✓</span>`
                     : `<span class="meta-binder-count-missing">${card.ownedIntlTotal}/${card.maxCount}</span>`);
 
-            const safeCardId = escapeHtml(card.cardId);
+            // VP-34: Sammlung und Wunschliste fuehren „Name|Set|Nummer". card.cardId
+            // ist der Familienschluessel des Binders („intl:30C-100") — damit
+            // geschriebene Eintraege zaehlten mit, waren aber nirgends zu sehen.
+            const kartenId = shared.buildCardId(card.name, card.set, card.number);
+            const safeCardId = escapeHtml(kartenId);
             const ownedCount = card.ownedExact || 0;
-            const userWantsCard = window.userWishlist && window.userWishlist.has(card.cardId);
+            const userWantsCard = window.userWishlist && window.userWishlist.has(kartenId);
             const missingCount = Math.max(0, card.maxCount - ownedCount);
 
             // Print mode: no collection +/-/wishlist micro-badges (other
@@ -2048,9 +2052,10 @@
 
         let added = 0;
         missingCards.forEach(card => {
-            if (!window.userWishlist || !window.userWishlist.has(card.cardId)) {
+            const kartenId = mb().buildCardId(card.name, card.set, card.number);   // VP-34
+            if (!window.userWishlist || !window.userWishlist.has(kartenId)) {
                 if (typeof addToWishlist === 'function') {
-                    addToWishlist(card.cardId);
+                    addToWishlist(kartenId);
                     added++;
                 }
             }

@@ -434,7 +434,8 @@ describe('W1 — der angezeigte Name passt zur gerechneten Konvention', () => {
             {
                 name: 'Archetyp-Kachel, Spalte „WR"',
                 datei: 'js/app-archetype-card.js', praefix: '', konvention: 'ohneUnentschieden',
-                markup: /<th title="\$\{esc\(quotenHinweis\('ohneUnentschieden'\)\)\}"[\s\S]{0,120}?arc\.colWinRate/,
+                // VP-19 (22.12.2026): hinter der Formel steht jetzt auch, dass die Zahl geglaettet ist.
+                markup: /<th title="\$\{esc\(quotenHinweis\('ohneUnentschieden'\)( \+ \(de \? ' · geglättet[^\n]*?\))?\)\}"[\s\S]{0,120}?arc\.colWinRate/,
             },
             {
                 name: 'Archetyp-Kachel, Spalte „Major-WR"',

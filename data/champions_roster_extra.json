@@ -138,10 +138,11 @@
   "aus_stein": [
    "Absol-Mega-Z",
    "Baxcalibur-Mega",
+   "Blastoise-Mega",
    "Lucario-Mega-Z",
    "Tatsugiri-Stretchy-Mega"
   ],
-  "aus_stein_count": 4
+  "aus_stein_count": 5
  },
  "smogonKeys": [
   "Aerodactyl",
@@ -151,7 +152,6 @@
   "Armarouge",
   "Basculegion",
   "Blastoise",
-  "Blastoise-Mega",
   "Blaziken",
   "Blaziken-Mega",
   "Camerupt",
@@ -218,6 +218,7 @@
   "Salamence",
   "Salamence-Mega",
   "Sceptile",
+  "Sceptile-Mega",
   "Scovillain",
   "Scovillain-Mega",
   "Sinistcha",
@@ -290,6 +291,7 @@
   "Meowstic-F",
   "Absol-Mega-Z",
   "Baxcalibur-Mega",
+  "Blastoise-Mega",
   "Lucario-Mega-Z",
   "Tatsugiri-Stretchy-Mega",
   "Absol",
@@ -358,7 +360,6 @@
   "Virizion",
   "Weavile",
   "Wigglytuff",
-  "Sceptile-Mega",
   "Mawile-Mega",
   "Scolipede-Mega",
   "Scrafty-Mega",

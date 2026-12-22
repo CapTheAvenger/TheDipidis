@@ -3085,10 +3085,19 @@
                     return (a.name || '').localeCompare(b.name || '');
                 });
             } else if (sortOrder === 'coverage') {
-                // Sort by deck coverage (highest first)
+                /* Sort by deck coverage (highest first).
+                   VP-06 (22.12.2026): der Anteil haengt nur am Namen, wurde aber
+                   in JEDEM Vergleich neu gerechnet — gemessen 148 s, die Seite
+                   stand. Jetzt einmal je Name. */
+                const anteile = new Map();
+                const anteil = (c) => {
+                    const n = String(c.name || '').toLowerCase();
+                    if (!anteile.has(n)) anteile.set(n, (calculateDynamicCoverage(n) || {}).percentage || 0);
+                    return anteile.get(n);
+                };
                 cards.sort((a, b) => {
-                    const coverageA = (calculateDynamicCoverage(a.name.toLowerCase()) || {}).percentage || 0;
-                    const coverageB = (calculateDynamicCoverage(b.name.toLowerCase()) || {}).percentage || 0;
+                    const coverageA = anteil(a);
+                    const coverageB = anteil(b);
                     
                     // Sort by coverage descending
                     if (coverageB !== coverageA) {

@@ -843,7 +843,6 @@ function showTableSkeleton(containerOrId, opts) {
             if (Array.isArray(pastMetaFilteredCards) && pastMetaFilteredCards.length > 0) {
                 renderPastMetaCards();
             }
-            if (metaCardData.cityLeague.length > 0) renderMetaCards('cityLeague');
             if (metaCardData.currentMeta.length > 0) renderMetaCards('currentMeta');
         }
 

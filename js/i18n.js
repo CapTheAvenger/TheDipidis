@@ -219,7 +219,6 @@ const translations = {
     'legend.lpPrice':                '<strong>L / P / Price</strong> — Open <em>L</em>imitless TCG · add to <em>P</em>roxy Printer · Cardmarket price (click opens the listing).',
     'legend.pinExclude':             '<strong>📌 Pin / 🚫 Exclude</strong> — Only visible in <em>Cooking Mode</em>. Pin = force this card into the next Generate build. Exclude = never include.',
     'emptyState.metaLoading':         'Meta analysis loading',
-    'emptyState.metaNotLoaded':       'Meta analysis not loaded yet',
     'emptyState.proxyQueue':          'Proxy queue is empty',
     'emptyState.collection':          'Your collection is empty',
     'emptyState.savedDecks':          'No saved decks yet',
@@ -2338,7 +2337,6 @@ const translations = {
     'meta.sortByType':          'Sort by Type',
     'meta.sortByShare':         'Sort by Share%',
     'meta.sortByAvgCount':      'Sort by Average Count',
-    'meta.loadHint':            'Click "Load Meta Analysis" to see cards from Top 10 Archetypes...',
 
     // ── Tab 1: City League Meta ──────────────────────────────
     'cl.cityLeagueDev':         'City League Development',
@@ -3373,7 +3371,6 @@ const translations = {
     'legend.lpPrice':                '<strong>L / P / Preis</strong> — <em>L</em>imitless TCG öffnen · zum <em>P</em>roxy-Printer hinzufügen · Cardmarket-Preis (Klick öffnet das Angebot).',
     'legend.pinExclude':             '<strong>📌 Pin / 🚫 Exclude</strong> — Nur im <em>Cooking Mode</em> sichtbar. Pin = Karte zwingend in den nächsten Generate-Build aufnehmen. Exclude = Karte nie aufnehmen.',
     'emptyState.metaLoading':         'Meta-Analyse lädt',
-    'emptyState.metaNotLoaded':       'Meta-Analyse noch nicht geladen',
     'emptyState.proxyQueue':          'Proxy-Warteschlange ist leer',
     'emptyState.collection':          'Deine Sammlung ist leer',
     'emptyState.savedDecks':          'Noch keine gespeicherten Decks',
@@ -5472,7 +5469,6 @@ const translations = {
     'meta.sortByType':          'Nach Typ sortieren',
     'meta.sortByShare':         'Nach Share% sortieren',
     'meta.sortByAvgCount':      'Nach Ø Anzahl sortieren',
-    'meta.loadHint':            '„Meta-Analyse laden" klicken, um Karten der Top 10 Archetypen zu sehen...',
 
     // ── Tab 1: City League Meta ──────────────────────────────
     'cl.cityLeagueDev':         'City League Entwicklung',

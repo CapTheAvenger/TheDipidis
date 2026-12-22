@@ -388,7 +388,6 @@
       }
 
       /* ─── B. META CARD ANALYSIS Grid ─── */
-      body #cityLeagueMetaGrid,
       body #currentMetaMetaGrid,
       body .meta-card-grid,
       body .meta-card-analysis-grid {
@@ -398,7 +397,6 @@
       }
 
       /* Info: slight overlap onto card image */
-      body #cityLeagueMetaGrid .card-info-bottom,
       body #currentMetaMetaGrid .card-info-bottom,
       body .meta-card-grid .card-info-bottom,
       body .meta-card-analysis-grid .card-info-bottom {
@@ -416,7 +414,6 @@
         border-radius: 0 0 8px 8px !important;
       }
 
-      body #cityLeagueMetaGrid .card-info-text > div:first-child,
       body #currentMetaMetaGrid .card-info-text > div:first-child,
       body .meta-card-grid .card-info-text > div:first-child {
         font-size: 1em;
@@ -425,14 +422,12 @@
         line-height: 1.2 !important;
       }
 
-      body #cityLeagueMetaGrid .card-info-text > div:nth-child(2),
       body #currentMetaMetaGrid .card-info-text > div:nth-child(2),
       body .meta-card-grid .card-info-text > div:nth-child(2) {
         font-size: 0.85em;
         color: rgba(30, 30, 50, 0.6) !important;
       }
 
-      body #cityLeagueMetaGrid .card-info-text > div:nth-child(3),
       body #currentMetaMetaGrid .card-info-text > div:nth-child(3),
       body .meta-card-grid .card-info-text > div:nth-child(3) {
         font-size: 0.85em;
@@ -445,7 +440,6 @@
        * Knoepfe im Kartenraster noch einmal geschrumpft. Die Groesse
        * kommt aus css/ui-components.css. */
 
-      body #cityLeagueMetaGrid .card-badge,
       body #currentMetaMetaGrid .card-badge,
       body .meta-card-grid .card-badge {
         width: 16px !important;
@@ -457,7 +451,6 @@
       }
 
       /* Meta card items: rounded */
-      body #cityLeagueMetaGrid .card-item,
       body #currentMetaMetaGrid .card-item,
       body .meta-card-grid .card-item {
         border-radius: 10px !important;
@@ -1050,56 +1043,6 @@
                                     </div>
                                 </div>
                             <div id="cityLeagueBenchSection" class="deck-bench-section d-none"></div>
-                            </div>
-                            <div class="meta-card-analysis-block">
-                                <div class="meta-card-analysis-container">
-                                    <div class="meta-card-analysis-header-row">
-                                        <h3 class="meta-card-analysis-title" data-i18n="section.metaCards">Meta Card Analysis (Top 10 Archetypes)</h3>
-                                        <span class="meta-card-analysis-count"><span id="cityLeagueMetaCardCount">0 Cards</span></span>
-                                    </div>
-                                    <div class="meta-card-analysis-filters-row">
-                                        <div class="meta-card-analysis-share-filter">
-                                            <button id="cityLeagueMetaShareAll" onclick="setMetaShareFilter('cityLeague', 'all')" class="meta-card-analysis-share-btn active" data-i18n="meta.filterAll">All</button>
-                                            <button id="cityLeagueMetaShare90" onclick="setMetaShareFilter('cityLeague', 90)" class="meta-card-analysis-share-btn" data-i18n="meta.filter90">&gt;90%</button>
-                                            <button id="cityLeagueMetaShare70" onclick="setMetaShareFilter('cityLeague', 70)" class="meta-card-analysis-share-btn" data-i18n="meta.filter70">&gt;70%</button>
-                                            <button id="cityLeagueMetaShare50" onclick="setMetaShareFilter('cityLeague', 50)" class="meta-card-analysis-share-btn" data-i18n="meta.filter50">&gt;50%</button>
-                                        </div>
-                                        <div class="meta-card-analysis-type-filter">
-                                            <button id="cityLeagueMetaTypeAll" onclick="setMetaCardTypeFilter('cityLeague', 'all')" class="meta-card-analysis-type-btn active" data-i18n="meta.typeAll">All</button>
-                                            <button id="cityLeagueMetaTypeTrainer" onclick="setMetaCardTypeFilter('cityLeague', 'Trainer')" class="meta-card-analysis-type-btn" data-i18n="meta.typeTrainer">Trainer</button>
-                                            <button id="cityLeagueMetaTypePokemon" onclick="setMetaCardTypeFilter('cityLeague', 'Pokemon')" class="meta-card-analysis-type-btn" data-i18n="meta.typePokemon">Pokémon</button>
-                                            <button id="cityLeagueMetaTypeEnergy" onclick="setMetaCardTypeFilter('cityLeague', 'Energy')" class="meta-card-analysis-type-btn" data-i18n="meta.typeEnergy">Energy</button>
-                                        </div>
-                                        <div class="meta-card-analysis-sort-filter">
-                                            <button onclick="sortMetaCards('cityLeague', 'type')" class="meta-card-analysis-sort-btn active" data-i18n="meta.sortByType">Sort by Type</button>
-                                            <button onclick="sortMetaCards('cityLeague', 'share')" class="meta-card-analysis-sort-btn" data-i18n="meta.sortByShare">Sort by Share%</button>
-                                            <button onclick="sortMetaCards('cityLeague', 'avgCount')" class="meta-card-analysis-sort-btn" data-i18n="meta.sortByAvgCount">Sort by Avg Count</button>
-                                        </div>
-                                    </div>
-                                    <input type="text" id="cityLeagueMetaSearch" placeholder="Search name (EN/DE), set+number, or Pokédex..." class="card-search-input meta-card-analysis-search" oninput="filterMetaCards('cityLeague')" aria-label="Search City League meta cards" data-i18n-placeholder="filter.searchCardPlaceholder" data-i18n-aria="filter.searchCardAria">
-                                    <div id="cityLeagueMetaGrid" class="meta-card-grid meta-card-analysis-grid">
-                                        <div class="deck-builder-empty-state app-empty-state meta-card-analysis-empty" role="status" aria-live="polite">
-                                            <div class="deck-builder-empty-icon" aria-hidden="true">
-                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l3-3 3 2 4-5"/></svg>
-                                            </div>
-                                            <h4 class="deck-builder-empty-title" data-i18n="emptyState.metaNotLoaded">Meta analysis not loaded yet</h4>
-                                            <p class="deck-builder-empty-text" data-i18n="meta.loadHint">Click "Load Meta Analysis" to see cards from Top 10 Archetypes...</p>
-                                            <div class="deck-builder-empty-actions">
-                                                <button class="btn btn-primary" onclick="loadMetaCardAnalysis('cityLeague')" data-i18n="btn.loadMetaAnalysis">Load Meta Analysis</button>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <!-- BEFUND DER ABNAHME (02.09.2026): dieser Knopf
-                                         trug denselben Text wie der im Leerzustand
-                                         darueber, blieb aber nach dem Laden stehen —
-                                         "Meta-Analyse laden" ueber zwoelf schon
-                                         geladenen Kacheln. Eine Aufschrift, die einen
-                                         Zustand beschreibt, der vorbei ist. Er heisst
-                                         jetzt, was er dann tut. -->
-                                    <div class="meta-card-analysis-btn-row">
-                                        <button class="btn btn-primary" id="cityLeagueMetaReloadBtn" onclick="loadMetaCardAnalysis('cityLeague')" data-i18n="btn.loadMetaAnalysis">Load Meta Analysis</button>
-                                    </div>
-                                </div>
                             </div>
                             <div class="tech-vs-normal-section d-none" id="cityLeagueTechVsNormalSection">
                                 <div class="tech-vs-normal-header">

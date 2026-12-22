@@ -1425,7 +1425,6 @@
     }
 
     /* Card-Grid action buttons (−, ★, +) — override meta-card-analysis.css #ID .class */
-    body #cityLeagueMetaGrid .card-action-btn,
     body #currentMetaMetaGrid .card-action-btn,
     body #pastMetaMetaGrid .card-action-btn,
     body .card-action-btn {
@@ -2360,7 +2359,6 @@
   .meta-card-analysis-grid,
   .city-league-meta-grid,
   .current-meta-meta-grid,
-  #cityLeagueMetaGrid,
   #currentMetaMetaGrid {
     grid-template-columns: repeat(3, 1fr) !important;
     gap: 5px !important;
@@ -2369,7 +2367,6 @@
   /* ── Info: slight overlap onto card image ── */
   .meta-card-grid .card-info-bottom,
   .meta-card-analysis-grid .card-info-bottom,
-  #cityLeagueMetaGrid .card-info-bottom,
   #currentMetaMetaGrid .card-info-bottom {
     position: relative !important;
     bottom: auto !important;
@@ -2388,7 +2385,6 @@
   /* Meta card items: rounded */
   .meta-card-grid .card-item,
   .meta-card-analysis-grid .card-item,
-  #cityLeagueMetaGrid .card-item,
   #currentMetaMetaGrid .card-item {
     border-radius: 10px !important;
     overflow: hidden !important;
@@ -2397,7 +2393,6 @@
   /* ── Card name: 1 line, bold, dark ── */
   .meta-card-grid .card-info-text > div:nth-child(1),
   .meta-card-analysis-grid .card-info-text > div:nth-child(1),
-  #cityLeagueMetaGrid .card-info-text > div:nth-child(1),
   #currentMetaMetaGrid .card-info-text > div:nth-child(1) {
     font-size: 1em;
     font-weight: 700 !important;
@@ -2409,7 +2404,6 @@
   /* ── Set code (2nd child = set-stats-row wrapper): flex row ── */
   .meta-card-grid .card-info-text > div:nth-child(2),
   .meta-card-analysis-grid .card-info-text > div:nth-child(2),
-  #cityLeagueMetaGrid .card-info-text > div:nth-child(2),
   #currentMetaMetaGrid .card-info-text > div:nth-child(2) {
     font-size: 0.9em;
     color: rgba(30, 30, 50, 0.6) !important;
@@ -2418,7 +2412,6 @@
 
   .meta-card-grid .city-league-card-set-stats-row,
   .meta-card-analysis-grid .city-league-card-set-stats-row,
-  #cityLeagueMetaGrid .city-league-card-set-stats-row,
   #currentMetaMetaGrid .city-league-card-set-stats-row {
     display: flex !important;
     align-items: baseline !important;
@@ -2440,13 +2433,11 @@
    * grids so the cascade lands the way we want. */
   .meta-card-grid .city-league-card-set-stats-row .city-league-card-set-mobile,
   .meta-card-analysis-grid .city-league-card-set-stats-row .city-league-card-set-mobile,
-  #cityLeagueMetaGrid .city-league-card-set-stats-row .city-league-card-set-mobile,
   #currentMetaMetaGrid .city-league-card-set-stats-row .city-league-card-set-mobile {
     font-size: 1em;
   }
   .meta-card-grid .city-league-card-set-stats-row .city-league-card-stats-mobile,
   .meta-card-analysis-grid .city-league-card-set-stats-row .city-league-card-stats-mobile,
-  #cityLeagueMetaGrid .city-league-card-set-stats-row .city-league-card-stats-mobile,
   #currentMetaMetaGrid .city-league-card-set-stats-row .city-league-card-stats-mobile {
     font-size: 1em;
     color: var(--vorbehalt) !important;
@@ -2455,7 +2446,6 @@
   /* ── Avg line (3rd child): gold ── */
   .meta-card-grid .city-league-card-avg-mobile,
   .meta-card-analysis-grid .city-league-card-avg-mobile,
-  #cityLeagueMetaGrid .city-league-card-avg-mobile,
   #currentMetaMetaGrid .city-league-card-avg-mobile {
     font-size: 0.9em;
     color: var(--vorbehalt) !important;
@@ -2465,7 +2455,6 @@
   /* ── Deck stats (4th child): muted ── */
   .meta-card-grid .card-info-text > div:nth-child(4),
   .meta-card-analysis-grid .card-info-text > div:nth-child(4),
-  #cityLeagueMetaGrid .card-info-text > div:nth-child(4),
   #currentMetaMetaGrid .card-info-text > div:nth-child(4) {
     font-size: 0.9em;
     color: rgba(30, 30, 50, 0.55) !important;
@@ -2478,7 +2467,6 @@
   /* ── Text block: tighter, centered ── */
   .meta-card-grid .card-info-text,
   .meta-card-analysis-grid .card-info-text,
-  #cityLeagueMetaGrid .card-info-text,
   #currentMetaMetaGrid .card-info-text {
     margin-bottom: 0 !important;
     line-height: 1.1 !important;
@@ -2492,7 +2480,6 @@
 
   .meta-card-grid .city-league-card-action-row,
   .meta-card-analysis-grid .city-league-card-action-row,
-  #cityLeagueMetaGrid .city-league-card-action-row,
   #currentMetaMetaGrid .city-league-card-action-row {
     display: flex !important;
     gap: 2px !important;
@@ -2500,11 +2487,9 @@
 
   .meta-card-grid .card-action-buttons,
   .meta-card-analysis-grid .card-action-buttons,
-  #cityLeagueMetaGrid .card-action-buttons,
   #currentMetaMetaGrid .card-action-buttons,
   .meta-card-grid .city-league-card-action-buttons,
   .meta-card-analysis-grid .city-league-card-action-buttons,
-  #cityLeagueMetaGrid .city-league-card-action-buttons,
   #currentMetaMetaGrid .city-league-card-action-buttons {
     gap: 1px !important;
     margin-top: 1px !important;
@@ -2521,7 +2506,6 @@
   .meta-card-analysis-grid,
   .city-league-meta-grid,
   .current-meta-meta-grid,
-  #cityLeagueMetaGrid,
   #currentMetaMetaGrid {
     grid-template-columns: repeat(3, 1fr) !important;
     gap: 4px !important;

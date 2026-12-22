@@ -1,20 +1,19 @@
 """Ein Format ohne Turniere darf den Einzellisten-Lauf nicht stilllegen.
 
-BEFUND (21.08.2026): per_decklist_scraper.py laeuft im Wochenlauf mit
-`--from-date auto`. "auto" liest in_person_legal_date aus
-format_window.json und pinnt das Fenster damit auf das LAUFENDE Format.
-Richtig — solange es dort Turniere gibt.
+BEFUND (21.08.2026): der Einzellisten-Lauf (per-decklist-scrape.yml,
+dienstags) faehrt mit `--from-date auto`. "auto" liest
+in_person_legal_date aus format_window.json und pinnt das Fenster damit
+auf das LAUFENDE Format. Richtig — solange es dort Turniere gibt.
 
-In TEF-PBL gibt es keins: das erste Major des Formats ist die
-Weltmeisterschaft. Der Lauf holte also null Turniere, meldete Erfolg,
-und data/tournament_decklists_per_player.csv steht seit Turin bei zwei
-Turnieren. Im Deckbauer heisst das: keine Einzellisten, Rueckfall auf
-Archetyp-Mittelwerte — planmaessig, aber niemand konnte sehen, dass es
-am Filter liegt und nicht an der Quelle.
+In TEF-PBL gab es damals noch keins. Der Lauf holte also null Turniere,
+meldete Erfolg, und im Deckbauer fehlten die Einzellisten, ohne dass
+jemand sehen konnte, dass es am Filter lag und nicht an der Quelle.
 
 Jetzt faellt der Lauf auf das Fenster des VORFORMATS zurueck
-(previous_format_key aus format_window.json, plus lag_days auf das
-Erscheinungsdatum des neueren Sets) und sagt das als ::warning::.
+(previous_format_key aus format_window.json; Beginn = zweiter Freitag
+nach dem Erscheinen des neueren Sets, backend/core/turnier_legalitaet.py)
+und sagt das als ::warning::. Geschrieben werden seit SC-45 Auszuege je
+Format und Monat (data/tournament_decklists_per_player_<META>_<JJJJ-MM>.csv).
 
 Den Filter ganz zu streichen waere die schlechtere Antwort: dann liefen
 wieder drei Jahre Turniere durch, und genau das soll er verhindern.

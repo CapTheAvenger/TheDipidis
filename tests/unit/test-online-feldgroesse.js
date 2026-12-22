@@ -97,13 +97,11 @@ describe('Wie viele Online-Listen gerade ohne Feldgroesse dastehen', () => {
     const GRUNDSTAND_ANTEIL = 305 / 1319;   // 23,1 %
     const OBERGRENZE        = 0.40;          // Grundstand + rund 17 pp Luft
 
-    // SC-45: Auszuege je Format und Monat, als ein Text
-    const zeilen = require(path.join(WURZEL, 'scripts', 'per-player-auszuege.js')).text(path.join(WURZEL, 'data')).split('\n');
-    const kopf = zeilen[0].replace(/^﻿/, '').split(',');
-    const iQ = kopf.indexOf('quelle');
-    const iL = kopf.indexOf('limitless_tournament_id');
-    const iP = kopf.indexOf('player_name');
-    const iS = kopf.indexOf('spielerzahl');
+    // SC-64: Zeile fuer Zeile, nur die vier Spalten — der Bestand als EIN
+    // Text sprengt den Speicher, sobald er weiter waechst. Eine fehlende
+    // Spalte wirft in ppa.zeilen().
+    const ppa = require(path.join(WURZEL, 'scripts', 'per-player-auszuege.js'));
+    const SPALTEN = ['quelle', 'limitless_tournament_id', 'player_name', 'spielerzahl'];
 
     // data/online_api_tournaments.csv ist semikolongetrennt.
     const turnier = lies('data/online_api_tournaments.csv').split('\n');
@@ -119,8 +117,8 @@ describe('Wie viele Online-Listen gerade ohne Feldgroesse dastehen', () => {
     }
 
     it('die Spaltennamen stimmen noch', () => {
-        assert.ok(iQ >= 0 && iL >= 0 && iP >= 0,
-            'quelle / limitless_tournament_id / player_name nicht gefunden');
+        const erste = ppa.zeilen(path.join(WURZEL, 'data'), SPALTEN).next();
+        assert.ok(!erste.done, 'keine einzige Zeile in den Auszuegen');
         assert.ok(tId >= 0 && tPl >= 0,
             'online_api_tournaments.csv fuehrt tournament_id/players nicht mehr');
     });
@@ -128,14 +126,12 @@ describe('Wie viele Online-Listen gerade ohne Feldgroesse dastehen', () => {
     it('der Anteil ohne Feldgroesse bleibt beim Grundstand', () => {
         const alle = new Set();
         const ohne = new Set();
-        for (const z of zeilen.slice(1)) {
-            if (!z) continue;
-            const f = z.split(',');
-            if (f[iQ] !== 'online') continue;
-            const tid = (f[iL] || '').trim();
-            const key = tid + '|' + (f[iP] || '');
+        for (const z of ppa.zeilen(path.join(WURZEL, 'data'), SPALTEN)) {
+            if (z.quelle !== 'online') continue;
+            const tid = z.limitless_tournament_id.trim();
+            const key = tid + '|' + z.player_name;
             alle.add(key);
-            const ausZeile = iS >= 0 ? parseInt((f[iS] || '').trim(), 10) : NaN;
+            const ausZeile = parseInt(z.spielerzahl.trim(), 10);
             const bekannt = (Number.isFinite(ausZeile) && ausZeile > 0)
                 || groessen.has(tid);
             if (!bekannt) ohne.add(key);

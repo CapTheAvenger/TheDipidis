@@ -71,9 +71,9 @@ DARF_SCHRUMPFEN = {
 #     den Schwund vollstaendig erklaeren.
 ROTATION_SCHLUESSEL = (
     (("city_league_analysis", "sources", "city_league", "start_date"),
-     "CITY_LEAGUE_ROTATION_DATEIEN"),
+     ("CITY_LEAGUE_ROTATION_DATEIEN", "CITY_LEAGUE_ROTATION_MERKLISTEN")),
     (("current_meta_analysis", "sources", "limitless_online", "format_filter"),
-     "CURRENT_META_ROTATION_DATEIEN"),
+     ("CURRENT_META_ROTATION_DATEIEN",)),
 )
 EINSTELLUNGEN = "config/scraper_settings.json"
 UPDATE_SETS = "backend/core/update_sets.py"
@@ -117,13 +117,14 @@ def laufregel(basis, f):
     """Grund, warum f in DIESEM Lauf schrumpfen darf — oder ''."""
     try:
         alt, neu = _json_aus(basis, EINSTELLUNGEN), _json_aus(None, EINSTELLUNGEN)
-        for pfad, liste in ROTATION_SCHLUESSEL:
+        for pfad, listen in ROTATION_SCHLUESSEL:
             va, vn = _wert(alt, pfad), _wert(neu, pfad)
-            if va and vn and va != vn and \
-                    os.path.basename(f) in _rotationsdateien(liste) and \
-                    f.startswith("data/"):
-                return (f"Rotation in diesem Lauf: {'.'.join(pfad)} "
-                        f"{va} -> {vn} leert die Datei ({liste})")
+            if not (va and vn and va != vn and f.startswith("data/")):
+                continue
+            for liste in listen:
+                if os.path.basename(f) in _rotationsdateien(liste):
+                    return (f"Rotation in diesem Lauf: {'.'.join(pfad)} "
+                            f"{va} -> {vn} leert die Datei ({liste})")
     except Exception:  # noqa: BLE001 — keine Erlaubnis ist die sichere Seite
         pass
     if f == VR_REPLIKA:

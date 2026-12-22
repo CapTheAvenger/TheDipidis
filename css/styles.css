@@ -244,6 +244,10 @@
             -webkit-font-smoothing: antialiased;
             -moz-osx-font-smoothing: grayscale;
             overflow-x: hidden;
+            /* VP-13 (22.12.2026): „hidden“ auch am Body macht ihn zum eigenen
+               Scrollbehaelter, der nie scrollt — nichts klebte mehr (DE|EN der
+               Masterclass, FE-69). „clip“ schneidet genauso ab, ohne Behaelter. */
+            overflow-x: clip;
         }
         
         /* Eine Inhaltsbreite für die ganze Seite. Vorher deckelte

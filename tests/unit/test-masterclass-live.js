@@ -703,3 +703,30 @@ test('Stelle in der Seite: letzter sichtbarer Anker oben, verborgene zaehlen nic
     assert.strictEqual(u.mc._springeAufSeite(neu, st), true);
     assert.strictEqual(ziel, 1000 + 700 - 40, 'Sprung nicht auf dieselbe Stelle');
 });
+
+/* ── VP-13/VP-28 (22.12.2026) ── */
+test('Sprachwechsel nimmt den offenen Bereich mit', () => {
+    const u = umgebung();
+    const b = wurzelMit('<button class="mcl-bereich" data-mcl-ziel="spick" aria-pressed="false">S</button>'
+        + '<button class="mcl-bereich" data-mcl-ziel="doku" aria-pressed="true">D</button><p>x</p>');
+    assert.strictEqual(u.mc._stelleAufSeite(b).bereich, 'doku');
+    const code = fs.readFileSync(path.join(WURZEL, 'js', 'ds-masterclass.js'), 'utf8');
+    assert.match(code, /zielS\.bereich[\s\S]{0,260}bereichKnopf\.click\(\)/);
+});
+
+test('der Kopf der Masterclass traegt den Titel der Sprache und wird nicht uebersetzt', () => {
+    const u = umgebung();
+    const g = { id: 'x', titel: 'Mega-Stalobor-ex', titelEn: 'Mega Excadrill ex' };
+    assert.match(u.mc._buehneKopf(g, 'de'), /<h4 data-ohne-namen>[^<]*Mega-Stalobor-ex</);
+    assert.match(u.mc._buehneKopf(g, 'en'), /<h4 data-ohne-namen>[^<]*Mega Excadrill ex</);
+    const w = wurzelMit('<h4 data-ohne-namen>Mega-Stalobor-ex</h4><p>Mega-Stalobor-ex</p>');
+    u.mc._namenAngleichen(w, { 'Mega Excadrill ex': 'Mega-Stalobor-ex' });
+    assert.strictEqual(w.querySelector('h4').textContent, 'Mega-Stalobor-ex');
+    assert.match(w.querySelector('p').textContent, /Mega Excadrill ex/);
+});
+
+test('CSS: der Body ist kein eigener Scrollbehaelter, sonst klebt der DE|EN-Kopf nicht', () => {
+    const css = fs.readFileSync(path.join(WURZEL, 'css', 'styles.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+    const body = css.match(/\n\s*body \{[^}]*font-family[^}]*\}/)[0];
+    assert.match(body, /overflow-x:\s*hidden;\s*overflow-x:\s*clip;/);
+});

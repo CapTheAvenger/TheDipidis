@@ -2221,7 +2221,7 @@ function updateWishlistUI(searchFilter = '', setFilter = '') {
             <div class="wunsch-name">${safeNameHtml}</div>
             <div class="wunsch-set">${safeSetHtml} ${safeNumberHtml}</div>
             <div class="wunsch-preis">${cmUrl
-              ? `<a href="${safeCmUrl}" target="_blank" rel="noopener noreferrer" class="wunsch-trend" title="View on Cardmarket">${priceDisplay}</a>${priceTrustBadge(card, cmUrl)}`
+              ? `<a href="${safeCmUrl}" target="_blank" rel="noopener noreferrer" class="wunsch-trend" title="${getLang() === 'de' ? 'Auf Cardmarket ansehen' : 'View on Cardmarket'}">${priceDisplay}</a>${priceTrustBadge(card, cmUrl)}`
               : `<span class="wunsch-trend ohne">${priceDisplay}</span>${priceTrustBadge(card, cmUrl)}`}${lowDisplay ? `<span class="wunsch-ab">${lowDisplay}</span>` : ''}</div>
             ${wunschMajorZeile(cardSet, cardNumber, wantedCount)}
             <div class="wunsch-ziel">
@@ -2259,7 +2259,7 @@ function updateWishlistUI(searchFilter = '', setFilter = '') {
     wishlistGrid.innerHTML = wishlistHtml.join('');
     wunschAnkerHalten(wishlistGrid, anker);
   } else if (searchFilter || setFilter || window.wunschNurMeta) {
-    wishlistGrid.innerHTML = getEmptyStateBoxHtml({ title: 'No cards found', description: 'No cards match your current filters.', icon: 'cards' });
+    wishlistGrid.innerHTML = getEmptyStateBoxHtml({ title: getLang() === 'de' ? 'Keine Karten gefunden' : 'No cards found', description: getLang() === 'de' ? 'Zu diesen Filtern passt keine Karte.' : 'No cards match your current filters.', icon: 'cards' });
   } else {
     wishlistGrid.innerHTML = getEmptyStateBoxHtml({ title: t('leer.wishlistTitle'), description: t('leer.wishlistDesc'), icon: 'pokeball' });
   }
@@ -2309,7 +2309,7 @@ function openWishlistGridModal() {
     </div>`;
   });
 
-  grid.innerHTML = html || '<p style="color: var(--ink-3);">No cards to display</p>';
+  grid.innerHTML = html || `<p style="color: var(--ink-3);">${t('ui.noCardsShow')}</p>`;
   modal.classList.add('show');
   if (window.HintergrundSperre) window.HintergrundSperre.sperren('wunschliste-bilder');
 }
@@ -3362,7 +3362,7 @@ function updateDecksUI(offenHalten) {
             </div>
           </div>
           <div class="my-deck-cards-grid">
-            ${cardsHtml || '<p style="color: var(--ink-3); padding: 20px; text-align: center;">No cards found</p>'}
+            ${cardsHtml || `<p style="color: var(--ink-3); padding: 20px; text-align: center;">${getLang() === 'de' ? 'Keine Karten gefunden' : 'No cards found'}</p>`}
           </div>
           ${_renderTechOptionsSection(deck, deckIndex, deckId)}
         </div>
@@ -3830,22 +3830,22 @@ function compareActiveDecks() {
   }).join('');
 
   modal.innerHTML = `
-    <div style="background:#1a1a2e;border-radius:14px;max-width:500px;width:100%;padding:24px;box-shadow:0 12px 40px rgba(0,0,0,0.35);color:var(--line);">
+    <div style="background:var(--surface-1);border-radius:14px;max-width:500px;width:100%;padding:24px;box-shadow:0 12px 40px rgba(0,0,0,0.35);color:var(--ink);">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
-        <h2 style="margin:0;font-size:1.2em;color:#4CAF50;">${isDE ? 'Gebaute Decks vergleichen' : 'Compare Built Decks'}</h2>
+        <h2 style="margin:0;font-size:1.2em;color:var(--ink);">${isDE ? 'Gebaute Decks vergleichen' : 'Compare Built Decks'}</h2>
         <button onclick="this.closest('#compare-active-modal').remove()" style="background:none;border:none;color: var(--ink-3);font-size:24px;cursor:pointer;">✕</button>
       </div>
       <p style="color: var(--ink-3);font-size:0.9em;margin:0 0 16px;">${isDE ? 'Wähle 2 deiner gebauten Decks zum Vergleichen:' : 'Choose 2 of your built decks to compare:'}</p>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px;">
         <div>
           <label style="display:block;font-size:0.85em;color: var(--ink-3);margin-bottom:4px;">Deck A</label>
-          <select id="compare-active-a" style="width:100%;padding:10px;border-radius:8px;border:1px solid #444;background:#2a2a3e;color:var(--line);font-size:0.95em;">
+          <select id="compare-active-a" style="width:100%;padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--surface-2);color:var(--ink);font-size:0.95em;">
             ${options}
           </select>
         </div>
         <div>
           <label style="display:block;font-size:0.85em;color: var(--ink-3);margin-bottom:4px;">Deck B</label>
-          <select id="compare-active-b" style="width:100%;padding:10px;border-radius:8px;border:1px solid #444;background:#2a2a3e;color:var(--line);font-size:0.95em;">
+          <select id="compare-active-b" style="width:100%;padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--surface-2);color:var(--ink);font-size:0.95em;">
             ${options}
           </select>
         </div>
@@ -4559,7 +4559,9 @@ function getDeckFolders() {
 }
 
 async function createDeckFolder() {
-  const name = await showInputModal({ title: 'Create Folder', message: 'Enter folder name:', placeholder: 'Folder name' });
+  const name = await showInputModal(getLang() === 'de'
+    ? { title: 'Neuer Ordner', message: 'Name des Ordners:', placeholder: 'Ordnername' }
+    : { title: 'Create Folder', message: 'Enter folder name:', placeholder: 'Folder name' });
   if (!name || !name.trim()) return;
   const trimmed = name.trim();
   const existing = getDeckFolders();
@@ -4579,7 +4581,7 @@ async function moveDeckToFolder(deckIndex) {
   if (!user) return;
   
   const folder = await chooseDeckFolderWithCreate({
-    title: 'Move to Folder',
+    title: getLang() === 'de' ? 'In Ordner verschieben' : 'Move to Folder',
     currentFolder: deck.folder || '',
     includeNoFolder: true
   });
@@ -6696,7 +6698,7 @@ function updateTradelistUI(searchFilter = '', setFilter = '') {
               <span style="font-size: 0.75em; color: ${ownedCount > 0 ? '#4CAF50' : '#999'}; font-weight: 600;">\u2713 ${ownedCount}/${maxLabel}</span>
             </div>
             ${cmUrl
-              ? `<a href="${safeCmUrl}" target="_blank" rel="noopener noreferrer" style="display: inline-block; margin-top: 4px; padding: 3px 8px; background: linear-gradient(135deg, var(--solid-ok), #1b8044); color: white; border-radius: 6px; font-size: 0.78em; font-weight: 600; text-decoration: none; box-shadow: 0 1px 4px rgba(0,0,0,0.15);" title="View on Cardmarket">${priceDisplay}</a>`
+              ? `<a href="${safeCmUrl}" target="_blank" rel="noopener noreferrer" style="display: inline-block; margin-top: 4px; padding: 3px 8px; background: linear-gradient(135deg, var(--solid-ok), #1b8044); color: white; border-radius: 6px; font-size: 0.78em; font-weight: 600; text-decoration: none; box-shadow: 0 1px 4px rgba(0,0,0,0.15);" title="${getLang() === 'de' ? 'Auf Cardmarket ansehen' : 'View on Cardmarket'}">${priceDisplay}</a>`
               : `<div style="font-size: 0.8em; color: var(--ink-3); margin-top: 4px;">${priceDisplay}</div>`}
             <div style="display: flex; align-items: center; gap: 4px; margin-top: 4px;">
               <span style="font-size: 0.72em; color: var(--tint-ok-ink); font-weight: 600;">ca</span>
@@ -6726,7 +6728,7 @@ function updateTradelistUI(searchFilter = '', setFilter = '') {
   if (tradelistHtml.length > 0) {
     tradelistGrid.innerHTML = tradelistHtml.join('');
   } else if (searchFilter || setFilter) {
-    tradelistGrid.innerHTML = getEmptyStateBoxHtml({ title: 'No cards found', description: 'No cards match your current filters.', icon: 'cards' });
+    tradelistGrid.innerHTML = getEmptyStateBoxHtml({ title: getLang() === 'de' ? 'Keine Karten gefunden' : 'No cards found', description: getLang() === 'de' ? 'Zu diesen Filtern passt keine Karte.' : 'No cards match your current filters.', icon: 'cards' });
   } else {
     tradelistGrid.innerHTML = getEmptyStateBoxHtml({ title: t('leer.tradelistTitle'), description: t('leer.tradelistDesc'), icon: 'pokeball' });
   }
@@ -6768,7 +6770,7 @@ function openTradelistGridModal() {
       ${minPriceStrip}
     </div>`;
   });
-  grid.innerHTML = html || '<p style="color: var(--ink-3);">No cards to display</p>';
+  grid.innerHTML = html || `<p style="color: var(--ink-3);">${t('ui.noCardsShow')}</p>`;
   modal.classList.add('show');
   if (window.HintergrundSperre) window.HintergrundSperre.sperren('tauschliste-bilder');
 }

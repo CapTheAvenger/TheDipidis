@@ -16,7 +16,7 @@ function pruefe(nav, mob, mc) {
   assert.ok(n.length > nav.length * 0.3 && m.length > mob.length * 0.3, 'Ausschneiden hat zu viel entfernt');
   const tab = n.match(/\.ds-tabbar-btn \{ font-size: (\d+)px; letter-spacing: ([\d.]+)em;/);
   assert.ok(tab, 'Tableiste: Schrift/Laufweite fehlt');
-  assert.ok(+tab[1] >= 10, 'Schriftboden 10 px');
+  assert.ok(+tab[1] >= 11, 'Schriftboden 11 px (WZ-31)');
   assert.ok(+tab[2] <= 0.05, 'Laufweite eng');
   assert.match(m, /#past-meta \.control-row \{ width: 100%/);
   assert.match(m, /@media \(max-width: 340px\) \{\s*#city-league\.fs-scale \.city-league-info-table-header \{[^}]*white-space: normal !important/);
@@ -26,7 +26,7 @@ function pruefe(nav, mob, mc) {
 describe('UI-151 Handy-Feinschliff', () => {
   it('Regeln stehen', () => pruefe(NAV, MOB, MC));
   it('Verfaelschungsprobe: jede entfernte Regel faellt auf', () => {
-    assert.throws(() => pruefe(NAV.replace('letter-spacing: .04em', 'letter-spacing: .09em'), MOB, MC));
+    assert.throws(() => pruefe(NAV.replace('letter-spacing: 0em', 'letter-spacing: .09em'), MOB, MC));
     assert.throws(() => pruefe(NAV, MOB.replace('#past-meta .control-row { width: 100%', '#past-meta .control-row { x: 1'), MC));
     assert.throws(() => pruefe(NAV, MOB.replace('white-space: normal !important; overflow-wrap', 'overflow-wrap'), MC));
     assert.throws(() => pruefe(NAV, MOB, MC.replace('overflow-wrap: anywhere; /* UI-151', '/* UI-151')));

@@ -2670,7 +2670,9 @@
             color: white;
             text-decoration: none;
             transition: transform 0.12s ease, filter 0.12s ease;
-            white-space: nowrap;
+            /* VP-46: „Zum Proxy-Drucker hinzufügen“ ragte aus dem 200-px-Knopf */
+            white-space: normal;
+            line-height: 1.2;
         }
         .sc-action-btn:hover { transform: scale(1.05); filter: brightness(1.15); }
         .sc-action-btn:active { transform: scale(0.97); }

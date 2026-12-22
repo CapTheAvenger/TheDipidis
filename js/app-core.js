@@ -505,6 +505,31 @@ const BASE_PATH = './data/';
             document.addEventListener('keydown', _hilfeTastenZuhoerer, true);
         }
 
+        /* VP-43 (22.12.2026): diese Fenster hatten keinen Escape-Weg. Alle
+         * schliessen beim Klick auf ihren Hintergrund; Escape loest genau
+         * diesen Klick aus. Nur das oberste Fenster: gemessen am Element in
+         * der Bildmitte, sonst schloesse Escape in einer Rueckfrage das
+         * Fenster darunter gleich mit. */
+        const FENSTER_MIT_ESCAPE = ['drawSimulatorModal', 'shareImageModal', 'imageViewModal',
+            'wishlistGridModal', 'wishlistCardmarketModal', 'tradelistGridModal', 'bjEditEntryModal',
+            'metaBinderDroppedModal', 'deckCompareModal', 'compare-active-modal', 'deck-compare-source-modal'];
+
+        function oberstesFensterMitEscape() {
+            if (typeof document.elementFromPoint !== 'function') return null;
+            const mitte = document.elementFromPoint(window.innerWidth / 2, window.innerHeight / 2);
+            if (!mitte || !mitte.closest) return null;
+            return mitte.closest(FENSTER_MIT_ESCAPE.map((id) => '#' + id).join(','));
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key !== 'Escape' || e.defaultPrevented) return;
+            const fenster = oberstesFensterMitEscape();
+            if (!fenster) return;
+            e.preventDefault();
+            e.stopImmediatePropagation();
+            fenster.click();
+        });
+
         function closeHelpModal() {
             const modal = document.getElementById('helpModal');
             if (modal) modal.classList.remove('active');

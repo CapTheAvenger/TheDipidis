@@ -3540,7 +3540,7 @@ if (typeof window.addEventListener === 'function') {
                 }
 
                 const safeName = (title || 'deck').replace(/[^a-zA-Z0-9äöüÄÖÜß _-]/g, '').replace(/\s+/g, '_');
-                const fileName = `${safeName}_${new Date().toISOString().slice(0,10)}.png`;
+                const fileName = `${safeName}_${heuteOrt()}.png`;
                 const file = new File([blob], fileName, { type: 'image/png' });
 
                 // Mobile: native Share API → opens the OS share sheet
@@ -3677,7 +3677,7 @@ if (typeof window.addEventListener === 'function') {
                 return;
             }
             const safeName = (_shareImageTitle || 'deck').replace(/[^a-zA-Z0-9äöüÄÖÜß _-]/g, '').replace(/\s+/g, '_');
-            const fileName = `${safeName}_${new Date().toISOString().slice(0,10)}.png`;
+            const fileName = `${safeName}_${heuteOrt()}.png`;
             const url = URL.createObjectURL(_shareImageBlob);
             const a = document.createElement('a');
             a.href = url;
@@ -3695,7 +3695,7 @@ if (typeof window.addEventListener === 'function') {
                 return;
             }
             const safeName = (_shareImageTitle || 'deck').replace(/[^a-zA-Z0-9äöüÄÖÜß _-]/g, '').replace(/\s+/g, '_');
-            const fileName = `${safeName}_${new Date().toISOString().slice(0,10)}.png`;
+            const fileName = `${safeName}_${heuteOrt()}.png`;
             const file = new File([_shareImageBlob], fileName, { type: 'image/png' });
             try {
                 await navigator.share({ files: [file], title: _shareImageTitle || 'Deck' });

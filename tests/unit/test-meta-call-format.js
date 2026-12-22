@@ -395,6 +395,8 @@ describe('Day-2-Abzeichen: aufgefuellte Zeilen zaehlen nicht mit', () => {
     function fahre(wahrscheinlichkeiten) {
         const rumpf = `
             const evaluated = probs.map((p, i) => ({ name: 'D' + i, day2Prob: p }));
+            const _day2SchrumpfCache = new Map();
+            const _empfehlbar = (liste) => liste.slice();
             const day2Eligible = new Set(evaluated.map(e => e.name));
             const normalize = (s) => s;
             ${block}

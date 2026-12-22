@@ -1,3 +1,12 @@
+// VP-49 (22.12.2026): der Kalendertag, den der Nutzer sieht. toISOString()
+// rechnet in UTC, dadurch stand nach Mitternacht der Vortag im Dateinamen.
+function heuteOrt(d) {
+    const x = d || new Date();
+    return x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0')
+        + '-' + String(x.getDate()).padStart(2, '0');
+}
+window.heuteOrt = heuteOrt;
+
 // --- Bulk expose all utility functions to window (for non-module environments) ---
 (function() {
     const utils = [

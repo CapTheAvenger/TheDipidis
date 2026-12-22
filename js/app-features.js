@@ -31,14 +31,14 @@
             // Load saved decks into dropdown
             const savedDeckSelect = document.getElementById('savedDeckSelect');
             if (savedDeckSelect) {
-                savedDeckSelect.innerHTML = '<option value="">-- Select a saved deck --</option>';
+                savedDeckSelect.innerHTML = '<option value="">' + escapeHtml(t('compare.selectDefault')) + '</option>';
                 
                 if (window.userDecks && window.userDecks.length > 0) {
                     window.userDecks.forEach(deck => {
                         const totalCards = deck.totalCards || Object.values(deck.cards || {}).reduce((sum, count) => sum + count, 0);
                         const option = document.createElement('option');
                         option.value = deck.id;
-                        option.textContent = `${deck.name} (${totalCards} cards - ${deck.archetype || 'Custom'})`;
+                        option.textContent = `${deck.name} (${totalCards} ${getLang() === 'de' ? 'Karten' : 'cards'} · ${deck.archetype || 'Custom'})`;
                         savedDeckSelect.appendChild(option);
                     });
                 } else {
@@ -330,28 +330,28 @@
                 <div id="deckCompareContent">
                 <div style="background: linear-gradient(135deg, var(--solid-info) 0%, #764ba2 100%); padding: 12px 16px; border-radius: 10px; margin-bottom: 12px; color: white;">
                     <div style="display:flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;">
-                        <h3 style="margin: 0; font-size: 1.1em;">${oldDeckName} vs Current Deck</h3>
+                        <h3 style="margin: 0; font-size: 1.1em;">${oldDeckName} vs ${t('compare.currentDeck')}</h3>
                         <div style="display: flex; gap: 6px;">
-                            <button onclick="openCompareScreenshotModal()" style="border: none; border-radius: 6px; padding: 6px 10px; background: rgba(255,255,255,0.25); color: white; font-weight: 600; cursor: pointer; font-size: 0.85em;" title="Screenshot for sharing">Share</button>
-                            <button onclick="addComparisonNewCardsToProxy()" style="border: none; border-radius: 6px; padding: 6px 10px; background: var(--solid-bad); color: white; font-weight: 600; cursor: pointer; font-size: 0.85em;">Proxy: New Cards</button>
+                            <button onclick="openCompareScreenshotModal()" style="border: none; border-radius: 6px; padding: 6px 10px; background: rgba(255,255,255,0.25); color: white; font-weight: 600; cursor: pointer; font-size: 0.85em;" title="${escapeHtml(t('compare.shareTitle'))}">${t('compare.share')}</button>
+                            <button onclick="addComparisonNewCardsToProxy()" style="border: none; border-radius: 6px; padding: 6px 10px; background: var(--solid-bad); color: white; font-weight: 600; cursor: pointer; font-size: 0.85em;">${t('compare.proxyNew')}</button>
                         </div>
                     </div>
                     <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 10px;">
                         <div style="background: rgba(255,255,255,0.2); padding: 6px; border-radius: 6px; text-align: center;">
                             <div style="font-size: 1.5em; font-weight: bold;">${removed.length}</div>
-                            <div style="font-size: 0.75em; opacity: 0.9;">Removed</div>
+                            <div style="font-size: 0.75em; opacity: 0.9;">${t('compare.removed')}</div>
                         </div>
                         <div style="background: rgba(255,255,255,0.2); padding: 6px; border-radius: 6px; text-align: center;">
                             <div style="font-size: 1.5em; font-weight: bold;">${added.length}</div>
-                            <div style="font-size: 0.75em; opacity: 0.9;">🆕 Added</div>
+                            <div style="font-size: 0.75em; opacity: 0.9;">${t('compare.added')}</div>
                         </div>
                         <div style="background: rgba(255,255,255,0.2); padding: 6px; border-radius: 6px; text-align: center;">
                             <div style="font-size: 1.5em; font-weight: bold;">${changed.length}</div>
-                            <div style="font-size: 0.75em; opacity: 0.9;">Changed</div>
+                            <div style="font-size: 0.75em; opacity: 0.9;">${t('compare.changed')}</div>
                         </div>
                         <div style="background: rgba(255,255,255,0.2); padding: 6px; border-radius: 6px; text-align: center;">
                             <div style="font-size: 1.5em; font-weight: bold;">${unchanged.length}</div>
-                            <div style="font-size: 0.75em; opacity: 0.9;">Same</div>
+                            <div style="font-size: 0.75em; opacity: 0.9;">${t('compare.unchanged')}</div>
                         </div>
                     </div>
                 </div>
@@ -359,10 +359,10 @@
             
             // Display cards grouped by change type (compact layout)
             const groups = [
-                { type: 'removed', title: 'Removed', color: '#e74c3c', cards: removed },
-                { type: 'new', title: '🆕 Added', color: '#27ae60', cards: added },
-                { type: 'changed', title: 'Changed', color: '#f39c12', cards: changed },
-                { type: 'unchanged', title: 'Unchanged', color: '#95a5a6', cards: unchanged }
+                { type: 'removed', title: t('compare.removed'), color: '#e74c3c', cards: removed },
+                { type: 'new', title: t('compare.added'), color: '#27ae60', cards: added },
+                { type: 'changed', title: t('compare.changed'), color: '#f39c12', cards: changed },
+                { type: 'unchanged', title: t('compare.unchanged'), color: '#95a5a6', cards: unchanged }
             ];
             
             groups.forEach(group => {
@@ -464,10 +464,10 @@
         /** Build a canvas image from comparison data (no html2canvas needed) */
         async function _buildCompareCanvas(allCards) {
             const groups = [
-                { type: 'removed', title: 'Removed', color: '#e74c3c', cards: allCards.filter(c => c.changeType === 'removed') },
-                { type: 'new', title: '🆕 Added', color: '#27ae60', cards: allCards.filter(c => c.changeType === 'new') },
-                { type: 'changed', title: 'Changed', color: '#f39c12', cards: allCards.filter(c => c.changeType === 'changed') },
-                { type: 'unchanged', title: 'Unchanged', color: '#95a5a6', cards: allCards.filter(c => c.changeType === 'unchanged') }
+                { type: 'removed', title: t('compare.removed'), color: '#e74c3c', cards: allCards.filter(c => c.changeType === 'removed') },
+                { type: 'new', title: t('compare.added'), color: '#27ae60', cards: allCards.filter(c => c.changeType === 'new') },
+                { type: 'changed', title: t('compare.changed'), color: '#f39c12', cards: allCards.filter(c => c.changeType === 'changed') },
+                { type: 'unchanged', title: t('compare.unchanged'), color: '#95a5a6', cards: allCards.filter(c => c.changeType === 'unchanged') }
             ].filter(g => g.cards.length > 0);
 
             const COLS = 6;
@@ -749,34 +749,34 @@
                 <div style="background: linear-gradient(135deg, var(--solid-info) 0%, #764ba2 100%); padding: 12px 16px; border-radius: 10px; margin-bottom: 12px; color: white;">
                     <div style="display:flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;">
                         <h3 style="margin: 0; font-size: 1.1em;">Deck A vs Deck B</h3>
-                        <button onclick="openCompareScreenshotModal()" style="border: none; border-radius: 6px; padding: 6px 10px; background: rgba(255,255,255,0.25); color: white; font-weight: 600; cursor: pointer; font-size: 0.85em;" title="Screenshot for sharing">Share</button>
+                        <button onclick="openCompareScreenshotModal()" style="border: none; border-radius: 6px; padding: 6px 10px; background: rgba(255,255,255,0.25); color: white; font-weight: 600; cursor: pointer; font-size: 0.85em;" title="${escapeHtml(t('compare.shareTitle'))}">${t('compare.share')}</button>
                     </div>
                     <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 10px;">
                         <div style="background: rgba(255,255,255,0.2); padding: 6px; border-radius: 6px; text-align: center;">
                             <div style="font-size: 1.5em; font-weight: bold;">${removed.length}</div>
-                            <div style="font-size: 0.75em; opacity: 0.9;">Removed</div>
+                            <div style="font-size: 0.75em; opacity: 0.9;">${t('compare.removed')}</div>
                         </div>
                         <div style="background: rgba(255,255,255,0.2); padding: 6px; border-radius: 6px; text-align: center;">
                             <div style="font-size: 1.5em; font-weight: bold;">${added.length}</div>
-                            <div style="font-size: 0.75em; opacity: 0.9;">🆕 Added</div>
+                            <div style="font-size: 0.75em; opacity: 0.9;">${t('compare.added')}</div>
                         </div>
                         <div style="background: rgba(255,255,255,0.2); padding: 6px; border-radius: 6px; text-align: center;">
                             <div style="font-size: 1.5em; font-weight: bold;">${changed.length}</div>
-                            <div style="font-size: 0.75em; opacity: 0.9;">Changed</div>
+                            <div style="font-size: 0.75em; opacity: 0.9;">${t('compare.changed')}</div>
                         </div>
                         <div style="background: rgba(255,255,255,0.2); padding: 6px; border-radius: 6px; text-align: center;">
                             <div style="font-size: 1.5em; font-weight: bold;">${unchanged.length}</div>
-                            <div style="font-size: 0.75em; opacity: 0.9;">Same</div>
+                            <div style="font-size: 0.75em; opacity: 0.9;">${t('compare.unchanged')}</div>
                         </div>
                     </div>
                 </div>
             `;
 
             const groups = [
-                { type: 'removed', title: 'Removed', color: '#e74c3c', cards: removed },
-                { type: 'new', title: '🆕 Added', color: '#27ae60', cards: added },
-                { type: 'changed', title: 'Changed', color: '#f39c12', cards: changed },
-                { type: 'unchanged', title: 'Unchanged', color: '#95a5a6', cards: unchanged }
+                { type: 'removed', title: t('compare.removed'), color: '#e74c3c', cards: removed },
+                { type: 'new', title: t('compare.added'), color: '#27ae60', cards: added },
+                { type: 'changed', title: t('compare.changed'), color: '#f39c12', cards: changed },
+                { type: 'unchanged', title: t('compare.unchanged'), color: '#95a5a6', cards: unchanged }
             ];
 
             groups.forEach(group => {

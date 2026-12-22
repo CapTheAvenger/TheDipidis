@@ -56,7 +56,7 @@ describe('FE-134: nur Online-Listen mit positiver Bilanz', () => {
         assert.equal(M._internals.ausgelasseneOnlineZeilen(), 0, 'das ist die Zahl ohne Feldgroesse, ein anderer Grund');
     });
     it('der Hinweis neben der Datenbasis sagt es', () => {
-        assert.match(M.datenbasisHinweis({ n_lists: 5, n_online: 3 }, 'de'), /mehr Siegen als Niederlagen/);
-        assert.doesNotMatch(M.datenbasisHinweis({ n_lists: 5, n_online: 0 }, 'de'), /mehr Siegen/);
+        assert.match(M.datenbasisHinweis({ n_lists: 5, n_online: 3 }, 'de'), /mehr Wins als Losses/);
+        assert.doesNotMatch(M.datenbasisHinweis({ n_lists: 5, n_online: 0 }, 'de'), /mehr Wins/);
     });
 });

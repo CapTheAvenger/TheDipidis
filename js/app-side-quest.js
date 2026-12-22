@@ -1545,7 +1545,7 @@
             team_name: (name || '').trim() || auto || 'Eigenes Team',
             tournament: '', trainer: '',
             regulation: CURRENT_REG,
-            date_shared: new Date().toISOString().slice(0, 10),
+            date_shared: heuteOrt(),
             pokemon: mons,
             strategy: [],
         };

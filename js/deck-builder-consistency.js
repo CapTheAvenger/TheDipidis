@@ -2323,8 +2323,8 @@
     if (de) {
       let t = online > 0
         ? `Gemischte Grundlage: ${zahl(online)} der ${nL} Listen kommen aus `
-          + 'Online-Turnieren; dort zaehlen nur Listen mit mehr Siegen als '
-          + 'Niederlagen. '
+          + 'Online-Turnieren; dort zaehlen nur Listen mit mehr Wins als '
+          + 'Losses. '
           + 'Der Rest kommt von limitlesstcg.com, das Decklisten erst ab '
           + 'Day 2 zeigt'
         : 'Limitless veroeffentlicht Decklisten erst ab Day 2. Der Bau steht '

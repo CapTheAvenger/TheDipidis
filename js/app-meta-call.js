@@ -16188,7 +16188,7 @@ window.MetaCall = (function () {
     if (inp) inp.value = name;
     const ul = document.getElementById('mc-my-deck-vorschlaege');
     if (ul) ul.hidden = true;
-    if (name !== _settings.myDeck) _onMyDeck(name);
+    if (name !== _settings.myDeck || _deckVorschau) _onMyDeck(name);
   }
 
   function _myDeckTaste(ev) {
@@ -16285,7 +16285,7 @@ window.MetaCall = (function () {
     const list = _shareList || [];
     const match = list.find(d => d.name === trimmed)
                || list.find(d => d.name.toLowerCase() === trimmed.toLowerCase());
-    if (match && match.name !== _settings.myDeck) {
+    if (match && (match.name !== _settings.myDeck || _deckVorschau)) {
       _onMyDeck(match.name);
       return;
     }

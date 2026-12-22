@@ -92,7 +92,12 @@
                 return k;
             };
             const kann = function (passt) { return stapel.some(function (k) { return k.ziel >= 0 && passt(k) && fehlt(k.ziel); }); };
-            const aufHand = function (art) { return hand.findIndex(function (k) { return k.such === art; }); };
+            // Eine Suchkarte, die selbst gesucht ist, bleibt liegen, solange es die einzige auf der Hand ist.
+            const aufHand = function (art) {
+                return hand.findIndex(function (k, i) {
+                    return k.such === art && (k.ziel < 0 || hand.some(function (l, j) { return j !== i && l.ziel === k.ziel; }));
+                });
+            };
 
             let supporterZug = 0;
             const spiele = function (zug) {

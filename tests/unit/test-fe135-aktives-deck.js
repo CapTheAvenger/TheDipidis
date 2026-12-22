@@ -110,3 +110,77 @@ test('die Sammlung wird erst nach erfolgreich geschriebener Box erhoeht', () => 
     assert.ok(fn.indexOf('if (!ok)') > fn.indexOf('await deckSchreiben('), 'Fehlschlag wird geprueft');
     assert.ok(fn.indexOf('sammlungDazu(') > fn.indexOf('if (!ok)'), 'erst danach zaehlt die Sammlung hoch');
 });
+
+test('herausgenommene Proxys fehlen im Aktiven Deck genauso wie Originale', () => {
+    let { box } = L.aktivesDeckSetzen(leer(), [{ eintrag: A, n: 3 }], 'proxy', null, TAG);
+    box = L.statusSetzen(box, A.id, 'fehlt');
+    assert.deepEqual([L.aktivStand(box).proxy, L.aktivStand(box).fehlt], [0, 3]);
+    assert.equal(L.aktivStand(Object.assign({}, box, { karten: [] })).fehlt, 3, 'auch, wenn die Karte ganz weg ist');
+});
+
+/* Die Oberflaeche mit Ersatzkonto: die Wege, an denen Karten doppelt oder verloren gehen koennen. */
+function seite(opt) {
+    const vm = require('node:vm');
+    const o = Object.assign({ sammlung: {}, tausch: {}, box: null, schreiben: [] }, opt);
+    const db = { A, A2, B };
+    const el = {};
+    const knoten = () => ({ classList: { add() {}, remove() {}, contains: () => false }, style: {}, setAttribute() {}, addEventListener() {}, appendChild() {},
+        querySelector: () => inhalt, querySelectorAll: () => [], innerHTML: '', textContent: '' });
+    const inhalt = knoten();
+    el.abxListe = { value: o.liste };
+    const geschrieben = [];
+    const ctx = { console: { log() {}, warn() {}, error() {} }, Map, Set, Promise, Date, JSON, setTimeout, clearTimeout, URL,
+        localStorage: { getItem: () => null, setItem() {} },
+        getCanonicalCardRecord: (s, n) => { const k = Object.values(db).find((x) => x.set === s && x.number === n); return k ? { name: k.name, name_en: k.name, set: s, number: n, rarity: 'Uncommon' } : null; },
+        getInternationalPrintsForCard: (s, n) => (s === 'ASC' || s === 'SFA' ? [A, A2] : [B]).map((k) => ({ set: k.set, number: k.number })),
+        document: { getElementById: (id) => (id === 'abxVertDialog' ? (el[id] = el[id] || null) : el[id] || null), createElement: () => (el.abxVertDialog = knoten()), body: knoten(),
+            addEventListener() {}, querySelector: () => null, querySelectorAll: () => [] },
+        fetch: async () => ({ ok: false }), t: (k) => k };
+    ctx.window = ctx;
+    ctx.allCardsDatabase = [1];
+    ctx.auth = { currentUser: { uid: 'U' } };
+    const box = Object.assign({ id: 'b1', name: 'ZZ-TEST', eigen: true, archetyp: 'eigen', karten: [] }, o.box || {});
+    ctx.db = { collection: () => ({ doc: () => ({ collection: () => ({ get: async () => ({ docs: [{ id: 'b1', data: () => JSON.parse(JSON.stringify(box)) }] }),
+        doc: () => ({ set: async (d) => { const f = o.schreiben.shift(); if (f) await f(); geschrieben.push(d); } }) }) }) }) };
+    ctx.userCollectionCounts = new Map(Object.entries(o.sammlung));
+    ctx.userCollectionReverseCounts = new Map(); ctx.userCollectionVariantCounts = new Map();
+    ctx.userTradelist = new Set(Object.keys(o.tausch)); ctx.userTradelistCounts = new Map(Object.entries(o.tausch));
+    ctx.sammlungZahlSetzen = (k, n) => { ctx.userCollectionCounts.set(k, n); return true; };
+    ctx.tauschlisteSetzen = async (id, n) => { ctx.userTradelistCounts.set(id, n); return true; };
+    vm.createContext(ctx);
+    vm.runInContext(fs.readFileSync(path.join(__dirname, '../../js/archetyp-box.js'), 'utf8'), ctx);
+    return { ctx, AB: ctx.ArchetypBox, geschrieben, inhalt };
+}
+const NS = 'Night Stretcher|ASC|196';
+const mitOriginal = (n) => ({ karten: [Object.assign({}, A, { status: 'original', gefordert: n, manuell: true, drucke: [{ id: A.id, set: 'ASC', number: '196', n }] })] });
+
+test('Aus Sammlung: Kopien, die schon in dieser Box liegen, werden nicht noch einmal angeboten', async () => {
+    const s = seite({ liste: '4 Night Stretcher ASC 196', sammlung: { [NS]: 2 }, box: mitOriginal(2) });
+    await s.AB.boxenLaden();
+    await s.AB.deckEinlegen('sammlung');
+    await s.AB.deckFertig();
+    const k = s.geschrieben[0].karten[0];
+    assert.equal(k.drucke.reduce((a, d) => a + d.n, 0), 2, 'nicht mehr Originale als Besitz');
+    assert.equal(s.geschrieben[0].aktiv.karten[0].proxy, 2);
+});
+
+test('scheitert das Speichern, legt der zweite Versuch nichts doppelt hinein', async () => {
+    const s = seite({ liste: '2 Night Stretcher ASC 196', schreiben: [async () => { throw new Error('offline'); }] });
+    await s.AB.boxenLaden();
+    await s.AB.deckEinlegen('aufnehmen');
+    await s.AB.deckFertig();
+    assert.equal(s.ctx.userCollectionCounts.size, 0, 'ohne Box auch keine Sammlung');
+    await s.AB.deckFertig();
+    assert.equal(s.geschrieben[0].karten[0].drucke[0].n, 2);
+    assert.equal(s.ctx.userCollectionCounts.get(NS), 2);
+});
+
+test('langsames Speichern leert die Tauschliste nicht', async () => {
+    const s = seite({ liste: '2 Night Stretcher ASC 196', sammlung: { [NS]: 2 }, tausch: { [NS]: 2 }, schreiben: [() => new Promise((r) => setTimeout(r, 1900))] });
+    await s.AB.boxenLaden();
+    await s.AB.deckEinlegen('aufnehmen');
+    await s.AB.deckFertig();
+    await new Promise((r) => setTimeout(r, 1700));
+    assert.equal(s.ctx.userCollectionCounts.get(NS), 4);
+    assert.equal(s.ctx.userTradelistCounts.get(NS), 2);
+});

@@ -66,6 +66,7 @@ service cloud.firestore {
       allow get:  if true;
       allow list: if false;
       allow create: if shareId.size() <= 24
+        && !exists(/databases/$(database)/documents/shared_decks/$(shareId)/besitz/konto)
         && request.resource.data.keys().hasOnly(['deck', 'order', 'archetype', 'source', 'timestamp'])
         && request.resource.data.deck is map
         && request.resource.data.deck.size() <= 120;
@@ -83,7 +84,9 @@ service cloud.firestore {
       allow update: if false;
 
       match /besitz/{eintrag} {
-        allow get, list, update: if false;
+        // Bleibt nach dem Loeschen stehen: unter einer geloeschten Adresse kann niemand
+        // (auch nicht ohne Anmeldung) ein anderes Deck unterschieben.
+        allow get, list, update, delete: if false;
         // Nur zusammen mit dem Link selbst (ein Batch): wer eine fremde Kennung
         // kennt, kann sich nicht nachtraeglich zum Besitzer machen.
         allow create: if request.auth != null
@@ -92,7 +95,6 @@ service cloud.firestore {
           && request.resource.data.uid == request.auth.uid
           && !exists(/databases/$(database)/documents/shared_decks/$(shareId))
           && existsAfter(/databases/$(database)/documents/shared_decks/$(shareId));
-        allow delete: if request.auth != null && resource.data.uid == request.auth.uid;
       }
     }
 

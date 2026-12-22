@@ -103,3 +103,10 @@ test('jede Suchkarte steht mit Set und Nummer in der Kartendatenbank und ist der
     });
     assert.equal(Object.keys(NAMEN).length, Object.keys(K.SUCHKARTEN).length);
 });
+
+test('eine gesuchte Suchkarte wird nicht weggespielt: mit Suchkarten nie schlechter als nur gezogen', () => {
+    const d = deck([['Start', 12, BASIS], ['Ball', 1, { such: 'ultraball' }], ['Drag', 4, { pokemon: true, regelbox: true, hp: 320 }]]);
+    const ohne = lauf(d, ['Ball', 'Drag'], { iterationen: 40000 });
+    const mit = lauf(d, ['Ball', 'Drag'], { iterationen: 40000, suchkarten: true });
+    assert.ok(mit[3] > ohne[3] - 0.6, mit[3] + ' statt mindestens ' + ohne[3]);
+});

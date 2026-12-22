@@ -1156,7 +1156,7 @@
             try {
                 const b = window.db.batch();
                 b.delete(link);
-                b.delete(link.collection('besitz').doc('konto'));
+                // besitz/konto bleibt stehen: so kann niemand unter der alten Adresse etwas Neues anlegen.
                 b.delete(window.db.collection('users').doc(user.uid).collection('geteilteDecks').doc(shareId));
                 await b.commit();
                 geteilteDecks.forEach((id, inhalt) => { if (id === shareId) geteilteDecks.delete(inhalt); });

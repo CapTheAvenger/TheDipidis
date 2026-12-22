@@ -936,7 +936,9 @@
             }
             const jetzt = neu.karten.find(function (x) { return x.id === k.id; });
             aktiv.push({ id: g.eintrag.id, refs: g.eintrag.refs || [], name: g.eintrag.name, set: g.eintrag.set, number: g.eintrag.number,
-                typ: g.eintrag.typ || '', n: n, proxy: Math.max(0, n - drinOriginal(jetzt)) });
+                typ: g.eintrag.typ || '', n: n,
+                // Nur Proxys, die nicht als „Proxy drin“ in der Box stehen — die zaehlt aktivStand dort selbst.
+                proxy: Math.max(0, n - drinOriginal(jetzt) - (jetzt && jetzt.status === 'proxy' ? drin(jetzt) : 0)) });
         });
         neu.aktiv = { stand: heute, karten: aktiv };
         return { box: neu, hinzu: erg.hinzu, erhoeht: erg.erhoeht, schon: erg.schon };
@@ -951,7 +953,7 @@
             const k = (box.karten || []).find(function (x) { return gleicheKarte(x, z); });
             const n = anzahlBegrenzen(z.n);
             const original = Math.min(n, drinOriginal(k));
-            const alsProxy = Math.max(nullBis(z.proxy), k && k.status === 'proxy' ? drin(k) : 0);
+            const alsProxy = nullBis(z.proxy) + (k && k.status === 'proxy' ? drin(k) : 0);
             const proxy = Math.min(n - original, alsProxy);
             aus.gesamt += n; aus.original += original; aus.proxy += proxy; aus.fehlt += n - original - proxy;
             aus.zeilen.push({ karte: z, n: n, original: original, proxy: proxy, fehlt: n - original - proxy });
@@ -961,7 +963,8 @@
 
     /**
      * Vorschlag fuer „Aus Sammlung“: brauche Kopien, Fassungen in der Reihenfolge
-     * [{ id, key, besitz, frei }]. Zuerst freie Kopien (nicht in anderen Boxen),
+     * [{ id, key, besitz, frei }] (besitz = ohne die Kopien, die schon in DIESER Box
+     * liegen). Zuerst freie Kopien (nicht in anderen Boxen),
      * dann der Rest; nie mehr, als die Sammlung hat. Liefert Mengen je Fassung.
      */
     function sammlungVorschlag(brauche, fassungen) {
@@ -4473,11 +4476,14 @@
     }
     let tauschTakt = null;
     let tauschLaeuft = false;
+    let tauschPause = false;
     function tauschNachPackenPlanen() {
         clearTimeout(tauschTakt);
         tauschTakt = setTimeout(tauschNachPacken, 1500);
     }
     async function tauschNachPacken() {
+        // Waehrend „In Sammlung aufnehmen“ laeuft, fehlen die neuen Karten noch in der Sammlung.
+        if (tauschPause) { tauschNachPackenPlanen(); return; }
         if (tauschLaeuft || sammlungOhneAnmeldung() || typeof window.tauschlisteSetzen !== 'function') return;
         // Ohne geladene Sammlung wuerde alles als „nicht frei“ gelten — dann nichts tun.
         if (!(window.userCollectionCounts instanceof Map) || !window.userCollectionCounts.size) return;
@@ -5316,7 +5322,12 @@
         const box = boxVon(liste.box.id) || liste.box;
         const erg = aktivesDeckSetzen(box, liste.aufgeloest, weg, wahl, heuteIso());
         erg.box.id = box.id;
-        if (!(await schreiben(erg.box))) return false;
+        if (!(await schreiben(erg.box))) {
+            // schreiben() hat die Box hier schon ersetzt: zurueck, sonst legt ein zweiter Versuch alles doppelt hinein.
+            const i = boxen.findIndex(function (b) { return b.id === box.id; });
+            if (i >= 0) { boxen[i] = box; boxenStand++; spiegelSchreiben(); }
+            return false;
+        }
         // Alles erkannt: das Feld klappt zu, die Kopfzeile sagt das Ergebnis.
         if (liste.unbekannt.length || liste.unlesbar.length || liste.abweichend.length) listeMerken(liste, erg);
         else letzteListe = null;
@@ -5336,6 +5347,7 @@
     function deckZeilen(liste, weg) {
         const box = boxVon(liste.box.id) || liste.box;
         const gepackt = gepacktJeTausch(boxen.concat([autoBox, autoBoxLegal, autoBoxRot].filter(Boolean)));
+        const hier = gepacktJeTausch([box]);   // was schon in dieser Box liegt, laesst sich nicht noch einmal hineinlegen
         return listeGruppieren(liste.aufgeloest).map(function (g) {
             const e = g.eintrag;
             const inBox = (box.karten || []).find(function (x) { return gleicheKarte(x, e); });
@@ -5343,7 +5355,8 @@
             const schon = Math.min(n, inBox ? drinOriginal(normiert(inBox)) : 0);
             const k = { id: e.id, set: e.set, number: e.number, name: e.name, bild: e.bild, drucke: [] };
             const drucke = druckeDerKarte(k);
-            const z = { id: e.id, eintrag: e, n: n, schon: schon, brauche: n - schon, drucke: drucke };
+            const z = { id: e.id, eintrag: e, n: n, schon: schon, brauche: n - schon, drucke: drucke,
+                proxyDrin: inBox && inBox.status === 'proxy' ? drin(normiert(inBox)) : 0 };
             if (weg === 'aufnehmen') {
                 z.wahl = z.brauche ? [{ druck: 0, key: '', n: z.brauche }] : [];
                 return z;
@@ -5357,10 +5370,10 @@
                 Object.keys(m).forEach(function (key) { keys.push(key); });
                 if (x.pk && keys.indexOf(PLAY_STEMPEL) < 0) keys.push(PLAY_STEMPEL);
                 keys.forEach(function (key) {
-                    const besitz = sammlungWert(sk, key, x);
+                    const besitz = sammlungWert(sk, key, x) - (hier.get(tauschId(sk, key)) || 0);
                     if (!(besitz > 0)) return;
                     z.fassungen.push({ id: x.id, set: x.set, number: x.number, rarity: x.rarity, key: key, besitz: besitz,
-                        frei: Math.max(0, besitz - (gepackt.get(tauschId(sk, key)) || 0)) });
+                        frei: Math.max(0, sammlungWert(sk, key, x) - (gepackt.get(tauschId(sk, key)) || 0)) });
                 });
             });
             const vor = sammlungVorschlag(z.brauche, z.fassungen);
@@ -5421,6 +5434,7 @@
                 }).join('') + (rest ? '<button type="button" class="abx-aktiv-still" onclick="ArchetypBox._dplus(' + i + ')">'
                     + esc(tx('abx.deckWeitere', null, 'Andere Fassung dazu')) + '</button>' : '');
             }
+            if (z.proxyDrin && da) innen += '<p class="abx-deck-hinweis is-proxy">' + esc(tx('abx.deckErsetzt', { n: z.proxyDrin }, '{n} Proxys in der Box werden ersetzt')) + '</p>';
             if (rest) innen += '<p class="abx-deck-hinweis is-proxy">' + esc(tx('abx.deckRest', { n: rest }, '{n} als Proxy')) + '</p>';
             return '<div class="abx-fenster-druck">'
                 + (z.eintrag.bild ? '<img src="' + esc(z.eintrag.bild) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : '<div class="abx-dialog-ohne"></div>')
@@ -5477,12 +5491,14 @@
                 return { id: x.id, set: x.set, number: x.number, key: z.wahl ? (w.zeigt || 'n') : w.key, n: w.n };
             });
         });
-        const ok = await deckSchreiben(f.liste0, f.weg, wahl);
-        f.laeuft = false;
-        if (!ok) { if (fenster === f) fensterZeichnen(); return; }
-        if (f.weg === 'aufnehmen') {
-            f.karten.forEach(function (z) { (wahl[z.id] || []).forEach(function (w) { sammlungDazu(w, z.eintrag); }); });
-        }
+        tauschPause = true;
+        try {
+            const ok = await deckSchreiben(f.liste0, f.weg, wahl);
+            if (!ok) { f.laeuft = false; if (fenster === f) fensterZeichnen(); return; }
+            if (f.weg === 'aufnehmen') {
+                f.karten.forEach(function (z) { (wahl[z.id] || []).forEach(function (w) { sammlungDazu(w, z.eintrag); }); });
+            }
+        } finally { tauschPause = false; }
         if (fenster === f) fensterSchliessen();
     }
     /** n Kopien dieser Fassung zur Sammlung — an denselben Platz, an dem das Kartenfenster zaehlt. */

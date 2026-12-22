@@ -106,12 +106,12 @@ describe('VP-37: wer angemeldet teilt, kann den Link wieder loeschen', () => {
         await assert.rejects(v.ctx.an('abc', payload, 60));
         assert.equal(v.einzeln.length, 0);
     });
-    it('Loeschen fragt erst und nimmt Link, Besitzer und Eintrag zusammen weg', async () => {
+    it('Loeschen fragt erst und nimmt Link und Eintrag zusammen weg', async () => {
         const u = umgebung();
         u.ctx.ja = false; await u.ctx.weg('abc');
         assert.equal(u.batch.length, 0);
         u.ctx.ja = true; await u.ctx.weg('abc');
-        assert.deepEqual(u.batch.map((w) => w[0]), ['delete', 'delete', 'delete']);
+        assert.deepEqual(u.batch, [['delete', 'shared_decks/abc'], ['delete', 'users/U1/geteilteDecks/abc']], 'besitz/konto bleibt als Sperre stehen');
         assert.equal(u.ctx.geteilteDecks.size, 0, 'derselbe Klick auf Teilen legt danach einen neuen Link an');
     });
     it('Regel: loeschen nur mit Besitzer-Eintrag, der nie lesbar und nie nachtraeglich anlegbar ist', () => {
@@ -120,7 +120,8 @@ describe('VP-37: wer angemeldet teilt, kann den Link wieder loeschen', () => {
         const [aussen, innen] = block.split('match /besitz/');
         assert.match(aussen, /allow delete: if request\.auth != null\s*&& exists\([^)]*\$\(database\)[^;]*besitz\/konto\)\.data\.uid == request\.auth\.uid;/);
         assert.match(aussen, /allow update: if false;/);
-        assert.match(innen, /allow get, list, update: if false;/);
+        assert.match(aussen, /allow create: if shareId\.size\(\) <= 24\s*&& !exists\([^;]*besitz\/konto\)/, 'geloeschte Adressen bleiben gesperrt');
+        assert.match(innen, /allow get, list, update, delete: if false;/);
         assert.match(innen, /request\.resource\.data\.uid == request\.auth\.uid/);
         assert.match(innen, /&& !exists\([^;]*shared_decks\/\$\(shareId\)\)\s*&& existsAfter\(/);
     });

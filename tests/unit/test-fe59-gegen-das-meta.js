@@ -86,4 +86,9 @@ describe('VP-47: der Blick auf ein fremdes Deck ist kenntlich', () => {
             assert.notEqual(u.ctx._deckVorschauHtml(), '');
         }
     });
+    it('das angesehene Deck laesst sich ueber das Feld als Mein Deck uebernehmen', () => {
+        const q = ohne(L.lies('js', 'app-meta-call.js'));
+        assert.match(q, /name !== _settings\.myDeck \|\| _deckVorschau\) _onMyDeck\(name\)/);
+        assert.match(q, /match\.name !== _settings\.myDeck \|\| _deckVorschau\)\) \{\s*_onMyDeck\(match\.name\)/);
+    });
 });

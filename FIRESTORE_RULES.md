@@ -32,17 +32,47 @@ service cloud.firestore {
     }
 
     // ─────────────────────────────────────────────────────────
-    // Shared decks — the ?sharedDeck=<id> short links. Had no rule at all
-    // until 2026-08-17, so both the write and the read hit the default deny.
-    // read is open because the link IS the capability; create is bounded so
-    // an open endpoint can't be used as free storage; update denied, delete for the creator only.
-    // ─────────────────────────────────────────────────────────
+    // Shared decks — the ?sharedDeck=<id> short links produced by
+    // js/app-features.js:1065 (.set()) and read back at :1119 (.get()).
+    //
+    // This collection had NO rule at all, so both calls hit the default deny.
+    // Either deck sharing has been quietly broken since it shipped, or live
+    // was hand-edited in the Console and this file drifted again — the exact
+    // failure the header above records for 2026-06-12. Writing the rule down
+    // makes the answer observable either way.
+    //
+    // read is open on purpose: the link IS the capability, and the recipient
+    // is usually not signed in — that is what a share link is for. The payload
+    // is a public decklist, no user data. Note the id is only 6 chars from a
+    // 55-char alphabet (~1e10) and drawn with Math.random(), so treat these as
+    // unguessable-enough-for-decklists, not as secrets.
+    //
+    // create is open to match: sharing works without an account today, same as
+    // the rest of the deck builder. It is bounded instead — one write, capped
+    // size, required shape — so an open endpoint can't be used as free storage.
+    // update is denied outright: a link, once handed out, must not change under
+    // the recipient. delete is for the signed-in creator only (see below).
+    //
+    // `list` ausdruecklich gesperrt (21.08.2026). `read` umfasst `get` UND
+    // `list`, und mit offenem `list` haette man die ganze Collection
+    // aufzaehlen koennen — womit die unerratbare ID aufhoert, eine
+    // Zugangsberechtigung zu sein. Genau derselbe Denkfehler wie bei
+    // publicProfiles, eine Collection weiter. Gemessen an der
+    // Produktivdatenbank: die Aufzaehlung ging (0 Dokumente, also kein
+    // Abfluss — aber die Tuer stand offen). js/app-features.js liest
+    // ausschliesslich per .doc(shareId).get(), `list` braucht niemand.
     match /shared_decks/{shareId} {
-      allow read: if true;
+      allow get:  if true;
+      allow list: if false;
       allow create: if shareId.size() <= 24
+        && !exists(/databases/$(database)/documents/shared_decks/$(shareId)/besitz/konto)
         && request.resource.data.keys().hasOnly(['deck', 'order', 'archetype', 'source', 'timestamp'])
         && request.resource.data.deck is map
         && request.resource.data.deck.size() <= 120;
+        // No byte cap here: .size() on a map counts keys, not bytes, so a
+        // "< 200000" clause would read like a size limit and enforce nothing.
+        // The 120-entry deck cap is the real bound (a legal deck is 60 cards);
+        // Firestore's own 1 MiB document limit backs it up.
       // VP-37 (Hausi 22.12.2026): loeschen darf, wer angemeldet geteilt hat. Wem ein
       // Link gehoert, steht im nicht lesbaren Unterdokument besitz/konto — die
       // Konto-Kennung steht damit nie im oeffentlichen Dokument. Links ohne
@@ -53,7 +83,9 @@ service cloud.firestore {
       allow update: if false;
 
       match /besitz/{eintrag} {
-        allow get, list, update: if false;
+        // Bleibt nach dem Loeschen stehen: unter einer geloeschten Adresse kann niemand
+        // (auch nicht ohne Anmeldung) ein anderes Deck unterschieben.
+        allow get, list, update, delete: if false;
         // Nur zusammen mit dem Link selbst (ein Batch): wer eine fremde Kennung
         // kennt, kann sich nicht nachtraeglich zum Besitzer machen.
         allow create: if request.auth != null
@@ -62,28 +94,84 @@ service cloud.firestore {
           && request.resource.data.uid == request.auth.uid
           && !exists(/databases/$(database)/documents/shared_decks/$(shareId))
           && existsAfter(/databases/$(database)/documents/shared_decks/$(shareId));
-        allow delete: if request.auth != null && resource.data.uid == request.auth.uid;
       }
     }
 
     // ─────────────────────────────────────────────────────────
-    // Public profile index — used by Testing Groups to add members
-    // by email. Each user writes their own entry; anyone signed in
-    // can read it (to resolve email → uid).
+    // Public profile — uid → Anzeigename. NUR get, NIE list.
+    //
+    // Die alte Regel lautete `allow read: if request.auth != null`. `read`
+    // umfasst `get` UND `list`, und `list` gilt fuer die ganze Collection:
+    // gemessen am 21.08.2026 gegen die Produktivdatenbank lieferte ein
+    // einziges db.collection('publicProfiles').get() jedem eingeloggten
+    // Nutzer alle 5 Konten samt vollstaendiger E-Mail-Adresse — zwei davon
+    // fremde Adressen. Das war ein echter Datenabfluss, kein Design-Kompromiss.
+    //
+    // `list` ist hier auch nicht noetig: seit dem Hash-Index (unten) schlaegt
+    // Testing Groups eine E-Mail per direktem get() nach, nicht per Query.
+    // Die Klartext-E-Mail faellt zugleich ganz aus dieser Collection —
+    // _ensurePublicProfile() loescht sie beim naechsten Login des jeweiligen
+    // Nutzers aus dessen eigenem Dokument.
+    //
+    // `allow list: if false` steht ausdruecklich da, statt nur weggelassen zu
+    // werden: eine fehlende Regel liest sich wie ein Versehen, eine
+    // ausgeschriebene Verweigerung wie eine Entscheidung.
     // ─────────────────────────────────────────────────────────
     match /publicProfiles/{uid} {
-      allow read:  if request.auth != null;
+      allow get:   if request.auth != null;
+      allow list:  if false;
       allow write: if request.auth != null && request.auth.uid == uid;
     }
 
     // ─────────────────────────────────────────────────────────
-    // Testing Group Invites — one invite doc per group, world-readable
-    // by authenticated users so a non-member clicking a shared link
-    // can validate the token before attempting to join.
+    // E-Mail-Index — SHA-256(kleingeschriebene E-Mail) → { uid }.
+    //
+    // Ersetzt die Query `.where('email','==',...)`, die zwingend `list`
+    // brauchte. Die Dokument-ID IST der Suchschluessel, also genuegt get():
+    // wer die E-Mail kennt, findet den Nutzer; wer sie nicht kennt, kann
+    // nichts aufzaehlen. In der Datenbank steht kein Klartext mehr.
+    //
+    // Die Schreibregel bindet den Hash an den angemeldeten Nutzer selbst
+    // (hashing.sha256 ueber request.auth.token.email), damit niemand den Hash
+    // einer fremden E-Mail auf die eigene uid zeigen lassen kann — sonst
+    // koennte ein Angreifer sich beim Einladen an fremder Stelle einsetzen.
+    // hasOnly(['uid']) haelt das Dokument auf genau ein Feld.
+    // ─────────────────────────────────────────────────────────
+    match /emailIndex/{emailHash} {
+      allow get:  if request.auth != null;
+      allow list: if false;
+      allow create, update: if request.auth != null
+        && request.auth.token.email != null
+        && request.resource.data.keys().hasOnly(['uid'])
+        && request.resource.data.uid == request.auth.uid
+        && emailHash ==
+             hashing.sha256(request.auth.token.email.lower()).toHexString().lower();
+      allow delete: if false;
+    }
+
+    // ─────────────────────────────────────────────────────────
+    // Testing Group Invites — one invite doc per group, readable by
+    // authenticated users so a non-member clicking a shared link can
+    // validate the token before attempting to join.
     // Only the group owner can create/update/delete.
+    //
+    // NUR get, NIE list (21.08.2026). Die alte Regel lautete
+    // `allow read: if request.auth != null` — und `read` umfasst `list`.
+    // Gemessen an der Produktivdatenbank lieferte ein einziges
+    // db.collection('testingGroupInvites').get() jedem eingeloggten
+    // Nutzer jede Einladung samt `token`, `groupName` und `createdBy`.
+    // Der Token ist die Zugangsberechtigung zur Gruppe; wer ihn
+    // aufzaehlen kann, braucht den Einladungslink nicht mehr.
+    //
+    // Dieselbe Bauart wie der publicProfiles-Abfluss: eine Regel, die
+    // `get` gemeint und `read` geschrieben hat. Der Kommentar oben sagt
+    // es selbst — "a non-member CLICKING A SHARED LINK" ist ein get.
+    // js/app-testing-groups.js liest an allen vier Stellen per
+    // .doc(groupId).get(); `list` braucht niemand.
     // ─────────────────────────────────────────────────────────
     match /testingGroupInvites/{groupId} {
-      allow read: if request.auth != null;
+      allow get:  if request.auth != null;
+      allow list: if false;
       allow write: if request.auth != null
         && get(/databases/$(database)/documents/testingGroups/$(groupId))
              .data.ownerUid == request.auth.uid;

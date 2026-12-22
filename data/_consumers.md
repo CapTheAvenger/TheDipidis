@@ -626,7 +626,8 @@ und dass der Namensverbund weiterhin die grosse Mehrheit trifft.
 
 Dateien: `major_paarungen_<META>.csv`, je Format eine, ab TEF-DLR. Quelle:
 labs.limitlesstcg.com (`/pairings` je Runde und `/standings`), geschrieben von
-`backend/scrapers/labs_paarungen_scraper.py` im Wochenlauf.
+`backend/scrapers/labs_paarungen_scraper.py` (Wochenlauf, Nachholen von
+Hand über `player-continuity-scrape.yml`).
 
 Je Spiel **zwei Zeilen**, eine aus Sicht jedes Spielers. `ergebnis` ist `W`, `L`
 oder `T` aus Sicht von `player_name`. Freilos: `W` ohne Gegner; verspaetet

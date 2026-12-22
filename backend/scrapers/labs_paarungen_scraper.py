@@ -58,7 +58,7 @@ DATA = os.path.join(ROOT, 'data')
 BASE_URL = "https://labs.limitlesstcg.com"
 PAUSE = 1.5
 RUNDEN_MAX = 30
-# Gemessen an den drei TEF-DLR-Majors siehe Release-Journal 22.12.2026. Eine
+# Eine
 # Abweichung je Spieler entsteht, wenn die Turnierleitung eine Bilanz
 # nachtraeglich berichtigt; ein Fehler im Lesen trifft dagegen fast alle.
 ABWEICHUNG_MAX = 0.02
@@ -143,7 +143,9 @@ def lies_runde(soup) -> List[Dict]:
 
 
 def vergleiche_bilanz(runden: Dict[int, List[Dict]], teilnehmer: Dict[str, Dict]) -> Tuple[int, int]:
-    """(Spieler mit abweichender Bilanz, geprueft)."""
+    """(Spieler mit abweichender Bilanz, geprueft). Wer in den Paarungen steht und in
+    den Standings fehlt, zaehlt als Abweichung — sonst ginge eine halb gelieferte
+    Teilnehmerliste als „weicht bei 0 ab“ durch."""
     zaehler: Dict[str, Dict[str, int]] = {}
     for paare in runden.values():
         for p in paare:
@@ -157,7 +159,8 @@ def vergleiche_bilanz(runden: Dict[int, List[Dict]], teilnehmer: Dict[str, Dict]
         soll = tuple(int(t.get(k) or 0) for k in ('wins', 'losses', 'ties'))
         if (z['W'], z['L'], z['T']) != soll:
             ab += 1
-    return ab, len(teilnehmer)
+    fremd = len(set(zaehler) - set(teilnehmer))
+    return ab + fremd, len(teilnehmer) + fremd
 
 
 def baue_zeilen(tid: str, datum: str, meta: str, runden: Dict[int, List[Dict]],
@@ -173,6 +176,8 @@ def baue_zeilen(tid: str, datum: str, meta: str, runden: Dict[int, List[Dict]],
     for runde in sorted(runden):
         for p in runden[runde]:
             for i, (nr, e) in enumerate(p['seiten']):
+                if nr not in teilnehmer:
+                    continue   # z. B. disqualifiziert: ohne Namen keine eigene Zeile
                 gegner = seite(p['seiten'][1 - i][0]) if len(p['seiten']) == 2 else ('',) * 5
                 ich = seite(nr)
                 aus.append(dict(zip(FELDER, (
@@ -181,14 +186,18 @@ def baue_zeilen(tid: str, datum: str, meta: str, runden: Dict[int, List[Dict]],
 
 
 def hole_turnier(tid: str, datum: str, meta: str, decknamen: Dict[str, str],
-                 hole=fetch_page_bs4, pause: float = PAUSE) -> Optional[List[Dict]]:
+                 hole=fetch_page_bs4, pause: float = PAUSE, erwartet: int = 0) -> Optional[List[Dict]]:
     """Alle Zeilen eines Turniers; None, wenn es noch laeuft oder die Bilanz nicht
     passt; NichtLesbar, wenn eine Seite fehlt."""
     s = hole("%s/%s/standings" % (BASE_URL, tid))
     teilnehmer, kopf = lies_teilnehmer(s) if s else ({}, {})
     if not teilnehmer:
         raise NichtLesbar("%s — Teilnehmerliste nicht lesbar" % tid)
-    if not int(kopf.get('completed') or 0):
+    if 'completed' not in kopf:
+        raise NichtLesbar("%s — Turnierkopf nicht lesbar" % tid)
+    if len(teilnehmer) < erwartet * (1 - ABWEICHUNG_MAX):
+        raise NichtLesbar("%s — nur %d von %d Spielern in den Standings" % (tid, len(teilnehmer), erwartet))
+    if not int(kopf['completed'] or 0):
         print("::notice::labs_paarungen: %s laeuft noch — kommt im naechsten Lauf" % tid)
         return None
     letzte = int(kopf.get('round') or 0)
@@ -219,10 +228,11 @@ def turniere(meta: Optional[str], nur: Optional[str], data: str = DATA) -> List[
     with open(os.path.join(data, 'player_continuity.csv'), encoding='utf-8-sig') as f:
         for r in csv.DictReader(f):
             gesehen.setdefault(r['tournament_id'], (r['tournament_date'], r['meta']))
-    if not nur and not meta:
+    if nur:
+        return [(t, d, m) for t, (d, m) in gesehen.items() if t == nur and m]
+    if not meta:
         meta = max(gesehen.values())[1] if gesehen else ''
-    return sorted((t, d, m) for t, (d, m) in gesehen.items()
-                  if (t == nur if nur else m == meta) and m)
+    return sorted((t, d, m) for t, (d, m) in gesehen.items() if m and m == meta)
 
 
 def lade_decknamen(data: str = DATA) -> Dict[str, str]:
@@ -231,6 +241,15 @@ def lade_decknamen(data: str = DATA) -> Dict[str, str]:
         for r in csv.DictReader(f):
             if r.get('deck_slug') and r.get('deck_archetype'):
                 aus[r['deck_slug']] = r['deck_archetype']
+    return aus
+
+
+def lade_spielerzahl(data: str = DATA) -> Dict[str, int]:
+    """Spieler je Turnier laut player_continuity.csv (fuehrt auch Day 1)."""
+    aus: Dict[str, int] = {}
+    with open(os.path.join(data, 'player_continuity.csv'), encoding='utf-8-sig') as f:
+        for r in csv.DictReader(f):
+            aus[r['tournament_id']] = aus.get(r['tournament_id'], 0) + 1
     return aus
 
 
@@ -257,6 +276,7 @@ def main() -> int:
     args = p.parse_args()
 
     decknamen = lade_decknamen()
+    spielerzahl = lade_spielerzahl()
     gescheitert = 0
     for tid, datum, meta in turniere(args.meta or None, args.turnier or None):
         pfad = os.path.join(DATA, dateiname(meta))
@@ -264,7 +284,7 @@ def main() -> int:
         if not args.turnier and any(z['tournament_id'] == tid for z in bestand):
             continue
         try:
-            neu = hole_turnier(tid, datum, meta, decknamen, pause=args.pause)
+            neu = hole_turnier(tid, datum, meta, decknamen, pause=args.pause, erwartet=spielerzahl.get(tid, 0))
         except NichtLesbar as e:
             print("::warning::labs_paarungen: %s — Turnier nicht geschrieben" % e)
             gescheitert += 1

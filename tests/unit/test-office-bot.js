@@ -131,3 +131,42 @@ describe('Office-Bot: Rueckmeldung startet den Teamleiter sofort (OF-17)', () =>
         assert.deepEqual(fehler, ['HTTP 429']);
     });
 });
+
+describe('Office-Bot: Ausloeser nur zu Anthropic, Token nie im Log (Abnahme 22.12.2026)', () => {
+    const gut = 'https://api.anthropic.com/v1/claude_code/routines/trig_01Abc/fire';
+    it('fremde Adresse, http oder Token mit Umbruch werden abgelehnt', () => {
+        assert.equal(L.ausloeser('', ''), null);
+        assert.deepEqual(L.ausloeser(gut, ' sk-ant-oat01-x_Y\n'), { url: gut, token: 'sk-ant-oat01-x_Y' });
+        for (const [u, t] of [['http://boese.example/x', 'a'], [gut.replace('https', 'http'), 'a'],
+            [gut + '?x', 'a'], [gut, 'sk\nzwei'], [gut, '']]) assert.ok(L.ausloeser(u, t).fehler, u);
+        assert.doesNotMatch(L.ausloeser(gut, 'GEHEIM\nzwei').fehler, /GEHEIM/);
+    });
+    it('das Log nennt Status oder Art, nie die Meldung', () => {
+        assert.equal(L.fehlerKurz(Object.assign(new Error('Bearer GEHEIM'), { status: 401 })), 'HTTP 401');
+        assert.equal(L.fehlerKurz(new TypeError('Bearer GEHEIM')), 'TypeError');
+    });
+});
+
+describe('Office-Bot: jedes Ereignis genau einmal, keins verloren', () => {
+    const datenbank = (docs, kaputt) => ({
+        collection: () => ({ where: () => 'offen' }),
+        runTransaction: async (f) => {
+            if (kaputt) throw new Error('weg');
+            const t = { get: async () => ({ forEach: (g) => docs.filter((d) => !d.abgeholt).forEach((d) => g({ data: () => ({ ...d }), ref: d })) }),
+                update: (ref, x) => Object.assign(ref, x) };
+            return f(t);
+        },
+    });
+    it('Speicher und Firestore zusammen, zeitlich sortiert, beim zweiten Mal leer', async () => {
+        const db = datenbank([{ zeit: '2', a: 'db', abgeholt: false }]);
+        const speicher = [{ zeit: '3', a: 'sp' }];
+        assert.deepEqual((await L.holeEreignisse(speicher, db)).map((e) => e.a), ['db', 'sp']);
+        assert.deepEqual(await L.holeEreignisse(speicher, db), []);
+    });
+    it('faellt Firestore aus, kommt der Speicher trotzdem an', async () => {
+        const warn = [];
+        assert.equal((await L.holeEreignisse([{ zeit: '1' }], datenbank([], true), (m) => warn.push(m))).length, 1);
+        assert.deepEqual(warn, ['weg']);
+        await assert.rejects(L.holeEreignisse([], datenbank([], true), () => {}));
+    });
+});

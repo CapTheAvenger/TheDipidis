@@ -70,6 +70,25 @@ export function nachrichtEreignis(m, fuer) {
  * `ruheMs` nach der letzten. `sende(text)` macht den eigentlichen Aufruf; seine Fehler werden
  * gemeldet, nie geworfen — der stuendliche Takt holt die Rueckmeldung ohnehin ab.
  */
+/**
+ * Adresse und Token des Ausloesers pruefen, bevor irgendetwas gesendet wird: nur der
+ * Routinen-Endpunkt von Anthropic, nur ein Token ohne Leerraum. Ein Umbruch mitten im Token
+ * (Einfuegefehler) stuende sonst im Klartext in der Fehlermeldung von fetch.
+ * null = nicht gesetzt oder unbrauchbar.
+ */
+export function ausloeser(url, token) {
+    const u = String(url || '').trim(), t = String(token || '').trim();
+    if (!u && !t) return null;
+    if (!/^https:\/\/api\.anthropic\.com\/v1\/claude_code\/routines\/trig_[A-Za-z0-9]+\/fire$/.test(u)
+        || !/^[A-Za-z0-9._-]+$/.test(t)) return { fehler: 'TEAMLEITER_FIRE_URL oder TEAMLEITER_FIRE_TOKEN unbrauchbar' };
+    return { url: u, token: t };
+}
+
+/** Fuer das Log: nur Art und Status, nie die Meldung (sie kann Kopfzeilen enthalten). */
+export function fehlerKurz(err) {
+    return err && err.status ? `HTTP ${err.status}` : String((err && err.name) || 'Fehler');
+}
+
 export function anstosser(sende, { ruheMs = 45000, timer = setTimeout, stopp = clearTimeout, melde = () => {} } = {}) {
     let lauf = null;
     let teile = new Set();
@@ -83,4 +102,29 @@ export function anstosser(sende, { ruheMs = 45000, timer = setTimeout, stopp = c
             try { await sende(`Neue Rueckmeldung von Hausi in Telegram zu: ${liste.join(', ')}. Zuerst telegram.py abholen.`); } catch (err) { melde(err); }
         }, ruheMs);
     };
+}
+
+/**
+ * Offene Ereignisse aus Speicher und Firestore, jedes genau einmal. Das Markieren laeuft in einer
+ * Transaktion: holen Teamleiter (Sofort-Start) und Telegram-Takt gleichzeitig ab, bekommt nur einer
+ * das Ereignis. Faellt Firestore aus, gehen die Ereignisse aus dem Speicher trotzdem raus — sie sind
+ * schon entnommen und waeren sonst verloren.
+ */
+export async function holeEreignisse(speicher, db, warne = (m) => console.warn('[office] Firestore lesen fehlgeschlagen:', m)) {
+    const aus = speicher.splice(0, speicher.length);
+    if (db) {
+        try {
+            const neu = await db.runTransaction(async (t) => {
+                const snap = await t.get(db.collection('office_events').where('abgeholt', '==', false));
+                const liste = [];
+                snap.forEach((d) => { liste.push(d.data()); t.update(d.ref, { abgeholt: true }); });
+                return liste;
+            });
+            aus.push(...neu);
+        } catch (err) {
+            warne(err?.message || err);
+            if (!aus.length) throw err;
+        }
+    }
+    return aus.sort((a, b) => String(a.zeit).localeCompare(String(b.zeit)));
 }

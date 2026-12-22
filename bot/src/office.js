@@ -22,26 +22,26 @@
  */
 import { Telegraf } from 'telegraf';
 import { firestore } from './store.js';
-import { anstosser, loeschIds, nachrichtEreignis, statusKnopf, uhrzeit, zerlege } from './office-logik.js';
+import { anstosser, ausloeser, fehlerKurz, holeEreignisse, loeschIds, nachrichtEreignis, statusKnopf, uhrzeit, zerlege } from './office-logik.js';
 
 const TOKEN = process.env.OFFICE_BOT_TOKEN || '';
 const CHAT = String(process.env.OFFICE_CHAT_ID || '');
 const KEY = process.env.OFFICE_API_KEY || '';
 
-const FIRE_URL = process.env.TEAMLEITER_FIRE_URL || '';
-const FIRE_TOKEN = process.env.TEAMLEITER_FIRE_TOKEN || '';
+const FIRE = ausloeser(process.env.TEAMLEITER_FIRE_URL, process.env.TEAMLEITER_FIRE_TOKEN);
+if (FIRE?.fehler) console.warn('[office]', FIRE.fehler, '— es bleibt beim stuendlichen Abholen.');
 
 const anstoss = anstosser(async (text) => {
-    if (!FIRE_URL || !FIRE_TOKEN) return;
-    const r = await fetch(FIRE_URL, {
+    if (!FIRE?.url) return;
+    const r = await fetch(FIRE.url, {
         method: 'POST',
-        headers: { Authorization: `Bearer ${FIRE_TOKEN}`, 'anthropic-version': '2023-06-01', 'Content-Type': 'application/json' },
+        headers: { Authorization: `Bearer ${FIRE.token}`, 'anthropic-version': '2023-06-01', 'Content-Type': 'application/json' },
         body: JSON.stringify({ text }),
         signal: AbortSignal.timeout(20000),
     });
-    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    if (!r.ok) throw Object.assign(new Error('Teamleiter-Start'), { status: r.status });
     console.info('[office] Teamleiter gestartet.');
-}, { melde: (err) => console.warn('[office] Teamleiter-Start fehlgeschlagen:', err?.message || err) });
+}, { melde: (err) => console.warn('[office] Teamleiter-Start fehlgeschlagen:', fehlerKurz(err)) });
 
 const speicher = [];          // Rückfall ohne Firestore
 let korrekturFuer = null;     // Teil, zu dem die nächste Nachricht gehört
@@ -73,24 +73,7 @@ async function merke(ereignis) {
 }
 
 export async function abholen() {
-    const aus = speicher.splice(0, speicher.length);
-    const db = firestore();
-    if (db) {
-        // Faellt Firestore aus, gehen die Ereignisse aus dem Speicher trotzdem raus:
-        // sie sind oben schon entnommen und waeren sonst verloren.
-        try {
-            const snap = await db.collection('office_events').where('abgeholt', '==', false).get();
-            const batch = db.batch();
-            const neu = [];
-            snap.forEach((d) => { neu.push(d.data()); batch.update(d.ref, { abgeholt: true }); });
-            if (!snap.empty) await batch.commit();
-            aus.push(...neu);
-        } catch (err) {
-            console.warn('[office] Firestore lesen fehlgeschlagen:', err?.message || err);
-            if (!aus.length) throw err;
-        }
-    }
-    return aus.sort((a, b) => String(a.zeit).localeCompare(String(b.zeit)));
+    return holeEreignisse(speicher, firestore());
 }
 
 export function mountOffice(app, webhookBase) {

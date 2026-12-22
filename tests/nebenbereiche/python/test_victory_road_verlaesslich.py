@@ -167,10 +167,11 @@ class TestReplikaOhnePaste:
         assert code not in d["_meta"]["ohne_paste_codes"]
         assert d["_meta"]["ohne_paste"] == 3
 
-    def _lauf(self, html, paste_json, teams, meta=None):
+    def _lauf(self, html, paste_json, teams, meta=None, zweite="M-D"):
         bestand = {"_meta": {"erzeugt_am": "2026-10-02", **(meta or {})}, "teams": teams}
         return vrr.baue(hole_html=lambda u: html, hole_paste_fn=lambda pid: paste_json,
-                        mindest=5, bestand=bestand, heute=date(2026, 12, 22))
+                        mindest=5, bestand=bestand, heute=date(2026, 12, 22),
+                        zweite_quelle=lambda: zweite)
 
     def test_verschwundene_teams_bleiben_bis_zum_formatwechsel(self, replika_neu, paste_json):
         """SC-26 (Hausi 09.10.2026): das Alter zaehlt nicht, nur der Regelsatz."""
@@ -200,6 +201,20 @@ class TestReplikaOhnePaste:
                        meta={"regelsatz": "M-C"})
         assert d["_meta"]["regelsatz"] == "M-D"
         assert "ALT01" not in {t["replica_code"] for t in d["teams"]}
+
+    def test_eine_ueberschrift_allein_loescht_nichts(self, replika_neu, paste_json):
+        """Abnahme 22.12.: Vorschau auf M-D ueber der laufenden M-C-Liste, und Ruecksprung."""
+        alt = [{"replica_code": "ALT01", "pokemon": [{"name": "A"}], "regelsatz": "M-C"}]
+        for html, zweite in (("<h2>Regulation Set M-D: what we know</h2>", "M-C"),
+                             ("<h2>Regulation Set M-D</h2>", ""),
+                             ("<h2>Regulation Set M-B</h2>", "M-C")):
+            d = self._lauf(html + replika_neu, paste_json, alt, meta={"regelsatz": "M-C"}, zweite=zweite)
+            assert d["_meta"]["regelsatz"] == "M-C", html
+            assert "ALT01" in {t["replica_code"] for t in d["teams"]}, html
+            assert d["_meta"]["entfallen_formatwechsel"] == 0
+
+    def test_die_zweite_quelle_steht_im_bestand(self):
+        assert vrr.REGELSATZ.search("Regulation Set " + vrr.zweite_quelle_regelsatz())
 
     def test_ohne_lesbaren_regelsatz_faellt_nichts_weg(self, replika_neu, paste_json):
         d = self._lauf(replika_neu, paste_json, [{"replica_code": "ALT01", "pokemon": [{"name": "A"}]}],

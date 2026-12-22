@@ -93,6 +93,28 @@ def test_passt_die_bilanz_nicht_wird_nichts_geschrieben(m, capsys):
     assert "passt bei" in capsys.readouterr().out
 
 
+def test_fehlende_standings_sind_eine_abweichung(m, capsys):
+    """Abnahme 22.12.: 1 von 4 Spielern in den Standings galt als „weicht bei 0 ab“."""
+    halb = _passend()[:1]
+    assert m.hole_turnier("0083", "", "TEF-DLR", {}, hole=_hole(_standings(spieler=halb), RUNDEN), pause=0) is None
+    assert "passt bei 3 von 4" in capsys.readouterr().out
+    with pytest.raises(m.NichtLesbar, match="nur 1 von 4"):
+        m.hole_turnier("0083", "", "TEF-DLR", {}, hole=_hole(_standings(spieler=halb), RUNDEN), pause=0, erwartet=4)
+
+
+def test_ein_einzelner_spieler_ohne_standings_bleibt_ohne_eigene_zeile(m, monkeypatch):
+    monkeypatch.setattr(m, "ABWEICHUNG_MAX", 0.3)
+    z = m.hole_turnier("0083", "", "TEF-DLR", {}, hole=_hole(_standings(spieler=_passend()[:3]), RUNDEN), pause=0)
+    assert all(x["player_name"] for x in z)
+    assert [x["gegner_name"] for x in z if x["player_name"] == "Ben"] == ["Anna", ""]
+
+
+def test_ein_kopf_ohne_completed_ist_nicht_lesbar(m):
+    ohne = _standings(spieler=_passend()).replace("completed", "fertig")
+    with pytest.raises(m.NichtLesbar, match="Turnierkopf"):
+        m.hole_turnier("0083", "", "TEF-DLR", {}, hole=_hole(ohne, RUNDEN), pause=0)
+
+
 def test_ein_laufendes_turnier_wartet(m):
     assert m.hole_turnier("0083", "", "TEF-DLR", {},
                           hole=_hole(_standings(fertig=0, spieler=_passend()), RUNDEN), pause=0) is None

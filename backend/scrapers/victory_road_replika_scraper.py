@@ -158,6 +158,34 @@ def lies_regelsatz(html: str) -> str:
     return ""
 
 
+def zweite_quelle_regelsatz(ordner: str = None) -> str:
+    """Der laufende Regelsatz laut data/champions_replica_teams.json (andere Quelle,
+    taeglich frisch), z. B. "M-D" — oder ""."""
+    d = lade_bestand(os.path.join(ordner or AUSGABE_DIR, "champions_replica_teams.json"))
+    return str((d.get("_meta") or {}).get("current_regulation") or "").upper()
+
+
+def _stufe(regelsatz: str) -> tuple:
+    kopf, _, ende = str(regelsatz or "").upper().partition("-")
+    return (kopf, len(ende), ende)
+
+
+def geltender_regelsatz(gelesen: str, alt: str, zweite: str) -> str:
+    """Gewechselt wird nur vorwaerts und nur, wenn die zweite Quelle schon so weit ist.
+
+    Eine Ueberschrift allein reicht nicht: „Regulation Set M-D: what we know“ ueber
+    der laufenden Liste haette den ganzen Bestand geloescht (Abnahme 22.12.2026)."""
+    if not gelesen or gelesen == alt:
+        return alt
+    if alt and _stufe(gelesen) < _stufe(alt):
+        return alt
+    if zweite and _stufe(zweite) >= _stufe(gelesen):
+        return gelesen
+    print("::notice::Victory Road Replika: Seite nennt Regelsatz %s, die zweite Quelle %s — "
+          "es bleibt bei %s, kein Team faellt weg." % (gelesen, zweite or "nichts", alt or "unbekannt"))
+    return alt
+
+
 def lade_bestand(pfad: str) -> Dict:
     try:
         with open(pfad, encoding="utf-8") as f:
@@ -187,7 +215,8 @@ def baue(hole_html=safe_fetch_html, hole_paste_fn=hole_paste,
          grenze: Optional[int] = None,
          mindest: int = MINDEST_EINTRAEGE,
          bestand: Optional[Dict] = None,
-         heute: Optional[date] = None) -> Dict:
+         heute: Optional[date] = None,
+         zweite_quelle=zweite_quelle_regelsatz) -> Dict:
     """Die Sammlung der Seite, abgeglichen mit dem Bestand.
 
     `mindest` ist die Untergrenze gegen ein leeres Bestehen: so viele
@@ -219,7 +248,8 @@ def baue(hole_html=safe_fetch_html, hole_paste_fn=hole_paste,
                if t.get("replica_code")}
     alt_meta = bestand.get("_meta") or {}
     stand = alt_meta.get("erzeugt_am")
-    regelsatz = lies_regelsatz(html) or alt_meta.get("regelsatz") or ""
+    regelsatz = geltender_regelsatz(lies_regelsatz(html), alt_meta.get("regelsatz") or "",
+                                    zweite_quelle() or "")
     live_codes = {e["replica_code"] for e in alle}
 
     teams, ohne_paste = [], []
@@ -248,7 +278,7 @@ def baue(hole_html=safe_fetch_html, hole_paste_fn=hole_paste,
         # Ohne Angabe gilt das Team als aus dem zuletzt gespeicherten
         # Regelsatz; ist auch der unbekannt, bleibt es (nicht still wegwerfen).
         seins = t.get("regelsatz") or alt_meta.get("regelsatz") or regelsatz
-        if seins == regelsatz:
+        if not regelsatz or seins == regelsatz:
             t2 = dict(t)
             t2["zuletzt_gesehen"] = t.get("zuletzt_gesehen") or stand or heute.isoformat()
             t2["nicht_mehr_auf_quelle"] = True

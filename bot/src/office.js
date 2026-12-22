@@ -13,15 +13,35 @@
  * Jedes Ereignis landet in einer Warteschlange (Firestore `office_events`,
  * sonst Speicher), die das Office über GET /office/abholen?key=… abholt.
  *
+ * Sofort-Start (OF-17): Sind TEAMLEITER_FIRE_URL und TEAMLEITER_FIRE_TOKEN gesetzt (API-Ausloeser
+ * der geplanten Aufgabe „Dipidis Office · Teamleiter“, claude.ai/code/routines), startet jede
+ * Text-, Sprach- oder Foto-Rueckmeldung den Teamleiter nach 45 s Ruhe. Ohne die zwei Werte bleibt
+ * es beim stuendlichen Abholen.
+ *
  * Aktiv nur, wenn OFFICE_BOT_TOKEN, OFFICE_CHAT_ID und OFFICE_API_KEY gesetzt sind.
  */
 import { Telegraf } from 'telegraf';
 import { firestore } from './store.js';
-import { loeschIds, nachrichtEreignis, statusKnopf, uhrzeit, zerlege } from './office-logik.js';
+import { anstosser, loeschIds, nachrichtEreignis, statusKnopf, uhrzeit, zerlege } from './office-logik.js';
 
 const TOKEN = process.env.OFFICE_BOT_TOKEN || '';
 const CHAT = String(process.env.OFFICE_CHAT_ID || '');
 const KEY = process.env.OFFICE_API_KEY || '';
+
+const FIRE_URL = process.env.TEAMLEITER_FIRE_URL || '';
+const FIRE_TOKEN = process.env.TEAMLEITER_FIRE_TOKEN || '';
+
+const anstoss = anstosser(async (text) => {
+    if (!FIRE_URL || !FIRE_TOKEN) return;
+    const r = await fetch(FIRE_URL, {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${FIRE_TOKEN}`, 'anthropic-version': '2023-06-01', 'Content-Type': 'application/json' },
+        body: JSON.stringify({ text }),
+        signal: AbortSignal.timeout(20000),
+    });
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    console.info('[office] Teamleiter gestartet.');
+}, { melde: (err) => console.warn('[office] Teamleiter-Start fehlgeschlagen:', err?.message || err) });
 
 const speicher = [];          // Rückfall ohne Firestore
 let korrekturFuer = null;     // Teil, zu dem die nächste Nachricht gehört
@@ -115,6 +135,7 @@ export function mountOffice(app, webhookBase) {
         korrekturFuer = null;
         offen = null;
         await merke(e);
+        anstoss(e.fuer);
         const q = await ctx.reply(e.fuer ? `📥 Angekommen – Korrektur zu „${e.fuer}“ ist beim Team.` : '📥 Angekommen – ist beim Team.').catch(() => null);
         if (zuLoeschen) {
             // ✏️ erledigt: Bilder, Knopf, Frage und Hausis Antwort sofort weg; die Quittung nach 4 s.

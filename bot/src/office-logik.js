@@ -63,3 +63,24 @@ export function nachrichtEreignis(m, fuer) {
     if (!e.text && !e.voice_file_id && !e.photo_file_id) return null;
     return e;
 }
+
+/**
+ * Teamleiter sofort anstossen (OF-17, Hausi 22.12. 07:36 „ja umbau“). Nachrichten, die kurz
+ * nacheinander kommen (Text + Foto + Sprache), loesen EINEN Lauf aus: gestartet wird erst
+ * `ruheMs` nach der letzten. `sende(text)` macht den eigentlichen Aufruf; seine Fehler werden
+ * gemeldet, nie geworfen — der stuendliche Takt holt die Rueckmeldung ohnehin ab.
+ */
+export function anstosser(sende, { ruheMs = 45000, timer = setTimeout, stopp = clearTimeout, melde = () => {} } = {}) {
+    let lauf = null;
+    let teile = new Set();
+    return function anstoss(teil) {
+        teile.add(teil || 'allgemein');
+        if (lauf) stopp(lauf);
+        lauf = timer(async () => {
+            const liste = [...teile];
+            teile = new Set();
+            lauf = null;
+            try { await sende(`Neue Rueckmeldung von Hausi in Telegram zu: ${liste.join(', ')}. Zuerst telegram.py abholen.`); } catch (err) { melde(err); }
+        }, ruheMs);
+    };
+}

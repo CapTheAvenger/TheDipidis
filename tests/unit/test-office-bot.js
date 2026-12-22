@@ -108,3 +108,26 @@ describe('Bot-Speicher: Firestore startet unter der festgeschriebenen firebase-a
         assert.match(aus, /AN=true/);
     });
 });
+
+describe('Office-Bot: Rueckmeldung startet den Teamleiter sofort (OF-17)', () => {
+    it('mehrere Nachrichten kurz nacheinander ergeben einen Start mit allen Teilen', async () => {
+        const gesendet = []; const uhr = []; const gestoppt = [];
+        const a = L.anstosser(async (t) => { gesendet.push(t); }, {
+            timer: (f, ms) => { uhr.push({ f, ms }); return uhr.length; }, stopp: (id) => gestoppt.push(id),
+        });
+        a('teil-a'); a('teil-b'); a(null);
+        assert.deepEqual(gestoppt, [1, 2]);
+        assert.equal(gesendet.length, 0, 'nicht vor Ablauf der Ruhezeit');
+        await uhr[2].f();
+        assert.equal(gesendet.length, 1);
+        assert.match(gesendet[0], /teil-a, teil-b, allgemein/);
+        a('teil-c'); await uhr[3].f();
+        assert.doesNotMatch(gesendet[1], /teil-a/);
+    });
+    it('ein fehlgeschlagener Start wird gemeldet und reisst den Bot nicht mit', async () => {
+        const fehler = []; let f;
+        const a = L.anstosser(async () => { throw new Error('HTTP 429'); }, { timer: (g) => { f = g; return 1; }, stopp: () => {}, melde: (e) => fehler.push(e.message) });
+        a('x'); await f();
+        assert.deepEqual(fehler, ['HTTP 429']);
+    });
+});

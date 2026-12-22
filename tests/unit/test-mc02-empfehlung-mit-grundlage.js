@@ -60,5 +60,6 @@ test('data/deckempfehlung.json: jede Zeile der Anzeigeliste ist belegt', () => {
     const py = fs.readFileSync(path.join(wurzel, 'scripts/build_deckempfehlung.py'), 'utf8');
     const min = Number(py.match(/^MIN_ANZEIGE\s*=\s*(\d+)/m)[1]);
     assert.strictEqual(min, konst('DAY2_MIN_ANKER'));
-    for (const e of d.rangliste || []) assert.ok(e.ankerspieler >= min, `${e.deck}: ${e.ankerspieler}`);
+    const duenn = (d.rangliste || []).filter((e) => e.ankerspieler < min).map((e) => e.deck);
+    assert.deepStrictEqual(duenn, []);
 });

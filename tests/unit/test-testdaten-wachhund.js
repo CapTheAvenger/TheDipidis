@@ -707,8 +707,10 @@ const REGISTER = {
  * Bilder je Archetyp (Regel der Seite) und mindestens eine mitgelieferte
  * Bildliste (gegen ein leeres Bestehen); test-schluessel-und-schreibweg.js —
  * die Kennungspflicht gilt ab dem ERSTEN Datum in player_continuity.csv
- * (aus der Datei gelesen, keine Handzahl). */
-const OBERGRENZE = 393 + 1 + 2 + 13 + 2 + 92 + 1 + 1 + 1 + 6 + 1 + 3 + 3;
+ * (aus der Datei gelesen, keine Handzahl).
+ * +1 am 22.12.2026 (MC-02): test-mc02-empfehlung-mit-grundlage.js haelt die REGEL
+ * ankerspieler >= MIN_ANZEIGE; die Schwelle steht im Erzeuger, kein Wochenwert. */
+const OBERGRENZE = 393 + 1 + 2 + 13 + 2 + 92 + 1 + 1 + 1 + 6 + 1 + 3 + 3 + 1;
 
 /* Die zweite Sperrklinke, eingezogen am 22.09.2026: so viele
    Gleichheiten gegen eine zweistellige Zahl stehen heute in Dateien,

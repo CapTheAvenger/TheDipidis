@@ -58,8 +58,7 @@ DATA = os.path.join(ROOT, 'data')
 BASE_URL = "https://labs.limitlesstcg.com"
 PAUSE = 1.5
 RUNDEN_MAX = 30
-# Eine
-# Abweichung je Spieler entsteht, wenn die Turnierleitung eine Bilanz
+# Eine Abweichung je Spieler entsteht, wenn die Turnierleitung eine Bilanz
 # nachtraeglich berichtigt; ein Fehler im Lesen trifft dagegen fast alle.
 ABWEICHUNG_MAX = 0.02
 

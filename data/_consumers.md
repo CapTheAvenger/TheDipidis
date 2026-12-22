@@ -631,7 +631,8 @@ Hand über `player-continuity-scrape.yml`).
 
 Je Spiel **zwei Zeilen**, eine aus Sicht jedes Spielers. `ergebnis` ist `W`, `L`
 oder `T` aus Sicht von `player_name`. Freilos: `W` ohne Gegner; verspaetet
-gemeldet: `L` ohne Gegner.
+gemeldet: `L` ohne Gegner. Leer ist der Gegner auch, wenn er in den Standings
+fehlt (z. B. disqualifiziert); das Ergebnis gilt trotzdem.
 
 | Verbund | ueber |
 | --- | --- |

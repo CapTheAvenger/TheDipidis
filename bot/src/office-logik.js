@@ -65,12 +65,6 @@ export function nachrichtEreignis(m, fuer) {
 }
 
 /**
- * Teamleiter sofort anstossen (OF-17, Hausi 22.12. 07:36 „ja umbau“). Nachrichten, die kurz
- * nacheinander kommen (Text + Foto + Sprache), loesen EINEN Lauf aus: gestartet wird erst
- * `ruheMs` nach der letzten. `sende(text)` macht den eigentlichen Aufruf; seine Fehler werden
- * gemeldet, nie geworfen — der stuendliche Takt holt die Rueckmeldung ohnehin ab.
- */
-/**
  * Adresse und Token des Ausloesers pruefen, bevor irgendetwas gesendet wird: nur der
  * Routinen-Endpunkt von Anthropic, nur ein Token ohne Leerraum. Ein Umbruch mitten im Token
  * (Einfuegefehler) stuende sonst im Klartext in der Fehlermeldung von fetch.
@@ -89,6 +83,12 @@ export function fehlerKurz(err) {
     return err && err.status ? `HTTP ${err.status}` : String((err && err.name) || 'Fehler');
 }
 
+/**
+ * Teamleiter sofort anstossen (OF-17, Hausi 22.12. 07:36 „ja umbau“). Nachrichten, die kurz
+ * nacheinander kommen (Text + Foto + Sprache), loesen EINEN Lauf aus: gestartet wird erst
+ * `ruheMs` nach der letzten. `sende(text)` macht den eigentlichen Aufruf; seine Fehler werden
+ * gemeldet, nie geworfen — der stuendliche Takt holt die Rueckmeldung ohnehin ab.
+ */
 export function anstosser(sende, { ruheMs = 45000, timer = setTimeout, stopp = clearTimeout, melde = () => {} } = {}) {
     let lauf = null;
     let teile = new Set();

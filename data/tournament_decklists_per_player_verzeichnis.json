@@ -1,6 +1,6 @@
 {
   "quelle": "tournament_decklists_per_player",
-  "stand": "2026-12-22T07:58:42+00:00",
+  "stand": "2026-12-22T12:12:10+00:00",
   "schluessel": "<meta>_<jjjj-mm des tournament_date>; ohne Format: _unsorted",
   "meta_keys": [
     "BRS-SCR",
@@ -118,7 +118,7 @@
       "monat": "2026-09",
       "datei": "tournament_decklists_per_player_TEF-30C_2026-09.csv",
       "zeilen": 67638,
-      "bytes": 14827997
+      "bytes": 14882801
     },
     {
       "schluessel": "TEF-30C_2026-10",
@@ -126,7 +126,7 @@
       "monat": "2026-10",
       "datei": "tournament_decklists_per_player_TEF-30C_2026-10.csv",
       "zeilen": 308860,
-      "bytes": 68428392
+      "bytes": 68689368
     },
     {
       "schluessel": "TEF-30C_2026-11",
@@ -134,7 +134,7 @@
       "monat": "2026-11",
       "datei": "tournament_decklists_per_player_TEF-30C_2026-11.csv",
       "zeilen": 140444,
-      "bytes": 31960558
+      "bytes": 32075530
     },
     {
       "schluessel": "TEF-CRI_2026-06",
@@ -150,7 +150,7 @@
       "monat": "2026-11",
       "datei": "tournament_decklists_per_player_TEF-DLR_2026-11.csv",
       "zeilen": 141385,
-      "bytes": 31152403
+      "bytes": 31267687
     },
     {
       "schluessel": "TEF-DLR_2026-12",
@@ -158,7 +158,7 @@
       "monat": "2026-12",
       "datei": "tournament_decklists_per_player_TEF-DLR_2026-12.csv",
       "zeilen": 304863,
-      "bytes": 69856879
+      "bytes": 70043455
     },
     {
       "schluessel": "TEF-PBL_2026-08",
@@ -174,7 +174,7 @@
       "monat": "2026-09",
       "datei": "tournament_decklists_per_player_TEF-PBL_2026-09.csv",
       "zeilen": 170170,
-      "bytes": 38457753
+      "bytes": 38481225
     },
     {
       "schluessel": "TEF-POR_2026-05",
@@ -182,7 +182,7 @@
       "monat": "2026-05",
       "datei": "tournament_decklists_per_player_TEF-POR_2026-05.csv",
       "zeilen": 12143,
-      "bytes": 2373109
+      "bytes": 2385865
     }
   ],
   "_hinweis": "Welche Auszuege der Decklisten je Spieler es gibt: je Format und Monat des Turnierdatums (SC-45, GitHub-100-MiB-Grenze). Das Frontend fragt hier nach, statt Dateien zu raten; Python-Leser nehmen scripts/per_player_auszuege.py. Gebaut aus demselben Ordner, in dem die Auszuege liegen."

@@ -5325,7 +5325,8 @@
         if (!(await schreiben(erg.box))) {
             // schreiben() hat die Box hier schon ersetzt: zurueck, sonst legt ein zweiter Versuch alles doppelt hinein.
             const i = boxen.findIndex(function (b) { return b.id === box.id; });
-            if (i >= 0) { boxen[i] = box; boxenStand++; spiegelSchreiben(); }
+            // Nur, wenn die Box seither niemand geaendert hat.
+            if (i >= 0 && boxen[i] === erg.box) { boxen[i] = box; boxenStand++; spiegelSchreiben(); }
             return false;
         }
         // Alles erkannt: das Feld klappt zu, die Kopfzeile sagt das Ergebnis.
@@ -5418,7 +5419,7 @@
                     const frei = f.frei < f.besitz ? tx('abx.deckFrei', { n: f.besitz, m: f.frei }, '{n} da, {m} frei') : tx('abx.deckDa', { n: f.besitz }, '{n} da');
                     return '<div class="abx-deck-wahl"><span>' + esc(name) + ' <small>' + esc(frei) + '</small></span>'
                         + zahl(i, j, f, Math.min(f.besitz, f.n + rest), name) + '</div>';
-                }).join('') : '<p class="abx-deck-hinweis">' + esc(tx('abx.deckKeine', null, 'Nicht in der Sammlung')) + '</p>';
+                }).join('') : '<p class="abx-deck-hinweis">' + esc(z.schon ? tx('abx.deckKeineWeiteren', null, 'Keine weiteren in der Sammlung') : tx('abx.deckKeine', null, 'Nicht in der Sammlung')) + '</p>';
             }
             if (z.brauche && auf) {
                 innen += z.wahl.map(function (w, j) {

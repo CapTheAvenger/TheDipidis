@@ -2531,7 +2531,7 @@
     function verdrahte(wurzel, g) {
         binderEinhaengen(wurzel, g);
         /* VP-28: „Anzahl“ traegt eine Ziffer, nahm aber ein Drittel der Breite. */
-        Array.prototype.forEach.call(wurzel.querySelectorAll('th'), function (th) {
+        Array.prototype.forEach.call(wurzel.querySelectorAll ? wurzel.querySelectorAll('th') : [], function (th) {
             if (th.style && /^(Anzahl|Count|Copies)$/.test(String(th.textContent || '').trim())) th.style.width = '6rem';
         });
         wurzel.addEventListener('click', function (e) {

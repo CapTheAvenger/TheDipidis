@@ -3895,6 +3895,17 @@ const BASE_PATH = './data/';
             saveRarityPreferences();
         }
 
+        /* VP-36 (22.12.2026): jedes Hinzufuegen merkte sich den Druck als
+           Vorliebe — „Max Consistency", ein Import oder ein „+" an der Kachel
+           ueberschrieben so still, was mit ★ gewaehlt war, und „Leeren"
+           loeschte es danach. Von Hand gewaehlte Vorlieben tragen `vonHand`
+           und werden von hier aus nie angefasst. */
+        function merkeDruckAutomatisch(cardName, setCode, setNumber) {
+            const bisher = getRarityPreference(cardName);
+            if (bisher && bisher.vonHand) return;
+            setRarityPreference(cardName, { mode: 'specific', set: setCode, number: setNumber });
+        }
+
         function getRarityPreference(cardName) {
             return rarityPreferences[cardName] || null;
         }

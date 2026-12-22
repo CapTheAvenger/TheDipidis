@@ -719,11 +719,7 @@ if (typeof window.addEventListener === 'function') {
 
             // When auto-generating, save version preference
             if (setCode && setNumber && !legendaryHaelfte) {
-                setRarityPreference(cardName, {
-                    mode: 'specific',
-                    set: setCode,
-                    number: setNumber
-                });
+                merkeDruckAutomatisch(cardName, setCode, setNumber);
             }
             
             let deckKey = getCanonicalDeckKey(cardName, setCode, setNumber);
@@ -937,11 +933,7 @@ if (typeof window.addEventListener === 'function') {
             // UI-161: Legendary-Haelften getrennt halten (siehe addCardToDeckBatch).
             const legendaryHaelfte = typeof istLegendaryStadion === 'function' && istLegendaryStadion(setCode, setNumber);
             if (setCode && setNumber && !legendaryHaelfte) {
-                setRarityPreference(cardName, {
-                    mode: 'specific',
-                    set: setCode,
-                    number: setNumber
-                });
+                merkeDruckAutomatisch(cardName, setCode, setNumber);
                 devLog(`[addCardToDeck] Saved specific version preference for ${cardName}: ${setCode} ${setNumber}`);
             }
             
@@ -1628,7 +1620,8 @@ if (typeof window.addEventListener === 'function') {
             Object.keys(geleertesDeck || {}).forEach(function (k) {
                 const name = _deckLeerenBasisname(k);
                 if (!name || bleibt.has(name)) return;
-                if (Object.prototype.hasOwnProperty.call(rarityPreferences, name)) {
+                if (Object.prototype.hasOwnProperty.call(rarityPreferences, name)
+                    && !(rarityPreferences[name] && rarityPreferences[name].vonHand)) {   // VP-36
                     delete rarityPreferences[name];
                     weg.push(name);
                 }

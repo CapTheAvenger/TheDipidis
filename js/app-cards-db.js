@@ -5191,7 +5191,7 @@
                     totalCards
                 };
 
-                setRarityPreference(actualCardName, { mode: 'specific', set: setCode, number: setNumber });
+                setRarityPreference(actualCardName, { mode: 'specific', set: setCode, number: setNumber, vonHand: true });
 
                 if (typeof saveDeck === 'function') {
                     await saveDeck(updatedProfileDeck);
@@ -5305,7 +5305,7 @@
             window[ctx.orderKey] = order.filter((value, index, arr) => arr.indexOf(value) === index);
 
             // Save preference and refresh complete deck UI/persistence.
-            setRarityPreference(actualCardName, { mode: 'specific', set: setCode, number: setNumber });
+            setRarityPreference(actualCardName, { mode: 'specific', set: setCode, number: setNumber, vonHand: true });
             devLog('[RaritySwitch][select] replacement success', {
                 source: resolvedSource,
                 oldKey: resolvedOldKey,
@@ -5400,7 +5400,7 @@
 
             const firstPrint = desiredEntries[0];
             if (firstPrint) {
-                setRarityPreference(cardName, { mode: 'specific', set: firstPrint.setCode, number: firstPrint.setNumber });
+                setRarityPreference(cardName, { mode: 'specific', set: firstPrint.setCode, number: firstPrint.setNumber, vonHand: true });
             }
 
             showToast(t('toast.printQtyUpdated'), 'success');

@@ -1052,6 +1052,7 @@
          * Share deck via URL
          * Uses Firebase Firestore for short links if available, otherwise Base64
          */
+        const geteilteDecks = new Map();   // Deckinhalt -> Kennung des Links
         async function shareDeck(source) {
             let deck, order, archetype;
             if (source === 'cityLeague') {
@@ -1061,24 +1062,32 @@
             } else if (source === 'pastMeta') {
                 deck = window.pastMetaDeck; order = window.pastMetaDeckOrder; archetype = window.pastMetaCurrentArchetype;
             } else return;
-            if (!deck || typeof deck !== 'object') { showDeckShareToast('No deck data available!'); return; }
+            if (!deck || typeof deck !== 'object') { showDeckShareToast(t('deck.shareEmpty')); return; }
             const total = Object.values(deck || {}).reduce((s, c) => s + c, 0);
-            if (total === 0) { showDeckShareToast('No cards in deck to share!'); return; }
+            if (total === 0) { showDeckShareToast(t('deck.shareEmpty')); return; }
             
             const payload = { deck, order, archetype, source, timestamp: Date.now() };
 
             // Try Firebase Firestore for short links (if available)
             if (window.db && typeof window.db.collection === 'function') {
                 try {
-                    const shareId = generateShortId();
-                    await window.db.collection('shared_decks').doc(shareId).set(payload);
+                    // VP-37 (22.12.2026): jeder Klick legte ein neues oeffentliches
+                    // Dokument an, das niemand mehr loeschen kann. Dasselbe Deck
+                    // bekommt in dieser Sitzung denselben Link.
+                    const inhalt = JSON.stringify([deck, order, archetype, source]);
+                    let shareId = geteilteDecks.get(inhalt);
+                    if (!shareId) {
+                        shareId = generateShortId();
+                        await window.db.collection('shared_decks').doc(shareId).set(payload);
+                        geteilteDecks.set(inhalt, shareId);
+                    }
                     
                     const url = new URL(window.location.href);
                     url.searchParams.set('sharedDeck', shareId);
                     
                     navigator.clipboard.writeText(url.toString()).then(() => {
-                        showDeckShareToast(`Short link copied! (${total} cards)`);
-                    }).catch(() => { showInputModal({ title: 'Share Link', message: 'Copy this share link:', defaultValue: url.toString(), readonly: true }); });
+                        showDeckShareToast(t('deck.shareCopied', { n: total }));
+                    }).catch(() => { showInputModal({ title: t('deck.shareTitle'), message: t('deck.shareMessage'), defaultValue: url.toString(), readonly: true }); });
                     return;
                 } catch (err) {
                     console.warn('[shareDeck] Firebase Firestore failed, falling back to Base64:', err);
@@ -1090,8 +1099,8 @@
             const url = new URL(window.location.href);
             url.searchParams.set('deck', encoded);
             navigator.clipboard.writeText(url.toString()).then(() => {
-                showDeckShareToast(`Share link copied! (${total} cards)`);
-            }).catch(() => { showInputModal({ title: 'Share Link', message: 'Copy this share link:', defaultValue: url.toString(), readonly: true }); });
+                showDeckShareToast(t('deck.shareCopiedLong', { n: total }));
+            }).catch(() => { showInputModal({ title: t('deck.shareTitle'), message: t('deck.shareMessage'), defaultValue: url.toString(), readonly: true }); });
         }
 
         function generateShortId() {
@@ -1108,13 +1117,13 @@
             if (!toast) {
                 toast = document.createElement('div');
                 toast.id = 'deckShareToast';
-                toast.style.cssText = 'position:fixed;bottom:30px;left:50%;transform:translateX(-50%);background:var(--solid-ok);color:white;padding:14px 28px;border-radius:30px;font-weight:bold;font-size:1em;z-index:99999;box-shadow:0 4px 20px rgba(0,0,0,0.25);opacity:0;transition:opacity 0.3s;pointer-events:none;white-space:nowrap;';
+                toast.style.cssText = 'position:fixed;bottom:30px;left:50%;transform:translateX(-50%);background:var(--solid-ok);color:white;padding:14px 28px;border-radius:30px;font-weight:bold;font-size:1em;z-index:99999;box-shadow:0 4px 20px rgba(0,0,0,0.25);opacity:0;transition:opacity 0.3s;pointer-events:none;width:max-content;max-width:calc(100vw - 32px);box-sizing:border-box;text-align:center;';
                 document.body.appendChild(toast);
             }
             toast.textContent = msg;
             toast.style.opacity = '1';
             clearTimeout(toast._timeout);
-            toast._timeout = setTimeout(() => { toast.style.opacity = '0'; }, 3000);
+            toast._timeout = setTimeout(() => { toast.style.opacity = '0'; }, 5000);
         }
 
         async function importDeckFromUrl() {
@@ -1136,7 +1145,7 @@
                             return;
                         } else {
                             console.warn('[importDeckFromUrl] Shared deck not found:', sharedId);
-                            showDeckShareToast('Shared deck not found!');
+                            showDeckShareToast(t('deck.shareNotFound'));
                             return;
                         }
                     } catch (err) {

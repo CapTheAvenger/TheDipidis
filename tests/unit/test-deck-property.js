@@ -162,6 +162,7 @@ function createDeckEnv(overrides = {}) {
             return total;
         },
         setRarityPreference: () => {},
+        merkeDruckAutomatisch: () => {},
         getRarityPreference: () => null,
         getGlobalRarityPreference: () => 'min',
         saveRarityPreferences: () => {},

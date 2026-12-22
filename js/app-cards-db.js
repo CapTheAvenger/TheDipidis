@@ -3085,10 +3085,19 @@
                     return (a.name || '').localeCompare(b.name || '');
                 });
             } else if (sortOrder === 'coverage') {
-                // Sort by deck coverage (highest first)
+                /* Sort by deck coverage (highest first).
+                   VP-06 (22.12.2026): der Anteil haengt nur am Namen, wurde aber
+                   in JEDEM Vergleich neu gerechnet — gemessen 148 s, die Seite
+                   stand. Jetzt einmal je Name. */
+                const anteile = new Map();
+                const anteil = (c) => {
+                    const n = String(c.name || '').toLowerCase();
+                    if (!anteile.has(n)) anteile.set(n, (calculateDynamicCoverage(n) || {}).percentage || 0);
+                    return anteile.get(n);
+                };
                 cards.sort((a, b) => {
-                    const coverageA = (calculateDynamicCoverage(a.name.toLowerCase()) || {}).percentage || 0;
-                    const coverageB = (calculateDynamicCoverage(b.name.toLowerCase()) || {}).percentage || 0;
+                    const coverageA = anteil(a);
+                    const coverageB = anteil(b);
                     
                     // Sort by coverage descending
                     if (coverageB !== coverageA) {
@@ -3534,7 +3543,7 @@
             copyBtn.title = _cdbLabel('cdb.copyNamesTitle', 'Copy all filtered card names to clipboard');
             copyBtn.className = 'btn-green btn-outline btn-lg';
             copyBtn.onclick = () => {
-                const cardNames = window.filteredCardsData.map(c => c.name).join('\n');
+                const cardNames = [...new Set(window.filteredCardsData.map(c => c.name))].join('\n');
                 navigator.clipboard.writeText(cardNames).then(() => {
                     copyBtn.textContent = _cdbLabel('cdb.copied', 'Copied!');
                     copyBtn.classList.add('btn-success');
@@ -5191,7 +5200,7 @@
                     totalCards
                 };
 
-                setRarityPreference(actualCardName, { mode: 'specific', set: setCode, number: setNumber });
+                setRarityPreference(actualCardName, { mode: 'specific', set: setCode, number: setNumber, vonHand: true });
 
                 if (typeof saveDeck === 'function') {
                     await saveDeck(updatedProfileDeck);
@@ -5305,7 +5314,7 @@
             window[ctx.orderKey] = order.filter((value, index, arr) => arr.indexOf(value) === index);
 
             // Save preference and refresh complete deck UI/persistence.
-            setRarityPreference(actualCardName, { mode: 'specific', set: setCode, number: setNumber });
+            setRarityPreference(actualCardName, { mode: 'specific', set: setCode, number: setNumber, vonHand: true });
             devLog('[RaritySwitch][select] replacement success', {
                 source: resolvedSource,
                 oldKey: resolvedOldKey,
@@ -5400,7 +5409,7 @@
 
             const firstPrint = desiredEntries[0];
             if (firstPrint) {
-                setRarityPreference(cardName, { mode: 'specific', set: firstPrint.setCode, number: firstPrint.setNumber });
+                setRarityPreference(cardName, { mode: 'specific', set: firstPrint.setCode, number: firstPrint.setNumber, vonHand: true });
             }
 
             showToast(t('toast.printQtyUpdated'), 'success');

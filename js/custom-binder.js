@@ -1657,9 +1657,13 @@
                     ? `<span class="meta-binder-count-intl">${card.ownedIntlTotal}/${card.maxCount} ✓</span>`
                     : `<span class="meta-binder-count-missing">${card.ownedIntlTotal}/${card.maxCount}</span>`);
 
-            const safeCardId = escapeHtml(card.cardId);
+            // VP-34: Sammlung und Wunschliste fuehren „Name|Set|Nummer". card.cardId
+            // ist der Familienschluessel des Binders („intl:30C-100") — damit
+            // geschriebene Eintraege zaehlten mit, waren aber nirgends zu sehen.
+            const kartenId = shared.buildCardId(card.name, card.set, card.number);
+            const safeCardId = escapeHtml(kartenId);
             const ownedCount = card.ownedExact || 0;
-            const userWantsCard = window.userWishlist && window.userWishlist.has(card.cardId);
+            const userWantsCard = window.userWishlist && window.userWishlist.has(kartenId);
             const missingCount = Math.max(0, card.maxCount - ownedCount);
 
             // Print mode: no collection +/-/wishlist micro-badges (other
@@ -1689,7 +1693,7 @@
                     </div>`;
 
             return { name: card.name, html: `
-                <div class="meta-binder-card ${statusClass}" data-type="${escapeHtml(typeMeta.type)}" data-set="${escapeHtml(String(card.set || ''))}" data-supertype="${escapeHtml(typeMeta.supertype)}" data-is-ace-spec="${typeMeta.isAceSpec ? 'true' : 'false'}" data-name="${safeName}" data-pokedex="${String(dexNumber)}" data-set-order="${String(setOrder)}" data-number-sort="${String(numberSort)}" data-card-id="${safeCardId}" data-family-refs="${escapeHtml((Array.isArray(card.familyRefs) ? card.familyRefs : []).join(','))}" data-max-count="${String(card.maxCount || 0)}" title="Decks: ${deckList}">
+                <div class="meta-binder-card ${statusClass}" data-type="${escapeHtml(typeMeta.type)}" data-set="${escapeHtml(String(card.set || ''))}" data-supertype="${escapeHtml(typeMeta.supertype)}" data-is-ace-spec="${typeMeta.isAceSpec ? 'true' : 'false'}" data-name="${safeName}" data-pokedex="${String(dexNumber)}" data-set-order="${String(setOrder)}" data-number-sort="${String(numberSort)}" data-card-id="${safeCardId}" data-druck-id="${escapeHtml(card.cardId || kartenId)}" data-family-refs="${escapeHtml((Array.isArray(card.familyRefs) ? card.familyRefs : []).join(','))}" data-max-count="${String(card.maxCount || 0)}" title="Decks: ${deckList}">
                     ${imageUrl
                         ? `<img src="${safeImage}" alt="${safeName}" class="meta-binder-card-img" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
                            <div class="meta-binder-card-fallback" style="display:none">${safeName}</div>`
@@ -1842,7 +1846,10 @@
     function cbTogglePrintedBtn(btn) {
         const cardEl = btn.closest('.meta-binder-card');
         if (!cardEl || !_cbPrintedSet) return;
-        const cardId = cardEl.getAttribute('data-card-id') || '';
+        // Der Druckstand fuehrt den Schluessel des Binders („intl:ASC-247|…"),
+        // nicht die Kartenkennung der Sammlung (VP-34) — sonst liesse sich
+        // „Gedruckt" bei Bestandskarten nicht mehr abwaehlen.
+        const cardId = cardEl.getAttribute('data-druck-id') || cardEl.getAttribute('data-card-id') || '';
         const name = cardEl.getAttribute('data-name') || '';
         const familyRefs = (cardEl.getAttribute('data-family-refs') || '').split(',').filter(Boolean);
         const card = { cardId, name, familyRefs };
@@ -2048,9 +2055,10 @@
 
         let added = 0;
         missingCards.forEach(card => {
-            if (!window.userWishlist || !window.userWishlist.has(card.cardId)) {
+            const kartenId = mb().buildCardId(card.name, card.set, card.number);   // VP-34
+            if (!window.userWishlist || !window.userWishlist.has(kartenId)) {
                 if (typeof addToWishlist === 'function') {
-                    addToWishlist(card.cardId);
+                    addToWishlist(kartenId);
                     added++;
                 }
             }

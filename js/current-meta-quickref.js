@@ -1143,7 +1143,7 @@
 
     const html = `
       <div class="three-way-compare-summary">
-        <span class="three-way-chip-all">●  ${tallies.all} ${_escHtml(_tt('cm.threeWayAgreeAll', 'all 3 agree'))}</span>
+        <span class="three-way-chip-all">●  ${tallies.all} ${_escHtml(_tt('cm.threeWayAgreeAll', 'in all 3'))}</span>
         <span class="three-way-chip-two">●  ${tallies.two} ${_escHtml(_tt('cm.threeWayAgree2', '2 of 3'))}</span>
         <span class="three-way-chip-one">●  ${tallies.one} ${_escHtml(_tt('cm.threeWayOnlyOne', 'only 1'))}</span>
       </div>

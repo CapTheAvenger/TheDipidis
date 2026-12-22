@@ -2314,9 +2314,10 @@
 
         let added = 0;
         missingCards.forEach(card => {
-            if (!window.userWishlist || !window.userWishlist.has(card.cardId)) {
+            const kartenId = buildCardId(card.name, card.set, card.number);   // VP-34: nicht der Familienschluessel
+            if (!window.userWishlist || !window.userWishlist.has(kartenId)) {
                 if (typeof addToWishlist === 'function') {
-                    addToWishlist(card.cardId);
+                    addToWishlist(kartenId);
                     added++;
                 }
             }

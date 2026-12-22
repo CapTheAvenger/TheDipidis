@@ -447,9 +447,24 @@
   // eine absolute Schwelle (CLAUDE.md: Veraenderung messen).
   let _ausgelasseneOnlineZeilen   = 0;
   let _ausgelasseneOnlineTurniere = [];
+  // FE-134: so viele Online-LISTEN (nicht Zeilen) fielen weg, weil sie
+  // nicht mehr Siege als Niederlagen haben.
+  let _onlineOhnePositiveBilanz   = 0;
 
   function _norm(s) {
     return String(s || '').trim().toLowerCase();
+  }
+
+  /** FE-134 (Festlegung Hausi 22.12.2026: „nicht zeigen, wie man schlechter
+   *  spielt"): eine Online-Liste zaehlt fuer die Kartenwahl nur mit mehr
+   *  Siegen als Niederlagen. Online-Turniere veroeffentlichen JEDE Liste,
+   *  auch die mit 0-7; ein niedriges Platzgewicht machte daraus immer noch
+   *  Stimmen. Papierlisten sind schon durch den Day-2-Cut gefiltert.
+   *  Meta-Anteile und Win Rates rechnen an anderer Stelle und weiter mit
+   *  allen Spielen. */
+  function zaehltFuerKartenwahl(r) {
+    if (String(r.quelle || '').trim() !== 'online') return true;
+    return (parseInt(r.wins || '0', 10) || 0) > (parseInt(r.losses || '0', 10) || 0);
   }
 
   function _placementWeight(place, feldgroesse) {
@@ -761,6 +776,7 @@
          `spielerzahl` fuellt, kommen sie von selbst zurueck. */
       let _ohneFeld = 0;
       const _ohneFeldTurniere = new Set();
+      const _ohneBilanz = new Set();
       for (const r of rows) {
         const arch = (r.deck_archetype || '').trim();
         if (!arch) continue;
@@ -782,6 +798,7 @@
           if (!_tournamentSizes.has(tid)) _tournamentSizes.set(tid, feld);
         }
         const listKey = `${tid}|${ply}|${place}`;
+        if (!zaehltFuerKartenwahl(r)) { _ohneBilanz.add(listKey); continue; }
         if (!_byList.has(listKey)) {
           const listObj = {
             tournament_id:    tid,
@@ -833,6 +850,7 @@
       }
       _ausgelasseneOnlineZeilen  = _ohneFeld;
       _ausgelasseneOnlineTurniere = Array.from(_ohneFeldTurniere);
+      _onlineOhnePositiveBilanz = _ohneBilanz.size;
       _loadPromise = null;
     })();
     return _loadPromise;
@@ -2305,7 +2323,8 @@
     if (de) {
       let t = online > 0
         ? `Gemischte Grundlage: ${zahl(online)} der ${nL} Listen kommen aus `
-          + 'Online-Turnieren, wo JEDE Liste des Turniers veroeffentlicht wird. '
+          + 'Online-Turnieren; dort zaehlen nur Listen mit mehr Wins als '
+          + 'Losses. '
           + 'Der Rest kommt von limitlesstcg.com, das Decklisten erst ab '
           + 'Day 2 zeigt'
         : 'Limitless veroeffentlicht Decklisten erst ab Day 2. Der Bau steht '
@@ -2319,7 +2338,7 @@
     }
     let t = online > 0
       ? `Mixed basis: ${online} of ${nL} lists come from online tournaments, `
-        + 'where every list in the field is published. The rest come from '
+        + 'where only lists with more wins than losses count. The rest come from '
         + 'limitlesstcg.com, which shows decklists from Day 2 onward'
       : 'Limitless publishes decklists from Day 2 onward, so this build rests '
         + 'on the top cut, not the whole field';
@@ -2456,6 +2475,8 @@
       sizeWeight:       _sizeWeight,
       ausgelasseneOnlineZeilen:   () => _ausgelasseneOnlineZeilen,
       ausgelasseneOnlineTurniere: () => _ausgelasseneOnlineTurniere.slice(),
+      onlineOhnePositiveBilanz:   () => _onlineOhnePositiveBilanz,
+      zaehltFuerKartenwahl,
       isBasicEnergy:    _isBasicEnergy,
       isEnergy:         _isEnergy,
       isAceSpec:        _isAceSpec,

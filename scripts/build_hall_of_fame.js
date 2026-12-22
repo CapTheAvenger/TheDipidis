@@ -115,6 +115,8 @@ const ZUSATZ = /\s+(ex|EX|GX|V|VMAX|VSTAR|V-UNION|BREAK|LV\.X)$/;
     -> roaring-moon). Woerter ohne Karte ("Box", "LZ", "Future") fallen
     weg; bleibt nichts, ist die Liste leer und die Seite zeigt den
     Anfangsbuchstaben. Hoechstens zwei Bilder, wie ueberall. */
+const kennung = (f) => f.split(/\s+/).join('-').toLowerCase().replace(/['.’:]/g, '').replace(/é/g, 'e');
+
 function iconsAusListen(name, karten) {
     const kandidaten = new Map();
     for (const k of karten || []) {
@@ -126,10 +128,20 @@ function iconsAusListen(name, karten) {
         // auch "Greninja" — aber "Iron Thorns ex" NICHT "Thorns": nur
         // benannte Formvorsilben fallen weg, sonst entstuende ein Bild
         // einer Art, die es nicht gibt.
+        // "Mega Golisopod ex" heisst bei Limitless golisopod-mega und trifft
+        // auch den Archetyp "Golisopod Arboliva" (FE-130).
+        const mega = /^Mega (.+?)(?: ([XYZ]))?$/.exec(basis);
+        if (mega) {
+            const slug = kennung(mega[1]) + '-mega' + (mega[2] ? '-' + mega[2].toLowerCase() : '');
+            for (const schl of [basis.toLowerCase(), mega[1].toLowerCase()]) {
+                if (!kandidaten.has(schl)) kandidaten.set(schl, slug);
+            }
+            continue;
+        }
         const formen = [basis, basis.replace(FORMVORSILBE, '')];
         for (const f of formen) {
             const schl = f.toLowerCase();
-            if (f && !kandidaten.has(schl)) kandidaten.set(schl, f.split(/\s+/).join('-').toLowerCase().replace(/['.’:]/g, '').replace(/é/g, 'e'));
+            if (f && !kandidaten.has(schl)) kandidaten.set(schl, kennung(f));
         }
     }
     const tokens = String(name || '').split(/\s+/).filter(Boolean);
@@ -168,6 +180,18 @@ function iconsFuerUnbekannte(turniere, iconDaten, normalize) {
     const raus = {};
     for (const [name, k] of karten) raus[name] = iconsAusListen(name, k);
     return raus;
+}
+
+const ICON_DATEI = 'icons.json';
+const sortiert = (o) => Object.fromEntries(Object.keys(o).sort().map((k) => [k, o[k]]));
+
+/** FE-130: ein Archetyp kann in mehreren Formaten stehen. Der Eintrag mit den
+    meisten Bildern gewinnt; bei Gleichstand der zuerst gelesene. */
+function iconsVereinen(ziel, neu) {
+    for (const [name, slugs] of Object.entries(neu || {})) {
+        if (!ziel[name] || slugs.length > ziel[name].length) ziel[name] = slugs;
+    }
+    return ziel;
 }
 
 /** Konsens je Archetyp mit dem echten Deckbau-Motor, nur aus diesen Listen. */
@@ -271,6 +295,7 @@ async function main() {
 
     fs.mkdirSync(ZIEL, { recursive: true });
     const index = { erzeugt_am: new Date().toISOString(), quelle: 'tournament_decklists_per_player_* (quelle=papier)', metas: [] };
+    const alleIcons = {};
     for (const [meta, zeilen] of jeMeta) {
         const turniere = turniereBauen(zeilen, feldgroessen);
         const archetypen = Array.from(new Set(turniere.flatMap((t) => t.archetypen.map((a) => a.name)))).sort();
@@ -278,6 +303,7 @@ async function main() {
         const datei = meta + '.json';
         const icons = iconsFuerUnbekannte(turniere, iconDaten, normalize);
         fs.writeFileSync(path.join(ZIEL, datei), JSON.stringify({ meta, turniere, konsens, icons }));
+        iconsVereinen(alleIcons, icons);
         index.metas.push({
             meta, datei, turniere: turniere.length,
             von: turniere.length ? turniere[turniere.length - 1].datum : '', bis: turniere.length ? turniere[0].datum : '',
@@ -287,9 +313,11 @@ async function main() {
     }
     index.metas.sort((a, b) => String(b.bis).localeCompare(String(a.bis)));
     fs.writeFileSync(path.join(ZIEL, 'index.json'), JSON.stringify(index, null, 1));
+    // FE-130: dieselben Bilder fuer alle anderen Ansichten (js/archetype-icons.js).
+    fs.writeFileSync(path.join(ZIEL, ICON_DATEI), JSON.stringify(sortiert(alleIcons), null, 1) + '\n');
 }
 
 if (require.main === module) {
     main().catch((e) => { console.error(e); process.exit(1); });
 }
-module.exports = { csvLesen, turniereBauen, platzZahl, iconsAusListen, iconsFuerUnbekannte };
+module.exports = { csvLesen, turniereBauen, platzZahl, iconsAusListen, iconsFuerUnbekannte, iconsVereinen, ICON_DATEI };

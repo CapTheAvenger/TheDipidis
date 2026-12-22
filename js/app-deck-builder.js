@@ -719,11 +719,7 @@ if (typeof window.addEventListener === 'function') {
 
             // When auto-generating, save version preference
             if (setCode && setNumber && !legendaryHaelfte) {
-                setRarityPreference(cardName, {
-                    mode: 'specific',
-                    set: setCode,
-                    number: setNumber
-                });
+                merkeDruckAutomatisch(cardName, setCode, setNumber);
             }
             
             let deckKey = getCanonicalDeckKey(cardName, setCode, setNumber);
@@ -937,11 +933,7 @@ if (typeof window.addEventListener === 'function') {
             // UI-161: Legendary-Haelften getrennt halten (siehe addCardToDeckBatch).
             const legendaryHaelfte = typeof istLegendaryStadion === 'function' && istLegendaryStadion(setCode, setNumber);
             if (setCode && setNumber && !legendaryHaelfte) {
-                setRarityPreference(cardName, {
-                    mode: 'specific',
-                    set: setCode,
-                    number: setNumber
-                });
+                merkeDruckAutomatisch(cardName, setCode, setNumber);
                 devLog(`[addCardToDeck] Saved specific version preference for ${cardName}: ${setCode} ${setNumber}`);
             }
             
@@ -1628,7 +1620,8 @@ if (typeof window.addEventListener === 'function') {
             Object.keys(geleertesDeck || {}).forEach(function (k) {
                 const name = _deckLeerenBasisname(k);
                 if (!name || bleibt.has(name)) return;
-                if (Object.prototype.hasOwnProperty.call(rarityPreferences, name)) {
+                if (Object.prototype.hasOwnProperty.call(rarityPreferences, name)
+                    && !(rarityPreferences[name] && rarityPreferences[name].vonHand)) {   // VP-36
                     delete rarityPreferences[name];
                     weg.push(name);
                 }
@@ -1686,24 +1679,25 @@ if (typeof window.addEventListener === 'function') {
             const _geleertesDeck = Object.assign({}, (source === 'cityLeague') ? window.cityLeagueDeck
                 : (source === 'currentMeta') ? window.currentMetaDeck : window.pastMetaDeck);
 
+            /* VP-39 (22.12.2026): geleert wird das DECK, nicht die Auswahl. Der
+               Archetyp steht weiter im Dropdown; ihn hier auf null zu setzen
+               liess den 3-Wege-Vergleich „Erst ein Archetyp …" melden und
+               Speichern unter „Custom" ablegen. */
             if (source === 'cityLeague') {
                 window.cityLeagueDeck = {};
                 window.cityLeagueDeckOrder = [];
-                window.currentCityLeagueArchetype = null;
                 // CRITICAL: Remove from localStorage completely
                 localStorage.removeItem('cityLeagueDeck');
                 devLog('[clearDeck] City League deck cleared and removed from localStorage');
             } else if (source === 'currentMeta') {
                 window.currentMetaDeck = {};
                 window.currentMetaDeckOrder = [];
-                window.currentMetaArchetype = null;
                 // CRITICAL: Remove from localStorage completely
                 localStorage.removeItem('currentMetaDeck');
                 devLog('[clearDeck] Current Meta deck cleared and removed from localStorage');
             } else if (source === 'pastMeta') {
                 window.pastMetaDeck = {};
                 window.pastMetaDeckOrder = [];
-                window.pastMetaCurrentArchetype = null;
                 // CRITICAL: Remove from localStorage completely
                 localStorage.removeItem('pastMetaDeck');
                 devLog('[clearDeck] Past Meta deck cleared and removed from localStorage');
@@ -3546,7 +3540,7 @@ if (typeof window.addEventListener === 'function') {
                 }
 
                 const safeName = (title || 'deck').replace(/[^a-zA-Z0-9äöüÄÖÜß _-]/g, '').replace(/\s+/g, '_');
-                const fileName = `${safeName}_${new Date().toISOString().slice(0,10)}.png`;
+                const fileName = `${safeName}_${heuteOrt()}.png`;
                 const file = new File([blob], fileName, { type: 'image/png' });
 
                 // Mobile: native Share API → opens the OS share sheet
@@ -3683,7 +3677,7 @@ if (typeof window.addEventListener === 'function') {
                 return;
             }
             const safeName = (_shareImageTitle || 'deck').replace(/[^a-zA-Z0-9äöüÄÖÜß _-]/g, '').replace(/\s+/g, '_');
-            const fileName = `${safeName}_${new Date().toISOString().slice(0,10)}.png`;
+            const fileName = `${safeName}_${heuteOrt()}.png`;
             const url = URL.createObjectURL(_shareImageBlob);
             const a = document.createElement('a');
             a.href = url;
@@ -3701,7 +3695,7 @@ if (typeof window.addEventListener === 'function') {
                 return;
             }
             const safeName = (_shareImageTitle || 'deck').replace(/[^a-zA-Z0-9äöüÄÖÜß _-]/g, '').replace(/\s+/g, '_');
-            const fileName = `${safeName}_${new Date().toISOString().slice(0,10)}.png`;
+            const fileName = `${safeName}_${heuteOrt()}.png`;
             const file = new File([_shareImageBlob], fileName, { type: 'image/png' });
             try {
                 await navigator.share({ files: [file], title: _shareImageTitle || 'Deck' });

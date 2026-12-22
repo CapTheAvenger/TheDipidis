@@ -1614,7 +1614,7 @@
             }
             var dateiname = function (v) {
                 return safeName(spec.name) + '_analyse_' + (v === 'online' ? '' : v + '_')
-                    + new Date().toISOString().slice(0, 10) + '.png';
+                    + window.heuteOrt() + '.png';
             };
             var hatMajor = (spec.majorMatchups || []).length > 0;
             return baue('online').then(function (cv) {
@@ -1654,7 +1654,7 @@
         ]).then(function (art) {
             var cv = resultCardCanvas(spec, { icons: art[0], rIcons: art[1] });
             return deliver(cv, safeName(spec.tournament) + '_ergebnis_'
-                + new Date().toISOString().slice(0, 10) + '.png');
+                + window.heuteOrt() + '.png');
         }).catch(function (err) {
             console.error('[DsShare] result card failed', err);
             toast(L('Bild-Export fehlgeschlagen', 'Image export failed'), 'error');
@@ -2254,7 +2254,7 @@
             var cv = postCardCanvas(spec, { icons: aa[0], rIcons: aa[1], karten: aa[2] });
             return deliver(cv, safeName(spec.tournament)
                 + (o.ohneDeckliste ? '_post_ohne_liste_' : '_post_')
-                + new Date().toISOString().slice(0, 10) + '.png');
+                + window.heuteOrt() + '.png');
         }).catch(function (err) {
             console.error('[DsShare] post card failed', err);
             toast(L('Bild-Export fehlgeschlagen', 'Image export failed'), 'error');
@@ -2879,7 +2879,7 @@
                         fehlend + ' card image(s) missing from the post.'), 'warning', 5000);
             }
             return deliver(cv, safeName(titel) + '_post_'
-                + new Date().toISOString().slice(0, 10) + '.png');
+                + window.heuteOrt() + '.png');
         }).catch(function (e) {
             console.error('[DsShare] Deck-Post fehlgeschlagen', e);
             toast(L('Bild-Export fehlgeschlagen', 'Image export failed'), 'error');

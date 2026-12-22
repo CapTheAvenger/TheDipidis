@@ -58,6 +58,10 @@
       "labs": "Basic Box",
       "beleg": "Turnier 0071: 18 Tag-2-Listen unter 'Ogerpon Box'; labs fuehrt fuer dasselbe Turnier 'Basic Box' mit 74 Piloten und kein 'Ogerpon Box'."
     },
+    "Ogerpon Meganium": {
+      "labs": "Ogerpon Meganium Arboliva",
+      "beleg": "22.12.2026, je Spieler über (Turnier, Platz) gegen player_continuity.csv gehalten: 27 von 28 Listen unter 'Ogerpon Meganium' (TEF-30C 22, TEF-DLR 5) führt labs als 'Ogerpon Meganium Arboliva', eine als 'Other'."
+    },
     "Hydrapple": {
       "labs": "Ogerpon Meganium Hydrapple",
       "beleg": "Turniere 0069 (23 Listen) und 0071 (1 Liste) unter 'Hydrapple'; labs fuehrt dort ausschliesslich 'Ogerpon Meganium Hydrapple' (114 bzw. 12 Piloten) und kein blosses 'Hydrapple'. ACHTUNG: in TEF-CRI gibt es 'Hydrapple' in BEIDEN Dateien — die Bruecke gilt deshalb nur, wenn der labs-Name fehlt."

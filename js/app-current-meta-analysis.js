@@ -2959,7 +2959,7 @@
                 (t.date ? `<span class="top256-date">(${(() => { const _d = (typeof parseEnglishTournamentDate === 'function') ? parseEnglishTournamentDate(t.date) : null; return _d ? _d.toLocaleDateString((typeof getLang === 'function' && getLang() === 'en') ? 'en-GB' : 'de-DE', { day: '2-digit', month: '2-digit', year: 'numeric' }) : t.date; })()})</span>` : '') +  /* F2-12 (07.10.2026): „(26th September 2026)" auf Deutsch */
                 `</div>`
             ).join('')
-            + `<div class="top256-herkunft" style="margin-top:8px;font-size:0.72em;line-height:1.35;color:var(--ink-2, #555);">`
+            + `<div class="top256-herkunft" style="margin-top:8px;font-size:max(11px,0.72em);line-height:1.35;color:var(--ink-2, #555);">`
             + escapeHtml(_hinweisSichtbar256) + `</div>`;
             const _titel256 = document.querySelector('.current-meta-top256-title');
             if (_titel256) {

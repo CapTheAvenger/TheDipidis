@@ -126,8 +126,9 @@ const BASE_PATH = './data/';
                 cancelBtn.onclick = () => close(null);
                 okBtn.onclick = () => close(opts.readonly ? null : input.value);
                 overlay.onclick = e => { if (e.target === overlay) close(null); };
-                input.addEventListener('keydown', e => { if (e.key === 'Enter' && !opts.textarea) { e.preventDefault(); close(opts.readonly ? null : input.value); } if (e.key === 'Escape') close(null); });
-                document.addEventListener('keydown', function esc(e) { if (e.key === 'Escape') { document.removeEventListener('keydown', esc); close(null); } });
+                input.addEventListener('keydown', e => { if (e.key === 'Enter' && !opts.textarea) { e.preventDefault(); close(opts.readonly ? null : input.value); } if (e.key === 'Escape') { e.preventDefault(); close(null); } });
+                // preventDefault: sonst schliesst dieselbe Taste das Fenster darunter mit (VP-43).
+                document.addEventListener('keydown', function esc(e) { if (e.key === 'Escape') { document.removeEventListener('keydown', esc); if (!_zu) { e.preventDefault(); close(null); } } });
 
                 if (!opts.readonly) btnRow.appendChild(cancelBtn);
                 btnRow.appendChild(okBtn);
@@ -504,6 +505,31 @@ const BASE_PATH = './data/';
             };
             document.addEventListener('keydown', _hilfeTastenZuhoerer, true);
         }
+
+        /* VP-43 (22.12.2026): diese Fenster hatten keinen Escape-Weg. Alle
+         * schliessen beim Klick auf ihren Hintergrund; Escape loest genau
+         * diesen Klick aus. Nur das oberste Fenster: gemessen am Element in
+         * der Bildmitte, sonst schloesse Escape in einer Rueckfrage das
+         * Fenster darunter gleich mit. */
+        const FENSTER_MIT_ESCAPE = ['drawSimulatorModal', 'shareImageModal', 'imageViewModal',
+            'wishlistGridModal', 'wishlistCardmarketModal', 'tradelistGridModal', 'bjEditEntryModal',
+            'metaBinderDroppedModal', 'deckCompareModal', 'compare-active-modal', 'deck-compare-source-modal'];
+
+        function oberstesFensterMitEscape() {
+            if (typeof document.elementFromPoint !== 'function') return null;
+            const mitte = document.elementFromPoint(window.innerWidth / 2, window.innerHeight / 2);
+            if (!mitte || !mitte.closest) return null;
+            return mitte.closest(FENSTER_MIT_ESCAPE.map((id) => '#' + id).join(','));
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key !== 'Escape' || e.defaultPrevented) return;
+            const fenster = oberstesFensterMitEscape();
+            if (!fenster) return;
+            e.preventDefault();
+            e.stopImmediatePropagation();
+            fenster.click();
+        });
 
         function closeHelpModal() {
             const modal = document.getElementById('helpModal');
@@ -3893,6 +3919,17 @@ const BASE_PATH = './data/';
             if (!cardName) return;
             rarityPreferences[cardName] = pref;
             saveRarityPreferences();
+        }
+
+        /* VP-36 (22.12.2026): jedes Hinzufuegen merkte sich den Druck als
+           Vorliebe — „Max Consistency", ein Import oder ein „+" an der Kachel
+           ueberschrieben so still, was mit ★ gewaehlt war, und „Leeren"
+           loeschte es danach. Von Hand gewaehlte Vorlieben tragen `vonHand`
+           und werden von hier aus nie angefasst. */
+        function merkeDruckAutomatisch(cardName, setCode, setNumber) {
+            const bisher = getRarityPreference(cardName);
+            if (bisher && bisher.vonHand) return;
+            setRarityPreference(cardName, { mode: 'specific', set: setCode, number: setNumber });
         }
 
         function getRarityPreference(cardName) {

@@ -284,7 +284,8 @@ describe('C1 — ein Klick leert nicht, zwei Klicks leeren', () => {
         u.klick('pastMeta').vor(500).klick('pastMeta');
         assert.deepEqual(rein(u.fenster.pastMetaDeck), {}, 'das Deck ist nicht leer');
         assert.deepEqual(rein(u.fenster.pastMetaDeckOrder), []);
-        assert.equal(u.fenster.pastMetaCurrentArchetype, null);
+        assert.equal(u.fenster.pastMetaCurrentArchetype, u.vorher ? u.vorher.archetyp : 'PM',
+            'VP-39: der gewaehlte Archetyp steht weiter im Dropdown und muss bleiben');
         assert.deepEqual(rein(u.protokoll.entfernt), ['pastMetaDeck'],
             'aus dem Speicher wurde das falsche Deck genommen: ' + u.protokoll.entfernt.join(', '));
         assert.ok(u.protokoll.gerufen.includes('renderPastMetaCards'),

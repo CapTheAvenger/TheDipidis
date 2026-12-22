@@ -17,9 +17,16 @@
   // DA-21 (01.10.2026): fuer "golisopod-mega" gibt es auf dem Limitless-CDN
   // kein Bild (live gemessen), fuer "golisopod" schon. Faellt ein "-mega"-Bild
   // aus, wird einmal die Grundform versucht, sonst versteckt sich das Bild.
-  const ICON_FEHLER = "if(!this.dataset.fb&&/-mega\\.png$/.test(this.src)){this.dataset.fb=1;this.src=this.src.replace('-mega.png','.png')}else{this.style.display='none'}";
+  // SC-71 (22.12.2026): dasselbe fuer "-mega-z" — "garchomp-mega-z" und
+  // "absol-mega-z" fehlen auf dem CDN, "lucario-mega-z" laedt (in Chrome gemessen).
+  const ICON_FEHLER = "if(!this.dataset.fb&&/-mega(-[a-z])?\\.png$/.test(this.src)){this.dataset.fb=1;this.src=this.src.replace(/-mega(-[a-z])?\\.png$/,'.png')}else{this.style.display='none'}";
 
   const DATA_URL = 'data/archetype_icons.json';
+  // FE-130 (22.12.2026): Bilder fuer Archetypen alter Formate, abgelesen an den
+  // Pokemon ihrer Listen (scripts/build_hall_of_fame.js). Bis dahin kannte sie
+  // nur die Hall of Fame; ueberall sonst wurde aus "Roaring Moon Dudunsparce"
+  // "roaring" und "moon" geraten — zwei Bilder, die es nicht gibt.
+  const ALT_URL = 'data/hall_of_fame/icons.json';
 
   // Cache-buster so a fresh deploy's JSON is picked up even when the
   // browser cached an older version of this script. We intentionally
@@ -32,6 +39,7 @@
 
   let _data = null;
   let _normalizedIndex = null;
+  let _altIndex = new Map();
   let _loadPromise = null;
 
   function normalize(name) {
@@ -57,12 +65,18 @@
     // force-cache — it made stale JSON stick even after the script was
     // updated, which hid newly-added archetypes like Raging Bolt Noctowl.
     const urlWithVersion = DATA_URL + '?v=' + encodeURIComponent(CACHE_TOKEN);
+    // Die Altliste ist Zugabe: fehlt sie, bleibt der Rateweg.
+    const alt = Promise.resolve()
+      .then(() => fetch(ALT_URL + '?v=' + encodeURIComponent(CACHE_TOKEN)))
+      .then(r => (r && r.ok ? r.json() : {}))
+      .catch(() => ({}));
     _loadPromise = fetch(urlWithVersion)
       .then(r => {
         if (!r.ok) throw new Error(`archetype_icons.json HTTP ${r.status}`);
         return r.json();
       })
-      .then(json => {
+      .then(async json => {
+        _altIndex = _buildIndex(await alt);
         _data = json;
         _normalizedIndex = _buildIndex(json.archetypes || {});
         return _data;
@@ -245,7 +259,12 @@
       return species.map(s => prefix + s + suffix);
     }
 
-    // Fallback 2: no entry at all → guess slugs from the name words.
+    // Fallback 2 (FE-130): Archetypen alter Formate, aus ihren Listen gelesen.
+    // Eine leere Liste ("Lost Zone Box") heisst: kein Pokemon im Namen, kein Bild.
+    const ausListen = _altIndex.get(normalize(archetypeName));
+    if (Array.isArray(ausListen)) return ausListen.map(s => prefix + s + suffix);
+
+    // Fallback 3: no entry at all → guess slugs from the name words.
     // Covers newly-discovered archetypes that haven't been scraped yet,
     // and JP City League names that slipped past the backend matcher.
     const speculative = _speculativeSlugs(archetypeName);

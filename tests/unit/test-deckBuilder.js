@@ -107,6 +107,7 @@ function baue(opts = {}) {
         // Nachbarn, die NICHT zum Pruefgegenstand gehoeren
         devLog: () => {},
         setRarityPreference: (name, pref) => protokoll.druckwunsch.push([name, pref]),
+        merkeDruckAutomatisch: (name, set, number) => protokoll.druckwunsch.push([name, { mode: 'specific', set, number }]),
         getRarityPreference: () => null,
         getIndexedCardBySetNumber: (s, n) => index[`${s}-${n}`] || null,
         getCanonicalCardRecord: () => null,

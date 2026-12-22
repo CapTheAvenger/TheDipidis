@@ -344,7 +344,8 @@
         var gang = document.createTreeWalker(wurzel, NodeFilter.SHOW_TEXT, {
             acceptNode: function (n) {
                 var p = n.parentNode;
-                return (p && /^(SCRIPT|STYLE)$/.test(p.nodeName)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+                return (p && (/^(SCRIPT|STYLE)$/.test(p.nodeName) || (p.hasAttribute && p.hasAttribute('data-ohne-namen'))))
+                    ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
             }
         });
         var knoten = [];
@@ -1122,7 +1123,12 @@
     /* Kopf der Buehne: Titel, DE|EN, Schliessen. Klebt oben (css), damit
      * der Umschalter beim Scrollen erreichbar bleibt. */
     function buehneKopf(g, sprache, fehltEn) {
-        return '<div class="mcl-buehne-kopf"><h4>' + esc(T('geoeffnet')) + ': ' + esc(g.titel) + '</h4>' +
+        /* VP-28 (22.12.2026): der Titel folgt der Sprache der Fassung. Vorher
+         * stand immer g.titel da, und namenAngleichen() machte in der deutschen
+         * Fassung „Mega-Excadrill-ex“ daraus — Kachel und Fenster hiessen
+         * verschieden, deutsch und englisch genau vertauscht. */
+        var titel = (sprache === 'en' && g.titelEn) ? g.titelEn : g.titel;
+        return '<div class="mcl-buehne-kopf"><h4 data-ohne-namen>' + esc(T('geoeffnet')) + ': ' + esc(titel) + '</h4>' +
             '<div class="mcl-kopf-rechts"><div class="mcl-sprachwahl" role="group" aria-label="' + esc(T('sprache')) + '">' +
             ['de', 'en'].map(function (l) {
                 return '<button type="button" class="mcl-sprachknopf" data-mcl-sprache="' + l + '" aria-pressed="' +
@@ -1213,6 +1219,10 @@
             if (!istEn) namenAngleichen(buehne, erg[1]);
             verdrahte(buehne, g);
             var zielS = springZiel; springZiel = null;
+            if (zielS && zielS.bereich) {
+                var bereichKnopf = buehne.querySelector('.mcl-bereich[data-mcl-ziel="' + zielS.bereich + '"]');
+                if (bereichKnopf && bereichKnopf.getAttribute('aria-pressed') !== 'true') bereichKnopf.click();
+            }
             if (zielS && springeAufSeite(buehne, zielS)) return;
             if (zielS) { try { window.scrollTo(0, zielS.y); } catch (e) { } return; }
             try { buehne.scrollIntoView({ behavior: (window.scrollVerhalten ? window.scrollVerhalten() : 'smooth'), block: 'start' }); } catch (e) { }
@@ -2520,6 +2530,10 @@
 
     function verdrahte(wurzel, g) {
         binderEinhaengen(wurzel, g);
+        /* VP-28: „Anzahl“ traegt eine Ziffer, nahm aber ein Drittel der Breite. */
+        Array.prototype.forEach.call(wurzel.querySelectorAll ? wurzel.querySelectorAll('th') : [], function (th) {
+            if (th.style && /^(Anzahl|Count|Copies)$/.test(String(th.textContent || '').trim())) th.style.width = '6rem';
+        });
         wurzel.addEventListener('click', function (e) {
             var b;
             if ((b = e.target.closest('[data-mcl-bdplus1]'))) {
@@ -2640,7 +2654,10 @@
             var r = x.getBoundingClientRect ? x.getBoundingClientRect() : null;
             if (r && r.height > 0 && r.top <= 80) { n = i; d = r.top; }
         });
-        return { n: n, d: d, y: window.scrollY };
+        /* VP-13: auch der offene Bereich gehoert zur Stelle — nach dem Wechsel
+         * stand sonst wieder der Spickzettel da. */
+        var b = buehne.querySelector('.mcl-bereich[aria-pressed="true"]');
+        return { n: n, d: d, y: window.scrollY, bereich: b ? b.getAttribute('data-mcl-ziel') : null };
     }
     function springeAufSeite(buehne, ziel) {
         var el = ziel && ziel.n >= 0 ? buehne.querySelectorAll(ANKER)[ziel.n] : null;

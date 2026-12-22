@@ -244,6 +244,10 @@
             -webkit-font-smoothing: antialiased;
             -moz-osx-font-smoothing: grayscale;
             overflow-x: hidden;
+            /* VP-13 (22.12.2026): „hidden“ auch am Body macht ihn zum eigenen
+               Scrollbehaelter, der nie scrollt — nichts klebte mehr (DE|EN der
+               Masterclass, FE-69). „clip“ schneidet genauso ab, ohne Behaelter. */
+            overflow-x: clip;
         }
         
         /* Eine Inhaltsbreite für die ganze Seite. Vorher deckelte
@@ -2670,7 +2674,9 @@
             color: white;
             text-decoration: none;
             transition: transform 0.12s ease, filter 0.12s ease;
-            white-space: nowrap;
+            /* VP-46: „Zum Proxy-Drucker hinzufügen“ ragte aus dem 200-px-Knopf */
+            white-space: normal;
+            line-height: 1.2;
         }
         .sc-action-btn:hover { transform: scale(1.05); filter: brightness(1.15); }
         .sc-action-btn:active { transform: scale(0.97); }
@@ -9535,6 +9541,7 @@ html:not([lang="de"]):not([lang="en"]) .lang-de { display: none; }
     padding: 10px 0 4px;
     border-top: 1px solid var(--line);
 }
+.bj-extra-fields[hidden] { display: none; }
 
 /* Brick checkbox label */
 .bj-brick-label {

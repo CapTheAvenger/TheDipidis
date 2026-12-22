@@ -28,6 +28,7 @@ AUFRUF
 import argparse
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -41,6 +42,14 @@ UA = ("TheDipidis-Icon-Check/1.0 (+https://thedipidis.app; "
       "prueft nur die eigenen Verweise)")
 PAUSE_S = 0.15
 ZEIT_S = 20
+
+
+def grundform(slug):
+    """Der Ersatz, den js/archetype-icons.js bei einem Ausfall zeigt
+    (DA-21, SC-71): „golurk-mega" und „garchomp-mega-z" → Grundform.
+    None: fuer diesen Slug gibt es keinen Ersatz."""
+    m = re.fullmatch(r"(.+)-mega(-[a-z])?", slug)
+    return m.group(1) if m else None
 
 
 def erreichbar(url):
@@ -90,12 +99,12 @@ def main():
     kaputt, unklar, aufgefangen = [], [], []
     for i, slug in enumerate(sorted(nutzer), 1):
         ok, hinweis = erreichbar(praefix + slug + suffix)
-        if ok is False and slug.endswith("-mega"):
+        if ok is False and grundform(slug):
             # Dieselbe Regel wie js/archetype-icons.js (DA-21): faellt ein
-            # "-mega"-Bild aus, zeigt die Seite die Grundform. Laedt die,
+            # Mega-Bild aus, zeigt die Seite die Grundform. Laedt die,
             # ist der Slug aufgefangen — das ist kein roter Befund, sondern
             # eine Meldung. Laedt auch sie nicht, bleibt es ein Fehler.
-            ok_basis, _ = erreichbar(praefix + slug[:-len("-mega")] + suffix)
+            ok_basis, _ = erreichbar(praefix + grundform(slug) + suffix)
             if ok_basis is True:
                 aufgefangen.append(slug)
                 time.sleep(PAUSE_S)
@@ -115,7 +124,7 @@ def main():
     for slug in aufgefangen:
         wer = nutzer[slug]
         print(f"::notice::Icon-Slug '{slug}' laedt nicht, die Seite zeigt die "
-              f"Grundform ('{slug[:-len('-mega')]}') — benutzt von "
+              f"Grundform ('{grundform(slug)}') — benutzt von "
               f"{len(wer)} Archetyp(en): {', '.join(wer[:5])}")
 
     if not kaputt:

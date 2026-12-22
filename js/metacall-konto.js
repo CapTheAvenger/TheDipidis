@@ -52,6 +52,14 @@
   function _szenInsKontoFormat(obj) {
     return Object.keys(obj || {}).map(function (n) { return { name: n, daten: JSON.stringify(obj[n]) }; });
   }
+  // Reihenfolge der Schluessel zaehlt nicht: Firestore liefert sie sortiert.
+  function _szenAbdruck(liste, geloescht) {
+    const nachName = (a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0);
+    return JSON.stringify([
+      (Array.isArray(liste) ? liste : []).map(function (e) { return [String(e && e.name), String(e && e.daten)]; }).sort(nachName),
+      Object.keys(geloescht || {}).map(function (n) { return [n, String(geloescht[n])]; }).sort(nachName)
+    ]);
+  }
   function _szenKontoRef() {
     try {
       const u = window.auth && window.auth.currentUser;
@@ -73,7 +81,11 @@
         localStorage.setItem(SCENARIOS_STORAGE_KEY, JSON.stringify(vereint));
         localStorage.setItem(SZEN_GELOESCHT_KEY, JSON.stringify(geloescht));
       } catch (_) { /* Spiegel nur Zugabe */ }
-      await ref.set({ szenarien: _szenInsKontoFormat(vereint), geloescht: geloescht, geaendert: new Date().toISOString() });
+      // VP-52 (22.12.2026): geschrieben wird nur eine Aenderung. Jedes Laden
+      // schrieb das Dokument neu — mit zwei offenen Tabs ein Ueberschreib-Risiko.
+      const neu = _szenInsKontoFormat(vereint);
+      const gleich = _szenAbdruck(neu, geloescht) === _szenAbdruck(server.szenarien, server.geloescht);
+      if (!gleich) await ref.set({ szenarien: neu, geloescht: geloescht, geaendert: new Date().toISOString() });
       try { document.dispatchEvent(new CustomEvent('metacall:szenarien-abgeglichen')); } catch (_) { /* nur Hinweis */ }
       return true;
     })().catch(function (e) {

@@ -137,6 +137,7 @@ describe('FE-127: Sprites alter Archetypen kommen aus den Pokemon ihrer Listen',
         const dir = path.join(__dirname, '..', '..', 'data', 'hall_of_fame');
         let n = 0;
         for (const f of fs.readdirSync(dir)) {
+            if (f === B.ICON_DATEI) continue;   // FE-130: die Bildliste, kein Meta
             if (f === 'index.json') continue;
             const d = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
             assert.ok(d.icons && typeof d.icons === 'object', f + ' ohne icons');
@@ -147,5 +148,50 @@ describe('FE-127: Sprites alter Archetypen kommen aus den Pokemon ihrer Listen',
             }
         }
         assert.ok(n > 0, 'keine einzige mitgelieferte Bildliste — die Probe prueft nichts');
+    });
+});
+
+describe('FE-130: Bilder alter Archetypen in allen Ansichten', () => {
+    const vm = require('node:vm');
+    async function iconsMit(dateien) {
+        const ctx = { console: { warn() {} }, document: undefined,
+            fetch: async (u) => {
+                const n = u.split('?')[0];
+                return n in dateien ? { ok: true, json: async () => dateien[n] } : { ok: false, status: 404 };
+            } };
+        ctx.window = ctx; ctx.globalThis = ctx;
+        vm.createContext(ctx);
+        vm.runInContext(fs.readFileSync(path.join(ROOT, 'js', 'archetype-icons.js'), 'utf8'), ctx);
+        await ctx.ArchetypeIcons.preload();
+        return (n) => [...ctx.ArchetypeIcons.getIconUrls(n)];
+    }
+    const KURATIERT = { _meta: { urlPrefix: 'p/', urlSuffix: '.png' }, archetypes: { Dragapult: ['dragapult'] } };
+    const ALT = { 'Roaring Moon Dudunsparce': ['roaring-moon', 'dudunsparce'], 'Lost Zone Box': [], Dragapult: ['falsch'] };
+
+    it('kuratiert schlaegt Altliste, Altliste schlaegt Raten', async () => {
+        const u = await iconsMit({ 'data/archetype_icons.json': KURATIERT, 'data/hall_of_fame/icons.json': ALT });
+        assert.deepStrictEqual(u('Roaring Moon Dudunsparce'), ['p/roaring-moon.png', 'p/dudunsparce.png']);
+        assert.deepStrictEqual(u('Dragapult'), ['p/dragapult.png']);
+        assert.deepStrictEqual(u('Lost Zone Box'), [], 'leere Liste heisst: kein Bild, nicht raten');
+        assert.deepStrictEqual(u('Tinkaton Mew'), ['p/tinkaton.png', 'p/mew.png'], 'unbekannt: weiter raten');
+    });
+    it('fehlt die Altliste, laufen die Bilder wie bisher', async () => {
+        const u = await iconsMit({ 'data/archetype_icons.json': KURATIERT });
+        assert.deepStrictEqual(u('Dragapult'), ['p/dragapult.png']);
+        assert.deepStrictEqual(u('Tinkaton Mew'), ['p/tinkaton.png', 'p/mew.png']);
+    });
+    it('„Mega Golisopod ex" gibt golisopod-mega, auch fuer den Namen ohne Mega', () => {
+        const k = [['Pokemon', 'Mega Golisopod ex'], ['Pokemon', 'Arboliva'], ['Pokemon', 'Mega Charizard X ex']];
+        assert.deepStrictEqual(B.iconsAusListen('Golisopod Arboliva', k), ['golisopod-mega', 'arboliva']);
+        assert.deepStrictEqual(B.iconsAusListen('Mega Charizard', k), ['charizard-mega-x']);
+    });
+    it('die ausgelieferte Altliste deckt jede Bildliste der Hall of Fame', () => {
+        const dir = path.join(ROOT, 'data', 'hall_of_fame');
+        const alt = JSON.parse(fs.readFileSync(path.join(dir, B.ICON_DATEI), 'utf8'));
+        const index = JSON.parse(fs.readFileSync(path.join(dir, 'index.json'), 'utf8'));
+        for (const m of index.metas) {
+            const d = JSON.parse(fs.readFileSync(path.join(dir, m.datei), 'utf8'));
+            for (const n of Object.keys(d.icons)) assert.ok(Array.isArray(alt[n]), `${m.meta}: ${n} fehlt in ${B.ICON_DATEI}`);
+        }
     });
 });

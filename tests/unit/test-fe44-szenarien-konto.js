@@ -79,3 +79,17 @@ describe('FE-44 Szenarien im Konto (ausgefuehrt)', () => {
         assert.match(block('async function _deleteScenario()'), /_szenMerkeGeloescht\(name\);\s*_writeScenarios\(existing\);/);
     });
 });
+
+describe('VP-52: das Laden allein schreibt nichts', () => {
+    it('gleicher Stand in Browser und Konto -> kein Schreiben, eine Aenderung -> genau eins', async () => {
+        const A = sz('2026-10-01', 1), B = sz('2026-10-05', 2);
+        const u = umgebung({ szen: { A, B }, geloescht: { X: '2026-09-01' } },
+            { szenarien: [{ name: 'B', daten: JSON.stringify(B) }, { daten: JSON.stringify(A), name: 'A' }], geloescht: { X: '2026-09-01' }, geaendert: 'alt' });
+        await u.ctx.abgleichen();
+        assert.equal(u.konto.geschrieben, 0);
+        assert.equal(u.konto.daten.geaendert, 'alt');
+        u.speicher.set('metacall_scenarios_v1', JSON.stringify({ A, B, C: sz('2026-10-09', 3) }));
+        await u.ctx.abgleichen();
+        assert.equal(u.konto.geschrieben, 1);
+    });
+});

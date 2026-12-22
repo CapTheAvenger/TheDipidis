@@ -4169,6 +4169,17 @@ window.MetaCall = (function () {
     return aus;
   }
 
+  /* MC-02 (22.12.2026): Empfohlen wird nur, was der Anker GEMESSEN hat.
+   * Ein Deck unter DAY2_MIN_ANKER bekam zwar keinen Rang, stand aber mit
+   * seinem simulierten Wert in der Liste und fuellte sie auf zehn auf —
+   * Iron Thorns mit drei Ankerspielern auf Platz 10. Lieber neun Zeilen.
+   * Nur wenn es gar keinen Anker gibt (neues Format, keine Majors),
+   * bleibt die Simulation die einzige Grundlage. */
+  function _empfehlbar(liste, ankerCache) {
+    if (!ankerCache || ankerCache.size === 0) return liste.slice();
+    return liste.filter(e => e.day2Gemessen);
+  }
+
   function _runPredictor() {
     if (!_shareList) return;
 
@@ -10127,7 +10138,7 @@ window.MetaCall = (function () {
         avgWR: (r.expWin + r.expLoss) > 0 ? (r.expWin / (r.expWin + r.expLoss)) * 100 : 0,
         // Die gezeigte Day-2-Zahl ist gemessen (geglaettet) oder, wenn die
         // Schrumpfung das Deck nicht kennt, simuliert.
-        day2Gemessen: _rang !== adjustedDay2,
+        day2Gemessen: typeof _schrumpf === 'number' && _schrumpf > 0,
         topMatchups
       };
     }).sort((a, b) => {
@@ -10192,7 +10203,8 @@ window.MetaCall = (function () {
        Die Schwelle greift jetzt auf der Zahl, die auch dasteht. */
     const _day2Angezeigt = (p) => Math.round((Number(p) || 0) * 1000) / 10;
     const _ueberDay2Schwelle = (e) => _day2Angezeigt(e.day2Prob) >= DAY2_THRESHOLD * 100;
-    const day2Eval = evaluated.filter(e => day2Eligible.has(normalize(e.name)));
+    const day2Eval = _empfehlbar(
+      evaluated.filter(e => day2Eligible.has(normalize(e.name))), _day2SchrumpfCache);
     let day2 = day2Eval.filter(_ueberDay2Schwelle);
     // Wie viele es WIRKLICH ueber die Schwelle schaffen. Das Abzeichen
     // zeigte bisher die Laenge der aufgefuellten Liste und behauptete
@@ -10279,7 +10291,7 @@ window.MetaCall = (function () {
       }
       if (e.day2Prob >= 0.20) {
         score += e.day2Prob * 30;
-        reasons.push({ kind: 'day2', value: e.day2Prob });
+        reasons.push({ kind: 'day2', value: e.day2Prob, gemessen: e.day2Gemessen });
       }
       // Predictor 4.6 surface: a fresh underdog regional win is a
       // strong, qualitatively-different signal from labs WR — it's
@@ -12943,7 +12955,7 @@ window.MetaCall = (function () {
       </div>` : '';
 
     const day2Section = split.day2.length ? `
-      <p class="mc-rec-hint">${esc(t('mc.recHintZiel').replace('{ziel}', _zielKurz()))}</p>
+      <p class="mc-rec-hint">${esc(t(split.day2.some(e => e.day2Gemessen) ? 'mc.recHintZiel' : 'mc.recHintZielOhneMajors').replace('{ziel}', _zielKurz()))}</p>
       <table class="mc-rec-table">
         <thead><tr>
           <th>#</th>
@@ -13316,7 +13328,8 @@ window.MetaCall = (function () {
             .replace('{trend}', '+' + fmt(r.value, 1))
             .replace('{share}', onlineShareTxt);
         case 'day2':
-          return t('mc.tipReasonDay2')
+          // VP-21: ohne genug Major-Spieler ist die Chance simuliert — das steht dann da.
+          return t(r.gemessen === false ? 'mc.tipReasonDay2Sim' : 'mc.tipReasonDay2')
             .replace('{day2}', fmt(r.value * 100, 1))
             .replace('{share}', onlineShareTxt);
       }
@@ -15729,7 +15742,7 @@ window.MetaCall = (function () {
       spalteLinks:  t('mc.colDeck'),
       spalteRechts: t('mc.colPrediction'),
       fuss:         `${spieler}${_settings.rounds} ${t('mc.roundsAbbr')} · ${_settings.day2Points} ${t('mc.ptsAbbr')}`,
-      dateiname:    (name || 'meta-call') + '-meta-call',
+      dateiname:    name ? name + '-meta-call' : 'meta-call',
       decks:        feld.map(d => ({
         name: d.name,
         wert: `${d.finalShare.toFixed(2).replace('.', ',')} %`,

@@ -31,14 +31,14 @@
             // Load saved decks into dropdown
             const savedDeckSelect = document.getElementById('savedDeckSelect');
             if (savedDeckSelect) {
-                savedDeckSelect.innerHTML = '<option value="">-- Select a saved deck --</option>';
+                savedDeckSelect.innerHTML = '<option value="">' + escapeHtml(t('compare.selectDefault')) + '</option>';
                 
                 if (window.userDecks && window.userDecks.length > 0) {
                     window.userDecks.forEach(deck => {
                         const totalCards = deck.totalCards || Object.values(deck.cards || {}).reduce((sum, count) => sum + count, 0);
                         const option = document.createElement('option');
                         option.value = deck.id;
-                        option.textContent = `${deck.name} (${totalCards} cards - ${deck.archetype || 'Custom'})`;
+                        option.textContent = `${deck.name} (${totalCards} ${getLang() === 'de' ? 'Karten' : 'cards'} · ${deck.archetype || 'Custom'})`;
                         savedDeckSelect.appendChild(option);
                     });
                 } else {
@@ -330,28 +330,28 @@
                 <div id="deckCompareContent">
                 <div style="background: linear-gradient(135deg, var(--solid-info) 0%, #764ba2 100%); padding: 12px 16px; border-radius: 10px; margin-bottom: 12px; color: white;">
                     <div style="display:flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;">
-                        <h3 style="margin: 0; font-size: 1.1em;">${oldDeckName} vs Current Deck</h3>
+                        <h3 style="margin: 0; font-size: 1.1em;">${oldDeckName} vs ${t('compare.currentDeck')}</h3>
                         <div style="display: flex; gap: 6px;">
-                            <button onclick="openCompareScreenshotModal()" style="border: none; border-radius: 6px; padding: 6px 10px; background: rgba(255,255,255,0.25); color: white; font-weight: 600; cursor: pointer; font-size: 0.85em;" title="Screenshot for sharing">Share</button>
-                            <button onclick="addComparisonNewCardsToProxy()" style="border: none; border-radius: 6px; padding: 6px 10px; background: var(--solid-bad); color: white; font-weight: 600; cursor: pointer; font-size: 0.85em;">Proxy: New Cards</button>
+                            <button onclick="openCompareScreenshotModal()" style="border: none; border-radius: 6px; padding: 6px 10px; background: rgba(255,255,255,0.25); color: white; font-weight: 600; cursor: pointer; font-size: 0.85em;" title="${escapeHtml(t('compare.shareTitle'))}">${t('compare.share')}</button>
+                            <button onclick="addComparisonNewCardsToProxy()" style="border: none; border-radius: 6px; padding: 6px 10px; background: var(--solid-bad); color: white; font-weight: 600; cursor: pointer; font-size: 0.85em;">${t('compare.proxyNew')}</button>
                         </div>
                     </div>
                     <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 10px;">
                         <div style="background: rgba(255,255,255,0.2); padding: 6px; border-radius: 6px; text-align: center;">
                             <div style="font-size: 1.5em; font-weight: bold;">${removed.length}</div>
-                            <div style="font-size: 0.75em; opacity: 0.9;">Removed</div>
+                            <div style="font-size: 0.75em; opacity: 0.9;">${t('compare.removed')}</div>
                         </div>
                         <div style="background: rgba(255,255,255,0.2); padding: 6px; border-radius: 6px; text-align: center;">
                             <div style="font-size: 1.5em; font-weight: bold;">${added.length}</div>
-                            <div style="font-size: 0.75em; opacity: 0.9;">🆕 Added</div>
+                            <div style="font-size: 0.75em; opacity: 0.9;">${t('compare.added')}</div>
                         </div>
                         <div style="background: rgba(255,255,255,0.2); padding: 6px; border-radius: 6px; text-align: center;">
                             <div style="font-size: 1.5em; font-weight: bold;">${changed.length}</div>
-                            <div style="font-size: 0.75em; opacity: 0.9;">Changed</div>
+                            <div style="font-size: 0.75em; opacity: 0.9;">${t('compare.changed')}</div>
                         </div>
                         <div style="background: rgba(255,255,255,0.2); padding: 6px; border-radius: 6px; text-align: center;">
                             <div style="font-size: 1.5em; font-weight: bold;">${unchanged.length}</div>
-                            <div style="font-size: 0.75em; opacity: 0.9;">Same</div>
+                            <div style="font-size: 0.75em; opacity: 0.9;">${t('compare.unchanged')}</div>
                         </div>
                     </div>
                 </div>
@@ -359,10 +359,10 @@
             
             // Display cards grouped by change type (compact layout)
             const groups = [
-                { type: 'removed', title: 'Removed', color: '#e74c3c', cards: removed },
-                { type: 'new', title: '🆕 Added', color: '#27ae60', cards: added },
-                { type: 'changed', title: 'Changed', color: '#f39c12', cards: changed },
-                { type: 'unchanged', title: 'Unchanged', color: '#95a5a6', cards: unchanged }
+                { type: 'removed', title: t('compare.removed'), color: '#e74c3c', cards: removed },
+                { type: 'new', title: t('compare.added'), color: '#27ae60', cards: added },
+                { type: 'changed', title: t('compare.changed'), color: '#f39c12', cards: changed },
+                { type: 'unchanged', title: t('compare.unchanged'), color: '#95a5a6', cards: unchanged }
             ];
             
             groups.forEach(group => {
@@ -464,10 +464,10 @@
         /** Build a canvas image from comparison data (no html2canvas needed) */
         async function _buildCompareCanvas(allCards) {
             const groups = [
-                { type: 'removed', title: 'Removed', color: '#e74c3c', cards: allCards.filter(c => c.changeType === 'removed') },
-                { type: 'new', title: '🆕 Added', color: '#27ae60', cards: allCards.filter(c => c.changeType === 'new') },
-                { type: 'changed', title: 'Changed', color: '#f39c12', cards: allCards.filter(c => c.changeType === 'changed') },
-                { type: 'unchanged', title: 'Unchanged', color: '#95a5a6', cards: allCards.filter(c => c.changeType === 'unchanged') }
+                { type: 'removed', title: t('compare.removed'), color: '#e74c3c', cards: allCards.filter(c => c.changeType === 'removed') },
+                { type: 'new', title: t('compare.added'), color: '#27ae60', cards: allCards.filter(c => c.changeType === 'new') },
+                { type: 'changed', title: t('compare.changed'), color: '#f39c12', cards: allCards.filter(c => c.changeType === 'changed') },
+                { type: 'unchanged', title: t('compare.unchanged'), color: '#95a5a6', cards: allCards.filter(c => c.changeType === 'unchanged') }
             ].filter(g => g.cards.length > 0);
 
             const COLS = 6;
@@ -749,34 +749,34 @@
                 <div style="background: linear-gradient(135deg, var(--solid-info) 0%, #764ba2 100%); padding: 12px 16px; border-radius: 10px; margin-bottom: 12px; color: white;">
                     <div style="display:flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;">
                         <h3 style="margin: 0; font-size: 1.1em;">Deck A vs Deck B</h3>
-                        <button onclick="openCompareScreenshotModal()" style="border: none; border-radius: 6px; padding: 6px 10px; background: rgba(255,255,255,0.25); color: white; font-weight: 600; cursor: pointer; font-size: 0.85em;" title="Screenshot for sharing">Share</button>
+                        <button onclick="openCompareScreenshotModal()" style="border: none; border-radius: 6px; padding: 6px 10px; background: rgba(255,255,255,0.25); color: white; font-weight: 600; cursor: pointer; font-size: 0.85em;" title="${escapeHtml(t('compare.shareTitle'))}">${t('compare.share')}</button>
                     </div>
                     <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 10px;">
                         <div style="background: rgba(255,255,255,0.2); padding: 6px; border-radius: 6px; text-align: center;">
                             <div style="font-size: 1.5em; font-weight: bold;">${removed.length}</div>
-                            <div style="font-size: 0.75em; opacity: 0.9;">Removed</div>
+                            <div style="font-size: 0.75em; opacity: 0.9;">${t('compare.removed')}</div>
                         </div>
                         <div style="background: rgba(255,255,255,0.2); padding: 6px; border-radius: 6px; text-align: center;">
                             <div style="font-size: 1.5em; font-weight: bold;">${added.length}</div>
-                            <div style="font-size: 0.75em; opacity: 0.9;">🆕 Added</div>
+                            <div style="font-size: 0.75em; opacity: 0.9;">${t('compare.added')}</div>
                         </div>
                         <div style="background: rgba(255,255,255,0.2); padding: 6px; border-radius: 6px; text-align: center;">
                             <div style="font-size: 1.5em; font-weight: bold;">${changed.length}</div>
-                            <div style="font-size: 0.75em; opacity: 0.9;">Changed</div>
+                            <div style="font-size: 0.75em; opacity: 0.9;">${t('compare.changed')}</div>
                         </div>
                         <div style="background: rgba(255,255,255,0.2); padding: 6px; border-radius: 6px; text-align: center;">
                             <div style="font-size: 1.5em; font-weight: bold;">${unchanged.length}</div>
-                            <div style="font-size: 0.75em; opacity: 0.9;">Same</div>
+                            <div style="font-size: 0.75em; opacity: 0.9;">${t('compare.unchanged')}</div>
                         </div>
                     </div>
                 </div>
             `;
 
             const groups = [
-                { type: 'removed', title: 'Removed', color: '#e74c3c', cards: removed },
-                { type: 'new', title: '🆕 Added', color: '#27ae60', cards: added },
-                { type: 'changed', title: 'Changed', color: '#f39c12', cards: changed },
-                { type: 'unchanged', title: 'Unchanged', color: '#95a5a6', cards: unchanged }
+                { type: 'removed', title: t('compare.removed'), color: '#e74c3c', cards: removed },
+                { type: 'new', title: t('compare.added'), color: '#27ae60', cards: added },
+                { type: 'changed', title: t('compare.changed'), color: '#f39c12', cards: changed },
+                { type: 'unchanged', title: t('compare.unchanged'), color: '#95a5a6', cards: unchanged }
             ];
 
             groups.forEach(group => {
@@ -835,7 +835,7 @@
         
         // Add ESC key handler for Deck Compare
         document.addEventListener('keydown', function(e) {
-            if (e.key === 'Escape') {
+            if (e.key === 'Escape' && !e.defaultPrevented) {
                 const modal = document.getElementById('deckCompareModal');
                 if (modal && modal.style.display === 'flex') {
                     closeDeckCompare();
@@ -871,8 +871,9 @@
                 if (line.includes('Pokémon:') || line.includes('Trainer:') || line.includes('Energy:')) continue;
                 
                 // Format: "2 Lunatone ASC 105" or "2 Lunatone ASC 105 PH" or "1 Meowth ex M3 61"
-                // Extract: count, card name, set code (including Japanese sets like M3, M2a), set number
-                const match = line.match(/^(\d+)\s+(.+?)\s+([A-Z][A-Z0-9]*[a-z]*)\s+(\d+)/);
+                // Extract: count, card name, set code (including Japanese sets like M3, M2a
+                // and sets starting with a digit like 30C, VP-38), set number
+                const match = line.match(/^(\d+)\s+(.+?)\s+([A-Z0-9]*[A-Z][A-Z0-9]*[a-z]*)\s+(\d+)[a-z]?(?=\s|$)/);
                 if (match) {
                     const count = parseInt(match[1]);
                     const cardName = match[2].trim();
@@ -1051,6 +1052,7 @@
          * Share deck via URL
          * Uses Firebase Firestore for short links if available, otherwise Base64
          */
+        const geteilteDecks = new Map();   // Deckinhalt -> Kennung des Links
         async function shareDeck(source) {
             let deck, order, archetype;
             if (source === 'cityLeague') {
@@ -1060,24 +1062,32 @@
             } else if (source === 'pastMeta') {
                 deck = window.pastMetaDeck; order = window.pastMetaDeckOrder; archetype = window.pastMetaCurrentArchetype;
             } else return;
-            if (!deck || typeof deck !== 'object') { showDeckShareToast('No deck data available!'); return; }
+            if (!deck || typeof deck !== 'object') { showDeckShareToast(t('deck.shareEmpty')); return; }
             const total = Object.values(deck || {}).reduce((s, c) => s + c, 0);
-            if (total === 0) { showDeckShareToast('No cards in deck to share!'); return; }
+            if (total === 0) { showDeckShareToast(t('deck.shareEmpty')); return; }
             
             const payload = { deck, order, archetype, source, timestamp: Date.now() };
 
             // Try Firebase Firestore for short links (if available)
             if (window.db && typeof window.db.collection === 'function') {
                 try {
-                    const shareId = generateShortId();
-                    await window.db.collection('shared_decks').doc(shareId).set(payload);
+                    // VP-37 (22.12.2026): jeder Klick legte ein neues oeffentliches
+                    // Dokument an, das niemand mehr loeschen kann. Dasselbe Deck
+                    // bekommt in dieser Sitzung denselben Link.
+                    const inhalt = JSON.stringify([deck, order, archetype, source]);
+                    let shareId = geteilteDecks.get(inhalt);
+                    if (!shareId) {
+                        shareId = generateShortId();
+                        await window.db.collection('shared_decks').doc(shareId).set(payload);
+                        geteilteDecks.set(inhalt, shareId);
+                    }
                     
                     const url = new URL(window.location.href);
                     url.searchParams.set('sharedDeck', shareId);
                     
                     navigator.clipboard.writeText(url.toString()).then(() => {
-                        showDeckShareToast(`Short link copied! (${total} cards)`);
-                    }).catch(() => { showInputModal({ title: 'Share Link', message: 'Copy this share link:', defaultValue: url.toString(), readonly: true }); });
+                        showDeckShareToast(t('deck.shareCopied', { n: total }));
+                    }).catch(() => { showInputModal({ title: t('deck.shareTitle'), message: t('deck.shareMessage'), defaultValue: url.toString(), readonly: true }); });
                     return;
                 } catch (err) {
                     console.warn('[shareDeck] Firebase Firestore failed, falling back to Base64:', err);
@@ -1089,8 +1099,8 @@
             const url = new URL(window.location.href);
             url.searchParams.set('deck', encoded);
             navigator.clipboard.writeText(url.toString()).then(() => {
-                showDeckShareToast(`Share link copied! (${total} cards)`);
-            }).catch(() => { showInputModal({ title: 'Share Link', message: 'Copy this share link:', defaultValue: url.toString(), readonly: true }); });
+                showDeckShareToast(t('deck.shareCopiedLong', { n: total }));
+            }).catch(() => { showInputModal({ title: t('deck.shareTitle'), message: t('deck.shareMessage'), defaultValue: url.toString(), readonly: true }); });
         }
 
         function generateShortId() {
@@ -1107,13 +1117,13 @@
             if (!toast) {
                 toast = document.createElement('div');
                 toast.id = 'deckShareToast';
-                toast.style.cssText = 'position:fixed;bottom:30px;left:50%;transform:translateX(-50%);background:var(--solid-ok);color:white;padding:14px 28px;border-radius:30px;font-weight:bold;font-size:1em;z-index:99999;box-shadow:0 4px 20px rgba(0,0,0,0.25);opacity:0;transition:opacity 0.3s;pointer-events:none;white-space:nowrap;';
+                toast.style.cssText = 'position:fixed;bottom:30px;left:50%;transform:translateX(-50%);background:var(--solid-ok);color:white;padding:14px 28px;border-radius:30px;font-weight:bold;font-size:1em;z-index:99999;box-shadow:0 4px 20px rgba(0,0,0,0.25);opacity:0;transition:opacity 0.3s;pointer-events:none;width:max-content;max-width:calc(100vw - 32px);box-sizing:border-box;text-align:center;';
                 document.body.appendChild(toast);
             }
             toast.textContent = msg;
             toast.style.opacity = '1';
             clearTimeout(toast._timeout);
-            toast._timeout = setTimeout(() => { toast.style.opacity = '0'; }, 3000);
+            toast._timeout = setTimeout(() => { toast.style.opacity = '0'; }, 5000);
         }
 
         async function importDeckFromUrl() {
@@ -1135,7 +1145,7 @@
                             return;
                         } else {
                             console.warn('[importDeckFromUrl] Shared deck not found:', sharedId);
-                            showDeckShareToast('Shared deck not found!');
+                            showDeckShareToast(t('deck.shareNotFound'));
                             return;
                         }
                     } catch (err) {

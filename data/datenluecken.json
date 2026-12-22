@@ -1,11 +1,9 @@
 {
  "_meta": {
-  "erzeugt": "2026-12-22T05:07:41Z",
+  "erzeugt": "2026-12-22T10:17:45Z",
   "erzeuger": "scripts/datenluecken.py",
-  "anzahl": 8,
-  "jeKlasse": {
-   "kartentyp": 8
-  },
+  "anzahl": 0,
+  "jeKlasse": {},
   "klassen": {
    "mega-faehigkeit": {
     "de": "Mega-Fähigkeit ohne Beleg",
@@ -37,82 +35,7 @@
    }
   },
   "zweck": "Eingelesen vom Admin-Bereich (#admin). Nur Bestandsaufnahme — dieses Skript aendert keine Daten.",
-  "nichtGemessen": [
-   "kartentyp"
-  ]
+  "nichtGemessen": []
  },
- "luecken": [
-  {
-   "id": "kartentyp/mee-10",
-   "klasse": "kartentyp",
-   "titel": "Fire Energy (MEE 10) — kein Kartentyp in der Datenbank (10482x)",
-   "titelEn": "Fire Energy (MEE 10) — no card type in the database (10482x)",
-   "wo": "data/tournament_decklists_per_player_<META>_<JJJJ-MM>.csv → Spalte type",
-   "ansicht": "deck-builder",
-   "vorschlag": null
-  },
-  {
-   "id": "kartentyp/mee-11",
-   "klasse": "kartentyp",
-   "titel": "Water Energy (MEE 11) — kein Kartentyp in der Datenbank (5097x)",
-   "titelEn": "Water Energy (MEE 11) — no card type in the database (5097x)",
-   "wo": "data/tournament_decklists_per_player_<META>_<JJJJ-MM>.csv → Spalte type",
-   "ansicht": "deck-builder",
-   "vorschlag": null
-  },
-  {
-   "id": "kartentyp/mee-12",
-   "klasse": "kartentyp",
-   "titel": "Lightning Energy (MEE 12) — kein Kartentyp in der Datenbank (4266x)",
-   "titelEn": "Lightning Energy (MEE 12) — no card type in the database (4266x)",
-   "wo": "data/tournament_decklists_per_player_<META>_<JJJJ-MM>.csv → Spalte type",
-   "ansicht": "deck-builder",
-   "vorschlag": null
-  },
-  {
-   "id": "kartentyp/mee-13",
-   "klasse": "kartentyp",
-   "titel": "Psychic Energy (MEE 13) — kein Kartentyp in der Datenbank (17013x)",
-   "titelEn": "Psychic Energy (MEE 13) — no card type in the database (17013x)",
-   "wo": "data/tournament_decklists_per_player_<META>_<JJJJ-MM>.csv → Spalte type",
-   "ansicht": "deck-builder",
-   "vorschlag": null
-  },
-  {
-   "id": "kartentyp/mee-14",
-   "klasse": "kartentyp",
-   "titel": "Fighting Energy (MEE 14) — kein Kartentyp in der Datenbank (5733x)",
-   "titelEn": "Fighting Energy (MEE 14) — no card type in the database (5733x)",
-   "wo": "data/tournament_decklists_per_player_<META>_<JJJJ-MM>.csv → Spalte type",
-   "ansicht": "deck-builder",
-   "vorschlag": null
-  },
-  {
-   "id": "kartentyp/mee-15",
-   "klasse": "kartentyp",
-   "titel": "Darkness Energy (MEE 15) — kein Kartentyp in der Datenbank (11854x)",
-   "titelEn": "Darkness Energy (MEE 15) — no card type in the database (11854x)",
-   "wo": "data/tournament_decklists_per_player_<META>_<JJJJ-MM>.csv → Spalte type",
-   "ansicht": "deck-builder",
-   "vorschlag": null
-  },
-  {
-   "id": "kartentyp/mee-16",
-   "klasse": "kartentyp",
-   "titel": "Metal Energy (MEE 16) — kein Kartentyp in der Datenbank (2204x)",
-   "titelEn": "Metal Energy (MEE 16) — no card type in the database (2204x)",
-   "wo": "data/tournament_decklists_per_player_<META>_<JJJJ-MM>.csv → Spalte type",
-   "ansicht": "deck-builder",
-   "vorschlag": null
-  },
-  {
-   "id": "kartentyp/mee-9",
-   "klasse": "kartentyp",
-   "titel": "Grass Energy (MEE 9) — kein Kartentyp in der Datenbank (7421x)",
-   "titelEn": "Grass Energy (MEE 9) — no card type in the database (7421x)",
-   "wo": "data/tournament_decklists_per_player_<META>_<JJJJ-MM>.csv → Spalte type",
-   "ansicht": "deck-builder",
-   "vorschlag": null
-  }
- ]
+ "luecken": []
 }

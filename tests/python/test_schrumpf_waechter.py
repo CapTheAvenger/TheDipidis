@@ -107,6 +107,21 @@ def test_eine_erlaubt_leere_datei_bleibt_frisch(tmp_path):
     assert "WARNUNG: data/masterclass_online_listen.json" in aus and "erlaubt: DA-26" in aus, aus
 
 
+def test_das_lueckeninventar_darf_schrumpfen(tmp_path):
+    """WZ-67 (22.12.2026): 8 Luecken geschlossen, Inventar 3938 -> 977 Bytes —
+    der Waechter hielt es fest, und test_datenluecken.py war in jedem Lauf rot."""
+    b = _baum(tmp_path)
+    p = b / "data" / "datenluecken.json"
+    p.write_text(json.dumps({"luecken": [{"id": f"kartentyp/mee-{i}"} for i in range(200)]}))
+    git(b, "add", "-A")
+    git(b, "commit", "-qm", "inventar")
+    p.write_text(json.dumps({"luecken": []}))
+    rc, aus = _tor(b)
+    assert rc == 0, aus
+    assert json.loads(p.read_text()) == {"luecken": []}, "das geschlossene Inventar wurde zurueckgesetzt"
+    assert "WARNUNG: data/datenluecken.json" in aus and "erlaubt: WZ-67" in aus, aus
+
+
 def test_die_familie_geht_mit_zurueck(tmp_path):
     b = _baum(tmp_path)
     (b / "data" / "champions_usage.json").write_text(json.dumps(list(range(2000))))

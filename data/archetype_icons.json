@@ -3,12 +3,12 @@
     "urlPrefix": "https://r2.limitlesstcg.net/pokemon/gen9/",
     "urlSuffix": ".png",
     "description": "Maps current-meta archetype names to the sequence of Pokémon species/form identifiers that identify them visually. The helper getArchetypeIconUrls() resolves each array entry into a Limitless R2 icon URL. Add new archetypes or fix guesses as they surface; broken URLs are handled gracefully by the img onerror fallback in the UI.",
-    "lastScrapedAt": "2026-12-18T06:20:24",
+    "lastScrapedAt": "2026-12-22T06:57:51",
     "lastScrapedCount": 152,
     "lastBackfilledAt": "2026-05-05T13:19:27",
     "lastBackfillCount": 342,
     "lastHarvestedFrom": "city_league_archetype_scraper",
-    "lastHarvestedAt": "2026-12-18T06:13:52"
+    "lastHarvestedAt": "2026-12-22T06:51:09"
   },
   "archetypes": {
     "Dragapult": [
@@ -2737,6 +2737,18 @@
     "Mega Meganium Yanmega": [
       "meganium-mega",
       "yanmega"
+    ],
+    "Mega Absol-Z Farigiraf": [
+      "absol-mega-z",
+      "farigiraf"
+    ],
+    "Munkidori Mega Audino": [
+      "munkidori",
+      "audino-mega"
+    ],
+    "Mega Dragonite Dudunsparce": [
+      "dragonite-mega",
+      "dudunsparce"
     ]
   }
 }

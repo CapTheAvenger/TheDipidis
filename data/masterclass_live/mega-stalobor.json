@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "erzeugt_am": "2026-12-22T03:44:51Z",
+  "erzeugt_am": "2026-12-22T08:02:22Z",
   "id": "mega-stalobor",
   "quelle": "data/ (Turnierdaten), erzeugt von scripts/masterclass_zahlen_nachziehen.py und scripts/masterclass_listen_nachziehen.py"
  },
@@ -1674,8 +1674,8 @@
    }
   ],
   "liste_online": {
-   "bilanz": "7-0-0",
-   "datum": "14.12.2026",
+   "bilanz": "6-0-0",
+   "datum": "18.12.2026",
    "karten": [
     [
      4,
@@ -1696,7 +1696,7 @@
      "61"
     ],
     [
-     3,
+     2,
      "Drilbur",
      "PBL",
      "46"
@@ -1709,21 +1709,15 @@
     ],
     [
      2,
-     "Genesect ex",
-     "BLK",
-     "67"
-    ],
-    [
-     1,
-     "Mega Skarmory ex",
-     "POR",
-     "55"
-    ],
-    [
-     1,
      "Fezandipiti ex",
      "ASC",
      "142"
+    ],
+    [
+     2,
+     "Genesect ex",
+     "BLK",
+     "67"
     ],
     [
      1,
@@ -1738,10 +1732,16 @@
      "176"
     ],
     [
-     2,
+     3,
      "Boss's Orders",
      "MEG",
      "114"
+    ],
+    [
+     2,
+     "Brock's Scouting",
+     "JTG",
+     "146"
     ],
     [
      1,
@@ -1757,45 +1757,21 @@
     ],
     [
      2,
+     "Special Red Card",
+     "CRI",
+     "82"
+    ],
+    [
+     2,
      "Pokégear 3.0",
      "SVI",
      "186"
     ],
     [
-     2,
+     1,
      "Buddy-Buddy Poffin",
      "TEF",
      "144"
-    ],
-    [
-     2,
-     "Jumbo Ice Cream",
-     "PFL",
-     "91"
-    ],
-    [
-     1,
-     "Energy Recycler",
-     "DRI",
-     "164"
-    ],
-    [
-     1,
-     "Ultra Ball",
-     "MEG",
-     "131"
-    ],
-    [
-     1,
-     "Switch",
-     "MEG",
-     "130"
-    ],
-    [
-     1,
-     "Special Red Card",
-     "CRI",
-     "82"
     ],
     [
      1,
@@ -1805,15 +1781,27 @@
     ],
     [
      1,
-     "Gravity Mountain",
-     "SSP",
-     "177"
+     "Energy Recycler",
+     "DRI",
+     "164"
+    ],
+    [
+     2,
+     "Team Rocket's Watchtower",
+     "DRI",
+     "180"
     ],
     [
      1,
      "Jamming Tower",
      "TWM",
      "153"
+    ],
+    [
+     1,
+     "Gravity Mountain",
+     "SSP",
+     "177"
     ],
     [
      16,
@@ -1823,9 +1811,9 @@
     ]
    ],
    "platz": 1,
-   "spieler": "jarizinho",
-   "turnier": "Pumpkaweekly",
-   "von": 117
+   "spieler": "Anderchan7",
+   "turnier": "🦇 Toronto Night League (TNL) Series #1",
+   "von": 47
   },
   "listen_vor_ort": [
    {
@@ -2098,14 +2086,14 @@
   "name": "Mega Excadrill",
   "online": {
    "anteil": "4,54",
-   "anteil14": "6,4",
+   "anteil14": "6,22",
    "bilanz": [
     1932,
     2261,
     31
    ],
    "bis": "21.12.2026",
-   "fenster14": "04.12.–18.12.2026",
+   "fenster14": "08.12.–22.12.2026",
    "format": "TEF–DLR",
    "kurz_anteil": "5,20",
    "kurz_bilanz": [
@@ -2118,7 +2106,7 @@
    "kurz_von": "15.12.2026",
    "listen": 837,
    "seit": "06.11.2026",
-   "trend14": "2,65",
+   "trend14": "1,88",
    "turniere": 113
   },
   "vor_ort": {
@@ -2187,155 +2175,155 @@
  },
  "matchups": {
   "anteile": {
-   "absol audino": "0,38",
+   "absol audino": "0,39",
    "alakazam": "0,07",
-   "alakazam dudunsparce": "3,61",
-   "alakazam dusknoir": "0,78",
+   "alakazam dudunsparce": "3,58",
+   "alakazam dusknoir": "0,77",
    "alolan exeggutor ex": "0,01",
    "ancient box": "0,00",
    "archaludon": "0,12",
-   "archaludon dudunsparce": "0,06",
+   "archaludon dudunsparce": "0,09",
    "archaludon zoroark": "0,05",
    "azumarill": "0,01",
-   "basic box": "5,50",
-   "beedrill": "0,74",
+   "basic box": "5,62",
+   "beedrill": "0,76",
    "blaziken": "0,09",
    "blaziken zoroark": "0,02",
    "blissey": "0,00",
    "bloodmoon ursaluna": "0,02",
    "bronzong": "0,01",
-   "ceruledge": "0,44",
-   "cinccino": "0,35",
+   "ceruledge": "0,46",
+   "cinccino": "0,36",
    "cinderace": "0,02",
-   "clefairy ogerpon": "0,01",
+   "clefairy ogerpon": "0,02",
    "cornerstone mask ogerpon": "0,01",
-   "crustle": "2,22",
-   "cynthia's garchomp": "1,68",
-   "decidueye": "0,13",
-   "dhelmise": "2,56",
+   "crustle": "2,19",
+   "cynthia's garchomp": "1,65",
+   "decidueye": "0,14",
+   "dhelmise": "2,57",
    "diancie dusknoir": "0,01",
-   "doublade": "0,19",
-   "dragapult": "8,86",
-   "dragapult alakazam": "0,06",
-   "dragapult blaziken": "1,79",
+   "doublade": "0,21",
+   "dragapult": "8,68",
+   "dragapult alakazam": "0,05",
+   "dragapult blaziken": "1,84",
    "dragapult dudunsparce": "1,92",
-   "dragapult dusknoir": "1,43",
-   "dragapult froslass": "0,01",
-   "dragapult iron thorns": "0,05",
-   "dragapult toucannon": "0,03",
+   "dragapult dusknoir": "1,45",
+   "dragapult froslass": "0,04",
+   "dragapult iron thorns": "0,06",
+   "dragapult toucannon": "0,02",
    "dragonite eelektrik": "0,03",
    "dudunsparce control": "0,01",
-   "eelektrik": "0,09",
+   "eelektrik": "0,08",
    "erika's victreebel": "0,02",
    "ethan's magcargo": "0,02",
-   "ethan's typhlosion": "1,43",
+   "ethan's typhlosion": "1,50",
    "farigiraf": "0,00",
-   "feraligatr": "0,03",
-   "festival lead": "1,92",
-   "flareon": "0,08",
-   "flareon noctowl": "0,18",
+   "feraligatr": "0,02",
+   "festival lead": "1,91",
+   "flareon": "0,09",
+   "flareon noctowl": "0,17",
    "flygon": "0,01",
    "froslass dudunsparce": "0,11",
-   "froslass munkidori": "0,17",
+   "froslass munkidori": "0,19",
    "future box": "0,01",
    "galvantula": "0,02",
-   "gengar": "0,25",
-   "greninja": "1,63",
+   "gengar": "0,24",
+   "greninja": "1,65",
    "greninja froslass": "0,02",
-   "grimmsnarl froslass": "0,83",
+   "grimmsnarl froslass": "0,81",
    "heatran metang": "0,00",
-   "hop's trevenant": "0,30",
+   "hop's trevenant": "0,29",
    "hop's zacian": "0,15",
    "hydrapple": "0,01",
    "hydrapple ogerpon": "0,02",
-   "hydreigon": "0,22",
-   "igglybuff": "0,52",
+   "hydreigon": "0,21",
+   "igglybuff": "0,49",
    "incineroar": "0,01",
-   "iono's bellibolt": "0,23",
-   "iron thorns": "0,54",
+   "iono's bellibolt": "0,24",
+   "iron thorns": "0,52",
    "iron thorns crustle": "0,01",
    "jellicent dusknoir": "0,01",
    "joltik box": "0,19",
-   "kangaskhan bouffalant": "0,38",
+   "kangaskhan bouffalant": "0,39",
    "koraidon": "0,00",
-   "lillie's clefairy": "0,09",
-   "lopunny dudunsparce": "1,65",
-   "lopunny dusknoir": "0,50",
-   "lucario hariyama": "2,17",
+   "lillie's clefairy": "0,08",
+   "lopunny dudunsparce": "1,59",
+   "lopunny dusknoir": "0,54",
+   "lucario hariyama": "2,33",
    "luxray": "0,03",
-   "mamoswine": "0,10",
+   "mamoswine": "0,11",
    "manectric eelektrik": "0,46",
    "marnie's grimmsnarl": "0,06",
-   "mega abomasnow": "0,17",
-   "mega absol box": "0,18",
-   "mega camerupt": "0,19",
-   "mega chandelure": "0,29",
-   "mega charizard x": "0,28",
-   "mega charizard y": "0,53",
-   "mega darkrai": "0,23",
+   "mega abomasnow": "0,16",
+   "mega absol box": "0,17",
+   "mega camerupt": "0,26",
+   "mega chandelure": "0,33",
+   "mega charizard x": "0,29",
+   "mega charizard y": "0,51",
+   "mega darkrai": "0,22",
    "mega diancie": "0,01",
-   "mega dragonite": "0,16",
-   "mega excadrill": "4,28",
-   "mega feraligatr": "0,03",
+   "mega dragonite": "0,15",
+   "mega excadrill": "4,33",
+   "mega feraligatr": "0,04",
    "mega froslass": "0,13",
    "mega gengar": "0,07",
-   "mega golisopod": "1,00",
-   "mega greninja": "1,05",
-   "mega latias": "0,01",
-   "mega lopunny": "0,14",
-   "mega lucario": "2,49",
-   "mega malamar": "0,41",
-   "mega manectric": "0,15",
-   "mega rayquaza": "6,70",
-   "mega sharpedo": "0,01",
-   "mega starmie": "0,66",
-   "mega venusaur": "1,46",
-   "mega zygarde": "0,14",
+   "mega golisopod": "0,93",
+   "mega greninja": "1,22",
+   "mega latias": "0,02",
+   "mega lopunny": "0,12",
+   "mega lucario": "2,43",
+   "mega malamar": "0,38",
+   "mega manectric": "0,14",
+   "mega rayquaza": "6,46",
+   "mega sharpedo": "0,02",
+   "mega starmie": "0,65",
+   "mega venusaur": "1,78",
+   "mega zygarde": "0,12",
    "meowscarada": "0,02",
-   "metagross": "0,22",
+   "metagross": "0,23",
    "mew box": "0,35",
-   "milotic": "0,00",
+   "milotic": "0,01",
    "miraidon": "0,03",
-   "misty's gyarados": "0,08",
-   "n's zoroark": "4,93",
+   "misty's gyarados": "0,07",
+   "n's zoroark": "4,99",
    "ogerpon": "0,00",
    "ogerpon meganium": "0,14",
-   "ogerpon meganium arboliva": "0,55",
-   "ogerpon meganium hydrapple": "4,29",
+   "ogerpon meganium arboliva": "0,52",
+   "ogerpon meganium hydrapple": "4,22",
    "okidogi": "0,01",
    "okidogi barbaracle": "0,38",
-   "palafin": "0,08",
-   "paldean tauros": "0,04",
+   "palafin": "0,10",
+   "paldean tauros": "0,03",
    "raging bolt": "0,10",
    "raging bolt bellibolt": "0,00",
    "raging bolt ogerpon": "0,43",
    "relicanth": "0,01",
-   "rocket's honchkrow": "2,33",
-   "rocket's mewtwo": "0,67",
+   "rocket's honchkrow": "2,44",
+   "rocket's mewtwo": "0,65",
    "rocket's nidoking": "0,00",
-   "rocket's spidops": "0,10",
+   "rocket's spidops": "0,09",
    "salamence": "0,00",
    "scovillain": "0,03",
-   "seaking festival lead": "0,46",
-   "sharpedo toxtricity": "1,32",
-   "sinistcha ogerpon": "0,08",
+   "seaking festival lead": "0,44",
+   "sharpedo toxtricity": "1,28",
+   "sinistcha ogerpon": "0,07",
    "slaking": "0,08",
-   "slowking": "4,79",
+   "slowking": "4,73",
    "starmie dusknoir": "0,41",
-   "starmie froslass": "0,49",
+   "starmie froslass": "0,47",
    "steven's metagross": "0,21",
    "sylveon": "0,01",
-   "talonflame dusknoir": "3,13",
+   "talonflame dusknoir": "3,01",
    "tapu koko spread": "0,04",
    "tera box": "0,03",
-   "terapagos noctowl": "0,03",
-   "toucannon": "0,92",
+   "terapagos noctowl": "0,02",
+   "toucannon": "0,93",
    "toxtricity": "0,16",
-   "toxtricity box": "0,31",
+   "toxtricity box": "0,32",
    "toxtricity brute bonnet": "0,02",
    "tyranitar": "0,00",
    "ursaluna lunatone": "0,07",
-   "wailord": "0,04",
+   "wailord": "0,03",
    "yanmega": "0,14",
    "zoroark crustle": "0,00",
    "zygarde barbaracle": "0,07"
@@ -4348,365 +4336,7 @@
   "leer_hinweis": "<span class=\"mcl-listgruppe-leer\">Keine Online-Liste ab 100 Spielern in den letzten 7 Tagen — ältere Listen stehen unter „Worlds · Day 2“.</span>",
   "listen": [
    {
-    "fakten": "1. Platz von 117 (7–0–0), „Pumpkaweekly“, 14.12.2026.",
-    "karten": [
-     {
-      "ace": false,
-      "n": 4,
-      "name": "Beldum",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_113_R_EN_LG.png",
-       "de": "Tanhel",
-       "druck": "TEF-113",
-       "en": "Beldum",
-       "hoch": "TEF-113",
-       "karte": "beldum"
-      },
-      "schluessel": "beldum"
-     },
-     {
-      "ace": false,
-      "n": 4,
-      "name": "Metang",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_114_R_EN_LG.png",
-       "de": "Metang",
-       "druck": "TEF-114",
-       "en": "Metang",
-       "hoch": "TEF-114",
-       "karte": "metang"
-      },
-      "schluessel": "metang"
-     },
-     {
-      "ace": false,
-      "n": 2,
-      "name": "Metagross",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_061_R_EN_LG.png",
-       "de": "Metagross",
-       "druck": "CRI-61",
-       "en": "Metagross",
-       "hoch": "CRI-61",
-       "karte": "metagross"
-      },
-      "schluessel": "metagross"
-     },
-     {
-      "ace": false,
-      "n": 3,
-      "name": "Drilbur",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_046_R_EN_LG.png",
-       "de": "Rotomurf",
-       "druck": "PBL-46",
-       "en": "Drilbur",
-       "hoch": "PBL-46",
-       "karte": "drilbur"
-      },
-      "schluessel": "drilbur"
-     },
-     {
-      "ace": false,
-      "n": 2,
-      "name": "Mega Excadrill ex",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_065_R_EN_LG.png",
-       "de": "Mega-Stalobor-ex",
-       "druck": "PBL-65",
-       "en": "Mega Excadrill ex",
-       "hoch": "PBL-103",
-       "karte": "mega-excadrill-ex"
-      },
-      "schluessel": "mega excadrill ex"
-     },
-     {
-      "ace": false,
-      "n": 2,
-      "name": "Genesect ex",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/BLK/BLK_067_R_EN_LG.png",
-       "de": "Genesect-ex",
-       "druck": "BLK-67",
-       "en": "Genesect ex",
-       "hoch": "BLK-169",
-       "karte": "genesect-ex"
-      },
-      "schluessel": "genesect ex"
-     },
-     {
-      "ace": false,
-      "n": 1,
-      "name": "Mega Skarmory ex",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_055_R_EN_LG.png",
-       "de": "Mega-Panzaeron-ex",
-       "druck": "POR-55",
-       "en": "Mega Skarmory ex",
-       "hoch": "POR-106",
-       "karte": "mega-skarmory-ex"
-      },
-      "schluessel": "mega skarmory ex"
-     },
-     {
-      "ace": false,
-      "n": 1,
-      "name": "Fezandipiti ex",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_142_R_EN_LG.png",
-       "de": "Beatori-ex",
-       "druck": "ASC-142",
-       "en": "Fezandipiti ex",
-       "hoch": "ASC-288",
-       "karte": "fezandipiti-ex"
-      },
-      "schluessel": "fezandipiti ex"
-     },
-     {
-      "ace": false,
-      "n": 1,
-      "name": "Shaymin",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_010_R_EN_LG.png",
-       "de": "Shaymin",
-       "druck": "DRI-10",
-       "en": "Shaymin",
-       "hoch": "DRI-185",
-       "karte": "shaymin"
-      },
-      "schluessel": "shaymin"
-     },
-     {
-      "ace": false,
-      "n": 4,
-      "name": "Team Rocket's Petrel",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_207_R_EN_LG.png",
-       "de": "Team Rockets Lambda",
-       "druck": "ASC-207",
-       "en": "Team Rocket's Petrel",
-       "hoch": "DRI-226",
-       "karte": "team-rocket-s-petrel"
-      },
-      "schluessel": "team rocket's petrel"
-     },
-     {
-      "ace": false,
-      "n": 2,
-      "name": "Boss's Orders",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_183_R_EN_LG.png",
-       "de": "Befehl vom Boss",
-       "druck": "ASC-183",
-       "en": "Boss's Orders",
-       "hoch": "ASC-256",
-       "karte": "boss-s-orders"
-      },
-      "schluessel": "boss's orders"
-     },
-     {
-      "ace": false,
-      "n": 1,
-      "name": "Kieran",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_113_R_EN_LG.png",
-       "de": "Jo",
-       "druck": "PRE-113",
-       "en": "Kieran",
-       "hoch": "PRE-174",
-       "karte": "kieran"
-      },
-      "schluessel": "kieran"
-     },
-     {
-      "ace": false,
-      "n": 4,
-      "name": "Team Rocket's Transceiver",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_209_R_EN_LG.png",
-       "de": "Team Rockets Transceiver",
-       "druck": "ASC-209",
-       "en": "Team Rocket's Transceiver",
-       "hoch": "ASC-263",
-       "karte": "team-rocket-s-transceiver"
-      },
-      "schluessel": "team rocket's transceiver"
-     },
-     {
-      "ace": false,
-      "n": 2,
-      "name": "Pokégear 3.0",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/BLK/BLK_084_R_EN_LG.png",
-       "de": "Pokécom 3.0",
-       "druck": "BLK-84",
-       "en": "Pokégear 3.0",
-       "hoch": "BLK-84",
-       "karte": "pok-gear-3-0"
-      },
-      "schluessel": "pokégear 3.0"
-     },
-     {
-      "ace": false,
-      "n": 2,
-      "name": "Buddy-Buddy Poffin",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_184_R_EN_LG.png",
-       "de": "Dicke-Freunde-Knursp",
-       "druck": "ASC-184",
-       "en": "Buddy-Buddy Poffin",
-       "hoch": "TWM-223",
-       "karte": "buddy-buddy-poffin"
-      },
-      "schluessel": "buddy-buddy poffin"
-     },
-     {
-      "ace": false,
-      "n": 2,
-      "name": "Jumbo Ice Cream",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_091_R_EN_LG.png",
-       "de": "Rieseneis",
-       "druck": "PFL-91",
-       "en": "Jumbo Ice Cream",
-       "hoch": "PFL-91",
-       "karte": "jumbo-ice-cream"
-      },
-      "schluessel": "jumbo ice cream"
-     },
-     {
-      "ace": false,
-      "n": 1,
-      "name": "Energy Recycler",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_164_R_EN_LG.png",
-       "de": "Energieaufbereitung",
-       "druck": "DRI-164",
-       "en": "Energy Recycler",
-       "hoch": "DRI-164",
-       "karte": "energy-recycler"
-      },
-      "schluessel": "energy recycler"
-     },
-     {
-      "ace": false,
-      "n": 1,
-      "name": "Ultra Ball",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_213_R_EN_LG.png",
-       "de": "Hyperball",
-       "druck": "ASC-213",
-       "en": "Ultra Ball",
-       "hoch": "ASC-264",
-       "karte": "ultra-ball"
-      },
-      "schluessel": "ultra ball"
-     },
-     {
-      "ace": false,
-      "n": 1,
-      "name": "Switch",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_130_R_EN_LG.png",
-       "de": "Tausch",
-       "druck": "MEG-130",
-       "en": "Switch",
-       "hoch": "PFL-123",
-       "karte": "switch"
-      },
-      "schluessel": "switch"
-     },
-     {
-      "ace": false,
-      "n": 1,
-      "name": "Special Red Card",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_082_R_EN_LG.png",
-       "de": "Spezielle Rote Karte",
-       "druck": "CRI-82",
-       "en": "Special Red Card",
-       "hoch": "CRI-113",
-       "karte": "special-red-card"
-      },
-      "schluessel": "special red card"
-     },
-     {
-      "ace": true,
-      "n": 1,
-      "name": "Precious Trolley",
-      "neu": {
-       "ace": true,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_185_R_EN_LG.png",
-       "de": "Edler Rollwagen",
-       "druck": "SSP-185",
-       "en": "Precious Trolley",
-       "hoch": "SSP-185",
-       "karte": "precious-trolley"
-      },
-      "schluessel": "precious trolley"
-     },
-     {
-      "ace": false,
-      "n": 1,
-      "name": "Gravity Mountain",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_177_R_EN_LG.png",
-       "de": "Erdanziehungsberg",
-       "druck": "SSP-177",
-       "en": "Gravity Mountain",
-       "hoch": "SSP-250",
-       "karte": "gravity-mountain"
-      },
-      "schluessel": "gravity mountain"
-     },
-     {
-      "ace": false,
-      "n": 1,
-      "name": "Jamming Tower",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_153_R_EN_LG.png",
-       "de": "Störturm",
-       "druck": "TWM-153",
-       "en": "Jamming Tower",
-       "hoch": "DRI-243",
-       "karte": "jamming-tower"
-      },
-      "schluessel": "jamming tower"
-     },
-     {
-      "ace": false,
-      "n": 16,
-      "name": "Metal Energy",
-      "neu": null,
-      "schluessel": "metal energy"
-     }
-    ],
-    "name": "jarizinho · 1. von 117"
-   },
-   {
-    "fakten": "2. Platz von 113 (7–2–1), „SEASAC League Challenge #2 (SEASON 7) [50 CODES]“, 14.12.2026.",
+    "fakten": "1. Platz von 118 (8–1–1), „SEASAC League Challenge #7 (SEASON 7) [50 CODES]“, 19.12.2026.",
     "karten": [
      {
       "ace": false,
@@ -5027,622 +4657,19 @@
       "ace": false,
       "n": 16,
       "name": "Metal Energy",
-      "neu": null,
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_008_R_EN_LG.png",
+       "de": "Metall-Energie",
+       "druck": "MEE-8",
+       "en": "Metal Energy",
+       "hoch": "SFA-99",
+       "karte": "metal-energy"
+      },
       "schluessel": "metal energy"
      }
     ],
-    "name": "Dawwa · 2. von 113"
-   },
-   {
-    "fakten": "3. Platz von 128 (6–1–0), „CHALLENGE OF DOOM! THE IMPOSTER!“, 15.12.2026.",
-    "karten": [
-     {
-      "ace": false,
-      "n": 4,
-      "name": "Beldum",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_113_R_EN_LG.png",
-       "de": "Tanhel",
-       "druck": "TEF-113",
-       "en": "Beldum",
-       "hoch": "TEF-113",
-       "karte": "beldum"
-      },
-      "schluessel": "beldum"
-     },
-     {
-      "ace": false,
-      "n": 4,
-      "name": "Metang",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_114_R_EN_LG.png",
-       "de": "Metang",
-       "druck": "TEF-114",
-       "en": "Metang",
-       "hoch": "TEF-114",
-       "karte": "metang"
-      },
-      "schluessel": "metang"
-     },
-     {
-      "ace": false,
-      "n": 2,
-      "name": "Metagross",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_061_R_EN_LG.png",
-       "de": "Metagross",
-       "druck": "CRI-61",
-       "en": "Metagross",
-       "hoch": "CRI-61",
-       "karte": "metagross"
-      },
-      "schluessel": "metagross"
-     },
-     {
-      "ace": false,
-      "n": 2,
-      "name": "Drilbur",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_046_R_EN_LG.png",
-       "de": "Rotomurf",
-       "druck": "PBL-46",
-       "en": "Drilbur",
-       "hoch": "PBL-46",
-       "karte": "drilbur"
-      },
-      "schluessel": "drilbur"
-     },
-     {
-      "ace": false,
-      "n": 2,
-      "name": "Mega Excadrill ex",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_065_R_EN_LG.png",
-       "de": "Mega-Stalobor-ex",
-       "druck": "PBL-65",
-       "en": "Mega Excadrill ex",
-       "hoch": "PBL-103",
-       "karte": "mega-excadrill-ex"
-      },
-      "schluessel": "mega excadrill ex"
-     },
-     {
-      "ace": false,
-      "n": 2,
-      "name": "Fezandipiti ex",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_142_R_EN_LG.png",
-       "de": "Beatori-ex",
-       "druck": "ASC-142",
-       "en": "Fezandipiti ex",
-       "hoch": "ASC-288",
-       "karte": "fezandipiti-ex"
-      },
-      "schluessel": "fezandipiti ex"
-     },
-     {
-      "ace": false,
-      "n": 2,
-      "name": "Genesect ex",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/BLK/BLK_067_R_EN_LG.png",
-       "de": "Genesect-ex",
-       "druck": "BLK-67",
-       "en": "Genesect ex",
-       "hoch": "BLK-169",
-       "karte": "genesect-ex"
-      },
-      "schluessel": "genesect ex"
-     },
-     {
-      "ace": false,
-      "n": 1,
-      "name": "Shaymin",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_010_R_EN_LG.png",
-       "de": "Shaymin",
-       "druck": "DRI-10",
-       "en": "Shaymin",
-       "hoch": "DRI-185",
-       "karte": "shaymin"
-      },
-      "schluessel": "shaymin"
-     },
-     {
-      "ace": false,
-      "n": 4,
-      "name": "Team Rocket's Petrel",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_207_R_EN_LG.png",
-       "de": "Team Rockets Lambda",
-       "druck": "ASC-207",
-       "en": "Team Rocket's Petrel",
-       "hoch": "DRI-226",
-       "karte": "team-rocket-s-petrel"
-      },
-      "schluessel": "team rocket's petrel"
-     },
-     {
-      "ace": false,
-      "n": 3,
-      "name": "Boss's Orders",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_183_R_EN_LG.png",
-       "de": "Befehl vom Boss",
-       "druck": "ASC-183",
-       "en": "Boss's Orders",
-       "hoch": "ASC-256",
-       "karte": "boss-s-orders"
-      },
-      "schluessel": "boss's orders"
-     },
-     {
-      "ace": false,
-      "n": 2,
-      "name": "Brock's Scouting",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_146_R_EN_LG.png",
-       "de": "Rockos Erkundung",
-       "druck": "JTG-146",
-       "en": "Brock's Scouting",
-       "hoch": "JTG-179",
-       "karte": "brock-s-scouting"
-      },
-      "schluessel": "brock's scouting"
-     },
-     {
-      "ace": false,
-      "n": 4,
-      "name": "Team Rocket's Transceiver",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_209_R_EN_LG.png",
-       "de": "Team Rockets Transceiver",
-       "druck": "ASC-209",
-       "en": "Team Rocket's Transceiver",
-       "hoch": "ASC-263",
-       "karte": "team-rocket-s-transceiver"
-      },
-      "schluessel": "team rocket's transceiver"
-     },
-     {
-      "ace": false,
-      "n": 3,
-      "name": "Special Red Card",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_082_R_EN_LG.png",
-       "de": "Spezielle Rote Karte",
-       "druck": "CRI-82",
-       "en": "Special Red Card",
-       "hoch": "CRI-113",
-       "karte": "special-red-card"
-      },
-      "schluessel": "special red card"
-     },
-     {
-      "ace": false,
-      "n": 2,
-      "name": "Pokégear 3.0",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/BLK/BLK_084_R_EN_LG.png",
-       "de": "Pokécom 3.0",
-       "druck": "BLK-84",
-       "en": "Pokégear 3.0",
-       "hoch": "BLK-84",
-       "karte": "pok-gear-3-0"
-      },
-      "schluessel": "pokégear 3.0"
-     },
-     {
-      "ace": false,
-      "n": 1,
-      "name": "Buddy-Buddy Poffin",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_184_R_EN_LG.png",
-       "de": "Dicke-Freunde-Knursp",
-       "druck": "ASC-184",
-       "en": "Buddy-Buddy Poffin",
-       "hoch": "TWM-223",
-       "karte": "buddy-buddy-poffin"
-      },
-      "schluessel": "buddy-buddy poffin"
-     },
-     {
-      "ace": true,
-      "n": 1,
-      "name": "Precious Trolley",
-      "neu": {
-       "ace": true,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_185_R_EN_LG.png",
-       "de": "Edler Rollwagen",
-       "druck": "SSP-185",
-       "en": "Precious Trolley",
-       "hoch": "SSP-185",
-       "karte": "precious-trolley"
-      },
-      "schluessel": "precious trolley"
-     },
-     {
-      "ace": false,
-      "n": 1,
-      "name": "Energy Recycler",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_164_R_EN_LG.png",
-       "de": "Energieaufbereitung",
-       "druck": "DRI-164",
-       "en": "Energy Recycler",
-       "hoch": "DRI-164",
-       "karte": "energy-recycler"
-      },
-      "schluessel": "energy recycler"
-     },
-     {
-      "ace": false,
-      "n": 2,
-      "name": "Team Rocket's Watchtower",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_210_R_EN_LG.png",
-       "de": "Team Rockets Wachturm",
-       "druck": "ASC-210",
-       "en": "Team Rocket's Watchtower",
-       "hoch": "ASC-210",
-       "karte": "team-rocket-s-watchtower"
-      },
-      "schluessel": "team rocket's watchtower"
-     },
-     {
-      "ace": false,
-      "n": 1,
-      "name": "Jamming Tower",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_153_R_EN_LG.png",
-       "de": "Störturm",
-       "druck": "TWM-153",
-       "en": "Jamming Tower",
-       "hoch": "DRI-243",
-       "karte": "jamming-tower"
-      },
-      "schluessel": "jamming tower"
-     },
-     {
-      "ace": false,
-      "n": 1,
-      "name": "Gravity Mountain",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_177_R_EN_LG.png",
-       "de": "Erdanziehungsberg",
-       "druck": "SSP-177",
-       "en": "Gravity Mountain",
-       "hoch": "SSP-250",
-       "karte": "gravity-mountain"
-      },
-      "schluessel": "gravity mountain"
-     },
-     {
-      "ace": false,
-      "n": 16,
-      "name": "Metal Energy",
-      "neu": null,
-      "schluessel": "metal energy"
-     }
-    ],
-    "name": "Anderchan7 · 3. von 128"
-   },
-   {
-    "fakten": "11. Platz von 448 (7–2–1), „TOURNAMENT OF DOOM! LOST ALL MY MONEY!“, 12.12.2026.",
-    "karten": [
-     {
-      "ace": false,
-      "n": 4,
-      "name": "Beldum",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_113_R_EN_LG.png",
-       "de": "Tanhel",
-       "druck": "TEF-113",
-       "en": "Beldum",
-       "hoch": "TEF-113",
-       "karte": "beldum"
-      },
-      "schluessel": "beldum"
-     },
-     {
-      "ace": false,
-      "n": 4,
-      "name": "Metang",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_114_R_EN_LG.png",
-       "de": "Metang",
-       "druck": "TEF-114",
-       "en": "Metang",
-       "hoch": "TEF-114",
-       "karte": "metang"
-      },
-      "schluessel": "metang"
-     },
-     {
-      "ace": false,
-      "n": 1,
-      "name": "Metagross",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_061_R_EN_LG.png",
-       "de": "Metagross",
-       "druck": "CRI-61",
-       "en": "Metagross",
-       "hoch": "CRI-61",
-       "karte": "metagross"
-      },
-      "schluessel": "metagross"
-     },
-     {
-      "ace": false,
-      "n": 3,
-      "name": "Drilbur",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_046_R_EN_LG.png",
-       "de": "Rotomurf",
-       "druck": "PBL-46",
-       "en": "Drilbur",
-       "hoch": "PBL-46",
-       "karte": "drilbur"
-      },
-      "schluessel": "drilbur"
-     },
-     {
-      "ace": false,
-      "n": 2,
-      "name": "Mega Excadrill ex",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PBL/PBL_065_R_EN_LG.png",
-       "de": "Mega-Stalobor-ex",
-       "druck": "PBL-65",
-       "en": "Mega Excadrill ex",
-       "hoch": "PBL-103",
-       "karte": "mega-excadrill-ex"
-      },
-      "schluessel": "mega excadrill ex"
-     },
-     {
-      "ace": false,
-      "n": 2,
-      "name": "Genesect ex",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/BLK/BLK_067_R_EN_LG.png",
-       "de": "Genesect-ex",
-       "druck": "BLK-67",
-       "en": "Genesect ex",
-       "hoch": "BLK-169",
-       "karte": "genesect-ex"
-      },
-      "schluessel": "genesect ex"
-     },
-     {
-      "ace": false,
-      "n": 1,
-      "name": "Fezandipiti ex",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_142_R_EN_LG.png",
-       "de": "Beatori-ex",
-       "druck": "ASC-142",
-       "en": "Fezandipiti ex",
-       "hoch": "ASC-288",
-       "karte": "fezandipiti-ex"
-      },
-      "schluessel": "fezandipiti ex"
-     },
-     {
-      "ace": false,
-      "n": 1,
-      "name": "Mega Skarmory ex",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_055_R_EN_LG.png",
-       "de": "Mega-Panzaeron-ex",
-       "druck": "POR-55",
-       "en": "Mega Skarmory ex",
-       "hoch": "POR-106",
-       "karte": "mega-skarmory-ex"
-      },
-      "schluessel": "mega skarmory ex"
-     },
-     {
-      "ace": false,
-      "n": 4,
-      "name": "Judge",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_076_R_EN_LG.png",
-       "de": "Richter",
-       "druck": "POR-76",
-       "en": "Judge",
-       "hoch": "DRI-222",
-       "karte": "judge"
-      },
-      "schluessel": "judge"
-     },
-     {
-      "ace": false,
-      "n": 4,
-      "name": "Team Rocket's Petrel",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_207_R_EN_LG.png",
-       "de": "Team Rockets Lambda",
-       "druck": "ASC-207",
-       "en": "Team Rocket's Petrel",
-       "hoch": "DRI-226",
-       "karte": "team-rocket-s-petrel"
-      },
-      "schluessel": "team rocket's petrel"
-     },
-     {
-      "ace": false,
-      "n": 2,
-      "name": "Brock's Scouting",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_146_R_EN_LG.png",
-       "de": "Rockos Erkundung",
-       "druck": "JTG-146",
-       "en": "Brock's Scouting",
-       "hoch": "JTG-179",
-       "karte": "brock-s-scouting"
-      },
-      "schluessel": "brock's scouting"
-     },
-     {
-      "ace": false,
-      "n": 1,
-      "name": "Kieran",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_113_R_EN_LG.png",
-       "de": "Jo",
-       "druck": "PRE-113",
-       "en": "Kieran",
-       "hoch": "PRE-174",
-       "karte": "kieran"
-      },
-      "schluessel": "kieran"
-     },
-     {
-      "ace": false,
-      "n": 4,
-      "name": "Pokégear 3.0",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/BLK/BLK_084_R_EN_LG.png",
-       "de": "Pokécom 3.0",
-       "druck": "BLK-84",
-       "en": "Pokégear 3.0",
-       "hoch": "BLK-84",
-       "karte": "pok-gear-3-0"
-      },
-      "schluessel": "pokégear 3.0"
-     },
-     {
-      "ace": false,
-      "n": 4,
-      "name": "Buddy-Buddy Poffin",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_184_R_EN_LG.png",
-       "de": "Dicke-Freunde-Knursp",
-       "druck": "ASC-184",
-       "en": "Buddy-Buddy Poffin",
-       "hoch": "TWM-223",
-       "karte": "buddy-buddy-poffin"
-      },
-      "schluessel": "buddy-buddy poffin"
-     },
-     {
-      "ace": false,
-      "n": 1,
-      "name": "Energy Recycler",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_164_R_EN_LG.png",
-       "de": "Energieaufbereitung",
-       "druck": "DRI-164",
-       "en": "Energy Recycler",
-       "hoch": "DRI-164",
-       "karte": "energy-recycler"
-      },
-      "schluessel": "energy recycler"
-     },
-     {
-      "ace": false,
-      "n": 1,
-      "name": "Switch",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_130_R_EN_LG.png",
-       "de": "Tausch",
-       "druck": "MEG-130",
-       "en": "Switch",
-       "hoch": "PFL-123",
-       "karte": "switch"
-      },
-      "schluessel": "switch"
-     },
-     {
-      "ace": true,
-      "n": 1,
-      "name": "Precious Trolley",
-      "neu": {
-       "ace": true,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_185_R_EN_LG.png",
-       "de": "Edler Rollwagen",
-       "druck": "SSP-185",
-       "en": "Precious Trolley",
-       "hoch": "SSP-185",
-       "karte": "precious-trolley"
-      },
-      "schluessel": "precious trolley"
-     },
-     {
-      "ace": false,
-      "n": 1,
-      "name": "Jumbo Ice Cream",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_091_R_EN_LG.png",
-       "de": "Rieseneis",
-       "druck": "PFL-91",
-       "en": "Jumbo Ice Cream",
-       "hoch": "PFL-91",
-       "karte": "jumbo-ice-cream"
-      },
-      "schluessel": "jumbo ice cream"
-     },
-     {
-      "ace": false,
-      "n": 3,
-      "name": "Team Rocket's Watchtower",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_210_R_EN_LG.png",
-       "de": "Team Rockets Wachturm",
-       "druck": "ASC-210",
-       "en": "Team Rocket's Watchtower",
-       "hoch": "ASC-210",
-       "karte": "team-rocket-s-watchtower"
-      },
-      "schluessel": "team rocket's watchtower"
-     },
-     {
-      "ace": false,
-      "n": 16,
-      "name": "Metal Energy",
-      "neu": null,
-      "schluessel": "metal energy"
-     }
-    ],
-    "name": "Blazy36 · 11. von 448"
+    "name": "Playing_Cincinno Fan · 1. von 118"
    }
   ],
   "max_plaetze": 5,

@@ -1,6 +1,6 @@
 {
   "quelle": "tournament_decklists_per_player",
-  "stand": "2026-12-20T06:45:58+00:00",
+  "stand": "2026-12-22T07:58:42+00:00",
   "schluessel": "<meta>_<jjjj-mm des tournament_date>; ohne Format: _unsorted",
   "meta_keys": [
     "BRS-SCR",
@@ -14,7 +14,7 @@
     "TEF-PBL",
     "TEF-POR"
   ],
-  "zeilen": 1219203,
+  "zeilen": 1281682,
   "auszuege": [
     {
       "schluessel": "BRS-SCR_2024-09",
@@ -157,8 +157,8 @@
       "meta": "TEF-DLR",
       "monat": "2026-12",
       "datei": "tournament_decklists_per_player_TEF-DLR_2026-12.csv",
-      "zeilen": 242384,
-      "bytes": 55347779
+      "zeilen": 304863,
+      "bytes": 69856879
     },
     {
       "schluessel": "TEF-PBL_2026-08",

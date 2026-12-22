@@ -4014,6 +4014,841 @@
       "Illustrated by YOSHIROTTEN"
     ]
   },
+  "30C|CC1": {
+    "name": "Pikachu",
+    "card_type": "Basic",
+    "energy_type": "Lightning",
+    "hp": "40",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Gnaw",
+        "cost": [
+          "C"
+        ],
+        "damage": "10",
+        "text": ""
+      },
+      {
+        "name": "Thunder Jolt",
+        "cost": [
+          "L",
+          "C"
+        ],
+        "damage": "30",
+        "text": "Flip a coin. If tails, Pikachu does 10 damage to itself."
+      }
+    ],
+    "rules": [
+      "Illustrated by Mitsuhiro Arita"
+    ]
+  },
+  "30C|CC10": {
+    "name": "Scizor ex",
+    "card_type": "Evolves from Scyther/Scyther ex",
+    "energy_type": "Metal",
+    "hp": "120",
+    "abilities": [
+      {
+        "name": "Danger Perception",
+        "text": "As long as Scizor ex's remaining HP is 60 or less, Scizor ex does 40 more damage to the Defending Pokémon (before applying Weakness and Resistance) ."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Steel Wing",
+        "cost": [
+          "M",
+          "C"
+        ],
+        "damage": "40",
+        "text": "During your opponent's next turn, any damage done to Scizor ex by attacks is reduced by 20 (after applying Weakness and Resistance) ."
+      },
+      {
+        "name": "Cross-Cut",
+        "cost": [
+          "C",
+          "C",
+          "C"
+        ],
+        "damage": "50+",
+        "text": "If the Defending Pokémon is an Evolved Pokémon, this attack does 50 damage plus 30 more damage."
+      }
+    ],
+    "rules": [
+      "Illustrated by Mitsuhiro Arita"
+    ]
+  },
+  "30C|CC11": {
+    "name": "Metagross",
+    "card_type": "Evolves from Metang",
+    "energy_type": "Lightning/Metal",
+    "hp": "100",
+    "abilities": [
+      {
+        "name": "Delta Control",
+        "text": "Once during your turn (before your attack) , you may look at the top 4 cards of your deck, choose 1 of them, and put it into your hand. Put the 3 other cards on the bottom of your deck in any order. This power can't be used if Metagross is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Crush and Burn",
+        "cost": [
+          "L",
+          "M"
+        ],
+        "damage": "30+",
+        "text": "You may discard as many Energy cards as you like attached to your Pokémon in play. If you do, this attack does 30 damage plus 20 more damage for each Energy card you discarded."
+      }
+    ],
+    "rules": [
+      "Illustrated by Masakazu Fukuda"
+    ]
+  },
+  "30C|CC12": {
+    "name": "Palkia LV.X",
+    "card_type": "Evolves from Palkia",
+    "energy_type": "Water",
+    "hp": "120",
+    "abilities": [
+      {
+        "name": "Restructure",
+        "text": "Once during your turn (before your attack) , you may have your opponent switch 1 of your Active Pokémon with 1 of your Benched Pokémon. Then, you switch 1 of the Defending Pokémon with 1 of your opponent's Benched Pokémon. This power can't be used if Palkia is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hydro Reflect",
+        "cost": [
+          "W",
+          "W",
+          "W"
+        ],
+        "damage": "60",
+        "text": "You may move all Energy cards attached to Palkia to your Benched Pokémon in any way you like. (Ignore this effect if you don't have any Benched Pokémon.)"
+      }
+    ],
+    "rules": [
+      "Illustrated by Ryo Ueda"
+    ]
+  },
+  "30C|CC13": {
+    "name": "Uxie",
+    "card_type": "Basic",
+    "energy_type": "Psychic",
+    "hp": "70",
+    "abilities": [
+      {
+        "name": "Set Up",
+        "text": "Once during your turn, when you put Uxie from your hand onto your Bench, you may draw cards until you have 7 cards in your hand."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Psychic Restore",
+        "cost": [
+          "C"
+        ],
+        "damage": "20",
+        "text": "You may put Uxie and all cards attached to it on the bottom of your deck in any order."
+      }
+    ],
+    "rules": [
+      "Illustrated by Ken Sugimori"
+    ]
+  },
+  "30C|CC14": {
+    "name": "Crobat G",
+    "card_type": "Basic",
+    "energy_type": "Psychic",
+    "hp": "80",
+    "abilities": [
+      {
+        "name": "Flash Bite",
+        "text": "Once during your turn, when you put Crobat G from your hand onto your Bench, you may put 1 damage counter on 1 of your opponent's Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Toxic Fang",
+        "cost": [
+          "P",
+          "C"
+        ],
+        "damage": "",
+        "text": "The Defending Pokémon is now Poisoned. Put 2 damage counters instead of 1 on the Defending Pokémon between turns."
+      }
+    ],
+    "rules": [
+      "Illustrated by Makoto Imai"
+    ]
+  },
+  "30C|CC15": {
+    "name": "Gengar",
+    "card_type": "Evolves from Haunter",
+    "energy_type": "Psychic",
+    "hp": "130",
+    "abilities": [
+      {
+        "name": "Catastrophe",
+        "text": "As long as Gengar is your Active Pokémon, if any of your opponent's Pokémon would be Knocked Out, put that Pokémon in the Lost Zone instead of discarding it. (Discard all cards attached to that Pokémon.)"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hurl into Darkness",
+        "cost": [
+          "P"
+        ],
+        "damage": "",
+        "text": "Look at your opponent's hand and choose a number of Pokémon you find there up to the number of [ P ] Energy attached to Gengar. Put the Pokémon you chose in the Lost Zone."
+      },
+      {
+        "name": "Cursed Drop",
+        "cost": [
+          "P",
+          "C"
+        ],
+        "damage": "",
+        "text": "Put 4 damage counters on your opponent's Pokémon in any way you like."
+      }
+    ],
+    "rules": [
+      "Illustrated by Takashi Yamaguchi"
+    ]
+  },
+  "30C|CC16": {
+    "name": "Darkrai & Cresselia LEGEND",
+    "card_type": "LEGEND",
+    "energy_type": "Darkness/Psychic",
+    "hp": "150",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Lost Crisis",
+        "cost": [
+          "D",
+          "D",
+          "C",
+          "C"
+        ],
+        "damage": "100",
+        "text": "Choose 2 Energy attached to Darkrai & Cresselia LEGEND and put them in the Lost Zone. If any of your opponent's Pokémon would be Knocked Out by damage from this attack, put that Pokémon and all cards attached to it in the Lost Zone instead of discarding it."
+      },
+      {
+        "name": "Moon's Invite",
+        "cost": [
+          "P"
+        ],
+        "damage": "",
+        "text": "Move as many damage counters on your opponent's Pokémon as you like to any of your opponent's other Pokémon in any way you like."
+      }
+    ],
+    "rules": [
+      "Illustrated by Shinji Higuchi"
+    ]
+  },
+  "30C|CC17": {
+    "name": "Darkrai & Cresselia LEGEND",
+    "card_type": "LEGEND",
+    "energy_type": "Darkness/Psychic",
+    "hp": "150",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Lost Crisis",
+        "cost": [
+          "D",
+          "D",
+          "C",
+          "C"
+        ],
+        "damage": "100",
+        "text": "Choose 2 Energy attached to Darkrai & Cresselia LEGEND and put them in the Lost Zone. If any of your opponent's Pokémon would be Knocked Out by damage from this attack, put that Pokémon and all cards attached to it in the Lost Zone instead of discarding it."
+      },
+      {
+        "name": "Moon's Invite",
+        "cost": [
+          "P"
+        ],
+        "damage": "",
+        "text": "Move as many damage counters on your opponent's Pokémon as you like to any of your opponent's other Pokémon in any way you like."
+      }
+    ],
+    "rules": [
+      "Illustrated by Shinji Higuchi"
+    ]
+  },
+  "30C|CC18": {
+    "name": "N",
+    "card_type": "Supporter",
+    "energy_type": "",
+    "hp": "",
+    "abilities": [],
+    "attacks": [],
+    "rules": [
+      "Each player shuffles his or her hand into his or her deck. Then, each player draws a card for each of his or her remaining Prize cards.",
+      "Illustrated by Ken Sugimori"
+    ]
+  },
+  "30C|CC19": {
+    "name": "Rayquaza-EX",
+    "card_type": "Basic",
+    "energy_type": "Dragon",
+    "hp": "170",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Celestial Roar",
+        "cost": [
+          "C"
+        ],
+        "damage": "",
+        "text": "Discard the top 3 cards of your deck. If any of those cards are Energy cards, attach them to this Pokémon."
+      },
+      {
+        "name": "Dragon Burst",
+        "cost": [
+          "R",
+          "L"
+        ],
+        "damage": "60×",
+        "text": "Discard all basic [ R ] Energy or all basic [ L ] Energy attached to this Pokémon. This attack does 60 damage times the number of Energy cards you discarded."
+      }
+    ],
+    "rules": [
+      "Illustrated by Eske Yoshinob"
+    ]
+  },
+  "30C|CC2": {
+    "name": "Charizard",
+    "card_type": "Evolves from Charmeleon",
+    "energy_type": "Fire",
+    "hp": "120",
+    "abilities": [
+      {
+        "name": "Energy Burn",
+        "text": "As often as you like during your turn (before your attack) , you may turn all Energy attached to Charizard into [ R ] Energy for the rest of the turn. This power can't be used if Charizard is Asleep, Confused, or Paralyzed."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Fire Spin",
+        "cost": [
+          "R",
+          "R",
+          "R",
+          "R"
+        ],
+        "damage": "100",
+        "text": "Discard 2 Energy cards attached to Charizard in order to use this attack."
+      }
+    ],
+    "rules": [
+      "Illustrated by Mitsuhiro Arita"
+    ]
+  },
+  "30C|CC20": {
+    "name": "Genesect-EX",
+    "card_type": "Basic",
+    "energy_type": "Grass",
+    "hp": "170",
+    "abilities": [
+      {
+        "name": "Red Signal",
+        "text": "When you attach a Plasma Energy from your hand to this Pokémon, you may switch 1 of your opponent's Benched Pokémon with his or her Active Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Megalo Cannon",
+        "cost": [
+          "G",
+          "G",
+          "C"
+        ],
+        "damage": "100",
+        "text": "Does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "rules": [
+      "Illustrated by Eske Yoshinob"
+    ]
+  },
+  "30C|CC21": {
+    "name": "M Gardevoir-EX",
+    "card_type": "Evolves from Gardevoir-EX",
+    "energy_type": "Fairy",
+    "hp": "210",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Brilliant Arrow",
+        "cost": [
+          "Y",
+          "C",
+          "C"
+        ],
+        "damage": "30×",
+        "text": "This attack does 30 damage times the amount of [ Y ] Energy attached to all of your Pokémon."
+      }
+    ],
+    "rules": [
+      "Illustrated by 5ban Graphics"
+    ]
+  },
+  "30C|CC22": {
+    "name": "Greninja BREAK",
+    "card_type": "Evolves from Greninja",
+    "energy_type": "Water",
+    "hp": "170",
+    "abilities": [
+      {
+        "name": "Giant Water Shuriken",
+        "text": "Once during your turn (before your attack) , if this Pokémon is your Active Pokémon, you may discard a [ W ] Energy card from your hand. If you do, put 6 damage counters on 1 of your opponent's Pokémon."
+      }
+    ],
+    "attacks": [],
+    "rules": [
+      "Illustrated by 5ban Graphics"
+    ]
+  },
+  "30C|CC23": {
+    "name": "Solgaleo-GX",
+    "card_type": "Evolves from Cosmoem",
+    "energy_type": "Metal",
+    "hp": "250",
+    "abilities": [
+      {
+        "name": "Ultra Road",
+        "text": "Once during your turn (before your attack) , you may switch your Active Pokémon with 1 of your Benched Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Sunsteel Strike",
+        "cost": [
+          "M",
+          "M",
+          "C"
+        ],
+        "damage": "230",
+        "text": "Discard all Energy from this Pokémon."
+      },
+      {
+        "name": "Sol Burst-GX",
+        "cost": [
+          "M"
+        ],
+        "damage": "",
+        "text": "Search your deck for up to 5 Energy cards and attach them to your Pokémon in any way you like. Then, shuffle your deck. (You can't use more than 1 GX attack in a game.)"
+      }
+    ],
+    "rules": [
+      "Illustrated by PLANETA"
+    ]
+  },
+  "30C|CC24": {
+    "name": "Buzzwole-GX",
+    "card_type": "Basic",
+    "energy_type": "Fighting",
+    "hp": "190",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Jet Punch",
+        "cost": [
+          "F"
+        ],
+        "damage": "30",
+        "text": "This attack does 30 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Knuckle Impact",
+        "cost": [
+          "F",
+          "F",
+          "F"
+        ],
+        "damage": "160",
+        "text": "This Pokémon can't attack during your next turn."
+      },
+      {
+        "name": "Absorption-GX",
+        "cost": [
+          "F",
+          "F",
+          "F"
+        ],
+        "damage": "40×",
+        "text": "This attack does 40 damage for each of your remaining Prize cards. (You can't use more than 1 GX attack in a game.)"
+      }
+    ],
+    "rules": [
+      "Illustrated by 5ban Graphics"
+    ]
+  },
+  "30C|CC25": {
+    "name": "Pikachu & Zekrom-GX",
+    "card_type": "Basic",
+    "energy_type": "Lightning",
+    "hp": "240",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Full Blitz",
+        "cost": [
+          "L",
+          "L",
+          "L"
+        ],
+        "damage": "150",
+        "text": "Search your deck for up to 3 [ L ] Energy cards and attach them to 1 of your Pokémon. Then, shuffle your deck."
+      },
+      {
+        "name": "Tag Bolt-GX",
+        "cost": [
+          "L",
+          "L",
+          "L"
+        ],
+        "damage": "200",
+        "text": "If this Pokémon has at least 3 extra [ L ] Energy attached to it (in addition to this attack's cost) , this attack does 170 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) (You can't use more than 1 GX attack in a game.)"
+      }
+    ],
+    "rules": [
+      "Illustrated by Mitsuhiro Arita"
+    ]
+  },
+  "30C|CC26": {
+    "name": "Zacian V",
+    "card_type": "Basic",
+    "energy_type": "Metal",
+    "hp": "220",
+    "abilities": [
+      {
+        "name": "Intrepid Sword",
+        "text": "Once during your turn, you may look at the top 3 cards of your deck and attach any number of [ M ] Energy cards you find there to this Pokémon. Put the other cards into your hand. If you use this Ability, your turn ends."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Brave Blade",
+        "cost": [
+          "M",
+          "M",
+          "M"
+        ],
+        "damage": "230",
+        "text": "During your next turn, this Pokémon can't attack."
+      }
+    ],
+    "rules": [
+      "Illustrated by 5ban Graphics"
+    ]
+  },
+  "30C|CC27": {
+    "name": "Raikou",
+    "card_type": "Basic",
+    "energy_type": "Lightning",
+    "hp": "110",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Amazing Shot",
+        "cost": [
+          "G",
+          "L",
+          "M"
+        ],
+        "damage": "120",
+        "text": "This attack also does 120 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "rules": [
+      "Illustrated by Hideki Ishikawa"
+    ]
+  },
+  "30C|CC28": {
+    "name": "Mew VMAX",
+    "card_type": "Evolves from Mew V",
+    "energy_type": "Psychic",
+    "hp": "310",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Cross Fusion Strike",
+        "cost": [
+          "C",
+          "C"
+        ],
+        "damage": "",
+        "text": "Choose 1 of your Benched Fusion Strike Pokémon's attacks and use it as this attack."
+      },
+      {
+        "name": "Max Miracle",
+        "cost": [
+          "P",
+          "P"
+        ],
+        "damage": "130",
+        "text": "This attack's damage isn't affected by any effects on your opponent's Active Pokémon."
+      }
+    ],
+    "rules": [
+      "Illustrated by 5ban Graphics"
+    ]
+  },
+  "30C|CC29": {
+    "name": "Arceus VSTAR",
+    "card_type": "Evolves from Arceus V",
+    "energy_type": "Colorless",
+    "hp": "280",
+    "abilities": [
+      {
+        "name": "Starbirth",
+        "text": "During your turn, you may search your deck for up to 2 cards and put them into your hand. Then, shuffle your deck. (You can't use more than 1 VSTAR Power in a game.)"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Trinity Nova",
+        "cost": [
+          "C",
+          "C",
+          "C"
+        ],
+        "damage": "200",
+        "text": "Search your deck for up to 3 basic Energy cards and attach them to your Pokémon V in any way you like. Then, shuffle your deck."
+      }
+    ],
+    "rules": [
+      "Illustrated by 5ban Graphics"
+    ]
+  },
+  "30C|CC3": {
+    "name": "Misty",
+    "card_type": "Item",
+    "energy_type": "",
+    "hp": "",
+    "abilities": [],
+    "attacks": [],
+    "rules": [
+      "Discard 2 of the other cards in your hand in order to play this card. If this turn's attack does damage to the Defending Pokémon (after applying Weakness and Resistance) , and if the attacking Pokémon has Misty in its name, the attack does 20 more damage to the Defending Pokémon.",
+      "Illustrated by Ken Sugimori"
+    ]
+  },
+  "30C|CC30": {
+    "name": "Magikarp",
+    "card_type": "Basic",
+    "energy_type": "Water",
+    "hp": "30",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Expert Splasher",
+        "cost": [
+          "W"
+        ],
+        "damage": "10+",
+        "text": "Flip 2 coins. If both of them are heads, this attack does 20 more damage."
+      }
+    ],
+    "rules": [
+      "Illustrated by Shinji Kanda"
+    ]
+  },
+  "30C|CC4": {
+    "name": "Erika's Jigglypuff",
+    "card_type": "Basic",
+    "energy_type": "Colorless",
+    "hp": "50",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Group Therapy",
+        "cost": [
+          "C"
+        ],
+        "damage": "",
+        "text": "You and your opponent remove 1 damage counter from each of your Pokémon with damage counters on them."
+      },
+      {
+        "name": "Pulled Punch 40-",
+        "cost": [
+          "C",
+          "C"
+        ],
+        "damage": "",
+        "text": "If the Defending Pokémon has no damage counters on it, this attack does 40 damage. If it has any damage counters on it, this attack does 10 damage."
+      }
+    ],
+    "rules": [
+      "Illustrated by Ken Sugimori"
+    ]
+  },
+  "30C|CC5": {
+    "name": "Sneasel",
+    "card_type": "Basic",
+    "energy_type": "Darkness",
+    "hp": "60",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Fury Swipes",
+        "cost": [
+          "C"
+        ],
+        "damage": "10×",
+        "text": "Flip 3 coins. This attack does 10 damage times the number of heads."
+      },
+      {
+        "name": "Beat Up",
+        "cost": [
+          "D",
+          "D"
+        ],
+        "damage": "20×",
+        "text": "Flip a coin for each of your Pokémon in play (including this one) . This attack does 20 damage times the number of heads."
+      }
+    ],
+    "rules": [
+      "Illustrated by Ken Sugimori"
+    ]
+  },
+  "30C|CC6": {
+    "name": "Shining Celebi",
+    "card_type": "Basic",
+    "energy_type": "Grass",
+    "hp": "50",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Healing Water",
+        "cost": [
+          "W"
+        ],
+        "damage": "",
+        "text": "Remove a number of damage counters from 1 of your Benched Pokémon equal to the number of [ W ] Energy cards attached to Shining Celebi. If the Pokémon has fewer damage counters than that, remove all of them."
+      },
+      {
+        "name": "Miracle Leaf",
+        "cost": [
+          "G",
+          "P"
+        ],
+        "damage": "10",
+        "text": "Flip a number of coins equal to the number of Energy attached to the Defending Pokémon. If you get 1 or more heads, the Defending Pokémon is now Asleep, Confused, or Poisoned (your choice) ."
+      }
+    ],
+    "rules": [
+      "Illustrated by Hironobu Yoshida"
+    ]
+  },
+  "30C|CC7": {
+    "name": "Lugia",
+    "card_type": "Basic",
+    "energy_type": "Colorless",
+    "hp": "80",
+    "abilities": [
+      {
+        "name": "Crystal Type",
+        "text": "Whenever you attach a [ R ] , [ W ] , or [ P ] basic Energy card from your hand to Lugia, Lugia's type (color) becomes the same as that Energy card type until the end of the turn."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Psychic",
+        "cost": [
+          "P",
+          "R"
+        ],
+        "damage": "10×",
+        "text": "This attack does 10 damage times the number of Energy cards attached to the Defending Pokémon."
+      },
+      {
+        "name": "Steam Blast",
+        "cost": [
+          "W",
+          "W",
+          "R",
+          "C"
+        ],
+        "damage": "50",
+        "text": "Discard an Energy card attached to Lugia."
+      }
+    ],
+    "rules": [
+      "Illustrated by Naoyo Kimura"
+    ]
+  },
+  "30C|CC8": {
+    "name": "Delcatty",
+    "card_type": "Evolves from Skitty",
+    "energy_type": "Colorless",
+    "hp": "70",
+    "abilities": [
+      {
+        "name": "Energy Draw",
+        "text": "Once during your turn (before your attack) , you may discard 1 Energy card from your hand. Then draw up to 3 cards from your deck. This power can't be used if Delcatty is affected by a Special Condition."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Max Energy Source",
+        "cost": [
+          "C"
+        ],
+        "damage": "10×",
+        "text": "Does 10 damage times the amount of Energy attached to all of your Active Pokémon."
+      }
+    ],
+    "rules": [
+      "Illustrated by Atsuko Nishida"
+    ]
+  },
+  "30C|CC9": {
+    "name": "Dark Tyranitar",
+    "card_type": "Evolves from Dark Pupitar",
+    "energy_type": "Darkness",
+    "hp": "120",
+    "abilities": [],
+    "attacks": [
+      {
+        "name": "Grind",
+        "cost": [
+          "C"
+        ],
+        "damage": "10+",
+        "text": "Does 10 damage plus 10 more damage for each Energy attached to Dark Tyranitar."
+      },
+      {
+        "name": "Spinning Tail",
+        "cost": [
+          "D",
+          "C",
+          "C"
+        ],
+        "damage": "",
+        "text": "Does 20 damage to each of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "name": "Bite Off",
+        "cost": [
+          "D",
+          "D",
+          "C",
+          "C",
+          "C"
+        ],
+        "damage": "70+",
+        "text": "If the Defending Pokémon is Pokémon-ex, this attack does 70 damage plus 50 more damage."
+      }
+    ],
+    "rules": [
+      "Illustrated by Nakaoka"
+    ]
+  },
   "30C|G": {
     "name": "Mew",
     "card_type": "Basic",
@@ -256119,6 +256954,83 @@
     "attacks": [],
     "rules": []
   },
+  "MEE|10": {
+    "name": "Fire Energy",
+    "card_type": "Basic Energy",
+    "energy_type": "",
+    "hp": "",
+    "abilities": [],
+    "attacks": [],
+    "rules": [
+      "Illustrated by YOSHIROTTEN"
+    ]
+  },
+  "MEE|11": {
+    "name": "Water Energy",
+    "card_type": "Basic Energy",
+    "energy_type": "",
+    "hp": "",
+    "abilities": [],
+    "attacks": [],
+    "rules": [
+      "Illustrated by YOSHIROTTEN"
+    ]
+  },
+  "MEE|12": {
+    "name": "Lightning Energy",
+    "card_type": "Basic Energy",
+    "energy_type": "",
+    "hp": "",
+    "abilities": [],
+    "attacks": [],
+    "rules": [
+      "Illustrated by YOSHIROTTEN"
+    ]
+  },
+  "MEE|13": {
+    "name": "Psychic Energy",
+    "card_type": "Basic Energy",
+    "energy_type": "",
+    "hp": "",
+    "abilities": [],
+    "attacks": [],
+    "rules": [
+      "Illustrated by YOSHIROTTEN"
+    ]
+  },
+  "MEE|14": {
+    "name": "Fighting Energy",
+    "card_type": "Basic Energy",
+    "energy_type": "",
+    "hp": "",
+    "abilities": [],
+    "attacks": [],
+    "rules": [
+      "Illustrated by YOSHIROTTEN"
+    ]
+  },
+  "MEE|15": {
+    "name": "Darkness Energy",
+    "card_type": "Basic Energy",
+    "energy_type": "",
+    "hp": "",
+    "abilities": [],
+    "attacks": [],
+    "rules": [
+      "Illustrated by YOSHIROTTEN"
+    ]
+  },
+  "MEE|16": {
+    "name": "Metal Energy",
+    "card_type": "Basic Energy",
+    "energy_type": "",
+    "hp": "",
+    "abilities": [],
+    "attacks": [],
+    "rules": [
+      "Illustrated by YOSHIROTTEN"
+    ]
+  },
   "MEE|2": {
     "name": "Fire Energy",
     "card_type": "Basic Energy",
@@ -256181,6 +257093,17 @@
     "abilities": [],
     "attacks": [],
     "rules": []
+  },
+  "MEE|9": {
+    "name": "Grass Energy",
+    "card_type": "Basic Energy",
+    "energy_type": "",
+    "hp": "",
+    "abilities": [],
+    "attacks": [],
+    "rules": [
+      "Illustrated by YOSHIROTTEN"
+    ]
   },
   "MEG|1": {
     "name": "Bulbasaur",

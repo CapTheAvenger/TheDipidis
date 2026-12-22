@@ -155,7 +155,11 @@
   ],
   "ohne_paste_stand": "2026-12-18",
   "hat_ev": false,
-  "hinweis": "Die verlinkten Listen sind Open Team Lists und fuehren keine EVs und IVs."
+  "hinweis": "Die verlinkten Listen sind Open Team Lists und fuehren keine EVs und IVs.",
+  "quellenhinweis": {
+   "datum": "2026-12-22",
+   "grund": "Die Replika-Sammlung gibt nur 0 Eintraege mit Code her (erwartet mindestens 20) — die Seite hat vermutlich ihren Aufbau geaendert."
+  }
  },
  "teams": [
   {

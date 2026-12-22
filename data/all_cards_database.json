@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-18T06:12:34.537029",
+  "timestamp": "2026-12-22T06:48:56.430099",
   "source": "https://limitlesstcg.com/cards?q=lang%3Aen",
-  "total_count": 20759,
+  "total_count": 20797,
   "cards": [
     {
       "name_en": "Heracross",
@@ -2402,7 +2402,7 @@
     },
     {
       "name_en": "Mew",
-      "name_de": "",
+      "name_de": "Mew",
       "set": "30C",
       "number": "B",
       "type": "Basic",
@@ -2418,8 +2418,488 @@
       "card_text": "PP Psychic 10+ || This attack does 40 more damage for each Energy attached to your opponent's Active Pokémon. || Weakness: Darkness Resistance: Fighting Retreat: 1"
     },
     {
-      "name_en": "Mew",
+      "set": "30C",
+      "number": "CC1",
+      "type": "Basic",
+      "energy_type": "Lightning",
+      "hp": "40",
+      "card_url": "/cards/en/30C/CC1",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC1_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC1,BS-58,BS2-87,P2-16,RR-112",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Pikachu-30CBS-58?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "C Gnaw 10 || LC Thunder Jolt 30 || Flip a coin. If tails, Pikachu does 10 damage to itself. || Weakness: Fighting Resistance: none Retreat: 1",
+      "name_en": "Pikachu",
       "name_de": "",
+      "jp_prints": ""
+    },
+    {
+      "set": "30C",
+      "number": "CC10",
+      "type": "Stage 1",
+      "energy_type": "Metal",
+      "hp": "120",
+      "card_url": "/cards/en/30C/CC10",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC10_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC10,UF-108",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Scizor-ex-30CUF-108?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "[Ability] Danger Perception || As long as Scizor ex's remaining HP is 60 or less, Scizor ex does 40 more damage to the Defending Pokémon (before applying Weakness and Resistance) . || MC Steel Wing 40 || During your opponent's next turn, any damage done to Scizor ex by attacks is reduced by 20 (after applying Weakness and Resistance) . || CCC Cross-Cut 50+ || If the Defending Pokémon is an Evolved Pokémon, this attack does 50 damage plus 30 more damage. || Weakness: Fire Resistance: Grass Retreat: 1",
+      "name_en": "Scizor ex",
+      "name_de": "",
+      "jp_prints": ""
+    },
+    {
+      "set": "30C",
+      "number": "CC11",
+      "type": "MStage 2",
+      "energy_type": "Lightning",
+      "hp": "100",
+      "card_url": "/cards/en/30C/CC11",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC11_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC11,DS-11",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Metagross-Delta-Species-30CDS-11?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "[Ability] Delta Control || Once during your turn (before your attack) , you may look at the top 4 cards of your deck, choose 1 of them, and put it into your hand. Put the 3 other cards on the bottom of your deck in any order. This power can't be used if Metagross is affected by a Special Condition. || LM Crush and Burn 30+ || You may discard as many Energy cards as you like attached to your Pokémon in play. If you do, this attack does 30 damage plus 20 more damage for each Energy card you discarded. || Weakness: Fire Resistance: Grass Retreat: 3",
+      "name_en": "Metagross",
+      "name_de": "",
+      "jp_prints": ""
+    },
+    {
+      "set": "30C",
+      "number": "CC12",
+      "type": "Level Up",
+      "energy_type": "Water",
+      "hp": "120",
+      "card_url": "/cards/en/30C/CC12",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC12_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC12,DPP-18,GE-106",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Palkia-LVX-30CGE-106?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "[Ability] Restructure || Once during your turn (before your attack) , you may have your opponent switch 1 of your Active Pokémon with 1 of your Benched Pokémon. Then, you switch 1 of the Defending Pokémon with 1 of your opponent's Benched Pokémon. This power can't be used if Palkia is affected by a Special Condition. || WWW Hydro Reflect 60 || You may move all Energy cards attached to Palkia to your Benched Pokémon in any way you like. (Ignore this effect if you don't have any Benched Pokémon.) || Weakness: Lightning Resistance: none Retreat: 3",
+      "name_en": "Palkia LV.X",
+      "name_de": "",
+      "jp_prints": ""
+    },
+    {
+      "set": "30C",
+      "number": "CC13",
+      "type": "Basic",
+      "energy_type": "Psychic",
+      "hp": "70",
+      "card_url": "/cards/en/30C/CC13",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC13_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC13,LA-43",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Uxie-Lv55-30CLA-43?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "[Ability] Set Up || Once during your turn, when you put Uxie from your hand onto your Bench, you may draw cards until you have 7 cards in your hand. || C Psychic Restore 20 || You may put Uxie and all cards attached to it on the bottom of your deck in any order. || Weakness: Psychic Resistance: none Retreat: 1",
+      "name_en": "Uxie",
+      "name_de": "",
+      "jp_prints": ""
+    },
+    {
+      "set": "30C",
+      "number": "CC14",
+      "type": "Basic",
+      "energy_type": "Psychic",
+      "hp": "80",
+      "card_url": "/cards/en/30C/CC14",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC14_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC14,PL-47",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Crobat-G-Lv44-30CPL-47?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "[Ability] Flash Bite || Once during your turn, when you put Crobat G from your hand onto your Bench, you may put 1 damage counter on 1 of your opponent's Pokémon. || PC Toxic Fang || The Defending Pokémon is now Poisoned. Put 2 damage counters instead of 1 on the Defending Pokémon between turns. || Weakness: Lightning Resistance: Fighting Retreat: 0",
+      "name_en": "Crobat G",
+      "name_de": "",
+      "jp_prints": ""
+    },
+    {
+      "set": "30C",
+      "number": "CC15",
+      "type": "Stage 2",
+      "energy_type": "Psychic",
+      "hp": "130",
+      "card_url": "/cards/en/30C/CC15",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC15_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC15,TM-94",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Gengar-30CTM-94?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "[Ability] Catastrophe || As long as Gengar is your Active Pokémon, if any of your opponent's Pokémon would be Knocked Out, put that Pokémon in the Lost Zone instead of discarding it. (Discard all cards attached to that Pokémon.) || P Hurl into Darkness || Look at your opponent's hand and choose a number of Pokémon you find there up to the number of [ P ] Energy attached to Gengar. Put the Pokémon you chose in the Lost Zone. || PC Cursed Drop || Put 4 damage counters on your opponent's Pokémon in any way you like. || Weakness: Darkness Resistance: Colorless Retreat: 0",
+      "name_en": "Gengar",
+      "name_de": "Gengar",
+      "jp_prints": ""
+    },
+    {
+      "set": "30C",
+      "number": "CC16",
+      "type": "PLEGEND",
+      "energy_type": "Darkness",
+      "hp": "150",
+      "card_url": "/cards/en/30C/CC16",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC16_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC16,TM-99",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Darkrai-Cresselia-LEGEND-30CTM-99?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "DDCC Lost Crisis 100 || Choose 2 Energy attached to Darkrai & Cresselia LEGEND and put them in the Lost Zone. If any of your opponent's Pokémon would be Knocked Out by damage from this attack, put that Pokémon and all cards attached to it in the Lost Zone instead of discarding it. || P Moon's Invite || Move as many damage counters on your opponent's Pokémon as you like to any of your opponent's other Pokémon in any way you like. || Weakness: Fighting Resistance: none Retreat: 2",
+      "name_en": "Darkrai & Cresselia LEGEND",
+      "name_de": "Darkrai & Cresselia-LEGENDE",
+      "jp_prints": ""
+    },
+    {
+      "set": "30C",
+      "number": "CC17",
+      "type": "PLEGEND",
+      "energy_type": "Darkness",
+      "hp": "150",
+      "card_url": "/cards/en/30C/CC17",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC17_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC17,TM-100",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Darkrai-Cresselia-LEGEND-30CTM-100?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "DDCC Lost Crisis 100 || Choose 2 Energy attached to Darkrai & Cresselia LEGEND and put them in the Lost Zone. If any of your opponent's Pokémon would be Knocked Out by damage from this attack, put that Pokémon and all cards attached to it in the Lost Zone instead of discarding it. || P Moon's Invite || Move as many damage counters on your opponent's Pokémon as you like to any of your opponent's other Pokémon in any way you like. || Weakness: Fighting Resistance: none Retreat: 2",
+      "name_en": "Darkrai & Cresselia LEGEND",
+      "name_de": "Darkrai & Cresselia-LEGENDE",
+      "jp_prints": ""
+    },
+    {
+      "set": "30C",
+      "number": "CC18",
+      "type": "Supporter",
+      "energy_type": "",
+      "hp": "",
+      "card_url": "/cards/en/30C/CC18",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC18_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC18,BWP-100,DEX-96,FCO-105,FCO-105a,NVI-101,NVI-92",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/N-30CNVI-101?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "Each player shuffles his or her hand into his or her deck. Then, each player draws a card for each of his or her remaining Prize cards.",
+      "name_en": "N",
+      "name_de": "N",
+      "jp_prints": "BKR-16,BKZ-16,BW2-66,BWP-180,BWP-218,MDB-41,XY-139,XY-139r,XY-180,XY10-76,XYG-14"
+    },
+    {
+      "set": "30C",
+      "number": "CC19",
+      "type": "Basic",
+      "energy_type": "Dragon",
+      "hp": "170",
+      "card_url": "/cards/en/30C/CC19",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC19_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC19,BWP-47,DRX-123,DRX-85",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Rayquaza-EX-30CDRX-85?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "C Celestial Roar || Discard the top 3 cards of your deck. If any of those cards are Energy cards, attach them to this Pokémon. || RL Dragon Burst 60× || Discard all basic [ R ] Energy or all basic [ L ] Energy attached to this Pokémon. This attack does 60 damage times the number of Energy cards you discarded. || Weakness: Dragon Resistance: none Retreat: 1",
+      "name_en": "Rayquaza-EX",
+      "name_de": "Rayquaza-EX",
+      "jp_prints": "BW5N-37,BWP-145,MDB-25"
+    },
+    {
+      "set": "30C",
+      "number": "CC2",
+      "type": "Stage 2",
+      "energy_type": "Fire",
+      "hp": "120",
+      "card_url": "/cards/en/30C/CC2",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC2_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC2,BS-4,BS2-4,CEL-CC2,LC-3,SF-103",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Charizard-30CBS-4?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "[Ability] Energy Burn || As often as you like during your turn (before your attack) , you may turn all Energy attached to Charizard into [ R ] Energy for the rest of the turn. This power can't be used if Charizard is Asleep, Confused, or Paralyzed. || RRRR Fire Spin 100 || Discard 2 Energy cards attached to Charizard in order to use this attack. || Weakness: Water Resistance: Fighting Retreat: 3",
+      "name_en": "Charizard",
+      "name_de": "Glurak",
+      "jp_prints": ""
+    },
+    {
+      "set": "30C",
+      "number": "CC20",
+      "type": "Basic",
+      "energy_type": "Grass",
+      "hp": "170",
+      "card_url": "/cards/en/30C/CC20",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC20_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC20,PLB-11,PLB-97",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Genesect-EX-30CPLB-97?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "[Ability] Red Signal || When you attach a Plasma Energy from your hand to this Pokémon, you may switch 1 of your opponent's Benched Pokémon with his or her Active Pokémon. || GGC Megalo Cannon 100 || Does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) || Weakness: Fire Resistance: none Retreat: 1",
+      "name_en": "Genesect-EX",
+      "name_de": "Genesect-EX",
+      "jp_prints": "BW9-10"
+    },
+    {
+      "set": "30C",
+      "number": "CC21",
+      "type": "Mega Evolution",
+      "energy_type": "",
+      "hp": "210",
+      "card_url": "/cards/en/30C/CC21",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC21_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC21,GEN-RC31,PRC-106,PRC-156",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/MGardevoir-EX-30CPRC-106?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "YCC Brilliant Arrow 30× || This attack does 30 damage times the amount of [ Y ] Energy attached to all of your Pokémon. || Weakness: Metal Resistance: Darkness Retreat: 2",
+      "name_en": "M Gardevoir-EX",
+      "name_de": "M-Guardevoir-EX",
+      "jp_prints": "CP3-20,XY5T-51,XY5T-76"
+    },
+    {
+      "set": "30C",
+      "number": "CC22",
+      "type": "BREAK Evolution",
+      "energy_type": "Water",
+      "hp": "170",
+      "card_url": "/cards/en/30C/CC22",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC22_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC22,BKP-41",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Greninja-BREAK-30CBKP-41?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "[Ability] Giant Water Shuriken || Once during your turn (before your attack) , if this Pokémon is your Active Pokémon, you may discard a [ W ] Energy card from your hand. If you do, put 6 damage counters on 1 of your opponent's Pokémon.",
+      "name_en": "Greninja BREAK",
+      "name_de": "Quajutsu-TURBO",
+      "jp_prints": "XY-28,XY9-30"
+    },
+    {
+      "set": "30C",
+      "number": "CC23",
+      "type": "Stage 2",
+      "energy_type": "Metal",
+      "hp": "250",
+      "card_url": "/cards/en/30C/CC23",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC23_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC23,SMP-16,SUM-143,SUM-155,SUM-89,UPR-173",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Solgaleo-GX-30CSUM-89?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "[Ability] Ultra Road || Once during your turn (before your attack) , you may switch your Active Pokémon with 1 of your Benched Pokémon. || MMC Sunsteel Strike 230 || Discard all Energy from this Pokémon. || M Sol Burst-GX || Search your deck for up to 5 Energy cards and attach them to your Pokémon in any way you like. Then, shuffle your deck. (You can't use more than 1 GX attack in a game.) || Weakness: Fire Resistance: Psychic Retreat: 3",
+      "name_en": "Solgaleo-GX",
+      "name_de": "Solgaleo-GX",
+      "jp_prints": "SM1S-40,SM1S-63,SM4P-70"
+    },
+    {
+      "set": "30C",
+      "number": "CC24",
+      "type": "Basic",
+      "energy_type": "Fighting",
+      "hp": "190",
+      "card_url": "/cards/en/30C/CC24",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC24_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC24,CIN-104,CIN-115,CIN-57,HIF-SV68,SMP-69",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Buzzwole-GX-30CCIN-57?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "F Jet Punch 30 || This attack does 30 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) || FFF Knuckle Impact 160 || This Pokémon can't attack during your next turn. || FFF Absorption-GX 40× || This attack does 40 damage for each of your remaining Prize cards. (You can't use more than 1 GX attack in a game.) || Weakness: Psychic Resistance: none Retreat: 2",
+      "name_en": "Buzzwole-GX",
+      "name_de": "Masskito-GX",
+      "jp_prints": "SM4S-30,SM4S-52,SM8B-228,SM8B-63"
+    },
+    {
+      "set": "30C",
+      "number": "CC25",
+      "type": "Basic",
+      "energy_type": "Lightning",
+      "hp": "240",
+      "card_url": "/cards/en/30C/CC25",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC25_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC25,SMP-168,SMP-248,TEU-162,TEU-184,TEU-33",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Pikachu-Zekrom-GX-30CTEU-33?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "LLL Full Blitz 150 || Search your deck for up to 3 [ L ] Energy cards and attach them to 1 of your Pokémon. Then, shuffle your deck. || LLL+ Tag Bolt-GX 200 || If this Pokémon has at least 3 extra [ L ] Energy attached to it (in addition to this attack's cost) , this attack does 170 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) (You can't use more than 1 GX attack in a game.) || Weakness: Fighting Resistance: Metal Retreat: 3",
+      "name_en": "Pikachu & Zekrom-GX",
+      "name_de": "Pikachu & Zekrom-GX",
+      "jp_prints": "SM12A-41,SM9-100,SM9-101,SM9-31"
+    },
+    {
+      "set": "30C",
+      "number": "CC26",
+      "type": "Basic",
+      "energy_type": "Metal",
+      "hp": "220",
+      "card_url": "/cards/en/30C/CC26",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC26_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC26,ASR-TG21,SP-18,SP-76,SSH-138,SSH-195,SSH-211",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Zacian-V-30CSSH-138?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "[Ability] Intrepid Sword || Once during your turn, you may look at the top 3 cards of your deck and attach any number of [ M ] Energy cards you find there to this Pokémon. Put the other cards into your hand. If you use this Ability, your turn ends. || MMM Brave Blade 230 || During your next turn, this Pokémon can't attack. || Weakness: Fire Resistance: Grass Retreat: 2",
+      "name_en": "Zacian V",
+      "name_de": "Zacian V",
+      "jp_prints": "S1W-46,S1W-65,S4A-137,S8B-117,S8B-250,SJ-16,SJ-29"
+    },
+    {
+      "set": "30C",
+      "number": "CC27",
+      "type": "Basic",
+      "energy_type": "Lightning",
+      "hp": "110",
+      "card_url": "/cards/en/30C/CC27",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC27_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC27,VIV-50",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Raikou-30CVIV-50?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "GLM Amazing Shot 120 || This attack also does 120 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) || Weakness: Fighting Resistance: none Retreat: 2",
+      "name_en": "Raikou",
+      "name_de": "Raikou",
+      "jp_prints": "S3A-15"
+    },
+    {
+      "set": "30C",
+      "number": "CC28",
+      "type": "VMAX",
+      "energy_type": "Psychic",
+      "hp": "310",
+      "card_url": "/cards/en/30C/CC28",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC28_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC28,FST-114,FST-268,FST-269,LOR-TG30",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Mew-VMAX-30CFST-114?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "CC Cross Fusion Strike || Choose 1 of your Benched Fusion Strike Pokémon's attacks and use it as this attack. || PP Max Miracle 130 || This attack's damage isn't affected by any effects on your opponent's Active Pokémon. || Weakness: Darkness Resistance: Fighting Retreat: 0",
+      "name_en": "Mew VMAX",
+      "name_de": "Mew VMAX",
+      "jp_prints": "S12A-54,S8-40"
+    },
+    {
+      "set": "30C",
+      "number": "CC29",
+      "type": "VSTAR",
+      "energy_type": "Colorless",
+      "hp": "280",
+      "card_url": "/cards/en/30C/CC29",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC29_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC29,BRS-123,BRS-176,BRS-184,CRZ-GG70,SP-307",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Arceus-VSTAR-30CBRS-123?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "[Ability] Starbirth || During your turn, you may search your deck for up to 2 cards and put them into your hand. Then, shuffle your deck. (You can't use more than 1 VSTAR Power in a game.) || CCC Trinity Nova 200 || Search your deck for up to 3 basic Energy cards and attach them to your Pokémon V in any way you like. Then, shuffle your deck. || Weakness: Fighting Resistance: none Retreat: 2",
+      "name_en": "Arceus VSTAR",
+      "name_de": "Arceus VSTAR",
+      "jp_prints": "S12A-127,S12A-262,S9-120,S9-125,S9-84,SVJL-10"
+    },
+    {
+      "set": "30C",
+      "number": "CC3",
+      "type": "Item",
+      "energy_type": "",
+      "hp": "",
+      "card_url": "/cards/en/30C/CC3",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC3_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC3,G1-102,G1-18",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Misty-30CGH-18?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "Discard 2 of the other cards in your hand in order to play this card. If this turn's attack does damage to the Defending Pokémon (after applying Weakness and Resistance) , and if the attacking Pokémon has Misty in its name, the attack does 20 more damage to the Defending Pokémon.",
+      "name_en": "Misty",
+      "name_de": "",
+      "jp_prints": ""
+    },
+    {
+      "set": "30C",
+      "number": "CC30",
+      "type": "Basic",
+      "energy_type": "Water",
+      "hp": "30",
+      "card_url": "/cards/en/30C/CC30",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC30_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC30,PAL-203,PAL-42",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Magikarp-30CPAL-203?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "W Expert Splasher 10+ || Flip 2 coins. If both of them are heads, this attack does 20 more damage. || Weakness: Lightning Resistance: none Retreat: 1",
+      "name_en": "Magikarp",
+      "name_de": "Karpador",
+      "jp_prints": "SV1A-22,SV1A-80"
+    },
+    {
+      "set": "30C",
+      "number": "CC4",
+      "type": "Basic",
+      "energy_type": "Colorless",
+      "hp": "50",
+      "card_url": "/cards/en/30C/CC4",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC4_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC4,G2-69",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Erikas-Jigglypuff-30CGC-69?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "C Group Therapy || You and your opponent remove 1 damage counter from each of your Pokémon with damage counters on them. || CC Pulled Punch 40- || If the Defending Pokémon has no damage counters on it, this attack does 40 damage. If it has any damage counters on it, this attack does 10 damage. || Weakness: Fighting Resistance: Psychic Retreat: 1",
+      "name_en": "Erika's Jigglypuff",
+      "name_de": "",
+      "jp_prints": ""
+    },
+    {
+      "set": "30C",
+      "number": "CC5",
+      "type": "Basic",
+      "energy_type": "Darkness",
+      "hp": "60",
+      "card_url": "/cards/en/30C/CC5",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC5_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC5,N1-25",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Sneasel-30CNG-25?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "C Fury Swipes 10× || Flip 3 coins. This attack does 10 damage times the number of heads. || DD Beat Up 20× || Flip a coin for each of your Pokémon in play (including this one) . This attack does 20 damage times the number of heads. || Weakness: none Resistance: Psychic Retreat: 0",
+      "name_en": "Sneasel",
+      "name_de": "",
+      "jp_prints": ""
+    },
+    {
+      "set": "30C",
+      "number": "CC6",
+      "type": "Basic",
+      "energy_type": "Grass",
+      "hp": "50",
+      "card_url": "/cards/en/30C/CC6",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC6_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC6,N4-106",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Shining-Celebi-30CNDE-106?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "W Healing Water || Remove a number of damage counters from 1 of your Benched Pokémon equal to the number of [ W ] Energy cards attached to Shining Celebi. If the Pokémon has fewer damage counters than that, remove all of them. || GP Miracle Leaf 10 || Flip a number of coins equal to the number of Energy attached to the Defending Pokémon. If you get 1 or more heads, the Defending Pokémon is now Asleep, Confused, or Poisoned (your choice) . || Weakness: Fire Resistance: none Retreat: 1",
+      "name_en": "Shining Celebi",
+      "name_de": "",
+      "jp_prints": ""
+    },
+    {
+      "set": "30C",
+      "number": "CC7",
+      "type": "Basic",
+      "energy_type": "Colorless",
+      "hp": "80",
+      "card_url": "/cards/en/30C/CC7",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC7_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC7,E2-149",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Lugia-30CAQ-149?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "[Ability] Crystal Type || Whenever you attach a [ R ] , [ W ] , or [ P ] basic Energy card from your hand to Lugia, Lugia's type (color) becomes the same as that Energy card type until the end of the turn. || PR Psychic 10× || This attack does 10 damage times the number of Energy cards attached to the Defending Pokémon. || WWRC Steam Blast 50 || Discard an Energy card attached to Lugia. || Weakness: Psychic Resistance: none Retreat: 3",
+      "name_en": "Lugia",
+      "name_de": "",
+      "jp_prints": ""
+    },
+    {
+      "set": "30C",
+      "number": "CC8",
+      "type": "Stage 1",
+      "energy_type": "Colorless",
+      "hp": "70",
+      "card_url": "/cards/en/30C/CC8",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC8_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC8,PK-8,RS-5",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Delcatty-30CRS-5?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "[Ability] Energy Draw || Once during your turn (before your attack) , you may discard 1 Energy card from your hand. Then draw up to 3 cards from your deck. This power can't be used if Delcatty is affected by a Special Condition. || C Max Energy Source 10× || Does 10 damage times the amount of Energy attached to all of your Active Pokémon. || Weakness: Fighting Resistance: none Retreat: 1",
+      "name_en": "Delcatty",
+      "name_de": "",
+      "jp_prints": ""
+    },
+    {
+      "set": "30C",
+      "number": "CC9",
+      "type": "Stage 2",
+      "energy_type": "Darkness",
+      "hp": "120",
+      "card_url": "/cards/en/30C/CC9",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/30C/30C_CC9_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "30C-CC9,TRR-19",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/30th-Celebration/Dark-Tyranitar-30CTRR-19?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "C Grind 10+ || Does 10 damage plus 10 more damage for each Energy attached to Dark Tyranitar. || DCC Spinning Tail || Does 20 damage to each of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) || DDCCC Bite Off 70+ || If the Defending Pokémon is Pokémon-ex, this attack does 70 damage plus 50 more damage. || Weakness: Fighting Resistance: Psychic Retreat: 2",
+      "name_en": "Dark Tyranitar",
+      "name_de": "",
+      "jp_prints": ""
+    },
+    {
+      "name_en": "Mew",
+      "name_de": "Mew",
       "set": "30C",
       "number": "G",
       "type": "Basic",
@@ -2436,7 +2916,7 @@
     },
     {
       "name_en": "Mew",
-      "name_de": "",
+      "name_de": "Mew",
       "set": "30C",
       "number": "R",
       "type": "Basic",
@@ -2453,7 +2933,7 @@
     },
     {
       "name_en": "Exeggcute",
-      "name_de": "",
+      "name_de": "Owei",
       "set": "30C",
       "number": "1",
       "type": "Basic",
@@ -2470,7 +2950,7 @@
     },
     {
       "name_en": "Alolan Exeggutor",
-      "name_de": "",
+      "name_de": "Alola-Kokowei",
       "set": "30C",
       "number": "2",
       "type": "Stage 1",
@@ -2487,7 +2967,7 @@
     },
     {
       "name_en": "Volbeat",
-      "name_de": "",
+      "name_de": "Volbeat",
       "set": "30C",
       "number": "3",
       "type": "Basic",
@@ -2504,7 +2984,7 @@
     },
     {
       "name_en": "Illumise",
-      "name_de": "",
+      "name_de": "Illumise",
       "set": "30C",
       "number": "4",
       "type": "Basic",
@@ -2521,7 +3001,7 @@
     },
     {
       "name_en": "Tropius",
-      "name_de": "",
+      "name_de": "Tropius",
       "set": "30C",
       "number": "5",
       "type": "Basic",
@@ -2538,7 +3018,7 @@
     },
     {
       "name_en": "Cherubi",
-      "name_de": "",
+      "name_de": "Kikugi",
       "set": "30C",
       "number": "6",
       "type": "Basic",
@@ -2555,7 +3035,7 @@
     },
     {
       "name_en": "Cherrim",
-      "name_de": "",
+      "name_de": "Kinoso",
       "set": "30C",
       "number": "7",
       "type": "Stage 1",
@@ -2572,7 +3052,7 @@
     },
     {
       "name_en": "Vivillon",
-      "name_de": "",
+      "name_de": "Vivillon",
       "set": "30C",
       "number": "8",
       "type": "Stage 2",
@@ -2589,7 +3069,7 @@
     },
     {
       "name_en": "Vulpix",
-      "name_de": "",
+      "name_de": "Vulpix",
       "set": "30C",
       "number": "9",
       "type": "Basic",
@@ -2606,7 +3086,7 @@
     },
     {
       "name_en": "Ninetales",
-      "name_de": "",
+      "name_de": "Vulnona",
       "set": "30C",
       "number": "10",
       "type": "Stage 1",
@@ -2623,7 +3103,7 @@
     },
     {
       "name_en": "Moltres",
-      "name_de": "",
+      "name_de": "Lavados",
       "set": "30C",
       "number": "11",
       "type": "Basic",
@@ -2640,7 +3120,7 @@
     },
     {
       "name_en": "Ho-Oh",
-      "name_de": "",
+      "name_de": "Ho-Oh",
       "set": "30C",
       "number": "12",
       "type": "Basic",
@@ -2657,7 +3137,7 @@
     },
     {
       "name_en": "Victini",
-      "name_de": "",
+      "name_de": "Victini",
       "set": "30C",
       "number": "13",
       "type": "Basic",
@@ -2674,7 +3154,7 @@
     },
     {
       "name_en": "Reshiram",
-      "name_de": "",
+      "name_de": "Reshiram",
       "set": "30C",
       "number": "14",
       "type": "Basic",
@@ -2691,7 +3171,7 @@
     },
     {
       "name_en": "Fuecoco ex",
-      "name_de": "",
+      "name_de": "Krokel-ex",
       "set": "30C",
       "number": "15",
       "type": "Basic",
@@ -2708,7 +3188,7 @@
     },
     {
       "name_en": "Slowpoke",
-      "name_de": "",
+      "name_de": "Flegmon",
       "set": "30C",
       "number": "16",
       "type": "Basic",
@@ -2725,7 +3205,7 @@
     },
     {
       "name_en": "Lapras",
-      "name_de": "",
+      "name_de": "Lapras",
       "set": "30C",
       "number": "17",
       "type": "Basic",
@@ -2742,7 +3222,7 @@
     },
     {
       "name_en": "Articuno",
-      "name_de": "",
+      "name_de": "Arktos",
       "set": "30C",
       "number": "18",
       "type": "Basic",
@@ -2759,7 +3239,7 @@
     },
     {
       "name_en": "Kyogre",
-      "name_de": "",
+      "name_de": "Kyogre",
       "set": "30C",
       "number": "19",
       "type": "Basic",
@@ -2776,7 +3256,7 @@
     },
     {
       "name_en": "Palkia",
-      "name_de": "",
+      "name_de": "Palkia",
       "set": "30C",
       "number": "20",
       "type": "Basic",
@@ -2793,7 +3273,7 @@
     },
     {
       "name_en": "Greninja ex",
-      "name_de": "",
+      "name_de": "Quajutsu-ex",
       "set": "30C",
       "number": "21",
       "type": "Stage 2",
@@ -2810,7 +3290,7 @@
     },
     {
       "name_en": "Wishiwashi",
-      "name_de": "",
+      "name_de": "Lusardin",
       "set": "30C",
       "number": "22",
       "type": "Basic",
@@ -3337,7 +3817,7 @@
     },
     {
       "name_en": "Pikachu ex",
-      "name_de": "",
+      "name_de": "Pikachu-ex",
       "set": "30C",
       "number": "53",
       "type": "Basic",
@@ -3354,7 +3834,7 @@
     },
     {
       "name_en": "Pikachu ex",
-      "name_de": "",
+      "name_de": "Pikachu-ex",
       "set": "30C",
       "number": "54",
       "type": "Basic",
@@ -3371,7 +3851,7 @@
     },
     {
       "name_en": "Zapdos",
-      "name_de": "",
+      "name_de": "Zapdos",
       "set": "30C",
       "number": "55",
       "type": "Basic",
@@ -3388,7 +3868,7 @@
     },
     {
       "name_en": "Zekrom",
-      "name_de": "",
+      "name_de": "Zekrom",
       "set": "30C",
       "number": "56",
       "type": "Basic",
@@ -3405,7 +3885,7 @@
     },
     {
       "name_en": "Zeraora",
-      "name_de": "",
+      "name_de": "Zeraora",
       "set": "30C",
       "number": "57",
       "type": "Basic",
@@ -3422,7 +3902,7 @@
     },
     {
       "name_en": "Toxel",
-      "name_de": "",
+      "name_de": "Toxel",
       "set": "30C",
       "number": "58",
       "type": "Basic",
@@ -3439,7 +3919,7 @@
     },
     {
       "name_en": "Toxtricity",
-      "name_de": "",
+      "name_de": "Riffex",
       "set": "30C",
       "number": "59",
       "type": "Stage 1",
@@ -3456,7 +3936,7 @@
     },
     {
       "name_en": "Toxtricity",
-      "name_de": "",
+      "name_de": "Riffex",
       "set": "30C",
       "number": "60",
       "type": "Stage 1",
@@ -3473,7 +3953,7 @@
     },
     {
       "name_en": "Morpeko",
-      "name_de": "",
+      "name_de": "Morpeko",
       "set": "30C",
       "number": "61",
       "type": "Basic",
@@ -3490,7 +3970,7 @@
     },
     {
       "name_en": "Miraidon",
-      "name_de": "",
+      "name_de": "Miraidon",
       "set": "30C",
       "number": "62",
       "type": "Basic",
@@ -3507,7 +3987,7 @@
     },
     {
       "name_en": "Mewtwo",
-      "name_de": "",
+      "name_de": "Mewtu",
       "set": "30C",
       "number": "63",
       "type": "Basic",
@@ -3524,7 +4004,7 @@
     },
     {
       "name_en": "Mewtwo ex",
-      "name_de": "",
+      "name_de": "Mewtu-ex",
       "set": "30C",
       "number": "64",
       "type": "Basic",
@@ -3541,7 +4021,7 @@
     },
     {
       "name_en": "Mew",
-      "name_de": "",
+      "name_de": "Mew",
       "set": "30C",
       "number": "65",
       "type": "Basic",
@@ -3558,7 +4038,7 @@
     },
     {
       "name_en": "Mew ex",
-      "name_de": "",
+      "name_de": "Mew-ex",
       "set": "30C",
       "number": "66",
       "type": "Basic",
@@ -3575,7 +4055,7 @@
     },
     {
       "name_en": "Marill",
-      "name_de": "",
+      "name_de": "Marill",
       "set": "30C",
       "number": "67",
       "type": "Basic",
@@ -3592,7 +4072,7 @@
     },
     {
       "name_en": "Azumarill",
-      "name_de": "",
+      "name_de": "Azumarill",
       "set": "30C",
       "number": "68",
       "type": "Stage 1",
@@ -3609,7 +4089,7 @@
     },
     {
       "name_en": "Espeon",
-      "name_de": "",
+      "name_de": "Psiana",
       "set": "30C",
       "number": "69",
       "type": "Stage 1",
@@ -3626,7 +4106,7 @@
     },
     {
       "name_en": "Espeon ex",
-      "name_de": "",
+      "name_de": "Psiana-ex",
       "set": "30C",
       "number": "70",
       "type": "Stage 1",
@@ -3643,7 +4123,7 @@
     },
     {
       "name_en": "Sylveon ex",
-      "name_de": "",
+      "name_de": "Feelinara-ex",
       "set": "30C",
       "number": "71",
       "type": "Stage 1",
@@ -3660,7 +4140,7 @@
     },
     {
       "name_en": "Unown",
-      "name_de": "",
+      "name_de": "Icognito",
       "set": "30C",
       "number": "72",
       "type": "Basic",
@@ -3677,7 +4157,7 @@
     },
     {
       "name_en": "Drifloon",
-      "name_de": "",
+      "name_de": "Driftlon",
       "set": "30C",
       "number": "73",
       "type": "Basic",
@@ -3694,7 +4174,7 @@
     },
     {
       "name_en": "Cresselia",
-      "name_de": "",
+      "name_de": "Cresselia",
       "set": "30C",
       "number": "74",
       "type": "Basic",
@@ -3711,7 +4191,7 @@
     },
     {
       "name_en": "Chandelure",
-      "name_de": "",
+      "name_de": "Skelabra",
       "set": "30C",
       "number": "75",
       "type": "Stage 2",
@@ -3728,7 +4208,7 @@
     },
     {
       "name_en": "Xerneas",
-      "name_de": "",
+      "name_de": "Xerneas",
       "set": "30C",
       "number": "76",
       "type": "Basic",
@@ -3745,7 +4225,7 @@
     },
     {
       "name_en": "Comfey",
-      "name_de": "",
+      "name_de": "Curelei",
       "set": "30C",
       "number": "77",
       "type": "Basic",
@@ -3762,7 +4242,7 @@
     },
     {
       "name_en": "Cosmog",
-      "name_de": "",
+      "name_de": "Cosmog",
       "set": "30C",
       "number": "78",
       "type": "Basic",
@@ -3779,7 +4259,7 @@
     },
     {
       "name_en": "Cosmoem",
-      "name_de": "",
+      "name_de": "Cosmovum",
       "set": "30C",
       "number": "79",
       "type": "Stage 1",
@@ -3796,7 +4276,7 @@
     },
     {
       "name_en": "Lunala",
-      "name_de": "",
+      "name_de": "Lunala",
       "set": "30C",
       "number": "80",
       "type": "Stage 2",
@@ -3813,7 +4293,7 @@
     },
     {
       "name_en": "Gimmighoul",
-      "name_de": "",
+      "name_de": "Gierspenst",
       "set": "30C",
       "number": "81",
       "type": "Basic",
@@ -3830,7 +4310,7 @@
     },
     {
       "name_en": "Groudon",
-      "name_de": "",
+      "name_de": "Groudon",
       "set": "30C",
       "number": "82",
       "type": "Basic",
@@ -3847,7 +4327,7 @@
     },
     {
       "name_en": "Lucario",
-      "name_de": "",
+      "name_de": "Lucario",
       "set": "30C",
       "number": "83",
       "type": "Stage 1",
@@ -3864,7 +4344,7 @@
     },
     {
       "name_en": "Seismitoad",
-      "name_de": "",
+      "name_de": "Branawarz",
       "set": "30C",
       "number": "84",
       "type": "Stage 2",
@@ -3881,7 +4361,7 @@
     },
     {
       "name_en": "Lycanroc",
-      "name_de": "",
+      "name_de": "Wolwerock",
       "set": "30C",
       "number": "85",
       "type": "Stage 1",
@@ -3898,7 +4378,7 @@
     },
     {
       "name_en": "Koraidon",
-      "name_de": "",
+      "name_de": "Koraidon",
       "set": "30C",
       "number": "86",
       "type": "Basic",
@@ -3915,7 +4395,7 @@
     },
     {
       "name_en": "Nidoran♀",
-      "name_de": "",
+      "name_de": "Nidoran♀",
       "set": "30C",
       "number": "87",
       "type": "Basic",
@@ -3932,7 +4412,7 @@
     },
     {
       "name_en": "Nidorina",
-      "name_de": "",
+      "name_de": "Nidorina",
       "set": "30C",
       "number": "88",
       "type": "Stage 1",
@@ -3949,7 +4429,7 @@
     },
     {
       "name_en": "Alolan Meowth",
-      "name_de": "",
+      "name_de": "Alola-Mauzi",
       "set": "30C",
       "number": "89",
       "type": "Basic",
@@ -3966,7 +4446,7 @@
     },
     {
       "name_en": "Gengar ex",
-      "name_de": "",
+      "name_de": "Gengar-ex",
       "set": "30C",
       "number": "90",
       "type": "Stage 2",
@@ -3983,7 +4463,7 @@
     },
     {
       "name_en": "Umbreon",
-      "name_de": "",
+      "name_de": "Nachtara",
       "set": "30C",
       "number": "91",
       "type": "Stage 1",
@@ -4000,7 +4480,7 @@
     },
     {
       "name_en": "Umbreon ex",
-      "name_de": "",
+      "name_de": "Nachtara-ex",
       "set": "30C",
       "number": "92",
       "type": "Stage 1",
@@ -4017,7 +4497,7 @@
     },
     {
       "name_en": "Murkrow",
-      "name_de": "",
+      "name_de": "Kramurx",
       "set": "30C",
       "number": "93",
       "type": "Basic",
@@ -4034,7 +4514,7 @@
     },
     {
       "name_en": "Scraggy",
-      "name_de": "",
+      "name_de": "Zurrokex",
       "set": "30C",
       "number": "94",
       "type": "Basic",
@@ -4051,7 +4531,7 @@
     },
     {
       "name_en": "Zorua",
-      "name_de": "",
+      "name_de": "Zorua",
       "set": "30C",
       "number": "95",
       "type": "Basic",
@@ -4068,7 +4548,7 @@
     },
     {
       "name_en": "Zoroark",
-      "name_de": "",
+      "name_de": "Zoroark",
       "set": "30C",
       "number": "96",
       "type": "Stage 1",
@@ -4085,7 +4565,7 @@
     },
     {
       "name_en": "Deino",
-      "name_de": "",
+      "name_de": "Kapuno",
       "set": "30C",
       "number": "97",
       "type": "Basic",
@@ -4102,7 +4582,7 @@
     },
     {
       "name_en": "Zweilous",
-      "name_de": "",
+      "name_de": "Duodino",
       "set": "30C",
       "number": "98",
       "type": "Stage 1",
@@ -4119,7 +4599,7 @@
     },
     {
       "name_en": "Hydreigon",
-      "name_de": "",
+      "name_de": "Trikephalo",
       "set": "30C",
       "number": "99",
       "type": "Stage 2",
@@ -4136,7 +4616,7 @@
     },
     {
       "name_en": "Yveltal",
-      "name_de": "",
+      "name_de": "Yveltal",
       "set": "30C",
       "number": "100",
       "type": "Basic",
@@ -4153,7 +4633,7 @@
     },
     {
       "name_en": "Galarian Meowth",
-      "name_de": "",
+      "name_de": "Galar-Mauzi",
       "set": "30C",
       "number": "101",
       "type": "Basic",
@@ -4170,7 +4650,7 @@
     },
     {
       "name_en": "Jirachi ex",
-      "name_de": "",
+      "name_de": "Jirachi-ex",
       "set": "30C",
       "number": "102",
       "type": "Basic",
@@ -4187,7 +4667,7 @@
     },
     {
       "name_en": "Dialga",
-      "name_de": "",
+      "name_de": "Dialga",
       "set": "30C",
       "number": "103",
       "type": "Basic",
@@ -4204,7 +4684,7 @@
     },
     {
       "name_en": "Ferrothorn",
-      "name_de": "",
+      "name_de": "Tentantel",
       "set": "30C",
       "number": "104",
       "type": "Stage 1",
@@ -4221,7 +4701,7 @@
     },
     {
       "name_en": "Solgaleo",
-      "name_de": "",
+      "name_de": "Solgaleo",
       "set": "30C",
       "number": "105",
       "type": "Stage 2",
@@ -4238,7 +4718,7 @@
     },
     {
       "name_en": "Zacian",
-      "name_de": "",
+      "name_de": "Zacian",
       "set": "30C",
       "number": "106",
       "type": "Basic",
@@ -4255,7 +4735,7 @@
     },
     {
       "name_en": "Zamazenta",
-      "name_de": "",
+      "name_de": "Zamazenta",
       "set": "30C",
       "number": "107",
       "type": "Basic",
@@ -4272,7 +4752,7 @@
     },
     {
       "name_en": "Gholdengo",
-      "name_de": "",
+      "name_de": "Monetigo",
       "set": "30C",
       "number": "108",
       "type": "Stage 1",
@@ -4289,7 +4769,7 @@
     },
     {
       "name_en": "Salamence ex",
-      "name_de": "",
+      "name_de": "Brutalanda-ex",
       "set": "30C",
       "number": "109",
       "type": "Stage 2",
@@ -4306,7 +4786,7 @@
     },
     {
       "name_en": "Jangmo-o",
-      "name_de": "",
+      "name_de": "Miniras",
       "set": "30C",
       "number": "110",
       "type": "Basic",
@@ -4323,7 +4803,7 @@
     },
     {
       "name_en": "Hakamo-o",
-      "name_de": "",
+      "name_de": "Mediras",
       "set": "30C",
       "number": "111",
       "type": "Stage 1",
@@ -4340,7 +4820,7 @@
     },
     {
       "name_en": "Kommo-o",
-      "name_de": "",
+      "name_de": "Grandiras",
       "set": "30C",
       "number": "112",
       "type": "Stage 2",
@@ -4357,7 +4837,7 @@
     },
     {
       "name_en": "Meowth",
-      "name_de": "",
+      "name_de": "Mauzi",
       "set": "30C",
       "number": "113",
       "type": "Basic",
@@ -4374,7 +4854,7 @@
     },
     {
       "name_en": "Kangaskhan",
-      "name_de": "",
+      "name_de": "Kangama",
       "set": "30C",
       "number": "114",
       "type": "Basic",
@@ -4391,7 +4871,7 @@
     },
     {
       "name_en": "Ditto",
-      "name_de": "",
+      "name_de": "Ditto",
       "set": "30C",
       "number": "115",
       "type": "Basic",
@@ -4408,7 +4888,7 @@
     },
     {
       "name_en": "Eevee",
-      "name_de": "",
+      "name_de": "Evoli",
       "set": "30C",
       "number": "116",
       "type": "Basic",
@@ -4425,7 +4905,7 @@
     },
     {
       "name_en": "Eevee",
-      "name_de": "",
+      "name_de": "Evoli",
       "set": "30C",
       "number": "117",
       "type": "Basic",
@@ -4442,7 +4922,7 @@
     },
     {
       "name_en": "Eevee",
-      "name_de": "",
+      "name_de": "Evoli",
       "set": "30C",
       "number": "118",
       "type": "Basic",
@@ -4459,7 +4939,7 @@
     },
     {
       "name_en": "Snorlax",
-      "name_de": "",
+      "name_de": "Relaxo",
       "set": "30C",
       "number": "119",
       "type": "Basic",
@@ -4493,7 +4973,7 @@
     },
     {
       "name_en": "Lugia",
-      "name_de": "",
+      "name_de": "Lugia",
       "set": "30C",
       "number": "121",
       "type": "Basic",
@@ -4510,7 +4990,7 @@
     },
     {
       "name_en": "Hisuian Zorua",
-      "name_de": "",
+      "name_de": "Hisui-Zorua",
       "set": "30C",
       "number": "122",
       "type": "Basic",
@@ -4527,7 +5007,7 @@
     },
     {
       "name_en": "Hisuian Zoroark",
-      "name_de": "",
+      "name_de": "Hisui-Zoroark",
       "set": "30C",
       "number": "123",
       "type": "Stage 1",
@@ -4544,7 +5024,7 @@
     },
     {
       "name_en": "Minior",
-      "name_de": "",
+      "name_de": "Meteno",
       "set": "30C",
       "number": "124",
       "type": "Basic",
@@ -4561,7 +5041,7 @@
     },
     {
       "name_en": "Maushold",
-      "name_de": "",
+      "name_de": "Famieps",
       "set": "30C",
       "number": "125",
       "type": "Stage 1",
@@ -4629,7 +5109,7 @@
     },
     {
       "name_en": "Alolan Exeggutor",
-      "name_de": "",
+      "name_de": "Alola-Kokowei",
       "set": "30C",
       "number": "129",
       "type": "Stage 1",
@@ -4646,7 +5126,7 @@
     },
     {
       "name_en": "Moltres",
-      "name_de": "",
+      "name_de": "Lavados",
       "set": "30C",
       "number": "130",
       "type": "Basic",
@@ -4663,7 +5143,7 @@
     },
     {
       "name_en": "Lapras",
-      "name_de": "",
+      "name_de": "Lapras",
       "set": "30C",
       "number": "131",
       "type": "Basic",
@@ -4680,7 +5160,7 @@
     },
     {
       "name_en": "Articuno",
-      "name_de": "",
+      "name_de": "Arktos",
       "set": "30C",
       "number": "132",
       "type": "Basic",
@@ -4697,7 +5177,7 @@
     },
     {
       "name_en": "Zapdos",
-      "name_de": "",
+      "name_de": "Zapdos",
       "set": "30C",
       "number": "133",
       "type": "Basic",
@@ -4714,7 +5194,7 @@
     },
     {
       "name_en": "Toxtricity",
-      "name_de": "",
+      "name_de": "Riffex",
       "set": "30C",
       "number": "134",
       "type": "Stage 1",
@@ -4731,7 +5211,7 @@
     },
     {
       "name_en": "Morpeko",
-      "name_de": "",
+      "name_de": "Morpeko",
       "set": "30C",
       "number": "135",
       "type": "Basic",
@@ -4748,7 +5228,7 @@
     },
     {
       "name_en": "Drifloon",
-      "name_de": "",
+      "name_de": "Driftlon",
       "set": "30C",
       "number": "136",
       "type": "Basic",
@@ -4765,7 +5245,7 @@
     },
     {
       "name_en": "Chandelure",
-      "name_de": "",
+      "name_de": "Skelabra",
       "set": "30C",
       "number": "137",
       "type": "Stage 2",
@@ -4782,7 +5262,7 @@
     },
     {
       "name_en": "Lycanroc",
-      "name_de": "",
+      "name_de": "Wolwerock",
       "set": "30C",
       "number": "138",
       "type": "Stage 1",
@@ -4799,7 +5279,7 @@
     },
     {
       "name_en": "Alolan Meowth",
-      "name_de": "",
+      "name_de": "Alola-Mauzi",
       "set": "30C",
       "number": "139",
       "type": "Basic",
@@ -4816,7 +5296,7 @@
     },
     {
       "name_en": "Scraggy",
-      "name_de": "",
+      "name_de": "Zurrokex",
       "set": "30C",
       "number": "140",
       "type": "Basic",
@@ -4833,7 +5313,7 @@
     },
     {
       "name_en": "Galarian Meowth",
-      "name_de": "",
+      "name_de": "Galar-Mauzi",
       "set": "30C",
       "number": "141",
       "type": "Basic",
@@ -4850,7 +5330,7 @@
     },
     {
       "name_en": "Gholdengo",
-      "name_de": "",
+      "name_de": "Monetigo",
       "set": "30C",
       "number": "142",
       "type": "Stage 1",
@@ -4867,7 +5347,7 @@
     },
     {
       "name_en": "Kommo-o",
-      "name_de": "",
+      "name_de": "Grandiras",
       "set": "30C",
       "number": "143",
       "type": "Stage 2",
@@ -4884,7 +5364,7 @@
     },
     {
       "name_en": "Meowth",
-      "name_de": "",
+      "name_de": "Mauzi",
       "set": "30C",
       "number": "144",
       "type": "Basic",
@@ -4901,7 +5381,7 @@
     },
     {
       "name_en": "Hisuian Zorua",
-      "name_de": "",
+      "name_de": "Hisui-Zorua",
       "set": "30C",
       "number": "145",
       "type": "Basic",
@@ -4918,7 +5398,7 @@
     },
     {
       "name_en": "Maushold",
-      "name_de": "",
+      "name_de": "Famieps",
       "set": "30C",
       "number": "146",
       "type": "Stage 1",
@@ -4935,7 +5415,7 @@
     },
     {
       "name_en": "Fuecoco ex",
-      "name_de": "",
+      "name_de": "Krokel-ex",
       "set": "30C",
       "number": "147",
       "type": "Basic",
@@ -4952,7 +5432,7 @@
     },
     {
       "name_en": "Greninja ex",
-      "name_de": "",
+      "name_de": "Quajutsu-ex",
       "set": "30C",
       "number": "148",
       "type": "Stage 2",
@@ -4969,7 +5449,7 @@
     },
     {
       "name_en": "Pikachu ex",
-      "name_de": "",
+      "name_de": "Pikachu-ex",
       "set": "30C",
       "number": "149",
       "type": "Basic",
@@ -4986,7 +5466,7 @@
     },
     {
       "name_en": "Pikachu ex",
-      "name_de": "",
+      "name_de": "Pikachu-ex",
       "set": "30C",
       "number": "150",
       "type": "Basic",
@@ -5003,7 +5483,7 @@
     },
     {
       "name_en": "Mewtwo ex",
-      "name_de": "",
+      "name_de": "Mewtu-ex",
       "set": "30C",
       "number": "151",
       "type": "Basic",
@@ -5020,7 +5500,7 @@
     },
     {
       "name_en": "Mew ex",
-      "name_de": "",
+      "name_de": "Mew-ex",
       "set": "30C",
       "number": "152",
       "type": "Basic",
@@ -5037,7 +5517,7 @@
     },
     {
       "name_en": "Sylveon ex",
-      "name_de": "",
+      "name_de": "Feelinara-ex",
       "set": "30C",
       "number": "153",
       "type": "Stage 1",
@@ -5054,7 +5534,7 @@
     },
     {
       "name_en": "Gengar ex",
-      "name_de": "",
+      "name_de": "Gengar-ex",
       "set": "30C",
       "number": "154",
       "type": "Stage 2",
@@ -5071,7 +5551,7 @@
     },
     {
       "name_en": "Jirachi ex",
-      "name_de": "",
+      "name_de": "Jirachi-ex",
       "set": "30C",
       "number": "155",
       "type": "Basic",
@@ -5088,7 +5568,7 @@
     },
     {
       "name_en": "Salamence ex",
-      "name_de": "",
+      "name_de": "Brutalanda-ex",
       "set": "30C",
       "number": "156",
       "type": "Stage 2",
@@ -5105,7 +5585,7 @@
     },
     {
       "name_en": "Mewtwo ex",
-      "name_de": "",
+      "name_de": "Mewtu-ex",
       "set": "30C",
       "number": "157",
       "type": "Basic",
@@ -5122,7 +5602,7 @@
     },
     {
       "name_en": "Mew ex",
-      "name_de": "",
+      "name_de": "Mew-ex",
       "set": "30C",
       "number": "158",
       "type": "Basic",
@@ -21917,6 +22397,134 @@
       "card_text": ""
     },
     {
+      "set": "MEE",
+      "number": "9",
+      "type": "Basic Energy",
+      "energy_type": "",
+      "hp": "",
+      "card_url": "/cards/en/MEE/9",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_009_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "BLW-105,BRS-G,BS-99,BS2-127,CL-88,CRZ-152,DP-123,E1-162,EM-101,EVO-91,FST-283,G1-129,G2-129,GEN-75,GRI-167,HP-105,HS-115,MEE-1,MEE-9,N1-108,PAL-278,PK-103,RS-104,SSH-G,SUM-G,SVE-1,SVE-17,SVE-9,TEU-G,XY-132",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution-Energies/Basic-Grass-Energy-V2-MEE009?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "",
+      "name_en": "Grass Energy",
+      "name_de": "Pflanzen-Energie",
+      "jp_prints": "20TH-NAN1,BKZ-NAN1,BWP-140,BWP-221,BWP-71,BWP-83,BWP-99,CP4-NAN1,HS-NAN5,HSP-NAN5,HSZ-NAN5,HXY-NAN1,M6A-G,MC-G,MF-G,MGG-NAN1,MMBP-NAN1,MMBS-NAN1,MP-156,MP-23,MP-35,MP-87,MP-9,S10B-G,S8A-G,SAG-NaN1,SH-G,SI-G,SM1P-NAN1,SMA-NAN1,SMB-NAN1,SMP-128,SMP-170,SMP-171,SMP-182,SMP-344,SP-246,SP-9,SP-90,SP2-G,SV2D-99,SVI-G,SVP-100,SVP-175,SVP-202,SVP-280,SVP-37,SVP-79,SZD-NAN1,WAK-NAN1,XYP-NAN10,XYP-NAN126,XYP-NAN27,XYP-NAN55,XYP-NAN79,XYP-NAN92"
+    },
+    {
+      "set": "MEE",
+      "number": "10",
+      "type": "Basic Energy",
+      "energy_type": "",
+      "hp": "",
+      "card_url": "/cards/en/MEE/10",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_010_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "BLW-106,BRS-R,BS-98,BS2-126,BUS-167,CL-89,CRZ-153,DP-124,E1-161,EM-102,EVO-92,FST-284,G1-128,G2-128,GEN-76,HP-106,HS-116,MEE-10,MEE-2,N1-107,OBF-230,PK-104,RS-108,SSH-R,SUM-R,SVE-10,SVE-18,SVE-2,TEU-R,XY-133",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution-Energies/Basic-Fire-Energy-V2-MEE010?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "",
+      "name_en": "Fire Energy",
+      "name_de": "Feuer-Energie",
+      "jp_prints": "20TH-NAN2,BGS-NAN1,BKR-NAN1,BKW-NAN1,BTV-NAN1,BWP-130,BWP-14,BWP-222,BWP-84,CP4-NAN2,HS-NAN3,HSP-NAN3,HSZ-NAN3,HXY-NAN3,M6A-R,MC-R,MDB-NAN1,MF-R,MMBP-NAN2,MMBS-NAN2,MP-10,MP-157,MP-24,MP-36,MP-88,S10B-R,S8A-R,SAR-NaN1,SH-R,SI-R,SM1P-NAN2,SMA-NAN2,SMB-NAN2,SMP-129,SMP-173,SMP-174,SMP-183,SMP-345,SMP-NAN19,SO-R,SP-10,SP-247,SP-91,SP2-R,SP4-r,SV3-141,SVI-R,SVP-101,SVP-176,SVP-203,SVP-281,SVP-38,SVP-80,WAK-NAN2,XYA-NAN1,XYD-NAN1,XYE-NAN1,XYP-NAN103,XYP-NAN11,XYP-NAN141,XYP-NAN28,XYP-NAN56,XYP-NAN77,XYP-NAN80"
+    },
+    {
+      "set": "MEE",
+      "number": "11",
+      "type": "Basic Energy",
+      "energy_type": "",
+      "hp": "",
+      "card_url": "/cards/en/MEE/11",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_011_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "BLW-107,BRS-W,BS-102,BS2-130,CIN-124,CL-90,CRE-231,CRZ-154,DP-125,E1-165,EM-103,EVO-93,G1-132,G2-132,GEN-77,HP-107,HS-117,MEE-11,MEE-3,N1-111,PAL-279,PK-105,RS-106,SSH-W,SUM-W,SVE-11,SVE-19,SVE-3,TEU-W,XY-134",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution-Energies/Basic-Water-Energy-V2-MEE011?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "",
+      "name_en": "Water Energy",
+      "name_de": "Wasser-Energie",
+      "jp_prints": "20TH-NAN3,BGS-NAN2,BKB-NAN1,BKR-NAN2,BKW-NAN2,BWP-100,BWP-141,BWP-223,BWP-72,BWP-85,CP4-NAN3,GBR-NAN1,HS-NAN1,HSP-NAN1,HSZ-NAN1,HXY-NAN5,KK-NAN1,KLD-NAN1,M6A-W,MC-W,MDB-NAN2,MMBP-NAN3,MMBS-NAN3,MP-11,MP-158,MP-25,MP-37,MP-89,S10B-W,S8A-W,SAW-NaN1,SGI-0,SH-W,SI-W,SM2P-NAN1,SMA-NAN3,SMB-NAN3,SMD-NAN3,SMP-130,SMP-176,SMP-177,SMP-184,SMP-346,SMP-380,SMP-79,SMP-NAN20,SP-11,SP-133,SP-248,SP-92,SP2-W,SP4-w,SV2P-99,SVI-W,SVP-102,SVP-177,SVP-204,SVP-282,SVP-39,SVP-81,WAK-NAN3,XYF-NAN1,XYP-NAN12,XYP-NAN137,XYP-NAN29,XYP-NAN57,XYP-NAN93"
+    },
+    {
+      "set": "MEE",
+      "number": "12",
+      "type": "Basic Energy",
+      "energy_type": "",
+      "hp": "",
+      "card_url": "/cards/en/MEE/12",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_012_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "BLW-108,BRS-L,BS-100,BS2-128,CL-91,CRZ-155,DP-126,E1-163,EM-104,EVO-94,EVS-235,G1-130,G2-130,GEN-78,GRI-168,HP-108,HS-118,MEE-12,MEE-4,N1-109,PK-106,RS-109,SSH-L,SUM-L,SVE-12,SVE-20,SVE-4,SVI-257,TEU-L,XY-135",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution-Energies/Basic-Lightning-Energy-V2-MEE012?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "",
+      "name_en": "Lightning Energy",
+      "name_de": "Elektro-Energie",
+      "jp_prints": "20TH-NAN4,BGS-NAN4,BKB-NAN2,BKZ-NAN2,BTV-NAN2,BWP-131,BWP-15,BWP-224,BWP-86,CP4-NAN4,GBR-NAN2,HS-NAN4,HSP-NAN4,HSZ-NAN2,M6A-L,MC-L,MDB-NAN3,MF-L,MMBP-NAN4,MMBS-NAN4,MP-12,MP-159,MP-26,MP-38,MP-90,S10B-L,S8A-L,SAL-NaN1,SH-L,SI-L,SM2P-NAN2,SMA-NAN4,SMB-NAN4,SMD-NAN1,SMP-131,SMP-185,SMP-347,SN-L,SO-L,SP-12,SP-249,SP-93,SP2-L,SP4-l,SPZ-L,SV1V-108,SVI-L,SVP-103,SVP-178,SVP-205,SVP-283,SVP-40,SVP-82,WAK-NAN4,WCS23-L,XYD-NAN2,XYE-NAN3,XYP-NAN104,XYP-NAN13,XYP-NAN30,XYP-NAN58,XYP-NAN69"
+    },
+    {
+      "set": "MEE",
+      "number": "13",
+      "type": "Basic Energy",
+      "energy_type": "",
+      "hp": "",
+      "card_url": "/cards/en/MEE/13",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_013_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "BLW-109,BRS-P,BS-101,BS2-129,CL-92,CRE-232,CRZ-156,DP-127,E1-164,EM-105,EVO-95,G1-131,G2-131,GEN-79,HP-109,HS-119,MEE-13,MEE-5,MEW-207,N1-110,PK-107,RS-107,SSH-P,SUM-162,SUM-P,SVE-13,SVE-21,SVE-5,TEU-P,XY-136",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution-Energies/Basic-Psychic-Energy-V2-MEE013?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "",
+      "name_en": "Psychic Energy",
+      "name_de": "Psycho-Energie",
+      "jp_prints": "20TH-NAN5,BTV-NAN3,BWP-101,BWP-142,BWP-225,BWP-73,BWP-87,CP4-NAN5,HS-NAN2,HSP-NAN2,HSZ-NAN6,M6A-P,MC-P,MDB-NAN4,MF-P,MGM-NAN1,MMBP-NAN5,MMBS-NAN5,MP-13,MP-160,MP-27,MP-39,MP-91,PBG-NAN1,PPD-NAN1,S10B-P,S8A-P,SI-P,SM1P-NAN3,SMA-NAN5,SMB-NAN5,SMD-NAN4,SMP-132,SMP-186,SMP-348,SP-13,SP-250,SP-94,SP4-p,SPD-P,SV2A-210,SVI-P,SVP-104,SVP-179,SVP-206,SVP-284,SVP-41,SVP-83,SZD-NAN2,WAK-NAN5,XYE-NAN2,XYP-NAN123,XYP-NAN14,XYP-NAN31,XYP-NAN59,XYP-NAN70"
+    },
+    {
+      "set": "MEE",
+      "number": "14",
+      "type": "Basic Energy",
+      "energy_type": "",
+      "hp": "",
+      "card_url": "/cards/en/MEE/14",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_014_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "BLW-110,BRS-F,BS-97,BS2-125,CL-93,CRE-233,CRZ-157,DP-128,E1-160,EM-106,EVO-96,G1-127,G2-127,GEN-80,GRI-169,HP-110,HS-120,MEE-14,MEE-6,N1-106,PK-108,RS-105,SSH-F,SUM-F,SVE-14,SVE-22,SVE-6,SVI-258,TEU-F,XY-137",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution-Energies/Basic-Fighting-Energy-V2-MEE014?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "",
+      "name_en": "Fighting Energy",
+      "name_de": "Kampf-Energie",
+      "jp_prints": "20TH-NAN6,BGS-NAN5,BWP-132,BWP-16,BWP-226,BWP-88,CP4-NAN6,GBR-NAN3,HS-NAN6,HSP-NAN6,HSZ-NAN4,M6A-F,MC-F,MMBP-NAN6,MMBS-NAN6,MP-14,MP-161,MP-28,MP-40,MP-92,S10B-F,S8A-F,SAF-NaN1,SH-F,SI-F,SM2P-NAN3,SMA-NAN6,SMB-NAN6,SMD-NAN2,SMP-133,SMP-187,SMP-349,SP-14,SP-251,SP-95,SV1S-108,SVI-F,SVP-105,SVP-180,SVP-207,SVP-285,SVP-42,SVP-84,WAK-NAN6,WCS23-F,XYG-NAN1,XYP-NAN142,XYP-NAN15,XYP-NAN32,XYP-NAN60,XYP-NAN71,XYP-NAN94"
+    },
+    {
+      "set": "MEE",
+      "number": "15",
+      "type": "Basic Energy",
+      "energy_type": "",
+      "hp": "",
+      "card_url": "/cards/en/MEE/15",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_015_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "BLW-111,BRS-D,BUS-168,CL-94,CRZ-158,DP-129,EVO-97,EVS-236,GEN-81,HS-121,MEE-15,MEE-7,SFA-98,SSH-D,SUM-D,SVE-15,SVE-23,SVE-7,TEU-D,XY-138",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution-Energies/Basic-Darkness-Energy-V2-MEE015?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "",
+      "name_en": "Darkness Energy",
+      "name_de": "Finsternis-Energie",
+      "jp_prints": "BGS-NAN6,BWP-133,BWP-17,BWP-227,BWP-33,BWP-89,CP4-NAN7,HXY-NAN4,KLD-NAN2,M6A-D,MC-D,MDB-NAN5,MF-D,MMBP-NAN7,MMBS-NAN7,MP-15,MP-162,MP-29,MP-41,MP-93,PBG-NAN2,S10B-D,S8A-D,SGG-0,SH-D,SI-D,SM2P-NAN4,SMA-NAN7,SMB-NAN7,SMP-134,SMP-188,SMP-350,SP-15,SP-153,SP-252,SP-83,SP-96,SVI-D,SVP-106,SVP-181,SVP-208,SVP-286,SVP-43,SVP-85,SZD-NAN3,WAK-NAN7,XYA-NAN2,XYC-NAN1,XYP-NAN124,XYP-NAN127,XYP-NAN16,XYP-NAN33,XYP-NAN61,XYP-NAN81,Y30-NAN1"
+    },
+    {
+      "set": "MEE",
+      "number": "16",
+      "type": "Basic Energy",
+      "energy_type": "",
+      "hp": "",
+      "card_url": "/cards/en/MEE/16",
+      "image_url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEE/MEE_016_R_EN_LG.png",
+      "rarity": "",
+      "international_prints": "BLW-112,BRS-M,CL-95,CRZ-159,DP-130,EVO-98,EVS-237,GEN-82,HS-122,MEE-16,MEE-8,SFA-99,SSH-M,SUM-163,SUM-M,SVE-16,SVE-24,SVE-8,TEU-M,XY-139",
+      "cardmarket_url": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Mega-Evolution-Energies/Basic-Metal-Energy-V2-MEE016?utm_source=limitlesstcg&utm_medium=text&utm_campaign=card_prices",
+      "card_text": "",
+      "name_en": "Metal Energy",
+      "name_de": "Metall-Energie",
+      "jp_prints": "BGS-NAN3,BWP-102,BWP-143,BWP-228,BWP-74,BWP-90,CP4-NAN8,HXY-NAN6,KLD-NAN3,M6A-M,MC-M,MMBP-NAN8,MMBS-NAN8,MP-16,MP-163,MP-30,MP-42,MP-94,PPD-NAN2,S10B-M,S8A-M,SI-M,SM1P-NAN4,SMA-NAN8,SMB-NAN8,SMP-135,SMP-189,SMP-351,SP-16,SP-253,SP-97,SVI-M,SVP-107,SVP-182,SVP-209,SVP-287,SVP-44,SVP-86,WAK-NAN8,XYB-NAN1,XYP-NAN105,XYP-NAN138,XYP-NAN17,XYP-NAN34,XYP-NAN62"
+    },
+    {
       "name_en": "Meganium",
       "name_de": "Meganie",
       "set": "MEP",
@@ -22479,7 +23087,7 @@
     },
     {
       "name_en": "Mega Meganium ex",
-      "name_de": "",
+      "name_de": "Mega-Meganie-ex",
       "set": "MEP",
       "number": "34",
       "type": "Stage 2",
@@ -22496,7 +23104,7 @@
     },
     {
       "name_en": "Mega Emboar ex",
-      "name_de": "",
+      "name_de": "Mega-Flambirex-ex",
       "set": "MEP",
       "number": "35",
       "type": "Stage 2",
@@ -22513,7 +23121,7 @@
     },
     {
       "name_en": "Mega Feraligatr ex",
-      "name_de": "",
+      "name_de": "Mega-Impergator-ex",
       "set": "MEP",
       "number": "36",
       "type": "Stage 2",
@@ -22530,7 +23138,7 @@
     },
     {
       "name_en": "Bulbasaur",
-      "name_de": "",
+      "name_de": "Bisasam",
       "set": "MEP",
       "number": "37",
       "type": "Basic",
@@ -22547,7 +23155,7 @@
     },
     {
       "name_en": "Charmander",
-      "name_de": "",
+      "name_de": "Glumanda",
       "set": "MEP",
       "number": "38",
       "type": "Basic",
@@ -22564,7 +23172,7 @@
     },
     {
       "name_en": "Squirtle",
-      "name_de": "",
+      "name_de": "Schiggy",
       "set": "MEP",
       "number": "39",
       "type": "Basic",
@@ -22581,7 +23189,7 @@
     },
     {
       "name_en": "Turtwig",
-      "name_de": "",
+      "name_de": "Chelast",
       "set": "MEP",
       "number": "40",
       "type": "Basic",
@@ -22598,7 +23206,7 @@
     },
     {
       "name_en": "Chimchar",
-      "name_de": "",
+      "name_de": "Panflam",
       "set": "MEP",
       "number": "41",
       "type": "Basic",
@@ -22615,7 +23223,7 @@
     },
     {
       "name_en": "Piplup",
-      "name_de": "",
+      "name_de": "Plinfa",
       "set": "MEP",
       "number": "42",
       "type": "Basic",
@@ -22632,7 +23240,7 @@
     },
     {
       "name_en": "Rowlet",
-      "name_de": "",
+      "name_de": "Bauz",
       "set": "MEP",
       "number": "43",
       "type": "Basic",
@@ -22649,7 +23257,7 @@
     },
     {
       "name_en": "Litten",
-      "name_de": "",
+      "name_de": "Flamiau",
       "set": "MEP",
       "number": "44",
       "type": "Basic",
@@ -22666,7 +23274,7 @@
     },
     {
       "name_en": "Popplio",
-      "name_de": "",
+      "name_de": "Robball",
       "set": "MEP",
       "number": "45",
       "type": "Basic",
@@ -22683,7 +23291,7 @@
     },
     {
       "name_en": "Chikorita",
-      "name_de": "",
+      "name_de": "Endivie",
       "set": "MEP",
       "number": "46",
       "type": "Basic",
@@ -22700,7 +23308,7 @@
     },
     {
       "name_en": "Cyndaquil",
-      "name_de": "",
+      "name_de": "Feurigel",
       "set": "MEP",
       "number": "47",
       "type": "Basic",
@@ -22717,7 +23325,7 @@
     },
     {
       "name_en": "Totodile",
-      "name_de": "",
+      "name_de": "Karnimani",
       "set": "MEP",
       "number": "48",
       "type": "Basic",
@@ -22734,7 +23342,7 @@
     },
     {
       "name_en": "Snivy",
-      "name_de": "",
+      "name_de": "Serpifeu",
       "set": "MEP",
       "number": "49",
       "type": "Basic",
@@ -22751,7 +23359,7 @@
     },
     {
       "name_en": "Tepig",
-      "name_de": "",
+      "name_de": "Floink",
       "set": "MEP",
       "number": "50",
       "type": "Basic",
@@ -22768,7 +23376,7 @@
     },
     {
       "name_en": "Oshawott",
-      "name_de": "",
+      "name_de": "Ottaro",
       "set": "MEP",
       "number": "51",
       "type": "Basic",
@@ -22785,7 +23393,7 @@
     },
     {
       "name_en": "Grookey",
-      "name_de": "",
+      "name_de": "Chimpep",
       "set": "MEP",
       "number": "52",
       "type": "Basic",
@@ -22802,7 +23410,7 @@
     },
     {
       "name_en": "Scorbunny",
-      "name_de": "",
+      "name_de": "Hopplo",
       "set": "MEP",
       "number": "53",
       "type": "Basic",
@@ -22819,7 +23427,7 @@
     },
     {
       "name_en": "Sobble",
-      "name_de": "",
+      "name_de": "Memmeon",
       "set": "MEP",
       "number": "54",
       "type": "Basic",
@@ -22836,7 +23444,7 @@
     },
     {
       "name_en": "Treecko",
-      "name_de": "",
+      "name_de": "Geckarbor",
       "set": "MEP",
       "number": "55",
       "type": "Basic",
@@ -22853,7 +23461,7 @@
     },
     {
       "name_en": "Torchic",
-      "name_de": "",
+      "name_de": "Flemmli",
       "set": "MEP",
       "number": "56",
       "type": "Basic",
@@ -22870,7 +23478,7 @@
     },
     {
       "name_en": "Mudkip",
-      "name_de": "",
+      "name_de": "Hydropi",
       "set": "MEP",
       "number": "57",
       "type": "Basic",
@@ -22887,7 +23495,7 @@
     },
     {
       "name_en": "Chespin",
-      "name_de": "",
+      "name_de": "Igamaro",
       "set": "MEP",
       "number": "58",
       "type": "Basic",
@@ -22904,7 +23512,7 @@
     },
     {
       "name_en": "Fennekin",
-      "name_de": "",
+      "name_de": "Fynx",
       "set": "MEP",
       "number": "59",
       "type": "Basic",
@@ -22921,7 +23529,7 @@
     },
     {
       "name_en": "Froakie",
-      "name_de": "",
+      "name_de": "Froxy",
       "set": "MEP",
       "number": "60",
       "type": "Basic",
@@ -22938,7 +23546,7 @@
     },
     {
       "name_en": "Sprigatito",
-      "name_de": "",
+      "name_de": "Felori",
       "set": "MEP",
       "number": "61",
       "type": "Basic",
@@ -22955,7 +23563,7 @@
     },
     {
       "name_en": "Fuecoco",
-      "name_de": "",
+      "name_de": "Krokel",
       "set": "MEP",
       "number": "62",
       "type": "Basic",
@@ -22972,7 +23580,7 @@
     },
     {
       "name_en": "Quaxly",
-      "name_de": "",
+      "name_de": "Kwaks",
       "set": "MEP",
       "number": "63",
       "type": "Basic",
@@ -22989,7 +23597,7 @@
     },
     {
       "name_en": "Serperior",
-      "name_de": "",
+      "name_de": "Serpiroyal",
       "set": "MEP",
       "number": "64",
       "type": "Stage 2",
@@ -23006,7 +23614,7 @@
     },
     {
       "name_en": "Barbaracle",
-      "name_de": "",
+      "name_de": "Thanathora",
       "set": "MEP",
       "number": "65",
       "type": "Stage 1",
@@ -23023,7 +23631,7 @@
     },
     {
       "name_en": "Tyrantrum",
-      "name_de": "",
+      "name_de": "Monargoras",
       "set": "MEP",
       "number": "66",
       "type": "Stage 2",
@@ -23040,7 +23648,7 @@
     },
     {
       "name_en": "Doublade",
-      "name_de": "",
+      "name_de": "Duokles",
       "set": "MEP",
       "number": "67",
       "type": "Stage 1",
@@ -23057,7 +23665,7 @@
     },
     {
       "name_en": "Makuhita",
-      "name_de": "",
+      "name_de": "Makuhita",
       "set": "MEP",
       "number": "68",
       "type": "Basic",
@@ -23074,7 +23682,7 @@
     },
     {
       "name_en": "Chikorita",
-      "name_de": "",
+      "name_de": "Endivie",
       "set": "MEP",
       "number": "69",
       "type": "Basic",
@@ -23091,7 +23699,7 @@
     },
     {
       "name_en": "Tyrunt",
-      "name_de": "",
+      "name_de": "Balgoras",
       "set": "MEP",
       "number": "70",
       "type": "Stage 1",
@@ -23108,7 +23716,7 @@
     },
     {
       "name_en": "Mega Zygarde ex",
-      "name_de": "",
+      "name_de": "Mega-Zygarde-ex",
       "set": "MEP",
       "number": "71",
       "type": "Basic",
@@ -23125,7 +23733,7 @@
     },
     {
       "name_en": "Mega Clefable ex",
-      "name_de": "",
+      "name_de": "Mega-Pixi-ex",
       "set": "MEP",
       "number": "72",
       "type": "Stage 1",
@@ -23142,7 +23750,7 @@
     },
     {
       "name_en": "Mega Gengar ex",
-      "name_de": "",
+      "name_de": "Mega-Gengar-ex",
       "set": "MEP",
       "number": "73",
       "type": "Stage 2",
@@ -23159,7 +23767,7 @@
     },
     {
       "name_en": "Delphox",
-      "name_de": "",
+      "name_de": "Fennexis",
       "set": "MEP",
       "number": "74",
       "type": "Stage 2",
@@ -23176,7 +23784,7 @@
     },
     {
       "name_en": "Ampharos",
-      "name_de": "",
+      "name_de": "Ampharos",
       "set": "MEP",
       "number": "75",
       "type": "Stage 2",
@@ -23193,7 +23801,7 @@
     },
     {
       "name_en": "Crobat",
-      "name_de": "",
+      "name_de": "Iksbat",
       "set": "MEP",
       "number": "76",
       "type": "Stage 2",
@@ -23210,7 +23818,7 @@
     },
     {
       "name_en": "Goodra",
-      "name_de": "",
+      "name_de": "Viscogon",
       "set": "MEP",
       "number": "77",
       "type": "Stage 2",
@@ -23227,7 +23835,7 @@
     },
     {
       "name_en": "Toxel",
-      "name_de": "",
+      "name_de": "Toxel",
       "set": "MEP",
       "number": "78",
       "type": "Basic",
@@ -23244,7 +23852,7 @@
     },
     {
       "name_en": "Charmeleon",
-      "name_de": "",
+      "name_de": "Glutexo",
       "set": "MEP",
       "number": "79",
       "type": "Stage 1",
@@ -23261,7 +23869,7 @@
     },
     {
       "name_en": "Fennekin",
-      "name_de": "",
+      "name_de": "Fynx",
       "set": "MEP",
       "number": "80",
       "type": "Basic",
@@ -23278,7 +23886,7 @@
     },
     {
       "name_en": "Mega Greninja ex",
-      "name_de": "",
+      "name_de": "Mega-Quajutsu-ex",
       "set": "MEP",
       "number": "81",
       "type": "Stage 2",
@@ -23295,7 +23903,7 @@
     },
     {
       "name_en": "Miraidon",
-      "name_de": "",
+      "name_de": "Miraidon",
       "set": "MEP",
       "number": "82",
       "type": "Basic",
@@ -23312,7 +23920,7 @@
     },
     {
       "name_en": "Slowbro",
-      "name_de": "",
+      "name_de": "Lahmus",
       "set": "MEP",
       "number": "83",
       "type": "Stage 1",
@@ -23329,7 +23937,7 @@
     },
     {
       "name_en": "Dhelmise",
-      "name_de": "",
+      "name_de": "Moruda",
       "set": "MEP",
       "number": "84",
       "type": "Basic",
@@ -23346,7 +23954,7 @@
     },
     {
       "name_en": "Bastiodon",
-      "name_de": "",
+      "name_de": "Bollterus",
       "set": "MEP",
       "number": "85",
       "type": "Stage 2",
@@ -23363,7 +23971,7 @@
     },
     {
       "name_en": "Slowpoke",
-      "name_de": "",
+      "name_de": "Flegmon",
       "set": "MEP",
       "number": "86",
       "type": "Basic",
@@ -23380,7 +23988,7 @@
     },
     {
       "name_en": "Binacle",
-      "name_de": "",
+      "name_de": "Bithora",
       "set": "MEP",
       "number": "87",
       "type": "Basic",
@@ -23397,7 +24005,7 @@
     },
     {
       "name_en": "Zarude",
-      "name_de": "",
+      "name_de": "Zarude",
       "set": "MEP",
       "number": "88",
       "type": "Basic",
@@ -23414,7 +24022,7 @@
     },
     {
       "name_en": "Mega Zeraora ex",
-      "name_de": "",
+      "name_de": "Mega-Zeraora-ex",
       "set": "MEP",
       "number": "89",
       "type": "Basic",
@@ -23431,7 +24039,7 @@
     },
     {
       "name_en": "Mega Darkrai ex",
-      "name_de": "",
+      "name_de": "Mega-Darkrai-ex",
       "set": "MEP",
       "number": "90",
       "type": "Basic",
@@ -23448,7 +24056,7 @@
     },
     {
       "name_en": "Mega Dragonite ex",
-      "name_de": "",
+      "name_de": "Mega-Dragoran-ex",
       "set": "MEP",
       "number": "91",
       "type": "Stage 2",
@@ -23465,7 +24073,7 @@
     },
     {
       "name_en": "Paradise Resort",
-      "name_de": "",
+      "name_de": "Paradies Resort",
       "set": "MEP",
       "number": "92",
       "type": "Stadium",
@@ -23482,7 +24090,7 @@
     },
     {
       "name_en": "Alolan Exeggutor",
-      "name_de": "",
+      "name_de": "Alola-Kokowei",
       "set": "MEP",
       "number": "94",
       "type": "Stage 1",
@@ -23499,7 +24107,7 @@
     },
     {
       "name_en": "Lucario",
-      "name_de": "",
+      "name_de": "Lucario",
       "set": "MEP",
       "number": "95",
       "type": "Stage 1",
@@ -23516,7 +24124,7 @@
     },
     {
       "name_en": "Moltres",
-      "name_de": "",
+      "name_de": "Lavados",
       "set": "MEP",
       "number": "96",
       "type": "Basic",
@@ -23533,7 +24141,7 @@
     },
     {
       "name_en": "Articuno",
-      "name_de": "",
+      "name_de": "Arktos",
       "set": "MEP",
       "number": "97",
       "type": "Basic",
@@ -23550,7 +24158,7 @@
     },
     {
       "name_en": "Zapdos",
-      "name_de": "",
+      "name_de": "Zapdos",
       "set": "MEP",
       "number": "98",
       "type": "Basic",
@@ -23567,7 +24175,7 @@
     },
     {
       "name_en": "Greninja ex",
-      "name_de": "",
+      "name_de": "Quajutsu-ex",
       "set": "MEP",
       "number": "99",
       "type": "Stage 2",
@@ -23584,7 +24192,7 @@
     },
     {
       "name_en": "Sylveon ex",
-      "name_de": "",
+      "name_de": "Feelinara-ex",
       "set": "MEP",
       "number": "100",
       "type": "Stage 1",
@@ -23601,7 +24209,7 @@
     },
     {
       "name_en": "Nidorina",
-      "name_de": "",
+      "name_de": "Nidorina",
       "set": "MEP",
       "number": "101",
       "type": "Stage 1",
@@ -23618,7 +24226,7 @@
     },
     {
       "name_en": "Victini",
-      "name_de": "",
+      "name_de": "Victini",
       "set": "MEP",
       "number": "102",
       "type": "Basic",
@@ -23635,7 +24243,7 @@
     },
     {
       "name_en": "Zeraora",
-      "name_de": "",
+      "name_de": "Zeraora",
       "set": "MEP",
       "number": "103",
       "type": "Basic",
@@ -23652,7 +24260,7 @@
     },
     {
       "name_en": "Mewtwo",
-      "name_de": "",
+      "name_de": "Mewtu",
       "set": "MEP",
       "number": "104",
       "type": "Basic",
@@ -23669,7 +24277,7 @@
     },
     {
       "name_en": "Mew",
-      "name_de": "",
+      "name_de": "Mew",
       "set": "MEP",
       "number": "105",
       "type": "Basic",
@@ -23686,7 +24294,7 @@
     },
     {
       "name_en": "Ditto",
-      "name_de": "",
+      "name_de": "Ditto",
       "set": "MEP",
       "number": "106",
       "type": "Basic",
@@ -23703,7 +24311,7 @@
     },
     {
       "name_en": "Pikachu ex",
-      "name_de": "",
+      "name_de": "Pikachu-ex",
       "set": "MEP",
       "number": "107",
       "type": "Basic",
@@ -23720,7 +24328,7 @@
     },
     {
       "name_en": "Espeon ex",
-      "name_de": "",
+      "name_de": "Psiana-ex",
       "set": "MEP",
       "number": "108",
       "type": "Stage 1",
@@ -23737,7 +24345,7 @@
     },
     {
       "name_en": "Pikachu ex",
-      "name_de": "",
+      "name_de": "Pikachu-ex",
       "set": "MEP",
       "number": "109",
       "type": "Basic",
@@ -23754,7 +24362,7 @@
     },
     {
       "name_en": "Umbreon ex",
-      "name_de": "",
+      "name_de": "Nachtara-ex",
       "set": "MEP",
       "number": "110",
       "type": "Stage 1",
@@ -23771,7 +24379,7 @@
     },
     {
       "name_en": "Masquerain",
-      "name_de": "",
+      "name_de": "Maskeregen",
       "set": "MEP",
       "number": "111",
       "type": "Stage 1",
@@ -23788,7 +24396,7 @@
     },
     {
       "name_en": "Magmortar",
-      "name_de": "",
+      "name_de": "Magbrant",
       "set": "MEP",
       "number": "112",
       "type": "Stage 1",
@@ -23805,7 +24413,7 @@
     },
     {
       "name_en": "Enamorus",
-      "name_de": "",
+      "name_de": "Cupidos",
       "set": "MEP",
       "number": "113",
       "type": "Basic",
@@ -23822,7 +24430,7 @@
     },
     {
       "name_en": "Kommo-o",
-      "name_de": "",
+      "name_de": "Grandiras",
       "set": "MEP",
       "number": "114",
       "type": "Stage 2",
@@ -23839,7 +24447,7 @@
     },
     {
       "name_en": "Spritzee",
-      "name_de": "",
+      "name_de": "Parfi",
       "set": "MEP",
       "number": "115",
       "type": "Basic",
@@ -23856,7 +24464,7 @@
     },
     {
       "name_en": "Seel",
-      "name_de": "",
+      "name_de": "Jurob",
       "set": "MEP",
       "number": "116",
       "type": "Basic",
@@ -23873,7 +24481,7 @@
     },
     {
       "name_en": "Kyogre",
-      "name_de": "",
+      "name_de": "Kyogre",
       "set": "MEP",
       "number": "117",
       "type": "Basic",
@@ -23890,7 +24498,7 @@
     },
     {
       "name_en": "Celebratory Fanfare",
-      "name_de": "",
+      "name_de": "Feierliche Fanfare",
       "set": "MEP",
       "number": "120",
       "type": "Stadium",
@@ -85940,7 +86548,7 @@
     },
     {
       "name_en": "Black Belt's Training",
-      "name_de": "",
+      "name_de": "Schwarzgurt-Training",
       "set": "SVP",
       "number": "219",
       "type": "Supporter",
@@ -85957,7 +86565,7 @@
     },
     {
       "name_en": "Black Belt's Training",
-      "name_de": "",
+      "name_de": "Schwarzgurt-Training",
       "set": "SVP",
       "number": "220",
       "type": "Supporter",
@@ -85974,7 +86582,7 @@
     },
     {
       "name_en": "Professor's Research",
-      "name_de": "",
+      "name_de": "Forschung des Professors",
       "set": "SVP",
       "number": "221",
       "type": "Supporter",
@@ -85991,7 +86599,7 @@
     },
     {
       "name_en": "Professor's Research",
-      "name_de": "",
+      "name_de": "Forschung des Professors",
       "set": "SVP",
       "number": "222",
       "type": "Supporter",
@@ -86008,7 +86616,7 @@
     },
     {
       "name_en": "Professor's Research",
-      "name_de": "",
+      "name_de": "Forschung des Professors",
       "set": "SVP",
       "number": "223",
       "type": "Supporter",

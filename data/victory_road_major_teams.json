@@ -33,7 +33,11 @@
   ],
   "team_count": 50,
   "hat_ev": false,
-  "hinweis": "Open Team Lists fuehren keine EVs und IVs. Art, Item, Faehigkeit, Attacken und Wesen stehen so da, wie sie gespielt wurden; die Verteilung der Fleisspunkte nicht."
+  "hinweis": "Open Team Lists fuehren keine EVs und IVs. Art, Item, Faehigkeit, Attacken und Wesen stehen so da, wie sie gespielt wurden; die Verteilung der Fleisspunkte nicht.",
+  "quellenhinweis": {
+   "datum": "2026-12-22",
+   "grund": "Der Kalender gibt nur 0 Zeilen her (erwartet mindestens 5) — die Seite hat vermutlich ihren Aufbau geaendert."
+  }
  },
  "teams": [
   {

@@ -303,3 +303,17 @@
         transform: translate(-50%, -50%);
     }
 }
+
+/* VP-25 (22.12.2026): Klappzeilen und Quellenlinks fehlten in der Regel oben —
+   gemessen 390 px: Turnierergebnisse 32 px, „Datenbasis und Rechenweg“ 28 px,
+   Links zu Turnierlisten 15 bis 16 px. */
+@media (pointer: coarse) {
+    #side-quest details > summary,
+    #meta-call details > summary,
+    #current-analysis details > summary {
+        min-height: 44px;
+        align-content: center;
+    }
+    .sq-erfolg-link { display: inline-block; padding: 14px 0; }
+    #current-analysis .top256-labs-link { display: inline-block; padding: 8px 0; }
+}

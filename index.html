@@ -4269,6 +4269,7 @@
     <script src="js/meta-binder.js?v=202612221338" defer></script>
     <script src="js/custom-binder.js?v=202612221338" defer></script>
     <script src="js/archetyp-box.js?v=202612221338" defer></script>
+    <script src="js/starthand-kern.js?v=202612221338" defer></script>
     <script src="js/draw-simulator.js?v=202612221338" defer></script>
     <script src="js/app-calculator.js?v=202612221338" defer></script>
     <script src="js/champions-namen.js?v=202612221338" defer></script>
@@ -4340,7 +4341,7 @@
             <!-- Combo Calculator Section -->
             <div class="draw-sim-combo-section">
                 <h3 class="draw-sim-combo-title" data-i18n="draw.comboTitle">Combo Probability</h3>
-                <p class="draw-sim-combo-desc" data-i18n="draw.comboDesc">Select up to 4 cards — Calculated via Monte Carlo simulation (10,000 iterations)</p>
+                <p class="draw-sim-combo-desc" data-i18n="draw.comboDesc">Select up to 4 cards — simulated over 30,000 games</p>
                 <div id="comboTargetBadges" class="draw-sim-combo-badges"></div>
                 <div class="combo-grid">
                     <select id="comboTarget1" data-i18n-aria="aria.comboTarget1" aria-label="Combo target 1" onchange="onComboDropdownChange()"></select>
@@ -4351,8 +4352,8 @@
                 <div class="draw-sim-combo-actions">
                     <button class="btn-modern btn-primary" onclick="runComboCalculation()" data-i18n="draw.calculate">Calculate Chance</button>
                     <button class="btn-modern btn-primary" onclick="clearComboTargets()" data-i18n="draw.clearSelection">Clear Selection</button>
-                    <span id="comboResultDisplay"></span>
                 </div>
+                <div id="comboResultDisplay" role="status"></div>
             </div>
         </div>
     </div>

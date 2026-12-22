@@ -2122,7 +2122,7 @@ const translations = {
     'draw.mulliganHinweis':     'No Basic Pokémon in hand — that is a mulligan: draw a new hand.',
     'draw.preisHinweis':        '6 prize cards are set aside.',
     'draw.comboTitle':          'Combo Probability',
-    'draw.comboDesc':           'Select up to 4 cards — Calculated via Monte Carlo simulation (10,000 iterations)',
+    'draw.comboDesc':           'Select up to 4 cards — simulated over 30,000 games',
     /* Der Starthand-Streifen im Deckbauer. Bis zum 06.09.2026 stand er
        fest verdrahtet im Quelltext (js/app-features.js) und blieb
        deshalb auch in der deutschen Oberflaeche englisch — ohne
@@ -2144,6 +2144,19 @@ const translations = {
     'draw.clickToRemove':       'Click to remove',
     'draw.selectAtLeastOne':    'Select at least one target card!',
     'draw.calculating':         'Calculating...',
+    'draw.bisEnde':             'By the end of',
+    'draw.nurGezogen':          'drawn only',
+    'draw.first':               'First',
+    'draw.second':              'Second',
+    'draw.starthand':           'Opening hand',
+    'draw.zug':                 'Turn {n}',
+    'draw.mitgerechnet':        'First and Second also play: {karten}.',
+    'draw.keineSuchkarte':      'This deck has no search card the simulator plays, so all columns match.',
+    'draw.nichtMitgerechnet':   'Not included: Abilities and all other cards.',
+    'draw.nichtMitgerechnetStretcher': 'Not included: Abilities, {karte} and all other cards.',
+    'draw.mitMulligan':         'Mulligans are redrawn ({p} of hands).',
+    'draw.ohneMulliganBasis':   'Without the mulligan rule: no Basic Pokémon in this deck.',
+    'draw.ohneMulliganDaten':   'Without the mulligan rule: card data not loaded.',
 
     // ── Probability Calculator ──────────────────────────────
     'calc.heading':             'TCG Probability Calculator',
@@ -5249,7 +5262,7 @@ const translations = {
     'draw.mulliganHinweis':     'Kein Basis-Pokémon auf der Hand — das ist ein Mulligan: neue Hand ziehen.',
     'draw.preisHinweis':        '6 Preiskarten liegen beiseite.',
     'draw.comboTitle':          'Combo-Wahrscheinlichkeit',
-    'draw.comboDesc':           'Wähle bis zu 4 Karten — Berechnung per Monte-Carlo-Simulation (10.000 Iterationen)',
+    'draw.comboDesc':           'Wähle bis zu 4 Karten — simuliert über 30.000 Spiele',
     /* Siehe den Kommentar im englischen Block: dieser Streifen war bis
        zum 06.09.2026 nicht uebersetzt. "Mulligan" bleibt englisch. */
     'draw.openingHand':         'Starthand (7 Karten):',
@@ -5267,6 +5280,19 @@ const translations = {
     'draw.clickToRemove':       'Klick zum Entfernen',
     'draw.selectAtLeastOne':    'Wähle mindestens eine Ziel-Karte aus!',
     'draw.calculating':         'Berechne...',
+    'draw.bisEnde':             'bis Ende von',
+    'draw.nurGezogen':          'nur gezogen',
+    'draw.first':               'First',
+    'draw.second':              'Second',
+    'draw.starthand':           'Starthand',
+    'draw.zug':                 'Zug {n}',
+    'draw.mitgerechnet':        'First und Second spielen mit: {karten}.',
+    'draw.keineSuchkarte':      'In diesem Deck ist keine Suchkarte, die der Simulator spielt — deshalb sind alle Spalten gleich.',
+    'draw.nichtMitgerechnet':   'Nicht mitgerechnet: Fähigkeiten und alle anderen Karten.',
+    'draw.nichtMitgerechnetStretcher': 'Nicht mitgerechnet: Fähigkeiten, {karte} und alle anderen Karten.',
+    'draw.mitMulligan':         'Mulligans werden neu gezogen ({p} der Hände).',
+    'draw.ohneMulliganBasis':   'Ohne Mulligan-Regel: im Deck steht kein Basis-Pokémon.',
+    'draw.ohneMulliganDaten':   'Ohne Mulligan-Regel: Kartendaten nicht geladen.',
 
     // ── Wahrscheinlichkeitsrechner ──────────────────────────
     'calc.heading':             'TCG-Wahrscheinlichkeitsrechner',

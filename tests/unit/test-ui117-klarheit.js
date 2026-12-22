@@ -21,7 +21,8 @@ const ZUSAGEN = [
   ['js/i18n.js', /'notif\.deckSavedNamed':\s+'Deck „\{name\}“ gespeichert — du findest es unter Meine Decks\.'/],
   ['js/firebase-collection.js', /t\('preis\.zielPill'\)\.replace\('\{cm\}'/],
   ['js/firebase-collection.js', /'Deck vergleichen' : 'Compare deck'/],
-  ['js/draw-simulator.js', /'Chance in der Starthand \(7 Karten\)'/],
+  // FE-66 (22.12.2026): statt einer Zahl eine Tabelle; jede Zeile sagt, bis wann sie gilt.
+  ['js/i18n.js', /'draw\.bisEnde':\s+'bis Ende von'/],
   ['js/app-features.js', /`PTCGL-Liste kopiert \(\$\{total\} Karten\)\.`/],
 ];
 

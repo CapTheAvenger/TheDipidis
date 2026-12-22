@@ -122,6 +122,7 @@ const SHELL_ASSETS = [
   './js/custom-binder.js',
   './js/archetyp-box.js',
   './js/draw-simulator.js',
+  './js/starthand-kern.js',
   './js/combo-worker.js',
   './js/app-calculator.js',
   './js/champions-namen.js',

@@ -164,7 +164,7 @@ describe('Day-2-Block: eine Kachel, ein Zahlformat', () => {
 // ───────────────────────────────────────────────────────────────────
 describe('Kombo-Wahrscheinlichkeit: die Zahl traegt das Format der Seite', () => {
     it('das Ergebnis laeuft ueber formatPercent', () => {
-        assert.ok(DRAW.includes('window.formatPercent(wert, 1)'),
+        assert.ok(/const prozent = \(wert\) => window\.formatPercent\(wert, 1\)/.test(DRAW) && /\$\{prozent\(sp\[i\]\)\}/.test(DRAW),
             'js/draw-simulator.js soll das Kombo-Ergebnis ueber formatPercent schreiben');
     });
     it('Rueckfallsperre: die alte Verkettung kommt nicht zurueck', () => {

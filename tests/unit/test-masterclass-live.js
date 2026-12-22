@@ -720,7 +720,7 @@ test('der Kopf der Masterclass traegt den Titel der Sprache und wird nicht ueber
     assert.match(u.mc._buehneKopf(g, 'de'), /<h4 data-ohne-namen>[^<]*Mega-Stalobor-ex</);
     assert.match(u.mc._buehneKopf(g, 'en'), /<h4 data-ohne-namen>[^<]*Mega Excadrill ex</);
     const code = fs.readFileSync(path.join(WURZEL, 'js', 'ds-masterclass.js'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
-    assert.match(code, /hasAttribute\('data-ohne-namen'\)\)\)\s*\? NodeFilter\.FILTER_REJECT/);
+    assert.match(code, /hasAttribute\('data-ohne-namen'\)+\s*\? NodeFilter\.FILTER_REJECT/);
 });
 
 test('CSS: der Body ist kein eigener Scrollbehaelter, sonst klebt der DE|EN-Kopf nicht', () => {

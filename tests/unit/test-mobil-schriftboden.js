@@ -123,7 +123,7 @@ describe('Was der Boden bisher verdeckt hat', () => {
         // gleiche Werte). Der Wert selbst ist unveraendert.
         assert.match(TOKENS,
             /@media \(max-width: 768px\)\s*\{\s*:root,\s*\.battle-journal-sheet:not\(\.is-dark\) \{\s*--lbl: 11px;/);
-        assert.match(TOKENS, /--lbl: 10px/, 'der Wert fuer grosse Schirme bleibt');
+        assert.match(TOKENS, /--lbl: 11px;\s+\/\* Gro/, 'VP-24 (22.12.2026): auch auf grossen Schirmen 11 px');
     });
 
     it('die Archetyp-Karte faellt auf dem Telefon nicht unter 11 px', () => {

@@ -579,3 +579,20 @@
     padding: 10px 4px; background: none; border: 0; border-top: 1px solid var(--line); color: var(--ink); cursor: pointer; font-size: 14px; }
 .cmv-zeile span { color: var(--ink-2); font-size: 12px; white-space: nowrap; }
 .cmv-zeile b { font-weight: 600; min-width: 0; overflow-wrap: anywhere; }
+
+/* VP-24 (22.12.2026): Lesetext unter 11 px in der Deck-Analyse. Ursache ist
+   die em-Kette, nicht eine gewollte Groesse; max() laesst alles Groessere
+   stehen. Die Plaketten auf dem Kartenbild bleiben klein (Festlegung). */
+#current-analysis .current-meta-top256-title,
+#current-analysis .top256-count,
+#current-analysis .top256-tournament,
+#current-analysis .action-group-label,
+#current-analysis .current-meta-deck-count,
+#current-analysis .current-meta-deck-count-unique,
+#current-analysis .toolbar-metric-icon,
+#current-analysis .toolbar-metric-value,
+#current-analysis .toolbar-metric-sep,
+#current-analysis .arc-tile-arrow,
+#past-meta .top256-tournament,
+#past-meta .top256-count { font-size: max(11px, 1em); }
+#current-analysis .top256-date { font-size: max(11px, .82em); }

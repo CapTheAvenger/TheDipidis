@@ -846,7 +846,7 @@
                 const tournamentPart = entry.tournamentName ? `${escapeHtml(entry.tournamentName)} · ` : '';
                 const title = `${entry.ownDeck || 'Deck'} vs ${entry.opponentArchetype || _bjGegnerLeer(entry)}`;
                 const bo3Text = entry.bestOf === 'bo3' && Array.isArray(entry.bo3Games) && entry.bo3Games.length === 3
-                    ? ` · G1:${entry.bo3Games[0].turnOrder || '-'}-${entry.bo3Games[0].result || '-'} G2:${entry.bo3Games[1].turnOrder || '-'}-${entry.bo3Games[1].result || '-'} G3:${entry.bo3Games[2].turnOrder || '-'}-${entry.bo3Games[2].result || '-'}`
+                    ? ` · ${entry.bo3Games.map((g, i) => (g && (g.turnOrder || g.result)) ? `G${i + 1}:${g.turnOrder || '-'}-${g.result || '-'}` : '').filter(Boolean).join(' ')}`
                     : '';
                 return `
                     <div class="battle-journal-pending-item">
@@ -1858,7 +1858,8 @@
         const isBo3 = entry.bestOf === 'bo3' && Array.isArray(entry.bo3Games);
         if (isBo3) {
             entry.bo3Games.forEach((g, i) => {
-                if (!g) return;
+                // VP-51: ein nicht gespieltes Game steht nicht als „G3: –/–“ da.
+                if (!g || !(g.turnOrder || g.result || g.brick || g.mulligan || g.notes)) return;
                 const tag = `G${i + 1}`;
                 const turn = g.turnOrder === 'first' ? '1st' : (g.turnOrder === 'second' ? '2nd' : '\u2013');
                 const res  = g.result === 'win' ? 'W' : (g.result === 'loss' ? 'L' : (g.result === 'tie' ? 'T' : (istNoShow(g) ? 'N' : '\u2013')));

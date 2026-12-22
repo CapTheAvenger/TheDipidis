@@ -5630,6 +5630,9 @@ async function duplicateDeck(deckIndex) {
     name: `${baseName} (${num})`,
     archetype: deck.archetype || '',
     cards: Object.assign({}, deck.cards || {}),
+    // VP-54: ohne die Zahl zeigte das Duplikat in Listen „0 Karten“
+    totalCards: deck.totalCards || Object.values(deck.cards || {}).reduce((n, x) => n + (Number(x) || 0), 0),
+    source: deck.source || '',
     folder: deck.folder || '',
     createdAt: firebase.firestore.FieldValue.serverTimestamp(),
     updatedAt: firebase.firestore.FieldValue.serverTimestamp()

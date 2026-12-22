@@ -3543,7 +3543,7 @@
             copyBtn.title = _cdbLabel('cdb.copyNamesTitle', 'Copy all filtered card names to clipboard');
             copyBtn.className = 'btn-green btn-outline btn-lg';
             copyBtn.onclick = () => {
-                const cardNames = window.filteredCardsData.map(c => c.name).join('\n');
+                const cardNames = [...new Set(window.filteredCardsData.map(c => c.name))].join('\n');
                 navigator.clipboard.writeText(cardNames).then(() => {
                     copyBtn.textContent = _cdbLabel('cdb.copied', 'Copied!');
                     copyBtn.classList.add('btn-success');

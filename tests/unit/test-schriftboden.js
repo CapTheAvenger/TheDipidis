@@ -131,8 +131,8 @@ describe('Der Token, auf den gehoben wurde, existiert', () => {
 describe('Schriftboden: em-Ketten tragen einen Boden', () => {
     const gemessen = [
         ['pokeball-menu.css', /\.current-tab-badge\s*\{[^}]*font-size:\s*max\(\s*11px\s*,/, '.current-tab-badge (gemessen 7,73 px)'],
-        ['current-meta-matchups.css', /\.top-card-decks\s*\{[^}]*font-size:\s*max\(\s*10px\s*,/, '.top-card-decks (gemessen 7,49 px)'],
-        ['current-meta-matchups.css', /\.top-card-share\s*\{[^}]*font-size:\s*max\(\s*10px\s*,/, '.top-card-share (gemessen 8,11 px)'],
+        ['current-meta-matchups.css', /\.top-card-decks\s*\{[^}]*font-size:\s*max\(\s*11px\s*,/, '.top-card-decks (gemessen 7,49 px)'],
+        ['current-meta-matchups.css', /\.top-card-share\s*\{[^}]*font-size:\s*max\(\s*11px\s*,/, '.top-card-share (gemessen 8,11 px)'],
         ['mobile-responsive.css', /font-size:\s*max\(\s*10px\s*,\s*0\.78em\s*\)\s*!important/, 'Kopf-Nutzerknopf (gemessen 9,36 px)'],
         // UI-11 (27.09.2026): Boden jetzt --fs-xs (11 px) statt 10 px.
         ['pokeball-menu.css', /\.btn-toggle-item\s*\{[^}]*font-size:\s*max\(\s*var\(--fs-xs\)\s*,/, '.btn-toggle-item (gemessen 9,96 px)'],

@@ -15741,7 +15741,7 @@ window.MetaCall = (function () {
       spalteLinks:  t('mc.colDeck'),
       spalteRechts: t('mc.colPrediction'),
       fuss:         `${spieler}${_settings.rounds} ${t('mc.roundsAbbr')} · ${_settings.day2Points} ${t('mc.ptsAbbr')}`,
-      dateiname:    (name || 'meta-call') + '-meta-call',
+      dateiname:    name ? name + '-meta-call' : 'meta-call',
       decks:        feld.map(d => ({
         name: d.name,
         wert: `${d.finalShare.toFixed(2).replace('.', ',')} %`,

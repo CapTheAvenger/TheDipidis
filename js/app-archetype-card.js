@@ -1479,7 +1479,7 @@
             const knopf = AI.knopfHtml(id, titel);
             if (knopf) {
                 return `<p class="arc-zeitraum arc-zeitraum--knopf"`
-                     + ` style="margin:8px 0 0;font-size:0.72em;line-height:1.35;`
+                     + ` style="margin:8px 0 0;font-size:max(11px,0.72em);line-height:1.35;`
                      + `color:var(--ink-2, #555);display:flex;align-items:center;gap:6px;">`
                      + `<span>${esc(de ? 'Zeitraum und Quellen' : 'Period and sources')}</span>`
                      + knopf + `</p>`;
@@ -1722,14 +1722,14 @@
         const de = isDe();
         return hatMajor
             ? mitQuote(L('arc.muLegende', de
-                ? 'WR = {quote} ({formel}) · M = Matches · W/L/T = Wins / Losses / Ties · Major-WR = dieselbe Rechnung auf Majors, Major-Matches die Matches dahinter'
-                : 'WR = {quote} ({formel}) · M = matches · W/L/T = wins / losses / ties · Major-WR = the same calculation at in-person events, Major matches the matches behind it'), 'ohneUnentschieden')
+                ? 'WR = {quote} ({formel}), geglättet: wenige Matches rücken zur Mitte · M = Matches · W/L/T = Wins / Losses / Ties · Major-WR = dieselbe Rechnung auf Majors, Major-Matches die Matches dahinter'
+                : 'WR = {quote} ({formel}), smoothed: few matches move toward the middle · M = matches · W/L/T = wins / losses / ties · Major-WR = the same calculation at in-person events, Major matches the matches behind it'), 'ohneUnentschieden')
             /* Ohne Praesenzdaten sagt EIN Satz, was zwei leere
                Spalten nicht gesagt haetten: dass es sie gibt und
                dass hier keine anfallen. */
             : mitQuote(L('arc.muLegendeOhneMajor', de
-                ? 'WR = {quote} ({formel}) · M = Matches · W/L/T = Wins / Losses / Ties. Majors sind hier nicht dabei — für dieses Deck liegen in diesem Format keine vor.'
-                : 'WR = {quote} ({formel}) · M = matches · W/L/T = wins / losses / ties. In-person events are not included — there are none for this deck in this format.'), 'ohneUnentschieden');
+                ? 'WR = {quote} ({formel}), geglättet: wenige Matches rücken zur Mitte · M = Matches · W/L/T = Wins / Losses / Ties. Majors sind hier nicht dabei — für dieses Deck liegen in diesem Format keine vor.'
+                : 'WR = {quote} ({formel}), smoothed: few matches move toward the middle · M = matches · W/L/T = wins / losses / ties. In-person events are not included — there are none for this deck in this format.'), 'ohneUnentschieden');
     }
 
     function legendeHtml(hatMajor, variante) {
@@ -1886,7 +1886,7 @@
                              solange der Hinweis den vollen Namen UND die
                              Formel nennt. quotenHinweis() setzt beides
                              zusammen; ohne ihn waere „WR" ein Hausname. -->
-                        <th title="${esc(quotenHinweis('ohneUnentschieden'))}"
+                        <th title="${esc(quotenHinweis('ohneUnentschieden') + (de ? ' · geglättet: wenige Matches rücken zur Mitte' : ' · smoothed: few matches move toward the middle'))}"
                             data-quote-konvention="ohneUnentschieden">${esc(L('arc.colWinRate', 'WR'))}</th>
                         <th title="${esc(L('arc.colGames', de ? 'gespielte Matches' : 'matches played'))}">${
                             esc(L('arc.colGamesKurz', 'M'))}</th>

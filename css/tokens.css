@@ -33,7 +33,7 @@
     --fs-lg: 17px;      /* Abschnittsüberschrift */
     --fs-xl: 21px;      /* Seitentitel */
     --fs-hero: 30px;    /* die eine große Zahl auf einer Kachel */
-    --lbl: 10px;        /* Großbuchstaben-Label, siehe --lbl-* unten */
+    --lbl: 11px;        /* Großbuchstaben-Label, siehe --lbl-* unten */
     --lbl-track: .09em;
     --lbl-weight: 700;
 

@@ -4169,6 +4169,17 @@ window.MetaCall = (function () {
     return aus;
   }
 
+  /* MC-02 (22.12.2026): Empfohlen wird nur, was der Anker GEMESSEN hat.
+   * Ein Deck unter DAY2_MIN_ANKER bekam zwar keinen Rang, stand aber mit
+   * seinem simulierten Wert in der Liste und fuellte sie auf zehn auf —
+   * Iron Thorns mit drei Ankerspielern auf Platz 10. Lieber neun Zeilen.
+   * Nur wenn es gar keinen Anker gibt (neues Format, keine Majors),
+   * bleibt die Simulation die einzige Grundlage. */
+  function _empfehlbar(liste, ankerCache) {
+    if (!ankerCache || ankerCache.size === 0) return liste.slice();
+    return liste.filter(e => e.day2Gemessen);
+  }
+
   function _runPredictor() {
     if (!_shareList) return;
 
@@ -10127,7 +10138,7 @@ window.MetaCall = (function () {
         avgWR: (r.expWin + r.expLoss) > 0 ? (r.expWin / (r.expWin + r.expLoss)) * 100 : 0,
         // Die gezeigte Day-2-Zahl ist gemessen (geglaettet) oder, wenn die
         // Schrumpfung das Deck nicht kennt, simuliert.
-        day2Gemessen: _rang !== adjustedDay2,
+        day2Gemessen: typeof _schrumpf === 'number' && _schrumpf > 0,
         topMatchups
       };
     }).sort((a, b) => {
@@ -10192,7 +10203,8 @@ window.MetaCall = (function () {
        Die Schwelle greift jetzt auf der Zahl, die auch dasteht. */
     const _day2Angezeigt = (p) => Math.round((Number(p) || 0) * 1000) / 10;
     const _ueberDay2Schwelle = (e) => _day2Angezeigt(e.day2Prob) >= DAY2_THRESHOLD * 100;
-    const day2Eval = evaluated.filter(e => day2Eligible.has(normalize(e.name)));
+    const day2Eval = _empfehlbar(
+      evaluated.filter(e => day2Eligible.has(normalize(e.name))), _day2SchrumpfCache);
     let day2 = day2Eval.filter(_ueberDay2Schwelle);
     // Wie viele es WIRKLICH ueber die Schwelle schaffen. Das Abzeichen
     // zeigte bisher die Laenge der aufgefuellten Liste und behauptete

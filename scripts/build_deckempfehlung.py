@@ -354,7 +354,10 @@ def ranglisten(score, detail):
 
     rang = sorted(score.items(), key=lambda x: (-x[1], x[0]))
     voll = [eintrag(kk, v) for kk, v in rang[:25]]
-    return voll, [e for e in voll if e["ankerspieler"] >= MIN_ANZEIGE][:10]
+    # Aus der GANZEN Rangfolge, nicht aus den ersten 25: sonst verdraengen
+    # duenne Decks belegte aus der Anzeige (MC-02, 22.12.2026).
+    zeigen = [eintrag(kk, v) for kk, v in rang if detail["d1"][kk] >= MIN_ANZEIGE]
+    return voll, zeigen[:10]
 
 
 def waehle_anker(turniere, format_key, vorformat):

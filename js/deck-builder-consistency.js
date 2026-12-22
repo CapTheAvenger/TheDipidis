@@ -702,7 +702,8 @@
   }
 
   /** Format-Schluessel wie in den Dateinamen der Auszuege (TEF-30C). */
-  async function _aktuellesMeta() {
+  /** { aktuell, vor } aus data/format_window.json (oder dem schon geladenen Fenster). */
+  async function _formatSchluessel() {
     try {
       const fw = (global.window && global.window._formatWindow) || null;
       let w = fw && fw.oldest_legal_set && fw.current_set ? fw : null;
@@ -711,23 +712,36 @@
         if (r.ok) w = await r.json();
       }
       if (w && w.oldest_legal_set && w.current_set) {
-        return String(w.oldest_legal_set).toUpperCase() + '-' + String(w.current_set).toUpperCase();
+        return { aktuell: String(w.oldest_legal_set).toUpperCase() + '-' + String(w.current_set).toUpperCase(),
+          vor: w.previous_format_key || null };
       }
     } catch (e) {
       console.warn('[MostConsistencyBuilder] format_window nicht lesbar:', e);
     }
-    return null;
+    return { aktuell: null, vor: null };
   }
 
-  /** Welche Auszuege zu laden sind: die des Formats, sonst alle. */
-  function auszuegeWaehlen(verzeichnis, metaKey) {
+  /**
+   * Welche Auszuege zu laden sind: die des laufenden Formats. Gibt es davon noch
+   * keinen (die Tage nach einem neuen Set), die des Vorformats — nicht alle: der
+   * ganze Bestand waren am 22.12.2026 269 MB (SC-57/WZ-62, Entscheidung Hausi).
+   * Kennt das Verzeichnis auch das Vorformat nicht, die Formate des juengsten Monats.
+   */
+  function auszuegeWaehlen(verzeichnis, metaKey, vorKey) {
     const alle = (verzeichnis && Array.isArray(verzeichnis.auszuege) ? verzeichnis.auszuege : [])
       .filter((a) => a && a.datei)
       .slice()
       .sort((a, b) => String(a.schluessel || '').localeCompare(String(b.schluessel || '')));
-    if (!metaKey) return alle;
-    const passend = alle.filter((a) => String(a.meta || '').toUpperCase() === String(metaKey).toUpperCase());
-    return passend.length ? passend : alle;
+    const zu = (key) => (key ? alle.filter((a) => String(a.meta || '').toUpperCase() === String(key).toUpperCase()) : []);
+    for (const key of [metaKey, vorKey]) {
+      const passend = zu(key);
+      if (passend.length) return passend;
+    }
+    const mitMeta = alle.filter((a) => a.meta && a.monat);
+    if (!mitMeta.length) return alle;   // ein Bestand ohne Format (Attrappe im Test)
+    const juengster = mitMeta.map((a) => String(a.monat)).sort().pop();
+    const metas = new Set(mitMeta.filter((a) => String(a.monat) === juengster).map((a) => a.meta));
+    return mitMeta.filter((a) => metas.has(a.meta));
   }
 
   async function _loadRows() {
@@ -738,8 +752,8 @@
     } catch (e) {
       console.warn('[MostConsistencyBuilder] Verzeichnis der Auszuege nicht lesbar:', e);
     }
-    const metaKey = await _aktuellesMeta();
-    const auszuege = auszuegeWaehlen(verzeichnis, metaKey);
+    const formate = await _formatSchluessel();
+    const auszuege = auszuegeWaehlen(verzeichnis, formate.aktuell, formate.vor);
     _geladeneAuszuege = auszuege.map((a) => a.datei);
     if (!auszuege.length) {
       console.warn('[MostConsistencyBuilder] keine Auszuege im Verzeichnis — kein Bestand');

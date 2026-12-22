@@ -2530,6 +2530,10 @@
 
     function verdrahte(wurzel, g) {
         binderEinhaengen(wurzel, g);
+        /* VP-28: „Anzahl“ traegt eine Ziffer, nahm aber ein Drittel der Breite. */
+        Array.prototype.forEach.call(wurzel.querySelectorAll('th'), function (th) {
+            if (th.style && /^(Anzahl|Count|Copies)$/.test(String(th.textContent || '').trim())) th.style.width = '6rem';
+        });
         wurzel.addEventListener('click', function (e) {
             var b;
             if ((b = e.target.closest('[data-mcl-bdplus1]'))) {
@@ -2743,7 +2747,6 @@
         _aktuellMuZeilen: aktuellMuZeilen,
         _aktuellEinsetzen: aktuellEinsetzen,
         _liveEn: liveEn,
-        _buehneKopf: function (g, s) { return buehneKopf(g, s); },
         _stelleAufSeite: function (b) { return stelleAufSeite(b); },
         _springeAufSeite: function (b, z) { return springeAufSeite(b, z); },
         _aktQuote: aktQuote,

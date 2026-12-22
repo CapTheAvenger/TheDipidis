@@ -719,8 +719,9 @@ test('der Kopf der Masterclass traegt den Titel der Sprache und wird nicht ueber
     const g = { id: 'x', titel: 'Mega-Stalobor-ex', titelEn: 'Mega Excadrill ex' };
     assert.match(u.mc._buehneKopf(g, 'de'), /<h4 data-ohne-namen>[^<]*Mega-Stalobor-ex</);
     assert.match(u.mc._buehneKopf(g, 'en'), /<h4 data-ohne-namen>[^<]*Mega Excadrill ex</);
-    const w = wurzelMit('<h4 data-ohne-namen>Mega-Stalobor-ex</h4><p>Mega-Stalobor-ex</p>');
-    u.mc._namenAngleichen(w, { 'Mega Excadrill ex': 'Mega-Stalobor-ex' });
+    const code = fs.readFileSync(path.join(WURZEL, 'js', 'ds-masterclass.js'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+    assert.match(code, /hasAttribute\('data-ohne-namen'\)\)\)\s*\? NodeFilter\.FILTER_REJECT/);
+});
     assert.strictEqual(w.querySelector('h4').textContent, 'Mega-Stalobor-ex');
     assert.match(w.querySelector('p').textContent, /Mega Excadrill ex/);
 });

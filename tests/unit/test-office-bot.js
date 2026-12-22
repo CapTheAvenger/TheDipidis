@@ -51,3 +51,31 @@ describe('Office-Bot: Nachrichten an das Team', () => {
         assert.equal(L.nachrichtEreignis({ sticker: {} }, 'teil'), null);
     });
 });
+
+describe('Office-Bot: Erledigtes verschwindet sofort (Hausi 22.12.)', () => {
+    it('Knopfdaten tragen die erste Bild-ID mit, ohne den Teil zu verfaelschen', () => {
+        assert.deepEqual(L.zerlege('skizze-2026-12-22-megarayquaza|ok|371'), { teil: 'skizze-2026-12-22-megarayquaza', wahl: 'ok', von: 371 });
+        assert.deepEqual(L.zerlege('a|b|fix|9'), { teil: 'a|b', wahl: 'fix', von: 9 });
+        assert.deepEqual(L.zerlege('teil|ok'), { teil: 'teil', wahl: 'ok' });
+        assert.equal(L.zerlege('teil|ja|5'), null);
+    });
+    it('geloescht wird von den Bildern bis zur Knopf-Nachricht, dazu Frage und Antwort', () => {
+        assert.deepEqual(L.loeschIds(371, 375), [[371, 372, 373, 374, 375]]);
+        assert.deepEqual(L.loeschIds(371, 373, [380, 381, 372]), [[371, 372, 373, 380, 381]]);
+    });
+    it('ohne Bild-ID nur die Knopf-Nachricht; nie mehr als 60 zurueck, nie nach vorne', () => {
+        assert.deepEqual(L.loeschIds(null, 50), [[50]]);
+        assert.deepEqual(L.loeschIds(1, 500), [[500]]);
+        assert.deepEqual(L.loeschIds(600, 500), [[500]]);
+        assert.deepEqual(L.loeschIds(null, null, [7]), [[7]]);
+    });
+    it('mehr als 100 IDs gehen in Bloecken zu 100', () => {
+        const x = Array.from({ length: 150 }, (_, i) => i + 1);
+        const b = L.loeschIds(null, null, x);
+        assert.equal(b.length, 2);
+        assert.equal(b[0].length, 100);
+    });
+    it('Antworten tragen ihre Nachrichten-ID fuer das Loeschen mit', () => {
+        assert.equal(L.nachrichtEreignis({ message_id: 42, text: 'so' }, 't').message_id, 42);
+    });
+});

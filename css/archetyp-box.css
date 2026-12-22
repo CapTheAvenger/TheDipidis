@@ -410,6 +410,36 @@
 
 /* ── Eigene Box und Deckliste (Rutsch O) ── */
 .abx-eigen, .abx-liste { margin: var(--s-3) 0; max-width: 560px; }
+/* FE-135: Aktives Deck */
+.abx-aktiv { margin: var(--s-3) 0; max-width: 560px; }
+.abx-aktiv .abx-liste { margin: var(--s-2) 0 0; }
+.abx-aktiv-kopf { margin: 0; font-size: var(--fs-md, 1rem); overflow-wrap: anywhere; }
+.abx-aktiv-liste > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; color: var(--ink-2); font-size: var(--fs-sm); font-weight: 700; }
+.abx-aktiv-liste > summary::before { content: '\25B8'; margin-right: var(--s-1); }
+.abx-aktiv-liste[open] > summary::before { content: '\25BE'; }
+.abx-aktiv-liste ul { list-style: none; margin: 0; padding: 0; }
+.abx-aktiv-liste li { display: flex; justify-content: space-between; gap: var(--s-2); padding: 6px 0; border-top: 1px solid var(--line); font-size: var(--fs-sm); }
+.abx-aktiv-liste li span { min-width: 0; overflow-wrap: anywhere; }
+.abx-aktiv-liste small { color: var(--ink-3); font-size: var(--fs-xs); }
+.abx-aktiv-liste b { flex: 0 0 auto; font-size: var(--fs-xs); }
+.abx-aktiv-liste b.is-proxy, .abx-deck-hinweis.is-proxy { color: var(--tint-warn-ink); }
+.abx-aktiv-liste b.is-weg { color: var(--tint-bad-ink); }
+.abx-aktiv-fuss { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-top: var(--s-2); }
+.abx-aktiv-fuss .btn { min-height: 44px; }
+.abx-aktiv-wege { display: flex; flex-direction: column; gap: var(--s-2); margin-top: var(--s-2); }
+.abx-liste .abx-aktiv-wege .btn { margin-top: 0; width: 100%; white-space: normal; }
+.abx-aktiv-still { min-height: 44px; border: 0; background: none; color: var(--ink-2); font: inherit; font-size: var(--fs-sm); font-weight: 700; text-decoration: underline; cursor: pointer; text-align: left; padding: 0; }
+.abx-deck-wahl { display: flex; align-items: center; justify-content: space-between; gap: var(--s-2); }
+.abx-deck-wahl > span:first-child { min-width: 0; overflow-wrap: anywhere; }
+.abx-deck-wahl small { color: var(--ink-3); font-size: var(--fs-xs); white-space: nowrap; }
+.abx-deck-wahl .abx-z { flex: 0 0 auto; }
+.abx-deck-wahl .abx-z i { display: none; }
+.abx-deck-n { min-width: 2ch; text-align: center; font-size: 16px; }
+.abx-deck-wahl.is-auf { flex-wrap: wrap; justify-content: flex-start; }
+.abx-deck-wahl select { flex: 1 1 120px; min-width: 0; min-height: 40px; font-size: 16px; border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--surface-2); color: var(--ink); padding: 4px 8px; }
+.abx-deck-hinweis { margin: 0; color: var(--ink-3); font-size: var(--fs-xs); font-weight: 700; }
+.abx-deck-fuss { position: sticky; bottom: calc(-1 * var(--s-4)); padding: var(--s-2) 0 var(--s-3); background: var(--surface-1); border-top: 1px solid var(--line); align-items: center; }
+.abx-deck-fuss span { flex: 1 1 100%; font-size: var(--fs-sm); font-weight: 700; }
 .abx-eigen summary, .abx-liste summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }
 /* Die Box-anlegen-Zeile muss wie ein Knopf aussehen: als blosse Zeile las sie auf dem
    Handy niemand als bedienbar (Hausi, 03.10.2026). */

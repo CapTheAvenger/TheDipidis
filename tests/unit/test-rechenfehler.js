@@ -412,12 +412,12 @@ describe('Doppelmodus: der 0,75-Abzug fuer Flaechenattacken', () => {
 // ───────────────────────────────────────────────────────────────────
 describe('Starthand-Simulator: eine Hand ohne Basis-Pokemon gibt es nicht', () => {
     const SRC = lies('js/draw-simulator.js');
-    const block = schnitt(SRC,
-        'const KOMBO_ITERATIONEN = 10000;',
-        "if (typeof window !== 'undefined') {", 'Kombo-Simulation');
-    // eslint-disable-next-line no-new-func
-    const sim = new Function(block.replace(/if \(typeof window[\s\S]*$/, '')
-        + '; return _komboSimulation;')();
+    // Seit FE-66 (22.12.2026) rechnet EIN Kern fuer Worker, Seite und Test.
+    const Kern = require('../../js/starthand-kern.js');
+    const sim = (namen, basis, ziele, iterationen) => {
+        const r = Kern.simuliere({ deck: namen.map((name, i) => ({ name, basis: basis[i] })), ziele, iterationen, zuege: 0 });
+        return Object.assign(r, { chance: r.quote[0] });
+    };
 
     function deck(N, basics, ziele) {
         const namen = [], basis = [];
@@ -500,16 +500,22 @@ describe('Starthand-Simulator: eine Hand ohne Basis-Pokemon gibt es nicht', () =
             'der Worker deklariert wieder etwas auf oberster Ebene');
     });
 
-    it('der Web Worker rechnet dasselbe wie der Hauptthread', () => {
-        // Zwei Umsetzungen derselben Formel sind genau die Konstellation,
-        // in der eine von beiden still veraltet. Geprueft wird deshalb,
-        // dass beide dieselbe Regel und dieselbe Obergrenze tragen.
-        const W = lies('js/combo-worker.js');
-        assert.ok(/MULLIGAN_MAX/.test(W), 'der Worker kennt die Mulligan-Regel nicht');
-        assert.ok(/mulliganAngewendet/.test(W) && /kartendaten-fehlen/.test(W)
-            && /keine-basis/.test(W), 'der Worker meldet den Grund nicht zurueck');
-        assert.ok(/payload\.basis/.test(W), 'der Worker bekommt die Basis-Marken nicht');
-        assert.ok(/basis: basis/.test(SRC), 'der Aufrufer schickt die Basis-Marken nicht mit');
+    it('Worker und Seite rechnen mit demselben Kern, nicht mit zwei Fassungen', () => {
+        const vm = require('node:vm');
+        const antworten = [];
+        const self = { location: { search: '?v=1' }, postMessage: (d) => antworten.push(d), geladen: [] };
+        self.importScripts = (u) => { self.geladen.push(u); vm.runInContext(lies('js/starthand-kern.js'), ctx); };
+        const ctx = vm.createContext({ self, Math });
+        vm.runInContext(lies('js/combo-worker.js'), ctx);
+        assert.deepEqual(self.geladen, ['starthand-kern.js?v=1'], 'der Kern bekommt den Versionsstempel des Workers');
+        const d = deck(60, 9, 4);
+        self.onmessage({ data: { deck: d.namen.map((name, i) => ({ name, basis: d.basis[i] })), targetCardNames: ['Ziel'], iterations: 20000 } });
+        assert.equal(antworten[0].mulliganAngewendet, true);
+        assert.ok(Math.abs(antworten[0].gezogen[0] - 37.5) < 2, String(antworten[0].gezogen[0]));
+        self.onmessage({ data: { deck: [], targetCardNames: ['Ziel'] } });
+        assert.ok(antworten[1].error, 'leeres Deck wird gemeldet');
+        assert.match(SRC, /window\.StarthandKern\.tabelle\(/);
+        assert.match(lies('index.html'), /js\/starthand-kern\.js\?v=[^"]*" defer>/);
     });
 });
 

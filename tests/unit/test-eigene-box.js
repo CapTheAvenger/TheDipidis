@@ -116,7 +116,7 @@ describe('Rutsch O: Verdrahtung', () => {
     assert.equal(L.boxArchetypen(L.neueEigeneBox('x', '2026-12-09')).length, 0);
   });
   it('Zuordnung der Liste laeuft ueber Set und Nummer (getCanonicalCardRecord), nicht ueber den Namen', () => {
-    const f = code.split('async function listeEinfuegen()')[1].split('\n    }\n')[0];
+    const f = code.split('async function listeAufloesen()')[1].split('\n    }\n')[0];
     assert.match(f, /getCanonicalCardRecord\(z\.set, z\.number\)/);
     assert.ok(!/find\([^)]*\.name/.test(f));
   });

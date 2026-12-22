@@ -124,17 +124,10 @@
     box-shadow: 0 2px 8px rgba(15, 23, 42, 0.18);
 }
 
-#cityLeagueMetaShare90 { background: #208838; }
 /* Die farbigen Zustandsknoepfe behalten ihre Bedeutung in beiden
    Modi — Gelb heisst Gelb. Eine feste helle Flaeche braucht deshalb
    eine FESTE dunkle Schrift: --ink-2 kippt im Dunkelmodus mit und
    laege auf diesem Gelb bei 1,09:1. */
-#cityLeagueMetaShare70 { background: #ffc107; color: #333; }
-#cityLeagueMetaShare50 { background: #128193; }
-#cityLeagueMetaTypeTrainer { background: #208838; }
-#cityLeagueMetaTypePokemon { background: #ffc107; color: #333; }
-#cityLeagueMetaTypeEnergy { background: #158665; }
-
 .meta-card-analysis-sort-filter {
     display: flex;
     gap: 5px;
@@ -157,27 +150,19 @@
     outline: 2px solid var(--ink);
     outline-offset: 1px;
 }
-#cityLeagueMetaGrid.meta-card-analysis-grid {
-    /* Additional grid styles if needed */
-}
-
-#cityLeagueMetaGrid,
 #currentMetaMetaGrid {
     grid-template-columns: repeat(auto-fill, minmax(88px, 1fr));
     gap: 8px;
 }
 
-#cityLeagueMetaGrid .card-info-bottom,
 #currentMetaMetaGrid .card-info-bottom {
     padding: 4px;
 }
 
-#cityLeagueMetaGrid .card-info-text,
 #currentMetaMetaGrid .card-info-text {
     font-size: 0.86em;
 }
 
-#cityLeagueMetaGrid .card-action-btn,
 #currentMetaMetaGrid .card-action-btn {
     height: 17px;
     font-size: var(--fs-xs);
@@ -185,12 +170,10 @@
     padding: 0 2px;
 }
 
-#cityLeagueMetaGrid .card-action-row,
 #currentMetaMetaGrid .card-action-row {
     gap: 2px;
 }
 
-#cityLeagueMetaGrid .card-action-row-wide,
 #currentMetaMetaGrid .card-action-row-wide {
     grid-template-columns: repeat(3, minmax(0, 1fr));
 }
@@ -315,19 +298,16 @@
 }
 
 @media (max-width: 360px) {
-    #cityLeagueMetaGrid,
     #currentMetaMetaGrid {
         grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
         gap: 6px;
     }
 
-    #cityLeagueMetaGrid .card-action-btn,
     #currentMetaMetaGrid .card-action-btn {
         height: 16px;
         font-size: var(--fs-xs);
     }
 
-    #cityLeagueMetaGrid .card-action-row-wide,
     #currentMetaMetaGrid .card-action-row-wide {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }

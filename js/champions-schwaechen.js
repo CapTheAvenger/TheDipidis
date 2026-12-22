@@ -188,7 +188,35 @@
         return { drohungen, ausgleicher, gewaehlt, ohneDex: kader.ohneDex };
     }
 
+    // Fester Schaden oder K.-o.-Attacke: der Typ macht sie nie „sehr effektiv".
+    const OHNE_TYPSCHADEN = new Set(['Seismic Toss', 'Night Shade', 'Super Fang', 'Nature\'s Madness', 'Ruination',
+        'Final Gambit', 'Endeavor', 'Counter', 'Mirror Coat', 'Metal Burst', 'Comeuppance', 'Sonic Boom', 'Dragon Rage',
+        'Psywave', 'Guillotine', 'Horn Drill', 'Fissure', 'Sheer Cold', 'Bide', 'Guardian of Alola']);
+
+    /**
+     * FE-133 (Hausi 22.12.2026): gegen wie viele Gegner hat das Team mindestens
+     * eine Attacke, die sehr effektiv trifft? Nur Typen und Attacken — weder
+     * Schaden noch Initiative, Fähigkeiten oder Mega-Formen.
+     *
+     * @param attacken  die eingetragenen Attacken [{ en, type, damage_class }]
+     * @param gegner    [{ slug, types }]
+     * @param chart     ChampionsDamage.makeChart(…)
+     * @param typen     alle Typen der Tabelle
+     * @return { von, trifft, offen: [{ slug, typen }] } — `typen`: was fehlt
+     */
+    function abdeckung(attacken, gegner, chart, typen) {
+        const mit = (attacken || []).filter(m => m && m.type && m.damage_class !== 'Status' && !OHNE_TYPSCHADEN.has(m.en));
+        const offen = [];
+        (gegner || []).forEach(g => {
+            const getroffen = mit.some(m => chart(m.type, g.types) >= 2
+                || (m.en === 'Freeze-Dry' && g.types.indexOf('Water') >= 0));   // laut Attackentext immer sehr effektiv gegen Wasser
+            if (!getroffen) offen.push({ slug: g.slug, typen: (typen || []).filter(t => chart(t, g.types) >= 2) });
+        });
+        const von = (gegner || []).length;
+        return { von: von, trifft: von - offen.length, offen: offen };
+    }
+
     window.ChampionsSchwaechen = {
-        baueKader, analyse, schlaegt, besteAttacke, KAPPE_DROHUNG,
+        baueKader, analyse, schlaegt, besteAttacke, abdeckung, KAPPE_DROHUNG,
     };
 })();

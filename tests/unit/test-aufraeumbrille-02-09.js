@@ -543,7 +543,7 @@ describe('was nichts zu sagen hat, steht nicht da', () => {
     it('der Ladeknopf heisst nach dem Laden anders', () => {
         const MC = ohneKomm(lies('js/app-meta-cards.js'));
         assert.match(MC, /btn\.reloadMetaAnalysis/);
-        assert.match(HTML, /id="cityLeagueMetaReloadBtn"/);
+        assert.match(HTML, /id="currentMetaMetaReloadBtn"/);
         assert.equal((I18N.match(/'btn\.reloadMetaAnalysis'/g) || []).length, 2);
     });
 

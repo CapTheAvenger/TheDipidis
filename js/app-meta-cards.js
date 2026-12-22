@@ -211,8 +211,10 @@ function _mcKartenQuotenHinweis(id) {
         }
         
         async function loadMetaCardAnalysis(source) {
-            const gridId = source === 'cityLeague' ? 'cityLeagueMetaGrid' : 'currentMetaMetaGrid';
-            const grid = document.getElementById(gridId);
+            // VP-32 (Hausi 22.12.2026): Japan hat keinen Block „Meta-Karten-Analyse“ mehr
+            // („nur in Japan“ zeigt dieselben Karten). Die DATEN laden weiter: Max
+            // Consistency und Meta-Anteile im Deck Builder lesen metaCardData.cityLeague.
+            const grid = source === 'currentMeta' ? document.getElementById('currentMetaMetaGrid') : null;
             setGridLoadingSkeleton(grid, 10);
             setMetaDebugStats(source, {
                 loadedRows: 0,
@@ -816,15 +818,14 @@ function _mcKartenQuotenHinweis(id) {
                 console.error('[loadMetaCardAnalysis] Error:', error);
                 setMetaDebugStats(source, null);
                 clearGridLoadingSkeleton(grid);
-                grid.innerHTML = '<p style="text-align: center; color: #dc3545; padding: 40px; grid-column: 1 / -1;">? Error loading meta analysis</p>';
+                if (grid) grid.innerHTML = '<p style="text-align: center; color: #dc3545; padding: 40px; grid-column: 1 / -1;">? Error loading meta analysis</p>';
             }
         }
         
         function renderMetaCards(source) {
-            const gridId = source === 'cityLeague' ? 'cityLeagueMetaGrid' : 'currentMetaMetaGrid';
-            const countId = source === 'cityLeague' ? 'cityLeagueMetaCardCount' : 'currentMetaMetaCardCount';
-            const grid = document.getElementById(gridId);
-            const countSpan = document.getElementById(countId);
+            if (source !== 'currentMeta') return;   // VP-32: nur Global hat ein Gitter
+            const grid = document.getElementById('currentMetaMetaGrid');
+            const countSpan = document.getElementById('currentMetaMetaCardCount');
             clearGridLoadingSkeleton(grid);
 
             /* BEFUND DER ABNAHME (02.09.2026): der Knopf unter dem
@@ -833,8 +834,7 @@ function _mcKartenQuotenHinweis(id) {
                Zustand beschreibt, der vorbei ist. Sobald geladen ist,
                heisst er, was er dann tut. */
             (function () {
-                var knopf = document.getElementById(
-                    source === 'cityLeague' ? 'cityLeagueMetaReloadBtn' : 'currentMetaMetaReloadBtn');
+                var knopf = document.getElementById('currentMetaMetaReloadBtn');
                 if (!knopf) return;
                 var geladen = !!(metaCardData[source] && metaCardData[source].length);
                 var schluessel = geladen ? 'btn.reloadMetaAnalysis' : 'btn.loadMetaAnalysis';
@@ -1060,7 +1060,7 @@ function _mcKartenQuotenHinweis(id) {
             metaCardFilter[source].shareThreshold = threshold;
             
             // Update button styles
-            const prefix = source === 'cityLeague' ? 'cityLeagueMetaShare' : 'currentMetaMetaShare';
+            const prefix = 'currentMetaMetaShare';
             ['All', '90', '70', '50'].forEach(t => {
                 const btn = document.getElementById(prefix + t);
                 if (btn) {
@@ -1077,7 +1077,7 @@ function _mcKartenQuotenHinweis(id) {
             metaCardFilter[source].cardType = type;
             
             // Update button styles
-            const prefix = source === 'cityLeague' ? 'cityLeagueMetaType' : 'currentMetaMetaType';
+            const prefix = 'currentMetaMetaType';
             ['All', 'Trainer', 'Pokemon', 'Energy'].forEach(t => {
                 const btn = document.getElementById(prefix + t);
                 if (btn) {
@@ -1105,7 +1105,7 @@ function _mcKartenQuotenHinweis(id) {
         }
         
         function filterMetaCards(source) {
-            const inputId = source === 'cityLeague' ? 'cityLeagueMetaSearch' : 'currentMetaMetaSearch';
+            const inputId = 'currentMetaMetaSearch';
             const input = document.getElementById(inputId);
             metaCardFilter[source].searchTerm = input.value;
             renderMetaCards(source);
@@ -2131,7 +2131,7 @@ function _mcKartenQuotenHinweis(id) {
             }
         }
 
-/* Sprachwechsel zeichnet die beiden Meta-Karten-Gitter neu.
+/* Sprachwechsel zeichnet das Meta-Karten-Gitter (Global) neu.
  *
  * URSACHE (gemessen 30.08.2026): renderMetaCards() baut Gitter und
  * Zaehler als HTML-String und setzt sie per innerHTML; switchLanguage()
@@ -2146,16 +2146,13 @@ function _mcKartenQuotenHinweis(id) {
  * verborgenen Reiter schreiben. Vorbild: js/app-quellen.js.
  */
 document.addEventListener('languageChanged', () => {
-    for (const quelle of ['cityLeague', 'currentMeta']) {
-        const gitterId = quelle === 'cityLeague' ? 'cityLeagueMetaGrid' : 'currentMetaMetaGrid';
-        const gitter = document.getElementById(gitterId);
-        if (!gitter || !gitter.children.length) continue;
-        if (!metaCardData[quelle] || !metaCardData[quelle].length) continue;
-        try {
-            renderMetaCards(quelle);
-        } catch (err) {
-            console.warn('[i18n] Meta-Karten (' + quelle + ') nicht neu gezeichnet:', err);
-        }
+    const gitter = document.getElementById('currentMetaMetaGrid');
+    if (!gitter || !gitter.children.length) return;
+    if (!metaCardData.currentMeta || !metaCardData.currentMeta.length) return;
+    try {
+        renderMetaCards('currentMeta');
+    } catch (err) {
+        console.warn('[i18n] Meta-Karten nicht neu gezeichnet:', err);
     }
 });
 

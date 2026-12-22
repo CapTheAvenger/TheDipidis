@@ -58,17 +58,16 @@ const MARKUP_KENNUNGEN = new Set(
 
 /**
  * Der Ausdruck, mit dem der Motor den Knopf sucht. Aus der Datei
- * gelesen, nicht abgeschrieben: die beiden Zeichenketten hinter
- * `source === 'cityLeague' ? … : …` im getElementById-Aufruf.
+ * gelesen, nicht abgeschrieben. Seit VP-32 (22.12.2026) gibt es nur noch
+ * den Block im Reiter Global; Japan zeigt „nur in Japan“ statt dessen.
  */
 function gesuchteKnopfKennungen() {
-    const stelle = MOTOR.match(
-        /getElementById\(\s*source === 'cityLeague' \? '([^']+)' : '([^']+)'\s*\)/);
+    const stelle = MOTOR.match(/var knopf = document\.getElementById\(\s*'([^']+)'\s*\)/);
     assert.ok(stelle,
         'js/app-meta-cards.js sucht den Ladeknopf nicht mehr ueber '
-        + "getElementById(source === 'cityLeague' ? … : …). Diese Pruefung "
-        + 'liest die Kennungen von dort; wenn sich der Weg aendert, muss sie mit.');
-    return { cityLeague: stelle[1], currentMeta: stelle[2] };
+        + 'var knopf = document.getElementById(…). Diese Pruefung '
+        + 'liest die Kennung von dort; wenn sich der Weg aendert, muss sie mit.');
+    return { currentMeta: stelle[1] };
 }
 
 /**
@@ -119,7 +118,7 @@ function laufeBlock(quelle, nurDieseKennungen, daten) {
         console
     };
     vm.createContext(sandkasten);
-    for (const quelleFuer of ['cityLeague', 'currentMeta']) {
+    for (const quelleFuer of ['currentMeta']) {
         vm.runInContext('(function (source) {' + quelle + '}(' + JSON.stringify(quelleFuer) + '));',
             sandkasten);
     }
@@ -181,8 +180,22 @@ describe('B1 — Kennung des Meta-Analyse-Ladeknopfs', () => {
         assert.equal(knoepfe.get(gesucht.currentMeta), undefined,
             'Ohne die Kennung darf gar kein Knopf gefunden werden — sonst misst '
             + 'dieser Test nicht, was er zu messen behauptet.');
-        assert.ok(knoepfe.get(gesucht.cityLeague),
-            'Die andere Quelle muss davon unberuehrt bleiben.');
+    });
+
+    it('VP-32: Japan hat keinen Block Meta-Karten-Analyse, die Daten laden aber weiter', () => {
+        assert.ok(![...MARKUP_KENNUNGEN].some((id) => /^cityLeagueMeta(Grid|Card|Share|Type|Search|Reload)/.test(id)),
+            'der Block steht wieder in Japan');
+        assert.ok(MARKUP_KENNUNGEN.has('currentMetaMetaGrid'), 'in Global bleibt er');
+        // Max Consistency und Meta-Anteile im Deck Builder lesen metaCardData.cityLeague.
+        const CL = fs.readFileSync(path.join(WURZEL, 'js', 'app-city-league.js'), 'utf8');
+        assert.match(CL, /loadMetaCardAnalysis\('cityLeague'\)/);
+        // Ausgefuehrt: ohne Gitter darf das Zeichnen fuer Japan nicht abstuerzen.
+        const a = MOTOR.indexOf('function renderMetaCards(source) {');
+        const kopf = MOTOR.slice(a, MOTOR.indexOf('clearGridLoadingSkeleton(grid);', a));
+        const lauf = new Function('document', kopf + ' return "weiter"; } return renderMetaCards;')(
+            { getElementById: () => null });
+        assert.equal(lauf('cityLeague'), undefined);
+        assert.equal(lauf('currentMeta'), 'weiter');
     });
 
     it('ohne geladene Karten heisst der Knopf weiter "laden"', () => {

@@ -57,9 +57,11 @@ function openDrawSimulator(source) {
         // noch nicht geladen ist, darf die Regel nicht auf einer
         // geratenen Null stehen.
         const istBasis = _simIstBasis(deckKey, cardName);
+        const merkmale = _simMerkmale(setMatch ? _simFindCard(setMatch[2], setMatch[3])
+            : (window.allCardsDatabase || []).find(c => c.name === cardName));
 
         for (let i = 0; i < count; i++) {
-            _simulatorDeck.push({ name: cardName, imageUrl, basis: istBasis });
+            _simulatorDeck.push(Object.assign({ name: cardName, imageUrl, basis: istBasis }, merkmale));
         }
     }
 
@@ -69,7 +71,39 @@ function openDrawSimulator(source) {
     drawNewHand();
     _populateComboDropdowns();
     _renderComboTargets();
-    document.getElementById('comboResultDisplay').textContent = '';
+    _comboErgebnisLeeren();
+}
+
+/** Alle Drucke der Karte (SET-Nr), damit Suchkarten ueber Set und Nummer erkannt werden, nicht ueber den Namen. */
+function _simDruckFamilie(schluessel) {
+    const [set, nummer] = schluessel.split('-');
+    const alle = new Set([schluessel]);
+    if (typeof getInternationalPrintsForCard === 'function') {
+        (getInternationalPrintsForCard(set, nummer) || []).forEach(p => alle.add(`${p.set}-${p.number}`));
+    }
+    return alle;
+}
+
+/**
+ * FE-66: was der Rechenkern ueber eine Karte wissen muss. `such` nennt die Art
+ * der Suchkarte (js/starthand-kern.js); Night Stretcher ist bekannt, wird aber
+ * nicht gespielt — das steht unter dem Ergebnis.
+ */
+function _simMerkmale(karte) {
+    if (!karte) return { pokemon: false, energie: false, hp: null, regelbox: false, such: '', stretcher: false };
+    const typ = String(karte.type || '');
+    const name = String(karte.name_en || karte.name || '');
+    const druck = `${karte.set}-${karte.number}`;
+    const arten = (window.StarthandKern && window.StarthandKern.SUCHKARTEN) || {};
+    const suchDruck = Object.keys(arten).find(k => _simDruckFamilie(k).has(druck));
+    return {
+        pokemon: !/Energy|Item|Supporter|Stadium|Tool|Technical Machine/.test(typ) && typ !== '',
+        energie: typ === 'Basic Energy',
+        hp: parseInt(karte.hp, 10) || null,
+        regelbox: /\s(ex|EX|GX|V|VMAX|VSTAR|V-UNION|LEGEND)$|◇|^Radiant /.test(name),
+        such: suchDruck ? arten[suchDruck] : '',
+        stretcher: _simDruckFamilie('ASC-196').has(druck),
+    };
 }
 
 /**
@@ -246,6 +280,7 @@ function onComboDropdownChange() {
 
     _comboTargets = selected;
     _renderComboTargets();
+    _comboErgebnisLeeren();
 }
 
 function _renderComboTargets() {
@@ -287,8 +322,7 @@ function _removeComboTarget(name) {
         if (select && select.value === name) select.value = '';
     }
     _renderComboTargets();
-    const result = document.getElementById('comboResultDisplay');
-    if (result && _comboTargets.length === 0) result.textContent = '';
+    _comboErgebnisLeeren();   // die alte Tabelle gehoert zu einer anderen Auswahl
 }
 
 function clearComboTargets() {
@@ -298,133 +332,60 @@ function clearComboTargets() {
         if (select) select.value = '';
     }
     _renderComboTargets();
-    document.getElementById('comboResultDisplay').textContent = '';
+    _comboErgebnisLeeren();
 }
 
+const KOMBO_ITERATIONEN = 30000;
+let _comboLauf = 0;   // nur der juengste Lauf darf seine Tabelle zeigen
+
+function _comboErgebnisLeeren() {
+    _comboLauf++;
+    const el = document.getElementById('comboResultDisplay');
+    if (el) el.innerHTML = '';
+}
+
+/** Rechnet im Web Worker; ohne Worker (oder wenn er scheitert) mit demselben Kern auf der Seite. */
 function calculateComboChance(deck, targetCardNames) {
-    if (!targetCardNames || targetCardNames.length === 0) return Promise.resolve(0);
-
-    const namen = deck.map(c => c.name);
-    const basis = deck.map(c => (c && typeof c.basis === 'boolean') ? c.basis : null);
-    const synchron = () => {
-        const e = _komboSimulation(namen, basis, targetCardNames, KOMBO_ITERATIONEN);
-        return e;
-    };
-
-    // Use Web Worker if available to avoid blocking main thread
-    if (window.Worker) {
-        return new Promise((resolve) => {
-            // Mit Versionsstempel: der Worker haengt an keinem
-            // <script>-Tag und bekaeme sonst nie einen Cache-Bruch.
-            const worker = new Worker('js/combo-worker.js'
-                + (window.APP_VERSION ? '?v=' + window.APP_VERSION : ''));
-            worker.onmessage = function(e) {
-                resolve(e.data);
-                worker.terminate();
-            };
-            worker.onerror = function() {
-                // Fallback to synchronous calculation
-                resolve(synchron());
-                worker.terminate();
-            };
-            worker.postMessage({
-                deck: namen,
-                basis: basis,
-                targetCardNames: targetCardNames,
-                iterations: KOMBO_ITERATIONEN
-            });
-        });
-    }
-
-    // Fallback for browsers without Web Worker support
-    return Promise.resolve(synchron());
+    if (!targetCardNames || targetCardNames.length === 0) return Promise.resolve(null);
+    const karten = deck.map(c => ({ name: c.name, basis: typeof c.basis === 'boolean' ? c.basis : null,
+        pokemon: !!c.pokemon, energie: !!c.energie, hp: c.hp || null, regelbox: !!c.regelbox, such: c.such || '' }));
+    const synchron = () => window.StarthandKern.tabelle(karten, targetCardNames, KOMBO_ITERATIONEN);
+    if (!window.Worker) return Promise.resolve(synchron());
+    return new Promise((resolve) => {
+        // Mit Versionsstempel: der Worker haengt an keinem <script>-Tag und
+        // bekaeme sonst nie einen Cache-Bruch. Er reicht ihn an den Kern weiter.
+        const worker = new Worker('js/combo-worker.js'
+            + (window.APP_VERSION ? '?v=' + window.APP_VERSION : ''));
+        worker.onmessage = function (e) {
+            worker.terminate();
+            resolve(e.data && !e.data.error ? e.data : synchron());
+        };
+        worker.onerror = function () {
+            worker.terminate();
+            resolve(synchron());
+        };
+        worker.postMessage({ deck: karten, targetCardNames: targetCardNames, iterations: KOMBO_ITERATIONEN });
+    });
 }
 
-/**
- * Kombo-Wahrscheinlichkeit — jetzt mit der Mulligan-Regel (20.08.2026).
- *
- * Der Simulator mischte, zog sieben Karten und zaehlte den Treffer. Eine
- * Starthand ohne Basis-Pokemon zaehlte dabei als Fehlschlag — im Spiel
- * gibt es sie aber gar nicht: sie wird zurueckgemischt und neu gezogen.
- * Die gezeigte Wahrscheinlichkeit war deshalb keine Wahrscheinlichkeit
- * fuer eine Starthand, sondern fuer sieben zufaellige Karten.
- *
- * Die Richtung ueberrascht: die Regel macht die Zahl KLEINER, nicht
- * groesser. Eine Hand, die ein Basis-Pokemon enthalten muss, hat einen
- * Platz weniger fuer die Zielkarte. Gemessen ueber je 400.000 Ziehungen
- * bei 60 Karten:
- *
- *     9 Basics, 4 Zielkopien   40,0 %  ->  37,5 %   (-2,5 pp)
- *     9 Basics, 2 Zielkopien   22,2 %  ->  20,5 %   (-1,7 pp)
- *     6 Basics, 4 Zielkopien   39,9 %  ->  36,9 %   (-3,0 pp)
- *    14 Basics, 4 Zielkopien   39,9 %  ->  38,5 %   (-1,4 pp)
- *
- * Je weniger Basics, desto groesser der Abstand — genau umgekehrt zur
- * Intuition, die eine schlechte Mulligan-Rate fuer folgenlos haelt.
- *
- * Zwei Faelle, in denen die Regel NICHT angewendet wird, und beide
- * werden zurueckgemeldet statt still behandelt:
- *   * Die Kartendatenbank ist nicht geladen — dann ist bei jeder Karte
- *     unbekannt, ob sie ein Basis-Pokemon ist. Auf einer geratenen Null
- *     darf keine Regel stehen.
- *   * Das Deck enthaelt gar kein Basis-Pokemon. Dann gibt es keine
- *     haltbare Starthand, und die Schleife liefe endlos.
- */
-const KOMBO_ITERATIONEN = 10000;
-const MULLIGAN_MAX = 100;   // Sicherheitsnetz gegen eine Endlosschleife
-
-function _calculateComboChanceSync(deck, targetCardNames) {
-    const namen = deck.map(c => c.name);
-    const basis = deck.map(c => (c && typeof c.basis === 'boolean') ? c.basis : null);
-    const erg = _komboSimulation(namen, basis, targetCardNames, KOMBO_ITERATIONEN);
-    return erg.chance;
-}
-
-/**
- * Der eigentliche Lauf. Getrennt von der Aufrufseite, damit der Test und
- * der Web Worker denselben Weg gehen koennen wie die Seite.
- * Liefert { chance, mulliganAngewendet, grund, mulliganRate }.
- */
-function _komboSimulation(namen, basis, ziele, iterationen) {
-    const n = namen.length;
-    const unbekannt = basis.some(b => b === null);
-    const hatBasis = basis.some(b => b === true);
-    const mulligan = !unbekannt && hatBasis;
-    const grund = unbekannt ? 'kartendaten-fehlen' : (hatBasis ? '' : 'keine-basis');
-
-    let treffer = 0, verworfen = 0, gezogen = 0;
-    const idx = Array.from({ length: n }, (_, i) => i);
-
-    for (let i = 0; i < iterationen; i++) {
-        let hand = null;
-        for (let versuch = 0; versuch < (mulligan ? MULLIGAN_MAX : 1); versuch++) {
-            // Teil-Fisher-Yates: nur die ersten sieben Plaetze muessen
-            // stimmen, das spart bei 60 Karten den grossen Rest.
-            for (let j = 0; j < 7 && j < n; j++) {
-                const k = j + Math.floor(Math.random() * (n - j));
-                const t = idx[j]; idx[j] = idx[k]; idx[k] = t;
-            }
-            const zieh = idx.slice(0, Math.min(7, n));
-            gezogen++;
-            if (!mulligan || zieh.some(x => basis[x] === true)) { hand = zieh; break; }
-            verworfen++;
-        }
-        if (!hand) continue;   // sollte nie eintreten, siehe MULLIGAN_MAX
-        const inHand = hand.map(x => namen[x]);
-        if (ziele.every(z => inHand.includes(z))) treffer++;
-    }
-
-    return {
-        chance: ((treffer / iterationen) * 100).toFixed(1),
-        mulliganAngewendet: mulligan,
-        grund,
-        mulliganRate: gezogen > 0 ? (verworfen / gezogen) * 100 : 0,
-    };
-}
-
-if (typeof window !== 'undefined') {
-    window._komboSimulation = _komboSimulation;
-    window.KOMBO_ITERATIONEN = KOMBO_ITERATIONEN;
+/** Die Tabelle „bis Ende von | nur gezogen | First | Second“ samt dem, was mitgerechnet ist. */
+function _comboTabelleHtml(erg, deck) {
+    const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    const prozent = (wert) => window.formatPercent(wert, 1);
+    const kopf = ['draw.bisEnde', 'draw.nurGezogen', 'draw.first', 'draw.second']
+        .map(k => `<th scope="col">${esc(t(k))}</th>`).join('');
+    const zeilen = erg.gezogen.map((_, i) => `<tr><th scope="row">${esc(i ? t('draw.zug', { n: i }) : t('draw.starthand'))}</th>`
+        + [erg.gezogen, erg.first, erg.second].map(sp => `<td>${prozent(sp[i])}</td>`).join('') + '</tr>').join('');
+    const namen = Array.from(new Set(deck.filter(c => c.such).map(c => c.name)));
+    const stretcher = deck.find(c => c.stretcher);
+    const saetze = [
+        namen.length ? t('draw.mitgerechnet', { karten: namen.join(', ') }) : t('draw.keineSuchkarte'),
+        t(stretcher ? 'draw.nichtMitgerechnetStretcher' : 'draw.nichtMitgerechnet', { karte: stretcher ? stretcher.name : '' }),
+        erg.mulliganAngewendet ? t('draw.mitMulligan', { p: window.formatPercent(erg.mulliganRate || 0, 0) })
+            : t(erg.grund === 'keine-basis' ? 'draw.ohneMulliganBasis' : 'draw.ohneMulliganDaten'),
+    ];
+    return `<table class="combo-tabelle"><thead><tr>${kopf}</tr></thead><tbody>${zeilen}</tbody></table>`
+        + `<p class="combo-result-hinweis">${saetze.map(esc).join(' ')}</p>`;
 }
 
 function runComboCalculation() {
@@ -432,47 +393,12 @@ function runComboCalculation() {
         showToast(t('draw.selectAtLeastOne'), 'warning');
         return;
     }
-
     const display = document.getElementById('comboResultDisplay');
-    if (display) display.textContent = `${t('draw.calculating')}`;
-
-    calculateComboChance(_simulatorDeck, _comboTargets).then(erg => {
-        if (!display) return;
-        const chance = (erg && erg.chance != null) ? erg.chance : erg;
-        const wert = parseFloat(chance);
-        const color = wert >= 50 ? '#2ecc71' : wert >= 25 ? '#f39c12' : '#e74c3c';
-        display.style.color = color;
-        // Wonach gerechnet wurde, gehoert an die Zahl. Ohne den Zusatz
-        // sieht eine Rechnung mit Mulligan-Regel genauso aus wie eine
-        // ohne — und die beiden weichen um bis zu drei Prozentpunkte ab.
-        const de = (typeof getLang === 'function' ? getLang() : 'de') === 'de';
-        let zusatz = '';
-        if (erg && erg.mulliganAngewendet) {
-            zusatz = de
-                ? ` · mit Mulligan-Regel (${window.formatPercent(erg.mulliganRate || 0, 0)} neu gezogen)`
-                : ` · mulligan rule applied (${window.formatPercent(erg.mulliganRate || 0, 0)} redrawn)`;
-        } else if (erg && erg.grund === 'keine-basis') {
-            zusatz = de
-                ? ' · ohne Mulligan-Regel — im Deck steht kein Basis-Pokémon'
-                : ' · without the mulligan rule — no Basic Pokémon in this deck';
-        } else if (erg && erg.grund === 'kartendaten-fehlen') {
-            zusatz = de
-                ? ' · ohne Mulligan-Regel — Kartendaten nicht geladen'
-                : ' · without the mulligan rule — card data not loaded';
-        }
-        /* formatPercent, nicht String-Verkettung: die Zahl kommt als
-           "47.1" aus dem Worker und stand dadurch als "47.1% Chance"
-           neben "0,66€" in derselben Ansicht. Gefunden bei der
-           Live-Pruefung am 06.09.2026. */
-        display.textContent = `${window.formatPercent(wert, 1)} ${de ? 'Chance in der Starthand (7 Karten)' : 'chance in the opening hand (7 cards)'}`;  // UI-117 / T3-18: wofuer die Zahl gilt (combo-worker zieht 7)
-        const hinweisId = 'comboResultHinweis';
-        let hinweis = document.getElementById(hinweisId);
-        if (!hinweis) {
-            hinweis = document.createElement('div');
-            hinweis.id = hinweisId;
-            hinweis.className = 'combo-result-hinweis';
-            display.parentNode && display.parentNode.insertBefore(hinweis, display.nextSibling);
-        }
-        hinweis.textContent = zusatz ? zusatz.replace(/^ · /, '') : '';
+    if (display) display.textContent = t('draw.calculating');
+    const lauf = ++_comboLauf;
+    const deck = _simulatorDeck.slice();
+    calculateComboChance(deck, _comboTargets).then(erg => {
+        if (!display || !erg || lauf !== _comboLauf) return;
+        display.innerHTML = _comboTabelleHtml(erg, deck);
     });
 }

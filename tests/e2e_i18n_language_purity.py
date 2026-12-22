@@ -448,6 +448,8 @@ def run():
                 'abx.sortAnteil', 'abx.sortMarke', 'abx.normal', 'abx.knopfProxy',
                 // FE-125 (19.12.2026): Name des Reiters ist in beiden Sprachen derselbe
                 'menu.hallOfFame', 'hof.titel',
+                // FE-66/FE-135 (22.12.2026): First, Second und Print sagt die Szene so
+                'draw.first', 'draw.second', 'abx.deckDruck',
             ]);
             for (const key of Object.keys(translations.en)) {
                 if (skip.has(key)) continue;

@@ -896,3 +896,15 @@
 @media (max-width: 640px) {
     .pdb-results-grid { max-height: none; overflow-y: visible; }
 }
+
+/* VP-37: eigene geteilte Links unter „Meine Decks“ */
+.geteilte-links { margin-top: 20px; max-width: 640px; }
+.geteilte-links summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 700; color: var(--ink-2); }
+.geteilte-links summary::before { content: '\25B8'; margin-right: 6px; }
+.geteilte-links[open] summary::before { content: '\25BE'; }
+.geteilte-links p { margin: 0 0 8px; font-size: 14px; color: var(--ink-3); }
+.geteilte-links ul { list-style: none; margin: 0; padding: 0; }
+.geteilte-links li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 0; border-top: 1px solid var(--line); }
+.geteilte-links li span { min-width: 0; overflow-wrap: anywhere; font-weight: 600; }
+.geteilte-links small { display: block; font-size: 12px; font-weight: 400; color: var(--ink-3); }
+.geteilte-links .btn { min-height: 44px; flex: 0 0 auto; }

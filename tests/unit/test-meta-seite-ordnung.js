@@ -266,6 +266,7 @@ describe('oeffneMitDeck: der Wunsch überlebt den Ladevorgang', () => {
             _wunschDeck: '',
             normalize: (s) => String(s || '').toLowerCase().replace(/[’']/g, "'").trim(),
             _onMyDeck: (n) => { gerufen.deck = n; },
+            _gemerktesDeck: () => '',
             _mcIstDeutsch: () => true,
             init: () => {},
         });

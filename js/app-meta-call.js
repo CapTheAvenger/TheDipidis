@@ -10291,7 +10291,7 @@ window.MetaCall = (function () {
       }
       if (e.day2Prob >= 0.20) {
         score += e.day2Prob * 30;
-        reasons.push({ kind: 'day2', value: e.day2Prob });
+        reasons.push({ kind: 'day2', value: e.day2Prob, gemessen: e.day2Gemessen });
       }
       // Predictor 4.6 surface: a fresh underdog regional win is a
       // strong, qualitatively-different signal from labs WR — it's
@@ -13328,7 +13328,8 @@ window.MetaCall = (function () {
             .replace('{trend}', '+' + fmt(r.value, 1))
             .replace('{share}', onlineShareTxt);
         case 'day2':
-          return t('mc.tipReasonDay2')
+          // VP-21: ohne genug Major-Spieler ist die Chance simuliert — das steht dann da.
+          return t(r.gemessen === false ? 'mc.tipReasonDay2Sim' : 'mc.tipReasonDay2')
             .replace('{day2}', fmt(r.value * 100, 1))
             .replace('{share}', onlineShareTxt);
       }

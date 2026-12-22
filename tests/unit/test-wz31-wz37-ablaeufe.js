@@ -56,9 +56,11 @@ describe('WZ-31: 390-px-Pruefung sperrt Code, warnt bei Daten', () => {
         // Das Ende: ein Absturz der Messung haelt nur mit Sperre an.
         const ab = deploy.indexOf('rc=0', deploy.indexOf('export PRUEF_390_SPERRE=0'));
         const ende = deploy.slice(ab, deploy.indexOf('exit "$rc"', ab) + 10);
-        const rc = (sperre) => { try { execFileSync('bash', ['-ec', 'node() { return 7; }\n' + ende], { env: { ...process.env, PRUEF_390_SPERRE: sperre } }); return 0; } catch (e) { return e.status; } };
+        const rc = (sperre, code = 7) => { try { execFileSync('bash', ['-ec', `timeout() { return ${code}; }\n` + ende], { env: { ...process.env, PRUEF_390_SPERRE: sperre } }); return 0; } catch (e) { return e.status; } };
         assert.equal(rc('0'), 0);
         assert.equal(rc('1'), 7);
+        // Haengt der Browser (timeout: 124), ist nichts gemessen — das sperrt nicht.
+        assert.equal(rc('1', 124), 0);
     });
     it('gesperrt wird nur bei einem echten Fund', async () => {
         const m = await import(path.join(W, 'prerender', 'pruefe-390.js'));

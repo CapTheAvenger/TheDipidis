@@ -176,5 +176,5 @@ jobs:
       - name: Teilausfall der Paarungen melden
         if: ${{ steps.paarungen.outputs.rc != '' && steps.paarungen.outputs.rc != '0' }}
         run: |
-          echo "::error::Mindestens ein Major nicht geholt (rc=${{ steps.paarungen.outputs.rc }}), die uebrigen sind gepusht"
+          echo "::error::Mindestens ein Major nicht geholt (rc=${{ steps.paarungen.outputs.rc }}); was geholt wurde, ist gepusht"
           exit 1

@@ -167,24 +167,44 @@ class TestReplikaOhnePaste:
         assert code not in d["_meta"]["ohne_paste_codes"]
         assert d["_meta"]["ohne_paste"] == 3
 
-    def test_team_das_von_der_seite_verschwand_bleibt_bis_zur_frist(self, replika_neu, paste_json):
-        bestand = {"_meta": {"erzeugt_am": "2026-10-02"}, "teams": [
-            {"replica_code": "ALT01", "pokemon": [{"name": "A"}], "zuletzt_gesehen": "2026-10-02"},
-            {"replica_code": "ALT02", "pokemon": [{"name": "B"}], "zuletzt_gesehen": "2026-08-01"},
-            {"replica_code": "ALT03", "pokemon": [{"name": "C"}]},   # ohne Datum: Stand der Datei
-        ]}
-        d = vrr.baue(hole_html=lambda u: replika_neu, hole_paste_fn=lambda pid: paste_json,
-                     mindest=5, bestand=bestand, heute=date(2026, 10, 7))
+    def _lauf(self, html, paste_json, teams, meta=None):
+        bestand = {"_meta": {"erzeugt_am": "2026-10-02", **(meta or {})}, "teams": teams}
+        return vrr.baue(hole_html=lambda u: html, hole_paste_fn=lambda pid: paste_json,
+                        mindest=5, bestand=bestand, heute=date(2026, 12, 22))
+
+    def test_verschwundene_teams_bleiben_bis_zum_formatwechsel(self, replika_neu, paste_json):
+        """SC-26 (Hausi 09.10.2026): das Alter zaehlt nicht, nur der Regelsatz."""
+        html = "<h2>Regulation Set M-C</h2>" + replika_neu
+        d = self._lauf(html, paste_json, [
+            {"replica_code": "ALT01", "pokemon": [{"name": "A"}], "zuletzt_gesehen": "2026-08-01"},
+            {"replica_code": "ALT02", "pokemon": [{"name": "B"}], "zuletzt_gesehen": "2026-12-18",
+             "regelsatz": "M-B"},
+            {"replica_code": "ALT03", "pokemon": [{"name": "C"}], "regelsatz": "M-C"},
+        ])
         codes = {t["replica_code"]: t for t in d["teams"]}
-        assert "ALT01" in codes and codes["ALT01"]["nicht_mehr_auf_quelle"] is True
-        assert "ALT03" in codes
-        assert "ALT02" not in codes, "ueber der Frist von %d Tagen" % vrr.BEHALTEN_TAGE
-        assert d["_meta"]["entfallen_nach_frist"] == 1
+        assert codes["ALT01"]["nicht_mehr_auf_quelle"] is True
+        assert codes["ALT01"]["zuletzt_gesehen"] == "2026-08-01"
+        assert "ALT03" in codes and "ALT02" not in codes
+        assert d["_meta"]["regelsatz"] == "M-C"
+        assert d["_meta"]["entfallen_formatwechsel"] == 1
         assert d["_meta"]["behalten_vom_bestand"] == 2
         assert [t["rank"] for t in d["teams"]] == list(range(1, len(d["teams"]) + 1))
         # Teams, die auf der Seite stehen, kommen VOR denen aus dem Bestand.
         live = [t for t in d["teams"] if not t.get("nicht_mehr_auf_quelle")]
         assert d["teams"][:len(live)] == live
+        assert {t["regelsatz"] for t in d["teams"]} == {"M-C"}
+
+    def test_beim_formatwechsel_faellt_der_alte_regelsatz_weg(self, replika_neu, paste_json):
+        html = "<h2>Regulation Set M-D</h2><h2>Regulation Set M-C</h2>" + replika_neu
+        d = self._lauf(html, paste_json, [{"replica_code": "ALT01", "pokemon": [{"name": "A"}]}],
+                       meta={"regelsatz": "M-C"})
+        assert d["_meta"]["regelsatz"] == "M-D"
+        assert "ALT01" not in {t["replica_code"] for t in d["teams"]}
+
+    def test_ohne_lesbaren_regelsatz_faellt_nichts_weg(self, replika_neu, paste_json):
+        d = self._lauf(replika_neu, paste_json, [{"replica_code": "ALT01", "pokemon": [{"name": "A"}]}],
+                       meta={"regelsatz": "M-C"})
+        assert "ALT01" in {t["replica_code"] for t in d["teams"]}
 
 
 # ── 4. main(): rot nur, wenn es wirklich nichts zu behalten gibt ─────

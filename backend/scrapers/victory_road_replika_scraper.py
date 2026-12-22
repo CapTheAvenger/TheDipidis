@@ -13,7 +13,8 @@ kommt, soll es sehen koennen.
 STAND 07.10.2026: Die Seite hat ihre Sammlung getauscht — 56 Eintraege mit
 Code, aber nur 4 mit vrpastes-Link. Eintraege ohne lesbare Teamliste stehen
 nur als Code in `_meta.ohne_paste_codes`; Teams, die von der Seite
-verschwinden, bleiben BEHALTEN_TAGE Tage im Bestand (`nicht_mehr_auf_quelle`).
+verschwinden, bleiben bis zum Formatwechsel im Bestand (`nicht_mehr_auf_quelle`,
+SC-26 / Festlegung Hausi 09.10.2026).
 Eine Seite ohne Paste-Links macht den Lauf NICHT rot — siehe `baue()`.
 
 AUSGELASSEN werden die Eintraege ohne Code. Es sind alte Teams aus
@@ -31,7 +32,7 @@ import logging
 import os
 import re
 import sys
-from datetime import date, timedelta
+from datetime import date
 from typing import Dict, List, Optional
 
 _SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -139,13 +140,22 @@ def lies_sammlung(html: str, nur_mit_paste: bool = True) -> List[Dict]:
     return raus
 
 
-# So lange bleibt ein Team im Bestand, nachdem es von Victory Roads Seite
-# verschwunden ist. Am 07.10.2026 hat die Seite ihre Sammlung getauscht:
-# von 84 gespeicherten Teams standen noch 4 dort. Ohne Frist waeren 80
-# Teams von einem Tag auf den anderen weg gewesen; ohne Ende bliebe jedes
-# Team fuer immer. Die Frist ist eine ENTSCHEIDUNG, keine Messung — wie
-# lange ein Replika-Code im Spiel gueltig bleibt, ist NICHT GEPRUEFT.
-BEHALTEN_TAGE = 28
+# WIE LANGE EIN VERSCHWUNDENES TEAM BLEIBT (SC-26, Hausi 09.10.2026: bis zum
+# Formatwechsel). Vorher galt eine Frist von 28 Tagen; am 20.11.2026 fielen
+# damit 80 von 86 Teams mitten im laufenden Regelsatz weg. Welcher Regelsatz
+# laeuft, sagt die Seite selbst: ihre erste Ueberschrift "Regulation Set M-C".
+# Ist sie nicht lesbar, faellt nichts weg.
+REGELSATZ = re.compile(r"Regulation\s+Set\s+([A-Z]+-[A-Z0-9]+)", re.I)
+
+
+def lies_regelsatz(html: str) -> str:
+    """Der laufende Regelsatz laut Seite, z. B. "M-C" — oder ""."""
+    from bs4 import BeautifulSoup
+    for h in BeautifulSoup(html, "html.parser").find_all(["h1", "h2", "h3", "h4"]):
+        m = REGELSATZ.search(" ".join(h.get_text(" ").split()))
+        if m:
+            return m.group(1).upper()
+    return ""
 
 
 def lade_bestand(pfad: str) -> Dict:
@@ -196,7 +206,8 @@ def baue(hole_html=safe_fetch_html, hole_paste_fn=hole_paste,
     damit die Luecke benannt und datiert ist.
     """
     heute = heute or date.today()
-    alle = lies_sammlung(hole_html(QUELLE_URL), nur_mit_paste=False)
+    html = hole_html(QUELLE_URL)
+    alle = lies_sammlung(html, nur_mit_paste=False)
     if len(alle) < mindest:
         raise RuntimeError(
             "Die Replika-Sammlung gibt nur %d Eintraege mit Code her "
@@ -206,7 +217,9 @@ def baue(hole_html=safe_fetch_html, hole_paste_fn=hole_paste,
     bestand = bestand or {}
     bekannt = {t["replica_code"]: t for t in bestand.get("teams", [])
                if t.get("replica_code")}
-    stand = (bestand.get("_meta") or {}).get("erzeugt_am")
+    alt_meta = bestand.get("_meta") or {}
+    stand = alt_meta.get("erzeugt_am")
+    regelsatz = lies_regelsatz(html) or alt_meta.get("regelsatz") or ""
     live_codes = {e["replica_code"] for e in alle}
 
     teams, ohne_paste = [], []
@@ -223,6 +236,8 @@ def baue(hole_html=safe_fetch_html, hole_paste_fn=hole_paste,
             ohne_paste.append(e["replica_code"])
             continue
         team["zuletzt_gesehen"] = heute.isoformat()
+        if regelsatz:
+            team["regelsatz"] = regelsatz
         team.pop("nicht_mehr_auf_quelle", None)
         teams.append(team)
 
@@ -230,15 +245,15 @@ def baue(hole_html=safe_fetch_html, hole_paste_fn=hole_paste,
     for code, t in bekannt.items():
         if code in live_codes:
             continue
-        gesehen = t.get("zuletzt_gesehen") or stand
-        try:
-            alter = (heute - date.fromisoformat(gesehen)).days
-        except (TypeError, ValueError):
-            alter = 0     # ohne Datum: nicht stillschweigend wegwerfen
-        if alter <= BEHALTEN_TAGE:
+        # Ohne Angabe gilt das Team als aus dem zuletzt gespeicherten
+        # Regelsatz; ist auch der unbekannt, bleibt es (nicht still wegwerfen).
+        seins = t.get("regelsatz") or alt_meta.get("regelsatz") or regelsatz
+        if seins == regelsatz:
             t2 = dict(t)
-            t2["zuletzt_gesehen"] = gesehen or heute.isoformat()
+            t2["zuletzt_gesehen"] = t.get("zuletzt_gesehen") or stand or heute.isoformat()
             t2["nicht_mehr_auf_quelle"] = True
+            if seins:
+                t2["regelsatz"] = seins
             behalten.append(t2)
         else:
             entfallen += 1
@@ -256,8 +271,8 @@ def baue(hole_html=safe_fetch_html, hole_paste_fn=hole_paste,
             "team_count": len(teams),
             "davon_auf_der_seite": live_n,
             "behalten_vom_bestand": len(behalten),
-            "entfallen_nach_frist": entfallen,
-            "behalten_tage": BEHALTEN_TAGE,
+            "regelsatz": regelsatz,
+            "entfallen_formatwechsel": entfallen,
             "ohne_paste": len(ohne_paste),
             "ohne_paste_codes": ohne_paste,
             "ohne_paste_stand": heute.isoformat(),
@@ -284,9 +299,9 @@ def main() -> int:
         return behalte_bestand(ziel, str(e), trocken=args.dry_run)
     m = daten["_meta"]
     logger.info("%d Eintraege mit Code, %d Teams (%d auf der Seite, %d behalten, "
-                "%d nach Frist entfallen), %d ohne Paste",
+                "%d nach Formatwechsel entfallen), %d ohne Paste",
                 m["eintraege_mit_code"], m["team_count"], m["davon_auf_der_seite"],
-                m["behalten_vom_bestand"], m["entfallen_nach_frist"], m["ohne_paste"])
+                m["behalten_vom_bestand"], m["entfallen_formatwechsel"], m["ohne_paste"])
     if m["ohne_paste"]:
         print("::warning::Victory Road Replika: %d von %d Eintraegen mit Code haben keine "
               "lesbare Teamliste (kein vrpastes-Link) und stehen nur als Code in "

@@ -7,7 +7,7 @@ japanische Format, und der Schrumpf-Waechter hielt danach die Rotation fest.
    die "M<n>" erwarten, brachen ab. Jetzt dreht nur eine JP-Erweiterung.
 2. Der Schrumpf-Waechter setzte die von der Rotation geleerten Dateien
    zurueck — er haette es bei jeder Rotation getan, wochenlang. Ebenso die
-   Victory-Road-Replika (80 Teams nach der 28-Tage-Frist entfallen). Beides
+   Victory-Road-Replika (80 Teams auf einmal entfallen). Beides
    ist jetzt erlaubt, aber nur, wenn der Lauf selbst den Grund belegt.
 3. Das Tor gibt die Fehlerzeilen als Hinweis aus, nicht nur den Dateinamen.
 
@@ -116,7 +116,7 @@ def _baum(tmp_path):
     teams = [{"replica_code": f"C{i}", "pokemon": ["x"] * 30,
               "zuletzt_gesehen": "2026-10-02"} for i in range(86)]
     (b / "data" / "victory_road_replika_teams.json").write_text(json.dumps(
-        {"_meta": {"team_count": 86, "entfallen_nach_frist": 0}, "teams": teams}))
+        {"_meta": {"team_count": 86, "entfallen_formatwechsel": 0}, "teams": teams}))
     git(b, "init", "-q", "-b", "main")
     git(b, "config", "user.email", "t@t")
     git(b, "config", "user.name", "t")
@@ -216,7 +216,7 @@ def _vr(b, bleiben, entfallen, team_count=None):
     d = json.loads(vr.read_text())
     d["teams"] = d["teams"][:bleiben]
     d["_meta"] = {"team_count": bleiben if team_count is None else team_count,
-                  "entfallen_nach_frist": entfallen}
+                  "entfallen_formatwechsel": entfallen}
     vr.write_text(json.dumps(d))
 
 
@@ -225,7 +225,7 @@ def test_die_frist_erklaert_den_schwund(tmp_path):
     _vr(b, 6, 80)
     aus = _waechter(b)
     assert "WARNUNG: data/victory_road_replika_teams.json" in aus, aus
-    assert "28-Tage-Frist" in aus
+    assert "Formatwechsel im Replika-Scraper" in aus
     assert len(json.loads((b / "data" / "victory_road_replika_teams.json")
                           .read_text())["teams"]) == 6
 

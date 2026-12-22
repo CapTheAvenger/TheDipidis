@@ -64,11 +64,11 @@ DARF_SCHRUMPFEN = {
 #     geaendert hat. Ohne diese Ausnahme hielte der Waechter nach jeder
 #     Rotation die alten Daten fest, bis das neue Format die Haelfte des
 #     alten Umfangs erreicht — Wochen.
-#  2. VICTORY-ROAD-FRIST. Der Replika-Scraper wirft Teams, die laenger als
-#     28 Tage nicht mehr auf der Seite stehen, hinaus und zaehlt sie in
-#     _meta.entfallen_nach_frist. Am 20.11. fielen so 80 von 86 Teams
-#     (zuletzt gesehen 02.10.). Erlaubt nur, wenn die gezaehlten Abgaenge
-#     den Schwund vollstaendig erklaeren.
+#  2. VICTORY-ROAD-FORMATWECHSEL. Der Replika-Scraper wirft beim Wechsel des
+#     Regelsatzes die Teams des alten hinaus und zaehlt sie in
+#     _meta.entfallen_formatwechsel (SC-26; bis 22.12.2026 eine Frist von
+#     28 Tagen). Erlaubt nur, wenn die gezaehlten Abgaenge den Schwund
+#     vollstaendig erklaeren.
 ROTATION_SCHLUESSEL = (
     (("city_league_analysis", "sources", "city_league", "start_date"),
      ("CITY_LEAGUE_ROTATION_DATEIEN", "CITY_LEAGUE_ROTATION_MERKLISTEN")),
@@ -131,11 +131,11 @@ def laufregel(basis, f):
         try:
             a, n = _json_aus(basis, f), _json_aus(None, f)
             ma, mn = a.get("_meta") or {}, n.get("_meta") or {}
-            weg = int(mn.get("entfallen_nach_frist") or 0)
+            weg = int(mn.get("entfallen_formatwechsel") or 0)
             vorher, nachher = len(a.get("teams") or []), len(n.get("teams") or [])
             if weg > 0 and nachher == int(mn.get("team_count") or -1) \
                     and vorher - nachher <= weg:
-                return (f"28-Tage-Frist des Replika-Scrapers: {weg} Teams "
+                return (f"Formatwechsel im Replika-Scraper: {weg} Teams "
                         f"entfallen, {vorher} -> {nachher}")
         except Exception:  # noqa: BLE001
             pass

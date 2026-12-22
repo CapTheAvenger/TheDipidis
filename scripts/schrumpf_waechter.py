@@ -213,6 +213,16 @@ def zuruecksetzen(basis, dateien):
             stand_nachziehen(basis, dateien)
         except Exception as e:  # noqa: BLE001
             print(f"::warning::schrumpf_waechter: data_stand.json nicht nachgezogen ({e})")
+        # WZ-67 (Pruefagent 22.12.2026): das Lueckeninventar ist aus den
+        # Daten abgeleitet. Geht eine seiner Quellen zurueck, passt es nicht
+        # mehr — tor_vor_dem_push.sh nimmt es danach als "neu erzeugt" in den
+        # Commit, also hier wirklich neu erzeugen (wie tor_rollback nach
+        # jedem Umschalten, SC-29).
+        try:
+            from tor_rollback import luecken_neu  # noqa: PLC0415
+            luecken_neu()
+        except Exception as e:  # noqa: BLE001
+            print(f"::warning::schrumpf_waechter: datenluecken.json nicht neu erzeugt ({e})")
 
 
 def main():

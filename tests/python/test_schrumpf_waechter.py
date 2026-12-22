@@ -122,6 +122,28 @@ def test_das_lueckeninventar_darf_schrumpfen(tmp_path):
     assert "WARNUNG: data/datenluecken.json" in aus and "erlaubt: WZ-67" in aus, aus
 
 
+def test_geht_eine_quelle_zurueck_wird_das_inventar_neu_erzeugt(tmp_path):
+    """WZ-67, Pruefagent 22.12.2026: der Waechter setzte die Quelle zurueck,
+    das daraus gerechnete Inventar blieb auf dem Stand des Laufs — dann ist
+    test_datenluecken.py rot, und tor_vor_dem_push.sh committet es trotzdem
+    als "neu erzeugt"."""
+    b = _baum(tmp_path)
+    (b / "scripts" / "datenluecken.py").write_text(
+        "import json\nn = len(json.load(open('data/gross.json')))\n"
+        "json.dump({'n': n}, open('data/datenluecken.json', 'w'))\n")
+    (b / "data" / "datenluecken.json").write_text(json.dumps({"n": 2000}))
+    git(b, "add", "-A")
+    git(b, "commit", "-qm", "inventar")
+    (b / "data" / "gross.json").write_text(json.dumps(list(range(700))))   # STOPP
+    (b / "data" / "datenluecken.json").write_text(json.dumps({"n": 700}))  # wie der Lauf es baute
+    rc, aus = _tor(b)
+    assert rc == 0, aus
+    assert "STOPP: data/gross.json" in aus, aus
+    assert len(json.loads((b / "data" / "gross.json").read_text())) == 2000
+    assert json.loads((b / "data" / "datenluecken.json").read_text()) == {"n": 2000}, \
+        "das Inventar passt nicht zur zurueckgesetzten Quelle"
+
+
 def test_die_familie_geht_mit_zurueck(tmp_path):
     b = _baum(tmp_path)
     (b / "data" / "champions_usage.json").write_text(json.dumps(list(range(2000))))

@@ -1184,12 +1184,19 @@
     let _allSpecies = [];           // species present across teams (for the picker)
     let _speciesCounts = new Map(); // species → number of teams running it
 
-    function normSpecies(s) { return String(s || '').trim().toLowerCase(); }
+    // UI-177 (22.12.2026): derselbe Artschluessel wie unter „Erfolg" — Mega
+    // zaehlt zur Grundart. Vorher verglich „Neueste" die Namen woertlich, und
+    // „Charizard" fand kein Team, das ihn als „Charizard-Mega-Y" fuehrt.
+    function normSpecies(s) {
+        const TE = window.ChampionsTeamerfolg;
+        return TE ? TE.artSchluessel(s) : String(s || '').trim().toLowerCase();
+    }
 
     function allSpeciesFrom(teams) {
-        const seen = new Map();  // norm → display name
+        const seen = new Map();  // Artschluessel → Anzeigename (die Grundart)
+        const TE = window.ChampionsTeamerfolg;
         teams.forEach(t => (t.pokemon || []).forEach(p => {
-            const nm = (p.name || '').trim();
+            const nm = TE ? TE.ohneMega(p.name) : (p.name || '').trim();
             if (nm) seen.set(normSpecies(nm), nm);
         }));
         return [...seen.values()].sort((a, b) => a.localeCompare(b));

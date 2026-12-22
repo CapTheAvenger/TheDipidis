@@ -27,6 +27,22 @@ describe('DA-21: Ersatz fuer fehlende Mega-Icons', () => {
         b.dataset = a.dataset; // Markierung bleibt am Element
         assert.strictEqual(lauf('https://x/golisopod.png', true).style.display, 'none');
     });
+    it('SC-71: auch „-mega-z" faellt auf die Grundform zurueck', () => {
+        assert.strictEqual(lauf('https://x/garchomp-mega-z.png').src, 'https://x/garchomp.png');
+        assert.strictEqual(lauf('https://x/yanmega.png').style.display, 'none');
+    });
+    it('der Icon-Pruefer im Wochenlauf kennt denselben Ersatz', () => {
+        const slugs = ['golurk-mega', 'garchomp-mega-z', 'charizard-mega-x', 'yanmega', 'meganium', 'foo'];
+        const py = require('child_process').execFileSync('python3', ['-c',
+            'import sys,json; sys.path.insert(0,"scripts"); import pruefe_archetyp_icons as p; '
+            + 'print(json.dumps([p.grundform(s) for s in json.loads(sys.argv[1])]))', JSON.stringify(slugs)],
+            { cwd: path.join(__dirname, '..', '..'), encoding: 'utf8' });
+        const js = slugs.map((s) => {
+            const e = lauf(`https://x/${s}.png`);
+            return e.style.display === 'none' ? null : e.src.slice('https://x/'.length, -'.png'.length);
+        });
+        assert.deepStrictEqual(JSON.parse(py), js);
+    });
     it('versteckt ein anderes fehlendes Bild sofort', () => {
         assert.strictEqual(lauf('https://x/foo.png').style.display, 'none');
     });

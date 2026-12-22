@@ -17,7 +17,9 @@
   // DA-21 (01.10.2026): fuer "golisopod-mega" gibt es auf dem Limitless-CDN
   // kein Bild (live gemessen), fuer "golisopod" schon. Faellt ein "-mega"-Bild
   // aus, wird einmal die Grundform versucht, sonst versteckt sich das Bild.
-  const ICON_FEHLER = "if(!this.dataset.fb&&/-mega\\.png$/.test(this.src)){this.dataset.fb=1;this.src=this.src.replace('-mega.png','.png')}else{this.style.display='none'}";
+  // SC-71 (22.12.2026): dasselbe fuer "-mega-z" — "garchomp-mega-z" und
+  // "absol-mega-z" fehlen auf dem CDN, "lucario-mega-z" laedt (in Chrome gemessen).
+  const ICON_FEHLER = "if(!this.dataset.fb&&/-mega(-[a-z])?\\.png$/.test(this.src)){this.dataset.fb=1;this.src=this.src.replace(/-mega(-[a-z])?\\.png$/,'.png')}else{this.style.display='none'}";
 
   const DATA_URL = 'data/archetype_icons.json';
 

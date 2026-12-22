@@ -44,4 +44,18 @@ def test_steht_im_pr_ablauf_mit_ganzer_historie():
     s = y["jobs"]["cross-surface"]["steps"]
     lauf = [x for x in s if str(x.get("run", "")).startswith("python3 scripts/pruefe_data_stand_pr.py")]
     assert len(lauf) == 1 and "pull_request" in lauf[0]["if"]
-    assert s[0]["with"]["fetch-depth"] == "${{ github.event_name == 'pull_request' && 0 || 1 }}"
+    assert _tiefe(s[0]["with"]["fetch-depth"], "pull_request") == 0
+    assert _tiefe(s[0]["with"]["fetch-depth"], "push") == 1
+
+
+def _tiefe(ausdruck, ereignis):
+    """Wertet „a (==|!=) 'x' && w || s“ wie GitHub aus: 0 gilt als falsch."""
+    import re
+    m = re.fullmatch(r"\$\{\{ github\.event_name (==|!=) '(\w+)' && (\d+) \|\| (\d+) \}\}", ausdruck)
+    assert m, ausdruck
+    trifft = (ereignis == m[2]) == (m[1] == "==")
+    return (trifft and int(m[3])) or int(m[4])
+
+
+def test_die_auswertung_kennt_die_null_falle():
+    assert _tiefe("${{ github.event_name == 'pull_request' && 0 || 1 }}", "pull_request") == 1

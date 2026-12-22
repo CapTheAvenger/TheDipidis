@@ -79,3 +79,32 @@ describe('Office-Bot: Erledigtes verschwindet sofort (Hausi 22.12.)', () => {
         assert.equal(L.nachrichtEreignis({ message_id: 42, text: 'so' }, 't').message_id, 42);
     });
 });
+
+describe('Bot-Speicher: Firestore startet unter der festgeschriebenen firebase-admin-Fassung (OF-12)', () => {
+    const fs = require('fs');
+    const BOT = path.join(__dirname, '..', '..', 'bot');
+    it('store.js nimmt die Einzelpakete, nicht den Sammelnamen', () => {
+        const code = fs.readFileSync(path.join(BOT, 'src', 'store.js'), 'utf8')
+            .replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:])\/\/[^\n]*/g, '$1');
+        assert.match(code, /from 'firebase-admin\/app'/);
+        assert.match(code, /from 'firebase-admin\/firestore'/);
+        assert.doesNotMatch(code, /from 'firebase-admin'|\badmin\./);
+    });
+    it('ausgefuehrt: mit einem Wegwerf-Schluessel ist die Persistenz an', (t) => {
+        if (!fs.existsSync(path.join(BOT, 'node_modules', 'firebase-admin'))) return t.skip('bot/node_modules fehlt (npm ci in bot/)');
+        const { generateKeyPairSync } = require('crypto');
+        const { execFileSync } = require('child_process');
+        const { privateKey } = generateKeyPairSync('rsa', {
+            modulusLength: 2048,
+            privateKeyEncoding: { type: 'pkcs8', format: 'pem' },
+            publicKeyEncoding: { type: 'spki', format: 'pem' },
+        });
+        const aus = execFileSync(process.execPath, ['--input-type=module', '-e',
+            "const s = await import('./src/store.js'); console.log('AN=' + s.persistenceEnabled()); process.exit(0);"], {
+            cwd: BOT, encoding: 'utf8',
+            env: { ...process.env, FIREBASE_SERVICE_ACCOUNT: JSON.stringify({ type: 'service_account',
+                project_id: 'zz-test', client_email: 'zz@zz-test.iam.gserviceaccount.com', private_key: privateKey }) },
+        });
+        assert.match(aus, /AN=true/);
+    });
+});

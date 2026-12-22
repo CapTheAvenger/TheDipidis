@@ -1,6 +1,6 @@
 {
   "name": "thedipidis-bot",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Telegram bot for thedipidis.app — fetches pre-rendered Meta Call snapshots + deck builder views",
   "private": true,
   "type": "module",

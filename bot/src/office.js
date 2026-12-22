@@ -56,10 +56,19 @@ export async function abholen() {
     const aus = speicher.splice(0, speicher.length);
     const db = firestore();
     if (db) {
-        const snap = await db.collection('office_events').where('abgeholt', '==', false).get();
-        const batch = db.batch();
-        snap.forEach((d) => { aus.push(d.data()); batch.update(d.ref, { abgeholt: true }); });
-        if (!snap.empty) await batch.commit();
+        // Faellt Firestore aus, gehen die Ereignisse aus dem Speicher trotzdem raus:
+        // sie sind oben schon entnommen und waeren sonst verloren.
+        try {
+            const snap = await db.collection('office_events').where('abgeholt', '==', false).get();
+            const batch = db.batch();
+            const neu = [];
+            snap.forEach((d) => { neu.push(d.data()); batch.update(d.ref, { abgeholt: true }); });
+            if (!snap.empty) await batch.commit();
+            aus.push(...neu);
+        } catch (err) {
+            console.warn('[office] Firestore lesen fehlgeschlagen:', err?.message || err);
+            if (!aus.length) throw err;
+        }
     }
     return aus.sort((a, b) => String(a.zeit).localeCompare(String(b.zeit)));
 }

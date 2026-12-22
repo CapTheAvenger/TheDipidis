@@ -15,7 +15,12 @@
  * atomically via arrayUnion / arrayRemove.
  */
 
-import admin from 'firebase-admin';
+// OF-12 (22.12.2026): firebase-admin 14 liefert die alten Sammelnamen
+// (admin.apps, admin.credential, admin.firestore) im ES-Modul nicht mehr mit —
+// `admin.apps.length` warf „Cannot read properties of undefined", die
+// Persistenz blieb still aus. Deshalb die Einzelpakete.
+import { cert, getApps, initializeApp } from 'firebase-admin/app';
+import { FieldValue, getFirestore } from 'firebase-admin/firestore';
 
 let _db = null;
 let _initTried = false;
@@ -31,10 +36,8 @@ function db() {
     }
     try {
         const creds = JSON.parse(raw);
-        if (!admin.apps.length) {
-            admin.initializeApp({ credential: admin.credential.cert(creds) });
-        }
-        _db = admin.firestore();
+        if (!getApps().length) initializeApp({ credential: cert(creds) });
+        _db = getFirestore();
         // Prefer the REST transport so firebase-admin doesn't pull in the heavy
         // gRPC stack — meaningful RAM saved on the 512 MB Render Free box. Guarded
         // because the setting only exists on newer SDKs.
@@ -80,7 +83,7 @@ export async function persistGrant(userId) {
     const ref = doc();
     if (!ref) return;
     try {
-        await ref.set({ granted: admin.firestore.FieldValue.arrayUnion(String(userId)) }, { merge: true });
+        await ref.set({ granted: FieldValue.arrayUnion(String(userId)) }, { merge: true });
     } catch (err) {
         console.warn('[store] persistGrant failed:', err?.message || err);
     }
@@ -90,7 +93,7 @@ export async function persistRevoke(userId) {
     const ref = doc();
     if (!ref) return;
     try {
-        await ref.set({ granted: admin.firestore.FieldValue.arrayRemove(String(userId)) }, { merge: true });
+        await ref.set({ granted: FieldValue.arrayRemove(String(userId)) }, { merge: true });
     } catch (err) {
         console.warn('[store] persistRevoke failed:', err?.message || err);
     }

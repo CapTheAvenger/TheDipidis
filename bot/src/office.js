@@ -17,7 +17,7 @@
  */
 import { Telegraf } from 'telegraf';
 import { firestore } from './store.js';
-import { nachrichtEreignis, statusKnopf, uhrzeit, zerlege } from './office-logik.js';
+import { loeschIds, nachrichtEreignis, statusKnopf, uhrzeit, zerlege } from './office-logik.js';
 
 const TOKEN = process.env.OFFICE_BOT_TOKEN || '';
 const CHAT = String(process.env.OFFICE_CHAT_ID || '');
@@ -25,6 +25,21 @@ const KEY = process.env.OFFICE_API_KEY || '';
 
 const speicher = [];          // Rückfall ohne Firestore
 let korrekturFuer = null;     // Teil, zu dem die nächste Nachricht gehört
+let offen = null;             // { von, bis, frage } der offenen ✏️-Korrektur: verschwindet mit der Antwort
+
+// Erledigtes sofort aus dem Chat nehmen (Hausi 22.12.: „das muss sofort passieren“).
+// true, wenn Telegram das Löschen bestätigt hat.
+async function loesche(telegram, bloecke) {
+    let ok = true;
+    for (const ids of bloecke) {
+        if (!ids.length) continue;
+        try { await telegram.callApi('deleteMessages', { chat_id: CHAT, message_ids: ids }); } catch (err) {
+            ok = false;
+            console.warn('[office] löschen fehlgeschlagen:', err?.description || err?.message || err);
+        }
+    }
+    return ok;
+}
 
 async function merke(ereignis) {
     const e = { ...ereignis, zeit: new Date().toISOString(), abgeholt: false };
@@ -68,22 +83,35 @@ export function mountOffice(app, webhookBase) {
         // Zuordnung VOR dem ersten await: die naechste Nachricht kann eintreffen,
         // waehrend die Telegram-Aufrufe unten noch laufen.
         korrekturFuer = z.wahl === 'fix' ? z.teil : null;
-        await merke({ art: 'entscheidung', teil: z.teil, status: z.wahl === 'ok' ? 'ok' : 'korrektur', message_id: ctx.callbackQuery.message?.message_id || null });
+        const knopf = ctx.callbackQuery.message?.message_id || null;
+        offen = z.wahl === 'fix' ? { von: z.von || knopf, bis: knopf, frage: null } : null;
+        await merke({ art: 'entscheidung', teil: z.teil, status: z.wahl === 'ok' ? 'ok' : 'korrektur', message_id: knopf, von: z.von || null });
         await ctx.answerCbQuery(z.wahl === 'ok' ? 'Freigabe angekommen ✅' : 'Korrektur notiert ✏️').catch(() => {});
-        await ctx.editMessageReplyMarkup(statusKnopf(z.wahl, zeit)).catch(() => {});
-        if (z.wahl === 'fix') {
-            await ctx.reply(`✏️ Was soll an „${z.teil}“ anders sein? Schreib oder sprich es einfach hier – es geht direkt ans Team.`, {
-                reply_markup: { force_reply: true, input_field_placeholder: 'Deine Korrektur …' },
-            }).catch(() => {});
+        if (z.wahl === 'ok') {
+            // ✅: Bilder und Knopf-Nachricht verschwinden sofort; klappt das nicht, bleibt der Statusknopf.
+            if (!(await loesche(ctx.telegram, loeschIds(z.von, knopf)))) await ctx.editMessageReplyMarkup(statusKnopf('ok', zeit)).catch(() => {});
+            return;
         }
+        await ctx.editMessageReplyMarkup(statusKnopf(z.wahl, zeit)).catch(() => {});
+        const frage = await ctx.reply(`✏️ Was soll an „${z.teil}“ anders sein? Schreib oder sprich es einfach hier – es geht direkt ans Team.`, {
+            reply_markup: { force_reply: true, input_field_placeholder: 'Deine Korrektur …' },
+        }).catch(() => null);
+        if (offen && frage) offen.frage = frage.message_id;
     });
 
     bot.on('message', async (ctx) => {
         const e = nachrichtEreignis(ctx.message || {}, korrekturFuer);
         if (!e) return;
+        const zuLoeschen = e.fuer && offen ? offen : null;
         korrekturFuer = null;
+        offen = null;
         await merke(e);
-        await ctx.reply(e.fuer ? `📥 Angekommen – Korrektur zu „${e.fuer}“ ist beim Team.` : '📥 Angekommen – ist beim Team.').catch(() => {});
+        const q = await ctx.reply(e.fuer ? `📥 Angekommen – Korrektur zu „${e.fuer}“ ist beim Team.` : '📥 Angekommen – ist beim Team.').catch(() => null);
+        if (zuLoeschen) {
+            // ✏️ erledigt: Bilder, Knopf, Frage und Hausis Antwort sofort weg; die Quittung nach 4 s.
+            await loesche(ctx.telegram, loeschIds(zuLoeschen.von, zuLoeschen.bis, [zuLoeschen.frage, e.message_id]));
+            if (q) setTimeout(() => { loesche(ctx.telegram, loeschIds(null, null, [q.message_id])); }, 4000);
+        }
     });
 
     const pfad = '/office/hook/' + bot.secretPathComponent();

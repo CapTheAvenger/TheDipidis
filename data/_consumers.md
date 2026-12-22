@@ -621,3 +621,22 @@ Papierzeilen weiterhin Zahlen fuehren und die Online-Zeilen Namen (eine
 Vermischung INNERHALB einer Herkunft waere der Befund), dass eine
 Ueberschneidung mit den Labs-Werten nur ueber Online-Zeilen zustande kommt,
 und dass der Namensverbund weiterhin die grosse Mehrheit trifft.
+
+## Paarungen je Spieler fuer Majors (SC-76, 22.12.2026)
+
+Dateien: `major_paarungen_<META>.csv`, je Format eine, ab TEF-DLR. Quelle:
+labs.limitlesstcg.com (`/pairings` je Runde und `/standings`), geschrieben von
+`backend/scrapers/labs_paarungen_scraper.py` im Wochenlauf.
+
+Je Spiel **zwei Zeilen**, eine aus Sicht jedes Spielers. `ergebnis` ist `W`, `L`
+oder `T` aus Sicht von `player_name`. Freilos: `W` ohne Gegner; verspaetet
+gemeldet: `L` ohne Gegner.
+
+| Verbund | ueber |
+| --- | --- |
+| Decklisten (`tournament_decklists_per_player_*`) | `tournament_id`, `player_name`, `place` |
+| `player_continuity.csv` | `tournament_id`, `player_id` |
+
+Ein Turnier steht ganz in der Datei oder gar nicht: vor dem Schreiben muss die
+Bilanz aus den Paarungen je Spieler zu den Standings passen (hoechstens 2 % der
+Spieler duerfen abweichen, z. B. nach einer Korrektur der Turnierleitung).

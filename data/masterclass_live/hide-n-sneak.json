@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "erzeugt_am": "2026-12-22T08:02:21Z",
+  "erzeugt_am": "2026-12-23T03:45:17Z",
   "id": "hide-n-sneak",
   "quelle": "data/ (Turnierdaten), erzeugt von scripts/masterclass_zahlen_nachziehen.py und scripts/masterclass_listen_nachziehen.py"
  },
@@ -8,11 +8,11 @@
   "deck": "dhelmise-pbl",
   "gegner": [
    {
-    "anteil": "9,13",
+    "anteil": "9,06",
     "name": "Dragapult",
     "online": [
-     105,
-     93,
+     106,
+     96,
      2
     ],
     "slug": "dragapult-ex",
@@ -23,7 +23,7 @@
     ]
    },
    {
-    "anteil": "6,46",
+    "anteil": "6,41",
     "name": "Mega Rayquaza",
     "online": [
      39,
@@ -38,11 +38,11 @@
     ]
    },
    {
-    "anteil": "6,23",
+    "anteil": "6,22",
     "name": "Basic Box",
     "online": [
      37,
-     73,
+     74,
      3
     ],
     "slug": "basic-box-m",
@@ -53,7 +53,7 @@
     ]
    },
    {
-    "anteil": "4,80",
+    "anteil": "4,78",
     "name": "N's Zoroark",
     "online": [
      35,
@@ -68,11 +68,11 @@
     ]
    },
    {
-    "anteil": "4,66",
+    "anteil": "4,63",
     "name": "Slowking",
     "online": [
-     54,
-     43,
+     55,
+     44,
      1
     ],
     "slug": "slowking-scr",
@@ -86,7 +86,7 @@
     "anteil": "4,54",
     "name": "Mega Excadrill",
     "online": [
-     36,
+     38,
      61,
      1
     ],
@@ -98,11 +98,11 @@
     ]
    },
    {
-    "anteil": "4,29",
+    "anteil": "4,26",
     "name": "Ogerpon Meganium Hydrapple",
     "online": [
-     41,
-     62,
+     42,
+     63,
      0
     ],
     "slug": "ogerpon-meganium-hydrapple",
@@ -113,10 +113,10 @@
     ]
    },
    {
-    "anteil": "3,38",
+    "anteil": "3,40",
     "name": "Alakazam Dudunsparce",
     "online": [
-     34,
+     36,
      37,
      0
     ],
@@ -128,7 +128,7 @@
     ]
    },
    {
-    "anteil": "3,11",
+    "anteil": "3,07",
     "name": "Talonflame Dusknoir",
     "online": [
      20,
@@ -158,7 +158,7 @@
     ]
    },
    {
-    "anteil": "2,40",
+    "anteil": "2,36",
     "name": "Crustle",
     "online": [
      22,
@@ -174,6 +174,21 @@
    },
    {
     "anteil": "2,36",
+    "name": "Lucario Hariyama",
+    "online": [
+     52,
+     11,
+     0
+    ],
+    "slug": "lucario-hariyama",
+    "vor_ort": [
+     32,
+     1,
+     5
+    ]
+   },
+   {
+    "anteil": "2,35",
     "name": "Mega Lucario",
     "online": [
      51,
@@ -188,33 +203,18 @@
     ]
    },
    {
-    "anteil": "2,26",
-    "name": "Lucario Hariyama",
+    "anteil": "2,04",
+    "name": "Mega Venusaur",
     "online": [
-     51,
-     11,
+     17,
+     25,
      0
     ],
-    "slug": "lucario-hariyama",
+    "slug": "mega-venusaur-ex",
     "vor_ort": [
-     32,
-     1,
-     5
-    ]
-   },
-   {
-    "anteil": "1,98",
-    "name": "Festival Lead",
-    "online": [
-     25,
-     26,
-     1
-    ],
-    "slug": "festival-lead",
-    "vor_ort": [
-     20,
-     19,
-     8
+     3,
+     5,
+     3
     ]
    },
    {
@@ -233,18 +233,18 @@
     ]
    },
    {
-    "anteil": "1,95",
-    "name": "Mega Venusaur",
+    "anteil": "1,97",
+    "name": "Festival Lead",
     "online": [
-     17,
-     24,
-     0
+     25,
+     26,
+     1
     ],
-    "slug": "mega-venusaur-ex",
+    "slug": "festival-lead",
     "vor_ort": [
-     3,
-     5,
-     3
+     20,
+     19,
+     8
     ]
    },
    {
@@ -263,7 +263,7 @@
     ]
    },
    {
-    "anteil": "1,72",
+    "anteil": "1,73",
     "name": "Greninja",
     "online": [
      28,
@@ -278,7 +278,7 @@
     ]
    },
    {
-    "anteil": "1,61",
+    "anteil": "1,60",
     "name": "Lopunny Dudunsparce",
     "online": [
      14,
@@ -293,7 +293,7 @@
     ]
    },
    {
-    "anteil": "1,49",
+    "anteil": "1,48",
     "name": "Cynthia's Garchomp",
     "online": [
      11,
@@ -308,7 +308,7 @@
     ]
    },
    {
-    "anteil": "1,42",
+    "anteil": "1,43",
     "name": "Ethan's Typhlosion",
     "online": [
      20,
@@ -323,7 +323,7 @@
     ]
    },
    {
-    "anteil": "1,39",
+    "anteil": "1,38",
     "name": "Dragapult Dusknoir",
     "online": [
      20,
@@ -338,11 +338,11 @@
     ]
    },
    {
-    "anteil": "1,24",
+    "anteil": "1,27",
     "name": "Mega Greninja",
     "online": [
      11,
-     22,
+     23,
      0
     ],
     "slug": "mega-greninja-ex",
@@ -353,7 +353,7 @@
     ]
    },
    {
-    "anteil": "1,23",
+    "anteil": "1,22",
     "name": "Sharpedo Toxtricity",
     "online": [
      4,
@@ -368,7 +368,7 @@
     ]
    },
    {
-    "anteil": "0,92",
+    "anteil": "0,91",
     "name": "Toucannon",
     "online": [
      12,
@@ -383,7 +383,7 @@
     ]
    },
    {
-    "anteil": "0,91",
+    "anteil": "0,90",
     "name": "Mega Golisopod",
     "online": [
      7,
@@ -413,7 +413,7 @@
     ]
    },
    {
-    "anteil": "0,73",
+    "anteil": "0,72",
     "name": "Grimmsnarl Froslass",
     "online": [
      2,
@@ -443,22 +443,7 @@
     ]
    },
    {
-    "anteil": "0,60",
-    "name": "Mega Charizard Y",
-    "online": [
-     6,
-     6,
-     0
-    ],
-    "slug": "mega-charizard-y-ex",
-    "vor_ort": [
-     2,
-     5,
-     1
-    ]
-   },
-   {
-    "anteil": "0,60",
+    "anteil": "0,61",
     "name": "Mega Starmie",
     "online": [
      3,
@@ -469,6 +454,21 @@
     "vor_ort": [
      2,
      3,
+     1
+    ]
+   },
+   {
+    "anteil": "0,59",
+    "name": "Mega Charizard Y",
+    "online": [
+     7,
+     6,
+     0
+    ],
+    "slug": "mega-charizard-y-ex",
+    "vor_ort": [
+     2,
+     5,
      1
     ]
    },
@@ -488,7 +488,7 @@
     ]
    },
    {
-    "anteil": "0,53",
+    "anteil": "0,55",
     "name": "Lopunny Dusknoir",
     "online": [
      7,
@@ -503,7 +503,7 @@
     ]
    },
    {
-    "anteil": "0,52",
+    "anteil": "0,51",
     "name": "Iron Thorns",
     "online": [
      6,
@@ -519,6 +519,21 @@
    },
    {
     "anteil": "0,50",
+    "name": "Raging Bolt Ogerpon",
+    "online": [
+     6,
+     5,
+     0
+    ],
+    "slug": "raging-bolt-ogerpon",
+    "vor_ort": [
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "anteil": "0,49",
     "name": "Mega Malamar",
     "online": [
      7,
@@ -533,7 +548,7 @@
     ]
    },
    {
-    "anteil": "0,49",
+    "anteil": "0,48",
     "name": "Manectric Eelektrik",
     "online": [
      4,
@@ -548,7 +563,7 @@
     ]
    },
    {
-    "anteil": "0,49",
+    "anteil": "0,48",
     "name": "Ogerpon Meganium Arboliva",
     "online": [
      4,
@@ -560,21 +575,6 @@
      1,
      4,
      5
-    ]
-   },
-   {
-    "anteil": "0,49",
-    "name": "Raging Bolt Ogerpon",
-    "online": [
-     5,
-     5,
-     0
-    ],
-    "slug": "raging-bolt-ogerpon",
-    "vor_ort": [
-     3,
-     3,
-     3
     ]
    },
    {
@@ -593,7 +593,22 @@
     ]
    },
    {
-    "anteil": "0,46",
+    "anteil": "0,47",
+    "name": "Ceruledge",
+    "online": [
+     2,
+     2,
+     0
+    ],
+    "slug": "ceruledge-ex",
+    "vor_ort": [
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "anteil": "0,45",
     "name": "Seaking Festival Lead",
     "online": [
      8,
@@ -608,22 +623,22 @@
     ]
    },
    {
-    "anteil": "0,45",
-    "name": "Ceruledge",
+    "anteil": "0,43",
+    "name": "Starmie Froslass",
     "online": [
-     2,
-     1,
+     3,
+     6,
      0
     ],
-    "slug": "ceruledge-ex",
+    "slug": "starmie-froslass",
     "vor_ort": [
-     2,
-     3,
+     1,
+     4,
      1
     ]
    },
    {
-    "anteil": "0,43",
+    "anteil": "0,42",
     "name": "Igglybuff",
     "online": [
      8,
@@ -639,21 +654,6 @@
    },
    {
     "anteil": "0,40",
-    "name": "Starmie Froslass",
-    "online": [
-     3,
-     5,
-     0
-    ],
-    "slug": "starmie-froslass",
-    "vor_ort": [
-     1,
-     4,
-     1
-    ]
-   },
-   {
-    "anteil": "0,39",
     "name": "Okidogi Barbaracle",
     "online": [
      5,
@@ -699,6 +699,36 @@
    },
    {
     "anteil": "0,35",
+    "name": "Mega Chandelure",
+    "online": [
+     4,
+     2,
+     0
+    ],
+    "slug": "mega-chandelure-ex",
+    "vor_ort": [
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "anteil": "0,34",
+    "name": "Absol Audino",
+    "online": [
+     3,
+     3,
+     0
+    ],
+    "slug": "mega-absol-mega-audino",
+    "vor_ort": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "anteil": "0,34",
     "name": "Mew Box",
     "online": [
      3,
@@ -709,6 +739,21 @@
     "vor_ort": [
      7,
      4,
+     0
+    ]
+   },
+   {
+    "anteil": "0,34",
+    "name": "Mega Camerupt",
+    "online": [
+     2,
+     5,
+     0
+    ],
+    "slug": "mega-camerupt-ex",
+    "vor_ort": [
+     1,
+     0,
      0
     ]
    },
@@ -728,52 +773,7 @@
     ]
    },
    {
-    "anteil": "0,33",
-    "name": "Mega Chandelure",
-    "online": [
-     4,
-     2,
-     0
-    ],
-    "slug": "mega-chandelure-ex",
-    "vor_ort": [
-     3,
-     1,
-     0
-    ]
-   },
-   {
-    "anteil": "0,33",
-    "name": "Absol Audino",
-    "online": [
-     3,
-     3,
-     0
-    ],
-    "slug": "mega-absol-mega-audino",
-    "vor_ort": [
-     0,
-     1,
-     0
-    ]
-   },
-   {
     "anteil": "0,31",
-    "name": "Mega Camerupt",
-    "online": [
-     2,
-     5,
-     0
-    ],
-    "slug": "mega-camerupt-ex",
-    "vor_ort": [
-     1,
-     0,
-     0
-    ]
-   },
-   {
-    "anteil": "0,30",
     "name": "Hop's Trevenant",
     "online": [
      3,
@@ -848,7 +848,7 @@
     ]
    },
    {
-    "anteil": "0,22",
+    "anteil": "0,21",
     "name": "Gengar",
     "online": [
      1,
@@ -859,6 +859,36 @@
     "vor_ort": [
      0,
      0,
+     0
+    ]
+   },
+   {
+    "anteil": "0,19",
+    "name": "Joltik Box",
+    "online": [
+     7,
+     2,
+     0
+    ],
+    "slug": "joltik-box",
+    "vor_ort": [
+     2,
+     0,
+     3
+    ]
+   },
+   {
+    "anteil": "0,19",
+    "name": "Mega Darkrai",
+    "online": [
+     1,
+     1,
+     0
+    ],
+    "slug": "mega-darkrai-ex",
+    "vor_ort": [
+     0,
+     1,
      0
     ]
    },
@@ -879,6 +909,21 @@
    },
    {
     "anteil": "0,18",
+    "name": "Hop's Zacian",
+    "online": [
+     2,
+     1,
+     0
+    ],
+    "slug": "hop-zacian",
+    "vor_ort": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "anteil": "0,18",
     "name": "Hydreigon",
     "online": [
      2,
@@ -893,47 +938,17 @@
     ]
    },
    {
-    "anteil": "0,18",
-    "name": "Mega Darkrai",
-    "online": [
-     1,
-     1,
-     0
-    ],
-    "slug": "mega-darkrai-ex",
-    "vor_ort": [
-     0,
-     1,
-     0
-    ]
-   },
-   {
-    "anteil": "0,18",
-    "name": "Joltik Box",
-    "online": [
-     7,
-     2,
-     0
-    ],
-    "slug": "joltik-box",
-    "vor_ort": [
-     2,
-     0,
-     3
-    ]
-   },
-   {
     "anteil": "0,17",
-    "name": "Hop's Zacian",
+    "name": "Mega Absol Box",
     "online": [
+     0,
      2,
-     1,
      0
     ],
-    "slug": "hop-zacian",
+    "slug": "mega-absol-box",
     "vor_ort": [
      0,
-     1,
+     0,
      0
     ]
    },
@@ -953,7 +968,7 @@
     ]
    },
    {
-    "anteil": "0,17",
+    "anteil": "0,16",
     "name": "Mega Manectric",
     "online": [
      0,
@@ -969,21 +984,6 @@
    },
    {
     "anteil": "0,16",
-    "name": "Mega Absol Box",
-    "online": [
-     0,
-     2,
-     0
-    ],
-    "slug": "mega-absol-box",
-    "vor_ort": [
-     0,
-     0,
-     0
-    ]
-   },
-   {
-    "anteil": "0,15",
     "name": "Doublade",
     "online": [
      4,
@@ -998,7 +998,7 @@
     ]
    },
    {
-    "anteil": "0,15",
+    "anteil": "0,16",
     "name": "Mega Abomasnow",
     "online": [
      0,
@@ -1058,6 +1058,36 @@
     ]
    },
    {
+    "anteil": "0,13",
+    "name": "Decidueye",
+    "online": [
+     1,
+     0,
+     0
+    ],
+    "slug": "decidueye-ex",
+    "vor_ort": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "anteil": "0,13",
+    "name": "Mega Lopunny",
+    "online": [
+     3,
+     2,
+     0
+    ],
+    "slug": "mega-lopunny-ex",
+    "vor_ort": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
     "anteil": "0,12",
     "name": "Froslass Dudunsparce",
     "online": [
@@ -1068,21 +1098,6 @@
     "slug": "mega-froslass-dudunsparce",
     "vor_ort": [
      1,
-     0,
-     0
-    ]
-   },
-   {
-    "anteil": "0,12",
-    "name": "Mega Lopunny",
-    "online": [
-     3,
-     2,
-     0
-    ],
-    "slug": "mega-lopunny-ex",
-    "vor_ort": [
-     0,
      0,
      0
     ]
@@ -1148,31 +1163,16 @@
     ]
    },
    {
-    "anteil": "0,11",
-    "name": "Decidueye",
-    "online": [
-     1,
-     0,
-     0
-    ],
-    "slug": "decidueye-ex",
-    "vor_ort": [
-     0,
-     0,
-     0
-    ]
-   },
-   {
     "anteil": "0,10",
-    "name": "Lillie's Clefairy",
+    "name": "Flareon",
     "online": [
      0,
      1,
      0
     ],
-    "slug": "lillie-clefairy",
+    "slug": "flareon-ex",
     "vor_ort": [
-     0,
+     1,
      0,
      0
     ]
@@ -1193,29 +1193,14 @@
     ]
    },
    {
-    "anteil": "0,09",
-    "name": "Flareon",
+    "anteil": "0,10",
+    "name": "Lillie's Clefairy",
     "online": [
      0,
      1,
      0
     ],
-    "slug": "flareon-ex",
-    "vor_ort": [
-     1,
-     0,
-     0
-    ]
-   },
-   {
-    "anteil": "0,09",
-    "name": "Raging Bolt",
-    "online": [
-     1,
-     0,
-     0
-    ],
-    "slug": "raging-bolt-ex",
+    "slug": "lillie-clefairy",
     "vor_ort": [
      0,
      0,
@@ -1238,7 +1223,22 @@
     ]
    },
    {
-    "anteil": "0,08",
+    "anteil": "0,09",
+    "name": "Raging Bolt",
+    "online": [
+     1,
+     0,
+     0
+    ],
+    "slug": "raging-bolt-ex",
+    "vor_ort": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "anteil": "0,07",
     "name": "Blaziken",
     "online": [
      0,
@@ -1268,7 +1268,22 @@
     ]
    },
    {
-    "anteil": "0,07",
+    "anteil": "0,06",
+    "name": "Archaludon Dudunsparce",
+    "online": [
+     0,
+     0,
+     0
+    ],
+    "slug": "archaludon-dudunsparce",
+    "vor_ort": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "anteil": "0,06",
     "name": "Eelektrik",
     "online": [
      0,
@@ -1284,15 +1299,30 @@
    },
    {
     "anteil": "0,06",
-    "name": "Archaludon Dudunsparce",
+    "name": "Dragapult Froslass",
     "online": [
+     1,
+     1,
+     0
+    ],
+    "slug": "dragapult-froslass",
+    "vor_ort": [
      0,
      0,
      0
+    ]
+   },
+   {
+    "anteil": "0,06",
+    "name": "Mega Gengar",
+    "online": [
+     0,
+     2,
+     0
     ],
-    "slug": "archaludon-dudunsparce",
+    "slug": "mega-gengar-ex",
     "vor_ort": [
-     1,
+     0,
      0,
      0
     ]
@@ -1314,13 +1344,13 @@
    },
    {
     "anteil": "0,05",
-    "name": "Mega Gengar",
+    "name": "Dragapult Alakazam",
     "online": [
      0,
-     2,
+     3,
      0
     ],
-    "slug": "mega-gengar-ex",
+    "slug": "dragapult-alakazam",
     "vor_ort": [
      0,
      0,
@@ -1344,36 +1374,6 @@
    },
    {
     "anteil": "0,05",
-    "name": "Dragapult Alakazam",
-    "online": [
-     0,
-     3,
-     0
-    ],
-    "slug": "dragapult-alakazam",
-    "vor_ort": [
-     0,
-     0,
-     0
-    ]
-   },
-   {
-    "anteil": "0,05",
-    "name": "Dragapult Froslass",
-    "online": [
-     1,
-     1,
-     0
-    ],
-    "slug": "dragapult-froslass",
-    "vor_ort": [
-     0,
-     0,
-     0
-    ]
-   },
-   {
-    "anteil": "0,05",
     "name": "Misty's Gyarados",
     "online": [
      2,
@@ -1388,7 +1388,7 @@
     ]
    },
    {
-    "anteil": "0,04",
+    "anteil": "0,05",
     "name": "Tapu Koko Spread",
     "online": [
      0,
@@ -1501,6 +1501,21 @@
      0
     ],
     "slug": "greninja-froslass",
+    "vor_ort": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "anteil": "0,02",
+    "name": "Meowscarada",
+    "online": [
+     1,
+     0,
+     0
+    ],
+    "slug": "meowscarada-ex",
     "vor_ort": [
      0,
      0,
@@ -2127,29 +2142,29 @@
   ],
   "name": "Dhelmise",
   "online": {
-   "anteil": "2,53",
+   "anteil": "2,48",
    "anteil14": "2,56",
    "bilanz": [
-    1040,
-    1223,
+    1051,
+    1233,
     12
    ],
-   "bis": "21.12.2026",
+   "bis": "22.12.2026",
    "fenster14": "08.12.–22.12.2026",
    "format": "TEF–DLR",
-   "kurz_anteil": "2,70",
+   "kurz_anteil": "2,36",
    "kurz_bilanz": [
-    237,
-    247,
+    220,
+    227,
     5
    ],
-   "kurz_listen": 99,
-   "kurz_turniere": 23,
-   "kurz_von": "15.12.2026",
-   "listen": 466,
+   "kurz_listen": 89,
+   "kurz_turniere": 24,
+   "kurz_von": "16.12.2026",
+   "listen": 469,
    "seit": "06.11.2026",
    "trend14": "-0,02",
-   "turniere": 113
+   "turniere": 117
   },
   "vor_ort": {
    "format": "TEF–DLR",

@@ -1,17 +1,17 @@
 {
   "_meta": {
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "window_days": 14,
-    "window_start": "2026-12-08",
-    "window_end": "2026-12-22",
+    "window_start": "2026-12-09",
+    "window_end": "2026-12-23",
     "window_applies_to": "the recency pool only. The corpus is that pool UNION the rank-selected top teams, which carry no date bound — so samples outside this window are expected, not a defect. For what the file actually covers, read content_from / content_to.",
     "content_from": "2026-12-03",
     "content_to": "2026-12-19",
     "samples_outside_window": 96,
-    "team_count": 120,
-    "teams_with_samples": 120,
-    "sample_count": 720,
-    "species_count": 114,
+    "team_count": 115,
+    "teams_with_samples": 115,
+    "sample_count": 690,
+    "species_count": 112,
     "source": "VGCPastes Champions M-A spreadsheet (gid=791705272)"
   },
   "samples": [
@@ -3334,48 +3334,6 @@
       "replica": "J4U22L3EL9"
     },
     {
-      "species": "Raichu",
-      "evs": "32 HP / 14 Def / 6 SpD / 14 Spe",
-      "nature": "Timid",
-      "date": "8 Dec 2026",
-      "replica": "J71RJ9N7D8"
-    },
-    {
-      "species": "Staraptor",
-      "evs": "29 HP / 1 Atk / 2 Def / 2 SpD / 32 Spe",
-      "nature": "Jolly",
-      "date": "8 Dec 2026",
-      "replica": "J71RJ9N7D8"
-    },
-    {
-      "species": "Dondozo",
-      "evs": "16 HP / 10 Atk / 16 SpD / 24 Spe",
-      "nature": "Adamant",
-      "date": "8 Dec 2026",
-      "replica": "J71RJ9N7D8"
-    },
-    {
-      "species": "Glimmora",
-      "evs": "31 HP / 1 Def / 1 SpA / 1 SpD / 32 Spe",
-      "nature": "Timid",
-      "date": "8 Dec 2026",
-      "replica": "J71RJ9N7D8"
-    },
-    {
-      "species": "Tatsugiri",
-      "evs": "2 Def / 32 SpA / 32 Spe",
-      "nature": "Timid",
-      "date": "8 Dec 2026",
-      "replica": "J71RJ9N7D8"
-    },
-    {
-      "species": "Heatran",
-      "evs": "3 HP / 31 SpA / 32 Spe",
-      "nature": "Modest",
-      "date": "8 Dec 2026",
-      "replica": "J71RJ9N7D8"
-    },
-    {
       "species": "Pelipper",
       "evs": "32 HP / 5 SpA / 19 SpD / 10 Spe",
       "nature": "Modest",
@@ -4804,48 +4762,6 @@
       "replica": "LP594PV8S3"
     },
     {
-      "species": "Zangoose",
-      "evs": "13 HP / 32 Atk / 3 Def / 8 SpD / 10 Spe",
-      "nature": "Adamant",
-      "date": "8 Dec 2026",
-      "replica": "5QBF937RED"
-    },
-    {
-      "species": "Sneasler",
-      "evs": "24 HP / 10 Atk / 15 SpD / 17 Spe",
-      "nature": "Jolly",
-      "date": "8 Dec 2026",
-      "replica": "5QBF937RED"
-    },
-    {
-      "species": "Talonflame",
-      "evs": "2 HP / 32 SpA / 32 Spe",
-      "nature": "Modest",
-      "date": "8 Dec 2026",
-      "replica": "5QBF937RED"
-    },
-    {
-      "species": "Farigiraf",
-      "evs": "5 HP / 32 Def / 29 SpD",
-      "nature": "Relaxed",
-      "date": "8 Dec 2026",
-      "replica": "5QBF937RED"
-    },
-    {
-      "species": "Sylveon",
-      "evs": "19 HP / 32 Def / 10 SpA / 5 Spe",
-      "nature": "Modest",
-      "date": "8 Dec 2026",
-      "replica": "5QBF937RED"
-    },
-    {
-      "species": "Regidrago",
-      "evs": "6 Def / 32 SpA / 28 Spe",
-      "nature": "Modest",
-      "date": "8 Dec 2026",
-      "replica": "5QBF937RED"
-    },
-    {
       "species": "Incineroar",
       "evs": "31 HP / 20 Def / 7 SpD / 8 Spe",
       "nature": "Careful",
@@ -4928,132 +4844,6 @@
       "nature": "Timid",
       "date": "9 Dec 2026",
       "replica": "REA2QA1XL6"
-    },
-    {
-      "species": "Raichu",
-      "evs": "32 HP / 10 Def / 24 Spe",
-      "nature": "Timid",
-      "date": "8 Dec 2026",
-      "replica": "C8PHW0KSX1"
-    },
-    {
-      "species": "Rillaboom",
-      "evs": "32 HP / 25 Atk / 9 Spe",
-      "nature": "Adamant",
-      "date": "8 Dec 2026",
-      "replica": "C8PHW0KSX1"
-    },
-    {
-      "species": "Kingambit",
-      "evs": "32 HP / 32 Atk / 1 Def / 1 Spe",
-      "nature": "Adamant",
-      "date": "8 Dec 2026",
-      "replica": "C8PHW0KSX1"
-    },
-    {
-      "species": "Heatran",
-      "evs": "27 HP / 24 Def / 15 SpD",
-      "nature": "Bold",
-      "date": "8 Dec 2026",
-      "replica": "C8PHW0KSX1"
-    },
-    {
-      "species": "Ninetales-Alola",
-      "evs": "32 HP / 5 Def / 29 Spe",
-      "nature": "Timid",
-      "date": "8 Dec 2026",
-      "replica": "C8PHW0KSX1"
-    },
-    {
-      "species": "Basculegion",
-      "evs": "32 Atk / 7 Def / 27 Spe",
-      "nature": "Jolly",
-      "date": "8 Dec 2026",
-      "replica": "C8PHW0KSX1"
-    },
-    {
-      "species": "Zangoose",
-      "evs": "27 HP / 31 Atk / 6 Def / 2 SpD",
-      "nature": "Brave",
-      "date": "8 Dec 2026",
-      "replica": "VCAYWC0AVD"
-    },
-    {
-      "species": "Primarina",
-      "evs": "28 HP / 24 Def / 14 SpA",
-      "nature": "Modest",
-      "date": "8 Dec 2026",
-      "replica": "VCAYWC0AVD"
-    },
-    {
-      "species": "Farigiraf",
-      "evs": "29 HP / 16 Def / 21 SpD",
-      "nature": "Sassy",
-      "date": "8 Dec 2026",
-      "replica": "VCAYWC0AVD"
-    },
-    {
-      "species": "Rillaboom",
-      "evs": "32 HP / 15 Atk / 1 Def / 18 SpD",
-      "nature": "Adamant",
-      "date": "8 Dec 2026",
-      "replica": "VCAYWC0AVD"
-    },
-    {
-      "species": "Ampharos",
-      "evs": "32 HP / 9 Def / 25 SpA",
-      "nature": "Quiet",
-      "date": "8 Dec 2026",
-      "replica": "VCAYWC0AVD"
-    },
-    {
-      "species": "Incineroar",
-      "evs": "32 HP / 25 Atk / 8 Def / 1 Spe",
-      "nature": "Adamant",
-      "date": "8 Dec 2026",
-      "replica": "VCAYWC0AVD"
-    },
-    {
-      "species": "Regigigas",
-      "evs": "32 HP / 1 Def / 32 SpA / 1 SpD",
-      "nature": "Modest",
-      "date": "8 Dec 2026",
-      "replica": "7YVJ4WB5TD"
-    },
-    {
-      "species": "Farigiraf",
-      "evs": "32 HP / 20 SpA / 14 SpD",
-      "nature": "Quiet",
-      "date": "8 Dec 2026",
-      "replica": "7YVJ4WB5TD"
-    },
-    {
-      "species": "Basculegion",
-      "evs": "2 HP / 32 Atk / 32 Spe",
-      "nature": "Adamant",
-      "date": "8 Dec 2026",
-      "replica": "7YVJ4WB5TD"
-    },
-    {
-      "species": "Regidrago",
-      "evs": "32 HP / 1 Def / 32 SpA / 1 SpD",
-      "nature": "Quiet",
-      "date": "8 Dec 2026",
-      "replica": "7YVJ4WB5TD"
-    },
-    {
-      "species": "Rillaboom",
-      "evs": "32 HP / 32 Atk / 2 SpD",
-      "nature": "Brave",
-      "date": "8 Dec 2026",
-      "replica": "7YVJ4WB5TD"
-    },
-    {
-      "species": "Camerupt",
-      "evs": "32 HP / 2 Def / 32 SpA",
-      "nature": "Quiet",
-      "date": "8 Dec 2026",
-      "replica": "7YVJ4WB5TD"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "erzeugt": "2026-12-22T12:12:37Z",
+  "erzeugt": "2026-12-23T04:05:51Z",
   "erzeuger": "scripts/datenluecken.py",
   "anzahl": 0,
   "jeKlasse": {},
@@ -35,7 +35,9 @@
    }
   },
   "zweck": "Eingelesen vom Admin-Bereich (#admin). Nur Bestandsaufnahme — dieses Skript aendert keine Daten.",
-  "nichtGemessen": []
+  "nichtGemessen": [
+   "kartentyp"
+  ]
  },
  "luecken": []
 }

@@ -83,6 +83,7 @@ sys.path.insert(0, ROOT)
 
 # Zeilenzerlegung und Feldpositionen teilen sich beide Reparaturen.
 from scripts.repariere_ace_spec import (  # noqa: E402
+    schreibe,
     dateien_mit_spalte, felder, lies,
 )
 
@@ -178,8 +179,7 @@ def main() -> int:
         gesamt["offen"] += offen
 
         if args.schreiben and geaendert:
-            with open(pfad, "w", encoding="utf-8", newline="") as f:
-                f.write("".join(neu))
+            schreibe(pfad, "".join(neu))   # auch kompakte .txt (SC-78)
             # Nachpruefung: nur set_number und card_identifier duerfen abweichen.
             _, tr2, namen2, zeilen2 = lies(pfad)
             erlaubt = {i_num} | ({i_ident} if i_ident is not None else set())

@@ -470,3 +470,20 @@ def test_der_offline_vorrat_fuehrt_die_kompakten_listen():
     m = _modul()
     vorrat = {f['path'] for f in g.build_data_manifest(DATA, 'x')['files']}
     assert {os.path.basename(p) for p in m.pfade(DATA)} <= vorrat
+
+
+def test_die_nummernreparatur_schreibt_einen_kompakten_auszug_kompakt(tmp_path, monkeypatch):
+    """Abnahme SC-78, Runde 2: sie schrieb CSV-Text in die .txt."""
+    import sys
+    if WURZEL not in sys.path:
+        sys.path.insert(0, WURZEL)
+    from scripts import repariere_set_nummern as rsn
+    m = _modul()
+    p = str(tmp_path / m.dateiname('TEF-30C_2026-10'))
+    m.datei_schreiben(p, KOPF, [dict(z, set_number='128?x=1') for z in KNIFFLIG])
+    monkeypatch.setattr(rsn, 'dateien_mit_spalte', lambda *a, **k: [p])
+    monkeypatch.setattr(sys, 'argv', ['x', '--schreiben'])
+    rsn.main()
+    zeilen = list(m.zeilen_aus_datei(p))
+    assert len(zeilen) == len(KNIFFLIG)
+    assert {z['set_number'] for z in zeilen} == {'128'}

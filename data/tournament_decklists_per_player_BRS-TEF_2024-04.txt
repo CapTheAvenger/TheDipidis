@@ -964,3 +964,4 @@ d		419	Regional São Paulo – Limitless	2024-04-20	BRS-TEF	115	Paulo Lona	Chari
 d		419	Regional São Paulo – Limitless	2024-04-20	BRS-TEF	116	Rodrigo Da Silva Paranhas	Future Iron Hands	11206	0	0	0	papier		2026-12-20T00:31:07.015699+00:00	113:4 68:3 114:3 115:1 107:4 13:4 15:2 14:2 116:4 117:4 41:2 22:1 23:1 95:1 25:1 24:1 118:4 119:2 144:1 75:13 63:2
 d		419	Regional São Paulo – Limitless	2024-04-20	BRS-TEF	117	Erick Fava dos Reis Figueiredo Dias	Charizard Pidgeot	11207	0	0	0	papier		2026-12-20T00:31:07.015699+00:00	0:2 1:1 120:1 2:1 3:3 4:2 5:2 6:1 7:1 8:1 10:1 12:1 9:1 11:1 193:1 13:3 14:3 15:2 16:1 18:1 57:1 20:4 21:4 19:4 22:2 23:1 24:1 44:1 26:1 25:1 28:1 27:1 76:1 30:1 31:6
 d		419	Regional São Paulo – Limitless	2024-04-20	BRS-TEF	118	Andre Porto	Roaring Moon	11208	0	0	0	papier		2026-12-20T00:31:07.015699+00:00	79:4 32:2 36:1 177:1 115:1 37:4 15:2 38:1 23:4 21:4 40:4 80:4 81:4 94:3 41:2 25:1 44:1 22:1 45:2 46:2 83:2 47:10
+E	18070

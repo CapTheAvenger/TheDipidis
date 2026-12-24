@@ -133,6 +133,7 @@ sys.path.insert(0, ROOT)
 # Die Regel selbst steht in backend/core/ace_spec_regel.py, damit der
 # Scraper und diese Reparatur nicht auseinander laufen koennen.
 from backend.core.ace_spec_regel import entscheide, lade_ace_liste  # noqa: E402
+from scripts import per_player_auszuege as ppa  # noqa: E402
 
 SPALTE = "is_ace_spec"
 
@@ -200,13 +201,28 @@ def dateien_mit_spalte(ordner=None):
             kopf = f.readline()
         if SPALTE in kopf:
             aus.append(pfad)
+    # SC-78: die Decklisten je Spieler liegen kompakt als .txt.
+    aus += [p for p in ppa.pfade(ordner) if ppa.ist_kompakt(p) and SPALTE in ppa.spalten_von(p)]
     return aus
+
+
+def als_csv_text(pfad, text):
+    """Ein kompakter Auszug (SC-78) als der CSV-Text, der er vorher war."""
+    return ppa.csv_aus_text(text) if ppa.ist_kompakt(pfad) else text
+
+
+def schreibe(pfad, text):
+    if ppa.ist_kompakt(pfad):
+        ppa.csv_text_schreiben(pfad, text)
+        return
+    with open(pfad, "w", encoding="utf-8", newline="") as f:
+        f.write(text)
 
 
 def lies(pfad):
     """(kopfzeile_ohne_ende, trenner, spaltennamen, zeilen_mit_ende)"""
     with open(pfad, encoding="utf-8", newline="") as f:
-        text = f.read()
+        text = als_csv_text(pfad, f.read())
     zeilen = zerlege_zeilen(text)
     if not zeilen:
         return "", ";", [], []
@@ -321,8 +337,7 @@ def main() -> int:
 
         if args.schreiben and aenderungen:
             text_neu = "".join(neu)
-            with open(pfad, "w", encoding="utf-8", newline="") as f:
-                f.write(text_neu)
+            schreibe(pfad, text_neu)
             # Nachpruefung: nur diese eine Spalte darf sich unterscheiden.
             _, tr2, namen2, zeilen2 = lies(pfad)
             if namen2 != namen or len(zeilen2) != len(zeilen):

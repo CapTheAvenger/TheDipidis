@@ -259,13 +259,13 @@ def head_csv_rows(path: str, repo_root: str) -> int:
             return -1
         text = res.stdout.decode('utf-8', errors='replace')
         if ppa.ist_kompakt(path):
-            return ppa.anzahl_in_text(text)
+            return ppa.anzahl_in_text(text)      # ValueError unten: kein Vergleich
         zeilen = text.count(chr(10))
         # Kopfzeile abziehen; eine Datei ohne abschliessenden Zeilenumbruch
         # zaehlt eine Zeile weniger, das faellt bei der 10-%-Grenze nicht
         # ins Gewicht.
         return max(0, zeilen - 1)
-    except (subprocess.SubprocessError, OSError):
+    except (subprocess.SubprocessError, OSError, ValueError):
         return -1
 
 
@@ -296,8 +296,7 @@ def count_csv_rows(path: str) -> int:
     """Count non-header rows in `path`. Returns -1 on read error."""
     try:
         if ppa.ist_kompakt(path):
-            ppa.spalten_von(path)      # ohne Kennung: kaputt, nicht leer
-            return ppa.zeilen_in_datei(path)
+            return ppa.zeilen_in_datei(path)   # kaputt oder abgeschnitten: ValueError
         with open(path, 'r', encoding='utf-8-sig', newline='') as f:
             # csv.reader handles any delimiter without sniffing — we
             # only care about row count, not field count

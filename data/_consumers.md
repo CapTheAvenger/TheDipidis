@@ -574,6 +574,7 @@ dieselbe CSV Byte fuer Byte.
     S <alle Spalten in der Reihenfolge der CSV>
     K <Kartenspalten>    k <Werte>                      Karte 0, 1, 2 …
     D <Deckspalten>      d <Werte> <Nr:Anzahl Nr:Anzahl …>
+    E <Zahl der Kartenzeilen>   fehlt sie, ist die Datei abgeschnitten
 
 Trenner ist der Tabulator; Tabulator, Zeilenumbruch und `\` im Wert stehen als
 `\t`, `\n`, `\r`, `\\`. Wer weiter CSV braucht, entpackt:

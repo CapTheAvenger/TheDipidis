@@ -9,6 +9,7 @@
  *   S <alle Spalten in der Reihenfolge der CSV>
  *   K <Kartenspalten>      danach: k <Werte>   = Karte 0, 1, 2 …
  *   D <Deckspalten>        danach: d <Werte> <Nr:Anzahl Nr:Anzahl …>
+ *   E <Zahl der Kartenzeilen>   Schlusszeile; fehlt sie, ist die Datei abgeschnitten
  *
  * Getrennt wird mit Tabulator; \t, \n, \r und \ im Wert sind maskiert. Der Weg
  * CSV -> kompakt -> CSV ist verlustfrei, samt Reihenfolge. Geschrieben wird nur
@@ -33,6 +34,8 @@
         const kopf = { spalten: null, karte: null, deck: null };
         const karten = [];
         let von = 0;
+        let n = 0;
+        let soll = null;
         let erste = true;
         while (von < text.length) {
             let bis = text.indexOf('\n', von);
@@ -47,7 +50,9 @@
             if (!zeile) continue;
             const f = zeile.split('\t');
             const art = f.shift();
+            if (soll !== null) throw new Error('Zeilen hinter der Schlusszeile');
             if (art === 'd') {
+                if (!kopf.karte || !kopf.deck) throw new Error('Kopfzeilen fehlen');
                 const paare = f.pop();
                 const liste = paare ? paare.split(' ').map((p) => {
                     const i = p.indexOf(':');
@@ -55,14 +60,17 @@
                     if (!karte) throw new Error('Karte ' + p + ' fehlt im Auszug');
                     return [karte, p.slice(i + 1)];
                 }) : [];
+                n += liste.length;
                 jeDeck(f.map(klar), liste, kopf);
             } else if (art === 'k') karten.push(f.map(klar));
             else if (art === 'S') kopf.spalten = f;
             else if (art === 'K') kopf.karte = f;
             else if (art === 'D') kopf.deck = f;
+            else if (art === 'E') soll = +f[0];
             else throw new Error('unbekannte Zeilenart ' + art);
         }
         if (erste || !kopf.spalten) throw new Error('leerer Decklisten-Auszug');
+        if (soll !== n) throw new Error('Decklisten-Auszug abgeschnitten: ' + n + ' Zeilen gelesen, Schlusszeile sagt ' + soll);
         return kopf;
     }
 

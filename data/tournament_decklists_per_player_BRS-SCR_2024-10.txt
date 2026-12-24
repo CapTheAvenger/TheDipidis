@@ -595,3 +595,4 @@ k	Salvatore	TEF 160	TEF	160	Supporter	No	seite
 d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	115	François Frualdo	Banette Dusknoir	13482				papier		2026-12-20T00:53:08.658954+00:00	185:4 186:2 187:1 2:4 49:1 3:3 8:1 52:1 29:1 142:1 66:1 10:4 11:2 260:1 15:4 18:4 17:4 14:3 16:3 23:2 87:1 41:1 22:1 33:1 21:1 42:3 73:5
 k	Koraidon	TEF 119	TEF	119	Basic	No	seite
 d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	116	Vinnie Schelfhaut	Ancient Box	13483				papier		2026-12-20T00:53:08.658954+00:00	208:4 203:4 261:3 30:1 236:1 207:1 32:4 237:4 252:1 13:1 33:4 14:3 17:3 34:3 22:3 56:2 38:1 40:1 18:1 86:1 87:1 113:4 42:3 92:6
+E	9326

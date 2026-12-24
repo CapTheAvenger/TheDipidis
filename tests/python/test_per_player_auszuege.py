@@ -344,3 +344,129 @@ def test_im_repo_liest_niemand_einen_auszug_als_csv():
                         if muster.search(z) and not z.lstrip().startswith(('#', '//', '*', '/*')):
                             treffer.append(f'{os.path.relpath(p, WURZEL)}:{nr}')
     assert treffer == [], treffer
+
+
+def _kompakt(tmp_path, m):
+    p = str(tmp_path / m.dateiname('TEF-30C_2026-10'))
+    m.datei_schreiben(p, KOPF, KNIFFLIG)
+    return p, open(p, encoding='utf-8', newline='').read()
+
+
+def test_jeder_schnitt_und_jede_fremde_datei_faellt_auf(tmp_path):
+    m = _modul()
+    p, ganz = _kompakt(tmp_path, m)
+    z = ganz.split('\n')
+    faelle = ['\n'.join(z[:i]) + '\n' for i in range(1, len(z) - 1)]
+    faelle += ['', '<html></html>\n', ganz.replace(m.KENNUNG, m.KENNUNG[:-1] + '2'), ganz + 'x\ty\n',
+               '\n'.join(x for x in z if not x.startswith('K\t')),
+               '\n'.join(x for x in z if not x.startswith('D\t'))]
+    for i, text in enumerate(faelle):
+        with open(p, 'w', encoding='utf-8', newline='') as f:
+            f.write(text)
+        with pytest.raises(ValueError):
+            list(m.zeilen_aus_datei(p))
+            pytest.fail(f'Fall {i} liest sich durch')
+    for text in faelle[:-3]:
+        with pytest.raises(ValueError):
+            m.anzahl_in_text(text)
+
+
+def test_schreiben_verlangt_eine_anzahl_ohne_leerraum(tmp_path):
+    m = _modul()
+    with pytest.raises(ValueError):
+        m.kompakt_schreiben(str(tmp_path / 'x.txt'), ['card_name'], [['Dreepy']])
+    with pytest.raises(ValueError):
+        m.kompakt_schreiben(str(tmp_path / 'x.txt'), ['card_name', 'count'], [['Dreepy', '4 0:1']])
+
+
+def test_umstellen_behaelt_die_csv_wenn_der_rueckweg_abweicht(tmp_path, monkeypatch):
+    m = _modul()
+    alt = str(tmp_path / 'tournament_decklists_per_player_TEF-30C_2026-10.csv')
+    m.datei_schreiben(alt, KOPF, KNIFFLIG)
+    echt = m.kompakt_schreiben
+    monkeypatch.setattr(m, 'kompakt_schreiben', lambda p, k, z: echt(p, k, list(z)[:-1]))
+    with pytest.raises(SystemExit):
+        m.umstellen(str(tmp_path))
+    assert os.path.exists(alt) and not os.path.exists(alt[:-4] + '.txt')
+
+
+def test_das_sanity_tor_setzt_halbe_und_kaputte_auszuege_zurueck(tmp_path):
+    """Ausgefuehrt in einem Wegwerf-Repo: 10 Zeilen in HEAD, danach 5 bzw. Muell."""
+    import subprocess
+    import sys
+    m = _modul()
+    data = tmp_path / 'data'
+    data.mkdir()
+    p = str(data / m.dateiname('TEF-30C_2026-10'))
+    voll = [dict(BEISPIEL[0], place=str(i)) for i in range(10)]
+    m.datei_schreiben(p, KOPF, voll)
+    git = lambda *a: subprocess.run(['git', '-c', 'user.name=t', '-c', 'user.email=t@t', *a],
+                                    cwd=tmp_path, check=True, capture_output=True)
+    git('init', '-q')
+    git('add', '-A')
+    git('commit', '-qm', 'x')
+    vorher = open(p, encoding='utf-8').read()
+
+    def lauf():
+        return subprocess.run([sys.executable, os.path.join(WURZEL, 'scripts', 'sanity_check_data.py'), str(data)],
+                              cwd=tmp_path, capture_output=True, text=True).stdout
+    aus = lauf()
+    assert '10 rows  (HEAD 10)' in aus, aus
+    m.datei_schreiben(p, KOPF, voll[:5])
+    assert 'verliert 5 von 10 Zeilen' in lauf()
+    assert open(p, encoding='utf-8').read() == vorher
+    with open(p, 'w', encoding='utf-8') as f:
+        f.write('<html>')
+    assert 'ist nicht lesbar' in lauf()
+    assert open(p, encoding='utf-8').read() == vorher
+
+
+def test_der_datenstand_liest_das_datum_aus_dem_kompakten_auszug(tmp_path, monkeypatch):
+    import sys
+    sys.path.insert(0, os.path.join(WURZEL, 'scripts'))
+    import build_data_stand as bds
+    m = _modul()
+    (tmp_path / 'data').mkdir()
+    name = m.dateiname('TEF-30C_2026-10')
+    p = str(tmp_path / 'data' / name)
+    monkeypatch.setattr(bds, 'WURZEL', str(tmp_path))
+    m.datei_schreiben(p, KOPF, [_zeile('1', '2026-10-09', 'TEF-30C'), _zeile('2', '2026-10-25', 'TEF-30C')])
+    assert bds.inhalt_bis(name, 'tournament_date') == '2026-10-25'
+    assert bds.unlesbare_inhaltsspalten({name: 'tournament_date'}) == []
+    m.datei_schreiben(p, KOPF, [_zeile('1', 'irgendwann', 'TEF-30C')])
+    assert bds.inhalt_bis(name, 'tournament_date') is None
+    assert bds.unlesbare_inhaltsspalten({name: 'tournament_date'}) == [(name, 'tournament_date', 'irgendwann')]
+
+
+def test_die_ace_spec_regel_und_ihre_reparatur_sehen_die_kompakten_listen(tmp_path):
+    """Abnahme SC-78: `glob('*.csv')` fand sie still nicht mehr, 358 Belege fehlten."""
+    import sys
+    if WURZEL not in sys.path:
+        sys.path.insert(0, WURZEL)
+    from backend.core import ace_spec_regel as regel
+    from scripts import repariere_ace_spec as rep
+    m = _modul()
+    p = str(tmp_path / m.dateiname('TEF-30C_2026-10'))
+    m.datei_schreiben(p, KOPF, [dict(z, is_ace_spec='No', type='Basic') for z in KNIFFLIG])
+    mehrfach, typen = regel.belege_aus_bestand(str(tmp_path))
+    assert 'dreepy' in mehrfach and typen['dreepy'] == {'Basic'}
+    assert rep.dateien_mit_spalte(str(tmp_path)) == [p]
+    vorher = open(p, encoding='utf-8', newline='').read()
+    _, _, namen, zeilen = rep.lies(p)
+    assert namen == KOPF
+    rep.schreibe(p, ''.join(zeilen))
+    assert open(p, encoding='utf-8', newline='').read() == vorher
+    rep.schreibe(p, ''.join(zeilen).replace(',No,', ',Yes,'))
+    assert {z['is_ace_spec'] for z in m.zeilen_aus_datei(p)} == {'Yes'}
+    im_repo = {os.path.basename(x) for x in rep.dateien_mit_spalte(DATA)}
+    assert {os.path.basename(x) for x in m.pfade(DATA)} <= im_repo
+
+
+def test_der_offline_vorrat_fuehrt_die_kompakten_listen():
+    spec = importlib.util.spec_from_file_location(
+        'gom', os.path.join(WURZEL, 'scripts', 'generate-offline-manifest.py'))
+    g = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(g)
+    m = _modul()
+    vorrat = {f['path'] for f in g.build_data_manifest(DATA, 'x')['files']}
+    assert {os.path.basename(p) for p in m.pfade(DATA)} <= vorrat

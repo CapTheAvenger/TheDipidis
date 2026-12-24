@@ -216,52 +216,67 @@ def kompakt_schreiben(pfad: str, spalten: list[str], zeilen_) -> int:
             n += 1
         if deck is not None:
             raus("d", [*deck, " ".join(paare)])
+        raus("E", [n])
     os.replace(tmp, pfad)
     return n
 
 
-def _kompakt_lesen(pfad: str):
-    """Erst die Spalten, dann je Kartenzeile eine Liste in deren Reihenfolge."""
-    with open(pfad, newline="", encoding="utf-8") as f:
-        if f.readline().rstrip("\n") != KENNUNG:
-            raise ValueError(f"{os.path.basename(pfad)}: kein kompakter Auszug")
-        spalten: list[str] = []
-        ziel_k: list[int] = []
-        ziel_d: list[int] = []
-        i_anzahl = -1
-        karten: list[list[str]] = []
-        for zeile in f:
-            art, _, rest = zeile.rstrip("\n").partition("\t")
-            felder = rest.split("\t")
-            if art == "d":
-                vorlage = [""] * len(spalten)
-                for i, w in zip(ziel_d, felder):
-                    vorlage[i] = _klar(w)
-                for paar in felder[-1].split(" "):
-                    nr, _, anzahl = paar.partition(":")
-                    z = vorlage.copy()
-                    for i, w in zip(ziel_k, karten[int(nr)]):
-                        z[i] = w
-                    z[i_anzahl] = anzahl
-                    yield z
-            elif art == "k":
-                karten.append([_klar(w) for w in felder])
-            elif art == "S":
-                spalten = felder
-                i_anzahl = spalten.index(ANZAHL)
-                yield spalten
-            elif art == "K":
-                ziel_k = [spalten.index(s) for s in felder]
-            elif art == "D":
-                ziel_d = [spalten.index(s) for s in felder]
-            else:
-                raise ValueError(f"{os.path.basename(pfad)}: unbekannte Zeilenart {art!r}")
+def _kompakt_lesen(zeilen_, name: str = "Auszug"):
+    """Erst die Spalten, dann je Kartenzeile eine Liste in deren Reihenfolge.
+    `zeilen_` sind Textzeilen mit Zeilenende. Ein Auszug ohne Schlusszeile oder
+    mit anderer Zeilenzahl ist abgeschnitten: Fehler, kein kuerzerer Bestand."""
+    it = iter(zeilen_)
+    if next(it, "").rstrip("\n") != KENNUNG:
+        raise ValueError(f"{name}: kein kompakter Auszug")
+    spalten: list[str] | None = None
+    ziel_k: list[int] | None = None
+    ziel_d: list[int] | None = None
+    i_anzahl = -1
+    n = 0
+    soll = None
+    karten: list[list[str]] = []
+    for zeile in it:
+        art, _, rest = zeile.rstrip("\n").partition("\t")
+        felder = rest.split("\t")
+        if soll is not None:
+            raise ValueError(f"{name}: Zeilen hinter der Schlusszeile")
+        if art == "d":
+            if ziel_k is None or ziel_d is None:
+                raise ValueError(f"{name}: Kopfzeilen fehlen")
+            vorlage = [""] * len(spalten)
+            for i, w in zip(ziel_d, felder):
+                vorlage[i] = _klar(w)
+            for paar in felder[-1].split(" "):
+                nr, _, anzahl = paar.partition(":")
+                z = vorlage.copy()
+                for i, w in zip(ziel_k, karten[int(nr)]):
+                    z[i] = w
+                z[i_anzahl] = anzahl
+                n += 1
+                yield z
+        elif art == "k":
+            karten.append([_klar(w) for w in felder])
+        elif art == "S":
+            spalten = felder
+            i_anzahl = spalten.index(ANZAHL)
+            yield spalten
+        elif art == "K":
+            ziel_k = [spalten.index(x) for x in felder]
+        elif art == "D":
+            ziel_d = [spalten.index(x) for x in felder]
+        elif art == "E":
+            soll = int(rest)
+        else:
+            raise ValueError(f"{name}: unbekannte Zeilenart {art!r}")
+    if soll != n:
+        raise ValueError(f"{name}: abgeschnitten ({n} Zeilen gelesen, Schlusszeile sagt {soll})")
 
 
 def _listen(pfad: str):
     """Kopfzeile, dann Zeilen als Listen — egal ob `.txt` oder `.csv`."""
     if pfad.endswith(ENDUNG):
-        yield from _kompakt_lesen(pfad)
+        with open(pfad, newline="", encoding="utf-8") as f:
+            yield from _kompakt_lesen(f, os.path.basename(pfad))
         return
     with open(pfad, newline="", encoding="utf-8-sig") as f:
         for z in csv.reader(f):
@@ -305,8 +320,15 @@ def deckwerte(pfad: str, spalte: str) -> set[str]:
 
 
 def anzahl_in_text(inhalt: str) -> int:
-    """Kartenzeilen in einem kompakten Auszug, ohne ihn zu zerlegen."""
-    return sum(z.count(" ", z.rfind("\t")) + 1 for z in inhalt.split("\n") if z.startswith("d\t"))
+    """Kartenzeilen in einem kompakten Auszug, ohne ihn zu zerlegen. Gezaehlt,
+    nicht aus der Schlusszeile abgelesen; stimmen beide nicht: ValueError."""
+    zeilen_ = inhalt.split("\n")
+    if zeilen_[0] != KENNUNG:
+        raise ValueError("kein kompakter Auszug")
+    n = sum(z.count(" ", z.rfind("\t")) + 1 for z in zeilen_ if z.startswith("d\t"))
+    if zeilen_[-2:] != [f"E\t{n}", ""]:
+        raise ValueError(f"abgeschnitten: {n} Zeilen, Ende {zeilen_[-2:]!r:.60}")
+    return n
 
 
 def datei_schreiben(pfad: str, spalten: list[str], zeilen_) -> int:
@@ -315,6 +337,24 @@ def datei_schreiben(pfad: str, spalten: list[str], zeilen_) -> int:
     if pfad.endswith(ENDUNG):
         return kompakt_schreiben(pfad, spalten, listen)
     return _csv_schreiben(pfad, spalten, listen)
+
+
+def csv_aus_text(inhalt: str) -> str:
+    """Kompakter Text -> CSV-Text, Byte fuer Byte wie die frueheren Auszuege."""
+    out = io.StringIO()
+    csv.writer(out).writerows(_kompakt_lesen(io.StringIO(inhalt, newline="\n")))
+    return out.getvalue()
+
+
+def csv_text(pfad: str) -> str:
+    with open(pfad, newline="", encoding="utf-8") as f:
+        return csv_aus_text(f.read())
+
+
+def csv_text_schreiben(pfad: str, inhalt: str) -> int:
+    """CSV-Text -> kompakter Auszug."""
+    r = csv.reader(io.StringIO(inhalt, newline=""))
+    return kompakt_schreiben(pfad, next(r), r)
 
 
 def _csv_schreiben(pfad: str, spalten: list[str], listen) -> int:

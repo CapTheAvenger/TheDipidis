@@ -412,3 +412,4 @@ d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	140	Anthony
 k	Cinderace	MEG 28	MEG	28	Stage 2	No	seite
 d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	141	Yihao Chen	Crustle	28871	5	6	1	papier		2026-09-06T12:37:46.584397+00:00	266:4 49:4 50:3 51:3 9:4 52:4 10:4 33:2 31:1 55:4 56:3 17:2 57:2 15:1 19:1 59:1 58:1 60:1 61:1 62:1 66:4 64:4 65:4 63:1
 d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	142	Seungrim Kim	Dragapult	28872	5	6	1	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 4:2 3:2 8:1 7:1 42:1 47:1 9:4 10:3 11:2 12:1 17:4 13:4 15:4 16:3 14:3 18:1 19:1 48:1 20:1 137:1 21:3 23:3 22:2
+E	3699

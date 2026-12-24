@@ -17,14 +17,14 @@ const KOMPAKT = [K.KENNUNG,
     'D\ttournament_id\ttournament_date\tplace\tplayer_name\tdeck_archetype\tquelle',
     'k\tDreepy\tTWM\t128\tBasic', 'k\tIono\\\\x\tPAL\t185\tSupporter',
     'd\t0083\t2026-12-03\t1\tEva\tDragapult\tpapier\t0:4 1:2',
-    'd\t0083\t2026-12-03\t2\tTim\\tB\tDragapult\tpapier\t0:3', ''].join('\n');
+    'd\t0083\t2026-12-03\t2\tTim\\tB\tDragapult\tpapier\t0:3', 'E\t3', ''].join('\n');
 
 const CSV = 'tournament_id,tournament_date,place,player_name,deck_archetype,card_name,set_code,set_number,count,type,quelle\n'
     + '0083,2026-12-03,1,Eva,Dragapult,Dreepy,TWM,128,4,Basic,papier\n'
     + '0083,2026-12-03,1,Eva,Dragapult,Iono\\x,PAL,185,2,Supporter,papier\n'
     + '0083,2026-12-03,2,Tim\tB,Dragapult,Dreepy,TWM,128,3,Basic,papier\n';
 
-async function listen(datei, inhalt, mitKern = true) {
+async function listen(datei, inhalt, mitKern = true, da = true) {
     const antwort = (ok, t) => ({ ok, status: ok ? 200 : 404, text: async () => t, json: async () => JSON.parse(t) });
     const ctx = {
         console: { log() {}, warn() {}, error() {} }, setTimeout, Promise,
@@ -32,7 +32,7 @@ async function listen(datei, inhalt, mitKern = true) {
         fetch: async (u) => {
             const r = u.replace(/\?.*$/, '');
             if (r.endsWith('_verzeichnis.json')) return antwort(true, JSON.stringify({ auszuege: [{ schluessel: 'TEF-DLR_2026-12', meta: 'TEF-DLR', monat: '2026-12', datei }] }));
-            if (r === 'data/' + datei) return antwort(true, inhalt);
+            if (r === 'data/' + datei) return antwort(da, inhalt);
             return antwort(false, '');
         },
         _formatWindow: { oldest_legal_set: 'TEF', current_set: 'DLR' },
@@ -55,6 +55,14 @@ describe('SC-78: kompakte Decklisten', () => {
     });
     it('ohne den Leser ist es ein Fehler und kein leeres Ergebnis', async () => {
         await assert.rejects(listen('a.txt', KOMPAKT, false), /decklisten-kompakt/);
+    });
+    it('ein HTTP-Fehler ist ein Fehler und kein leerer Bestand', async () => {
+        await assert.rejects(listen('a.txt', KOMPAKT, true, false), /HTTP 404/);
+    });
+    it('eine abgeschnittene Datei faellt auf, egal wo der Schnitt sitzt', () => {
+        const zeilen = KOMPAKT.split('\n');
+        for (let i = 1; i < zeilen.length - 1; i++) assert.throws(() => K.zeilen(zeilen.slice(0, i).join('\n') + '\n'), 'Schnitt nach Zeile ' + i);
+        assert.throws(() => K.zeilen(KOMPAKT.replace(/^K\t.*\n/m, '')), /Kopfzeilen fehlen/);
     });
     it('eine andere Datei (Fehlerseite, CSV) wird nicht als leer durchgewinkt', () => {
         assert.throws(() => K.zeilen('<!doctype html>'), /kein kompakter/);

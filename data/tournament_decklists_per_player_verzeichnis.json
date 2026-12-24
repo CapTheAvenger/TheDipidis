@@ -22,7 +22,7 @@
       "monat": "2024-09",
       "datei": "tournament_decklists_per_player_BRS-SCR_2024-09.txt",
       "zeilen": 6219,
-      "bytes": 76769
+      "bytes": 76776
     },
     {
       "schluessel": "BRS-SCR_2024-10",
@@ -30,7 +30,7 @@
       "monat": "2024-10",
       "datei": "tournament_decklists_per_player_BRS-SCR_2024-10.txt",
       "zeilen": 9326,
-      "bytes": 109636
+      "bytes": 109643
     },
     {
       "schluessel": "BRS-SCR_2024-11",
@@ -38,7 +38,7 @@
       "monat": "2024-11",
       "datei": "tournament_decklists_per_player_BRS-SCR_2024-11.txt",
       "zeilen": 3813,
-      "bytes": 51029
+      "bytes": 51036
     },
     {
       "schluessel": "BRS-SFA_2024-08",
@@ -46,7 +46,7 @@
       "monat": "2024-08",
       "datei": "tournament_decklists_per_player_BRS-SFA_2024-08.txt",
       "zeilen": 3460,
-      "bytes": 47092
+      "bytes": 47099
     },
     {
       "schluessel": "BRS-SFA_2024-09",
@@ -54,7 +54,7 @@
       "monat": "2024-09",
       "datei": "tournament_decklists_per_player_BRS-SFA_2024-09.txt",
       "zeilen": 3538,
-      "bytes": 48459
+      "bytes": 48466
     },
     {
       "schluessel": "BRS-TEF_2024-04",
@@ -62,7 +62,7 @@
       "monat": "2024-04",
       "datei": "tournament_decklists_per_player_BRS-TEF_2024-04.txt",
       "zeilen": 18070,
-      "bytes": 205311
+      "bytes": 205319
     },
     {
       "schluessel": "BRS-TEF_2024-05",
@@ -70,7 +70,7 @@
       "monat": "2024-05",
       "datei": "tournament_decklists_per_player_BRS-TEF_2024-05.txt",
       "zeilen": 19008,
-      "bytes": 213433
+      "bytes": 213441
     },
     {
       "schluessel": "BRS-TEF_2024-06",
@@ -78,7 +78,7 @@
       "monat": "2024-06",
       "datei": "tournament_decklists_per_player_BRS-TEF_2024-06.txt",
       "zeilen": 4030,
-      "bytes": 53057
+      "bytes": 53064
     },
     {
       "schluessel": "BRS-TWM_2024-06",
@@ -86,7 +86,7 @@
       "monat": "2024-06",
       "datei": "tournament_decklists_per_player_BRS-TWM_2024-06.txt",
       "zeilen": 7940,
-      "bytes": 94897
+      "bytes": 94904
     },
     {
       "schluessel": "BST-PAR_2024-01",
@@ -94,7 +94,7 @@
       "monat": "2024-01",
       "datei": "tournament_decklists_per_player_BST-PAR_2024-01.txt",
       "zeilen": 14011,
-      "bytes": 160421
+      "bytes": 160429
     },
     {
       "schluessel": "BST-PAR_2024-02",
@@ -102,7 +102,7 @@
       "monat": "2024-02",
       "datei": "tournament_decklists_per_player_BST-PAR_2024-02.txt",
       "zeilen": 9063,
-      "bytes": 108468
+      "bytes": 108475
     },
     {
       "schluessel": "BST-PAR_2024-03",
@@ -110,7 +110,7 @@
       "monat": "2024-03",
       "datei": "tournament_decklists_per_player_BST-PAR_2024-03.txt",
       "zeilen": 7242,
-      "bytes": 89982
+      "bytes": 89989
     },
     {
       "schluessel": "TEF-30C_2026-09",
@@ -118,7 +118,7 @@
       "monat": "2026-09",
       "datei": "tournament_decklists_per_player_TEF-30C_2026-09.txt",
       "zeilen": 67638,
-      "bytes": 853740
+      "bytes": 853748
     },
     {
       "schluessel": "TEF-30C_2026-10",
@@ -126,7 +126,7 @@
       "monat": "2026-10",
       "datei": "tournament_decklists_per_player_TEF-30C_2026-10.txt",
       "zeilen": 308860,
-      "bytes": 3830017
+      "bytes": 3830026
     },
     {
       "schluessel": "TEF-30C_2026-11",
@@ -134,7 +134,7 @@
       "monat": "2026-11",
       "datei": "tournament_decklists_per_player_TEF-30C_2026-11.txt",
       "zeilen": 140444,
-      "bytes": 1786568
+      "bytes": 1786577
     },
     {
       "schluessel": "TEF-CRI_2026-06",
@@ -142,7 +142,7 @@
       "monat": "2026-06",
       "datei": "tournament_decklists_per_player_TEF-CRI_2026-06.txt",
       "zeilen": 26760,
-      "bytes": 315589
+      "bytes": 315597
     },
     {
       "schluessel": "TEF-DLR_2026-11",
@@ -150,7 +150,7 @@
       "monat": "2026-11",
       "datei": "tournament_decklists_per_player_TEF-DLR_2026-11.txt",
       "zeilen": 141385,
-      "bytes": 1763957
+      "bytes": 1763966
     },
     {
       "schluessel": "TEF-DLR_2026-12",
@@ -158,7 +158,7 @@
       "monat": "2026-12",
       "datei": "tournament_decklists_per_player_TEF-DLR_2026-12.txt",
       "zeilen": 304863,
-      "bytes": 3848520
+      "bytes": 3848529
     },
     {
       "schluessel": "TEF-PBL_2026-08",
@@ -166,7 +166,7 @@
       "monat": "2026-08",
       "datei": "tournament_decklists_per_player_TEF-PBL_2026-08.txt",
       "zeilen": 3699,
-      "bytes": 53490
+      "bytes": 53497
     },
     {
       "schluessel": "TEF-PBL_2026-09",
@@ -174,7 +174,7 @@
       "monat": "2026-09",
       "datei": "tournament_decklists_per_player_TEF-PBL_2026-09.txt",
       "zeilen": 170170,
-      "bytes": 2123220
+      "bytes": 2123229
     },
     {
       "schluessel": "TEF-POR_2026-05",
@@ -182,7 +182,7 @@
       "monat": "2026-05",
       "datei": "tournament_decklists_per_player_TEF-POR_2026-05.txt",
       "zeilen": 12143,
-      "bytes": 151297
+      "bytes": 151305
     }
   ],
   "_hinweis": "Welche Auszuege der Decklisten je Spieler es gibt: je Format und Monat des Turnierdatums (SC-45, GitHub-100-MiB-Grenze). Das Frontend fragt hier nach, statt Dateien zu raten; Python-Leser nehmen scripts/per_player_auszuege.py. Gebaut aus demselben Ordner, in dem die Auszuege liegen."

@@ -61,7 +61,9 @@ def build_data_manifest(data_dir: str, version_stamp: str) -> dict:
         full = os.path.join(data_dir, entry)
         if not os.path.isfile(full):
             continue
-        if not (entry.endswith(".json") or entry.endswith(".csv") or entry.endswith(".html")):
+        # .txt: die kompakten Decklisten (SC-78), sonst liegt dort nichts
+        if not entry.endswith((".json", ".csv", ".html")) and not (
+                entry.startswith("tournament_decklists_per_player_") and entry.endswith(".txt")):
             continue
         if entry in ("offline-manifest.json", "offline-images-manifest.json"):
             continue

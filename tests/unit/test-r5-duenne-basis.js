@@ -164,7 +164,7 @@ function listenAusDatei() {
     const proListe = new Map();
     for (const p of auszuege.pfade(path.join(WURZEL, 'data'))) {
         let spalte = null;
-        csvZeilenJe(fs.readFileSync(p, 'utf8').replace(/^\uFEFF/, ''), (r) => {
+        csvZeilenJe(auszuege.csvText(p), (r) => {
             if (spalte === null) {
                 spalte = {};
                 r.forEach((k, j) => { spalte[k] = j; });
@@ -232,7 +232,7 @@ describe('B2 — die Aufteilung wird gezaehlt, nicht abgeschrieben', () => {
            deepStrictEqual vergleicht sonst die Prototypen und faellt, obwohl
            die Zahlen gleich sind. */
         assert.deepEqual(JSON.parse(JSON.stringify(lage.verteilung)), sollVerteilung);
-        assert.equal(lage.quelle, 'data/tournament_decklists_per_player_<META>_<JJJJ-MM>.csv');
+        assert.equal(lage.quelle, 'data/tournament_decklists_per_player_<META>_<JJJJ-MM>.txt');
         assert.deepEqual(Array.from(lage.felder), ['deck_archetype', 'tournament_date']);
         assert.equal(lage.min_date, grenze);
         assert.equal(lage.schwelle, M.MIN_WEIGHTED_LISTS);
@@ -299,7 +299,7 @@ describe('B2 — die Aufteilung wird gezaehlt, nicht abgeschrieben', () => {
             + String(lage.listen_gesamt)), b.hint);
         assert.ok(b.hint.includes('auf ' + lage.archetypen + ' Archetypen'), b.hint);
         assert.ok(b.hint.includes(lage.unter_schwelle + ' davon'), b.hint);
-        assert.ok(b.hint.includes('data/tournament_decklists_per_player_<META>_<JJJJ-MM>.csv'),
+        assert.ok(b.hint.includes('data/tournament_decklists_per_player_<META>_<JJJJ-MM>.txt'),
             'die Datenquelle steht nicht im Text: ' + b.hint);
         assert.ok(b.hint.includes('deck_archetype') && b.hint.includes('tournament_date'),
             'die Felder stehen nicht im Text: ' + b.hint);
@@ -332,7 +332,7 @@ describe('B2 — die Aufteilung wird gezaehlt, nicht abgeschrieben', () => {
         const b = befund('de')._duenneBasisBefund({
             archetyp: 'X', n_lists: 1, schwelle: 3,
             lage: {
-                quelle: 'data/tournament_decklists_per_player_<META>_<JJJJ-MM>.csv',
+                quelle: 'data/tournament_decklists_per_player_<META>_<JJJJ-MM>.txt',
                 felder: ['deck_archetype', 'tournament_date'],
                 min_date: '2026-07-31', schwelle: 3,
                 listen_gesamt: 9, listen_im_fenster: 7, archetypen: 3,

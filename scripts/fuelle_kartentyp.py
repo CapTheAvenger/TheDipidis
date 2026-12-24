@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fuellt die Spalte `type` in den Decklisten je Spieler (data/tournament_decklists_per_player_*.csv).
+"""Fuellt die Spalte `type` in den Decklisten je Spieler (data/tournament_decklists_per_player_*.txt).
 
 BEFUND (06.09.2026)
 -------------------
@@ -41,7 +41,6 @@ Aufruf:  python3 scripts/fuelle_kartentyp.py [--schreiben]
 """
 
 import argparse
-import csv
 import os
 import sys
 
@@ -85,10 +84,8 @@ def lauf(pfad: str, schreiben: bool, db=None) -> int:
               "geraten. Nichts geaendert.")
         return 1
 
-    with open(pfad, encoding="utf-8-sig", newline="") as f:
-        leser = csv.DictReader(f)
-        spalten = list(leser.fieldnames or [])
-        zeilen = list(leser)
+    spalten = ppa.spalten_von(pfad)
+    zeilen = list(ppa.zeilen_aus_datei(pfad))
 
     if "type" not in spalten:
         print("::error::Die Spalte `type` gibt es in dieser Datei nicht. "
@@ -130,13 +127,7 @@ def lauf(pfad: str, schreiben: bool, db=None) -> int:
         print("Nichts zu schreiben.")
         return 0
 
-    tmp = pfad + ".tmp"
-    with open(tmp, "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=spalten, extrasaction="ignore")
-        w.writeheader()
-        for r in zeilen:
-            w.writerow(r)
-    os.replace(tmp, pfad)
+    ppa.datei_schreiben(pfad, spalten, zeilen)
     print(f"Geschrieben: {pfad}")
     return 0
 

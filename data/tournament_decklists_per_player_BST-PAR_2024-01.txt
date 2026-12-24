@@ -1,0 +1,822 @@
+#decklisten-kompakt 1
+S	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	card_name	card_identifier	set_code	set_number	count	type	is_ace_spec	quelle	spielerzahl	druck_quelle	scraped_at
+K	card_name	card_identifier	set_code	set_number	type	is_ace_spec	druck_quelle
+D	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	quelle	spielerzahl	scraped_at
+k	Comfey	LOR 79	LOR	79	Basic	No	seite
+k	Giratina V	LOR 130	LOR	130	Basic	No	seite
+k	Giratina VSTAR	LOR 131	LOR	131	VSTAR	No	seite
+k	Sableye	LOR 70	LOR	70	Basic	No	seite
+k	Cramorant	LOR 50	LOR	50	Basic	No	seite
+k	Radiant Greninja	ASR 46	ASR	46	Basic	No	seite
+k	Manaphy	BRS 41	BRS	41	Basic	No	seite
+k	Colress's Experiment	LOR 155	LOR	155	Supporter	No	seite
+k	Boss's Orders	PAL 172	PAL	172	Supporter	No	seite
+k	Roxanne	ASR 150	ASR	150	Supporter	No	seite
+k	Mirage Gate	LOR 163	LOR	163	Item	No	seite
+k	Battle VIP Pass	FST 225	FST	225	Item	No	seite
+k	Nest Ball	SVI 181	SVI	181	Item	No	seite
+k	Pokégear 3.0	SVI 186	SVI	186	Item	No	seite
+k	Super Rod	PAL 188	PAL	188	Item	No	seite
+k	Switch Cart	ASR 154	ASR	154	Item	No	seite
+k	Switch	SVI 194	SVI	194	Item	No	seite
+k	Escape Rope	BST 125	BST	125	Item	No	seite
+k	Counter Catcher	PAR 160	PAR	160	Item	No	seite
+k	Path to the Peak	CRE 148	CRE	148	Stadium	No	seite
+k	Jet Energy	PAL 190	PAL	190	Special Energy	No	seite
+k	Psychic Energy	SVE 5	SVE	5	Basic Energy	No	seite
+k	Grass Energy	SVE 1	SVE	1	Basic Energy	No	seite
+k	Water Energy	SVE 3	SVE	3	Basic Energy	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	1	Jon Eng	Giratina LZ Box	9639	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 3:1 4:1 5:1 6:1 7:4 8:2 9:2 10:4 11:4 12:3 13:2 14:2 15:2 16:2 17:1 18:1 19:3 20:4 21:4 22:3 23:3
+k	Technical Machine: Devolution	PAR 177	PAR	177	Tool	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	2	Samuel Hough	Giratina LZ Box	9637	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 5:1 4:1 3:1 7:4 8:2 9:2 10:4 11:4 12:3 13:2 14:2 15:2 17:2 16:1 18:1 24:1 19:4 20:4 21:4 22:3 23:2
+k	Mew V	FST 113	FST	113	Basic	No	seite
+k	Mew VMAX	FST 114	FST	114	VMAX	No	seite
+k	Genesect V	FST 185	FST	185	Basic	No	seite
+k	Meloetta	FST 124	FST	124	Basic	No	seite
+k	Eiscue	BRS 44	BRS	44	Basic	No	seite
+k	Elesa's Sparkle	FST 233	FST	233	Supporter	No	seite
+k	Judge	SVI 176	SVI	176	Supporter	No	seite
+k	Iono	PAL 185	PAL	185	Supporter	No	seite
+k	Professor Turo's Scenario	PAR 171	PAR	171	Supporter	No	seite
+k	Cram-o-matic	FST 229	FST	229	Item	No	seite
+k	Ultra Ball	SVI 196	SVI	196	Item	No	seite
+k	Power Tablet	FST 236	FST	236	Item	No	seite
+k	Lost Vacuum	LOR 162	LOR	162	Item	No	seite
+k	Pal Pad	SVI 182	SVI	182	Item	No	seite
+k	Feather Ball	ASR 141	ASR	141	Item	No	seite
+k	Forest Seal Stone	SIT 156	SIT	156	Tool	No	seite
+k	Box of Disaster	LOR 154	LOR	154	Tool	No	seite
+k	Choice Belt	PAL 176	PAL	176	Tool	No	seite
+k	Lost City	LOR 161	LOR	161	Stadium	No	seite
+k	Fusion Strike Energy	FST 244	FST	244	Special Energy	No	seite
+k	Double Turbo Energy	BRS 151	BRS	151	Special Energy	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	3	Maddox Corcoran	Fusion Mew	9454	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	25:4 26:3 27:4 28:1 29:1 30:2 8:2 31:1 32:1 33:1 11:4 34:4 35:4 36:4 37:3 17:2 12:1 38:1 15:1 39:1 40:3 41:1 42:1 19:2 43:1 44:4 45:3
+k	Ralts	ASR 60	ASR	60	Basic	No	seite
+k	Kirlia	SIT 68	SIT	68	Stage 1	No	seite
+k	Kirlia	CRE 60	CRE	60	Stage 1	No	seite
+k	Gardevoir ex	SVI 86	SVI	86	Stage 2	No	seite
+k	Gardevoir	CRE 61	CRE	61	Stage 2	No	seite
+k	Zacian V	CEL 16	CEL	16	Basic	No	seite
+k	Scream Tail	PAR 86	PAR	86	Basic	No	seite
+k	Cresselia	LOR 74	LOR	74	Basic	No	seite
+k	Mew	CEL 11	CEL	11	Basic	No	seite
+k	Jirachi	PAR 126	PAR	126	Basic	No	seite
+k	Professor's Research	SVI 189	SVI	189	Supporter	No	seite
+k	Worker	SIT 167	SIT	167	Supporter	No	seite
+k	Level Ball	BST 129	BST	129	Item	No	seite
+k	Rare Candy	SVI 191	SVI	191	Item	No	seite
+k	Fog Crystal	CRE 140	CRE	140	Item	No	seite
+k	Artazon	PAL 171	PAL	171	Stadium	No	seite
+k	Collapsed Stadium	BRS 137	BRS	137	Stadium	No	seite
+k	Reversal Energy	PAL 192	PAL	192	Special Energy	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	4	Bodhi Robinson	Gardevoir	9634	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	46:4 47:3 48:1 49:2 50:2 51:1 52:1 53:1 54:1 5:1 6:1 55:1 32:4 56:1 8:1 57:1 11:4 58:4 35:3 59:2 60:2 14:2 18:2 37:1 61:1 62:1 21:10 63:2
+k	Miraidon ex	SVI 81	SVI	81	Basic	No	seite
+k	Raichu V	BRS 45	BRS	45	Basic	No	seite
+k	Mareep	EVS 54	EVS	54	Basic	No	seite
+k	Flaaffy	EVS 55	EVS	55	Stage 1	No	seite
+k	Raikou V	BRS 48	BRS	48	Basic	No	seite
+k	Iron Hands ex	PAR 70	PAR	70	Basic	No	seite
+k	Tapu Koko ex	PAR 68	PAR	68	Basic	No	seite
+k	Zapdos	PGO 29	PGO	29	Basic	No	seite
+k	Spiritomb	PAL 89	PAL	89	Basic	No	seite
+k	Mew ex	MEW 151	MEW	151	Basic	No	seite
+k	Squawkabilly ex	PAL 169	PAL	169	Basic	No	seite
+k	Electric Generator	SVI 170	SVI	170	Item	No	seite
+k	Exp. Share	SVI 174	SVI	174	Tool	No	seite
+k	Beach Court	SVI 167	SVI	167	Stadium	No	seite
+k	Lightning Energy	SVE 4	SVE	4	Basic Energy	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	5	Nicholas Moffitt	Miraidon Flaaffy	9635	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	64:2 65:2 66:2 67:2 68:1 69:1 70:1 71:1 72:1 73:1 74:1 56:4 8:3 32:2 31:2 75:4 35:4 16:2 17:1 12:1 76:2 40:2 19:2 77:2 78:13 45:1
+k	Arceus V	BRS 122	BRS	122	Basic	No	seite
+k	Arceus VSTAR	BRS 123	BRS	123	VSTAR	No	seite
+k	Bidoof	CRZ 111	CRZ	111	Basic	No	seite
+k	Bibarel	BRS 121	BRS	121	Stage 1	No	seite
+k	Regigigas V	CRZ 113	CRZ	113	Basic	No	seite
+k	Regigigas VSTAR	CRZ 114	CRZ	114	VSTAR	No	seite
+k	Radiant Alakazam	SIT 59	SIT	59	Basic	No	seite
+k	Skwovet	SVI 151	SVI	151	Basic	No	seite
+k	Cheren's Care	BRS 134	BRS	134	Supporter	No	seite
+k	Raihan	EVS 152	EVS	152	Supporter	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	6	Makani Tran	Arceus	9638	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	79:4 80:3 81:2 82:2 83:1 84:1 73:1 51:1 85:1 72:1 86:1 55:1 32:4 8:3 87:2 31:1 88:1 12:4 35:4 37:2 17:1 18:1 42:1 41:1 19:3 21:7 45:4 20:2
+k	Charmander	MEW 4	MEW	4	Basic	No	seite
+k	Charmander	SVP 47	SVP	47	Basic	No	seite
+k	Charmander	OBF 26	OBF	26	Basic	No	seite
+k	Charmeleon	OBF 27	OBF	27	Stage 1	No	seite
+k	Charizard ex	OBF 125	OBF	125	Stage 2	No	seite
+k	Pidgey	MEW 16	MEW	16	Basic	No	seite
+k	Pidgeot ex	OBF 164	OBF	164	Stage 2	No	seite
+k	Rotom V	LOR 58	LOR	58	Basic	No	seite
+k	Lumineon V	BRS 40	BRS	40	Basic	No	seite
+k	Arven	OBF 186	OBF	186	Supporter	No	seite
+k	Vitality Band	SVI 197	SVI	197	Tool	No	seite
+k	Fire Energy	SVE 2	SVE	2	Basic Energy	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	7	Azul Garcia Griego	Charizard Pidgeot	9640	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	89:2 90:1 91:1 92:1 93:3 94:2 95:2 96:1 97:1 54:1 6:1 55:1 98:4 8:3 32:3 56:1 11:4 35:4 59:4 14:2 37:2 18:2 58:1 16:1 40:1 99:1 24:1 43:1 61:1 62:1 100:6
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	34	Grant Manley	Charizard Pidgeot	9640	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	89:2 90:1 91:1 92:1 93:3 94:2 95:2 96:1 97:1 54:1 6:1 55:1 98:4 8:3 32:3 56:1 11:4 35:4 59:4 14:2 37:2 18:2 58:1 16:1 40:1 99:1 24:1 43:1 61:1 62:1 100:6
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	149	Grant Shen	Charizard Pidgeot	9640	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	89:2 90:1 91:1 92:1 93:3 94:2 95:2 96:1 97:1 54:1 6:1 55:1 98:4 8:3 32:3 56:1 11:4 35:4 59:4 14:2 37:2 18:2 58:1 16:1 40:1 99:1 24:1 43:1 61:1 62:1 100:6
+k	Hisuian Heavy Ball	ASR 146	ASR	146	Item	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	8	Ian Robb	Mew Genesect	9636	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 36:4 11:4 35:4 34:4 37:4 15:2 17:1 101:1 39:1 12:1 38:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	12	Vance Kelley	Mew Genesect	9636	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 36:4 11:4 35:4 34:4 37:4 15:2 17:1 101:1 39:1 12:1 38:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	65	Travis Beckwith	Mew Genesect	9636	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 36:4 11:4 35:4 34:4 37:4 15:2 17:1 101:1 39:1 12:1 38:1 40:3 41:2 42:1 19:3 45:4 44:2
+k	Pidgey	OBF 162	OBF	162	Basic	No	seite
+k	Tool Jammer	BST 136	BST	136	Tool	No	seite
+k	Justified Gloves	CRE 143	CRE	143	Tool		seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	9	Keaton Gill	Charizard Pidgeot	9641	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	89:2 91:1 90:1 92:1 93:3 95:2 94:1 102:1 54:1 6:1 55:1 96:1 97:1 98:3 32:3 8:3 56:1 7:1 33:1 59:4 11:4 35:4 37:2 58:1 14:1 18:1 40:1 99:1 103:1 104:1 61:1 62:1 43:1 100:7
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	10	Dan Hugar	Giratina LZ Box	9642	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 3:2 4:1 5:1 7:4 9:2 8:2 32:1 12:4 10:4 11:3 15:3 14:2 18:2 16:1 17:1 13:1 19:3 21:4 20:4 22:3 23:2
+k	Radiant Charizard	CRZ 20	CRZ	20	Basic	No	seite
+k	Klara	CRE 145	CRE	145	Supporter	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	11	Justin Teng	Lost Box Charizard	9643	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 3:2 4:2 6:1 55:1 72:1 105:1 7:4 88:2 106:2 9:1 15:4 17:4 11:4 37:3 12:3 18:2 60:2 14:2 13:2 101:1 10:1 24:2 77:2 61:1 21:3 100:2 45:1
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	13	Mario Martinez	Mew Genesect	9644	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	25:4 26:3 27:4 31:3 8:2 32:1 36:4 37:4 34:4 35:4 11:4 16:2 12:2 17:1 39:1 101:1 38:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	14	Nico Gist	Fusion Mew	9645	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	25:4 26:3 27:4 28:1 29:1 30:2 8:2 31:2 32:1 36:4 34:4 35:4 11:4 37:3 15:2 38:1 17:1 39:1 12:1 40:3 42:1 41:1 19:2 43:1 44:4 45:3
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	131	Matthew Rhee	Fusion Mew	9645	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	25:4 26:3 27:4 28:1 29:1 30:2 8:2 31:2 32:1 36:4 34:4 35:4 11:4 37:3 15:2 38:1 17:1 39:1 12:1 40:3 42:1 41:1 19:2 43:1 44:4 45:3
+k	Inteleon V	FST 78	FST	78	Basic	No	seite
+k	Inteleon VMAX	FST 79	FST	79	VMAX	No	seite
+k	Rapid Strike Urshifu V	BST 87	BST	87	Basic	No	seite
+k	Rapid Strike Urshifu VMAX	BST 88	BST	88	VMAX	No	seite
+k	Remoraid	BST 36	BST	36	Basic	No	seite
+k	Octillery	BST 37	BST	37	Stage 1	No	seite
+k	Medicham V	EVS 83	EVS	83	Basic	No	seite
+k	Korrina's Focus	BST 128	BST	128	Supporter	No	seite
+k	Melony	CRE 146	CRE	146	Supporter	No	seite
+k	Irida	ASR 147	ASR	147	Supporter	No	seite
+k	Energy Retrieval	SVI 171	SVI	171	Item	No	seite
+k	Earthen Vessel	PAR 163	PAR	163	Item	No	seite
+k	Tower of Waters	BST 138	BST	138	Stadium	No	seite
+k	Rapid Strike Energy	BST 140	BST	140	Special Energy	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	15	Yosha Riley	Inteleon Urshifu	9646	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	107:3 108:3 109:2 110:2 111:2 112:2 113:1 85:1 97:1 32:3 114:2 115:2 56:2 98:1 33:1 106:1 116:1 11:4 35:4 117:2 118:1 17:1 12:1 101:1 18:1 40:2 24:1 119:3 23:5 120:4
+k	Penny	SVI 183	SVI	183	Supporter	No	seite
+k	Echoing Horn	CRE 136	CRE	136	Item	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	16	Terrence Miller	Mew Genesect	9647	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	25:4 26:3 27:4 31:3 8:2 121:1 32:1 11:4 35:4 37:4 36:4 34:4 39:2 16:1 101:1 122:1 17:1 12:1 38:1 40:3 24:1 42:1 41:1 19:3 45:4 44:1
+k	Ralts	SVI 84	SVI	84	Basic	No	seite
+k	Avery	CRE 130	CRE	130	Supporter	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	17	Stefan Tabaco	Gardevoir	9648	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	46:3 123:1 47:3 48:1 50:2 49:2 53:1 51:1 6:1 5:1 52:1 55:1 32:4 124:2 8:1 58:4 35:3 60:3 14:2 59:2 18:2 12:2 37:1 24:1 61:2 62:1 21:10 63:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	18	Hector Ibarra	Giratina LZ Box	9649	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 4:2 5:1 6:1 72:1 3:1 7:4 9:2 8:2 32:1 11:4 10:4 12:3 15:3 14:2 16:1 18:1 17:1 19:3 21:4 20:4 22:3 23:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	19	Bradley Sumoge	Giratina LZ Box	9650	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 5:1 6:1 4:1 3:1 7:4 9:2 8:2 32:1 10:4 11:4 12:3 14:2 15:2 13:1 17:1 16:1 18:1 37:1 19:4 21:4 20:4 22:3 23:2
+k	Luxray V	ASR 50	ASR	50	Basic	No	seite
+k	Chi-Yu ex	PAL 40	PAL	40	Basic	No	seite
+k	Mawile	LOR 71	LOR	71	Basic	No	seite
+k	Snorlax	PGO 55	PGO	55	Basic	No	seite
+k	Mimikyu	PAL 97	PAL	97	Basic	No	seite
+k	Cyllene	ASR 138	ASR	138	Supporter	No	seite
+k	Team Yell's Cheer	BRS 149	BRS	149	Supporter		seite
+k	Peonia	CRE 149	CRE	149	Supporter	No	seite
+k	Erika's Invitation	MEW 160	MEW	160	Supporter	No	seite
+k	Cheryl	BST 123	BST	123	Supporter		seite
+k	Bravery Charm	PAL 173	PAL	173	Tool	No	seite
+k	Defiance Band	SVI 169	SVI	169	Tool	No	seite
+k	Defiance Vest	PAR 162	PAR	162	Tool	No	seite
+k	Stormy Mountains	EVS 161	EVS	161	Stadium	No	seite
+k	Magma Basin	BRS 144	BRS	144	Stadium	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	20	Hale Obernolte	Snorlax Pidgeot	9651	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	95:2 94:1 102:1 125:1 105:1 126:1 127:1 128:1 129:1 96:1 98:4 121:3 130:1 131:1 132:1 88:1 106:1 133:1 8:1 9:1 134:1 12:4 18:3 59:3 35:2 38:2 14:1 15:1 122:1 101:1 37:1 135:2 40:1 136:1 137:1 138:3 139:1 100:3 45:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	21	Tanner Drabek	Giratina LZ Box	9652	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 5:1 4:1 3:1 6:1 7:4 8:2 9:2 32:1 11:4 10:4 12:3 15:2 14:2 16:2 18:1 13:1 17:1 19:4 20:4 21:4 22:3 23:2
+k	Roaring Moon ex	PAR 124	PAR	124	Basic	No	seite
+k	Galarian Moltres V	CRE 97	CRE	97	Basic	No	seite
+k	Morpeko	PAR 121	PAR	121	Basic	No	seite
+k	Professor Sada's Vitality	PAR 170	PAR	170	Supporter	No	seite
+k	Dark Patch	ASR 139	ASR	139	Item	No	seite
+k	Energy Switch	SVI 173	SVI	173	Item	No	seite
+k	Trekking Shoes	ASR 156	ASR	156	Item	No	seite
+k	Ancient Booster Energy Capsule	PAR 159	PAR	159	Tool	No	seite
+k	Town Store	OBF 196	OBF	196	Stadium	No	seite
+k	Darkness Energy	SVE 7	SVE	7	Basic Energy	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	22	Raymond Liu	Roaring Moon	9653	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	140:4 74:2 141:1 97:1 5:1 142:1 143:4 8:2 32:1 11:4 35:4 144:4 118:4 15:3 145:3 146:2 17:1 147:2 40:1 135:1 148:3 62:1 149:8 23:2
+k	Serperior V	SIT 7	SIT	7	Basic	No	seite
+k	Serperior VSTAR	SIT 8	SIT	8	VSTAR	No	seite
+k	Slaking V	PGO 58	PGO	58	Basic	No	seite
+k	V Guard Energy	SIT 169	SIT	169	Special Energy	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	23	Manuel Soto	Arceus Serperior	9654	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	79:4 80:3 81:2 82:2 150:2 151:2 86:1 72:1 85:1 152:1 8:3 32:3 31:3 56:1 87:1 88:1 12:4 35:4 16:1 17:1 37:1 135:1 42:1 19:3 22:5 45:4 153:2 21:1 20:1
+k	Chien-Pao ex	PAL 61	PAL	61	Basic	No	seite
+k	Frigibax	PAL 57	PAL	57	Basic	No	seite
+k	Frigibax	PAL 58	PAL	58	Basic	No	seite
+k	Baxcalibur	PAL 60	PAL	60	Stage 2	No	seite
+k	Cross Switcher	FST 230	FST	230	Item	No	seite
+k	Superior Energy Retrieval	PAL 189	PAL	189	Item	No	seite
+k	Canceling Cologne	ASR 136	ASR	136	Item	No	seite
+k	PokéStop	PGO 68	PGO	68	Stadium	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	24	Jared Grimes	Chien-Pao Baxcalibur	9655	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	154:3 155:2 156:1 81:2 82:2 157:2 6:1 5:1 116:4 32:1 11:4 12:4 35:4 158:4 159:4 59:3 160:2 14:2 101:1 161:4 23:9
+k	Ralts	SIT 67	SIT	67	Basic	No	seite
+k	Luxurious Cape	PAR 166	PAR	166	Tool	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	25	Justin Tse	Gardevoir	9656	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	46:3 162:1 47:3 48:1 50:2 49:2 52:1 53:1 6:1 5:1 51:1 55:1 32:4 57:2 8:1 33:1 58:4 11:3 35:3 60:2 14:2 59:2 18:2 37:1 163:1 61:1 62:1 21:10 63:2
+k	Pidgeot V	LOR 137	LOR	137	Basic	No	seite
+k	Miss Fortune Sisters	LOR 164	LOR	164	Supporter	No	seite
+k	Giacomo	PAL 182	PAL	182	Supporter	No	seite
+k	Sidney	FST 241	FST	241	Supporter	No	seite
+k	Temple of Sinnoh	ASR 155	ASR	155	Stadium	No	seite
+k	Pokémon League Headquarters	OBF 192	OBF	192	Stadium	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	26	Calvin Connor	Snorlax Stall	9432	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	128:4 96:1 164:1 129:1 72:1 98:4 121:3 32:3 165:3 8:2 133:2 124:1 166:1 167:1 132:1 130:1 131:1 18:4 12:4 13:4 38:2 15:2 11:1 101:1 122:1 14:1 135:3 163:1 40:1 168:2 169:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	27	Simon Copenhaver	Giratina LZ Box	9657	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 3:2 5:1 4:1 7:4 9:2 8:2 11:4 12:4 10:4 14:2 15:2 17:2 37:1 18:1 19:4 20:4 21:4 22:3 23:3
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	28	Xavier Clark	Charizard Pidgeot	9658	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	89:2 91:1 90:1 92:1 93:3 102:2 95:2 54:1 97:1 96:1 55:1 6:1 98:4 8:3 32:3 35:4 11:4 59:4 58:2 37:2 18:2 14:1 24:1 99:1 40:1 104:1 61:2 62:1 100:7
+k	Kyogre	CEL 3	CEL	3	Basic	No	seite
+k	Ditto	MEW 132	MEW	132	Basic	No	seite
+k	Energy Recycler	BST 124	BST	124	Item	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	29	Jim Her	Lost Zone Box	9659	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 3:1 69:1 170:1 6:1 171:1 5:1 140:1 4:1 129:1 68:1 7:4 8:1 9:1 15:4 11:4 10:4 12:4 17:3 172:2 14:2 101:1 18:1 38:1 24:1 161:2 149:4 23:3 21:2 78:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	30	Connor Pedersen	Lost Zone Box	9596	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:1 2:1 69:1 140:1 4:1 3:1 5:1 170:1 97:1 7:4 8:1 11:4 15:4 10:4 12:3 14:3 172:2 17:2 101:1 35:1 38:1 40:1 161:2 149:4 23:3 78:2 20:2 21:2 22:1
+k	Peony	CRE 150	CRE	150	Supporter	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	31	Josh Fernando	Miraidon	9660	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	64:2 73:2 66:1 67:1 65:1 68:1 69:1 74:1 70:1 71:1 72:1 173:3 98:2 8:2 88:1 35:4 75:4 11:3 14:2 37:2 17:2 15:1 135:1 40:1 77:2 78:16 45:1
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	32	James Simms	Charizard Pidgeot	9661	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	89:3 90:1 92:1 93:3 94:2 95:2 54:1 6:1 55:1 97:1 96:1 98:4 32:3 8:3 56:1 11:4 35:4 59:4 14:2 37:2 18:1 58:1 12:1 40:1 99:1 104:1 62:2 43:1 100:7
+k	Emergency Jelly	SIT 155	SIT	155	Tool	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	33	Ross Cawthon	Roaring Moon	9662	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	140:4 141:2 142:1 73:1 74:1 5:1 56:3 32:2 143:2 8:2 11:4 144:4 145:4 146:3 35:3 118:2 38:1 15:1 17:1 40:2 147:2 174:1 161:4 149:9
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	35	Riley Hulbert	Inteleon Urshifu	9663	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	107:3 108:3 109:2 110:2 111:2 112:2 74:1 113:1 85:1 97:1 56:2 32:2 114:2 106:2 115:1 98:1 33:1 116:1 11:4 35:4 118:2 117:2 12:1 17:1 40:2 24:2 119:3 23:5 120:4
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	36	Joseph Rodriguez	Giratina LZ Box	9664	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 3:2 72:1 5:1 4:1 7:4 9:2 8:1 32:1 11:4 10:4 12:3 15:2 17:2 18:2 14:2 13:1 16:1 19:3 20:4 21:4 22:3 23:2
+k	Charmeleon	MEW 5	MEW	5	Stage 1	No	seite
+k	Entei V	BRS 22	BRS	22	Basic	No	seite
+k	Energy Search	SVI 172	SVI	172	Item	No	seite
+k	Technical Machine: Evolution	PAR 178	PAR	178	Tool	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	37	Jordan Dumlao	Charizard	9665	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	89:4 175:1 92:1 93:3 81:2 82:2 55:1 97:1 176:1 6:1 105:1 98:4 8:3 32:3 11:4 35:4 12:2 37:2 59:2 18:1 58:1 177:1 14:1 16:1 40:1 24:1 178:1 136:1 61:2 100:7
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	38	Michael Davidson	Gardevoir	9666	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	46:4 47:3 48:1 49:2 50:2 5:1 51:1 52:1 6:1 55:1 54:1 32:4 57:2 8:1 58:4 11:4 35:3 59:3 60:3 14:2 18:2 61:1 62:1 21:10 63:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	39	David Gade	Miraidon Flaaffy	9667	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	64:3 66:2 67:2 65:2 68:1 71:1 69:1 73:1 74:1 56:3 32:3 8:3 98:2 75:4 35:4 15:2 17:2 12:1 14:1 37:1 135:2 40:1 104:1 19:2 78:13 45:1
+k	Grabber	MEW 162	MEW	162	Item	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	40	Joaquín Rico	Mew Genesect	9668	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	25:4 26:3 27:4 31:3 8:3 32:1 36:4 34:4 37:4 11:4 35:4 15:2 179:2 17:1 39:1 38:1 12:1 40:3 41:2 42:1 19:4 45:4
+k	Minior	PAR 99	PAR	99	Basic	No	seite
+k	Pokémon Catcher	SVI 187	SVI	187	Item	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	41	Tyler McCutchan	Roaring Moon	9669	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	140:4 74:2 5:1 141:1 73:1 142:1 180:1 143:4 8:1 181:4 11:4 35:4 144:4 145:3 118:2 13:2 17:1 15:1 174:2 99:1 147:1 40:1 161:3 148:2 149:9
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	42	Lucas Xing	Giratina LZ Box	9670	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 3:2 5:1 4:1 7:4 9:2 8:1 32:1 11:4 10:4 12:3 15:2 17:2 14:2 18:2 16:1 13:1 24:1 19:3 20:4 21:4 22:3 23:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	43	Isaiah Bradner	Giratina LZ Box	9671	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 3:1 5:1 6:1 4:1 7:4 8:2 9:2 124:1 11:4 10:4 12:3 16:3 15:2 14:2 13:2 18:1 19:3 20:4 21:4 22:3 23:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	44	Lucas Thiele	Fusion Mew	9672	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	25:4 26:3 27:4 28:1 31:2 8:2 30:2 32:1 35:4 36:4 11:4 34:4 37:3 17:2 39:1 12:1 16:1 38:1 40:3 42:1 24:1 41:1 19:2 148:1 44:4 45:3
+k	Iron Valiant ex	PAR 89	PAR	89	Basic	No	seite
+k	Moltres	BRS 21	BRS	21	Basic	No	seite
+k	Future Booster Energy Capsule	PAR 164	PAR	164	Tool	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	45	Tyler Mathews	Entei Iron Valiant	9673	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	182:4 176:2 74:2 113:1 183:1 105:1 72:1 56:4 7:2 32:2 8:1 11:4 15:4 16:4 17:4 12:2 118:1 101:1 14:1 37:1 40:2 184:2 24:1 139:4 100:5 45:3
+k	Gimmighoul	PAR 88	PAR	88	Basic	No	seite
+k	Gimmighoul	PAR 87	PAR	87	Basic	No	seite
+k	Gholdengo ex	PAR 139	PAR	139	Stage 1	No	seite
+k	Origin Forme Palkia V	ASR 39	ASR	39	Basic	No	seite
+k	Origin Forme Palkia VSTAR	ASR 40	ASR	40	VSTAR	No	seite
+k	Zinnia's Resolve	EVS 164	EVS	164	Supporter	No	seite
+k	Metal Energy	SVE 8	SVE	8	Basic Energy	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	46	Paul Abarca	Gholdengo	9674	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	185:3 186:1 187:4 188:2 189:2 6:1 5:1 57:3 116:2 190:2 8:1 159:4 158:4 11:4 118:3 12:3 35:3 14:1 117:1 161:4 23:6 191:5
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	47	Beau Fleetwood	Giratina LZ Box	9675	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 3:2 4:1 5:1 6:1 7:4 9:2 8:2 11:4 10:4 12:3 15:3 16:2 14:2 18:1 13:1 19:3 21:4 20:4 22:3 23:3
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	48	Michael Natto	Charizard Pidgeot	9676	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	89:2 90:1 91:1 92:1 93:3 95:2 94:2 6:1 97:1 96:1 54:1 55:1 98:4 32:3 8:3 56:1 35:4 59:4 11:4 58:2 37:2 14:1 18:1 24:1 40:1 99:1 103:1 62:1 61:1 43:1 100:7
+k	Tropius	EVS 6	EVS	6	Basic	No	seite
+k	Supereffective Glasses	ASR 152	ASR	152	Tool	No	seite
+k	Gift Energy	LOR 171	LOR	171	Special Energy	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	49	Eric Brooks	Lost Box Paradox	9677	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 141:1 140:1 69:1 73:1 4:1 192:1 180:1 5:1 7:4 8:1 9:1 88:1 11:4 15:4 10:4 14:3 12:3 37:2 17:2 16:1 101:1 18:1 193:2 40:1 148:2 149:4 23:2 78:2 22:2 194:1
+k	Dragonite V	SP 154	SP	154	Basic	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	50	Michael Diaz	Lost Zone Box	9678	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 69:1 140:1 195:1 171:1 5:1 4:1 170:1 6:1 3:1 7:4 9:1 8:1 11:4 10:4 12:4 15:4 17:3 14:2 172:2 38:1 101:1 18:1 40:1 161:2 61:1 149:3 23:3 78:2 21:2 20:1
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	51	Rowan Stavenow	Gardevoir	9679	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	46:4 47:3 48:1 50:2 49:2 6:1 5:1 97:1 53:1 52:1 51:1 55:1 32:3 56:1 8:1 33:1 57:1 35:4 58:4 60:3 14:2 59:2 18:2 37:1 12:1 38:1 62:1 61:1 21:10 63:2
+k	Regieleki	ASR 51	ASR	51	Basic	No	seite
+k	Indeedee	BST 120	BST	120	Basic	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	52	Stephen Lowe	Snorlax Stall	9680	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	128:4 129:1 196:1 96:1 72:1 197:1 98:4 121:3 165:3 8:2 133:2 32:1 124:1 131:1 130:1 132:1 167:1 166:1 11:4 18:4 13:3 12:3 101:1 122:1 15:1 38:1 14:1 37:1 135:3 137:1 40:1 168:2 43:1 23:1 45:1
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	53	Wyatt Ralston	Giratina LZ Box	9681	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 3:2 5:1 4:1 7:4 8:2 9:2 32:1 11:4 12:4 15:4 10:4 14:2 18:2 19:4 20:4 21:4 22:3 23:2
+k	Crabominable V	FST 76	FST	76	Basic	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	54	Ryan Mefford	Snorlax Stall	9682	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	128:4 129:2 198:1 164:1 96:1 98:4 165:3 121:3 8:2 133:2 32:2 167:1 166:1 130:1 132:1 131:1 124:1 18:4 12:4 13:4 15:2 38:2 101:1 11:1 14:1 122:1 135:3 137:1 40:1 168:3 23:1
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	55	Arjun Khadse	Gardevoir	9683	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	46:4 47:3 48:1 50:2 49:2 6:1 53:1 5:1 52:1 54:1 51:1 55:1 32:4 56:2 8:1 11:4 35:3 59:3 58:3 18:2 14:2 60:2 37:1 62:1 61:1 21:10 63:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	56	Michael Meal	Gardevoir	9684	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	46:4 47:3 48:1 50:2 49:2 51:1 54:1 53:1 5:1 52:1 6:1 32:4 56:2 8:1 124:1 11:4 35:3 59:3 58:3 60:2 14:2 18:2 37:1 62:1 61:1 21:10 63:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	57	Emmet Hurley	Giratina LZ Box	9685	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 3:2 6:1 4:1 5:1 7:4 9:2 8:1 12:4 11:4 10:4 15:3 17:2 14:2 13:1 18:1 19:3 20:4 21:4 22:3 23:3
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	58	Ben Dobberstein	Miraidon	9686	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	64:2 69:2 73:2 66:1 67:1 65:1 68:1 70:1 72:1 97:1 74:1 71:1 173:4 8:2 88:1 75:4 35:4 12:2 17:2 11:1 14:1 15:1 76:1 135:1 40:1 77:2 148:1 78:16 45:1
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	59	Velen Ricci	Giratina LZ Box	9687	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 3:2 4:1 5:1 6:1 55:1 7:4 9:2 8:2 11:4 10:4 15:3 12:3 17:2 14:2 37:1 19:3 20:4 21:4 23:3 22:3
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	60	Joe Turrentine	Arceus	9688	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	79:4 80:3 81:2 82:2 83:1 84:1 51:1 73:1 72:1 85:1 55:1 86:1 32:4 8:4 87:2 31:1 88:1 12:4 35:4 37:2 17:1 42:1 41:1 19:3 21:6 45:4 20:2 153:1
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	61	Daniel Evans	Giratina LZ Box	9227	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 3:2 5:1 4:1 7:4 9:2 8:1 10:4 11:4 12:3 15:2 17:2 14:2 18:2 16:1 13:1 19:4 21:4 20:4 23:3 22:3
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	62	Derek Hu	Charizard Pidgeot	9689	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	89:2 91:1 90:1 92:1 93:3 94:2 95:2 96:1 54:1 55:1 6:1 97:1 98:4 8:3 32:2 56:1 31:1 11:4 35:4 59:4 18:2 58:2 14:1 37:1 24:2 40:1 42:1 43:2 62:1 100:7
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	63	Sean Burns	Giratina LZ Box	9690	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 3:2 4:1 5:1 7:4 8:2 9:2 32:1 10:4 11:4 12:3 15:2 14:2 16:1 17:1 13:1 18:1 19:4 20:4 21:4 22:3 23:3
+k	Shaymin V	BRS 13	BRS	13	Basic	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	64	Daniel Dempster	Giratina LZ Box	9691	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 3:1 199:1 5:1 4:1 69:1 7:4 9:2 8:1 88:1 11:4 10:4 15:3 17:3 12:3 14:2 18:1 13:1 19:3 20:4 21:4 22:3 78:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	66	Chris Brewer	Lost Box Paradox	9692	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 4:1 141:1 68:1 69:1 140:1 180:1 192:1 5:1 73:1 6:1 7:4 8:1 9:1 88:1 11:4 15:4 10:4 17:3 14:3 12:3 37:2 101:1 18:1 193:2 40:1 148:2 149:5 22:2 78:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	67	Mitchel Silva	Giratina LZ Box	9693	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 3:2 5:1 6:1 72:1 4:1 7:4 9:2 8:1 10:4 11:4 12:3 16:2 15:2 18:2 14:2 13:1 19:4 20:4 21:4 22:3 23:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	68	Kevin Clemente	Charizard Pidgeot	9694	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	89:3 91:1 92:1 93:3 94:2 95:2 55:1 54:1 96:1 97:1 6:1 98:4 8:3 32:3 56:1 33:1 11:4 35:4 59:4 18:2 37:2 58:1 14:1 24:1 40:1 99:1 61:2 43:1 100:7
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	69	Philip Nguyen	Gardevoir	9695	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	46:4 47:3 48:1 50:2 49:2 54:1 51:1 55:1 5:1 52:1 53:1 6:1 32:4 56:2 8:1 33:1 11:4 58:3 35:3 60:2 59:2 18:2 14:2 37:1 62:1 61:1 21:10 63:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	70	Dylan Smeigh	Giratina LZ Box	9696	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 4:2 3:1 5:1 7:4 9:2 32:2 8:2 11:4 12:4 15:4 10:4 14:2 18:1 19:4 21:4 20:4 22:3 23:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	71	Devin Gude	Charizard Pidgeot	9697	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	89:2 91:1 90:1 92:1 93:3 94:2 95:2 97:1 6:1 96:1 54:1 180:1 55:1 98:4 8:3 32:3 124:1 11:4 59:4 35:4 58:2 37:2 14:2 18:1 40:1 24:1 99:1 61:1 62:1 100:7
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	72	Andy Zhang	Chien-Pao Baxcalibur	9698	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	154:3 155:3 81:2 82:2 157:2 69:1 97:1 5:1 6:1 55:1 116:4 56:2 9:1 32:1 8:1 11:4 159:4 35:4 12:3 59:3 37:1 18:1 14:1 38:1 160:1 19:2 23:8 78:1
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	73	Joshua Sanstrum	Giratina LZ Box	9699	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 3:1 6:1 5:1 4:1 7:4 9:2 8:2 32:1 11:4 10:4 12:3 15:2 17:2 14:2 13:2 16:1 18:1 19:3 21:4 20:4 22:3 23:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	74	Jack Saunders	Giratina LZ Box	9700	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 6:1 3:1 4:1 5:1 7:4 9:2 8:2 32:1 10:4 11:4 12:3 15:2 16:2 13:2 14:2 18:1 19:3 21:4 20:4 22:3 23:3
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	98	Austin Drake	Giratina LZ Box	9700	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 6:1 3:1 4:1 5:1 7:4 9:2 8:2 32:1 10:4 11:4 12:3 15:2 16:2 13:2 14:2 18:1 19:3 21:4 20:4 22:3 23:3
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	75	Elliot Gantner	Inteleon Urshifu	9701	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	107:3 108:3 109:2 110:2 111:2 112:2 85:1 74:1 97:1 113:1 32:3 56:2 106:2 115:2 114:2 98:1 33:1 35:4 11:4 117:2 12:1 17:1 118:1 40:2 24:2 119:3 23:5 120:4
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	76	Joseph Chigbrow	Giratina LZ Box	9702	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 4:1 3:1 5:1 7:4 9:2 32:2 8:1 158:4 10:4 12:4 11:3 14:2 15:2 17:2 37:1 19:4 21:4 22:3 20:3 23:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	77	Alex McNeill	Lost Box Paradox	9703	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 140:2 4:1 5:1 192:1 6:1 69:1 180:1 68:1 7:4 8:1 9:1 11:4 12:4 10:4 15:4 14:3 17:3 37:2 101:1 18:1 193:2 40:1 148:2 149:4 78:2 22:2 23:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	78	German Herrera	Fusion Mew	9704	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	25:4 26:3 27:4 28:1 29:1 30:2 8:2 31:1 32:1 36:4 34:4 11:4 35:4 37:4 15:2 38:1 12:1 17:1 101:1 40:4 42:1 19:2 43:1 44:4 45:3
+k	Zeraora	SIT 56	SIT	56	Basic	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	79	Cole Rosario	Miraidon Flaaffy	9705	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	64:3 66:2 67:2 68:2 71:1 200:1 73:1 65:1 69:1 8:3 56:3 32:2 31:2 98:1 75:4 35:4 16:2 17:2 12:1 37:1 135:2 40:1 19:3 77:1 78:13 45:1
+k	Thorton	LOR 167	LOR	167	Supporter	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	80	Bennie Pell	Roaring Moon	9706	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	140:3 73:1 74:1 5:1 69:1 141:1 143:4 201:1 8:1 11:4 144:4 118:4 145:4 12:3 35:3 146:3 15:2 101:1 38:1 17:1 40:1 161:4 149:6 23:3 78:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	81	Joey Gaffney	Lost Box Paradox	9707	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 140:1 73:1 69:1 68:1 180:1 5:1 4:1 195:1 7:4 9:1 88:1 8:1 11:4 10:4 12:4 17:3 14:3 15:3 37:2 18:1 101:1 40:2 193:1 135:1 148:2 23:4 149:3 78:2 20:1
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	82	Leandro Cortez	Chien-Pao Baxcalibur	9708	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	154:3 157:3 155:3 81:2 82:2 5:1 6:1 69:1 97:1 116:4 32:1 8:1 35:4 159:4 11:4 59:3 12:2 14:2 101:1 17:1 18:1 118:1 161:4 23:8 78:2
+k	Greedent V	FST 217	FST	217	Basic	No	seite
+k	Greedent VMAX	FST 218	FST	218	VMAX	No	seite
+k	Suicune V	EVS 31	EVS	31	Basic	No	seite
+k	Toy Catcher	EVS 163	EVS	163	Item	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	83	Ray Chen	Iron Valiant Box	9709	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	182:3 202:2 203:2 188:1 189:1 74:1 96:1 204:1 198:1 97:1 5:1 115:4 7:2 8:1 124:1 32:1 16:4 11:4 35:3 17:3 15:2 118:2 205:2 122:1 101:1 184:2 40:1 148:3 23:6 20:2
+k	Articuno	SIT 36	SIT	36	Basic	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	84	John Mostowy	Lost Zone Box	9710	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 3:1 4:1 206:1 5:1 6:1 195:1 140:1 69:1 7:4 8:1 88:1 9:1 10:4 11:4 15:4 14:4 12:3 17:3 37:2 101:1 18:1 135:1 174:1 40:1 148:2 149:3 23:3 21:2 78:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	85	Benjamin Chang	Gardevoir	9711	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	46:4 47:3 48:1 50:2 49:2 53:1 5:1 51:1 54:1 6:1 55:1 52:1 32:4 8:1 124:1 57:1 33:1 11:4 58:3 35:3 60:2 14:2 59:2 18:2 37:1 62:1 61:1 21:10 63:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	86	Bradley Ireland	Gardevoir	9712	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	46:4 47:3 48:1 50:3 49:2 51:1 53:1 52:1 6:1 5:1 32:4 57:2 56:1 8:1 58:4 60:4 35:3 59:3 18:2 14:2 12:1 37:1 61:1 62:1 21:10 63:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	87	Nicolas Galli	Giratina LZ Box	9713	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 3:2 4:1 5:1 7:4 9:2 8:2 32:1 11:4 10:4 12:3 17:2 14:2 15:2 18:1 13:1 19:4 20:4 21:4 22:3 23:3
+k	Remoraid	PAR 33	PAR	33	Basic	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	88	Brandon Salazar	Inteleon Urshifu	9714	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	107:3 108:3 109:2 110:2 207:2 112:2 113:1 74:1 85:1 97:1 56:3 32:2 115:2 114:2 106:2 33:1 98:1 11:4 35:4 117:2 118:2 12:1 17:1 40:2 24:1 119:3 23:5 120:4
+k	Klawf	PAR 105	PAR	105	Basic	No	seite
+k	Hisuian Electrode V	SP 294	SP	294	Basic	No	seite
+k	Brute Bonnet	PAR 123	PAR	123	Basic	No	seite
+k	Radiant Hisuian Sneasler	LOR 123	LOR	123	Basic	No	seite
+k	Grant	ASR 144	ASR	144	Supporter		seite
+k	Spicy Seasoned Curry	ASR 151	ASR	151	Item	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	89	James Musser	Klawf	9715	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	208:4 209:3 81:2 82:2 210:2 72:1 74:1 211:1 8:3 56:3 31:2 32:2 212:1 11:4 35:4 213:4 12:2 15:2 17:2 14:1 147:3 40:2 163:1 148:3 62:1 45:4
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	90	Hasan Kunukcu	Gardevoir	9716	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	46:3 162:1 47:3 48:1 49:2 50:2 53:1 54:1 5:1 6:1 51:1 52:1 55:1 32:4 8:1 56:1 124:1 57:1 11:4 35:3 58:3 14:2 60:2 18:2 59:2 37:1 61:1 62:1 21:10 63:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	91	Atomos Billings	Miraidon	9717	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	69:2 64:2 74:2 73:2 66:1 67:1 65:1 97:1 71:1 68:1 72:1 70:1 173:4 8:3 88:2 56:1 75:4 35:4 17:2 16:1 11:1 40:2 77:3 78:17
+k	Sky Seal Stone	CRZ 143	CRZ	143	Tool		seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	92	Jose Villarreal	Lost Box Paradox	9718	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 192:1 68:1 141:1 69:1 180:1 140:1 5:1 4:1 7:4 88:2 8:1 11:4 10:4 15:4 12:4 17:3 14:3 101:1 18:1 37:1 193:2 214:1 40:1 148:2 149:4 22:2 23:2 78:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	93	Harrison Frazier	Charizard Pidgeot	9719	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	89:2 91:1 90:1 92:1 93:3 94:2 95:2 54:1 96:1 97:1 6:1 55:1 98:4 8:3 32:3 56:1 59:4 35:4 11:4 58:2 37:2 18:1 14:1 40:1 99:1 104:1 43:2 62:1 100:7 20:1
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	94	Iyla Sutherland	Giratina LZ Box	9720	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 4:2 3:1 5:1 140:1 7:4 9:2 8:2 11:4 10:4 12:4 15:3 17:2 14:2 16:1 18:1 19:3 21:4 22:3 20:3 149:3
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	95	Johnson Li	Miraidon Flaaffy	9721	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	64:3 66:2 67:2 68:2 69:2 74:1 73:1 65:1 71:1 56:4 8:3 32:2 31:2 75:4 35:4 17:2 16:1 12:1 37:1 135:2 40:2 19:2 77:1 78:13 45:1
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	96	Jonathan Ramirez	Lost Box Charizard	9722	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 3:2 4:2 6:1 55:1 140:1 105:1 7:4 106:2 9:1 8:1 11:4 12:4 10:4 15:4 17:3 14:2 13:2 18:2 101:1 38:1 37:1 161:2 61:1 149:4 100:2 21:2 20:1
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	97	Gerald Chavez	Charizard Pidgeot	9723	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	89:3 91:1 92:1 93:3 94:2 95:2 96:1 97:1 54:1 6:1 55:1 98:4 32:3 8:3 56:1 59:4 35:4 11:4 58:2 37:2 14:1 18:1 40:2 104:1 99:1 43:1 61:1 62:1 100:7
+k	Feebas	SIT 39	SIT	39	Basic	No	seite
+k	Milotic	EVS 38	EVS	38	Stage 1	No	seite
+k	Letter of Encouragement	OBF 189	OBF	189	Item		seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	99	Franxl Zaragoza	Gholdengo	9724	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	186:2 185:2 187:4 188:1 189:1 215:1 216:1 5:1 6:1 57:4 116:2 9:1 8:1 11:4 159:4 158:4 35:3 12:3 118:2 117:1 14:1 217:1 161:4 23:6 191:5
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	100	Blake Zeller	Charizard Pidgeot	9725	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	89:3 91:1 92:1 93:3 94:2 95:2 96:1 97:1 55:1 54:1 6:1 98:4 32:3 8:3 56:1 35:4 11:4 59:4 18:2 37:2 58:2 14:1 40:1 104:1 99:1 61:1 62:1 43:1 100:7
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	101	Erik Arts	Gardevoir	9726	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	46:4 47:3 48:1 50:2 49:2 53:1 51:1 52:1 54:1 5:1 6:1 55:1 32:4 57:2 8:1 33:1 11:4 58:4 35:3 60:2 14:2 59:2 18:2 61:1 62:1 21:10 63:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	102	Matthew Stratford	Arceus	9727	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	79:4 80:3 81:2 82:2 83:1 84:1 51:1 85:1 73:1 86:1 55:1 72:1 32:4 8:4 87:2 88:1 31:1 35:4 12:4 37:2 17:1 41:1 42:1 19:3 21:7 45:4 20:2
+k	Venusaur V	SP 100	SP	100	Basic	No	seite
+k	Venusaur VMAX	SP 102	SP	102	VMAX	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	103	Brian Myers	Arceus Giratina	9728	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	79:4 80:3 1:2 2:2 81:2 82:2 218:1 219:1 86:1 72:1 32:4 31:4 8:3 88:1 35:4 12:4 37:2 17:1 16:1 19:3 22:6 21:4 45:4
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	104	Devin Ardissono	Charizard Pidgeot	9729	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	89:2 91:2 92:1 93:3 94:2 95:2 96:1 97:1 6:1 55:1 54:1 98:4 32:3 8:3 56:1 11:4 35:4 59:4 37:2 14:1 17:1 18:1 12:1 58:1 40:1 104:1 99:1 43:2 62:1 100:7
+k	Luminous Energy	PAL 191	PAL	191	Special Energy	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	105	Dominic Viola	Lost Zone Box	9730	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:1 2:1 170:1 4:1 3:1 140:1 69:1 5:1 7:4 11:4 10:4 15:4 14:4 12:3 17:2 13:2 18:1 101:1 38:1 172:1 35:1 161:2 149:3 23:3 21:2 78:2 20:2 22:1 220:1
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	106	Charlie Kerr	Charizard Pidgeot	9731	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	91:2 89:2 92:1 93:3 94:2 95:2 97:1 96:1 55:1 6:1 54:1 98:4 32:3 8:3 56:1 35:4 11:4 59:4 58:2 37:2 18:2 14:1 40:1 99:1 104:1 43:2 62:1 100:7
+k	Ice Rider Calyrex V	CRE 45	CRE	45	Basic	No	seite
+k	Ice Rider Calyrex VMAX	CRE 46	CRE	46	VMAX	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	107	Braiden Elfert	Palkia	9732	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	188:3 189:3 221:1 222:1 164:1 127:1 54:1 73:1 72:1 97:1 154:1 5:1 116:4 115:4 8:1 9:1 11:4 158:4 35:3 118:3 16:3 12:2 37:2 17:2 160:1 101:1 23:9
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	108	Scarlet Harris	Giratina LZ Box	9733	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 3:2 4:1 5:1 55:1 7:4 9:2 8:1 124:1 11:4 10:4 12:3 15:2 17:2 18:2 14:2 16:1 13:1 19:3 21:4 20:4 22:3 23:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	109	Mauricio Martinez	Charizard Pidgeot	9734	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	89:2 91:1 90:1 92:1 93:3 94:2 95:2 6:1 54:1 55:1 96:1 97:1 98:4 32:3 8:3 56:1 11:4 35:4 59:4 58:2 37:2 14:1 18:1 99:1 104:1 40:1 43:1 61:1 62:1 100:8
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	110	Evan Jensen	Charizard Pidgeot	9735	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	89:2 90:1 91:1 92:1 93:3 94:2 95:2 55:1 54:1 6:1 97:1 96:1 98:4 32:3 8:3 56:1 11:4 35:4 59:4 37:2 18:2 58:1 14:1 12:1 99:1 24:1 40:1 62:1 61:1 43:1 100:7
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	111	Trenton Staley	Snorlax Stall	9736	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	128:4 129:1 198:1 164:1 96:1 98:4 121:3 165:3 133:2 8:2 32:2 131:1 132:1 166:1 130:1 167:1 124:1 12:4 18:4 13:4 38:3 11:1 101:1 122:1 14:1 37:1 15:1 135:3 163:1 40:1 168:3 23:1
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	112	Le Bui	Miraidon	9737	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	64:2 69:2 73:2 66:1 67:1 65:1 68:1 97:1 74:1 71:1 173:4 8:2 56:1 35:4 75:4 181:4 17:2 11:1 12:1 14:1 37:1 16:1 135:2 40:1 62:1 77:1 78:15 45:1
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	113	Aaron Santos	Roaring Moon	9738	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	140:3 74:1 5:1 73:1 69:1 141:1 143:4 8:1 201:1 11:4 118:4 144:4 145:4 35:3 12:3 15:2 13:2 17:1 38:1 101:1 40:2 161:4 149:6 23:3 78:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	114	Avery Phimmasehn	Inteleon Urshifu	9347	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	107:3 108:3 109:2 110:2 111:2 112:2 113:1 85:1 74:1 72:1 56:3 32:2 114:2 115:2 106:2 98:1 11:4 35:4 118:2 117:2 12:1 17:1 40:2 24:2 119:3 23:5 120:4
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	115	Brandon Baughn	Roaring Moon	9739	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	140:4 74:2 141:1 97:1 5:1 142:1 143:4 8:2 32:1 11:4 35:4 144:4 118:4 15:3 145:3 146:2 17:1 147:2 40:1 135:1 148:3 62:1 149:7 23:3
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	116	Trenton Fuller	Charizard Pidgeot	9740	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	89:2 90:1 91:1 92:1 93:3 94:2 95:2 97:1 96:1 54:1 6:1 55:1 98:4 32:3 8:3 56:1 33:1 11:4 59:4 35:4 58:2 37:2 18:1 14:1 40:1 99:1 104:1 43:2 61:1 100:7
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	117	Gibson Archer-Tang	Snorlax Pidgeot	9741	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	128:3 95:2 94:2 129:2 127:1 72:1 96:1 125:1 98:4 121:3 134:1 165:1 133:1 166:1 167:1 131:1 130:1 132:1 32:1 8:1 13:4 18:4 59:2 12:2 38:2 122:1 101:1 35:1 11:1 135:2 163:1 137:1 40:1 138:2 43:1 169:1 45:3
+k	Delphox V	LOR 27	LOR	27	Basic	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	118	Chad Ross	Charizard Pidgeot	9742	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	89:3 91:1 175:1 93:3 95:2 94:2 54:1 6:1 55:1 223:1 97:1 96:1 98:4 32:3 8:2 56:1 35:4 59:4 11:4 37:2 12:2 18:1 14:1 17:1 40:1 99:1 24:1 62:1 61:1 100:8
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	119	Hunter Slack	Giratina LZ Box	9743	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 3:2 5:1 4:1 7:4 9:2 32:1 8:1 11:4 10:4 15:3 12:3 18:2 14:2 16:1 13:1 17:1 19:4 21:4 20:4 22:3 23:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	120	Tyler Herrmann	Charizard Pidgeot	9744	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	89:3 90:1 92:2 93:3 95:2 94:2 97:1 6:1 55:1 96:1 98:4 32:3 8:2 56:1 35:4 11:4 59:4 37:2 18:2 58:2 14:2 104:1 99:1 24:1 40:1 61:1 62:1 43:1 100:6
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	121	Alex Green	Giratina LZ Box	9745	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 4:1 3:1 5:1 6:1 7:4 9:2 8:2 32:1 10:4 11:4 15:3 12:3 16:2 14:2 13:1 18:1 19:4 20:4 21:4 22:3 23:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	122	Danny Prather	Charizard Pidgeot	9746	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	89:2 91:1 90:1 92:1 93:3 94:2 95:2 54:1 6:1 97:1 96:1 55:1 98:4 32:3 8:3 56:1 35:4 59:4 11:4 58:2 18:2 37:2 14:1 40:1 99:1 24:1 43:1 61:1 62:1 100:7
+k	Darkrai V	ASR 98	ASR	98	Basic	No	seite
+k	Darkrai VSTAR	ASR 99	ASR	99	VSTAR	No	seite
+k	Crossceiver	FST 231	FST	231	Item	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	123	Nick Sheffer	Roaring Moon	9747	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	140:3 224:1 225:1 74:1 5:1 142:1 97:1 143:4 8:1 32:1 144:4 11:4 226:4 158:4 35:3 118:3 145:2 146:2 12:2 37:1 15:1 16:1 14:1 161:4 149:7 23:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	124	Ethan Yi	Giratina LZ Box	9748	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 3:2 5:1 4:1 6:1 7:4 9:2 8:1 10:4 11:4 12:3 15:2 18:2 17:2 14:2 13:1 16:1 19:4 20:4 21:4 22:3 23:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	125	Sean Pluto	Inteleon Urshifu	9749	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	107:3 108:3 109:2 110:2 111:2 112:2 113:1 97:1 85:1 56:3 116:2 115:2 32:2 114:1 106:1 33:1 98:1 11:4 35:4 118:2 117:2 12:1 17:1 40:2 24:2 119:3 23:5 120:4
+k	Drapion V	LOR 118	LOR	118	Basic	No	seite
+k	Klefki	SVI 96	SVI	96	Basic	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	126	Kolton Munson	Urshifu Iron Valiant	9750	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	182:4 109:2 110:2 113:1 227:1 74:1 105:1 228:1 56:3 32:3 7:2 11:4 16:4 17:4 12:3 15:3 146:3 35:2 14:1 101:1 184:2 24:1 40:1 148:3 120:4 220:3
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	127	Eric Ridgeway	Palkia	9751	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	188:3 189:3 81:1 82:1 221:1 222:1 54:1 72:1 206:1 5:1 154:1 97:1 115:4 116:4 8:2 32:1 158:4 35:4 11:4 118:3 12:2 16:2 37:2 17:1 101:1 160:1 23:9
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	128	Pedro Estrada	Entei Iron Valiant	9752	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	182:4 176:3 74:1 105:1 113:1 56:4 7:3 8:2 11:4 16:4 15:4 17:4 12:3 118:1 37:1 101:1 40:2 184:2 135:1 24:1 139:4 100:5 45:2 20:2
+k	Deoxys	FST 120	FST	120	Basic	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	129	Rain Keuma	Fusion Mew	9753	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	25:4 26:3 27:4 229:1 29:1 28:1 31:2 8:2 30:2 32:1 11:4 35:4 36:4 34:4 37:3 39:1 101:1 17:1 16:1 38:1 15:1 40:2 41:1 42:1 19:2 43:1 44:4 45:3
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	130	Alex Kim	Charizard Pidgeot	9754	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	89:2 91:1 90:1 92:1 93:3 94:2 95:2 96:1 97:1 54:1 6:1 55:1 98:4 8:3 32:2 33:1 56:1 11:4 35:4 59:4 58:2 37:2 18:2 14:1 40:1 99:1 104:1 61:1 43:1 62:1 100:7
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	132	Neil Kimball	Roaring Moon	9755	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	140:3 224:1 225:1 74:1 97:1 5:1 142:1 143:4 8:1 32:1 11:4 144:4 158:4 226:4 146:4 35:3 118:3 12:2 16:1 15:1 14:1 37:1 161:4 149:9
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	133	Matthew Connors	Giratina LZ Box	9756	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 4:2 3:1 5:1 7:4 9:2 8:2 32:1 15:4 10:4 11:4 12:3 14:2 13:2 17:1 18:1 19:3 20:4 21:4 22:3 23:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	134	Andrew Scott	Snorlax Pidgeot	9757	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	128:3 94:2 95:2 96:1 125:1 127:1 129:1 72:1 98:4 121:2 165:1 32:1 133:1 167:1 134:1 166:1 131:1 8:1 33:1 130:1 132:1 18:4 12:3 59:3 35:2 38:2 101:1 14:1 15:1 122:1 11:1 37:1 135:3 137:1 40:1 138:1 61:1 62:1 45:3
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	135	Chris Stotts	Lost Box Charizard	9758	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 3:2 4:2 72:1 55:1 105:1 6:1 171:1 7:4 88:2 106:2 9:1 15:4 17:4 11:4 12:3 18:2 13:2 60:2 14:2 37:2 101:1 10:1 24:2 77:2 43:1 21:3 100:2 45:1
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	136	Joseph Sanchez	Giratina LZ Box	9759	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 3:2 72:1 5:1 4:1 6:1 7:4 9:2 8:1 11:4 10:4 12:3 14:2 18:2 15:2 16:1 17:1 13:1 19:4 21:4 20:4 22:3 23:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	137	Harrison Dollar	Gardevoir	9760	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	46:4 47:3 48:1 50:2 49:2 5:1 6:1 52:1 53:1 54:1 32:4 8:1 57:1 33:1 124:1 58:4 11:4 35:3 59:2 14:2 60:2 18:1 38:1 37:1 163:1 62:1 61:1 21:10 63:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	138	Peter DeMartino	Klawf	9761	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	208:4 209:3 81:2 82:2 210:2 211:1 55:1 72:1 74:1 32:4 56:3 8:3 35:4 213:4 11:4 16:2 17:2 12:2 14:1 147:3 24:1 40:1 135:1 148:3 62:1 45:4
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	139	Anthony Zheng	Mew Genesect	9762	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	25:4 26:3 27:4 31:3 8:2 32:1 11:4 34:4 37:4 36:4 35:4 17:2 179:2 39:1 101:1 12:1 38:1 15:1 40:3 41:2 42:1 19:3 45:4 44:1
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	140	Cali White	Gardevoir	9763	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	46:4 47:3 48:1 50:2 49:2 54:1 6:1 52:1 51:1 53:1 5:1 32:4 56:2 8:1 11:4 35:3 59:3 58:3 14:2 60:2 18:2 37:1 163:1 62:2 21:10 63:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	141	Christian Galvan	Gardevoir	9764	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	46:4 47:3 48:1 50:2 49:2 52:1 5:1 54:1 6:1 53:1 56:2 32:2 124:1 8:1 57:1 33:1 11:4 59:3 35:3 58:3 60:2 14:2 18:2 163:1 61:2 62:1 21:10 63:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	142	Tanner Mason	Mew Genesect	9765	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	25:4 26:3 27:4 8:3 31:3 32:1 9:1 33:1 11:4 35:4 37:4 34:4 36:4 12:2 39:1 38:1 17:1 15:1 40:3 41:2 42:1 19:4 45:4
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	143	Christopher Osborn	Charizard Pidgeot	9766	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	89:3 90:1 92:1 93:3 94:2 95:2 96:1 97:1 55:1 6:1 54:1 98:4 32:3 8:3 35:4 11:4 59:4 37:2 14:2 18:1 12:1 58:1 40:1 99:1 104:1 42:1 61:1 43:1 62:1 100:7
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	144	Nic Stewart	Giratina LZ Box	9767	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 3:2 6:1 5:1 4:1 72:1 7:4 8:2 9:1 32:1 11:4 10:4 15:3 12:3 14:2 17:1 16:1 13:1 18:1 19:3 20:4 21:4 22:3 23:2
+k	Toedscool	SVI 24	SVI	24	Basic	No	seite
+k	Toedscruel ex	OBF 22	OBF	22	Stage 1	No	seite
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	145	Tony Vuong	Gholdengo	9768	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	185:2 186:2 187:4 230:1 231:1 54:1 6:1 5:1 124:2 57:2 32:2 8:2 9:1 7:1 35:4 11:4 159:4 118:3 117:2 17:2 12:2 16:1 14:1 13:1 161:3 191:10
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	146	Gabriel Tinio	Inteleon Urshifu	9552	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	107:3 108:3 109:2 110:2 111:2 112:2 72:1 113:1 85:1 74:1 56:3 114:2 115:2 106:2 32:2 33:1 11:4 35:4 117:2 118:2 12:1 17:1 40:2 24:2 119:3 23:5 120:4
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	147	Nick Morin	Roaring Moon	9769	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	140:3 74:2 141:1 69:1 73:1 210:1 5:1 143:4 8:3 9:1 201:1 11:4 118:4 144:4 145:4 35:3 12:2 15:2 17:1 147:2 40:1 135:1 148:3 149:8 78:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	148	Jac Carter	Giratina LZ Box	9770	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 1:3 2:3 3:2 5:1 4:1 55:1 7:4 9:2 8:1 32:1 10:4 11:4 12:3 15:2 18:2 14:2 16:1 17:1 13:1 19:4 20:4 21:4 22:3 23:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	150	Jonathyn Kramer	Lost Box Paradox	9771	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	0:4 180:1 69:1 68:1 4:1 140:1 192:1 5:1 141:1 73:1 7:4 8:1 88:1 9:1 10:4 11:4 15:4 14:3 17:3 12:3 37:2 18:1 101:1 193:2 40:1 148:2 149:4 78:2 22:2 23:2
+d		394	Regional Portland, OR – Limitless	2024-01-06	BST-PAR	151	Daiki Kumasegawa	Charizard Pidgeot	9772	0	0	0	papier		2026-12-19T23:49:06.450714+00:00	89:2 91:2 175:1 93:3 95:2 94:2 55:1 105:1 6:1 96:1 97:1 54:1 32:3 124:2 8:2 56:1 98:1 59:4 35:4 11:4 12:2 18:2 14:2 37:1 17:1 40:1 136:1 61:3 62:1 100:7
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	1	Vinícius Fernandez	Giratina LZ Box	9776	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 3:1 4:1 5:1 7:4 8:2 9:2 124:1 10:4 11:4 15:4 12:3 13:2 14:2 18:1 19:4 20:4 21:4 22:3 23:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	2	Caleb Rogerson	Charizard Pidgeot	9775	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:2 90:1 91:1 92:1 93:3 94:2 95:2 105:1 96:1 97:1 54:1 6:1 55:1 98:4 8:3 32:3 56:1 59:4 35:4 11:4 14:2 37:2 18:1 58:1 16:1 40:1 42:1 24:1 61:2 62:1 100:6
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	37	Tyron Li	Charizard Pidgeot	9775	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:2 90:1 91:1 92:1 93:3 94:2 95:2 105:1 96:1 97:1 54:1 6:1 55:1 98:4 8:3 32:3 56:1 59:4 35:4 11:4 14:2 37:2 18:1 58:1 16:1 40:1 42:1 24:1 61:2 62:1 100:6
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	123	Brandon Salazar	Charizard Pidgeot	9775	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:2 90:1 91:1 92:1 93:3 94:2 95:2 105:1 96:1 97:1 54:1 6:1 55:1 98:4 8:3 32:3 56:1 59:4 35:4 11:4 14:2 37:2 18:1 58:1 16:1 40:1 42:1 24:1 61:2 62:1 100:6
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	3	Gustavo Wada	Gardevoir	9778	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	46:4 47:3 48:1 49:2 50:2 51:1 52:1 54:1 5:1 6:1 55:1 32:4 56:2 8:1 57:1 33:1 11:4 58:3 35:3 60:2 59:2 14:2 18:2 37:1 61:1 62:1 21:10 63:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	4	Ryan Miller	Miraidon	9777	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	64:2 69:2 65:2 73:2 66:1 67:1 71:1 74:1 97:1 227:1 173:3 56:3 8:2 75:4 35:4 12:2 181:2 16:2 17:1 11:1 76:3 40:1 148:2 77:1 78:14 45:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	5	Alex Schemanske	Lost Box Charizard	9773	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 3:2 4:2 105:1 6:1 55:1 227:1 7:4 106:2 88:2 8:1 9:1 11:4 15:4 17:4 12:2 60:2 13:2 14:2 18:2 37:2 101:1 10:1 38:1 24:2 61:2 77:1 21:3 100:2 45:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	6	Isaiah Bradner	Giratina LZ Box	9774	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 3:1 4:1 5:1 6:1 72:1 7:4 8:2 9:2 10:4 11:4 12:3 16:3 15:2 13:2 14:2 18:1 19:3 20:4 21:4 22:3 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	7	Ross Cawthon	Roaring Moon	9779	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:4 141:2 142:1 73:1 74:1 5:1 56:3 143:2 8:2 32:1 31:1 11:4 144:4 145:4 146:3 35:3 118:2 38:1 15:1 17:1 40:2 147:2 174:1 161:3 148:1 149:9
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	8	Russell Monteiro	Giratina LZ Box	9780	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 3:1 4:1 5:1 6:1 227:1 7:4 8:2 9:2 124:1 10:4 11:4 12:3 16:3 15:2 14:2 13:1 18:1 19:3 20:4 21:4 22:3 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	9	Makani Tran	Arceus	9781	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	79:4 80:3 81:3 82:3 83:1 84:1 86:1 55:1 72:1 51:1 127:1 32:4 8:3 31:1 87:1 12:4 35:4 37:2 17:1 38:1 42:1 41:1 19:4 21:6 45:4 153:2 20:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	160	Connor Chiappetta	Arceus	9781	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	79:4 80:3 81:3 82:3 83:1 84:1 86:1 55:1 72:1 51:1 127:1 32:4 8:3 31:1 87:1 12:4 35:4 37:2 17:1 38:1 42:1 41:1 19:4 21:6 45:4 153:2 20:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	173	Nathan Stratford	Arceus	9781	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	79:4 80:3 81:3 82:3 83:1 84:1 86:1 55:1 72:1 51:1 127:1 32:4 8:3 31:1 87:1 12:4 35:4 37:2 17:1 38:1 42:1 41:1 19:4 21:6 45:4 153:2 20:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	10	Calvin Connor	Snorlax Stall	9782	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	128:4 96:1 164:1 72:1 129:1 98:4 32:3 165:3 121:3 167:2 133:2 8:2 130:1 131:1 166:1 132:1 18:4 12:4 13:4 38:2 15:2 122:1 11:1 14:1 101:1 135:3 40:1 163:1 168:4
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	43	Greg Kerien	Snorlax Stall	9782	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	128:4 96:1 164:1 72:1 129:1 98:4 32:3 165:3 121:3 167:2 133:2 8:2 130:1 131:1 166:1 132:1 18:4 12:4 13:4 38:2 15:2 122:1 11:1 14:1 101:1 135:3 40:1 163:1 168:4
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	11	Raymond Long	Gardevoir	9783	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	46:4 47:3 48:1 49:2 50:2 54:1 53:1 51:1 6:1 5:1 55:1 32:4 124:2 56:1 8:1 11:4 58:3 35:3 60:2 59:2 14:2 18:2 37:1 61:2 62:1 21:10 63:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	12	Jay Cristiano	Mew Genesect	9784	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 11:4 35:4 34:4 37:4 36:4 16:2 17:1 12:1 39:1 101:1 38:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	66	Andrew Mahone	Mew Genesect	9784	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 11:4 35:4 34:4 37:4 36:4 16:2 17:1 12:1 39:1 101:1 38:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	70	Gabriel Smart	Mew Genesect	9784	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 11:4 35:4 34:4 37:4 36:4 16:2 17:1 12:1 39:1 101:1 38:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	116	Joshua Everly	Mew Genesect	9784	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 11:4 35:4 34:4 37:4 36:4 16:2 17:1 12:1 39:1 101:1 38:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	125	Christian LaBella	Mew Genesect	9784	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 11:4 35:4 34:4 37:4 36:4 16:2 17:1 12:1 39:1 101:1 38:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	130	Axel Alvarez	Mew Genesect	9784	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 11:4 35:4 34:4 37:4 36:4 16:2 17:1 12:1 39:1 101:1 38:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	194	Josh Allen	Mew Genesect	9784	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 11:4 35:4 34:4 37:4 36:4 16:2 17:1 12:1 39:1 101:1 38:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	203	James Washer	Mew Genesect	9784	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 11:4 35:4 34:4 37:4 36:4 16:2 17:1 12:1 39:1 101:1 38:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	215	Anthony Zheng	Mew Genesect	9784	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 11:4 35:4 34:4 37:4 36:4 16:2 17:1 12:1 39:1 101:1 38:1 40:3 41:2 42:1 19:3 45:4 44:2
+k	Full Face Guard	EVS 148	EVS	148	Tool	No	seite
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	13	Joe Turrentine	Arceus	9785	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	79:4 80:3 81:2 82:2 83:1 84:1 72:1 86:1 55:1 32:4 8:4 87:2 31:2 35:4 12:4 37:2 17:1 232:2 42:1 19:4 45:4 20:2 153:2 149:1 21:1 100:1 23:1 78:1 22:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	14	Julio Santos De Leon	Roaring Moon	9786	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:4 74:2 5:1 97:1 141:1 73:1 143:4 8:1 32:1 145:4 11:4 35:4 158:4 118:3 144:3 15:2 146:2 38:1 160:1 101:1 40:2 161:4 149:6 23:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	15	Daniel Fappiano	Entei Iron Valiant	9787	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	182:4 176:3 74:2 113:1 105:1 56:4 7:2 8:2 11:4 16:4 15:4 17:4 146:3 12:3 118:1 37:1 40:2 184:2 139:4 100:5 45:2 20:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	16	Blake Eure	Roaring Moon	9788	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:4 141:2 74:1 73:1 142:1 5:1 56:4 143:2 32:2 8:2 145:4 144:4 11:4 118:3 35:3 15:2 181:2 38:1 17:1 174:2 40:1 161:4 149:9
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	17	Meng-Yu Wang	Lost Box Charizard	9343	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 3:2 4:2 105:1 6:1 55:1 72:1 7:4 88:2 106:2 9:1 11:4 15:4 17:4 12:3 60:2 13:2 14:2 37:2 18:2 101:1 10:1 38:1 24:2 77:2 61:1 21:3 100:2 45:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	18	James Hart	Mew Genesect	9789	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	25:4 26:3 27:4 31:3 8:2 32:1 33:1 35:4 36:4 11:4 34:3 37:3 17:2 15:2 39:2 38:1 12:1 101:1 40:3 41:2 42:2 19:2 43:1 45:4 44:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	19	Jon Eng	Giratina LZ Box	9790	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 4:1 5:1 6:1 3:1 72:1 7:4 9:2 8:2 11:4 10:4 12:3 14:2 13:2 16:2 15:2 18:1 17:1 19:3 21:4 20:4 22:3 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	69	Aaron West	Giratina LZ Box	9790	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 4:1 5:1 6:1 3:1 72:1 7:4 9:2 8:2 11:4 10:4 12:3 14:2 13:2 16:2 15:2 18:1 17:1 19:3 21:4 20:4 22:3 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	20	Grant Hays	Miraidon	9791	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	64:2 73:2 66:1 67:1 68:1 65:1 69:1 71:1 74:1 227:1 173:4 8:3 98:1 35:4 75:4 11:2 37:2 14:2 16:2 12:1 17:1 76:2 40:1 77:2 78:16 45:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	21	Brendan Cevasco	Miraidon	9792	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	64:2 69:2 66:1 67:1 65:1 68:1 71:1 227:1 97:1 73:1 74:1 173:4 8:2 75:4 35:4 17:2 12:2 11:1 101:1 37:1 14:1 15:1 40:2 135:1 77:3 78:18
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	22	Aaron Santos	Roaring Moon	9793	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:3 74:2 5:1 73:1 69:1 141:1 143:4 8:1 201:1 35:4 11:4 118:4 145:4 144:3 12:2 15:2 13:2 17:1 38:1 101:1 40:2 161:4 149:6 23:3 78:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	23	Andres David Torres	Gardevoir	9794	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	123:2 46:1 162:1 47:3 48:1 50:2 49:2 6:1 51:1 55:1 53:1 52:1 5:1 73:1 32:3 56:1 57:1 124:1 8:1 58:4 11:3 60:2 14:2 35:2 59:2 18:2 118:1 37:1 38:1 62:1 169:1 21:10 63:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	24	Alex Krekeler	Inteleon Urshifu	9795	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	107:3 108:3 109:2 110:2 111:2 112:2 113:1 85:1 97:1 227:1 32:3 115:2 56:2 98:1 106:1 33:1 114:1 116:1 35:4 11:3 117:2 12:2 118:1 17:1 18:1 40:2 24:1 119:3 23:6 120:4
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	25	Paul Margold	Charizard Pidgeot	9796	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:2 91:1 90:1 92:1 93:3 94:2 95:2 97:1 54:1 6:1 55:1 105:1 96:1 98:4 8:3 32:3 56:1 11:4 35:4 59:4 37:2 14:2 58:1 16:1 18:1 40:1 24:1 136:1 61:2 62:1 100:6
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	26	Samuel Liggett	Mew Genesect	9797	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	25:4 26:3 27:4 8:2 31:2 32:2 30:1 11:4 35:4 34:4 37:4 36:4 39:2 17:2 15:2 38:1 101:1 40:3 41:2 19:3 45:4 44:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	27	Nathan Brower	Charizard Pidgeot	9798	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:2 91:1 90:1 92:1 93:3 95:2 94:1 102:1 54:1 6:1 55:1 96:1 97:1 105:1 98:4 8:3 32:2 56:1 11:4 35:4 59:4 37:2 14:2 58:1 18:1 16:1 40:1 42:1 24:1 61:2 62:1 100:7
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	28	David Zheng	Charizard Pidgeot	9799	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:2 90:1 91:1 92:1 93:3 94:2 95:2 97:1 96:1 54:1 6:1 55:1 105:1 98:4 8:3 32:2 56:1 124:1 11:4 35:4 59:4 14:2 37:2 58:1 16:1 18:1 40:1 42:1 24:1 43:1 61:1 62:1 100:6
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	29	Michael Meal	Gardevoir	9800	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	46:4 47:3 48:1 50:2 49:2 51:1 54:1 53:1 5:1 52:1 6:1 55:1 32:4 8:1 124:1 56:1 57:1 11:4 35:3 58:3 60:2 14:2 18:2 59:2 37:1 62:1 61:1 21:10 63:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	91	Aneil Saini	Gardevoir	9800	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	46:4 47:3 48:1 50:2 49:2 51:1 54:1 53:1 5:1 52:1 6:1 55:1 32:4 8:1 124:1 56:1 57:1 11:4 35:3 58:3 60:2 14:2 18:2 59:2 37:1 62:1 61:1 21:10 63:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	109	Allan Xu	Gardevoir	9800	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	46:4 47:3 48:1 50:2 49:2 51:1 54:1 53:1 5:1 52:1 6:1 55:1 32:4 8:1 124:1 56:1 57:1 11:4 35:3 58:3 60:2 14:2 18:2 59:2 37:1 62:1 61:1 21:10 63:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	30	Jerrick Gumila	Gholdengo	9801	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	185:4 187:4 188:1 189:1 5:1 6:1 72:1 57:4 116:2 9:2 8:1 11:4 158:4 159:4 35:3 12:3 118:2 160:1 14:1 38:1 117:1 161:4 23:6 191:4
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	31	Dean Nezam	Lost Zone Box	9802	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 140:2 69:1 195:1 3:1 4:1 5:1 6:1 7:4 9:1 8:1 11:4 12:4 10:4 14:4 15:4 17:3 16:2 101:1 38:1 40:1 161:3 149:4 23:3 78:2 21:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	32	Jason Burch	Roaring Moon	9803	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:4 141:2 69:1 73:1 74:1 5:1 142:1 56:3 143:3 8:1 11:4 35:4 144:4 145:4 181:3 15:2 118:2 17:1 38:1 40:2 174:2 161:4 149:7 78:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	33	Aidan Khus	Lost Zone Box	9804	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 127:2 195:1 164:1 3:1 170:1 5:1 4:1 6:1 7:4 8:1 9:1 11:4 10:4 15:4 12:3 14:3 17:2 16:1 172:1 18:1 38:1 37:1 101:1 13:1 40:2 161:2 23:4 21:3 78:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	34	Michael Davidson	Gardevoir	9666	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	46:4 47:3 48:1 49:2 50:2 5:1 51:1 52:1 6:1 55:1 54:1 32:4 57:2 8:1 58:4 11:4 35:3 59:3 60:3 14:2 18:2 61:1 62:1 21:10 63:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	35	Jake Gearhart	Gardevoir	9805	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	46:4 47:3 48:1 49:2 50:2 53:1 52:1 54:1 5:1 6:1 51:1 55:1 32:4 8:1 57:1 124:1 11:4 58:4 35:3 60:2 59:2 18:2 14:2 37:1 61:1 62:1 21:10 63:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	140	Vincent Owen	Gardevoir	9805	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	46:4 47:3 48:1 49:2 50:2 53:1 52:1 54:1 5:1 6:1 51:1 55:1 32:4 8:1 57:1 124:1 11:4 58:4 35:3 60:2 59:2 18:2 14:2 37:1 61:1 62:1 21:10 63:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	145	David Hendrickson	Gardevoir	9805	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	46:4 47:3 48:1 49:2 50:2 53:1 52:1 54:1 5:1 6:1 51:1 55:1 32:4 8:1 57:1 124:1 11:4 58:4 35:3 60:2 59:2 18:2 14:2 37:1 61:1 62:1 21:10 63:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	36	Nicholas Moffitt	Miraidon Flaaffy	9806	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	66:2 67:2 64:2 65:2 68:1 70:1 72:1 74:1 73:1 69:1 71:1 56:4 8:3 32:2 31:1 98:1 75:4 35:4 16:2 12:1 17:1 76:2 40:2 77:2 19:2 78:13 45:1
+k	Serena	SIT 164	SIT	164	Supporter	No	seite
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	38	Tyler Mathews	Entei Iron Valiant	9807	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	182:3 176:2 81:1 82:1 113:1 74:1 72:1 183:1 105:1 56:4 32:2 8:1 233:1 7:1 11:4 15:4 16:4 17:4 35:2 101:1 118:1 14:1 37:1 184:2 40:2 24:1 139:4 100:5 45:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	39	Dillon Courtney	Roaring Moon	9662	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:4 141:2 142:1 73:1 74:1 5:1 56:3 32:2 143:2 8:2 11:4 144:4 145:4 146:3 35:3 118:2 38:1 15:1 17:1 40:2 147:2 174:1 161:4 149:9
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	207	John Melissari III	Roaring Moon	9662	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:4 141:2 142:1 73:1 74:1 5:1 56:3 32:2 143:2 8:2 11:4 144:4 145:4 146:3 35:3 118:2 38:1 15:1 17:1 40:2 147:2 174:1 161:4 149:9
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	40	Dylan Lefavour	Charizard Pidgeot	9808	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:3 91:1 92:1 93:3 95:2 102:1 94:1 96:1 54:1 55:1 6:1 97:1 98:4 8:3 32:3 56:1 59:4 35:4 11:4 37:2 14:1 58:1 16:1 18:1 24:2 40:1 136:1 61:2 62:1 100:7
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	41	Ryan Antonucci	Gardevoir	9634	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	46:4 47:3 48:1 49:2 50:2 51:1 52:1 53:1 54:1 5:1 6:1 55:1 32:4 56:1 8:1 57:1 11:4 58:4 35:3 59:2 60:2 14:2 18:2 37:1 61:1 62:1 21:10 63:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	42	Riyad Mechel	Giratina LZ Box	9809	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 5:1 3:1 4:1 6:1 7:4 8:2 9:2 11:4 10:4 14:3 12:2 15:2 16:2 13:2 35:1 17:1 18:1 19:3 20:4 21:4 22:3 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	44	Ryan Sabelhaus	Giratina LZ Box	9810	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 4:2 5:1 3:1 6:1 7:4 9:2 8:2 11:4 10:4 12:3 13:2 17:2 15:2 14:2 16:1 18:1 19:3 20:4 21:4 22:3 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	45	Travis Beckwith	Mew Genesect	9811	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 11:4 35:4 34:4 36:4 37:4 38:1 39:1 12:1 101:1 17:1 16:1 15:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	124	John Wanggaard	Mew Genesect	9811	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 11:4 35:4 34:4 36:4 37:4 38:1 39:1 12:1 101:1 17:1 16:1 15:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	216	Ely Greenfeld	Mew Genesect	9811	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 11:4 35:4 34:4 36:4 37:4 38:1 39:1 12:1 101:1 17:1 16:1 15:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	46	James Gillespie	Lost Zone Box	9812	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 4:1 3:1 5:1 6:1 55:1 68:1 195:1 227:1 69:1 7:4 88:2 11:4 12:4 10:4 15:4 17:4 14:4 37:2 18:2 101:1 40:2 148:2 23:4 78:2 21:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	47	Zach Laska	Roaring Moon	9813	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:4 97:1 74:1 142:1 5:1 73:1 141:1 143:4 8:2 32:1 9:1 11:4 144:4 145:4 118:4 35:3 12:2 15:2 17:1 147:2 40:1 174:1 148:3 62:1 149:7 23:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	48	Steve Zhang	Roaring Moon	9814	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:4 73:1 97:1 142:1 5:1 141:1 74:1 56:3 143:2 8:2 32:2 145:4 11:4 144:4 35:3 118:3 146:2 38:1 15:1 101:1 17:1 147:2 40:1 99:1 161:3 148:1 149:7 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	49	Henry Chao	Gardevoir	9711	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	46:4 47:3 48:1 50:2 49:2 53:1 5:1 51:1 54:1 6:1 55:1 52:1 32:4 8:1 124:1 57:1 33:1 11:4 58:3 35:3 60:2 14:2 59:2 18:2 37:1 62:1 61:1 21:10 63:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	50	Maxwell Johnson	Snorlax Stall	9815	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	128:4 96:1 198:1 164:1 129:1 72:1 98:4 165:3 121:3 32:2 133:2 8:2 166:1 167:1 130:1 131:1 132:1 124:1 13:4 18:4 12:4 38:2 15:2 14:1 11:1 101:1 122:1 135:3 163:1 40:1 168:3 23:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	102	Jack Bray	Snorlax Stall	9815	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	128:4 96:1 198:1 164:1 129:1 72:1 98:4 165:3 121:3 32:2 133:2 8:2 166:1 167:1 130:1 131:1 132:1 124:1 13:4 18:4 12:4 38:2 15:2 14:1 11:1 101:1 122:1 135:3 163:1 40:1 168:3 23:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	51	Rafal Gladysz	Roaring Moon	9816	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:4 141:2 74:1 73:1 5:1 142:1 56:4 32:2 143:2 8:1 144:4 11:4 145:4 118:3 181:3 35:3 15:2 38:1 17:1 174:2 40:1 161:4 149:9
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	52	Vaughn Swae	Giratina LZ Box	9817	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 3:1 4:1 5:1 7:4 8:2 9:2 32:1 10:4 11:4 12:3 15:3 17:2 14:2 13:2 18:1 19:4 20:4 21:4 22:3 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	53	Luke Morsa	Gardevoir	9679	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	46:4 47:3 48:1 50:2 49:2 6:1 5:1 97:1 53:1 52:1 51:1 55:1 32:3 56:1 8:1 33:1 57:1 35:4 58:4 60:3 14:2 59:2 18:2 37:1 12:1 38:1 62:1 61:1 21:10 63:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	54	Andrew Antony	Roaring Moon	9818	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:3 224:1 225:1 142:1 5:1 74:1 97:1 143:3 56:2 8:1 32:1 11:4 158:4 226:4 144:4 35:3 118:3 12:2 101:1 14:1 37:1 16:1 17:1 147:2 161:4 149:9
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	55	Jacob Stillwell	Giratina LZ Box	9819	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 4:1 5:1 6:1 3:1 72:1 7:4 9:2 124:1 8:1 11:4 10:4 12:3 18:2 15:2 17:2 14:2 16:1 13:1 19:3 20:4 21:4 22:3 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	148	DJ Alleyne	Giratina LZ Box	9819	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 4:1 5:1 6:1 3:1 72:1 7:4 9:2 124:1 8:1 11:4 10:4 12:3 18:2 15:2 17:2 14:2 16:1 13:1 19:3 20:4 21:4 22:3 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	56	Sammy Allen	Roaring Moon	9820	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:3 74:1 141:1 5:1 142:1 69:1 73:1 143:4 8:1 201:1 118:4 144:4 145:4 11:4 181:3 15:2 12:2 35:2 146:2 38:1 101:1 40:1 161:4 149:6 23:3 78:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	57	Prin Basser	Lost Zone Box	9821	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 170:1 4:1 6:1 5:1 3:1 140:1 164:1 195:1 7:4 106:1 124:1 9:1 15:4 10:4 11:4 17:3 14:2 12:2 172:2 37:2 101:1 18:1 38:1 40:2 61:1 161:1 23:4 149:3 78:2 21:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	58	Regan Retzloff	Chien-Pao Baxcalibur	9822	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	154:3 155:2 156:1 81:2 82:2 157:2 5:1 72:1 116:4 32:1 11:4 35:4 159:4 158:4 12:4 59:3 14:2 160:2 118:1 101:1 161:4 23:8
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	59	Aaron Rozbicki	Gardevoir	9823	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	46:3 123:1 47:3 48:1 50:2 49:2 5:1 6:1 52:1 54:1 51:1 55:1 53:1 32:4 124:2 8:1 56:1 11:4 58:3 35:3 18:2 14:2 60:2 59:2 37:1 61:1 62:1 21:10 63:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	60	Omar Taha	Miraidon Flaaffy	9824	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	66:2 67:2 64:2 69:2 65:2 68:2 74:1 73:1 71:1 72:1 56:3 8:3 98:2 32:2 31:1 75:4 35:4 12:2 16:2 37:1 17:1 135:1 40:1 77:2 78:14 45:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	61	Caleb Gedemer	Miraidon	9825	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	64:2 73:2 69:2 66:1 67:1 71:1 74:1 72:1 68:1 65:1 173:4 8:3 98:1 35:4 75:4 16:2 12:2 14:1 181:1 37:1 17:1 11:1 76:2 40:1 77:2 148:1 78:15 45:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	77	Grant Shen	Miraidon	9825	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	64:2 73:2 69:2 66:1 67:1 71:1 74:1 72:1 68:1 65:1 173:4 8:3 98:1 35:4 75:4 16:2 12:2 14:1 181:1 37:1 17:1 11:1 76:2 40:1 77:2 148:1 78:15 45:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	169	Azul Garcia Griego	Miraidon	9825	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	64:2 73:2 69:2 66:1 67:1 71:1 74:1 72:1 68:1 65:1 173:4 8:3 98:1 35:4 75:4 16:2 12:2 14:1 181:1 37:1 17:1 11:1 76:2 40:1 77:2 148:1 78:15 45:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	62	Stephen Hunter	Gardevoir	9826	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	46:4 47:3 48:1 50:2 49:2 55:1 6:1 5:1 52:1 54:1 53:1 51:1 32:4 8:1 57:1 33:1 11:4 58:4 35:3 59:2 60:2 18:2 14:2 37:1 62:1 61:1 21:10 63:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	63	Gabe Shumway	Giratina LZ Box	9827	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 4:2 5:1 3:1 72:1 7:4 9:2 8:2 11:4 10:4 12:3 15:2 13:2 18:2 14:2 17:1 16:1 19:3 21:4 20:4 22:3 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	135	Dan Hugar	Giratina LZ Box	9827	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 4:2 5:1 3:1 72:1 7:4 9:2 8:2 11:4 10:4 12:3 15:2 13:2 18:2 14:2 17:1 16:1 19:3 21:4 20:4 22:3 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	64	Jake Pilch	Giratina LZ Box	9828	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 5:1 4:1 3:1 227:1 7:4 9:2 8:2 11:4 10:4 12:3 15:2 16:2 13:2 14:2 18:1 17:1 37:1 19:3 20:4 21:4 22:3 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	65	Olivia Battaglia	Arceus	9688	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	79:4 80:3 81:2 82:2 83:1 84:1 51:1 73:1 72:1 85:1 55:1 86:1 32:4 8:4 87:2 31:1 88:1 12:4 35:4 37:2 17:1 42:1 41:1 19:3 21:6 45:4 20:2 153:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	67	Sackett Brehmer	Snorlax Stall	9829	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	128:4 96:1 164:1 129:1 72:1 98:4 121:3 32:3 133:3 165:2 8:2 124:1 166:1 167:1 131:1 130:1 132:1 18:4 12:4 13:4 38:2 15:2 11:1 101:1 122:1 14:1 135:3 163:1 40:1 169:2 168:2
+k	Groudon	PAR 93	PAR	93	Basic	No	seite
+k	Fighting Energy	SVE 6	SVE	6	Basic Energy	No	seite
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	68	Mike Morton	Lost Zone Box	9830	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 140:2 3:1 6:1 5:1 4:1 55:1 234:1 164:1 127:1 7:4 9:1 8:1 15:4 11:4 14:4 10:4 17:3 12:3 37:1 101:1 13:1 38:1 40:1 161:2 61:1 149:4 235:3 23:2 21:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	204	Hunter Butler	Lost Zone Box	9830	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 140:2 3:1 6:1 5:1 4:1 55:1 234:1 164:1 127:1 7:4 9:1 8:1 15:4 11:4 14:4 10:4 17:3 12:3 37:1 101:1 13:1 38:1 40:1 161:2 61:1 149:4 235:3 23:2 21:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	71	Carlos Medina Astete	Chien-Pao Baxcalibur	9831	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	154:3 155:3 81:2 82:2 157:2 6:1 5:1 69:1 116:4 32:1 35:4 158:4 11:4 159:4 59:3 12:3 14:2 118:2 101:1 161:4 23:8 78:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	72	Michael Laundrie	Miraidon	9832	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	64:2 69:2 73:2 66:1 67:1 74:1 71:1 65:1 68:1 227:1 173:4 8:3 98:1 75:4 35:4 12:2 16:2 17:1 11:1 37:1 14:1 76:2 40:1 214:1 77:2 148:1 78:15 45:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	73	Jose Marzan	Charizard Pidgeot	9833	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:2 90:1 91:1 92:1 93:3 94:2 95:2 96:1 6:1 55:1 54:1 97:1 105:1 32:4 98:4 8:3 35:4 11:4 59:4 14:2 37:2 18:2 58:1 24:1 40:1 42:1 62:2 61:1 100:6
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	74	Brooke Fail	Giratina LZ Box	9834	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 4:1 5:1 3:1 6:1 7:4 9:2 8:2 32:1 10:4 11:4 12:3 14:2 15:2 17:2 13:2 16:1 18:1 19:3 20:4 22:3 21:3 23:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	75	Xander Pero	Fusion Mew	9835	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	25:4 26:3 27:4 28:1 29:1 30:2 8:2 31:1 32:1 33:1 11:4 34:4 35:4 36:4 37:4 17:2 12:1 38:1 15:1 40:3 41:1 42:1 19:2 43:1 44:4 45:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	76	Brandon Baughn	Roaring Moon	9836	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:4 74:2 141:1 97:1 5:1 142:1 143:4 8:2 32:1 11:4 35:4 144:4 118:4 15:3 145:3 146:2 17:1 147:2 40:1 174:1 148:3 62:1 149:8 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	78	Felipe Luna Herrera	Charizard Pidgeot	9837	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:2 90:1 91:1 92:1 93:3 95:2 102:1 94:1 54:1 55:1 96:1 97:1 6:1 8:3 32:3 98:3 56:1 33:1 11:4 35:4 59:4 37:2 14:1 17:1 18:1 58:1 40:2 24:1 99:1 62:1 43:1 61:1 100:7
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	79	Parker Lish	Roaring Moon	9838	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:4 74:2 73:1 97:1 142:1 5:1 143:4 8:1 35:4 11:4 181:4 144:4 145:4 118:4 146:3 15:2 160:1 38:1 161:4 149:7 23:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	206	Matthew Brown	Roaring Moon	9838	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:4 74:2 73:1 97:1 142:1 5:1 143:4 8:1 35:4 11:4 181:4 144:4 145:4 118:4 146:3 15:2 160:1 38:1 161:4 149:7 23:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	80	Justin Brothers	Giratina LZ Box	9839	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 3:1 5:1 4:1 6:1 7:4 9:2 8:2 11:4 10:4 12:4 15:3 14:2 13:2 16:2 18:1 19:3 21:4 20:4 22:3 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	81	Jac Carter	Giratina LZ Box	9840	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 5:1 3:1 4:1 72:1 7:4 8:2 9:2 32:1 10:4 12:4 11:3 15:2 13:2 14:2 16:1 17:1 18:1 19:4 20:4 21:4 22:3 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	82	Casey Bennink	Charizard Pidgeot	9841	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:2 91:1 90:1 92:1 93:3 94:2 95:2 54:1 6:1 55:1 96:1 97:1 98:4 32:3 8:3 56:1 35:4 59:4 11:4 37:2 14:1 18:1 58:1 24:2 40:1 42:1 103:1 61:2 62:1 100:7
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	83	Mike Fouchet	Gardevoir	9842	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	46:4 47:3 48:1 50:2 49:2 5:1 53:1 51:1 6:1 52:1 55:1 32:4 56:2 57:1 8:1 35:4 58:4 60:3 14:2 59:2 18:2 37:1 12:1 62:1 61:1 21:10 63:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	113	Arjun Khadse	Gardevoir	9842	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	46:4 47:3 48:1 50:2 49:2 5:1 53:1 51:1 6:1 52:1 55:1 32:4 56:2 57:1 8:1 35:4 58:4 60:3 14:2 59:2 18:2 37:1 12:1 62:1 61:1 21:10 63:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	84	Michele Lesage	Giratina LZ Box	9843	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 3:1 4:1 5:1 140:1 7:4 8:2 9:2 11:4 10:4 12:3 13:2 14:2 15:2 16:2 17:1 18:1 19:3 20:4 21:4 22:3 149:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	85	Conner Hurst	Roaring Moon	9844	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:4 141:2 73:1 142:1 5:1 74:1 56:3 32:2 143:2 8:2 11:4 144:4 145:4 35:3 181:3 118:2 146:2 38:1 17:1 15:1 174:1 147:1 40:1 161:4 149:9
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	86	Maia Melban	Giratina LZ Box	9845	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 4:1 5:1 3:1 6:1 72:1 7:4 9:2 8:2 11:4 10:4 12:3 15:3 14:2 13:2 17:1 18:1 16:1 19:3 21:4 20:4 22:3 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	87	Michael Zheng	Arceus	9846	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	79:4 80:3 81:2 82:2 83:1 84:1 51:1 73:1 55:1 86:1 85:1 72:1 32:4 8:3 87:2 31:1 88:1 12:4 35:4 37:2 18:1 17:1 42:1 41:1 19:3 21:6 45:4 20:2 153:1
+k	Ho-Oh	CEL 1	CEL	1	Basic	No	seite
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	88	Jonathan Valenzuela	Entei Iron Valiant	9847	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	182:4 176:2 74:2 105:1 113:1 236:1 56:4 233:2 32:2 17:4 15:4 16:4 11:4 12:3 118:2 14:1 40:2 184:2 24:1 139:4 148:1 100:4 45:3 194:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	89	Neo Erlandsson	Fusion Mew	9848	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	25:4 26:3 27:4 29:1 28:1 30:2 8:2 31:2 32:1 11:4 35:4 36:4 34:4 37:3 17:2 12:1 39:1 16:1 38:1 40:3 41:1 42:1 19:2 148:1 44:4 45:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	90	Peter Kica	Roaring Moon	9849	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:4 141:2 142:1 74:1 5:1 73:1 56:3 143:2 8:2 32:2 11:4 144:4 145:4 118:4 35:3 12:1 15:1 17:1 38:1 147:2 40:2 174:1 161:4 149:9
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	92	Jordi Paredes	Giratina LZ Box	9850	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 3:2 4:1 5:1 7:4 9:2 8:2 11:4 10:4 12:3 14:2 17:2 15:2 13:2 16:1 18:1 24:1 19:3 21:4 20:3 22:3 23:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	93	Justin Doney	Gardevoir	9851	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	123:3 162:1 47:3 48:1 49:2 50:2 53:1 52:1 6:1 55:1 5:1 54:1 51:1 32:4 8:1 124:1 57:1 58:4 11:4 35:3 59:2 60:2 14:2 18:2 37:1 62:1 61:1 21:10 63:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	94	Phi Nguyen	Charizard Pidgeot	9852	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:3 90:1 92:1 93:3 94:2 95:2 105:1 97:1 54:1 6:1 55:1 96:1 98:4 8:3 32:3 56:1 11:4 35:4 59:4 14:2 37:2 18:1 58:1 16:1 40:1 42:1 24:1 43:1 61:1 62:1 100:6
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	95	Orlando Karam	Gardevoir	9853	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	46:4 47:3 48:1 50:2 49:2 53:1 52:1 54:1 51:1 5:1 6:1 55:1 32:4 8:1 57:1 33:1 11:4 58:4 35:3 60:2 59:2 18:2 14:2 38:1 61:1 62:1 21:10 63:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	96	Grafton Roll	Roaring Moon	9854	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:3 141:2 74:1 73:1 142:1 5:1 56:3 143:2 32:2 201:1 8:1 11:4 145:4 144:4 35:3 181:3 118:3 38:1 15:1 17:1 147:2 40:2 174:1 161:3 148:1 149:9
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	97	Jonathan Herrera	Charizard Pidgeot	9855	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:2 91:1 90:1 92:1 93:3 94:2 95:2 54:1 6:1 55:1 96:1 97:1 105:1 98:4 8:3 32:3 56:1 11:4 35:4 59:4 14:2 37:2 58:1 16:1 18:1 40:1 42:1 24:1 61:1 62:1 43:1 100:6
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	121	Andrew Martin	Charizard Pidgeot	9855	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:2 91:1 90:1 92:1 93:3 94:2 95:2 54:1 6:1 55:1 96:1 97:1 105:1 98:4 8:3 32:3 56:1 11:4 35:4 59:4 14:2 37:2 58:1 16:1 18:1 40:1 42:1 24:1 61:1 62:1 43:1 100:6
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	195	Charles Platel	Charizard Pidgeot	9855	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:2 91:1 90:1 92:1 93:3 94:2 95:2 54:1 6:1 55:1 96:1 97:1 105:1 98:4 8:3 32:3 56:1 11:4 35:4 59:4 14:2 37:2 58:1 16:1 18:1 40:1 42:1 24:1 61:1 62:1 43:1 100:6
+k	Hoopa ex	PAR 98	PAR	98	Basic	No	seite
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	98	Luis Sanabria	Lost Zone Box	9856	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 69:1 3:1 140:1 170:1 5:1 237:1 4:1 6:1 7:4 15:4 17:4 12:4 10:4 11:4 14:3 13:3 172:2 101:1 161:3 23:4 149:4 78:2 21:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	99	Andrew Wu	Lost Box Charizard	9857	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 3:2 4:2 6:1 55:1 227:1 105:1 7:4 88:2 106:2 9:2 15:4 17:4 11:4 12:3 18:2 37:2 60:2 13:2 14:2 101:1 10:1 24:2 77:2 61:1 21:3 100:2 45:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	100	Alexander Engquist	Giratina LZ Box	9858	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 4:2 6:1 5:1 3:1 7:4 8:2 9:2 32:1 10:4 11:4 16:3 15:3 12:2 14:2 18:1 13:1 19:2 22:4 21:4 20:3 23:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	101	Zach Robinson	Giratina LZ Box	9859	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 4:1 5:1 3:1 6:1 7:4 8:2 9:1 32:1 11:4 10:4 12:3 14:2 16:2 15:2 13:2 17:1 18:1 19:3 21:4 22:4 20:4 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	103	Jerry Han	Giratina LZ Box	9860	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 3:2 6:1 4:1 5:1 72:1 7:4 9:2 8:2 10:4 11:4 12:3 15:2 14:2 16:2 13:1 18:1 17:1 19:3 21:4 20:4 22:3 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	104	Zach Elliott	Inteleon Urshifu	9861	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	107:3 108:3 109:2 110:2 111:2 112:2 113:1 85:1 74:1 56:3 32:3 114:2 106:2 33:2 115:1 35:4 11:4 122:2 117:2 118:2 12:1 40:2 24:2 119:3 120:4 23:4
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	105	Nathan Ginsburg	Lost Zone Box	9862	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 3:2 5:1 4:1 170:1 6:1 140:1 69:1 7:4 8:1 9:1 11:4 12:4 15:4 10:4 17:3 14:3 172:2 101:1 38:1 18:1 24:2 161:2 149:4 23:3 21:2 78:2
+k	Zorua	EVS 102	EVS	102	Basic	No	seite
+k	Zoroark	EVS 103	EVS	103	Stage 1	No	seite
+k	Gallade	ASR 62	ASR	62	Stage 2	No	seite
+k	Scyther	MEW 123	MEW	123	Basic	No	seite
+k	Scizor	OBF 141	OBF	141	Stage 1	No	seite
+k	Kleavor	ASR 85	ASR	85	Stage 1	No	seite
+k	Scovillain	SVI 29	SVI	29	Stage 1	No	seite
+k	Jolteon	MEW 135	MEW	135	Stage 1	No	seite
+k	Mightyena	ASR 96	ASR	96	Stage 1	No	seite
+k	Magcargo	LOR 22	LOR	22	Stage 1	No	seite
+k	Slowbro	PGO 20	PGO	20	Stage 1	No	seite
+k	Cynthia's Ambition	BRS 138	BRS	138	Supporter	No	seite
+k	Arezu	LOR 153	LOR	153	Supporter	No	seite
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	106	Anthony Bruno	Zoroark Box	9863	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	238:4 239:4 46:3 47:3 240:1 241:1 242:2 243:1 244:1 245:1 246:1 247:1 248:1 55:1 6:1 32:4 190:2 249:2 250:1 106:1 35:4 58:4 18:2 14:2 12:1 61:3 63:4 191:3 45:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	107	Jacob Smith	Giratina LZ Box	9864	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 4:1 3:1 5:1 6:1 72:1 7:4 8:2 9:2 124:1 10:4 11:4 12:3 14:2 15:2 16:2 13:1 18:1 17:1 19:3 20:4 21:4 22:3 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	108	Mike Hines	Charizard Pidgeot	9865	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:2 90:1 91:1 92:1 93:3 94:2 95:2 96:1 97:1 223:1 6:1 54:1 55:1 98:4 32:3 8:3 56:1 35:4 11:4 59:4 37:2 14:2 58:1 18:1 24:1 99:1 40:1 61:1 43:1 100:8
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	110	Ryan Ginsburg	Snorlax Stall	9432	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	128:4 96:1 164:1 129:1 72:1 98:4 121:3 32:3 165:3 8:2 133:2 124:1 166:1 167:1 132:1 130:1 131:1 18:4 12:4 13:4 38:2 15:2 11:1 101:1 122:1 14:1 135:3 163:1 40:1 168:2 169:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	156	Tyler Unruh	Snorlax Stall	9432	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	128:4 96:1 164:1 129:1 72:1 98:4 121:3 32:3 165:3 8:2 133:2 124:1 166:1 167:1 132:1 130:1 131:1 18:4 12:4 13:4 38:2 15:2 11:1 101:1 122:1 14:1 135:3 163:1 40:1 168:2 169:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	111	Chris Diller	Roaring Moon	9866	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:4 142:1 141:1 5:1 73:1 74:1 97:1 143:3 8:3 56:2 32:2 11:4 35:4 144:4 145:4 118:3 15:2 38:1 17:1 147:2 40:1 148:2 161:2 149:7 23:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	112	Austin Sherman	Charizard Pidgeot	9867	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:3 91:1 92:1 93:3 95:2 94:2 96:1 97:1 54:1 6:1 55:1 105:1 8:3 32:3 98:3 56:1 124:1 11:4 35:4 59:4 14:2 37:2 58:1 16:1 18:1 40:1 24:1 42:1 61:2 62:1 100:6
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	114	Ihana Mazezka	Roaring Moon	9868	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:4 74:2 141:1 73:1 5:1 142:1 143:4 8:1 181:4 144:4 11:4 35:4 146:3 145:3 15:2 118:2 17:1 174:2 40:1 147:1 161:3 148:2 149:9
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	115	Vincent D'Arcy	Giratina LZ Box	9869	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 4:1 3:1 6:1 5:1 7:4 8:2 9:2 124:1 11:4 10:4 12:3 13:2 16:2 15:2 14:2 18:1 19:4 21:4 20:4 22:3 23:2
+k	Thundurus	OBF 70	OBF	70	Basic	No	seite
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	117	Solomon Shurge	Miraidon	9870	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	64:3 69:2 66:1 67:1 71:1 73:1 65:1 68:1 74:1 97:1 251:1 173:4 8:2 75:4 35:3 17:2 11:2 12:1 37:1 18:1 16:1 58:1 40:2 135:1 77:3 78:18
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	118	Alex Smetana	Giratina LZ Box	9871	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 4:1 5:1 72:1 6:1 3:1 7:4 9:2 124:1 8:1 10:4 11:4 12:3 14:2 15:2 18:2 17:1 16:1 13:1 24:1 19:3 21:4 22:3 23:3 20:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	119	Benjamin McEachen	Mew Genesect	9636	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 36:4 11:4 35:4 34:4 37:4 15:2 17:1 101:1 39:1 12:1 38:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	211	Darin O'Meara	Mew Genesect	9636	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 36:4 11:4 35:4 34:4 37:4 15:2 17:1 101:1 39:1 12:1 38:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	120	Jack Wong	Lost Box Paradox	9872	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 4:1 5:1 140:1 69:1 180:1 6:1 73:1 192:1 141:1 7:4 8:1 9:1 88:1 11:4 15:4 10:4 12:3 14:3 17:2 37:2 101:1 16:1 18:1 193:2 40:1 148:2 149:4 22:2 23:2 78:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	122	Phillip Lineberry	Roaring Moon	9873	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:4 73:1 141:1 97:1 74:1 210:1 5:1 143:4 8:1 32:1 11:4 144:4 158:4 145:4 35:4 118:4 15:1 17:1 147:2 40:1 99:1 161:2 148:2 149:7 23:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	126	Gabriel Cruz	Entei Iron Valiant	9874	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	182:4 176:3 113:1 105:1 74:1 56:4 7:2 32:2 8:1 11:4 17:4 16:4 15:4 12:3 118:1 14:1 37:1 184:2 40:2 24:2 135:1 139:4 100:5 45:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	127	Ryan Tongue	Miraidon Flaaffy	9635	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	64:2 65:2 66:2 67:2 68:1 69:1 70:1 71:1 72:1 73:1 74:1 56:4 8:3 32:2 31:2 75:4 35:4 16:2 17:1 12:1 76:2 40:2 19:2 77:2 78:13 45:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	128	Anthony Salomone	Snorlax Stall	9875	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	128:4 129:2 198:1 164:1 96:1 72:1 98:4 165:3 121:3 167:2 32:2 133:2 8:2 132:1 131:1 130:1 166:1 18:4 12:4 13:4 38:2 14:1 101:1 11:1 15:1 135:3 40:1 163:1 168:4 23:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	129	Alex Hill	Roaring Moon	9876	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:4 141:2 74:1 73:1 142:1 5:1 56:3 8:2 143:2 32:1 11:4 35:4 144:4 145:4 118:3 146:2 15:2 17:1 38:1 147:2 174:1 40:1 161:2 148:2 149:9
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	131	Drew Allen	Fusion Mew	9645	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	25:4 26:3 27:4 28:1 29:1 30:2 8:2 31:2 32:1 36:4 34:4 35:4 11:4 37:3 15:2 38:1 17:1 39:1 12:1 40:3 42:1 41:1 19:2 43:1 44:4 45:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	132	Andrew Kennett	Inteleon Urshifu	9877	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	107:3 108:3 207:2 112:2 109:2 110:2 85:1 113:1 97:1 32:3 115:2 114:2 56:2 106:1 33:1 116:1 98:1 35:4 11:4 117:2 17:1 118:1 101:1 12:1 24:2 40:2 119:3 23:5 120:4
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	133	Jeremy Gumila	Gholdengo	9878	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	185:3 186:1 187:4 188:1 189:1 72:1 5:1 6:1 57:4 116:2 9:1 159:4 158:4 11:4 35:3 12:3 118:2 38:1 101:1 160:1 117:1 14:1 37:1 161:4 23:7 191:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	134	Bryan McDaniel	Roaring Moon	9879	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:3 142:1 5:1 69:1 74:1 141:1 73:1 143:4 201:1 8:1 158:4 145:4 11:4 146:3 118:3 144:3 15:2 35:2 12:2 101:1 38:1 40:1 161:4 149:6 23:3 78:2
+k	Kyogre	CRZ 36	CRZ	36	Basic	No	seite
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	136	Morgan Abreu	Chien-Pao Baxcalibur	9880	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	155:2 156:1 81:2 82:2 154:2 157:2 6:1 5:1 252:1 69:1 116:4 32:2 12:4 11:4 35:4 159:4 14:3 59:3 118:2 101:1 18:1 161:4 23:8 78:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	137	Tienthomas Pham	Giratina LZ Box	9881	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 5:1 4:1 3:1 7:4 8:2 9:1 32:1 11:4 10:4 13:4 12:3 14:2 15:2 16:2 17:1 18:1 19:3 21:5 20:4 22:4
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	138	Brendan Gleason	Roaring Moon	9882	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:4 5:1 74:1 73:1 142:1 141:1 143:4 56:2 32:1 8:1 144:4 145:4 181:4 35:4 118:3 12:3 11:2 15:1 17:1 38:1 40:1 147:1 161:3 62:1 149:7 23:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	139	Harrison Frazier	Charizard Pidgeot	9883	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:2 91:1 90:1 92:1 93:3 94:2 95:2 105:1 96:1 97:1 55:1 6:1 54:1 98:4 8:3 32:3 56:1 11:4 35:4 59:4 37:2 58:1 14:1 18:1 16:1 24:1 42:1 40:1 43:1 61:1 62:1 100:7
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	141	Robby Weidman	Charizard Pidgeot	9884	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:3 91:1 92:1 93:3 95:2 94:2 96:1 97:1 54:1 55:1 6:1 98:4 32:3 8:3 56:1 11:4 35:4 59:4 14:2 18:2 37:2 58:1 16:1 40:1 136:1 42:1 61:2 62:1 100:6
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	142	Michael Pramawat	Fusion Mew	9885	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	25:4 26:3 27:4 28:1 8:2 31:2 30:1 32:1 11:4 35:4 34:4 36:4 37:4 16:2 12:1 101:1 39:1 38:1 17:1 40:3 42:1 41:1 19:3 44:4 45:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	143	Brian Garcia	Gholdengo	9886	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	186:4 187:4 188:2 189:2 6:1 180:1 72:1 55:1 5:1 57:3 116:2 9:1 159:4 35:4 158:4 11:4 12:3 118:3 117:1 160:1 14:1 161:3 23:6 191:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	144	Daniel Abramovici	Lost Zone Box	9887	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 4:1 3:1 5:1 195:1 140:1 68:1 69:1 6:1 7:4 9:1 8:1 88:1 11:4 10:4 15:4 12:3 14:3 17:3 37:2 101:1 16:1 13:1 18:1 38:1 40:1 161:2 23:3 149:3 78:2 21:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	146	Rick Wilt	Roaring Moon	9738	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:3 74:1 5:1 73:1 69:1 141:1 143:4 8:1 201:1 11:4 118:4 144:4 145:4 35:3 12:3 15:2 13:2 17:1 38:1 101:1 40:2 161:4 149:6 23:3 78:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	147	Lucas Thiele	Fusion Mew	9672	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	25:4 26:3 27:4 28:1 31:2 8:2 30:2 32:1 35:4 36:4 11:4 34:4 37:3 17:2 39:1 12:1 16:1 38:1 40:3 42:1 24:1 41:1 19:2 148:1 44:4 45:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	149	Miguel Hernandez	Giratina LZ Box	9888	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 3:2 4:1 5:1 6:1 7:4 9:2 8:2 32:1 11:4 10:4 15:2 14:2 12:2 18:1 16:1 17:1 13:1 160:1 35:1 19:3 20:4 21:4 22:3 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	150	Tyler Perry	Giratina LZ Box	9889	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 3:2 4:1 5:1 7:4 8:2 9:2 10:4 11:4 12:3 15:3 17:2 14:2 18:2 16:1 13:1 19:3 21:4 20:3 22:3 23:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	151	Mikela Gassert	Lost Zone Box	9890	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:1 2:1 4:1 3:1 5:1 140:1 69:1 73:1 170:1 7:4 8:1 11:4 14:4 10:4 15:4 12:3 17:2 18:1 13:1 101:1 38:1 172:1 161:2 149:3 23:3 21:2 78:2 20:2 22:1 220:1
+k	Techno Radar	PAR 180	PAR	180	Item	No	seite
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	152	Graham Kovach	Entei Iron Valiant	9891	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	182:4 176:3 113:1 105:1 74:1 227:1 56:4 32:2 7:2 8:2 15:4 17:4 11:4 16:3 12:3 253:1 37:1 118:1 40:2 184:2 24:1 139:4 100:5 20:2 45:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	153	Alex Cruz	Giratina LZ Box	9892	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 4:2 3:1 5:1 72:1 7:4 8:2 9:2 11:4 10:4 12:3 14:2 18:2 15:2 16:2 13:1 17:1 19:3 20:4 21:4 22:3 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	154	Edwin Cohetero	Giratina LZ Box	9893	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 4:2 3:1 5:1 7:4 9:2 8:2 32:1 11:4 10:4 12:3 15:3 14:2 13:2 17:1 18:1 16:1 19:3 20:4 21:4 22:3 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	155	Adam Kalamat	Gardevoir	9545	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	46:4 47:3 48:1 50:2 49:2 53:1 52:1 54:1 51:1 6:1 55:1 5:1 32:4 124:2 8:1 33:1 11:4 58:3 35:3 60:2 59:2 14:2 18:2 37:1 61:1 62:1 21:10 63:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	157	Ming Weng	Miraidon Flaaffy	9894	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	64:3 66:2 67:2 65:2 68:1 73:1 74:1 125:1 71:1 69:1 56:4 8:3 31:2 32:2 35:4 75:4 17:2 16:2 12:1 40:2 76:2 77:3 78:13 45:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	158	Velen Ricci	Giratina LZ Box	9895	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 4:1 3:1 5:1 6:1 7:4 8:2 9:2 12:4 10:4 11:3 15:3 17:2 14:2 18:1 37:1 13:1 19:3 20:4 21:4 22:3 23:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	159	Matthew Padget	Charizard Pidgeot	9896	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:2 91:1 90:1 92:1 93:3 94:2 95:2 55:1 6:1 97:1 54:1 96:1 98:4 8:3 32:3 56:1 11:4 59:4 35:4 37:2 14:2 18:2 58:1 16:1 99:1 24:1 40:1 61:2 62:1 100:6
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	161	Corey Dancause	Entei Iron Valiant	9897	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	182:4 176:3 113:1 183:1 105:1 74:1 56:4 32:2 7:2 8:2 17:4 15:4 16:3 11:3 12:2 253:2 101:1 14:1 37:1 40:2 184:2 24:2 139:4 100:4 20:2 120:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	162	Hal Johnston	Charizard Pidgeot	9898	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	91:2 89:2 92:1 93:3 102:2 95:2 97:1 54:1 6:1 105:1 55:1 96:1 98:4 8:3 32:3 56:1 59:4 11:4 35:4 37:2 14:1 58:1 16:1 18:1 24:1 40:1 42:1 61:2 62:1 100:7
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	163	Victor Manuel Garcia Montes	Gardevoir	9899	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	46:3 162:1 47:3 48:1 50:2 49:2 5:1 6:1 51:1 53:1 52:1 97:1 55:1 32:4 8:1 56:1 57:1 33:1 35:4 58:4 60:3 18:2 14:2 59:2 37:1 61:2 62:1 21:10 63:2
+k	Drifloon	SVI 89	SVI	89	Basic	No	seite
+k	Tulip	PAR 181	PAR	181	Supporter	No	seite
+k	Quad Stone	SIT 163	SIT	163	Item		seite
+k	Champions Festival	SP 296	SP	296	Stadium		seite
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	164	Alexander Vences	Gardevoir	9900	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	123:2 162:2 47:3 49:2 240:1 254:2 6:1 5:1 54:1 52:1 55:1 98:4 8:1 32:1 255:1 11:4 60:3 58:3 35:2 18:1 217:1 37:1 38:1 256:1 13:1 59:1 135:2 178:2 163:1 61:1 257:1 21:10
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	165	Liam Conant	Charizard Pidgeot	9901	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:2 91:1 90:1 92:1 93:3 94:2 95:2 96:1 97:1 55:1 6:1 54:1 105:1 8:3 32:3 98:3 56:1 33:1 11:4 35:4 59:4 14:2 37:2 18:1 58:1 16:1 40:1 24:1 42:1 61:2 62:1 100:6
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	166	David Luo	Giratina LZ Box	9902	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 3:2 4:1 5:1 7:4 9:2 32:1 8:1 11:4 10:4 12:3 15:3 14:2 13:2 18:2 17:1 19:4 20:4 21:4 22:3 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	167	Evan Campbell	Giratina LZ Box	9903	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 5:1 4:1 6:1 3:1 7:4 8:2 9:2 10:4 11:4 14:3 12:3 16:2 15:2 13:2 18:1 17:1 19:3 20:4 21:4 22:3 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	168	Richard McCombs	Gardevoir	9904	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	46:3 162:1 47:3 48:1 50:2 49:2 52:1 6:1 53:1 5:1 51:1 55:1 54:1 32:4 33:1 8:1 57:1 11:4 58:4 35:3 60:2 59:2 14:2 18:2 37:1 61:1 62:1 21:10 63:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	170	Eric Smith	Charizard	9905	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:3 91:1 92:1 93:3 81:2 82:2 6:1 55:1 105:1 54:1 98:3 32:3 8:2 11:4 59:4 35:4 58:2 12:2 14:2 13:1 37:1 18:1 16:1 99:1 42:1 24:1 61:2 62:1 100:8
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	171	Kenneth Mauder	Inteleon Urshifu	9906	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	107:3 108:3 109:2 110:2 111:2 112:2 113:1 85:1 97:1 74:1 32:3 114:2 115:2 56:2 106:2 98:1 33:1 11:4 35:4 12:2 117:2 17:1 118:1 40:2 24:1 119:3 23:5 120:4
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	172	Casey Katsouris	Miraidon	9907	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	64:2 69:2 66:1 67:1 65:1 68:1 71:1 72:1 73:1 97:1 74:1 173:4 8:2 88:1 35:4 75:4 17:2 181:2 11:1 101:1 16:1 37:1 14:1 76:2 40:1 135:1 24:1 77:2 78:15 45:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	174	Josh Chevigny	Charizard Pidgeot	9908	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:3 91:1 92:1 93:3 94:2 95:2 97:1 6:1 96:1 55:1 105:1 54:1 98:4 32:2 8:2 33:1 56:1 35:4 11:4 59:4 18:2 37:2 58:1 14:1 16:1 99:1 40:1 24:1 43:1 61:1 62:1 100:7
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	175	Marcus Gil	Miraidon Flaaffy	9909	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	64:3 66:2 67:2 68:2 65:1 70:1 71:1 73:1 74:1 69:1 56:4 8:3 32:2 98:1 31:1 75:4 35:3 17:2 12:1 16:1 15:1 14:1 135:2 40:1 19:3 77:1 78:13 45:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	176	Matt Bacnis	Lost Box Charizard	9910	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 3:2 4:2 105:1 55:1 6:1 140:1 7:4 106:2 9:1 88:1 8:1 12:4 11:4 10:4 15:4 17:3 14:2 18:2 13:2 37:1 101:1 24:1 77:2 61:1 149:4 21:2 100:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	177	Jeff Opp	Giratina LZ Box	9911	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 140:1 3:1 4:1 6:1 5:1 7:4 9:2 8:2 11:4 10:4 12:2 14:2 15:2 17:2 18:1 13:1 16:1 24:1 19:3 21:4 20:4 22:3 149:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	178	Colin Calvert	Miraidon	9912	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	73:2 64:2 66:1 67:1 72:1 71:1 65:1 74:1 68:1 69:1 97:1 70:1 173:4 8:2 88:1 75:4 35:4 12:2 17:2 16:1 11:1 37:1 14:1 76:2 40:1 77:2 148:1 78:17
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	179	Nathan Maizels	Inteleon Urshifu	9913	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	107:3 108:3 109:2 110:2 111:2 112:2 85:1 74:1 113:1 72:1 32:2 115:2 114:2 106:2 56:2 33:1 98:1 35:4 11:4 117:2 118:2 12:1 17:1 40:2 24:2 119:3 23:5 120:4
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	180	Nairobi Gammage	Fusion Mew	9914	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	25:4 26:3 27:4 28:1 29:1 31:2 30:2 8:2 32:1 34:4 11:4 36:4 35:3 37:3 17:2 12:1 101:1 39:1 15:1 38:1 40:3 41:1 42:1 19:2 43:1 44:4 45:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	181	Michael Bergerac	Lost Box Charizard	9915	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 4:2 3:2 127:1 105:1 227:1 6:1 55:1 7:4 106:3 88:2 9:1 15:4 17:4 11:4 18:3 37:2 13:2 60:2 12:2 101:1 10:1 14:1 24:2 77:2 61:1 21:3 100:2 45:1
+k	Iron Bundle	PAR 56	PAR	56	Basic	No	seite
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	182	Dean Legge	Klawf	9916	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	208:4 209:3 210:2 227:1 74:1 211:1 258:1 98:3 56:3 8:3 32:2 212:1 11:4 213:4 12:4 15:3 146:3 101:1 17:1 14:1 122:1 147:3 40:2 148:3 62:1 45:4
+k	Mewtwo V-UNION	SP 159	SP	159	V-UNION	No	seite
+k	Mewtwo V-UNION	SP 162	SP	162	V-UNION	No	seite
+k	Mewtwo V-UNION	SP 160	SP	160	V-UNION	No	seite
+k	Mewtwo V-UNION	SP 161	SP	161	V-UNION	No	seite
+k	Luxray	PAL 71	PAL	71	Stage 2	No	seite
+k	Rescue Carrier	EVS 154	EVS	154	Item		seite
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	183	Elliot Miller	Gardevoir Mewtwo	9917	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	46:4 47:3 48:1 50:3 49:1 240:1 259:1 260:1 261:1 262:1 263:1 5:1 6:1 55:1 56:4 32:3 132:1 57:1 8:1 58:4 35:4 14:3 59:2 264:1 38:1 18:1 61:2 19:1 21:6 63:4
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	184	Melanie Stamm	Chien-Pao Baxcalibur	9918	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	154:3 155:2 156:1 81:2 82:2 157:2 6:1 69:1 5:1 116:4 32:1 35:4 158:4 11:4 159:4 12:4 59:3 14:2 101:1 118:1 161:4 23:8 78:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	185	Andre Maldonado	Charizard LZ Box	9919	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 93:3 89:2 90:1 4:2 176:1 3:1 6:1 55:1 105:1 7:4 8:2 32:1 88:1 98:1 11:4 59:3 15:3 12:2 16:2 14:2 18:1 37:1 17:1 40:1 42:1 61:2 139:1 100:7 20:2 21:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	186	Christian Chase	Giratina LZ Box	9639	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 3:1 4:1 5:1 6:1 7:4 8:2 9:2 10:4 11:4 12:3 13:2 14:2 15:2 16:2 17:1 18:1 19:3 20:4 21:4 22:3 23:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	190	Zachary Lazaroff	Giratina LZ Box	9639	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 3:1 4:1 5:1 6:1 7:4 8:2 9:2 10:4 11:4 12:3 13:2 14:2 15:2 16:2 17:1 18:1 19:3 20:4 21:4 22:3 23:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	197	Steven Hollingsworth	Giratina LZ Box	9639	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 3:1 4:1 5:1 6:1 7:4 8:2 9:2 10:4 11:4 12:3 13:2 14:2 15:2 16:2 17:1 18:1 19:3 20:4 21:4 22:3 23:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	187	Elizabeth Willet	Charizard Pidgeot	9920	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:2 90:1 91:1 92:2 93:3 94:2 95:2 54:1 6:1 55:1 97:1 96:1 98:4 32:3 8:3 56:1 11:4 35:4 59:4 14:2 37:2 18:1 58:1 40:1 99:1 24:1 61:2 62:1 100:7
+k	Pidgeotto	MEW 17	MEW	17	Stage 1	No	seite
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	188	Richard Stackhouse	Charizard Pidgeot	9921	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:2 91:2 92:2 93:3 94:2 265:1 95:2 176:1 97:1 6:1 55:1 105:1 54:1 98:4 32:2 8:2 9:1 59:4 11:4 35:4 37:2 58:1 16:1 18:1 14:1 40:1 24:1 178:1 61:2 62:1 100:7
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	189	Sebastian Ardila	Giratina LZ Box	9435	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 3:2 4:1 5:1 7:4 9:2 32:1 8:1 10:4 11:4 12:3 14:2 18:2 15:2 17:2 16:1 13:1 19:4 20:4 21:4 22:3 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	191	Nathon Trimberger	Gholdengo	9922	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	186:2 185:2 187:4 188:1 189:1 5:1 72:1 57:4 124:2 9:1 158:4 35:4 11:4 159:4 118:4 117:2 12:2 14:1 160:1 101:1 161:4 23:6 191:4
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	192	Juan Escalera	Charizard Pidgeot	9923	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:2 91:1 90:1 92:2 93:3 94:2 95:2 6:1 54:1 55:1 96:1 97:1 98:4 8:3 32:3 35:4 11:4 59:4 37:2 14:2 58:1 16:1 18:1 40:1 99:1 24:1 62:1 43:1 61:1 100:7
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	193	Hector Ibarra	Giratina LZ Box	9924	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 4:2 5:1 72:1 3:1 7:4 9:2 8:2 11:4 10:4 12:3 15:3 14:2 16:2 18:2 13:1 19:3 21:4 20:4 22:3 23:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	196	Michael Zele	Charizard Pidgeot	9925	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:2 91:1 90:1 92:1 93:3 94:2 95:2 96:1 97:1 54:1 6:1 55:1 98:4 8:3 32:3 56:1 11:4 35:4 59:4 37:2 18:2 14:1 58:1 16:1 40:1 99:1 24:1 43:1 61:1 62:1 100:7
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	198	Nick Flores	Roaring Moon	9926	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:3 74:1 97:1 73:1 142:1 141:1 5:1 143:4 8:2 32:1 144:4 11:4 145:4 35:4 118:4 13:2 15:2 17:1 147:2 40:1 99:1 174:1 148:3 77:1 149:7 23:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	199	Jackson Horn	Giratina LZ Box	9927	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 1:3 2:3 6:1 72:1 4:1 3:1 5:1 7:4 8:2 32:1 9:1 11:4 10:4 12:3 17:2 15:2 14:2 18:1 13:1 16:1 19:3 20:4 21:4 23:3 22:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	200	Evelyn Estridge	Miraidon	9928	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	64:2 66:1 67:1 73:1 69:1 97:1 65:1 71:1 74:1 68:1 227:1 173:3 8:2 98:1 88:1 32:1 75:4 35:4 17:2 15:1 37:1 11:1 14:1 12:1 76:3 40:1 135:1 148:2 77:1 78:16 45:1
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	201	Tiger Hickman	Gholdengo	9929	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	186:4 187:4 188:2 189:2 6:1 5:1 57:4 116:2 31:1 159:4 158:4 11:4 12:3 35:3 118:3 14:2 37:1 117:1 160:1 161:3 23:6 191:4
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	202	Devin Hofknecht	Charizard Pidgeot	9930	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	91:2 89:2 92:1 93:3 94:2 95:2 6:1 55:1 54:1 97:1 96:1 98:4 32:3 8:3 56:1 35:4 11:4 59:4 14:2 37:2 58:1 16:1 18:1 24:1 104:1 99:1 40:1 61:2 62:1 100:6
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	205	Pablo Marquez	Inteleon Urshifu	9646	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	107:3 108:3 109:2 110:2 111:2 112:2 113:1 85:1 97:1 32:3 114:2 115:2 56:2 98:1 33:1 106:1 116:1 11:4 35:4 117:2 118:1 17:1 12:1 101:1 18:1 40:2 24:1 119:3 23:5 120:4
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	208	Nicholas Hughes	Gholdengo	9931	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	185:2 186:2 187:4 188:2 189:2 5:1 72:1 57:3 124:1 9:1 8:1 116:1 35:4 158:4 11:4 159:4 12:3 118:2 160:1 117:1 14:1 38:1 161:3 23:6 191:5
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	209	Peyton Bauermeister	Mew Genesect	9932	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 33:1 11:4 35:4 37:4 36:4 34:4 15:2 12:1 39:1 17:1 38:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	210	Dre Alderette	Fusion Mew	9933	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	27:4 25:3 26:3 229:1 29:1 28:1 30:2 8:2 31:2 32:1 36:4 35:4 11:4 37:3 34:3 15:1 16:1 17:1 101:1 12:1 38:1 40:2 24:2 41:1 42:1 19:2 43:1 44:4 45:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	212	Dino Sukalic	Gardevoir	9934	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	46:4 47:3 48:1 49:2 50:2 53:1 97:1 5:1 6:1 51:1 52:1 73:1 32:4 8:1 33:1 57:1 124:1 58:4 60:4 35:3 59:2 14:2 18:2 37:1 38:1 61:1 62:1 21:10 63:2
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	213	Andrew Padron	Charizard Pidgeot	9935	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:2 91:1 90:1 92:1 93:3 94:2 95:2 54:1 55:1 96:1 97:1 6:1 98:4 8:3 32:3 56:1 11:4 35:4 59:4 14:2 37:2 18:1 58:1 16:1 40:1 99:1 24:1 61:2 62:1 100:7
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	214	Hector Fuentes	Charizard Pidgeot	9936	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:2 91:1 90:1 92:1 93:3 94:2 95:2 54:1 6:1 55:1 96:1 97:1 105:1 98:4 32:3 8:3 35:4 59:4 11:4 14:2 37:2 16:1 18:1 58:1 40:1 99:1 42:1 24:1 61:2 62:1 100:6
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	217	Bryan Lindley	Roaring Moon	9937	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	140:4 141:1 74:1 73:1 5:1 143:4 8:2 11:4 144:4 145:4 118:4 35:3 12:3 13:2 15:2 146:2 101:1 14:1 38:1 17:1 161:4 149:7 23:3
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	218	Lucas Richardson	Gholdengo	9938	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	185:4 187:4 188:2 189:2 5:1 6:1 57:3 116:2 8:1 124:1 158:4 159:4 11:4 118:3 12:3 35:3 160:1 117:1 14:1 161:4 23:6 191:5
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	219	Matthew Holland	Charizard Pidgeot	9939	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	89:3 91:1 92:1 93:3 94:2 95:2 96:1 97:1 54:1 6:1 55:1 98:4 8:3 32:3 56:1 11:4 35:4 59:4 37:2 58:1 14:1 18:1 16:1 104:1 99:1 24:1 40:1 43:1 61:1 62:1 100:7
+d		395	Regional Charlotte, NC – Limitless	2024-01-20	BST-PAR	220	Ryan Mooney	Lost Box Paradox	9940	0	0	0	papier		2026-12-19T23:51:58.884422+00:00	0:4 4:1 192:1 180:1 171:1 5:1 68:1 141:1 73:1 140:1 69:1 7:4 88:1 9:1 8:1 11:4 10:4 15:4 12:3 14:3 17:2 101:1 38:1 193:2 40:1 148:2 61:1 23:3 149:3 20:2 78:2 22:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	1	Fabrizio Inga Silva	Mew Genesect	9956	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 36:4 11:4 35:4 37:4 34:3 16:2 17:1 39:1 12:1 101:1 38:1 40:3 41:2 42:1 19:3 43:1 45:4 44:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	2	Brent Tonisson	Giratina LZ Box	9957	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 1:3 2:3 3:2 4:1 5:1 7:4 8:2 9:2 10:4 11:4 12:4 15:4 14:2 18:2 19:4 20:4 21:4 22:3 23:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	3	Brennan Kamerman	Lost Box Charizard	9960	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 4:2 3:2 6:1 55:1 105:1 140:1 164:1 127:1 7:4 106:2 9:1 8:1 11:4 12:4 10:4 15:4 14:2 18:2 17:2 101:1 37:1 16:1 40:1 77:2 61:1 149:4 100:2 21:2 20:1
+k	Egg Incubator	PGO 66	PGO	66	Item		seite
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	4	Niklaus Christen	Snorlax Stall	9958	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	128:4 96:1 164:1 129:1 98:2 121:2 133:2 165:2 8:1 32:1 167:1 166:1 132:1 130:1 131:1 18:4 12:4 13:4 226:4 34:4 181:3 38:2 122:1 11:1 101:1 266:1 14:1 15:1 17:1 135:2 161:4
+k	Charmander	PAF 7	PAF	7	Basic	No	seite
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	5	Laurens Van Brecht	Charizard Pidgeot	9961	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	267:2 91:1 90:1 175:1 93:3 95:2 94:2 96:1 97:1 105:1 55:1 6:1 54:1 98:4 32:3 8:3 56:1 11:4 35:4 59:4 14:2 37:2 18:1 12:1 16:1 24:2 42:1 40:1 62:1 61:1 100:6
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	6	Magnus Pedersen	Lost Box Paradox	9959	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 4:1 140:1 69:1 192:1 180:1 141:1 73:1 5:1 7:4 8:1 9:1 88:1 10:4 11:4 12:4 15:4 17:3 14:3 13:1 37:1 18:1 101:1 193:2 135:1 40:1 148:2 149:5 78:2 22:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	7	Gavin Irving	Giratina LZ Box	9962	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 1:3 2:3 3:1 5:1 4:1 7:4 9:2 8:2 124:1 11:4 10:4 12:3 15:2 16:2 14:2 13:2 17:1 18:1 19:3 21:4 20:4 23:3 22:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	8	Keito Arai	Charizard Pidgeot	9963	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	267:3 91:1 175:1 93:3 95:2 94:2 96:1 54:1 55:1 105:1 6:1 8:3 32:3 98:2 124:1 56:1 7:1 11:4 35:4 59:4 12:3 14:2 37:2 17:1 18:1 40:1 42:1 61:1 62:1 100:7
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	9	Aleksander Domek	Roaring Moon	9779	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	140:4 141:2 142:1 73:1 74:1 5:1 56:3 143:2 8:2 32:1 31:1 11:4 144:4 145:4 146:3 35:3 118:2 38:1 15:1 17:1 40:2 147:2 174:1 161:3 148:1 149:9
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	15	Gilles Heyndrickx	Roaring Moon	9779	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	140:4 141:2 142:1 73:1 74:1 5:1 56:3 143:2 8:2 32:1 31:1 11:4 144:4 145:4 146:3 35:3 118:2 38:1 15:1 17:1 40:2 147:2 174:1 161:3 148:1 149:9
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	19	Kamil Świstuń	Roaring Moon	9779	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	140:4 141:2 142:1 73:1 74:1 5:1 56:3 143:2 8:2 32:1 31:1 11:4 144:4 145:4 146:3 35:3 118:2 38:1 15:1 17:1 40:2 147:2 174:1 161:3 148:1 149:9
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	41	Danny Dowling	Roaring Moon	9779	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	140:4 141:2 142:1 73:1 74:1 5:1 56:3 143:2 8:2 32:1 31:1 11:4 144:4 145:4 146:3 35:3 118:2 38:1 15:1 17:1 40:2 147:2 174:1 161:3 148:1 149:9
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	43	Robert Kinbrum	Roaring Moon	9779	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	140:4 141:2 142:1 73:1 74:1 5:1 56:3 143:2 8:2 32:1 31:1 11:4 144:4 145:4 146:3 35:3 118:2 38:1 15:1 17:1 40:2 147:2 174:1 161:3 148:1 149:9
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	80	Oscar Madsen	Roaring Moon	9779	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	140:4 141:2 142:1 73:1 74:1 5:1 56:3 143:2 8:2 32:1 31:1 11:4 144:4 145:4 146:3 35:3 118:2 38:1 15:1 17:1 40:2 147:2 174:1 161:3 148:1 149:9
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	10	Konsta Kallama	Fusion Mew	9964	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	25:4 26:3 27:4 28:1 29:1 8:2 30:2 31:2 9:1 11:4 35:4 36:4 34:4 37:3 39:2 17:2 15:1 38:1 146:1 40:3 42:1 43:2 19:1 44:4 45:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	125	Öjvind Svinhufvud	Fusion Mew	9964	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	25:4 26:3 27:4 28:1 29:1 8:2 30:2 31:2 9:1 11:4 35:4 36:4 34:4 37:3 39:2 17:2 15:1 38:1 146:1 40:3 42:1 43:2 19:1 44:4 45:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	11	Joshua Vanoverschelde	Roaring Moon	9965	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	140:3 73:1 54:1 142:1 97:1 5:1 74:1 141:1 143:4 8:1 144:4 145:4 11:4 35:4 158:4 118:4 15:1 17:1 160:1 146:1 40:2 174:1 161:4 148:1 149:6 23:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	12	Mads Jensen	Charizard Pidgeot	9855	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	89:2 91:1 90:1 92:1 93:3 94:2 95:2 54:1 6:1 55:1 96:1 97:1 105:1 98:4 8:3 32:3 56:1 11:4 35:4 59:4 14:2 37:2 58:1 16:1 18:1 40:1 42:1 24:1 61:1 62:1 43:1 100:6
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	21	Gilles Garré	Charizard Pidgeot	9855	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	89:2 91:1 90:1 92:1 93:3 94:2 95:2 54:1 6:1 55:1 96:1 97:1 105:1 98:4 8:3 32:3 56:1 11:4 35:4 59:4 14:2 37:2 58:1 16:1 18:1 40:1 42:1 24:1 61:1 62:1 43:1 100:6
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	13	Rune Heiremans	Gardevoir	9966	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	46:4 47:3 48:1 50:2 49:2 52:1 53:1 5:1 6:1 51:1 55:1 32:4 56:2 8:1 11:4 35:3 60:3 58:3 59:2 18:2 14:2 37:1 61:2 62:1 21:10 63:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	14	Jacob Mallender	Chien-Pao Baxcalibur	9509	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	154:3 155:2 156:1 81:2 82:2 157:2 5:1 6:1 69:1 258:1 116:4 32:1 11:4 12:4 35:4 159:4 59:3 14:3 118:2 101:1 18:1 161:4 23:8 78:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	16	Tord Reklev	Gardevoir	9967	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	46:4 47:3 48:1 50:2 49:2 51:1 52:1 5:1 54:1 6:1 55:1 32:4 56:2 8:1 11:4 58:4 35:3 59:3 60:2 14:2 18:2 37:1 62:1 61:1 21:10 63:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	17	Roberto Divano	Lost Zone Box	9968	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 4:1 3:1 6:1 170:1 5:1 140:1 69:1 7:4 8:1 88:1 10:4 12:4 11:4 15:4 17:4 13:3 14:3 172:2 101:1 38:1 161:1 23:4 149:4 21:2 78:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	18	Vo Nguyen	Snorlax Stall	9969	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	128:4 96:1 164:1 198:1 129:1 98:4 121:3 165:3 133:2 32:2 8:2 167:1 166:1 130:1 131:1 132:1 124:1 13:4 18:4 12:4 38:2 15:2 14:1 11:1 37:1 101:1 122:1 135:2 137:1 163:1 40:1 168:3 23:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	20	Ross Warren	Mew Genesect	9784	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 11:4 35:4 34:4 37:4 36:4 16:2 17:1 12:1 39:1 101:1 38:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	62	Samer Krayem	Mew Genesect	9784	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 11:4 35:4 34:4 37:4 36:4 16:2 17:1 12:1 39:1 101:1 38:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	22	James Cox	Gardevoir	9970	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	46:4 47:3 48:1 49:2 50:2 53:1 54:1 5:1 6:1 52:1 51:1 32:4 124:2 8:1 33:1 57:1 11:4 58:3 35:3 14:2 59:2 18:2 60:2 37:1 62:1 61:1 21:10 63:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	23	Edwyn Mesman	Gardevoir	9971	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	46:4 47:3 48:1 50:2 49:2 54:1 6:1 5:1 55:1 51:1 53:1 52:1 32:4 56:2 57:1 8:1 11:4 58:3 35:3 60:2 59:2 18:2 14:2 37:1 61:1 62:1 21:10 63:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	24	Owen Waghorn	Charizard Pidgeot	9972	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	267:2 91:1 90:1 92:2 93:3 94:2 95:2 6:1 55:1 54:1 96:1 97:1 105:1 98:4 8:3 32:2 9:1 35:4 59:4 11:4 14:2 37:2 18:1 58:1 16:1 40:1 42:1 24:1 61:2 62:1 100:6
+k	Cleansing Gloves	BRS 136	BRS	136	Tool	No	seite
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	25	Jack Snell	Giratina LZ Box	9973	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 1:3 2:3 4:2 3:1 6:1 5:1 7:4 8:2 9:2 12:4 10:4 11:4 15:4 14:2 16:2 18:1 268:1 19:3 22:4 20:4 21:4
+k	Charcadet	OBF 43	OBF	43	Basic	No	seite
+k	Charcadet	SVI 40	SVI	40	Basic	No	seite
+k	Armarouge	SVI 41	SVI	41	Stage 1	No	seite
+k	Rayquaza V	EVS 110	EVS	110	Basic	No	seite
+k	Rayquaza VMAX	EVS 111	EVS	111	VMAX	No	seite
+k	Radiant Heatran	ASR 27	ASR	27	Basic	No	seite
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	26	Liam Burden	Arceus Rayquaza	9974	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	79:4 80:3 269:2 270:1 271:2 272:2 273:2 223:1 274:1 227:1 73:1 56:3 32:3 8:3 31:1 12:4 35:4 16:1 17:1 38:1 42:1 139:4 100:8 45:4 78:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	30	Connor Morgan	Arceus Rayquaza	9974	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	79:4 80:3 269:2 270:1 271:2 272:2 273:2 223:1 274:1 227:1 73:1 56:3 32:3 8:3 31:1 12:4 35:4 16:1 17:1 38:1 42:1 139:4 100:8 45:4 78:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	27	Stepan Suchanek	Lost Zone Box	9975	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 3:2 195:1 68:1 5:1 6:1 69:1 4:1 171:1 7:4 8:1 9:1 11:4 12:4 17:4 15:4 10:4 14:4 37:2 101:1 18:1 38:1 40:2 161:2 23:4 78:2 21:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	28	Andrea Zorat	Arceus	9976	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	79:4 80:3 81:2 82:2 83:1 84:1 72:1 55:1 86:1 8:4 31:4 32:3 87:2 12:4 35:4 17:1 37:1 232:2 42:1 19:4 100:6 45:4 153:2 20:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	29	Raz Shamir	Charizard Pidgeot	9977	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	267:2 91:1 90:1 92:1 93:3 95:2 94:2 54:1 6:1 55:1 97:1 96:1 98:4 32:3 8:3 56:1 33:1 11:4 35:4 59:4 37:2 14:2 58:1 18:1 24:2 99:1 40:1 61:2 62:1 100:6
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	31	Goncalo Pereira	Mew Genesect	9978	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 35:4 37:4 11:4 34:4 36:4 17:2 12:2 16:1 39:1 38:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	66	Pedro Vicêncio	Mew Genesect	9978	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 35:4 37:4 11:4 34:4 36:4 17:2 12:2 16:1 39:1 38:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	32	Javier Tengo Jofre	Palkia	9979	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	188:3 189:3 221:1 222:1 5:1 72:1 97:1 54:1 204:1 154:1 73:1 115:4 116:4 8:1 9:1 11:4 158:4 35:3 12:3 118:3 16:2 37:2 17:1 160:1 101:1 15:1 161:1 23:9
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	33	Zane Roach	Giratina LZ Box	9639	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 1:3 2:3 3:1 4:1 5:1 6:1 7:4 8:2 9:2 10:4 11:4 12:3 13:2 14:2 15:2 16:2 17:1 18:1 19:3 20:4 21:4 22:3 23:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	136	Samir Sookhan	Giratina LZ Box	9639	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 1:3 2:3 3:1 4:1 5:1 6:1 7:4 8:2 9:2 10:4 11:4 12:3 13:2 14:2 15:2 16:2 17:1 18:1 19:3 20:4 21:4 22:3 23:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	34	Yang Shi	Charizard Pidgeot	9980	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	267:2 91:1 90:1 92:1 93:3 94:2 95:2 96:1 97:1 54:1 6:1 55:1 105:1 98:4 8:3 32:2 56:1 11:4 35:4 59:4 37:2 14:2 58:1 16:1 18:1 40:1 24:1 42:1 61:2 62:1 100:7
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	35	Steven Mao	Gardevoir	9981	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	46:4 47:3 48:1 50:3 49:2 54:1 6:1 5:1 52:1 55:1 32:4 8:1 57:1 56:1 11:4 58:4 35:3 59:3 60:2 14:2 18:2 37:1 62:2 21:9 63:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	36	Kurtis Broughton-King	Inteleon Urshifu	9982	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	107:3 108:3 109:2 110:2 207:1 111:1 112:2 113:1 85:1 97:1 56:2 114:2 115:2 32:2 98:1 106:1 116:1 33:1 35:4 11:4 117:2 12:1 118:1 17:1 101:1 40:2 24:2 119:3 23:6 120:4
+k	Dragonite VSTAR	PGO 50	PGO	50	VSTAR	No	seite
+k	Roseanne's Backup	BRS 148	BRS	148	Supporter		seite
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	37	Stephen Chan	Arceus	9983	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	79:4 80:3 81:2 82:2 195:2 275:1 86:1 72:1 32:4 8:3 31:3 276:1 88:1 35:4 12:4 16:1 17:1 37:1 24:1 41:1 42:1 19:4 23:5 45:4 78:3 153:1 20:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	38	Karol Blesak	Giratina LZ Box	9984	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 1:3 2:3 5:1 3:1 4:1 7:4 8:2 32:1 124:1 9:1 11:4 10:4 12:3 15:2 13:2 14:2 16:1 17:1 18:1 19:4 20:4 21:4 22:3 23:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	39	Gilbert McLaughlin	Mew Genesect	9985	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	25:4 26:3 27:4 31:4 8:2 32:1 124:1 11:4 36:4 35:4 34:4 37:4 39:4 17:3 38:1 40:3 41:2 42:1 19:3 45:4
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	40	Emmanouil Vamvoukas	Charizard Pidgeot	9986	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	267:2 91:1 90:1 92:1 93:3 95:2 94:2 97:1 96:1 6:1 55:1 105:1 54:1 98:4 32:3 8:3 56:1 11:4 59:4 35:4 14:2 37:2 58:1 16:1 18:1 24:1 42:1 40:1 62:1 139:1 61:1 100:6
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	42	Meng Hon Chow	Miraidon Flaaffy	9987	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	66:2 67:2 68:2 64:2 73:1 74:1 69:1 65:1 71:1 173:3 8:2 32:2 56:1 98:1 88:1 75:4 35:3 17:2 11:2 14:1 37:1 16:1 40:2 135:1 76:1 77:3 78:14 45:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	44	Matthew Vanoli	Mew Genesect	9811	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 11:4 35:4 34:4 36:4 37:4 38:1 39:1 12:1 101:1 17:1 16:1 15:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	45	David Weir	Roaring Moon	9988	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	140:4 97:1 141:1 73:1 5:1 74:1 142:1 56:4 143:3 8:2 32:1 35:4 144:4 145:4 11:4 118:2 17:1 15:1 38:1 147:2 99:1 40:1 174:1 161:3 148:2 149:7 23:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	46	Matthew Shafik	Gardevoir	9989	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	46:3 123:1 47:3 48:1 50:2 49:2 54:1 53:1 51:1 6:1 5:1 52:1 55:1 32:4 57:1 8:1 124:1 190:1 11:4 35:3 58:3 59:2 60:2 14:2 18:2 37:1 61:1 62:1 21:10 63:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	47	Andrew Swann	Roaring Moon	9990	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	140:4 141:2 142:1 74:1 5:1 73:1 56:3 8:2 143:2 32:1 31:1 146:4 145:4 144:4 11:4 35:3 15:2 118:2 17:1 38:1 40:1 174:1 147:1 161:3 148:1 149:9
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	48	Robin Schulz	Charizard Pidgeot	9991	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	267:3 91:1 92:1 93:3 94:2 95:2 54:1 6:1 55:1 97:1 96:1 98:4 8:3 32:3 56:1 124:1 59:4 11:4 35:4 58:2 37:2 14:1 18:1 40:1 104:1 43:2 62:1 100:8
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	49	Federico Gallo	Miraidon	9992	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	64:2 65:2 69:2 66:1 67:1 97:1 74:1 73:1 68:1 71:1 56:2 173:2 8:2 32:1 88:1 35:4 75:4 12:2 16:2 181:2 11:1 17:1 37:1 76:2 40:1 135:1 148:3 78:14 45:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	50	Malthe Bogø	Lost Zone Box	9993	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 3:1 4:1 140:1 170:1 69:1 68:1 5:1 6:1 7:4 8:1 9:1 15:4 17:4 10:4 12:4 11:4 172:2 14:2 101:1 13:1 38:1 40:1 161:2 61:1 149:4 23:4 78:2 21:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	51	Thomas Williams	Charizard Pidgeot	9994	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	267:3 91:1 92:1 93:3 94:2 95:2 96:1 54:1 105:1 55:1 97:1 6:1 98:4 8:3 32:3 56:1 11:4 59:4 35:4 14:2 37:2 18:1 16:1 58:1 40:1 42:1 24:1 61:2 62:1 100:6
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	52	Ryan Tonge	Snorlax Stall	9995	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	128:4 96:1 164:1 72:1 129:1 98:4 165:3 121:3 32:2 8:2 133:2 130:1 124:1 131:1 166:1 167:1 132:1 13:4 18:4 12:4 15:2 38:2 11:1 122:1 101:1 14:1 135:3 163:1 40:1 168:4 169:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	53	Luke Negus	Giratina LZ Box	9996	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 1:3 2:3 4:1 3:1 5:1 73:1 7:4 9:2 8:2 11:4 10:4 12:3 15:3 16:2 14:2 13:2 18:1 19:3 21:4 20:4 22:3 23:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	54	Viktor Fehér	Giratina LZ Box	9997	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 1:3 2:3 4:1 3:1 5:1 6:1 7:4 8:2 9:2 10:4 11:4 12:3 14:2 15:2 16:2 13:2 18:1 17:1 19:3 21:4 23:3 22:3 20:3 153:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	55	Roberto Costanzo	Giratina LZ Box	9998	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 1:3 2:3 4:1 5:1 3:1 7:4 8:2 9:2 124:1 32:1 11:4 10:4 15:3 12:3 14:2 18:1 16:1 13:1 19:4 20:4 21:4 22:3 23:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	56	Lennart Timmers	Charizard Pidgeot	9775	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	89:2 90:1 91:1 92:1 93:3 94:2 95:2 105:1 96:1 97:1 54:1 6:1 55:1 98:4 8:3 32:3 56:1 59:4 35:4 11:4 14:2 37:2 18:1 58:1 16:1 40:1 42:1 24:1 61:2 62:1 100:6
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	75	George Giannoulidis	Charizard Pidgeot	9775	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	89:2 90:1 91:1 92:1 93:3 94:2 95:2 105:1 96:1 97:1 54:1 6:1 55:1 98:4 8:3 32:3 56:1 59:4 35:4 11:4 14:2 37:2 18:1 58:1 16:1 40:1 42:1 24:1 61:2 62:1 100:6
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	107	Friedrich Illbruck	Charizard Pidgeot	9775	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	89:2 90:1 91:1 92:1 93:3 94:2 95:2 105:1 96:1 97:1 54:1 6:1 55:1 98:4 8:3 32:3 56:1 59:4 35:4 11:4 14:2 37:2 18:1 58:1 16:1 40:1 42:1 24:1 61:2 62:1 100:6
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	143	Victor De Torres Palacios	Charizard Pidgeot	9775	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	89:2 90:1 91:1 92:1 93:3 94:2 95:2 105:1 96:1 97:1 54:1 6:1 55:1 98:4 8:3 32:3 56:1 59:4 35:4 11:4 14:2 37:2 18:1 58:1 16:1 40:1 42:1 24:1 61:2 62:1 100:6
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	57	Timothy Nicholson	Giratina LZ Box	9999	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 1:3 2:3 4:2 3:1 5:1 7:4 8:2 124:1 9:1 10:4 11:4 12:3 16:2 15:2 14:2 13:1 18:1 17:1 24:1 19:4 21:4 20:4 22:3 23:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	58	Darren Jacques	Klawf	10000	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	208:4 209:3 81:2 82:2 210:2 211:1 227:1 74:1 55:1 32:4 8:3 56:3 213:4 11:4 35:3 12:3 16:2 17:2 14:1 147:3 40:2 193:1 148:3 62:1 45:4
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	59	Dominik Malicki	Mew Genesect	10001	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	25:4 26:3 27:4 125:1 31:3 8:2 32:1 36:4 37:4 11:4 34:4 35:4 16:2 39:2 17:1 12:1 38:1 101:1 40:3 41:2 42:1 19:3 45:4 44:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	60	Francisco Toranzo Santiago	Inteleon Urshifu	9281	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	107:3 108:3 109:2 110:2 111:2 112:2 85:1 113:1 97:1 56:3 32:2 116:2 106:2 114:2 115:1 33:1 98:1 11:4 35:3 12:2 117:2 17:1 118:1 40:2 24:1 119:3 23:6 120:4
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	61	Glenn Bauwens	Miraidon Flaaffy	9276	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	64:3 66:2 67:2 68:2 200:1 69:1 71:1 65:1 73:1 74:1 227:1 56:4 8:3 32:2 98:2 75:4 35:4 17:2 15:1 37:1 12:1 14:1 135:2 40:1 77:2 78:13 45:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	63	Alexander Stoppel	Gardevoir	10002	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	46:4 47:3 48:1 49:2 50:2 51:1 54:1 53:1 52:1 55:1 6:1 5:1 32:4 57:2 124:1 8:1 11:4 35:3 58:3 60:2 14:2 18:2 59:2 37:1 62:1 61:1 21:10 63:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	64	Connor Bird	Entei Iron Valiant	9673	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	182:4 176:2 74:2 113:1 183:1 105:1 72:1 56:4 7:2 32:2 8:1 11:4 15:4 16:4 17:4 12:2 118:1 101:1 14:1 37:1 40:2 184:2 24:1 139:4 100:5 45:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	65	Patrik Bartosovic	Charizard Pidgeot	10003	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	267:2 91:1 90:1 92:1 93:3 94:2 95:2 54:1 55:1 6:1 96:1 97:1 98:4 8:3 32:3 56:1 59:4 11:4 35:4 37:2 18:2 12:1 14:1 16:1 40:1 42:1 24:1 62:1 43:1 61:1 100:7
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	67	Dylan Zeller	Mew Genesect	9636	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 36:4 11:4 35:4 34:4 37:4 15:2 17:1 101:1 39:1 12:1 38:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	92	Leon Kesselring	Mew Genesect	9636	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	25:4 26:3 27:4 31:3 8:2 32:1 30:1 36:4 11:4 35:4 34:4 37:4 15:2 17:1 101:1 39:1 12:1 38:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	68	Stéphane Ivanoff	Charizard Pidgeot	10004	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	267:3 91:1 92:1 93:3 94:2 95:2 54:1 6:1 55:1 97:1 96:1 98:4 32:3 8:3 56:1 11:4 59:4 35:4 37:2 58:1 18:1 16:1 14:1 40:1 99:1 104:1 61:3 62:1 100:7
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	69	David Walerian Rzepka	Gardevoir	10005	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	46:4 47:3 48:1 49:2 50:2 51:1 52:1 54:1 53:1 5:1 6:1 32:4 57:1 56:1 8:1 124:1 58:4 11:4 35:3 14:2 59:2 60:2 18:2 37:1 62:1 61:1 21:10 63:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	70	Manuele Tartaglia	Snorlax Pidgeot	10006	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	94:2 95:2 128:2 129:1 72:1 96:1 125:1 127:1 105:1 126:1 98:4 121:2 33:1 8:1 130:1 166:1 167:1 132:1 32:1 133:1 106:1 18:4 12:3 38:3 59:2 15:1 122:1 35:1 37:1 14:1 101:1 135:2 40:1 136:1 137:1 42:1 138:3 139:1 45:2 100:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	71	Nicolas Baumann	Chien-Pao Baxcalibur	10007	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	155:3 81:2 82:2 154:2 157:2 252:1 69:1 72:1 5:1 116:4 32:2 35:4 11:4 159:4 12:4 59:3 14:3 118:2 18:1 101:1 161:4 23:8 78:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	72	Julien Dalle	Charizard Pidgeot	10008	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	267:2 91:2 92:1 93:3 94:2 95:2 97:1 96:1 54:1 55:1 6:1 105:1 98:4 8:3 32:3 56:1 35:4 59:4 11:4 14:2 37:2 16:1 18:1 58:1 24:1 40:1 42:1 61:2 62:1 100:6
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	73	Bryan de Vries	Gardevoir	10009	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	46:4 47:3 48:1 49:2 50:2 5:1 53:1 52:1 54:1 6:1 51:1 32:4 8:1 33:1 124:1 57:1 11:4 35:3 59:3 58:3 60:2 18:2 14:2 37:1 61:1 62:1 21:10 63:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	74	Owyn Kamerman	Arceus	10010	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	79:4 80:3 81:3 82:3 83:1 84:1 86:1 55:1 72:1 127:1 32:4 8:3 31:1 87:1 12:4 35:4 37:2 17:1 38:1 42:1 232:1 19:4 21:6 45:4 153:2 20:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	76	Jason Young	Snorlax Pidgeot	10011	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	128:2 95:2 94:2 96:2 125:1 129:1 72:1 127:1 98:4 121:3 132:2 165:2 8:1 131:1 130:1 133:1 32:1 134:1 166:1 18:4 12:3 13:2 59:2 38:2 15:1 122:1 14:1 35:1 101:1 37:1 135:2 163:1 137:1 40:1 138:2 61:1 169:1 45:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	77	Cristo Peña	Giratina LZ Box	10012	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 1:3 2:3 3:1 5:1 4:1 7:4 8:2 9:2 124:1 10:4 11:4 12:3 17:2 15:2 13:2 14:2 18:2 19:3 20:4 21:4 22:3 23:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	78	Ky Vong Nguyen	Giratina LZ Box	10013	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 1:3 2:3 4:1 3:1 199:1 5:1 55:1 6:1 7:4 8:2 9:2 124:1 10:4 11:3 15:3 12:2 14:2 18:1 160:1 16:1 17:1 101:1 19:3 22:4 20:3 23:3 21:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	79	Gabriele Mastropasqua	Giratina LZ Box	10014	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 1:3 2:3 4:2 5:1 3:1 72:1 7:4 32:2 9:2 8:2 15:4 11:4 10:4 12:3 14:2 18:1 19:4 20:4 21:3 22:3 23:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	81	Laura Takeda	Roaring Moon	9786	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	140:4 74:2 5:1 97:1 141:1 73:1 143:4 8:1 32:1 145:4 11:4 35:4 158:4 118:3 144:3 15:2 146:2 38:1 160:1 101:1 40:2 161:4 149:6 23:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	82	Minh C	Lost Zone Box	10015	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 5:1 6:1 4:1 170:1 3:1 73:1 69:1 140:1 7:4 8:1 11:4 12:4 15:4 10:4 17:3 14:3 13:2 172:2 38:1 101:1 161:2 149:4 23:4 21:2 78:2 20:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	83	Stian Nilsson	Roaring Moon	10016	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	140:4 141:2 74:2 73:1 142:1 5:1 56:3 143:2 8:2 31:1 32:1 11:4 144:4 145:4 35:3 146:2 118:2 38:1 15:1 17:1 40:2 147:2 174:1 161:3 148:1 149:9
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	84	Miloslav Posledni	Gardevoir	10017	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	46:4 47:3 48:1 50:2 49:2 53:1 5:1 6:1 54:1 51:1 55:1 32:4 56:2 8:1 57:1 33:1 11:4 58:3 35:3 18:2 60:2 14:2 59:2 37:1 61:1 62:1 21:10 63:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	85	Kaya Lichtleitner	Giratina LZ Box	10018	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 1:3 2:3 4:1 5:1 3:1 72:1 7:4 8:2 9:2 124:1 10:4 11:4 15:3 12:3 14:2 13:2 16:2 18:1 19:3 20:4 21:4 22:3 23:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	86	Joe Bates	Giratina LZ Box	10019	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 1:3 2:3 3:2 4:1 5:1 7:4 9:2 8:2 32:1 10:4 11:4 12:3 14:2 17:2 15:2 13:1 16:1 18:1 19:3 21:4 20:4 22:3 23:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	87	Bastien Lamotte	Lost Box Paradox	10020	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 140:1 69:1 4:1 195:1 6:1 170:1 55:1 5:1 7:4 88:1 12:4 10:4 17:4 11:4 15:4 14:3 172:2 13:2 18:1 38:1 101:1 161:2 23:4 149:4 78:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	88	Autumn Lamb	Lost Box Charizard	10021	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 4:2 3:2 105:1 6:1 55:1 72:1 7:4 106:2 88:2 9:2 8:1 11:4 15:4 17:4 12:2 60:2 14:2 13:2 37:2 18:2 101:1 10:1 24:2 77:2 61:1 21:3 100:2 45:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	89	Alex Northey	Miraidon Flaaffy	10022	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	64:3 66:2 67:2 65:2 68:1 69:1 73:1 74:1 71:1 200:1 72:1 56:4 8:3 32:2 31:1 98:1 75:4 35:4 17:2 37:1 16:1 12:1 76:2 40:1 19:2 77:1 78:13 45:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	90	Ashley Storey	Miraidon	10023	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	64:2 69:2 65:2 73:2 66:1 67:1 97:1 74:1 227:1 71:1 173:3 56:3 8:2 75:4 35:4 12:2 181:2 16:1 15:1 17:1 14:1 11:1 76:2 40:1 148:2 77:1 78:14 45:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	91	Benjamin Pham	Giratina LZ Box	10024	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 1:3 2:3 3:1 4:1 5:1 7:4 9:2 8:2 124:1 32:1 10:4 11:4 15:3 12:3 14:2 18:1 17:1 13:1 24:1 19:3 20:4 21:4 23:3 22:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	93	Lawrence Morillo	Giratina LZ Box	10025	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 1:3 2:3 4:2 5:1 3:1 7:4 8:2 9:2 32:1 10:4 11:4 12:4 15:4 14:2 18:1 19:4 21:4 20:4 22:3 23:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	94	Iosac Gallagher	Roaring Moon	10026	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	140:4 141:2 69:1 73:1 142:1 5:1 74:1 143:3 56:2 32:1 201:1 8:1 144:4 11:4 145:4 181:3 35:3 118:2 15:2 17:1 38:1 174:2 40:1 147:1 161:4 149:7 78:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	95	Leyton Hindle-Cain	Snorlax Stall	9815	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	128:4 96:1 198:1 164:1 129:1 72:1 98:4 165:3 121:3 32:2 133:2 8:2 166:1 167:1 130:1 131:1 132:1 124:1 13:4 18:4 12:4 38:2 15:2 14:1 11:1 101:1 122:1 135:3 163:1 40:1 168:3 23:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	96	Jonathon Ward	Charizard Pidgeot	10027	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	267:2 91:1 90:1 92:1 93:3 95:2 94:1 102:1 97:1 54:1 55:1 96:1 6:1 105:1 98:4 32:3 8:3 56:1 35:4 59:4 11:4 14:2 37:2 18:1 16:1 58:1 40:1 42:1 24:1 61:2 62:1 100:6
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	97	Uffe Axelsen	Lost Box Charizard	10028	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 3:2 4:2 55:1 72:1 6:1 105:1 7:4 88:2 106:2 9:2 8:1 15:4 17:4 11:4 12:3 18:2 13:2 14:2 37:2 101:1 10:1 60:1 24:2 77:2 61:1 21:3 100:2 45:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	98	Adel Moussaoui	Charizard LZ Box	10029	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 93:3 267:3 4:2 6:1 5:1 3:1 55:1 7:4 8:2 88:2 32:1 12:4 11:4 59:3 15:3 14:2 10:2 16:2 37:1 17:1 61:2 77:1 100:6 23:2 21:1 20:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	99	Paulo Freitas	Giratina LZ Box	10030	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 1:3 2:3 4:1 6:1 5:1 3:1 7:4 8:2 9:2 11:4 10:4 12:3 15:2 14:2 16:2 13:2 18:1 19:4 20:4 21:4 22:3 23:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	100	Juho Kallama	Miraidon Flaaffy	10031	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	64:3 66:2 67:2 68:1 65:1 69:1 70:1 71:1 200:1 73:1 74:1 56:4 32:3 8:3 98:1 35:4 75:4 17:2 15:2 12:1 14:1 37:1 135:2 40:1 19:2 78:13 45:1
+k	Alolan Vulpix V	SIT 33	SIT	33	Basic	No	seite
+k	Alolan Vulpix VSTAR	SIT 34	SIT	34	VSTAR	No	seite
+k	Adventurer's Discovery	FST 224	FST	224	Supporter		seite
+k	Energy Loto	ASR 140	ASR	140	Item	No	seite
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	101	Colin Müller-Kersting	Arceus Vulpix	10032	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	79:4 80:3 277:2 278:2 227:2 221:1 222:1 8:3 31:3 56:3 32:2 115:2 279:1 33:1 12:4 35:4 13:3 280:3 16:1 42:1 43:3 23:7 45:4
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	102	Théo Grimoud	Inteleon Urshifu	10033	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	107:3 108:3 109:2 110:2 111:2 112:2 113:1 85:1 97:1 32:3 114:2 56:2 116:2 106:1 33:1 98:1 115:1 35:4 11:4 117:2 118:2 12:2 17:1 40:2 24:1 119:3 23:5 120:4
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	103	Jonathan Hourdequin	Charizard Pidgeot	10034	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	267:2 90:1 91:1 92:1 93:3 94:2 95:2 96:1 55:1 54:1 97:1 6:1 105:1 98:4 8:3 32:3 56:1 11:4 35:4 59:4 14:2 37:2 58:1 16:1 18:1 40:1 42:1 104:1 61:2 62:1 100:6
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	104	Ethan Wilde	Mew Genesect	10035	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	25:4 26:3 27:4 31:3 8:2 30:1 32:1 35:4 36:4 34:4 11:4 37:3 17:2 179:2 16:1 39:1 38:1 12:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	105	Thalia Greenhalgh	Palkia	10036	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	188:3 189:3 221:1 222:1 154:1 54:1 5:1 206:1 72:1 73:1 97:1 116:4 115:3 8:1 88:1 32:1 35:4 158:4 11:4 118:3 37:2 16:2 17:2 12:1 101:1 145:1 160:1 62:1 23:9
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	106	Jonathan Sharpling	Charizard Pidgeot	10037	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	267:2 91:1 90:1 92:1 93:3 94:2 95:2 55:1 6:1 97:1 96:1 105:1 98:4 8:3 32:2 56:1 33:1 9:1 11:4 35:4 59:4 37:2 14:1 18:1 58:1 40:1 42:1 104:1 61:2 62:1 100:7 153:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	108	Kiss Krisztián György	Mew Genesect	10038	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	25:4 26:3 27:4 31:3 8:2 9:1 130:1 34:4 11:4 35:4 36:4 37:3 15:2 101:1 39:1 38:1 122:1 17:1 40:3 42:2 41:1 24:1 19:2 43:1 62:1 45:4 44:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	109	Jón Ellert	Charizard Pidgeot	10039	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	267:2 91:1 90:1 92:1 93:3 102:2 95:2 96:1 97:1 6:1 55:1 105:1 54:1 98:4 32:3 8:3 56:1 59:4 11:4 35:4 37:2 14:2 58:1 18:1 16:1 24:1 40:1 42:1 61:2 62:1 100:6
+k	Arctibax	PAL 59	PAL	59	Stage 1	No	seite
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	110	Kevin Kral	Chien-Pao Baxcalibur	10040	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	155:2 156:1 281:1 157:3 154:3 81:2 82:2 69:1 5:1 6:1 116:4 56:3 32:3 11:4 159:4 12:3 35:3 14:3 59:3 118:1 101:1 161:2 23:8 78:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	111	Andrea Lispi	Gardevoir	10041	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	46:4 47:3 48:1 50:2 49:2 5:1 52:1 53:1 54:1 6:1 32:3 124:2 8:1 33:1 11:4 59:3 35:3 58:3 14:2 60:2 18:2 37:1 163:1 61:2 62:1 21:10 63:2
+k	Espeon V	EVS 64	EVS	64	Basic	No	seite
+k	Espeon VMAX	EVS 65	EVS	65	VMAX	No	seite
+k	Radiant Gardevoir	LOR 69	LOR	69	Basic	No	seite
+k	Moon & Sun Badge	EVS 151	EVS	151	Tool		seite
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	112	Emma Hagen	Snorlax Pidgeot	10042	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	94:2 128:2 95:2 282:1 283:1 198:1 125:1 284:1 129:1 72:1 96:1 98:4 121:4 132:2 8:1 130:1 166:1 33:1 167:1 133:1 32:1 12:3 38:3 18:3 59:2 14:1 35:1 101:1 37:1 135:3 40:1 285:1 137:1 138:3 61:1 45:2 23:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	113	Joshua Collinson	Mew Genesect	10043	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	25:4 26:3 27:4 31:3 8:2 30:1 32:1 35:4 11:4 36:4 34:4 37:4 17:2 38:1 12:1 101:1 39:1 15:1 40:3 41:2 42:1 19:3 45:4 44:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	114	Yury Aleksanyan	Klawf	10044	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	208:4 209:3 81:2 82:2 210:2 211:1 227:1 74:1 8:3 32:3 98:3 56:2 212:1 213:4 35:4 12:3 17:2 11:2 101:1 14:1 15:1 16:1 147:3 40:2 163:1 148:2 62:1 45:4
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	115	Alberto Conti	Giratina LZ Box	10045	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 1:3 2:3 5:1 3:1 4:1 7:4 32:2 8:2 9:2 12:4 11:4 10:4 15:4 14:2 18:1 19:4 20:4 21:4 22:3 23:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	116	Justin Kempley	Gardevoir	10046	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	46:4 47:3 48:1 49:2 50:2 53:1 54:1 55:1 5:1 6:1 51:1 52:1 32:4 8:1 57:1 190:1 58:4 11:4 35:3 18:2 60:2 14:2 59:2 37:1 61:1 62:1 21:10 63:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	117	Dylan Smith	Lost Box Charizard	9773	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 3:2 4:2 105:1 6:1 55:1 227:1 7:4 106:2 88:2 8:1 9:1 11:4 15:4 17:4 12:2 60:2 13:2 14:2 18:2 37:2 101:1 10:1 38:1 24:2 61:2 77:1 21:3 100:2 45:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	118	Paul Stringer	Snorlax Stall	10047	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	128:4 96:1 164:1 129:1 72:1 98:4 165:3 121:3 32:2 8:2 167:2 133:2 124:1 132:1 131:1 130:1 166:1 13:4 12:4 18:4 15:2 38:2 122:1 14:1 11:1 101:1 135:3 40:1 163:1 168:4
+k	Regidrago	ASR 118	ASR	118	Basic	No	seite
+k	Regidrago	EVS 124	EVS	124	Basic	No	seite
+k	Regigigas	ASR 130	ASR	130	Basic	No	seite
+k	Regirock	ASR 75	ASR	75	Basic	No	seite
+k	Regieleki	EVS 60	EVS	60	Basic	No	seite
+k	Registeel	ASR 108	ASR	108	Basic	No	seite
+k	Regice	ASR 37	ASR	37	Basic	No	seite
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	119	Chris van Oekel	Regis	10048	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	286:2 287:1 288:2 289:2 290:2 291:2 292:1 56:4 32:4 8:3 12:4 118:4 14:4 35:3 15:3 146:2 101:1 17:1 61:3 161:1 78:2 235:2 191:2 22:2 194:1 220:1 100:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	120	Benjamin Goodridge	Gardevoir	10049	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	46:4 47:3 48:1 49:2 50:2 51:1 5:1 52:1 55:1 6:1 54:1 32:4 33:1 8:1 57:1 56:1 11:4 35:3 58:3 60:2 59:2 14:2 37:1 18:1 163:1 61:2 62:1 21:10 63:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	121	Jack Culkin	Charizard Pidgeot	10050	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	267:2 90:1 91:1 92:2 93:3 94:2 95:2 96:1 97:1 6:1 55:1 54:1 98:4 32:3 8:3 56:1 11:4 35:4 59:4 37:2 14:2 58:1 16:1 18:1 40:1 42:1 104:1 61:2 62:1 100:6
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	122	John Hindley	Fusion Mew	10051	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	25:4 26:3 27:4 28:1 30:2 31:2 8:2 33:1 35:4 11:4 34:4 36:4 17:2 37:2 12:2 15:1 39:1 14:1 38:1 101:1 40:3 42:1 19:2 43:1 44:4 45:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	123	Maciej Chojnacki	Miraidon Flaaffy	10052	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	66:2 67:2 64:2 65:2 68:1 69:1 200:1 71:1 70:1 73:1 72:1 74:1 56:3 8:3 31:2 98:1 32:1 75:4 35:4 16:2 17:1 14:1 37:1 76:2 40:1 19:2 77:2 78:13 45:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	124	Dominik Fink	Miraidon	10053	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	64:2 69:2 73:2 66:1 67:1 68:1 65:1 71:1 227:1 74:1 173:4 8:3 98:1 75:4 35:4 16:2 17:2 37:2 12:1 11:1 14:1 135:2 40:1 77:2 78:16 45:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	126	Darryl Storrie	Inteleon Urshifu	10054	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	107:3 108:3 109:2 110:2 111:2 112:2 227:1 113:1 85:1 97:1 56:3 115:2 114:2 106:2 32:2 33:1 98:1 35:4 11:4 117:2 118:2 17:1 24:2 40:2 119:3 23:5 120:4
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	127	Dominic Charlton	Entei Iron Valiant	10055	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	176:4 182:4 113:1 105:1 74:1 56:4 8:2 7:2 16:4 15:4 17:4 11:4 12:3 146:2 101:1 37:1 118:1 40:2 184:2 24:1 139:4 100:5 45:2 20:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	128	Basem Hamzah	Giratina LZ Box	10056	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 1:3 2:3 3:1 140:1 4:1 5:1 6:1 7:4 9:2 8:1 10:4 11:4 12:3 15:2 18:2 14:2 37:1 16:1 17:1 19:3 21:4 23:3 20:3 22:3 149:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	129	Kyle Mason	Charizard Pidgeot	10057	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	267:2 91:1 90:1 92:1 93:3 95:2 94:2 54:1 6:1 55:1 105:1 97:1 96:1 98:4 32:3 8:2 35:4 59:4 11:4 18:2 37:2 14:2 16:1 58:1 24:1 40:1 42:1 136:1 61:2 62:1 100:6
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	130	Adam Booth	Gholdengo	9878	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	185:3 186:1 187:4 188:1 189:1 72:1 5:1 6:1 57:4 116:2 9:1 159:4 158:4 11:4 35:3 12:3 118:2 38:1 101:1 160:1 117:1 14:1 37:1 161:4 23:7 191:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	131	Jimbo Coleman	Giratina LZ Box	10058	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 1:3 2:3 3:2 4:1 6:1 5:1 7:4 9:2 8:2 124:1 11:4 16:4 10:4 12:3 13:2 14:2 18:1 19:3 21:4 20:4 22:3 23:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	132	James Whitby	Gholdengo	10059	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	186:3 185:1 187:4 188:1 189:1 5:1 6:1 57:3 31:2 124:1 116:1 8:1 159:4 11:4 158:4 12:3 35:3 118:3 14:1 38:1 101:1 160:1 117:1 161:4 23:6 191:4
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	133	Safwan Foy	Gardevoir	10060	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	46:3 162:1 47:3 48:1 50:2 49:2 54:1 55:1 5:1 6:1 51:1 53:1 52:1 32:3 124:1 56:1 8:1 57:1 33:1 11:4 58:3 35:3 18:2 60:2 14:2 59:2 37:1 61:1 62:1 21:10 63:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	134	Juan Guillermo Lara Vásquez	Giratina LZ Box	10061	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 1:3 2:3 4:1 5:1 3:1 6:1 7:4 9:2 8:2 32:1 124:1 10:4 11:4 12:3 15:2 16:2 14:2 18:1 17:1 19:3 21:4 20:4 22:3 23:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	135	Jamie Henderson	Gardevoir	10062	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	46:3 123:1 47:3 48:1 49:2 50:2 6:1 5:1 54:1 53:1 52:1 55:1 51:1 32:4 56:2 8:1 57:1 11:4 35:3 58:3 60:2 14:2 18:2 59:2 37:1 62:1 61:1 21:10 63:2
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	137	Gerard McGorian	Miraidon	10063	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	69:2 64:2 66:1 67:1 97:1 70:1 180:1 65:1 73:1 68:1 71:1 74:1 173:4 8:2 98:2 56:1 88:1 75:4 181:2 35:2 11:1 16:1 101:1 17:1 12:1 24:1 135:1 40:1 77:2 19:1 78:16 45:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	138	Andrea Torrielli	Inteleon Urshifu	10064	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	107:3 108:3 109:2 110:2 111:2 112:2 113:1 85:1 74:1 72:1 32:3 115:2 56:2 33:1 98:1 114:1 106:1 116:1 11:4 35:4 117:2 12:1 17:1 18:1 118:1 24:2 40:2 119:3 23:5 120:4
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	139	Vincenzo Enrico Zappalà	Lost Box Charizard	9343	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	0:4 3:2 4:2 105:1 6:1 55:1 72:1 7:4 88:2 106:2 9:1 11:4 15:4 17:4 12:3 60:2 13:2 14:2 37:2 18:2 101:1 10:1 38:1 24:2 77:2 61:1 21:3 100:2 45:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	140	Demi Eaton	Gardevoir	10065	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	46:4 47:3 48:1 50:2 49:2 54:1 52:1 53:1 6:1 5:1 55:1 51:1 32:4 8:1 124:1 57:1 58:4 11:4 35:3 60:2 59:2 18:2 14:2 61:2 62:1 21:9 63:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	141	Lewis Roach	Miraidon Flaaffy	10066	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	66:2 67:2 64:2 69:2 68:1 65:1 72:1 71:1 73:1 74:1 97:1 56:3 8:3 98:1 173:1 88:1 32:1 35:4 75:4 12:2 16:2 17:1 14:1 76:2 40:2 77:2 148:1 78:13 45:1
+k	Cherubi	BRS 12	BRS	12	Basic	No	seite
+k	Cherrim	BST 8	BST	8	Stage 1	No	seite
+k	Zarude	CRE 19	CRE	19	Basic	No	seite
+k	Wishiwashi	EVS 46	EVS	46	Basic	No	seite
+k	Wo-Chien	PAR 18	PAR	18	Basic	No	seite
+k	Bruno	BST 121	BST	121	Supporter	No	seite
+k	Skaters' Park	FST 242	FST	242	Stadium	No	seite
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	142	Joe Yeates	Regidrago Cherrim	10067	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	286:3 287:1 293:3 294:2 295:1 296:1 297:1 6:1 55:1 56:3 32:2 298:2 233:2 106:1 58:4 12:4 118:4 13:2 117:2 18:2 14:2 159:1 299:2 61:1 22:9 100:3
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	144	Niche Gillespie	Miraidon	10068	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	69:2 73:2 64:2 66:1 67:1 72:1 65:1 74:1 71:1 97:1 68:1 173:4 8:2 88:1 75:4 35:4 17:2 11:2 14:1 37:1 12:1 16:1 76:2 40:1 77:2 62:1 78:16 45:1
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	145	Nozomu Okamoto	Charizard Pidgeot	10069	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	267:3 91:1 92:1 93:3 95:2 94:2 105:1 96:1 97:1 54:1 6:1 55:1 98:4 8:3 32:2 56:1 11:4 35:4 59:4 37:2 14:2 58:1 18:1 16:1 40:1 24:1 42:1 99:1 61:2 62:1 100:6
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	146	James Woodhouse	Roaring Moon	10070	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	140:4 141:2 74:2 142:1 73:1 5:1 56:4 143:2 32:2 8:2 11:4 35:4 144:4 145:4 118:3 15:2 17:1 147:2 174:1 40:1 161:3 148:1 149:9
+d		396	Regional Liverpool – Limitless	2024-01-27	BST-PAR	147	Joshua Huggard	Arceus	10071	0	0	0	papier		2026-12-19T23:55:25.826750+00:00	79:4 80:3 81:2 82:2 83:1 84:1 86:1 55:1 72:1 32:4 8:4 31:2 87:1 35:4 12:4 37:2 17:1 232:2 42:1 41:1 19:4 45:4 20:2 153:2 100:1 23:1 78:1 21:1 22:1 235:1

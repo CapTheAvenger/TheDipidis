@@ -1,0 +1,414 @@
+#decklisten-kompakt 1
+S	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	card_name	card_identifier	set_code	set_number	count	type	is_ace_spec	quelle	spielerzahl	druck_quelle	scraped_at
+K	card_name	card_identifier	set_code	set_number	type	is_ace_spec	druck_quelle
+D	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	quelle	spielerzahl	scraped_at
+k	Dreepy	TWM 128	TWM	128	Basic	No	seite
+k	Drakloak	TWM 129	TWM	129	Stage 1	No	seite
+k	Dragapult ex	TWM 130	TWM	130	Stage 2	No	seite
+k	Munkidori	TWM 95	TWM	95	Basic	No	seite
+k	Budew	ASC 16	ASC	16	Basic	No	seite
+k	Dunsparce	JTG 120	JTG	120	Basic	No	seite
+k	Dudunsparce	TEF 129	TEF	129	Stage 1	No	seite
+k	Meowth ex	POR 62	POR	62	Basic	No	seite
+k	Fezandipiti ex	ASC 142	ASC	142	Basic	No	seite
+k	Lillie's Determination	MEG 119	MEG	119	Supporter	No	seite
+k	Boss's Orders	MEG 114	MEG	114	Supporter	No	seite
+k	Crispin	SCR 133	SCR	133	Supporter	No	seite
+k	Rosa's Encouragement	POR 84	POR	84	Supporter	No	seite
+k	Poké Pad	POR 81	POR	81	Item	No	seite
+k	Crushing Hammer	POR 71	POR	71	Item	No	seite
+k	Buddy-Buddy Poffin	TEF 144	TEF	144	Item	No	seite
+k	Night Stretcher	ASC 196	ASC	196	Item	No	seite
+k	Ultra Ball	MEG 131	MEG	131	Item	No	seite
+k	Unfair Stamp	TWM 165	TWM	165	Item	Yes	seite
+k	Special Red Card	CRI 82	CRI	82	Item	No	seite
+k	Risky Ruins	MEG 127	MEG	127	Stadium	No	seite
+k	Fire Energy	MEE 2	MEE	2	Basic Energy	No	seite
+k	Darkness Energy	MEE 7	MEE	7	Basic Energy	No	seite
+k	Psychic Energy	MEE 5	MEE	5	Basic Energy	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	1	Andrew Hedrick	Dragapult	28752	14	2	0	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 3:2 4:2 5:1 6:1 7:1 8:1 9:4 10:3 11:2 12:1 13:4 14:4 15:4 16:3 17:3 18:1 19:1 20:2 21:3 22:3 23:3
+k	Abra	MEG 54	MEG	54	Basic	No	seite
+k	Kadabra	MEG 55	MEG	55	Stage 1	No	seite
+k	Alakazam	MEG 56	MEG	56	Stage 2	No	seite
+k	Genesect	SFA 40	SFA	40	Basic	No	seite
+k	Dedenne	SSP 87	SSP	87	Basic	No	seite
+k	Shaymin	DRI 10	DRI	10	Basic	No	seite
+k	Dawn	PFL 87	PFL	87	Supporter	No	seite
+k	Hilda	WHT 84	WHT	84	Supporter	No	seite
+k	Lana's Aid	TWM 155	TWM	155	Supporter	No	seite
+k	Eri	TEF 146	TEF	146	Supporter	No	seite
+k	Rare Candy	MEG 125	MEG	125	Item	No	seite
+k	Enhanced Hammer	TWM 148	TWM	148	Item	No	seite
+k	Sacred Ash	DRI 168	DRI	168	Item	No	seite
+k	Air Balloon	ASC 181	ASC	181	Tool	No	seite
+k	Lucky Helmet	TWM 158	TWM	158	Tool	No	seite
+k	Battle Cage	PFL 85	PFL	85	Stadium	No	seite
+k	Telepathic Psychic Energy	POR 88	POR	88	Special Energy	No	seite
+k	Enriching Energy	SSP 191	SSP	191	Special Energy	Yes	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	2	Diego Cassiraga	Alakazam Dudunsparce	28753	12	2	2	papier		2026-09-06T12:37:46.584397+00:00	24:4 25:4 26:3 5:3 6:3 27:2 28:1 8:1 29:1 30:4 31:3 10:2 32:1 33:1 15:4 13:4 34:3 35:2 36:1 37:2 38:1 39:4 40:4 23:1 41:1
+k	Moltres	PFL 14	PFL	14	Basic	No	seite
+k	Judge	POR 76	POR	76	Supporter	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	3	Brent Tonisson	Dragapult	28754	12	2	1	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 4:2 3:2 8:1 7:1 42:1 9:4 10:3 11:2 43:1 12:1 15:4 13:4 17:4 14:4 16:3 18:1 19:1 20:2 23:3 21:3 22:2
+k	Duskull	PRE 35	PRE	35	Basic	No	seite
+k	Dusclops	PRE 36	PRE	36	Stage 1	No	seite
+k	Dusknoir	PRE 37	PRE	37	Stage 2	No	seite
+k	Patrat	CRI 70	CRI	70	Basic	No	seite
+k	Jamming Tower	TWM 153	TWM	153	Stadium	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	4	Henry Chao	Dragapult Dusknoir	28755	11	1	3	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 44:2 45:2 46:1 4:2 7:1 47:1 8:1 42:1 9:4 10:3 11:1 12:1 30:1 43:1 15:4 13:4 17:4 16:4 19:1 18:1 48:1 23:4 21:4
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	143	Abaan Ahmed	Dragapult Dusknoir	28755	5	4	1	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 44:2 45:2 46:1 4:2 7:1 47:1 8:1 42:1 9:4 10:3 11:1 12:1 30:1 43:1 15:4 13:4 17:4 16:4 19:1 18:1 48:1 23:4 21:4
+k	Mega Kangaskhan ex	MEG 104	MEG	104	Basic	No	seite
+k	Dwebble	DRI 11	DRI	11	Basic	No	seite
+k	Crustle	DRI 12	DRI	12	Stage 1	No	seite
+k	Team Rocket's Petrel	DRI 176	DRI	176	Supporter	No	seite
+k	Xerosic's Machinations	SFA 64	SFA	64	Supporter	No	seite
+k	Pokémon Center Lady	MEG 123	MEG	123	Supporter	No	seite
+k	Jumbo Ice Cream	PFL 91	PFL	91	Item	No	seite
+k	Pokégear 3.0	SVI 186	SVI	186	Item	No	seite
+k	Switch	MEG 130	MEG	130	Item	No	seite
+k	Handheld Fan	TWM 150	TWM	150	Tool	No	seite
+k	Hero's Cape	TEF 152	TEF	152	Tool	Yes	seite
+k	Lumiose City	POR 77	POR	77	Stadium	No	seite
+k	Festival Grounds	TWM 149	TWM	149	Stadium	No	seite
+k	Team Rocket's Factory	DRI 173	DRI	173	Stadium	No	seite
+k	Growing Grass Energy	POR 86	POR	86	Special Energy	No	seite
+k	Mist Energy	TEF 161	TEF	161	Special Energy	No	seite
+k	Spiky Energy	JTG 159	JTG	159	Special Energy	No	seite
+k	Grass Energy	MEE 1	MEE	1	Basic Energy	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	5	Rune Heiremans	Crustle	28756	10	1	3	papier		2026-09-06T12:37:46.584397+00:00	49:4 50:3 51:3 52:4 9:4 10:4 33:3 31:2 53:1 54:1 55:4 56:3 15:2 19:1 57:1 17:1 35:1 58:1 59:1 60:1 61:1 62:1 63:4 64:4 65:4 66:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	6	Satoshi Matsui	Crustle	28756	11	3	0	papier		2026-09-06T12:37:46.584397+00:00	49:4 50:3 51:3 52:4 9:4 10:4 33:3 31:2 53:1 54:1 55:4 56:3 15:2 19:1 57:1 17:1 35:1 58:1 59:1 60:1 61:1 62:1 63:4 64:4 65:4 66:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	38	Rahul Reddy	Crustle	28756	8	3	1	papier		2026-09-06T12:37:46.584397+00:00	49:4 50:3 51:3 52:4 9:4 10:4 33:3 31:2 53:1 54:1 55:4 56:3 15:2 19:1 57:1 17:1 35:1 58:1 59:1 60:1 61:1 62:1 63:4 64:4 65:4 66:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	112	Mustafa Tobah	Crustle	28756	6	3	3	papier		2026-09-06T12:37:46.584397+00:00	49:4 50:3 51:3 52:4 9:4 10:4 33:3 31:2 53:1 54:1 55:4 56:3 15:2 19:1 57:1 17:1 35:1 58:1 59:1 60:1 61:1 62:1 63:4 64:4 65:4 66:1
+k	Abra	TWM 80	TWM	80	Basic	No	seite
+k	Gwynn	PBL 78	PBL	78	Supporter	No	seite
+k	Strange Timepiece	MEG 128	MEG	128	Item	No	seite
+k	Prime Catcher	TEF 157	TEF	157	Item	Yes	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	7	Mateusz Łaszkiewicz	Alakazam Dusknoir	28757	10	2	2	papier		2026-09-06T12:37:46.584397+00:00	44:4 45:2 46:2 67:2 24:2 25:4 26:3 4:2 29:1 47:1 8:1 68:4 31:4 30:2 10:1 13:4 34:4 15:3 69:3 16:2 19:2 36:1 70:1 40:4 23:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	19	Angus Johnson	Alakazam Dusknoir	28757	9	3	0	papier		2026-09-06T12:37:46.584397+00:00	44:4 45:2 46:2 67:2 24:2 25:4 26:3 4:2 29:1 47:1 8:1 68:4 31:4 30:2 10:1 13:4 34:4 15:3 69:3 16:2 19:2 36:1 70:1 40:4 23:1
+k	Latias ex	SSP 76	SSP	76	Basic	No	seite
+k	Lillie's Clefairy ex	JTG 56	JTG	56	Basic	No	seite
+k	Teal Mask Ogerpon ex	TWM 25	TWM	25	Basic	No	seite
+k	Wellspring Mask Ogerpon ex	TWM 64	TWM	64	Basic	No	seite
+k	Iron Leaves ex	TEF 25	TEF	25	Basic	No	seite
+k	Enamorus	TWM 93	TWM	93	Basic	No	seite
+k	Chien-Pao	SSP 56	SSP	56	Basic	No	seite
+k	Iron Crown ex	TEF 81	TEF	81	Basic	No	seite
+k	Raging Bolt ex	TEF 123	TEF	123	Basic	No	seite
+k	Cyrano	SSP 170	SSP	170	Supporter	No	seite
+k	Ciphermaniac's Codebreaking	TEF 145	TEF	145	Supporter	No	seite
+k	Energy Switch	MEG 115	MEG	115	Item	No	seite
+k	Glass Trumpet	SCR 135	SCR	135	Item	No	seite
+k	Area Zero Underdepths	SCR 131	SCR	131	Stadium	No	seite
+k	Lightning Energy	MEE 4	MEE	4	Basic Energy	No	seite
+k	Fighting Energy	MEE 6	MEE	6	Basic Energy	No	seite
+k	Water Energy	MEE 3	MEE	3	Basic Energy	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	8	Nathan Spry	Ogerpon Box	28758	10	2	2	papier		2026-09-06T12:37:46.584397+00:00	49:4 7:3 71:2 72:2 73:2 74:1 75:1 76:1 8:1 77:1 78:1 79:1 11:4 80:2 10:2 81:1 17:4 82:4 16:2 83:2 19:1 70:1 84:3 48:1 66:6 85:2 23:2 86:2 87:1
+k	N's Zorua	JTG 97	JTG	97	Basic	No	seite
+k	N's Zoroark ex	JTG 98	JTG	98	Stage 1	No	seite
+k	N's Zekrom	ASC 155	ASC	155	Basic	No	seite
+k	N's Darumaka	JTG 26	JTG	26	Basic	No	seite
+k	N's Darmanitan	JTG 27	JTG	27	Stage 1	No	seite
+k	Yveltal	MEG 88	MEG	88	Basic	No	seite
+k	Tatsugiri	TWM 131	TWM	131	Basic	No	seite
+k	Pecharunt ex	SFA 39	SFA	39	Basic	No	seite
+k	Black Belt's Training	JTG 143	JTG	143	Supporter	No	seite
+k	Transformation Tome	CRI 83	CRI	83	Item	No	seite
+k	N's PP Up	JTG 153	JTG	153	Item	No	seite
+k	Secret Box	TWM 163	TWM	163	Item	Yes	seite
+k	Binding Mochi	PRE 95	PRE	95	Tool	No	seite
+k	N's Castle	JTG 152	JTG	152	Stadium	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	9	Öjvind Svinhufvud	N's Zoroark	28759	9	2	2	papier		2026-09-06T12:37:46.584397+00:00	88:4 89:4 90:2 91:1 92:1 4:1 93:1 94:1 3:1 95:1 7:1 8:1 9:4 10:3 80:2 96:1 15:4 97:4 98:3 17:3 13:2 16:1 19:1 99:1 100:2 101:2 22:8
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	10	Kian Amini	Dragapult	28760	9	2	2	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 3:2 5:1 6:1 7:1 8:1 42:1 4:1 9:4 10:3 11:2 12:1 13:4 15:4 17:4 14:4 16:2 18:1 19:1 20:2 21:4 23:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	40	Katy Montgomerie	Dragapult	28760	8	3	1	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 3:2 5:1 6:1 7:1 8:1 42:1 4:1 9:4 10:3 11:2 12:1 13:4 15:4 17:4 14:4 16:2 18:1 19:1 20:2 21:4 23:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	102	Lance Bradshaw	Dragapult	28760	6	3	3	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 3:2 5:1 6:1 7:1 8:1 42:1 4:1 9:4 10:3 11:2 12:1 13:4 15:4 17:4 14:4 16:2 18:1 19:1 20:2 21:4 23:3 22:2
+k	Elgyem	BLK 40	BLK	40	Basic	No	seite
+k	Psyduck	ASC 39	ASC	39	Basic	No	seite
+k	Rust Syndicate Grunt	PBL 81	PBL	81	Supporter	No	seite
+k	Nighttime Mine	ASC 197	ASC	197	Stadium	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	11	Calvin Connor	Alakazam Dudunsparce	28761	9	2	1	papier		2026-09-06T12:37:46.584397+00:00	24:4 25:4 26:3 5:3 6:3 29:1 102:1 27:1 8:1 28:1 103:1 30:3 31:3 10:2 33:1 104:1 53:1 32:1 15:4 13:4 34:2 16:1 36:1 37:3 105:4 40:4 23:1 41:1
+k	Flutter Mane	TEF 78	TEF	78	Basic	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	12	Henry Thompson	Alakazam Dudunsparce	28762	9	2	1	papier		2026-09-06T12:37:46.584397+00:00	24:4 25:4 26:3 5:3 6:2 8:1 27:1 103:1 102:1 106:1 28:1 31:4 30:3 104:2 10:2 32:1 33:1 13:4 15:4 34:2 16:1 36:1 37:2 58:1 105:4 40:4 23:1 41:1
+k	Bloodmoon Ursaluna ex	TWM 141	TWM	141	Basic	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	13	Cali White	Ogerpon Box	28763	9	2	1	papier		2026-09-06T12:37:46.584397+00:00	49:4 7:3 73:3 71:2 72:2 77:1 79:1 8:1 74:1 107:1 11:4 10:2 80:2 9:1 81:1 82:4 17:4 16:2 83:1 70:1 84:4 66:7 23:3 85:2 86:2 87:1
+k	Dudunsparce ex	JTG 121	JTG	121	Stage 1	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	14	Hui Yuan Huang	Dragapult Dudunsparce	28764	9	2	1	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 5:2 6:2 108:1 3:2 4:1 72:1 7:1 93:1 9:4 11:3 10:3 52:1 13:4 15:4 17:4 16:2 19:1 59:1 20:2 23:3 22:3 21:3
+k	Applin	TWM 17	TWM	17	Basic	No	seite
+k	Dipplin	TWM 18	TWM	18	Stage 1	No	seite
+k	Hydrapple ex	SCR 14	SCR	14	Stage 2	No	seite
+k	Chikorita	ASC 8	ASC	8	Basic	No	seite
+k	Chikorita	MEG 8	MEG	8	Basic	No	seite
+k	Bayleef	MEG 9	MEG	9	Stage 1	No	seite
+k	Bayleef	ASC 9	ASC	9	Stage 1	No	seite
+k	Meganium	MEG 10	MEG	10	Stage 2	No	seite
+k	Hoothoot	SCR 114	SCR	114	Basic	No	seite
+k	Noctowl	SCR 115	SCR	115	Stage 1	No	seite
+k	Celebi	MEG 12	MEG	12	Basic	No	seite
+k	Tapu Bulu	SFA 6	SFA	6	Basic	No	seite
+k	Briar	SCR 132	SCR	132	Supporter	No	seite
+k	Bug Catching Set	TWM 143	TWM	143	Item	No	seite
+k	Forest of Vitality	MEG 117	MEG	117	Stadium	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	15	Grant Walworth	Hydrapple	28266	9	2	1	papier		2026-09-06T12:37:46.584397+00:00	73:4 109:2 110:2 111:2 112:1 113:1 114:1 115:1 116:2 117:1 118:1 7:1 8:1 119:1 120:1 9:4 10:2 30:2 121:1 32:1 122:4 13:2 17:2 16:1 18:1 19:1 123:3 66:14
+k	Dusk Ball	SSP 175	SSP	175	Item	No	seite
+k	Energy Retrieval	SVI 171	SVI	171	Item	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	16	Alberto Cortes	Ogerpon Box	28765	9	3	0	papier		2026-09-06T12:37:46.584397+00:00	49:4 7:3 73:3 71:2 72:2 78:1 8:1 79:1 75:1 74:1 77:1 11:4 10:2 81:1 80:1 17:4 124:3 82:3 83:2 16:1 125:1 70:1 84:3 66:6 23:3 86:2 85:2 87:1
+k	Koraidon ex	ASC 121	ASC	121	Basic	No	seite
+k	Pecharunt	SVP 149	SVP	149	Basic	No	seite
+k	Paldean Tauros	SSP 18	SSP	18	Basic	No	seite
+k	N's Plan	BLK 83	BLK	83	Supporter	No	seite
+k	Tera Orb	SSP 189	SSP	189	Item	No	seite
+k	Prism Energy	ASC 216	ASC	216	Special Energy	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	17	Keito Arai	Ogerpon Box	28766	9	3	0	papier		2026-09-06T12:37:46.584397+00:00	73:4 49:2 72:2 71:2 7:2 75:1 8:1 126:1 74:1 77:1 3:1 127:1 128:1 9:4 10:3 129:1 80:1 17:4 82:4 122:2 130:1 16:1 18:1 84:3 66:10 131:4 23:1
+k	Wondrous Patch	PFL 94	PFL	94	Item	No	seite
+k	Lillie's Pearl	JTG 151	JTG	151	Tool	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	18	Alex Schemanske	Alakazam Dudunsparce	28767	9	3	0	papier		2026-09-06T12:37:46.584397+00:00	24:4 25:4 26:3 5:3 6:2 72:1 27:1 8:1 30:4 31:3 10:2 33:2 13:4 15:4 34:3 132:2 16:1 36:1 19:1 58:2 133:1 105:3 39:1 40:4 23:2 41:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	21	Cerys Jones	Alakazam Dudunsparce	28767	8	1	3	papier		2026-09-06T12:37:46.584397+00:00	24:4 25:4 26:3 5:3 6:2 72:1 27:1 8:1 30:4 31:3 10:2 33:2 13:4 15:4 34:3 132:2 16:1 36:1 19:1 58:2 133:1 105:3 39:1 40:4 23:2 41:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	52	Nathan Ginsburg	Alakazam Dudunsparce	28767	8	3	1	papier		2026-09-06T12:37:46.584397+00:00	24:4 25:4 26:3 5:3 6:2 72:1 27:1 8:1 30:4 31:3 10:2 33:2 13:4 15:4 34:3 132:2 16:1 36:1 19:1 58:2 133:1 105:3 39:1 40:4 23:2 41:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	20	Natalie Millar	Dragapult Dusknoir	28768	9	3	0	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 44:2 45:2 46:1 8:1 4:1 3:1 7:1 42:1 9:4 10:3 11:2 43:1 12:1 17:4 15:4 13:4 14:4 16:2 18:1 48:1 23:3 21:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	22	Aaron Arturo Aguirre Osuna	Ogerpon Box	28769	9	3	0	papier		2026-09-06T12:37:46.584397+00:00	73:4 71:2 7:2 72:2 49:2 127:2 3:1 74:1 75:1 8:1 128:1 77:1 9:4 10:3 129:1 81:1 82:4 17:4 122:3 16:2 18:1 84:3 66:10 131:4
+k	N's Reshiram	JTG 116	JTG	116	Basic	No	seite
+k	Tool Scrapper	ASC 212	ASC	212	Item	No	seite
+k	Punk Helmet	PFL 92	PFL	92	Tool	No	seite
+k	Team Rocket's Watchtower	DRI 180	DRI	180	Stadium	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	23	Marco Cifuentes Meta	N's Zoroark	28770	9	3	0	papier		2026-09-06T12:37:46.584397+00:00	88:4 89:4 90:2 3:2 134:1 7:1 127:1 95:1 93:1 9:4 10:4 96:2 80:1 15:4 17:4 98:3 16:2 82:2 13:2 18:1 135:1 19:1 136:2 101:2 137:1 22:7
+k	Fan Rotom	SCR 118	SCR	118	Basic	No	seite
+k	Passimian	SSP 111	SSP	111	Basic	No	seite
+k	Brock's Scouting	JTG 146	JTG	146	Supporter	No	seite
+k	Energy Search	POR 72	POR	72	Item	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	24	Yerco Valencia	Ogerpon Box	28771	8	2	2	papier		2026-09-06T12:37:46.584397+00:00	49:4 73:3 117:2 118:2 71:2 138:2 72:2 8:1 139:1 74:1 79:1 7:1 77:1 11:4 140:2 10:1 43:1 17:4 13:2 16:2 82:2 141:1 83:1 70:1 133:1 84:3 66:5 23:2 86:2 85:2 87:1
+k	Torchic	DRI 40	DRI	40	Basic	No	seite
+k	Combusken	DRI 41	DRI	41	Stage 1	No	seite
+k	Blaziken ex	JTG 24	JTG	24	Stage 2	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	25	Chun Chit Cheung	Dragapult Blaziken	28772	8	2	2	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:2 142:2 143:1 144:2 3:2 4:1 8:1 72:1 7:1 9:4 10:3 11:2 30:1 13:4 15:4 17:4 34:3 16:2 18:1 19:1 20:1 48:1 23:3 21:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	26	Michele Schiraldi	N's Zoroark	28773	8	2	2	papier		2026-09-06T12:37:46.584397+00:00	88:4 89:4 90:2 91:1 92:1 95:1 8:1 7:1 93:1 3:1 4:1 94:1 9:4 10:3 80:2 96:1 97:4 15:4 98:3 13:3 17:2 16:1 99:1 19:1 100:2 101:2 22:8
+k	Rellor	TEF 23	TEF	23	Basic	No	seite
+k	Rabsca	TEF 24	TEF	24	Stage 1	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	27	Nina Eisenblätter	Alakazam Dudunsparce	28774	8	2	2	papier		2026-09-06T12:37:46.584397+00:00	24:4 25:4 26:3 5:3 6:2 145:2 146:2 27:1 47:1 8:1 30:4 31:3 10:3 32:1 33:1 15:4 13:4 34:3 36:1 16:1 37:3 123:3 40:4 23:1 41:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	75	Nicolas Darge	Alakazam Dudunsparce	28774	7	3	2	papier		2026-09-06T12:37:46.584397+00:00	24:4 25:4 26:3 5:3 6:2 145:2 146:2 27:1 47:1 8:1 30:4 31:3 10:3 32:1 33:1 15:4 13:4 34:3 36:1 16:1 37:3 123:3 40:4 23:1 41:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	28	Alessio Cefola	Dragapult	28775	8	2	2	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 3:2 42:1 29:1 4:1 71:1 7:1 8:1 9:4 10:3 11:3 15:4 13:4 17:4 16:3 14:3 18:1 19:1 48:1 84:1 21:4 23:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	29	Jackson Ford	Dragapult Blaziken	28776	8	2	2	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:2 142:2 143:1 144:2 3:2 4:1 8:1 7:1 9:4 10:3 11:2 30:1 43:1 17:4 15:4 13:4 34:3 16:2 19:1 18:1 20:1 137:1 23:3 21:3 22:2
+k	Toxel	PFL 67	PFL	67	Basic	No	seite
+k	Toxtricity	PFL 68	PFL	68	Stage 1	No	seite
+k	Chi-Yu	PBL 59	PBL	59	Basic	No	seite
+k	Brute Bonnet	TWM 118	TWM	118	Basic	No	seite
+k	Mega Absol ex	MEG 86	MEG	86	Basic	No	seite
+k	Morty's Conviction	TEF 155	TEF	155	Supporter	No	seite
+k	Energy Recycler	DRI 164	DRI	164	Item	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	30	Gan Pee Wei Jun	Toxtricity Box	28777	8	2	2	papier		2026-09-06T12:37:46.584397+00:00	147:4 148:4 3:3 29:1 149:1 127:1 150:1 95:1 8:1 151:1 9:4 10:3 52:2 43:1 152:1 13:4 82:2 153:2 16:2 56:2 99:1 15:1 17:1 19:1 37:2 137:2 60:1 22:10
+k	Slowpoke	SCR 57	SCR	57	Basic	No	seite
+k	Slowking	SCR 58	SCR	58	Stage 1	No	seite
+k	Metagross	CRI 61	CRI	61	Stage 2	No	seite
+k	Kyurem	SFA 47	SFA	47	Basic	No	seite
+k	Zeraora	DRI 78	DRI	78	Basic	No	seite
+k	Surfer	SSP 187	SSP	187	Supporter	No	seite
+k	Academy at Night	SFA 54	SFA	54	Stadium	No	seite
+k	Boomerang Energy	TWM 166	TWM	166	Special Energy	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	31	Aarni Karjala	Slowking	28778	8	2	2	papier		2026-09-06T12:37:46.584397+00:00	154:4 155:3 49:3 71:2 156:2 157:2 8:1 158:1 72:1 7:1 81:4 9:4 159:1 17:4 13:4 132:3 16:2 57:1 99:1 38:2 160:4 23:4 40:4 161:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	32	Makani Tran	Dragapult	28779	8	2	2	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 3:2 42:1 8:1 7:1 4:1 9:4 10:3 11:2 12:1 53:1 17:4 15:4 13:4 14:4 16:3 18:1 19:1 20:2 21:4 23:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	87	Jack Moore	Dragapult	28779	7	4	1	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 3:2 42:1 8:1 7:1 4:1 9:4 10:3 11:2 12:1 53:1 17:4 15:4 13:4 14:4 16:3 18:1 19:1 20:2 21:4 23:3 22:2
+k	Grookey	TWM 14	TWM	14	Basic	No	seite
+k	Thwackey	TWM 15	TWM	15	Stage 1	No	seite
+k	Goldeen	TWM 44	TWM	44	Basic	No	seite
+k	Goldeen	PBL 13	PBL	13	Basic	No	seite
+k	Seaking	PRE 21	PRE	21	Stage 1	No	seite
+k	Gladion's Final Battle	PBL 77	PBL	77	Supporter	No	seite
+k	Hand Trimmer	TEF 150	TEF	150	Item	No	seite
+k	Brave Bangle	WHT 80	WHT	80	Tool	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	33	Aleksi Jäntti	Seaking Festival Lead	28780	8	2	2	papier		2026-09-06T12:37:46.584397+00:00	162:4 163:3 164:3 165:1 166:3 145:1 146:1 29:1 42:1 7:1 9:4 167:3 10:2 30:1 15:4 13:4 17:4 99:1 168:1 36:1 16:1 37:3 169:2 61:4 64:4 21:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	34	Federico Nattkemper	Alakazam Dudunsparce	28781	8	2	2	papier		2026-09-06T12:37:46.584397+00:00	24:4 25:4 26:3 5:3 6:3 28:1 29:1 27:1 103:1 138:1 8:1 30:4 31:3 10:2 33:1 32:1 13:4 15:4 34:3 35:1 16:1 36:1 58:3 39:3 40:4 41:1 23:1
+k	Annihilape	PBL 41	PBL	41	Stage 2	No	seite
+k	Drapion	POR 52	POR	52	Stage 1	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	35	Minho Song	Slowking	28782	8	3	1	papier		2026-09-06T12:37:46.584397+00:00	154:4 155:3 49:3 71:2 156:2 8:1 72:1 7:1 170:1 171:1 157:1 158:1 3:1 9:4 81:4 11:1 17:4 13:4 132:3 16:2 57:1 70:1 160:4 40:4 23:3 22:2 161:1
+k	Mega Slowbro ex	PBL 31	PBL	31	Stage 1	No	seite
+k	Cofagrigus	WHT 40	WHT	40	Stage 1	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	36	Stéphane Ivanoff	Slowking	28783	8	3	1	papier		2026-09-06T12:37:46.584397+00:00	154:4 155:3 172:1 49:3 71:2 157:2 8:1 7:1 72:1 156:1 158:1 173:1 9:4 81:4 13:4 17:4 132:3 16:2 57:1 99:1 38:1 160:4 40:4 23:4 161:3
+k	Beldum	TEF 113	TEF	113	Basic	No	seite
+k	Metang	TEF 114	TEF	114	Stage 1	No	seite
+k	Drilbur	PBL 46	PBL	46	Basic	No	seite
+k	Mega Excadrill ex	PBL 65	PBL	65	Stage 1	No	seite
+k	Genesect ex	BLK 67	BLK	67	Basic	No	seite
+k	Mega Skarmory ex	POR 55	POR	55	Basic	No	seite
+k	Kieran	TWM 154	TWM	154	Supporter	No	seite
+k	Metal Energy	MEE 8	MEE	8	Basic Energy	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	37	Boming Wang	Mega Excadrill	28784	8	3	1	papier		2026-09-06T12:37:46.584397+00:00	174:4 175:4 156:1 176:4 177:2 178:2 179:1 8:1 29:1 9:4 52:4 180:1 10:1 15:4 55:4 56:2 57:1 17:1 59:1 181:17
+k	Beldum	CRI 59	CRI	59	Basic	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	39	Emiliano Zapata	Mega Excadrill	28785	8	3	1	papier		2026-09-06T12:37:46.584397+00:00	176:4 177:2 182:4 175:4 156:1 178:2 179:1 9:4 52:4 10:2 180:1 15:4 55:4 56:2 57:1 17:1 59:1 181:18
+k	Gravity Mountain	SSP 177	SSP	177	Stadium	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	41	Guilherme Stroschon	Mega Excadrill	28786	8	3	1	papier		2026-09-06T12:37:46.584397+00:00	176:4 177:2 174:4 175:4 156:1 178:2 179:1 29:1 52:4 180:2 9:2 140:2 10:1 15:4 55:3 56:2 135:1 57:1 59:1 183:1 181:17
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	42	Daniel Merlo	Dragapult Dusknoir	28787	8	3	1	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:2 44:2 45:2 46:1 4:1 3:1 42:1 7:1 8:1 9:4 10:3 11:2 12:1 30:1 17:4 13:4 15:4 14:4 16:2 19:1 18:1 48:1 21:4 23:3 22:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	43	Tomi Markkula	Raging Bolt Ogerpon	28788	8	3	1	papier		2026-09-06T12:37:46.584397+00:00	49:4 7:3 73:3 79:2 71:2 72:2 75:1 77:1 74:1 8:1 11:4 10:2 80:2 81:1 9:1 17:4 82:4 16:2 83:2 18:1 84:3 66:7 85:2 86:2 23:2 87:1
+k	Slowpoke	PBL 29	PBL	29	Basic	No	seite
+k	Annihilape	SSP 100	SSP	100	Stage 2	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	44	Kazuki Yuasa	Slowking	28789	8	3	1	papier		2026-09-06T12:37:46.584397+00:00	184:3 154:1 155:3 49:4 71:2 157:2 170:1 185:1 72:1 7:1 8:1 156:1 158:1 4:1 81:4 9:4 17:4 13:3 132:3 16:2 15:1 57:1 70:1 160:4 40:4 23:4 161:2
+k	Stunfisk	ASC 62	ASC	62	Basic	No	seite
+k	AZ's Tranquility	CRI 76	CRI	76	Supporter	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	45	James Kowalski	Lillie's Clefairy	28790	8	3	1	papier		2026-09-06T12:37:46.584397+00:00	49:4 72:4 71:3 7:3 74:2 8:2 77:1 126:1 186:1 11:4 81:2 10:2 80:1 187:1 17:4 124:4 132:3 56:2 70:1 133:1 84:3 23:4 87:2 85:2 40:1 64:1 86:1
+k	Powerglass	SFA 63	SFA	63	Tool	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	46	Rajveer Singh	N's Zoroark	28791	8	3	1	papier		2026-09-06T12:37:46.584397+00:00	88:4 89:4 3:2 91:1 92:1 90:1 134:1 7:1 95:1 8:1 93:1 94:1 9:4 10:3 80:2 81:1 96:1 15:4 97:4 98:3 17:2 13:2 16:2 19:1 59:1 188:1 100:1 101:2 22:7
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	47	Hugo De Torres	Clefairy Ogerpon	28792	8	3	1	papier		2026-09-06T12:37:46.584397+00:00	49:4 7:3 72:3 73:2 71:2 8:2 74:1 77:1 75:1 78:1 139:1 11:4 10:2 80:2 81:1 17:4 82:4 124:2 16:1 18:1 133:2 84:4 66:5 23:3 40:2 87:1 86:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	48	Joey Gaffney	Dragapult Blaziken	28793	8	3	1	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:2 142:2 143:1 144:2 7:2 4:1 3:1 47:1 77:1 29:1 8:1 72:1 9:4 10:3 11:2 30:1 17:4 15:4 13:3 34:2 16:2 18:1 84:2 23:3 21:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	49	David Zheng	Dragapult Blaziken	28794	8	3	1	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:2 142:2 143:1 144:2 3:2 8:1 4:1 72:1 7:1 9:4 10:3 11:2 30:2 17:4 15:4 13:3 16:2 34:2 18:1 19:1 37:1 20:1 137:1 21:3 23:3 22:2
+k	Carvanha	PFL 60	PFL	60	Basic	No	seite
+k	Mega Sharpedo ex	PFL 61	PFL	61	Stage 1	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	50	Shih Wei Chen	Sharpedo Toxtricity	28795	8	3	1	papier		2026-09-06T12:37:46.584397+00:00	189:4 190:4 95:3 147:2 148:2 94:2 3:2 8:1 9:4 10:4 43:3 52:2 15:4 13:4 17:4 18:1 16:1 100:3 137:1 22:9
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	51	Christian LaBella	N's Zoroark	28796	8	3	1	papier		2026-09-06T12:37:46.584397+00:00	88:4 89:4 90:1 134:1 3:1 94:1 8:1 95:1 9:4 10:4 80:3 43:2 96:1 15:4 13:4 17:3 98:3 16:2 19:1 99:1 100:1 37:1 137:4 22:8
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	60	Liam Halliburton	N's Zoroark	28796	8	4	0	papier		2026-09-06T12:37:46.584397+00:00	88:4 89:4 90:1 134:1 3:1 94:1 8:1 95:1 9:4 10:4 80:3 43:2 96:1 15:4 13:4 17:3 98:3 16:2 19:1 99:1 100:1 37:1 137:4 22:8
+k	Team Rocket's Transceiver	DRI 178	DRI	178	Item	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	53	Benjamin Pham	Mega Excadrill	28797	8	3	1	papier		2026-09-06T12:37:46.584397+00:00	174:4 175:4 156:1 176:4 177:2 178:2 8:1 179:1 29:1 52:4 140:4 15:4 55:3 191:2 17:1 57:1 59:1 183:1 181:19
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	54	Yoshiyuki Yamaguchi	N's Zoroark	28798	8	4	0	papier		2026-09-06T12:37:46.584397+00:00	88:4 89:4 95:2 90:2 91:1 92:1 134:1 8:1 94:1 93:1 3:1 9:4 10:4 80:3 96:1 15:4 13:4 98:4 17:2 16:1 19:1 99:1 100:2 101:1 137:1 22:8
+k	Bronzor	TEF 68	TEF	68	Basic	No	seite
+k	Bronzong	TEF 69	TEF	69	Stage 1	No	seite
+k	Buneary	PFL 83	PFL	83	Basic	No	seite
+k	Mega Lopunny ex	PFL 84	PFL	84	Stage 1	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	55	Joji Koyama	Lopunny Dusknoir	28885	8	4	0	papier		2026-09-06T12:37:46.584397+00:00	44:4 45:2 46:4 192:2 193:2 194:2 195:1 49:2 71:2 107:1 7:1 4:1 106:1 31:4 9:4 10:2 13:4 17:4 34:4 57:4 19:1 48:2 40:4 23:1 41:1
+k	Chi-Yu	TWM 39	TWM	39	Basic	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	56	Kensuke Miyagi	Ogerpon Box	28799	8	4	0	papier		2026-09-06T12:37:46.584397+00:00	73:4 49:2 72:2 71:2 7:2 127:2 74:1 75:1 8:1 196:1 3:1 103:1 9:4 10:3 81:1 129:1 17:4 122:4 82:4 16:1 18:1 84:3 66:10 131:4
+k	Janine's Secret Art	PRE 112	PRE	112	Supporter	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	57	Piper Lepine	N's Zoroark	28800	8	4	0	papier		2026-09-06T12:37:46.584397+00:00	88:4 89:4 91:2 92:2 90:1 134:1 4:1 3:1 93:1 8:1 95:1 9:4 10:3 80:3 96:1 197:1 15:4 13:3 98:3 16:2 17:1 19:1 56:1 99:1 100:1 188:1 101:2 60:1 22:8
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	64	Noah Sakadjian	N's Zoroark	28800	8	4	0	papier		2026-09-06T12:37:46.584397+00:00	88:4 89:4 91:2 92:2 90:1 134:1 4:1 3:1 93:1 8:1 95:1 9:4 10:3 80:3 96:1 197:1 15:4 13:3 98:3 16:2 17:1 19:1 56:1 99:1 100:1 188:1 101:2 60:1 22:8
+k	Dunsparce	TEF 128	TEF	128	Basic	No	seite
+k	Buneary	MEG 107	MEG	107	Basic	No	seite
+k	Wally's Compassion	MEG 132	MEG	132	Supporter	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	58	Yu Zheng Cha	Lopunny Dudunsparce	28801	7	2	3	papier		2026-09-06T12:37:46.584397+00:00	198:2 5:2 6:3 108:1 199:3 195:3 42:2 138:1 103:1 29:1 9:4 10:3 200:3 31:2 15:4 13:4 17:4 56:2 16:1 19:1 37:2 39:3 48:1 64:4 21:2 41:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	59	Jose López	Ogerpon Box	28802	8	4	0	papier		2026-09-06T12:37:46.584397+00:00	49:4 73:3 7:3 71:2 72:2 79:1 74:1 75:1 8:1 139:1 106:1 77:1 11:4 80:2 10:2 81:1 17:4 82:4 16:2 83:1 18:1 84:3 66:7 23:3 86:2 85:2 87:1
+k	Smoochum	SSP 75	SSP	75	Basic	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	61	Jack Wong	Slowking	28803	8	4	0	papier		2026-09-06T12:37:46.584397+00:00	154:4 155:3 49:3 71:2 157:2 156:2 185:1 8:1 7:1 72:1 201:1 9:4 81:4 17:4 13:3 16:3 132:3 57:2 18:1 38:1 160:4 40:4 23:4 161:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	62	James Cox	Raging Bolt Ogerpon	28804	8	4	0	papier		2026-09-06T12:37:46.584397+00:00	49:4 73:3 7:3 71:2 79:2 75:1 139:1 77:1 72:1 8:1 74:1 11:4 10:3 80:2 81:1 17:4 82:4 16:2 18:1 83:1 84:4 66:7 86:2 23:2 85:2 87:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	63	Marco Aurelio Fernandes Garcia	Dragapult	28805	8	4	0	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 3:2 7:1 8:1 42:1 4:1 9:4 10:3 11:2 12:1 43:1 14:4 13:4 15:4 16:3 17:3 19:1 18:1 58:1 20:1 137:1 21:4 23:3 22:2
+k	Bronzor	PRE 66	PRE	66	Basic	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	65	Adam Awae	Dragapult	28806	7	2	3	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:2 202:2 193:2 4:1 29:1 47:1 8:1 71:1 107:1 7:1 9:4 10:3 52:2 31:2 11:1 15:4 13:4 17:4 16:2 57:2 18:1 61:2 21:3 23:3 40:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	66	Sammy Goldschein	Dragapult	28807	7	2	3	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 3:2 5:1 6:1 8:1 7:1 4:1 9:4 10:3 11:2 12:1 53:1 14:4 15:4 13:4 17:4 16:3 18:1 19:1 20:2 21:3 23:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	67	Tianyi Rong	Alakazam Dudunsparce	28808	7	3	2	papier		2026-09-06T12:37:46.584397+00:00	24:4 25:4 26:3 5:3 6:2 29:1 8:1 72:1 27:1 30:4 31:3 33:2 10:2 32:1 15:4 13:4 34:3 132:2 16:1 36:1 133:2 37:1 39:3 40:4 23:2 41:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	68	Friedrich Illbruck	Alakazam Dudunsparce	28809	7	3	2	papier		2026-09-06T12:37:46.584397+00:00	24:4 25:4 26:3 5:3 6:2 145:2 146:2 29:1 27:1 8:1 30:4 31:3 10:3 32:1 33:1 13:4 15:4 34:3 16:1 36:1 37:3 123:3 40:4 23:1 41:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	69	Cai Yi	Slowking	28810	7	3	2	papier		2026-09-06T12:37:46.584397+00:00	154:4 155:3 49:2 71:2 157:2 185:1 170:1 72:1 158:1 7:1 156:1 8:1 9:4 81:4 13:4 17:4 132:3 16:3 57:1 70:1 169:1 160:4 23:4 40:4 161:3
+k	Applin	TWM 126	TWM	126	Basic	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	70	Dawid Andrzejewski	Festival Lead	28811	7	3	2	papier		2026-09-06T12:37:46.584397+00:00	162:4 163:3 203:3 109:1 110:3 164:2 166:1 145:2 146:1 103:1 29:1 9:4 167:2 10:2 180:1 13:4 15:4 17:3 36:1 16:1 135:1 99:1 57:1 37:2 169:2 61:4 63:4 66:1
+k	Shuppet	PBL 33	PBL	33	Basic	No	seite
+k	Banette	PBL 34	PBL	34	Stage 1	No	seite
+k	Poltchageist	PBL 5	PBL	5	Basic	No	seite
+k	Sinistcha	PBL 6	PBL	6	Stage 1	No	seite
+k	Dhelmise	PBL 39	PBL	39	Basic	No	seite
+k	Spiritomb	PBL 35	PBL	35	Basic	No	seite
+k	Explorer's Guidance	TEF 147	TEF	147	Supporter	No	seite
+k	Prism Tower	CRI 80	CRI	80	Stadium	No	seite
+k	Legacy Energy	TWM 167	TWM	167	Special Energy	Yes	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	71	Federico Gallo	Dhelmise	28812	7	3	2	papier		2026-09-06T12:37:46.584397+00:00	204:4 205:4 206:4 207:4 208:4 5:1 6:1 108:1 106:1 209:1 47:1 71:1 72:1 210:4 68:3 9:2 10:2 159:1 17:4 13:4 16:3 211:2 40:4 23:2 212:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	72	Max Roberts	Dragapult	28813	7	3	2	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 3:2 5:1 6:1 8:1 4:1 42:1 7:1 9:4 10:3 11:2 12:1 53:1 15:4 13:4 14:4 16:3 17:3 18:1 20:2 21:4 23:3 22:2
+k	Pokémon Catcher	POR 82	POR	82	Item	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	73	Ethan Wilde	Festival Lead	28814	7	3	2	papier		2026-09-06T12:37:46.584397+00:00	203:2 109:2 110:3 162:3 163:4 164:2 166:1 145:1 146:1 9:4 10:2 167:2 180:1 32:1 30:1 15:4 13:4 17:3 16:2 213:2 99:1 57:1 169:2 37:2 61:3 123:1 63:3 66:2
+k	Bouffalant	SCR 119	SCR	119	Basic	No	seite
+k	Bouffalant	SSP 151	SSP	151	Basic	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	74	Emanuel Jose Diogo Guerreiro	Kangaskhan Bouffalant	28815	7	3	2	papier		2026-09-06T12:37:46.584397+00:00	49:4 3:3 214:2 215:1 103:1 11:4 9:4 10:3 52:3 81:2 32:1 187:1 55:4 17:3 16:2 56:2 82:1 57:1 13:1 59:1 37:1 60:3 64:4 22:4 23:4
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	76	Takumi Kagawa	Ogerpon Box	28816	7	3	2	papier		2026-09-06T12:37:46.584397+00:00	73:4 49:2 71:2 72:2 74:1 8:1 7:1 75:1 127:1 196:1 3:1 77:1 9:4 10:3 121:1 81:1 129:1 122:4 17:4 82:4 16:1 18:1 84:3 66:11 131:4
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	77	Hung-Jui Chen	Alakazam Dudunsparce	28817	7	3	2	papier		2026-09-06T12:37:46.584397+00:00	24:4 25:4 26:3 5:3 6:2 145:2 146:2 27:1 8:1 103:1 30:4 31:3 10:3 33:1 32:1 15:4 13:4 34:3 36:1 16:1 58:3 123:3 40:4 23:1 41:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	78	Kai-Yu Fang	Dragapult Blaziken	28818	7	3	2	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:2 142:2 143:1 144:2 3:2 72:1 7:1 8:1 4:1 9:4 10:3 11:2 30:1 15:4 17:4 13:4 34:3 16:2 19:1 18:1 84:1 20:1 21:3 23:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	85	Chih Hsuan Chien	Dragapult Blaziken	28818	7	4	1	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:2 142:2 143:1 144:2 3:2 72:1 7:1 8:1 4:1 9:4 10:3 11:2 30:1 15:4 17:4 13:4 34:3 16:2 19:1 18:1 84:1 20:1 21:3 23:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	79	Fabio Battistella	Ogerpon Box	28819	7	4	1	papier		2026-09-06T12:37:46.584397+00:00	7:3 49:2 71:2 72:2 73:2 74:2 75:1 77:1 8:1 128:1 127:1 42:1 11:4 10:3 80:2 81:2 140:1 17:4 82:4 16:2 135:1 18:1 133:2 84:3 66:5 131:3 23:2 87:1 21:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	80	Brennan Kamerman	Slowking	28820	7	4	1	papier		2026-09-06T12:37:46.584397+00:00	154:4 155:3 49:2 157:2 71:2 8:1 7:1 201:1 72:1 156:1 158:1 185:1 9:4 81:3 159:1 30:1 13:4 17:4 132:3 16:3 57:1 99:1 38:1 160:4 23:4 40:4 161:2
+k	Dark Bell	PBL 75	PBL	75	Item	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	81	Diego Varea Barrera	Dragapult	28821	6	2	4	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 3:2 42:1 8:1 7:1 4:1 9:4 10:3 11:3 17:4 13:4 15:4 14:4 16:3 216:1 18:1 19:1 20:1 48:1 21:4 23:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	82	Alberto Bonsanto	Dragapult	28822	7	4	1	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 3:2 8:1 7:1 42:1 4:1 71:1 9:4 10:3 11:2 12:1 140:1 14:4 15:4 17:4 13:4 16:2 19:1 18:1 137:1 20:1 21:4 23:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	83	Taiga Ishikawa	Festival Lead	28823	7	4	1	papier		2026-09-06T12:37:46.584397+00:00	109:4 110:4 162:4 163:4 164:2 166:1 145:1 146:1 9:4 167:2 10:2 180:1 15:4 13:4 17:3 122:2 57:1 36:1 99:1 16:1 37:2 169:2 61:4 66:5
+k	Acerola's Mischief	MEG 113	MEG	113	Supporter	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	84	Reuben Davidson	Dragapult	28824	7	4	1	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 145:2 146:2 7:1 4:1 8:1 47:1 42:1 9:4 10:3 30:2 11:2 12:1 53:1 217:1 15:4 13:4 17:4 16:3 18:1 123:2 23:4 21:4
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	86	Toma Arizono	Slowking	28825	7	4	1	papier		2026-09-06T12:37:46.584397+00:00	154:4 155:3 49:3 71:2 156:2 157:2 72:1 173:1 170:1 7:1 8:1 158:1 9:4 81:4 159:1 33:1 17:4 13:3 132:3 16:2 57:1 18:1 160:4 40:4 23:4 161:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	88	Cameron Ware	Ogerpon Box	28826	7	4	1	papier		2026-09-06T12:37:46.584397+00:00	49:4 73:3 72:2 71:2 7:2 74:1 8:1 95:1 127:1 3:1 77:1 128:1 9:4 10:3 11:2 129:1 81:1 17:4 82:4 16:1 19:1 18:1 133:1 84:3 66:7 131:4 22:1 23:1 87:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	89	Gustavo Wada	Dragapult Dusknoir	28827	7	4	1	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 44:2 45:2 46:1 3:1 4:1 42:1 7:1 8:1 9:4 10:3 11:2 12:1 43:1 17:4 13:4 15:4 14:3 16:2 18:1 48:1 20:1 23:3 21:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	90	Asaki Hasegawa	Dragapult	28828	7	4	1	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 5:1 6:1 108:1 4:1 47:1 8:1 7:1 42:1 3:1 9:4 10:3 11:2 12:1 15:4 13:4 17:4 14:4 16:2 19:1 18:1 137:1 20:1 21:3 23:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	98	Ryota Tanaka	Dragapult	28828	7	4	1	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 5:1 6:1 108:1 4:1 47:1 8:1 7:1 42:1 3:1 9:4 10:3 11:2 12:1 15:4 13:4 17:4 14:4 16:2 19:1 18:1 137:1 20:1 21:3 23:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	91	Pearce Blend	Alakazam Dudunsparce	28829	7	4	1	papier		2026-09-06T12:37:46.584397+00:00	24:4 25:4 26:3 5:3 6:3 102:1 103:1 29:1 27:1 8:1 31:3 30:3 104:2 10:2 32:1 33:1 13:4 15:4 34:3 16:1 36:1 58:2 37:1 105:4 40:4 41:1 23:1
+k	Applin	SCR 12	SCR	12	Basic	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	92	Alexander Thorvaldson	Festival Lead	28830	7	4	1	papier		2026-09-06T12:37:46.584397+00:00	162:4 163:3 109:2 203:1 218:1 110:3 164:1 166:1 145:1 146:1 29:1 9:4 167:2 10:2 180:1 15:4 13:4 17:3 122:2 99:1 16:1 36:1 135:1 37:3 169:2 61:4 66:5 63:1
+k	Team Rocket's Tarountula	DRI 19	DRI	19	Basic	No	seite
+k	Team Rocket's Spidops	DRI 20	DRI	20	Stage 1	No	seite
+k	Team Rocket's Mewtwo ex	DRI 81	DRI	81	Basic	No	seite
+k	Team Rocket's Mimikyu	DRI 87	DRI	87	Basic	No	seite
+k	Team Rocket's Articuno	DRI 51	DRI	51	Basic	No	seite
+k	Team Rocket's Ariana	DRI 171	DRI	171	Supporter	No	seite
+k	Team Rocket's Giovanni	DRI 174	DRI	174	Supporter	No	seite
+k	Team Rocket's Proton	DRI 177	DRI	177	Supporter	No	seite
+k	Maximum Belt	TEF 154	TEF	154	Tool	Yes	seite
+k	Team Rocket's Energy	DRI 182	DRI	182	Special Energy	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	93	Juho Kallama	Rocket's Mewtwo	28254	7	4	1	papier		2026-09-06T12:37:46.584397+00:00	219:4 220:4 221:2 222:2 223:2 72:1 9:4 224:4 225:3 226:2 52:1 191:4 17:4 16:3 122:2 82:1 38:2 227:1 211:2 62:1 66:6 228:4 23:1
+k	Bianca's Devotion	TEF 142	TEF	142	Supporter	No	seite
+k	Lisia's Appeal	SSP 179	SSP	179	Supporter	No	seite
+k	Community Center	TWM 146	TWM	146	Stadium	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	94	Carlos Medina Astete	Crustle	28252	7	4	1	papier		2026-09-06T12:37:46.584397+00:00	49:4 50:3 51:3 9:4 10:4 52:4 31:2 33:2 53:1 54:1 229:1 230:1 55:4 56:3 15:2 17:1 57:1 168:1 59:1 58:1 62:1 231:1 61:1 65:4 63:4 64:4 66:1
+k	Regigigas	PRE 86	PRE	86	Basic	No	seite
+k	Philippe	CRI 79	CRI	79	Supporter	No	seite
+k	Precious Trolley	SSP 185	SSP	185	Item	Yes	seite
+k	Iron Defender	MEG 118	MEG	118	Item	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	95	Rikutaro Itazu	Mega Excadrill	28831	7	4	1	papier		2026-09-06T12:37:46.584397+00:00	174:4 175:4 156:1 176:2 177:2 178:2 179:1 232:1 8:1 7:1 29:1 52:4 10:1 233:1 191:4 17:3 55:2 234:1 15:1 235:1 57:1 135:1 19:1 153:1 169:1 181:17
+k	Team Rocket's Venture Bomb	DRI 179	DRI	179	Item	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	96	Christian Schrader	N's Zoroark	28832	7	4	1	papier		2026-09-06T12:37:46.584397+00:00	88:4 89:4 3:2 90:2 4:1 93:1 134:1 7:1 95:1 8:1 9:4 10:3 80:2 96:1 43:1 15:4 97:4 98:3 17:2 13:2 16:1 19:1 236:1 99:1 100:2 137:1 101:1 22:8
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	97	Gabriel Pino Semedo	Mega Excadrill	28833	7	4	1	papier		2026-09-06T12:37:46.584397+00:00	174:4 175:4 156:2 176:3 177:2 178:2 8:1 179:1 9:4 140:2 52:2 10:2 180:2 15:4 56:2 17:2 55:2 153:1 18:1 48:1 181:16
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	99	Ke Duo Xu	Slowking	28834	7	4	1	papier		2026-09-06T12:37:46.584397+00:00	154:4 155:3 49:2 157:2 71:2 170:1 185:1 44:1 46:1 7:1 72:1 8:1 156:1 9:4 81:3 180:1 13:4 17:4 132:3 16:3 57:1 34:1 99:1 38:1 160:4 40:4 23:3 161:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	100	Kohei Kurita	Dragapult Dusknoir	28835	7	4	1	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 44:2 45:2 46:1 4:1 3:1 8:1 7:1 9:4 10:3 11:2 12:1 15:4 13:4 17:4 14:4 16:2 19:1 18:1 48:1 137:1 21:3 23:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	101	Jianfeng Dong	Festival Lead	28836	7	4	1	papier		2026-09-06T12:37:46.584397+00:00	109:4 110:3 162:4 163:3 145:1 146:1 164:1 166:1 9:4 167:3 10:2 180:1 13:4 15:4 17:3 122:2 16:2 99:1 57:1 36:1 135:1 37:2 169:2 61:3 123:1 66:4 63:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	103	Sizhou Li	Ogerpon Box	28837	6	3	3	papier		2026-09-06T12:37:46.584397+00:00	73:4 71:2 49:2 7:2 72:2 127:2 74:1 8:1 3:1 196:1 75:1 9:4 10:3 129:1 81:1 122:4 82:4 17:4 16:1 18:1 84:3 66:11 131:4
+k	Scoop Up Cyclone	TWM 162	TWM	162	Item	Yes	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	104	Huichan Chun	Slowking	28838	7	5	0	papier		2026-09-06T12:37:46.584397+00:00	154:4 155:3 49:3 71:2 157:2 185:1 170:1 7:1 72:1 8:1 158:1 156:1 9:4 81:4 17:4 13:4 16:3 132:3 57:1 237:1 160:4 40:4 23:4 161:3
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	105	Kelvin Ching Kay Feng	Dragapult Blaziken	28839	6	3	3	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:2 142:2 143:1 144:2 3:2 4:1 7:1 72:1 8:1 29:1 196:1 9:4 10:3 11:2 30:1 15:4 17:4 13:3 16:2 34:2 19:1 18:1 20:1 84:1 23:3 21:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	106	Joseph Hollin	Dragapult Dusknoir	28840	6	3	3	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 44:2 45:1 46:1 8:1 7:1 3:1 4:1 9:4 10:3 11:2 12:1 13:4 15:4 17:3 14:3 16:3 34:2 19:1 18:1 137:1 48:1 21:3 23:3 22:2
+k	Brilliant Blender	SSP 164	SSP	164	Item	Yes	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	107	Matias Candia	Dhelmise	28841	7	5	0	papier		2026-09-06T12:37:46.584397+00:00	206:4 207:4 204:4 205:4 208:3 5:2 6:2 29:1 47:1 209:1 72:1 71:1 9:4 68:3 10:2 210:1 17:4 13:4 16:3 238:1 211:3 40:4 23:3
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	108	Vinícius Fernandez	N's Zoroark	28842	7	5	0	papier		2026-09-06T12:37:46.584397+00:00	88:4 89:4 3:2 90:1 8:1 4:1 7:1 42:1 134:1 9:4 10:3 80:2 96:1 53:1 15:4 13:3 17:3 98:3 16:2 99:1 135:1 19:1 136:2 37:1 101:2 137:1 22:7 21:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	109	Kamil Colatosti	Dragapult	28250	7	5	0	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 3:2 5:1 6:1 4:1 8:1 7:1 9:4 10:3 11:2 12:1 15:4 13:4 17:4 14:4 16:3 19:1 18:1 20:2 23:4 21:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	110	Yunrong Cai	Crustle	28843	6	3	3	papier		2026-09-06T12:37:46.584397+00:00	49:4 50:3 51:3 4:1 9:4 52:4 10:4 33:3 31:2 53:1 54:1 55:4 56:3 15:2 57:2 19:1 17:1 58:1 59:1 62:2 60:1 63:4 64:4 65:4
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	111	Naoya Iwamoto	Dragapult Blaziken	28886	6	3	3	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:2 142:2 143:1 144:2 3:2 4:1 8:1 7:1 77:1 29:1 9:4 10:3 11:1 30:1 43:1 15:4 13:4 17:4 34:3 16:2 18:1 84:2 21:3 23:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	113	Brandon Salazar	Ogerpon Box	28750	6	3	3	papier		2026-09-06T12:37:46.584397+00:00	7:3 49:2 72:2 71:2 3:2 151:1 73:1 74:1 107:1 8:1 222:1 42:1 139:1 77:1 103:1 11:4 10:3 80:3 140:2 81:1 53:1 17:4 82:3 16:1 18:1 84:3 131:3 22:3 23:2 66:2 21:1 87:1 86:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	114	Thomas Ducrot	Alakazam Dudunsparce	28844	6	4	2	papier		2026-09-06T12:37:46.584397+00:00	24:4 25:4 26:3 5:3 6:2 8:1 28:1 102:1 27:1 103:1 29:1 30:4 31:3 10:2 32:1 33:1 15:4 13:4 34:3 36:1 16:1 35:1 58:2 37:1 105:4 40:4 23:1 41:1
+k	Litwick	PBL 36	PBL	36	Basic	No	seite
+k	Lampent	PBL 37	PBL	37	Stage 1	No	seite
+k	Mega Chandelure ex	PBL 38	PBL	38	Stage 2	No	seite
+k	Chandelure	TWM 38	TWM	38	Stage 2	No	seite
+k	Comfey	SCR 63	SCR	63	Basic	No	seite
+k	Neo Upper Energy	TEF 162	TEF	162	Special Energy	Yes	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	115	Alexandre Solé	Mega Chandelure	28845	6	4	2	papier		2026-09-06T12:37:46.584397+00:00	239:4 240:4 241:4 242:4 102:1 243:1 72:1 29:1 7:1 9:4 31:4 10:4 159:1 32:1 17:4 34:3 13:2 56:2 16:2 141:1 37:2 40:4 23:2 21:2 244:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	116	Adriano Manzini Silva	Dragapult Blaziken	28846	6	4	2	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:2 142:2 143:1 144:2 3:2 4:1 72:1 8:1 7:1 9:4 10:3 11:2 30:1 53:1 15:4 17:4 13:3 16:2 34:2 19:1 99:1 37:1 48:1 137:1 23:3 21:3 22:2
+k	Zoroark	WHT 62	WHT	62	Stage 1	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	117	Chun Hsi Tung	Slowking	28847	6	4	2	papier		2026-09-06T12:37:46.584397+00:00	154:4 155:3 49:3 71:2 157:2 156:2 72:1 7:1 8:1 3:1 245:1 9:4 81:4 11:1 17:4 13:4 132:3 16:2 99:1 57:1 169:1 160:4 40:4 23:4 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	118	Konsta Kallama	Dragapult	28848	6	4	2	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 3:1 4:1 42:1 47:1 29:1 8:1 7:1 9:4 10:3 11:3 53:1 15:4 13:4 17:4 14:4 16:3 18:1 48:1 137:1 21:4 23:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	119	Junsong Hao	Mega Excadrill	28849	6	4	2	papier		2026-09-06T12:37:46.584397+00:00	174:4 175:4 156:1 176:4 177:2 178:2 179:1 29:1 9:4 52:4 180:2 140:2 15:4 55:4 56:2 135:1 59:1 181:17
+k	Bulbasaur	MEG 1	MEG	1	Basic	No	seite
+k	Ivysaur	MEG 2	MEG	2	Stage 1	No	seite
+k	Mega Venusaur ex	MEG 3	MEG	3	Stage 2	No	seite
+k	Mega Meganium ex	ASC 10	ASC	10	Stage 2	No	seite
+k	Genesect	PFL 8	PFL	8	Basic	No	seite
+k	Max Rod	PRE 116	PRE	116	Item	Yes	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	120	Shizuki Nakagawa	Mega Venusaur	28850	6	4	2	papier		2026-09-06T12:37:46.584397+00:00	73:4 246:2 247:2 248:2 112:2 114:2 116:2 249:1 250:1 7:1 8:1 9:4 30:2 10:2 43:1 122:4 17:4 13:2 16:2 56:1 19:1 251:1 37:1 123:4 66:11
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	121	Cássio Moraes	Dragapult	28851	6	4	2	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 3:2 4:1 42:1 7:1 8:1 9:4 10:3 11:2 12:1 43:1 13:4 15:4 17:4 14:4 16:2 135:1 18:1 19:1 137:2 21:4 23:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	122	Tim Franklin	Mega Excadrill	28852	6	4	2	papier		2026-09-06T12:37:46.584397+00:00	176:4 177:2 174:4 175:4 156:1 178:2 8:1 179:1 140:4 52:4 180:1 10:1 56:4 15:4 55:2 153:1 135:1 57:1 59:1 181:17
+k	Cornerstone Mask Ogerpon ex	TWM 112	TWM	112	Basic	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	123	Viktor Andersson	Crustle	28853	6	5	1	papier		2026-09-06T12:37:46.584397+00:00	49:4 50:3 51:3 252:1 103:1 9:4 10:4 52:4 31:2 33:2 53:1 229:1 54:1 55:4 56:3 15:2 17:1 57:1 59:1 58:1 61:1 60:1 62:1 63:4 65:4 64:4 86:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	124	Dominikus Devon Khusuma	Ogerpon Box	28854	6	5	1	papier		2026-09-06T12:37:46.584397+00:00	49:4 73:3 7:3 71:2 72:2 79:1 77:1 74:1 8:1 75:1 106:1 11:4 10:2 80:2 81:1 17:4 82:4 16:2 83:2 18:1 84:3 66:7 23:3 85:2 86:2 87:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	125	Matthew Kayser	Ogerpon Box	28855	6	5	1	papier		2026-09-06T12:37:46.584397+00:00	49:4 7:3 73:3 71:2 72:2 107:1 8:1 75:1 74:1 79:1 106:1 77:1 11:4 10:2 80:2 81:1 17:4 82:4 16:2 83:1 18:1 84:4 66:7 23:2 86:2 85:2 87:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	126	Bulin Zheng	N's Zoroark	28856	6	5	1	papier		2026-09-06T12:37:46.584397+00:00	88:4 89:4 3:2 91:1 92:1 90:1 95:1 8:1 134:1 93:1 94:1 9:4 10:3 80:2 96:1 53:1 15:4 97:4 98:3 13:3 16:1 99:1 17:1 19:1 236:1 100:2 101:2 22:8
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	127	Shuto Kogawa	Clefairy Ogerpon	28857	6	5	1	papier		2026-09-06T12:37:46.584397+00:00	49:4 72:3 7:3 73:2 71:2 74:1 8:1 75:1 77:1 128:1 139:1 11:4 80:2 81:2 10:2 17:4 82:4 125:1 16:1 57:1 18:1 133:2 84:4 66:5 23:3 87:1 86:1 21:1 40:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	128	Yin-Ju Chou	Dragapult Blaziken	28858	6	5	1	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:2 142:2 143:1 144:2 3:2 4:1 8:1 7:1 42:1 72:1 9:4 10:3 11:2 30:1 15:4 17:4 13:3 34:3 16:2 19:1 18:1 137:1 84:1 21:3 23:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	129	Krzysztof Figas	Ogerpon Box	28859	6	5	1	papier		2026-09-06T12:37:46.584397+00:00	49:4 73:3 7:3 72:2 71:2 74:1 75:1 79:1 8:1 106:1 77:1 11:4 10:2 80:2 81:1 9:1 17:4 82:4 16:2 83:1 18:1 84:3 66:7 23:3 86:2 85:2 87:1
+k	Snorunt	ASC 46	ASC	46	Basic	No	seite
+k	Mega Froslass ex	ASC 47	ASC	47	Stage 1	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	130	Joshua Vanoverschelde	Lopunny Dudunsparce	28860	6	5	1	papier		2026-09-06T12:37:46.584397+00:00	5:3 198:1 6:3 108:1 253:2 254:2 194:2 195:2 29:1 77:1 7:1 138:1 200:4 9:3 31:3 10:3 13:4 15:4 17:3 56:2 16:1 37:2 59:1 39:3 64:4 87:3
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	131	Hayato Takaoka	Ogerpon Box	28861	6	5	1	papier		2026-09-06T12:37:46.584397+00:00	73:3 71:2 127:2 49:2 72:2 7:2 8:1 74:1 95:1 77:1 3:1 9:4 10:2 129:1 81:1 80:1 17:4 82:4 16:2 213:2 122:1 18:1 133:1 84:4 66:9 131:4 22:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	132	Zi-Yi Liu	Dragapult Dusknoir	28862	6	5	1	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 44:2 45:2 46:1 4:2 3:1 8:1 7:1 9:4 10:3 11:2 12:1 30:1 15:4 13:4 34:3 17:3 16:2 18:1 19:1 137:1 48:1 21:3 23:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	133	Luis Guillermo Terreros Rosales	Clefairy Ogerpon	28863	6	5	1	papier		2026-09-06T12:37:46.584397+00:00	49:4 72:4 7:3 71:2 8:2 73:2 74:1 77:1 128:1 75:1 78:1 11:4 10:2 81:2 80:1 17:4 124:3 82:3 70:1 125:1 135:1 133:1 84:3 66:5 23:3 40:2 87:1 21:1
+k	Riolu	MEG 76	MEG	76	Basic	No	seite
+k	Mega Lucario ex	MEG 77	MEG	77	Stage 1	No	seite
+k	Solrock	MEG 75	MEG	75	Basic	No	seite
+k	Makuhita	MEG 72	MEG	72	Basic	No	seite
+k	Hariyama	MEG 73	MEG	73	Stage 1	No	seite
+k	Lunatone	MEG 74	MEG	74	Basic	No	seite
+k	Carmine	TWM 145	TWM	145	Supporter	No	seite
+k	Premium Power Pro	MEG 124	MEG	124	Item	No	seite
+k	Fighting Gong	MEG 116	MEG	116	Item	No	seite
+k	Rocky Fighting Energy	POR 87	POR	87	Special Energy	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	134	Akimasa Shindo	Lucario Hariyama	28864	6	5	1	papier		2026-09-06T12:37:46.584397+00:00	255:4 256:3 257:3 258:2 259:2 260:2 7:1 9:4 43:3 10:2 261:2 180:1 200:1 262:4 263:4 17:4 13:2 57:2 16:1 70:1 183:2 86:9 264:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	135	Grant Manley	Lucario Hariyama	28865	6	6	0	papier		2026-09-06T12:37:46.584397+00:00	255:4 256:3 258:2 259:2 257:2 260:2 27:1 29:1 7:1 9:4 10:3 17:4 13:4 263:4 262:4 57:2 99:1 37:3 183:2 86:11
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	136	Fuka Ohashi	Dragapult Blaziken	28866	6	6	0	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:2 142:2 143:1 144:2 3:2 4:1 103:1 8:1 7:1 9:4 10:3 30:2 11:2 15:4 17:4 13:3 16:2 34:2 19:1 59:1 84:2 137:1 21:3 23:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	137	Riley McKay	Dragapult	28867	5	5	2	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:2 145:1 146:1 3:1 7:1 42:1 47:1 4:1 8:1 9:4 10:3 11:2 30:2 53:1 12:1 13:4 15:4 14:3 17:3 16:3 18:1 19:1 137:1 48:1 21:3 23:3 22:2
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	138	Seunghyeok Lee	Ogerpon Box	28868	5	5	2	papier		2026-09-06T12:37:46.584397+00:00	49:4 7:4 73:2 8:2 71:2 72:2 74:1 78:1 79:1 75:1 77:1 139:1 11:4 10:2 80:2 81:1 17:4 82:4 16:2 83:1 18:1 84:3 66:7 23:2 85:2 86:2 87:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	139	Gaston Kitela	Raging Bolt Ogerpon	28869	5	5	2	papier		2026-09-06T12:37:46.584397+00:00	49:4 73:3 7:3 79:2 71:2 74:1 72:1 77:1 8:1 78:1 75:1 11:4 10:2 80:2 81:1 17:4 82:4 83:2 16:2 18:1 84:4 66:7 23:2 86:2 85:2 87:1
+k	Salvatore	TEF 160	TEF	160	Supporter	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	140	Anthony Ribeiro	Lopunny Dusknoir	28870	5	6	1	papier		2026-09-06T12:37:46.584397+00:00	44:4 45:2 46:3 192:2 193:2 194:2 195:2 49:2 71:2 4:1 106:1 7:1 9:4 31:4 10:2 81:2 265:1 13:4 17:4 34:4 57:3 16:2 19:1 40:4 41:1
+k	Cinderace	MEG 28	MEG	28	Stage 2	No	seite
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	141	Yihao Chen	Crustle	28871	5	6	1	papier		2026-09-06T12:37:46.584397+00:00	266:4 49:4 50:3 51:3 9:4 52:4 10:4 33:2 31:1 55:4 56:3 17:2 57:2 15:1 19:1 59:1 58:1 60:1 61:1 62:1 66:4 64:4 65:4 63:1
+d	0071	515	World Championships 2026 – Limitless	2026-08-28	TEF-PBL	142	Seungrim Kim	Dragapult	28872	5	6	1	papier		2026-09-06T12:37:46.584397+00:00	0:4 1:4 2:3 4:2 3:2 8:1 7:1 42:1 47:1 9:4 10:3 11:2 12:1 17:4 13:4 15:4 16:3 14:3 18:1 19:1 48:1 20:1 137:1 21:3 23:3 22:2

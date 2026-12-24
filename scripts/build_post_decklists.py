@@ -72,7 +72,7 @@ import per_player_auszuege as ppa  # noqa: E402
 # Format und Monat in data/ (scripts/per_player_auszuege.py); QUELLE ist der
 # Ordner. Eine einzelne CSV geht weiter (Tests, Arbeitsordner der Scraper).
 QUELLE = os.path.join(WURZEL, 'data')
-QUELLE_NAME = 'data/tournament_decklists_per_player_<META>_<JJJJ-MM>.csv'
+QUELLE_NAME = 'data/tournament_decklists_per_player_<META>_<JJJJ-MM>.txt'
 # Die Feldgroesse der Papier-Turniere steht NICHT in der Quelle oben —
 # siehe feldgroessen() weiter unten.
 LABS = os.path.join(WURZEL, 'data')

@@ -1,0 +1,346 @@
+#decklisten-kompakt 1
+S	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	card_name	card_identifier	set_code	set_number	count	type	is_ace_spec	quelle	spielerzahl	druck_quelle	scraped_at
+K	card_name	card_identifier	set_code	set_number	type	is_ace_spec	druck_quelle
+D	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	quelle	spielerzahl	scraped_at
+k	Iron Thorns ex	TWM 77	TWM	77	Basic	No	seite
+k	Arven	OBF 186	OBF	186	Supporter	No	seite
+k	Professor's Research	SVI 189	SVI	189	Supporter	No	seite
+k	Judge	SVI 176	SVI	176	Supporter	No	seite
+k	Boss's Orders	PAL 172	PAL	172	Supporter	No	seite
+k	Colress's Tenacity	SFA 57	SFA	57	Supporter	No	seite
+k	Iono	PAL 185	PAL	185	Supporter	No	seite
+k	Penny	SVI 183	SVI	183	Supporter	No	seite
+k	Giovanni's Charisma	MEW 161	MEW	161	Supporter		seite
+k	Pokégear 3.0	SVI 186	SVI	186	Item	No	seite
+k	Crushing Hammer	SVI 168	SVI	168	Item	No	seite
+k	Pokémon Catcher	SVI 187	SVI	187	Item	No	seite
+k	Techno Radar	PAR 180	PAR	180	Item	No	seite
+k	Canceling Cologne	ASR 136	ASR	136	Item	No	seite
+k	Prime Catcher	TEF 157	TEF	157	Item	Yes	seite
+k	Earthen Vessel	PAR 163	PAR	163	Item	No	seite
+k	Energy Loto	ASR 140	ASR	140	Item	No	seite
+k	Lost Vacuum	LOR 162	LOR	162	Item	No	seite
+k	Future Booster Energy Capsule	TEF 149	TEF	149	Tool	No	seite
+k	Technical Machine: Turbo Energize	PAR 179	PAR	179	Tool	No	seite
+k	Lost City	LOR 161	LOR	161	Stadium	No	seite
+k	Lightning Energy	SVE 4	SVE	4	Basic Energy	No	seite
+k	Double Turbo Energy	BRS 151	BRS	151	Special Energy	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	1	Fernando Cifuentes	Iron Thorns	12238	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	0:4 1:4 2:3 3:3 4:3 5:2 6:1 7:1 8:1 9:4 10:4 11:4 12:2 13:2 14:1 15:1 16:1 17:1 18:3 19:1 20:3 21:7 22:4
+k	Roaring Moon ex	PAR 124	PAR	124	Basic	No	seite
+k	Pecharunt ex	SFA 39	SFA	39	Basic	No	seite
+k	Squawkabilly ex	PAL 169	PAL	169	Basic	No	seite
+k	Roaring Moon	TEF 109	TEF	109	Basic	No	seite
+k	Fezandipiti ex	SFA 38	SFA	38	Basic	No	seite
+k	Radiant Greninja	ASR 46	ASR	46	Basic	No	seite
+k	Professor Sada's Vitality	PAR 170	PAR	170	Supporter	No	seite
+k	Dark Patch	ASR 139	ASR	139	Item	No	seite
+k	Nest Ball	SVI 181	SVI	181	Item	No	seite
+k	Ultra Ball	SVI 196	SVI	196	Item	No	seite
+k	Trekking Shoes	ASR 156	ASR	156	Item	No	seite
+k	Night Stretcher	SFA 61	SFA	61	Item	No	seite
+k	Pal Pad	SVI 182	SVI	182	Item	No	seite
+k	PokéStop	PGO 68	PGO	68	Stadium	No	seite
+k	Darkness Energy	SVE 7	SVE	7	Basic Energy	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	2	Seinosuke Shiokawa	Roaring Moon	12239	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	23:4 24:2 25:2 26:1 27:1 28:1 29:4 3:2 4:1 30:4 15:4 31:4 32:4 33:4 11:4 9:2 14:1 34:1 35:1 36:4 37:9
+k	Miraidon ex	SVI 81	SVI	81	Basic	No	seite
+k	Iron Hands ex	PAR 70	PAR	70	Basic	No	seite
+k	Raikou V	BRS 48	BRS	48	Basic	No	seite
+k	Bloodmoon Ursaluna ex	TWM 141	TWM	141	Basic	No	seite
+k	Mew ex	MEW 151	MEW	151	Basic	No	seite
+k	Lumineon V	BRS 40	BRS	40	Basic	No	seite
+k	Zapdos	PGO 29	PGO	29	Basic	No	seite
+k	Iron Bundle	PAR 56	PAR	56	Basic	No	seite
+k	Electric Generator	SVI 170	SVI	170	Item	No	seite
+k	Switch Cart	ASR 154	ASR	154	Item	No	seite
+k	Forest Seal Stone	SIT 156	SIT	156	Tool	No	seite
+k	Bravery Charm	PAL 173	PAL	173	Tool	No	seite
+k	Rescue Board	TEF 159	TEF	159	Tool	No	seite
+k	Town Store	OBF 196	OBF	196	Stadium	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	3	Jesse Parker	Miraidon	12241	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	38:2 39:2 25:2 40:1 41:1 42:1 43:1 27:1 44:1 28:1 45:1 1:4 4:3 2:1 46:4 31:4 32:4 47:2 14:1 48:2 49:1 50:1 51:1 21:16 22:2
+k	Teal Mask Ogerpon ex	TWM 25	TWM	25	Basic	No	seite
+k	Regidrago V	SIT 135	SIT	135	Basic	No	seite
+k	Regidrago VSTAR	SIT 136	SIT	136	VSTAR	No	seite
+k	Dragapult ex	TWM 130	TWM	130	Stage 2	No	seite
+k	Giratina VSTAR	LOR 131	LOR	131	VSTAR	No	seite
+k	Hisuian Goodra VSTAR	LOR 136	LOR	136	VSTAR	No	seite
+k	Kyurem	SFA 47	SFA	47	Basic	No	seite
+k	Cleffa	OBF 80	OBF	80	Basic	No	seite
+k	Energy Switch	SVI 173	SVI	173	Item	No	seite
+k	Superior Energy Retrieval	PAL 189	PAL	189	Item	No	seite
+k	Switch	SVI 194	SVI	194	Item	No	seite
+k	Temple of Sinnoh	ASR 155	ASR	155	Stadium	No	seite
+k	Grass Energy	SVE 1	SVE	1	Basic Energy	No	seite
+k	Fire Energy	SVE 2	SVE	2	Basic Energy	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	4	Raz Wolpe	Regidrago	12216	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	52:4 53:3 54:3 55:2 56:1 57:1 58:1 42:1 25:1 59:1 2:4 6:3 4:2 32:4 31:4 15:4 60:4 61:2 14:1 62:1 34:1 13:1 63:1 64:8 65:2
+k	Radiant Charizard	CRZ 20	CRZ	20	Basic	No	seite
+k	Hawlucha	SVI 118	SVI	118	Basic	No	seite
+k	Super Rod	PAL 188	PAL	188	Item	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	5	Isaiah Bradner	Regidrago	12217	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:2 56:1 58:1 42:1 27:1 25:1 66:1 67:1 59:1 2:4 6:2 4:2 32:4 31:4 15:4 60:4 68:2 14:1 62:1 13:1 63:1 36:1 64:7 65:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	11	Grant Shen	Regidrago	12217	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:2 56:1 58:1 42:1 27:1 25:1 66:1 67:1 59:1 2:4 6:2 4:2 32:4 31:4 15:4 60:4 68:2 14:1 62:1 13:1 63:1 36:1 64:7 65:3
+k	Raging Bolt ex	TEF 123	TEF	123	Basic	No	seite
+k	Sandy Shocks	TEF 98	TEF	98	Basic	No	seite
+k	Energy Retrieval	SVI 171	SVI	171	Item	No	seite
+k	Fighting Energy	SVE 6	SVE	6	Basic Energy	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	6	James Goreing	Raging Bolt Ogerpon	12218	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	69:4 52:4 25:1 27:1 28:1 70:1 29:4 4:1 6:1 31:4 15:4 33:4 71:3 9:3 11:3 47:2 14:1 35:1 68:1 49:2 36:2 64:6 21:3 72:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	7	Ian Robb	Regidrago	12242	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:2 56:1 57:1 58:1 42:1 27:1 25:1 66:1 67:1 2:4 6:2 4:2 32:4 31:4 15:4 60:4 61:1 68:1 34:1 14:1 62:1 13:1 63:1 64:7 65:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	47	Vance Kelley	Regidrago	12242	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:2 56:1 57:1 58:1 42:1 27:1 25:1 66:1 67:1 2:4 6:2 4:2 32:4 31:4 15:4 60:4 61:1 68:1 34:1 14:1 62:1 13:1 63:1 64:7 65:3
+k	Professor Turo's Scenario	PAR 171	PAR	171	Supporter	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	8	Michael Davidson	Regidrago	12219	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:2 56:1 57:1 58:1 42:1 27:1 25:1 67:1 2:4 4:3 6:2 73:1 32:4 31:4 15:4 60:4 68:2 61:1 14:1 13:1 63:1 64:7 65:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	24	Andrew Hedrick	Regidrago	12219	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:2 56:1 57:1 58:1 42:1 27:1 25:1 67:1 2:4 4:3 6:2 73:1 32:4 31:4 15:4 60:4 68:2 61:1 14:1 13:1 63:1 64:7 65:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	61	Caleb Rogerson	Regidrago	12219	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:2 56:1 57:1 58:1 42:1 27:1 25:1 67:1 2:4 4:3 6:2 73:1 32:4 31:4 15:4 60:4 68:2 61:1 14:1 13:1 63:1 64:7 65:3
+k	Archeops	SIT 147	SIT	147	Stage 2	No	seite
+k	Lugia V	SIT 138	SIT	138	Basic	No	seite
+k	Lugia VSTAR	SIT 139	SIT	139	VSTAR	No	seite
+k	Minccino	TEF 136	TEF	136	Basic	No	seite
+k	Cinccino	TEF 137	TEF	137	Stage 1	No	seite
+k	Wyrdeer V	ASR 134	ASR	134	Basic	No	seite
+k	Jacq	SVI 175	SVI	175	Supporter	No	seite
+k	Capturing Aroma	SIT 153	SIT	153	Item	No	seite
+k	Mesagoza	SVI 178	SVI	178	Stadium	No	seite
+k	Gift Energy	LOR 171	LOR	171	Special Energy	No	seite
+k	Jet Energy	PAL 190	PAL	190	Special Energy	No	seite
+k	Legacy Energy	TWM 167	TWM	167	Special Energy	Yes	seite
+k	Mist Energy	TEF 161	TEF	161	Special Energy	No	seite
+k	V Guard Energy	SIT 169	SIT	169	Special Energy	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	9	Rahul Reddy	Lugia Archeops	12220	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	74:4 75:3 76:3 43:2 77:1 78:1 39:1 41:1 79:1 40:1 27:1 25:1 45:1 4:4 2:3 6:2 80:1 32:4 81:4 31:2 15:1 82:2 22:4 83:4 84:4 85:1 86:1 87:1 21:1
+k	Charmander	PAF 7	PAF	7	Basic	No	seite
+k	Charmeleon	PAF 8	PAF	8	Stage 1	No	seite
+k	Charizard ex	OBF 125	OBF	125	Stage 2	No	seite
+k	Pidgey	OBF 162	OBF	162	Basic	No	seite
+k	Pidgeotto	MEW 17	MEW	17	Stage 1	No	seite
+k	Pidgeot ex	OBF 164	OBF	164	Stage 2	No	seite
+k	Bidoof	BRS 120	BRS	120	Basic	No	seite
+k	Bibarel	BRS 121	BRS	121	Stage 1	No	seite
+k	Rellor	TEF 23	TEF	23	Basic	No	seite
+k	Rabsca	TEF 24	TEF	24	Stage 1	No	seite
+k	Skwovet	SVI 151	SVI	151	Basic	No	seite
+k	Thorton	LOR 167	LOR	167	Supporter	No	seite
+k	Rare Candy	SVI 191	SVI	191	Item	No	seite
+k	Buddy-Buddy Poffin	TEF 144	TEF	144	Item	No	seite
+k	Counter Catcher	PAR 160	PAR	160	Item	No	seite
+k	Unfair Stamp	TWM 165	TWM	165	Item	Yes	seite
+k	Hisuian Heavy Ball	ASR 146	ASR	146	Item	No	seite
+k	Technical Machine: Evolution	PAR 178	PAR	178	Tool	No	seite
+k	Defiance Band	SVI 169	SVI	169	Tool	No	seite
+k	Collapsed Stadium	BRS 137	BRS	137	Stadium	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	10	Tord Reklev	Charizard Pidgeot	12221	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	88:2 89:1 90:2 91:2 92:1 93:2 94:1 95:1 96:1 97:1 66:1 43:1 27:1 98:1 59:1 1:4 6:2 4:2 73:1 99:1 100:4 32:4 101:4 68:2 102:2 103:1 104:1 13:1 35:1 105:1 106:1 48:1 107:1 63:1 65:5 22:1
+k	Ralts	ASR 60	ASR	60	Basic	No	seite
+k	Kirlia	SIT 68	SIT	68	Stage 1	No	seite
+k	Gardevoir ex	SVI 86	SVI	86	Stage 2	No	seite
+k	Munkidori	TWM 95	TWM	95	Basic	No	seite
+k	Cresselia	LOR 74	LOR	74	Basic	No	seite
+k	Drifloon	SVI 89	SVI	89	Basic	No	seite
+k	Manaphy	BRS 41	BRS	41	Basic	No	seite
+k	Scream Tail	PAR 86	PAR	86	Basic	No	seite
+k	Klefki	SVI 96	SVI	96	Basic	No	seite
+k	Flutter Mane	TEF 78	TEF	78	Basic	No	seite
+k	Enhanced Hammer	TWM 148	TWM	148	Item	No	seite
+k	Technical Machine: Devolution	PAR 177	PAR	177	Tool	No	seite
+k	Artazon	PAL 171	PAL	171	Stadium	No	seite
+k	Psychic Energy	SVE 5	SVE	5	Basic Energy	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	12	Luo Tian Qing	Gardevoir	12243	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	108:4 109:4 110:2 111:2 112:1 113:1 114:1 28:1 115:1 116:1 117:1 1:4 6:4 73:1 4:1 101:4 15:2 102:2 32:2 104:1 31:1 34:1 68:1 103:1 118:1 105:2 119:1 49:1 120:2 121:7 37:2
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	13	Miloslav Posledni	Regidrago	12222	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	52:4 53:3 54:3 55:2 56:1 57:1 58:1 42:1 25:1 59:1 2:4 4:3 6:2 32:4 31:4 15:4 60:4 61:2 14:1 62:1 34:1 13:1 63:1 64:7 65:3
+k	Great Ball	PAL 183	PAL	183	Item	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	14	Konsta Kallama	Lugia Archeops	12223	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	75:4 76:3 74:4 77:2 78:2 43:2 39:1 41:1 79:1 45:1 2:4 4:4 6:2 32:4 81:4 122:2 82:2 22:4 83:4 84:4 86:3 85:1 87:1
+k	Raichu V	BRS 45	BRS	45	Basic	No	seite
+k	Rotom V	LOR 58	LOR	58	Basic	No	seite
+k	Academy at Night	SFA 54	SFA	54	Stadium	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	15	Ryan Harris	Miraidon	12224	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	38:2 39:2 40:1 123:1 0:1 41:1 25:1 42:1 27:1 124:1 44:1 45:1 1:4 4:3 3:2 2:1 46:4 31:4 32:2 47:2 14:1 68:1 48:2 50:1 18:1 125:2 21:14 22:2
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	75	Maia Melban	Miraidon	12224	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	38:2 39:2 40:1 123:1 0:1 41:1 25:1 42:1 27:1 124:1 44:1 45:1 1:4 4:3 3:2 2:1 46:4 31:4 32:2 47:2 14:1 68:1 48:2 50:1 18:1 125:2 21:14 22:2
+k	Frigibax	PAL 57	PAL	57	Basic	No	seite
+k	Frigibax	PAF 17	PAF	17	Basic	No	seite
+k	Baxcalibur	PAL 60	PAL	60	Stage 2	No	seite
+k	Bidoof	CRZ 111	CRZ	111	Basic	No	seite
+k	Chien-Pao ex	PAL 61	PAL	61	Basic	No	seite
+k	Origin Forme Palkia V	ASR 39	ASR	39	Basic	No	seite
+k	Origin Forme Palkia VSTAR	ASR 40	ASR	40	VSTAR	No	seite
+k	Irida	ASR 147	ASR	147	Supporter	No	seite
+k	Ciphermaniac's Codebreaking	TEF 145	TEF	145	Supporter	No	seite
+k	Cyllene	ASR 138	ASR	138	Supporter	No	seite
+k	Water Energy	SVE 3	SVE	3	Basic Energy	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	16	Lucas Xing	Chien-Pao Baxcalibur	12225	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	126:2 127:1 128:2 129:2 95:2 130:2 131:1 132:1 28:1 39:1 27:1 45:1 133:4 134:1 6:1 135:1 61:4 101:4 31:4 32:4 100:3 68:2 34:1 15:1 104:1 14:1 36:2 136:8 21:1
+k	Minccino	BRS 124	BRS	124	Basic	No	seite
+k	Carmine	TWM 145	TWM	145	Supporter	No	seite
+k	Serena	SIT 164	SIT	164	Supporter	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	17	Taisei Ito	Lugia Archeops	12226	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	75:4 76:3 74:4 77:2 137:1 78:2 43:2 39:1 41:1 79:1 4:3 2:2 6:2 138:1 139:1 80:1 32:4 81:4 122:2 82:2 22:4 83:4 84:4 86:3 85:1 87:1
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	18	Shinya Karashima	Iron Thorns	12227	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	0:4 1:4 3:4 4:4 2:3 5:3 7:2 10:4 9:4 17:2 13:2 15:2 12:1 31:1 14:1 18:2 119:1 19:1 49:1 20:3 21:7 22:4
+k	Iron Leaves ex	TEF 25	TEF	25	Basic	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	19	Nicholas Moffitt	Regidrago	12228	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:2 52:3 55:2 56:1 58:1 140:1 42:1 25:1 43:1 66:1 67:1 45:1 2:4 6:2 4:2 32:4 15:4 60:4 81:3 31:2 68:2 34:2 14:1 62:1 63:1 64:7 65:2
+k	Duskull	BRS 60	BRS	60	Basic	No	seite
+k	Dusclops	SFA 19	SFA	19	Stage 1	No	seite
+k	Dusknoir	SFA 20	SFA	20	Stage 2	No	seite
+k	Hero's Cape	TEF 152	TEF	152	Tool	Yes	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	20	Hayato Suzuki	Charizard Pidgeot	12229	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	88:3 89:1 90:2 91:2 93:2 141:2 142:1 143:1 94:1 95:1 66:1 124:1 43:1 27:1 114:1 1:3 6:3 4:2 73:1 99:1 100:4 32:4 101:4 31:3 68:2 102:2 48:1 106:1 144:1 107:1 65:5 22:1
+k	Jamming Tower	TWM 153	TWM	153	Stadium	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	21	Joshua Vanoverschelde	Lugia Archeops	12230	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	74:4 75:3 76:3 77:3 78:3 43:2 39:1 41:1 2:3 4:3 6:2 80:1 138:1 32:4 81:4 122:4 145:2 83:4 84:4 22:3 86:3 85:1 87:1
+k	Duskull	SFA 18	SFA	18	Basic	No	seite
+k	Roxanne	ASR 150	ASR	150	Supporter	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	22	Kai-Yu Fang	Charizard Pidgeot	12244	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	88:3 89:1 90:2 91:2 93:2 146:2 142:1 143:1 66:1 124:1 27:1 43:1 59:1 114:1 1:3 6:2 4:2 147:1 73:1 99:1 101:4 100:4 32:4 68:2 102:1 14:1 31:1 118:1 35:1 34:1 48:1 106:1 107:1 145:1 65:5 22:1
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	23	Kaiwen Cabbabe	Regidrago	12231	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:1 57:1 56:1 58:1 42:1 27:1 25:1 66:1 67:1 2:4 6:3 4:2 32:4 31:4 15:4 60:4 61:2 34:1 14:1 62:1 13:1 63:1 64:8 65:2
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	44	James Cox	Regidrago	12231	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:1 57:1 56:1 58:1 42:1 27:1 25:1 66:1 67:1 2:4 6:3 4:2 32:4 31:4 15:4 60:4 61:2 34:1 14:1 62:1 13:1 63:1 64:8 65:2
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	106	Max Prescott	Regidrago	12231	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:1 57:1 56:1 58:1 42:1 27:1 25:1 66:1 67:1 2:4 6:3 4:2 32:4 31:4 15:4 60:4 61:2 34:1 14:1 62:1 13:1 63:1 64:8 65:2
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	25	Eder Jarillo Soto	Lugia Archeops	12245	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	75:4 76:3 74:4 77:2 78:2 43:2 39:1 41:1 117:1 45:1 4:3 2:3 6:2 138:1 80:1 81:4 32:4 122:3 145:2 83:4 84:4 22:3 86:3 85:1 87:1
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	26	Otavio Gouveia	Regidrago	12232	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:2 56:1 58:1 27:1 25:1 66:1 67:1 59:1 45:1 2:4 6:3 4:1 32:4 31:4 15:4 60:4 34:2 61:1 14:1 62:1 13:1 63:1 64:7 65:3
+k	Luxray V	ASR 50	ASR	50	Basic	No	seite
+k	Sandshrew	MEW 27	MEW	27	Basic	No	seite
+k	Mimikyu	PAL 97	PAL	97	Basic	No	seite
+k	Cornerstone Mask Ogerpon ex	TWM 112	TWM	112	Basic	No	seite
+k	Genesect	SFA 40	SFA	40	Basic	No	seite
+k	Wellspring Mask Ogerpon ex	TWM 64	TWM	64	Basic	No	seite
+k	Eri	TEF 146	TEF	146	Supporter	No	seite
+k	Roseanne's Backup	BRS 148	BRS	148	Supporter		seite
+k	Erika's Invitation	MEW 160	MEW	160	Supporter	No	seite
+k	Giacomo	PAL 182	PAL	182	Supporter	No	seite
+k	Miss Fortune Sisters	LOR 164	LOR	164	Supporter	No	seite
+k	Defiance Vest	PAR 162	PAR	162	Tool	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	27	Alessandro Cremascoli	Pidgeot Control	12246	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	91:2 93:2 148:1 41:1 124:1 43:1 149:1 150:1 151:1 152:1 153:1 1:4 7:3 135:1 154:1 4:1 99:1 6:1 155:1 156:1 157:1 158:1 31:4 102:3 35:3 32:3 100:2 104:2 47:1 34:1 49:2 48:1 144:1 159:1 119:1 120:1 22:2 86:2 72:1
+k	Entei V	BRS 22	BRS	22	Basic	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	28	Pedro Pertusi	Charizard Pidgeot	12234	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	88:3 89:1 90:3 91:2 93:2 146:1 142:1 143:1 66:1 160:1 124:1 43:1 27:1 117:1 1:4 6:3 4:2 73:1 99:1 100:4 32:4 101:4 31:2 68:2 14:1 102:1 17:1 34:1 104:1 48:1 106:1 65:5 86:1
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	29	Facundo Facio	Iron Thorns	12247	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	0:4 1:4 2:4 4:3 5:2 3:2 7:1 11:4 10:4 9:3 12:2 17:2 16:1 15:1 104:1 118:1 18:3 19:1 119:1 20:3 51:1 21:7 22:4 85:1
+k	Xerosic's Machinations	SFA 64	SFA	64	Supporter	No	seite
+k	Handheld Fan	TWM 150	TWM	150	Tool	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	30	Tymoteusz Dziedzic	Iron Thorns	12240	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	0:4 1:4 3:4 4:4 2:3 5:2 7:2 161:1 9:4 10:4 12:2 13:2 16:2 15:1 17:1 18:3 19:1 162:1 20:3 21:7 22:4 85:1
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	31	Yuto Takahashi	Raging Bolt Ogerpon	12236	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	69:4 52:3 25:1 27:1 28:1 45:1 70:1 29:4 4:1 6:1 31:4 15:4 9:4 32:3 33:2 71:2 34:2 47:2 11:2 14:1 17:1 61:1 35:1 36:1 64:6 21:3 72:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	32	Haruto Miki	Gardevoir	12237	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	108:4 109:4 110:2 111:2 113:1 115:1 117:1 28:1 114:1 6:4 1:4 4:1 73:1 101:4 31:2 32:2 15:2 102:2 68:2 104:1 103:1 105:2 49:2 119:1 120:2 121:7 37:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	33	Tom Hellkamp	Iron Thorns	12248	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	0:4 4:4 1:4 6:3 2:3 5:2 7:2 3:2 10:4 9:4 13:2 15:2 17:2 12:2 14:1 18:3 119:1 19:1 20:3 21:7 22:4
+k	Spiritomb	PAL 89	PAL	89	Basic	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	34	Jack Moore	Regidrago	12249	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:2 56:1 58:1 42:1 25:1 27:1 67:1 66:1 140:1 163:1 2:4 6:2 4:2 31:4 32:4 15:4 60:4 61:2 34:1 14:1 13:1 63:1 64:7 65:3
+k	Charmander	SVP 47	SVP	47	Basic	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	35	Oscar Madsen	Charizard Pidgeot	12250	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	88:2 164:1 89:1 90:2 91:2 93:2 94:1 95:1 146:1 142:1 143:1 59:1 66:1 114:1 27:1 43:1 124:1 1:3 6:3 73:1 99:1 4:1 32:4 100:4 101:4 102:2 31:2 68:2 35:1 104:1 14:1 106:1 48:1 107:1 65:5 22:1
+k	Haxorus	SFA 46	SFA	46	Stage 2	No	seite
+k	Radiant Gardevoir	LOR 69	LOR	69	Basic	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	36	Zach Lesage	Regidrago	12251	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:2 56:1 165:1 58:1 67:1 42:1 166:1 25:1 2:4 6:2 4:2 32:4 15:4 60:4 31:4 13:2 62:2 34:1 61:1 14:1 63:1 64:7 65:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	37	Brandon Baughn	Lugia Archeops	12252	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	74:4 75:3 76:3 77:2 78:2 43:2 41:1 39:1 27:1 79:1 45:1 4:3 2:3 6:2 138:1 80:1 155:1 32:4 81:4 31:2 82:2 83:4 84:4 22:4 86:2 87:1 85:1
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	38	Ryoto Sawaguchi	Lugia Archeops	12253	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	75:4 76:3 74:4 137:1 77:1 78:2 43:2 39:1 79:1 41:1 117:1 2:3 4:3 6:2 80:1 139:1 32:4 81:4 122:2 82:2 22:4 83:4 84:4 86:2 87:2 85:1
+k	Gimmighoul	PAR 88	PAR	88	Basic	No	seite
+k	Gholdengo ex	PAR 139	PAR	139	Stage 1	No	seite
+k	Hyper Aroma	TWM 152	TWM	152	Item	Yes	seite
+k	Metal Energy	SVE 8	SVE	8	Basic Energy	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	39	Cameron Kawasaki	Gholdengo	12254	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	167:4 168:4 131:1 132:1 27:1 114:1 28:1 133:3 134:3 4:2 135:1 147:1 61:4 101:4 34:3 15:3 31:3 11:2 35:1 13:1 62:1 104:1 169:1 36:2 136:7 170:4
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	40	Yoshiyuki Yamaguchi	Regidrago	12255	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	52:4 53:3 54:3 55:2 27:1 25:1 42:1 66:1 140:1 58:1 56:1 2:4 4:2 6:2 99:1 31:4 32:4 60:4 15:3 61:2 68:1 14:1 35:1 13:1 63:1 64:8 65:2
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	41	Taisei Ueguchi	Raging Bolt Ogerpon	12256	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	69:4 52:4 27:1 70:1 28:1 25:1 29:4 3:2 4:2 31:4 15:4 11:4 9:3 71:3 32:2 47:2 34:1 35:1 118:1 14:1 36:2 64:6 21:3 72:3
+k	Walking Wake	TWM 63	TWM	63	Basic	No	seite
+k	Great Tusk	TEF 97	TEF	97	Basic	No	seite
+k	Explorer's Guidance	TEF 147	TEF	147	Supporter	No	seite
+k	Secret Box	TWM 163	TWM	163	Item	Yes	seite
+k	Ancient Booster Energy Capsule	TEF 140	TEF	140	Tool	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	42	Diego Cassiraga	Ancient Box	12257	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	26:4 117:4 171:3 27:1 28:1 24:1 45:1 172:1 29:4 173:4 4:1 15:4 31:3 32:3 9:3 68:2 102:2 34:2 35:1 174:1 61:1 175:4 36:3 37:6
+k	Snorlax	PGO 55	PGO	55	Basic	No	seite
+k	Pidgeot V	LOR 137	LOR	137	Basic	No	seite
+k	Team Yell's Cheer	BRS 149	BRS	149	Supporter		seite
+k	Accompanying Flute	TWM 142	TWM	142	Item	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	43	Ryan Antonucci	Snorlax Stall	12258	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	176:4 124:2 151:2 150:2 177:1 7:4 1:4 158:3 154:2 4:2 178:1 157:1 156:1 135:1 9:4 31:4 102:4 35:3 179:3 47:1 104:1 174:1 49:3 162:2 48:1 63:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	45	Zihao Chen	Charizard Pidgeot	12259	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	88:3 89:1 90:2 91:2 93:2 146:1 142:1 143:1 160:1 124:1 43:1 27:1 114:1 66:1 1:4 6:2 4:2 73:1 99:1 101:4 32:4 100:4 31:2 68:2 102:2 104:1 13:1 103:1 49:1 106:1 48:1 107:1 65:6
+k	Iron Valiant ex	PAR 89	PAR	89	Basic	No	seite
+k	Beach Court	SVI 167	SVI	167	Stadium	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	46	Iori Takahashi	Miraidon	12260	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	38:2 39:2 25:2 40:1 27:1 43:1 45:1 41:1 180:1 42:1 4:4 1:3 31:4 32:4 46:4 47:3 17:1 174:1 49:2 18:1 48:1 125:1 181:1 21:16 22:1
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	48	William Azevedo	Charizard Pidgeot	12261	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	88:3 89:1 90:3 91:2 93:2 146:2 142:1 143:1 66:1 160:1 43:1 124:1 27:1 117:1 1:4 6:3 4:2 73:1 99:1 32:4 101:4 100:4 68:2 31:2 102:1 17:1 34:1 14:1 104:1 106:1 48:1 65:5
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	49	Ross Warren	Raging Bolt Ogerpon	12262	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	69:3 52:3 25:1 27:1 28:1 70:1 29:4 6:1 4:1 31:4 11:4 15:4 47:3 9:3 71:3 34:2 32:2 33:2 35:1 103:1 17:1 36:2 64:6 72:3 21:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	50	Cobi Kawasaki	Gholdengo	12263	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	167:4 168:4 131:1 132:1 27:1 28:1 116:1 133:3 134:3 4:2 135:1 73:1 101:4 61:4 15:3 31:3 34:3 11:2 35:1 62:1 13:1 169:1 36:3 136:7 170:4
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	71	Abaan Ahmed	Gholdengo	12263	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	167:4 168:4 131:1 132:1 27:1 28:1 116:1 133:3 134:3 4:2 135:1 73:1 101:4 61:4 15:3 31:3 34:3 11:2 35:1 62:1 13:1 169:1 36:3 136:7 170:4
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	51	Minaki Hasegawa	Gardevoir	12264	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	108:4 109:4 110:2 111:2 117:2 113:1 115:1 114:1 6:4 1:4 73:1 4:1 101:4 32:2 31:2 15:2 102:2 68:2 104:1 35:1 100:1 103:1 105:2 49:1 119:1 63:1 120:1 121:7 37:2
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	52	Dario Tosolini	Raging Bolt Ogerpon	12265	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	69:4 52:3 28:1 70:1 25:1 45:1 27:1 29:4 4:2 6:1 31:4 15:4 9:3 33:3 47:2 71:2 34:2 32:2 104:1 35:1 14:1 17:1 61:1 36:2 64:6 72:3 21:3
+k	Comfey	LOR 79	LOR	79	Basic	No	seite
+k	Cramorant	LOR 50	LOR	50	Basic	No	seite
+k	Sableye	LOR 70	LOR	70	Basic	No	seite
+k	Colress's Experiment	LOR 155	LOR	155	Supporter	No	seite
+k	Mirage Gate	LOR 163	LOR	163	Item	No	seite
+k	Choice Belt	PAL 176	PAL	176	Tool	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	53	Marco Cifuentes Meta	Lost Box Charizard	12266	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	182:4 183:2 184:2 114:2 45:1 163:1 66:1 41:1 27:1 185:4 4:1 147:1 6:1 31:4 47:4 62:3 68:3 186:3 101:3 9:2 102:2 13:2 104:1 17:1 174:1 50:1 119:1 187:1 63:1 121:3 65:2
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	54	Cameron Shenoy	Regidrago	12267	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:2 56:1 27:1 42:1 25:1 67:1 58:1 166:1 6:3 2:3 4:2 31:4 32:4 60:4 15:3 13:2 34:2 68:1 61:1 62:1 14:1 36:1 64:7 65:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	55	Sebastian Lashmet	Regidrago	12268	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:2 57:1 56:1 58:1 67:1 25:1 42:1 27:1 66:1 2:4 6:3 4:2 32:4 31:4 15:4 60:4 68:1 34:1 61:1 62:1 14:1 63:1 64:7 65:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	56	Aneil Saini	Regidrago	12269	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:2 57:1 56:1 58:1 42:1 27:1 25:1 66:1 163:1 59:1 2:4 4:3 6:2 31:4 32:4 60:4 15:4 68:1 13:1 14:1 61:1 62:1 64:7 65:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	57	Mitch Knuckey	Regidrago	12270	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 58:1 56:1 55:1 57:1 27:1 25:1 66:1 67:1 163:1 42:1 2:4 6:2 4:2 32:4 31:4 60:4 15:4 34:2 68:1 61:1 62:1 13:1 14:1 63:1 64:7 65:2
+k	Giratina V	LOR 130	LOR	130	Basic	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	58	Javier Tengo Jofre	Regidrago	12271	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:4 54:3 52:4 55:2 188:1 56:1 57:1 59:1 67:1 27:1 42:1 2:4 6:2 4:2 31:4 32:4 60:4 15:4 61:2 62:1 14:1 145:1 64:8 65:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	59	Chris Franco	Raging Bolt Ogerpon	12272	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	69:4 52:4 28:1 117:1 25:1 27:1 29:4 3:2 4:1 9:4 31:4 15:4 71:3 11:3 47:2 32:2 14:1 35:1 49:2 36:2 64:7 72:3 21:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	60	Raúl González Sandoval	Gardevoir	12273	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	108:4 109:4 110:2 111:2 116:1 113:1 114:1 117:1 115:1 150:1 6:4 1:4 73:1 4:1 101:4 32:2 102:2 15:2 68:2 31:1 104:1 34:1 103:1 105:2 49:2 119:1 120:2 121:7 37:2
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	62	Yerco Valencia	Lugia Archeops	12274	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	75:4 76:3 74:4 39:2 43:2 79:1 41:1 45:1 117:1 4:4 6:2 133:2 2:2 80:1 81:4 32:4 15:1 122:1 31:1 82:2 83:4 84:4 22:4 86:2 21:2 85:1
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	63	Francisco Osorio	Lugia Archeops	12274	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	75:4 76:3 74:4 39:2 43:2 79:1 41:1 45:1 117:1 4:4 6:2 133:2 2:2 80:1 81:4 32:4 15:1 122:1 31:1 82:2 83:4 84:4 22:4 86:2 21:2 85:1
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	64	Akira Kurasaki	Regidrago	12275	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 25:2 55:2 27:1 67:1 42:1 58:1 56:1 66:1 6:3 2:3 4:2 99:1 60:4 32:4 15:3 31:3 34:2 35:1 68:1 61:1 14:1 13:1 187:1 63:1 64:7 65:2
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	65	Takashi Yoneda	Regidrago	12276	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:2 25:2 56:1 57:1 58:1 27:1 43:1 67:1 66:1 2:4 6:2 139:1 4:1 7:1 31:4 32:4 60:4 15:3 68:2 14:1 13:1 35:1 63:1 64:7 65:3
+k	Binding Mochi	SFA 55	SFA	55	Tool	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	66	Pedro Vicêncio	Charizard Pidgeot	12277	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	88:4 89:1 90:3 91:2 93:2 27:1 59:1 24:1 114:1 66:1 43:1 124:1 1:4 4:3 6:2 32:4 100:4 101:4 31:3 68:2 104:1 102:1 14:1 13:1 189:2 48:1 63:1 107:1 65:6
+k	Shuppet	SVI 87	SVI	87	Basic	No	seite
+k	Banette ex	SVI 88	SVI	88	Stage 1	No	seite
+k	Banette	LOR 73	LOR	73	Stage 1	No	seite
+k	Ralts	SIT 67	SIT	67	Basic	No	seite
+k	Radiant Alakazam	SIT 59	SIT	59	Basic	No	seite
+k	Luminous Energy	PAL 191	PAL	191	Special Energy	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	67	Aleksander Rutowicz	Banette Gardevoir	12278	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	190:4 191:3 192:1 108:2 193:1 109:3 110:2 42:1 194:1 111:1 163:1 6:4 2:2 4:2 73:1 134:1 10:4 101:4 32:4 33:3 31:2 14:1 102:1 68:1 120:2 121:6 195:2
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	68	Enzo Tassara	Lugia Archeops	12279	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	75:4 76:3 74:4 39:2 43:2 79:1 153:1 41:1 45:1 4:4 6:2 2:2 139:1 133:1 80:1 81:4 32:4 122:2 15:1 82:2 22:4 84:4 83:4 86:2 21:2 85:1
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	69	Bryan de Vries	Regidrago	12280	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:2 57:1 56:1 58:1 42:1 27:1 163:1 67:1 166:1 25:1 2:4 6:2 4:2 32:4 31:4 60:4 15:3 34:2 61:1 62:1 13:1 14:1 63:1 64:7 65:3
+k	Dreepy	TWM 128	TWM	128	Basic	No	seite
+k	Drakloak	TWM 129	TWM	129	Stage 1	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	70	Karl Blake	Charizard Pidgeot	12281	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	88:3 89:1 90:2 196:2 197:1 55:2 91:2 92:1 93:2 43:1 124:1 27:1 114:1 66:1 1:4 6:2 4:2 73:1 100:4 32:4 101:4 68:2 102:2 103:1 31:1 106:1 105:1 48:1 63:1 107:1 65:5 121:2
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	72	Motohiro Higuchi	Roaring Moon	12282	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	23:3 26:2 27:1 24:1 25:1 28:1 29:4 3:2 4:1 31:4 15:4 11:4 30:4 32:3 9:3 34:3 33:2 104:1 35:1 103:1 175:1 36:4 37:9
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	73	Casey Bennink	Iron Thorns	12283	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	0:4 1:4 4:4 2:4 3:3 5:3 7:2 6:1 9:4 10:4 11:3 13:2 12:2 15:1 17:1 18:3 19:1 119:1 20:2 21:6 22:4 85:1
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	74	Michael Slutsky	Raging Bolt Ogerpon	12284	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	69:4 52:3 27:1 25:1 28:1 163:1 45:1 29:4 4:1 31:4 71:4 33:4 15:4 9:2 11:2 47:2 34:2 32:1 104:1 14:1 35:1 36:3 64:6 21:3 72:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	76	Claudio Diaz	Raging Bolt Ogerpon	12285	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	52:4 69:4 25:1 27:1 70:1 28:1 45:1 29:4 4:1 7:1 15:4 31:4 71:3 9:3 11:3 32:2 47:2 14:1 35:1 17:1 49:2 36:2 64:7 21:3 72:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	77	Christian D'Onofrio	Ancient Box	12286	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	117:4 26:4 23:2 24:1 28:1 27:1 173:4 29:4 2:2 4:1 30:4 15:4 31:4 32:3 102:2 34:2 68:1 14:1 35:1 9:1 175:4 36:2 37:7
+k	Vitality Band	SVI 197	SVI	197	Tool	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	78	Dominik Malicki	Miraidon	12287	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	38:2 39:2 41:1 27:1 25:1 42:1 123:1 40:1 45:1 28:1 44:1 1:4 4:3 3:1 2:1 31:4 46:4 32:2 47:2 17:1 14:1 68:1 48:1 198:1 50:1 49:1 125:1 51:1 21:15 22:2
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	79	Kai Wainwright	Charizard Pidgeot	12288	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	88:3 89:1 90:3 91:2 93:2 141:1 142:1 143:1 129:1 95:1 114:1 43:1 27:1 59:1 66:1 124:1 1:4 4:2 99:1 73:1 147:1 6:1 32:4 100:4 101:4 68:2 104:1 35:1 102:1 14:1 31:1 48:1 106:1 107:1 65:6
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	80	Fabrizio Inga Silva	Chien-Pao Baxcalibur	12289	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	126:2 127:1 128:2 129:2 95:2 130:2 39:1 27:1 45:1 28:1 133:4 134:2 101:4 31:4 61:4 100:4 32:3 15:2 68:2 14:1 13:1 104:1 34:1 36:3 136:8 21:1
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	81	Nofoume Ben Ahmed Aly	Charizard Pidgeot	12290	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	88:3 89:1 90:3 91:2 93:2 146:2 142:1 143:1 43:1 124:1 27:1 59:1 114:1 66:1 1:4 6:2 4:2 73:1 99:1 100:4 101:4 32:4 31:2 68:2 102:2 103:1 13:1 48:1 106:1 49:1 63:1 65:5
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	82	Rene Villagrana	Iron Thorns	12291	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	0:4 4:4 1:4 6:3 3:3 5:3 154:2 7:2 10:4 9:4 15:2 17:2 13:2 12:2 14:1 18:3 162:1 20:3 21:7 22:4
+k	Arezu	LOR 153	LOR	153	Supporter	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	83	Min Qian Chen	Lugia Archeops	12292	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	74:4 75:3 76:3 77:2 137:1 78:3 43:1 117:1 39:1 41:1 6:3 4:3 2:3 139:1 199:1 32:4 81:4 122:2 82:2 84:4 83:4 86:3 22:3 87:2 85:1
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	84	Michael Natto	Iron Thorns	12293	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	0:4 3:4 1:4 2:4 4:4 7:2 11:4 9:4 16:4 10:4 17:2 12:2 15:1 14:1 18:4 119:1 19:1 21:6 22:4
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	85	Tianyi Rong	Regidrago	12294	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 56:1 42:1 58:1 27:1 57:1 55:1 163:1 66:1 25:1 67:1 4:3 2:3 6:2 138:1 60:4 31:4 32:4 15:3 13:1 34:1 61:1 68:1 14:1 62:1 63:1 64:7 65:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	86	Riku Nakajima	Regidrago	12295	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:2 56:1 58:1 66:1 67:1 42:1 25:1 27:1 2:4 6:2 4:2 99:1 31:4 32:4 60:4 15:3 34:2 35:1 61:1 68:1 13:1 62:1 14:1 63:1 64:7 65:2
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	87	Simon Luong	Regidrago	12296	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:2 42:1 27:1 163:1 67:1 58:1 57:1 56:1 66:1 25:1 2:4 4:3 6:2 60:4 15:4 32:4 31:4 14:1 61:1 68:1 62:1 13:1 64:7 65:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	88	Joah Wiegner	Gardevoir	12297	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	108:3 193:1 109:4 110:2 111:2 113:1 115:1 117:1 114:1 163:1 1:4 6:4 73:1 4:1 101:4 32:3 15:3 102:2 68:2 31:1 104:1 103:1 49:2 105:2 119:1 120:2 121:7 37:2
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	89	Calvin Connor	Gardevoir	12298	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	108:4 109:4 110:2 111:2 114:1 28:1 113:1 115:1 117:1 116:1 1:4 6:4 4:1 73:1 101:4 102:2 15:2 32:2 31:2 68:2 103:1 104:1 105:2 119:2 49:1 120:1 63:1 121:7 37:2
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	90	Sin Yan Lin	Regidrago	12299	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:2 67:1 56:1 27:1 66:1 163:1 58:1 42:1 25:1 2:4 6:2 4:2 32:4 60:4 31:4 15:3 13:1 35:1 61:1 68:1 14:1 34:1 62:1 63:1 64:7 65:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	91	Fabio Spanò	Raging Bolt Ogerpon	12300	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	69:4 52:3 28:1 70:1 27:1 25:1 29:4 4:1 6:1 15:4 31:4 71:3 34:3 11:3 35:2 9:2 47:2 33:2 17:1 14:1 49:2 36:2 64:6 72:3 21:3
+k	Tatsugiri	TWM 131	TWM	131	Basic	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	92	Shinji Mori	Gardevoir	12301	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	108:4 109:4 110:2 111:2 113:1 200:1 114:1 115:1 117:1 163:1 1:4 6:4 4:1 73:1 101:4 32:2 15:2 68:2 104:1 31:1 103:1 102:1 119:2 105:2 49:2 120:2 121:7 37:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	93	Brent Tonisson	Regidrago	12302	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	52:4 53:3 54:3 55:1 56:1 57:1 42:1 25:1 58:1 67:1 66:1 2:4 6:3 4:2 15:4 31:4 32:4 60:4 61:2 13:1 34:1 62:1 14:1 63:1 64:8 65:2
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	94	Allan Dubreuil	Chien-Pao Baxcalibur	12303	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	127:3 128:2 130:3 129:2 95:2 131:1 132:1 28:1 45:1 133:4 134:3 135:1 32:4 31:4 101:4 61:4 100:3 68:2 104:1 14:1 13:1 15:1 36:2 136:9
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	95	Nerses Fatunz	Snorlax Stall	12304	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	176:4 150:3 124:2 151:1 1:4 7:4 158:2 4:2 154:2 6:1 135:1 156:1 178:1 161:1 31:4 102:4 9:4 179:3 35:3 104:1 17:1 68:1 162:2 49:1 144:1 48:1 120:2 86:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	96	Chun Yin Kwong	Lugia Archeops	12305	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	75:4 76:3 74:4 137:1 77:1 78:2 41:1 39:1 27:1 43:1 153:1 79:1 45:1 117:1 4:3 2:3 6:2 138:1 80:1 32:4 81:4 31:1 34:1 145:1 84:4 83:3 22:3 86:3 87:2 85:1
+k	Morty's Conviction	TEF 155	TEF	155	Supporter	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	97	Andi Cheung	Lugia Archeops	12306	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	74:4 75:3 76:2 77:2 137:1 78:3 43:1 39:1 41:1 27:1 2:3 6:3 4:3 201:1 80:1 32:4 81:4 122:2 15:1 14:1 145:1 82:1 84:4 83:4 22:3 86:3 87:1 21:1
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	98	Hugo De Torres	Lugia Archeops	12307	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	75:4 76:3 74:4 137:1 77:1 78:2 43:2 41:1 39:1 79:1 45:1 4:3 2:2 6:2 139:1 138:1 80:1 155:1 81:4 32:4 122:2 82:2 83:4 84:4 22:4 86:2 87:1 85:1
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	99	Michele Schiraldi	Gardevoir	12308	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	108:4 109:4 110:2 111:2 114:1 116:1 117:1 150:1 113:1 115:1 6:4 1:4 73:2 4:1 101:4 32:2 102:2 68:2 15:2 31:1 104:1 103:1 118:1 105:2 119:1 49:1 120:2 121:7 37:2
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	100	Steven Salas Cajina	Ancient Box	12309	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	26:4 117:4 171:2 45:1 28:1 24:1 23:1 29:4 173:4 4:1 31:4 9:4 15:4 32:2 30:2 68:2 102:2 104:1 35:1 174:1 175:4 36:2 120:1 37:7
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	101	Luis Navas	Raging Bolt Ogerpon	12310	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	52:4 69:4 27:1 28:1 117:1 70:1 25:1 29:4 4:2 6:1 15:4 33:4 31:4 71:3 9:3 32:2 47:2 34:1 35:1 14:1 36:2 64:7 72:3 21:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	102	Boku Kiwada	Raging Bolt Ogerpon	12311	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	69:4 52:4 25:1 27:1 70:1 45:1 28:1 29:4 6:1 4:1 31:4 15:4 32:3 71:3 11:3 9:3 47:2 104:1 61:1 14:1 34:1 35:1 36:2 64:6 72:3 21:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	103	Magnus Pedersen	Charizard Pidgeot	12312	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	88:4 89:1 90:3 91:2 93:2 124:2 24:1 66:1 27:1 114:1 200:1 1:4 6:2 4:1 73:1 135:1 32:4 101:4 100:4 31:2 68:2 102:1 14:1 13:1 35:1 189:2 48:2 49:1 63:1 65:6
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	104	Adam Denk	Regidrago	12313	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:2 56:1 58:1 25:1 42:1 27:1 66:1 67:1 2:4 4:2 6:2 31:4 32:4 15:4 60:4 61:2 34:2 14:1 13:1 62:1 63:1 64:7 65:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	105	Irving Xavier Garcia Aldana	Raging Bolt Ogerpon	12314	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	69:4 52:4 70:1 25:1 28:1 117:1 27:1 29:4 3:1 4:1 7:1 33:4 31:4 15:4 9:3 71:3 11:2 47:2 34:2 14:1 35:1 36:2 64:6 21:3 72:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	107	Aimé Ducret	Charizard Pidgeot	12315	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	88:3 164:1 89:1 90:3 91:2 93:2 146:1 143:1 94:1 95:1 66:1 27:1 43:1 124:1 59:1 114:1 1:3 6:3 4:1 135:1 73:1 100:4 101:4 32:4 68:2 102:2 31:1 103:1 13:1 35:1 106:1 48:1 63:1 107:1 65:5
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	108	Mario Martinez	Lugia Archeops	12316	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	74:4 75:3 76:2 137:2 77:1 78:3 43:2 39:1 41:1 117:1 2:3 6:3 4:3 138:1 80:1 32:4 81:4 122:3 145:1 82:1 83:4 84:4 86:3 22:3 87:1 85:1
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	109	Patryk Brzezinski	Iron Thorns	12317	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	0:4 4:4 5:4 3:4 1:4 2:3 7:2 161:1 9:4 10:4 13:2 12:2 15:1 17:1 16:1 18:3 19:1 20:3 21:7 22:4 85:1
+k	Exp. Share	SVI 174	SVI	174	Tool	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	110	Zach Cohen	Miraidon	12318	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	38:2 39:1 40:1 123:1 44:1 45:1 28:1 25:1 42:1 27:1 41:1 1:3 2:3 135:1 4:1 46:4 31:4 11:3 32:2 47:2 14:1 17:1 104:1 68:1 202:1 50:1 48:1 125:1 21:16 22:1
+k	Feebas	SIT 39	SIT	39	Basic	No	seite
+k	Milotic	TWM 50	TWM	50	Stage 1	No	seite
+k	Luxray	PAL 71	PAL	71	Stage 2	No	seite
+k	Radiant Tsareena	SIT 16	SIT	16	Basic	No	seite
+k	Reversal Energy	PAL 192	PAL	192	Special Energy	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	111	Yu Ito	Pidgeot Control	12319	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	91:2 93:2 124:2 150:2 151:2 203:1 204:1 41:1 205:1 153:1 206:1 1:4 7:2 73:1 6:1 4:1 156:1 154:1 161:1 99:1 135:1 178:1 31:4 102:3 32:2 100:2 35:2 101:1 104:1 34:1 49:2 144:1 106:1 48:1 20:1 72:2 22:2 207:2 86:1
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	112	Felipe Carreno	Regidrago	12320	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:2 42:1 58:1 66:1 25:1 27:1 67:1 56:1 2:4 4:3 6:2 32:4 31:4 60:4 15:4 61:2 68:1 13:1 62:1 14:1 36:1 64:7 65:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	113	Adam Knowles	Lugia Archeops	12321	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	74:4 75:3 76:3 77:2 137:1 78:3 41:1 39:1 43:1 117:1 4:3 2:2 138:2 6:2 139:1 80:1 81:4 32:4 122:3 145:1 82:1 84:4 83:4 22:3 86:3 87:1 85:1
+k	Pidgey	MEW 16	MEW	16	Basic	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	114	David Frans Daritan	Charizard Pidgeot	12322	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	88:3 89:1 90:3 208:2 93:2 146:1 143:1 43:1 114:1 66:1 42:1 124:1 24:1 27:1 1:3 4:2 6:2 32:4 100:4 31:4 101:3 68:2 13:1 17:1 14:1 35:1 102:1 104:1 106:1 48:1 189:1 63:1 65:6
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	115	Jeremy Gumila	Regidrago	12323	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:2 56:1 58:1 42:1 66:1 67:1 25:1 2:4 4:2 6:2 15:4 60:4 32:4 31:4 11:2 13:2 14:1 62:1 68:1 61:1 63:1 64:7 65:3
+k	Kieran	TWM 154	TWM	154	Supporter	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	116	Andrew Martin	Charizard Pidgeot	12324	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	88:3 164:1 89:1 90:3 91:2 93:2 146:1 142:1 143:1 114:1 124:1 27:1 59:1 43:1 66:1 1:4 6:2 4:2 73:1 209:1 147:1 101:4 32:4 100:4 68:2 102:2 31:1 13:1 106:1 48:1 144:1 63:1 65:6
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	117	Rio Tanabe	Regidrago	12325	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:2 56:1 57:1 58:1 25:1 42:1 27:1 66:1 67:1 2:4 6:2 4:2 31:4 32:4 60:4 15:3 68:1 61:1 34:1 35:1 13:1 62:1 14:1 63:1 64:7 65:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	118	Justin Brothers	Snorlax Stall	12326	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	176:4 124:2 177:1 151:1 150:1 1:4 7:3 154:2 158:2 161:2 156:1 157:1 4:1 6:1 135:1 178:1 102:4 9:4 31:4 179:4 35:3 34:2 47:1 104:1 162:2 49:2 144:1 48:1 63:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	119	Matias Ramirez Marianetti	Raging Bolt Ogerpon	12327	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	69:4 52:4 146:1 143:1 28:1 27:1 45:1 25:1 29:4 4:1 71:4 31:4 33:4 15:4 47:2 9:2 34:2 104:1 14:1 32:1 100:1 36:3 64:6 72:3 21:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	120	Jose Marrero	Raging Bolt Ogerpon	12328	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	69:4 52:3 141:1 143:1 117:1 27:1 25:1 70:1 45:1 29:4 4:1 6:1 15:4 31:4 33:4 71:3 47:2 9:2 34:2 104:1 100:1 14:1 35:1 36:3 64:6 21:3 72:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	121	Andres Estefano Gajardo Lopehandia	Chien-Pao Baxcalibur	12329	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	126:2 127:1 128:2 130:3 129:2 95:2 28:1 27:1 39:1 45:1 133:4 134:2 61:4 101:4 31:4 32:4 100:3 68:2 14:1 13:1 34:1 104:1 15:1 36:3 136:8 21:1
+k	Chi-Yu ex	PAL 40	PAL	40	Basic	No	seite
+k	Picnic Basket	SVI 184	SVI	184	Item	No	seite
+k	Pokémon League Headquarters	OBF 192	OBF	192	Stadium	No	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	122	Kyle Warner	Snorlax Stall	12330	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	176:4 151:2 150:2 124:1 177:1 210:1 1:4 7:3 158:2 4:2 154:2 156:1 178:1 135:1 6:1 161:1 9:4 102:4 179:4 31:4 35:3 104:1 68:1 211:1 162:3 144:1 48:1 49:1 212:2 65:1
+k	Mela	PAR 167	PAR	167	Supporter		seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	123	Eddie North	Dragapult	12331	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	196:4 197:2 55:3 129:2 95:2 66:1 27:1 43:1 124:1 114:1 1:4 6:2 4:2 209:1 213:1 73:1 157:1 101:4 31:4 32:4 100:3 102:2 35:1 15:1 50:1 48:1 106:1 119:1 65:4 121:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	124	Gianmarco Greco	Raging Bolt Ogerpon	12332	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	69:3 52:3 146:1 143:1 27:1 25:1 28:1 29:4 4:1 6:1 31:4 15:4 34:3 71:3 47:2 9:2 11:2 35:2 33:2 100:1 104:1 14:1 32:1 36:3 64:6 21:3 72:3
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	125	Junhui Yan	Lugia Archeops	12333	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	75:4 76:3 74:4 43:2 39:2 45:1 79:1 41:1 117:1 4:3 138:2 6:2 139:1 2:1 133:1 80:1 32:4 81:3 122:2 15:1 31:1 82:1 145:1 84:4 22:4 83:3 86:2 21:2 85:1 87:1
+k	Dangerous Laser	SFA 58	SFA	58	Item	Yes	seite
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	126	Aaron Walker	Iron Thorns	12334	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	0:4 3:4 1:4 4:4 7:2 5:2 2:2 6:1 10:4 9:4 16:2 12:2 17:2 13:1 214:1 15:1 18:4 19:1 20:3 21:8 22:4
+d		420	World Championships 2024 – Limitless	2024-08-16	BRS-SFA	127	Jake Riggs	Regidrago	12335	0	0	0	papier		2026-12-20T00:33:09.559595+00:00	53:3 54:3 52:3 55:2 56:1 57:1 58:1 66:1 27:1 25:1 42:1 67:1 2:3 6:3 4:3 32:4 31:4 60:4 15:3 62:2 61:1 13:1 14:1 63:1 64:8 65:3

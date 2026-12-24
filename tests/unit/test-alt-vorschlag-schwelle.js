@@ -85,6 +85,7 @@ function sandkasten(quelle, zaehler) {
   const sb = { console: { log: () => {}, warn: () => {}, error: () => {} },
                setTimeout, clearTimeout, Date, Math, JSON, window: undefined };
   sb.globalThis = sb;
+  sb.DecklistenKompakt = require(path.join(WURZEL, 'js', 'decklisten-kompakt.js'));   // SC-78
   sb.__z = zaehler;
   sb.Papa = { parse: (url, opt) => {
     const rein = String(url).split('?')[0].replace(/^\.\//, '');
@@ -148,7 +149,7 @@ async function aufbauen() {
   // Speicher, weil der Motor dort zusaetzlich ALLE Auszuege laedt.
   const menge = new Set();
   for (const p of ppa.pfade(DATA)) {
-    Papa.parse(fs.readFileSync(p, 'utf8').replace(/^\ufeff/, ''), {
+    Papa.parse(ppa.csvText(p), {
       header: true, skipEmptyLines: true,
       step: (r) => { const a = (r.data.deck_archetype || '').trim(); if (a) menge.add(a); },
     });

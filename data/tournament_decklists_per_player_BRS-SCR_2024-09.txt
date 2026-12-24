@@ -1,0 +1,480 @@
+#decklisten-kompakt 1
+S	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	card_name	card_identifier	set_code	set_number	count	type	is_ace_spec	quelle	spielerzahl	druck_quelle	scraped_at
+K	card_name	card_identifier	set_code	set_number	type	is_ace_spec	druck_quelle
+D	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	quelle	spielerzahl	scraped_at
+k	Dreepy	TWM 128	TWM	128	Basic	No	seite
+k	Drakloak	TWM 129	TWM	129	Stage 1	No	seite
+k	Dragapult ex	TWM 130	TWM	130	Stage 2	No	seite
+k	Duskull	BRS 60	BRS	60	Basic	No	seite
+k	Dusclops	SFA 19	SFA	19	Stage 1	No	seite
+k	Dusknoir	SFA 20	SFA	20	Stage 2	No	seite
+k	Rotom V	LOR 58	LOR	58	Basic	No	seite
+k	Lumineon V	BRS 40	BRS	40	Basic	No	seite
+k	Fezandipiti ex	SFA 38	SFA	38	Basic	No	seite
+k	Radiant Alakazam	SIT 59	SIT	59	Basic	No	seite
+k	Tatsugiri	TWM 131	TWM	131	Basic	No	seite
+k	Arven	OBF 186	OBF	186	Supporter	No	seite
+k	Iono	PAL 185	PAL	185	Supporter	No	seite
+k	Crispin	SCR 133	SCR	133	Supporter	No	seite
+k	Roxanne	ASR 150	ASR	150	Supporter	No	seite
+k	Boss's Orders	PAL 172	PAL	172	Supporter	No	seite
+k	Buddy-Buddy Poffin	TEF 144	TEF	144	Item	No	seite
+k	Rare Candy	SVI 191	SVI	191	Item	No	seite
+k	Ultra Ball	SVI 196	SVI	196	Item	No	seite
+k	Nest Ball	SVI 181	SVI	181	Item	No	seite
+k	Earthen Vessel	PAR 163	PAR	163	Item	No	seite
+k	Counter Catcher	PAR 160	PAR	160	Item	No	seite
+k	Night Stretcher	SFA 61	SFA	61	Item	No	seite
+k	Switch	SVI 194	SVI	194	Item	No	seite
+k	Sparkling Crystal	SCR 142	SCR	142	Tool	Yes	seite
+k	Rescue Board	TEF 159	TEF	159	Tool	No	seite
+k	Forest Seal Stone	SIT 156	SIT	156	Tool	No	seite
+k	Temple of Sinnoh	ASR 155	ASR	155	Stadium	No	seite
+k	Fire Energy	SVE 2	SVE	2	Basic Energy	No	seite
+k	Psychic Energy	SVE 5	SVE	5	Basic Energy	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	1	Ryuki Okada	Dragapult Dusknoir	12973				papier		2026-12-20T00:45:19.126001+00:00	0:4 1:3 2:3 3:2 4:1 5:2 6:2 7:1 8:1 9:1 10:1 11:4 12:2 13:1 14:1 15:1 16:4 17:4 18:3 19:3 20:2 21:2 22:1 23:1 24:1 25:1 26:1 27:1 28:3 29:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	22	Keito Arai	Dragapult Dusknoir	12973				papier		2026-12-20T00:45:19.126001+00:00	0:4 1:3 2:3 3:2 4:1 5:2 6:2 7:1 8:1 9:1 10:1 11:4 12:2 13:1 14:1 15:1 16:4 17:4 18:3 19:3 20:2 21:2 22:1 23:1 24:1 25:1 26:1 27:1 28:3 29:3
+k	Archeops	SIT 147	SIT	147	Stage 2	No	seite
+k	Lugia V	SIT 138	SIT	138	Basic	No	seite
+k	Lugia VSTAR	SIT 139	SIT	139	VSTAR	No	seite
+k	Minccino	TEF 136	TEF	136	Basic	No	seite
+k	Cinccino	TEF 137	TEF	137	Stage 1	No	seite
+k	Iron Hands ex	PAR 70	PAR	70	Basic	No	seite
+k	Bloodmoon Ursaluna ex	TWM 141	TWM	141	Basic	No	seite
+k	Wyrdeer V	ASR 134	ASR	134	Basic	No	seite
+k	Raikou V	BRS 48	BRS	48	Basic	No	seite
+k	Squawkabilly ex	PAL 169	PAL	169	Basic	No	seite
+k	Iron Bundle	PAR 56	PAR	56	Basic	No	seite
+k	Professor's Research	SVI 189	SVI	189	Supporter	No	seite
+k	Jacq	SVI 175	SVI	175	Supporter	No	seite
+k	Capturing Aroma	SIT 153	SIT	153	Item	No	seite
+k	Mesagoza	SVI 178	SVI	178	Stadium	No	seite
+k	Double Turbo Energy	BRS 151	BRS	151	Special Energy	No	seite
+k	Gift Energy	LOR 171	LOR	171	Special Energy	No	seite
+k	Jet Energy	PAL 190	PAL	190	Special Energy	No	seite
+k	Legacy Energy	TWM 167	TWM	167	Special Energy	Yes	seite
+k	Mist Energy	TEF 161	TEF	161	Special Energy	No	seite
+k	V Guard Energy	SIT 169	SIT	169	Special Energy	No	seite
+k	Lightning Energy	SVE 4	SVE	4	Basic Energy	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	2	Rahul Reddy	Lugia Archeops	12220				papier		2026-12-20T00:45:19.126001+00:00	30:4 31:3 32:3 7:2 33:1 34:1 35:1 36:1 37:1 38:1 8:1 39:1 40:1 15:4 41:3 12:2 42:1 18:4 43:4 19:2 20:1 44:2 45:4 46:4 47:4 48:1 49:1 50:1 51:1
+k	Gimmighoul	PAR 88	PAR	88	Basic	No	seite
+k	Gimmighoul	PAR 87	PAR	87	Basic	No	seite
+k	Gholdengo ex	PAR 139	PAR	139	Stage 1	No	seite
+k	Origin Forme Palkia V	ASR 39	ASR	39	Basic	No	seite
+k	Origin Forme Palkia VSTAR	ASR 40	ASR	40	VSTAR	No	seite
+k	Bidoof	CRZ 111	CRZ	111	Basic	No	seite
+k	Bibarel	BRS 121	BRS	121	Stage 1	No	seite
+k	Radiant Greninja	ASR 46	ASR	46	Basic	No	seite
+k	Ciphermaniac's Codebreaking	TEF 145	TEF	145	Supporter	No	seite
+k	Irida	ASR 147	ASR	147	Supporter	No	seite
+k	Professor Turo's Scenario	PAR 171	PAR	171	Supporter	No	seite
+k	Superior Energy Retrieval	PAL 189	PAL	189	Item	No	seite
+k	Hisuian Heavy Ball	ASR 146	ASR	146	Item	No	seite
+k	Canceling Cologne	ASR 136	ASR	136	Item	No	seite
+k	Prime Catcher	TEF 157	TEF	157	Item	Yes	seite
+k	Energy Retrieval	SVI 171	SVI	171	Item	No	seite
+k	PokéStop	PGO 68	PGO	68	Stadium	No	seite
+k	Jamming Tower	TWM 153	TWM	153	Stadium	No	seite
+k	Water Energy	SVE 3	SVE	3	Basic Energy	No	seite
+k	Metal Energy	SVE 8	SVE	8	Basic Energy	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	3	Jelle van Kampen	Gholdengo	12974				papier		2026-12-20T00:45:19.126001+00:00	52:3 53:1 54:4 55:1 56:1 57:1 58:1 59:1 8:1 60:3 15:2 61:2 12:2 62:1 63:4 16:4 19:4 20:3 18:2 22:2 64:1 65:1 66:1 23:1 67:1 68:1 69:1 70:6 71:4
+k	Froakie	OBF 56	OBF	56	Basic	No	seite
+k	Greninja ex	TWM 106	TWM	106	Stage 2	No	seite
+k	Mew ex	MEW 151	MEW	151	Basic	No	seite
+k	Trekking Shoes	ASR 156	ASR	156	Item	No	seite
+k	Lost Vacuum	LOR 162	LOR	162	Item	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	4	Stéphane Ivanoff	Palkia Dusknoir	12916				papier		2026-12-20T00:45:19.126001+00:00	55:2 56:2 3:3 4:1 5:2 72:1 73:1 59:1 36:1 39:1 8:1 74:1 12:4 61:2 19:4 18:4 17:4 22:4 75:3 20:2 16:1 64:1 21:1 66:1 23:1 76:1 68:3 70:7
+k	Raging Bolt ex	TEF 123	TEF	123	Basic	No	seite
+k	Teal Mask Ogerpon ex	TWM 25	TWM	25	Basic	No	seite
+k	Duskull	SFA 18	SFA	18	Basic	No	seite
+k	Professor Sada's Vitality	PAR 170	PAR	170	Supporter	No	seite
+k	Briar	SCR 132	SCR	132	Supporter	No	seite
+k	Pokégear 3.0	SVI 186	SVI	186	Item	No	seite
+k	Switch Cart	ASR 154	ASR	154	Item	No	seite
+k	Pal Pad	SVI 182	SVI	182	Item	No	seite
+k	Grass Energy	SVE 1	SVE	1	Basic Energy	No	seite
+k	Fighting Energy	SVE 6	SVE	6	Basic Energy	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	5	Jan Hausmann	Raging Bolt Ogerpon	12919				papier		2026-12-20T00:45:19.126001+00:00	77:4 78:3 39:1 8:1 59:1 79:1 5:1 40:1 80:4 12:1 81:1 19:4 20:4 75:4 67:3 82:2 83:2 22:2 66:1 18:1 64:1 17:1 84:1 68:3 85:6 51:3 86:3
+k	Iron Thorns ex	TWM 77	TWM	77	Basic	No	seite
+k	Mimikyu	PAL 97	PAL	97	Basic	No	seite
+k	Cornerstone Mask Ogerpon ex	TWM 112	TWM	112	Basic	No	seite
+k	Judge	SVI 176	SVI	176	Supporter	No	seite
+k	Colress's Tenacity	SFA 57	SFA	57	Supporter	No	seite
+k	Penny	SVI 183	SVI	183	Supporter	No	seite
+k	Xerosic's Machinations	SFA 64	SFA	64	Supporter	No	seite
+k	Crushing Hammer	SVI 168	SVI	168	Item	No	seite
+k	Enhanced Hammer	TWM 148	TWM	148	Item	No	seite
+k	Techno Radar	PAR 180	PAR	180	Item	No	seite
+k	Future Booster Energy Capsule	TEF 149	TEF	149	Tool	No	seite
+k	Technical Machine: Turbo Energize	PAR 179	PAR	179	Tool	No	seite
+k	Technical Machine: Devolution	PAR 177	PAR	177	Tool	No	seite
+k	Lost City	LOR 161	LOR	161	Stadium	No	seite
+k	Town Store	OBF 196	OBF	196	Stadium	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	6	Stephen Law	Iron Thorns	12975				papier		2026-12-20T00:45:19.126001+00:00	87:4 88:1 89:1 15:4 41:4 90:3 91:3 11:3 12:2 92:1 93:1 82:4 94:3 76:1 20:1 95:1 96:1 19:1 97:3 98:1 99:1 100:3 101:1 51:7 45:4 48:1
+k	Miraidon ex	SVI 81	SVI	81	Basic	No	seite
+k	Raichu V	BRS 45	BRS	45	Basic	No	seite
+k	Mewtwo ex	PAR 58	PAR	58	Basic	No	seite
+k	Zapdos	PGO 29	PGO	29	Basic	No	seite
+k	Electric Generator	SVI 170	SVI	170	Item	No	seite
+k	Secret Box	TWM 163	TWM	163	Item	Yes	seite
+k	Bravery Charm	PAL 173	PAL	173	Tool	No	seite
+k	Vitality Band	SVI 197	SVI	197	Tool	No	seite
+k	Area Zero Underdepths	SCR 131	SCR	131	Stadium	No	seite
+k	Academy at Night	SFA 54	SFA	54	Stadium	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	7	Glenn Bauwens	Miraidon	12917				papier		2026-12-20T00:45:19.126001+00:00	102:3 38:2 35:2 103:1 104:1 105:1 36:1 39:1 8:1 74:1 59:1 40:1 11:3 15:3 41:1 106:4 19:4 18:1 83:1 76:1 107:1 108:2 109:1 25:1 26:1 110:2 111:1 51:15 45:2
+k	Klefki	SVI 96	SVI	96	Basic	No	seite
+k	Thorton	LOR 167	LOR	167	Supporter	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	8	James de Boer	Lugia Archeops	12976				papier		2026-12-20T00:45:19.126001+00:00	30:4 31:3 32:3 33:2 34:2 7:2 112:1 39:1 35:1 36:1 15:3 41:3 12:3 42:1 113:1 43:4 18:4 19:2 22:1 44:1 46:4 47:4 45:4 49:3 48:1 50:1
+k	Terapagos ex	SCR 128	SCR	128	Basic	No	seite
+k	Hoothoot	SCR 114	SCR	114	Basic	No	seite
+k	Noctowl	SCR 115	SCR	115	Stage 1	No	seite
+k	Fan Rotom	SCR 118	SCR	118	Basic	No	seite
+k	Bouffalant	SCR 119	SCR	119	Basic	No	seite
+k	Pidgey	OBF 162	OBF	162	Basic	No	seite
+k	Pidgeot ex	OBF 164	OBF	164	Stage 2	No	seite
+k	Feather Ball	ASR 141	ASR	141	Item	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	9	Tord Reklev	Terapagos Noctowl	12918				papier		2026-12-20T00:45:19.126001+00:00	114:4 115:3 116:3 79:2 4:1 5:2 117:2 118:2 119:1 120:1 36:1 8:1 41:2 12:2 15:1 81:1 62:1 113:1 18:4 19:4 16:3 17:3 22:3 64:1 121:1 21:1 66:1 84:1 110:3 45:4
+k	Regidrago V	SIT 135	SIT	135	Basic	No	seite
+k	Regidrago VSTAR	SIT 136	SIT	136	VSTAR	No	seite
+k	Kyurem	SFA 47	SFA	47	Basic	No	seite
+k	Radiant Charizard	CRZ 20	CRZ	20	Basic	No	seite
+k	Hawlucha	SVI 118	SVI	118	Basic	No	seite
+k	Cleffa	OBF 80	OBF	80	Basic	No	seite
+k	Giratina VSTAR	LOR 131	LOR	131	VSTAR	No	seite
+k	Energy Switch	SVI 173	SVI	173	Item	No	seite
+k	Super Rod	PAL 188	PAL	188	Item	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	10	Yoann Barszezak	Regidrago	12977				papier		2026-12-20T00:45:19.126001+00:00	122:3 123:3 78:3 2:2 124:1 39:1 74:1 8:1 125:1 126:1 127:1 128:1 41:4 12:3 15:2 19:4 18:4 20:4 129:4 130:2 66:1 23:1 27:1 69:1 85:7 28:3
+k	Slither Wing	PAR 107	PAR	107	Basic	No	seite
+k	Pokémon Catcher	SVI 187	SVI	187	Item	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	11	Tom-Cedric Hinz	Raging Bolt Ogerpon	12978				papier		2026-12-20T00:45:19.126001+00:00	77:4 78:4 8:1 131:1 39:1 59:1 80:4 81:1 15:1 12:1 67:4 20:4 19:4 82:3 18:2 83:2 132:2 66:1 84:1 108:2 68:2 27:1 85:7 86:3 51:3
+k	Pokémon League Headquarters	OBF 192	OBF	192	Stadium	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	12	Giorgio Gatti	Dragapult Pidgeot	12979				papier		2026-12-20T00:45:19.126001+00:00	0:4 1:2 2:3 119:2 120:2 3:2 4:1 5:1 6:2 7:1 8:1 11:4 12:2 15:1 13:1 62:1 16:4 18:4 19:4 17:4 21:2 22:1 20:1 26:1 24:1 25:1 133:1 28:3 29:3
+k	Sandy Shocks	TEF 98	TEF	98	Basic	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	13	Guido Mielke	Raging Bolt Ogerpon	12980				papier		2026-12-20T00:45:19.126001+00:00	77:4 78:4 8:1 39:1 134:1 40:1 59:1 80:4 81:1 15:1 12:1 19:4 20:4 83:2 75:2 18:2 82:2 67:2 22:2 132:2 84:1 63:1 66:1 68:2 69:1 85:6 86:3 51:3
+k	Shuppet	SVI 87	SVI	87	Basic	No	seite
+k	Banette ex	SVI 88	SVI	88	Stage 1	No	seite
+k	Banette	LOR 73	LOR	73	Stage 1	No	seite
+k	Ralts	ASR 60	ASR	60	Basic	No	seite
+k	Ralts	SIT 67	SIT	67	Basic	No	seite
+k	Kirlia	SIT 68	SIT	68	Stage 1	No	seite
+k	Gardevoir ex	SVI 86	SVI	86	Stage 2	No	seite
+k	Munkidori	TWM 95	TWM	95	Basic	No	seite
+k	Spiritomb	PAL 89	PAL	89	Basic	No	seite
+k	Gravity Gemstone	SCR 137	SCR	137	Tool	No	seite
+k	Artazon	PAL 171	PAL	171	Stadium	No	seite
+k	Luminous Energy	PAL 191	PAL	191	Special Energy	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	14	Mateusz Łaszkiewicz	Banette Gardevoir	12981				papier		2026-12-20T00:45:19.126001+00:00	135:4 136:3 137:1 138:2 139:1 140:4 141:2 142:2 143:1 74:1 9:1 12:4 41:2 15:2 60:1 62:1 16:4 18:4 75:3 19:2 130:1 21:1 66:1 144:1 145:2 29:6 146:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	158	Vladimir Modzolewski	Banette Gardevoir	12981				papier		2026-12-20T00:45:19.126001+00:00	135:4 136:3 137:1 138:2 139:1 140:4 141:2 142:2 143:1 74:1 9:1 12:4 41:2 15:2 60:1 62:1 16:4 18:4 75:3 19:2 130:1 21:1 66:1 144:1 145:2 29:6 146:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	15	Jon Eng	Regidrago	12982				papier		2026-12-20T00:45:19.126001+00:00	122:3 123:3 78:3 2:2 128:1 124:1 115:1 116:1 39:1 8:1 74:1 127:1 125:1 41:4 12:2 15:2 18:4 19:4 129:4 20:3 130:2 65:1 23:1 66:1 69:1 27:1 85:7 28:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	25	Rune Heiremans	Regidrago	12982				papier		2026-12-20T00:45:19.126001+00:00	122:3 123:3 78:3 2:2 128:1 124:1 115:1 116:1 39:1 8:1 74:1 127:1 125:1 41:4 12:2 15:2 18:4 19:4 129:4 20:3 130:2 65:1 23:1 66:1 69:1 27:1 85:7 28:3
+k	Manaphy	BRS 41	BRS	41	Basic	No	seite
+k	Scream Tail	PAR 86	PAR	86	Basic	No	seite
+k	Drifloon	SVI 89	SVI	89	Basic	No	seite
+k	Flutter Mane	TEF 78	TEF	78	Basic	No	seite
+k	Unfair Stamp	TWM 165	TWM	165	Item	Yes	seite
+k	Technical Machine: Evolution	PAR 178	PAR	178	Tool	No	seite
+k	Darkness Energy	SVE 7	SVE	7	Basic Energy	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	16	Mathias Cohen-Solal	Gardevoir	12983				papier		2026-12-20T00:45:19.126001+00:00	138:4 140:4 141:2 142:2 59:1 147:1 148:1 149:1 150:1 112:1 12:4 11:4 15:1 62:1 16:4 130:2 18:2 21:2 20:2 64:1 19:1 95:1 151:1 152:2 99:2 108:1 145:2 29:7 153:2
+k	Hoothoot	TEF 126	TEF	126	Basic	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	17	Sergio Ravelli	Terapagos Noctowl	12984				papier		2026-12-20T00:45:19.126001+00:00	154:3 116:3 3:3 4:1 5:2 114:3 119:2 120:2 117:2 8:1 36:1 39:1 147:1 12:3 41:2 15:1 81:1 19:4 17:4 18:3 22:2 16:2 21:2 66:1 23:1 121:1 110:4 45:4
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	18	Nina Eisenblätter	Regidrago	12985				papier		2026-12-20T00:45:19.126001+00:00	122:4 123:3 78:3 2:2 128:1 124:1 39:1 74:1 8:1 127:1 143:1 126:1 125:1 41:3 12:3 15:2 19:4 18:4 129:4 20:3 130:2 66:1 23:1 65:1 27:1 85:7 28:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	19	Hermanni Hietalahti	Terapagos Noctowl	12986				papier		2026-12-20T00:45:19.126001+00:00	115:4 116:4 3:4 5:3 114:3 8:1 74:1 7:1 117:1 147:1 12:3 41:2 81:1 19:4 18:4 17:4 16:3 22:3 21:1 66:1 23:1 26:1 108:1 110:4 45:4
+k	Charmander	PAF 7	PAF	7	Basic	No	seite
+k	Charmeleon	PAF 8	PAF	8	Stage 1	No	seite
+k	Charizard ex	OBF 125	OBF	125	Stage 2	No	seite
+k	Defiance Band	SVI 169	SVI	169	Tool	No	seite
+k	Collapsed Stadium	BRS 137	BRS	137	Stadium	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	20	Phillip Linney	Charizard Pidgeot	12987				papier		2026-12-20T00:45:19.126001+00:00	155:3 156:1 157:2 119:2 120:2 79:2 4:1 5:1 7:1 6:1 125:1 147:1 8:1 11:4 15:2 12:2 62:1 81:1 113:1 16:4 18:4 17:4 19:2 21:2 130:2 22:1 151:1 158:1 26:1 99:1 159:1 28:5 49:1
+k	Luxray	PAL 71	PAL	71	Stage 2	No	seite
+k	Reversal Energy	PAL 192	PAL	192	Special Energy	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	21	Miłosz Dyrlica	Terapagos Noctowl	12988				papier		2026-12-20T00:45:19.126001+00:00	115:3 116:3 114:3 119:2 120:2 3:2 5:2 117:2 8:1 6:1 7:1 160:1 12:2 90:2 41:1 113:1 81:1 15:1 19:4 18:3 17:3 16:2 22:2 21:2 66:1 23:1 121:1 108:1 26:1 110:3 45:4 161:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	138	Aleksander Sowa	Terapagos Noctowl	12988				papier		2026-12-20T00:45:19.126001+00:00	115:3 116:3 114:3 119:2 120:2 3:2 5:2 117:2 8:1 6:1 7:1 160:1 12:2 90:2 41:1 113:1 81:1 15:1 19:4 18:3 17:3 16:2 22:2 21:2 66:1 23:1 121:1 108:1 26:1 110:3 45:4 161:1
+k	Cresselia	LOR 74	LOR	74	Basic	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	23	Jamie Hindley	Gardevoir	12989				papier		2026-12-20T00:45:19.126001+00:00	138:4 140:4 141:2 142:2 149:1 148:1 162:1 147:1 150:1 112:1 12:4 11:4 15:1 62:1 16:4 18:2 20:2 21:2 130:2 19:1 64:1 151:1 152:2 99:2 108:2 145:2 29:7 153:2
+k	Chien-Pao ex	PAL 61	PAL	61	Basic	No	seite
+k	Glass Trumpet	SCR 135	SCR	135	Item	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	24	Björn Reinsdorf	Palkia Noctowl	12990				papier		2026-12-20T00:45:19.126001+00:00	55:3 56:2 154:3 116:3 114:2 117:1 59:1 163:1 8:1 74:1 39:1 7:1 61:3 12:2 15:2 19:4 18:4 16:2 20:2 164:2 23:2 22:2 64:1 129:1 65:1 66:1 110:4 70:7
+k	Hisuian Goodra VSTAR	LOR 136	LOR	136	VSTAR	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	26	Julius Kerkis	Regidrago	12991				papier		2026-12-20T00:45:19.126001+00:00	122:3 123:3 78:3 2:2 165:1 128:1 124:1 125:1 126:1 39:1 74:1 8:1 127:1 41:4 12:2 15:2 18:4 19:4 20:4 129:4 130:2 23:1 66:1 27:1 69:1 85:7 28:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	46	Julius Brunfeldt	Regidrago	12991				papier		2026-12-20T00:45:19.126001+00:00	122:3 123:3 78:3 2:2 165:1 128:1 124:1 125:1 126:1 39:1 74:1 8:1 127:1 41:4 12:2 15:2 18:4 19:4 20:4 129:4 130:2 23:1 66:1 27:1 69:1 85:7 28:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	27	Francesco Pasquale Caterino	Terapagos Noctowl	12992				papier		2026-12-20T00:45:19.126001+00:00	115:4 116:3 3:3 4:1 5:2 114:3 119:2 120:2 117:2 36:1 8:1 12:2 41:2 81:1 15:1 91:1 19:4 17:4 22:3 18:3 16:3 21:1 64:1 121:1 66:1 110:3 45:4 47:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	28	Vinnie Schelfhaut	Dragapult Pidgeot	12993				papier		2026-12-20T00:45:19.126001+00:00	0:4 1:2 2:3 119:2 120:2 147:1 8:1 9:1 127:1 6:1 11:4 12:3 15:2 13:1 62:1 17:4 16:4 18:3 21:3 19:3 20:1 130:1 99:1 24:1 26:1 25:1 133:1 27:1 28:3 29:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	29	Jack Gregory-Campbell	Terapagos Noctowl	12994				papier		2026-12-20T00:45:19.126001+00:00	115:3 116:3 3:3 4:1 5:2 114:3 119:2 120:2 117:2 36:1 8:1 39:1 12:3 15:1 81:1 41:1 91:1 19:4 17:4 18:3 22:2 16:2 21:2 66:1 23:1 121:1 110:4 45:4 47:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	30	Koen Moors	Raging Bolt Ogerpon	12995				papier		2026-12-20T00:45:19.126001+00:00	77:4 78:3 59:1 39:1 131:1 8:1 80:4 12:1 15:1 19:4 20:4 75:4 67:3 132:3 82:3 83:2 22:2 84:1 66:1 76:1 68:3 85:6 51:3 86:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	31	Andrea Zorat	Terapagos Noctowl	12996				papier		2026-12-20T00:45:19.126001+00:00	115:3 116:3 79:3 4:1 5:2 114:3 117:2 119:1 120:1 7:1 36:1 8:1 12:3 81:1 91:1 15:1 41:1 11:1 17:4 19:4 18:3 16:3 22:2 23:1 66:1 121:1 21:1 158:1 26:1 110:3 45:4 47:1
+k	Snorlax	PGO 55	PGO	55	Basic	No	seite
+k	Pidgeot V	LOR 137	LOR	137	Basic	No	seite
+k	Miss Fortune Sisters	LOR 164	LOR	164	Supporter	No	seite
+k	Eri	TEF 146	TEF	146	Supporter	No	seite
+k	Team Yell's Cheer	BRS 149	BRS	149	Supporter		seite
+k	Cyllene	ASR 138	ASR	138	Supporter	No	seite
+k	Accompanying Flute	TWM 142	TWM	142	Item	No	seite
+k	Handheld Fan	TWM 150	TWM	150	Tool	No	seite
+k	Hero's Cape	TEF 152	TEF	152	Tool	Yes	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	32	Leon Thiemann	Snorlax Stall	12997				papier		2026-12-20T00:45:19.126001+00:00	166:4 89:2 88:2 6:2 167:1 92:4 11:4 168:3 15:2 169:2 170:1 171:1 172:4 21:4 19:4 82:4 84:3 64:1 22:1 108:2 173:2 174:1 26:1 145:2 49:3
+k	Bidoof	BRS 120	BRS	120	Basic	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	33	Pearce Wilton	Charizard Pidgeot	12998				papier		2026-12-20T00:45:19.126001+00:00	155:3 156:1 157:2 119:2 120:2 79:2 4:1 5:1 175:1 58:1 125:1 147:1 6:1 7:1 8:1 11:4 15:2 12:2 62:1 81:1 113:1 17:4 16:4 18:4 130:2 19:2 21:2 151:1 158:1 26:1 159:1 28:6
+k	Luxray V	ASR 50	ASR	50	Basic	No	seite
+k	Wellspring Mask Ogerpon ex	TWM 64	TWM	64	Basic	No	seite
+k	Sandshrew	MEW 27	MEW	27	Basic	No	seite
+k	Genesect	SFA 40	SFA	40	Basic	No	seite
+k	Erika's Invitation	MEW 160	MEW	160	Supporter	No	seite
+k	Roseanne's Backup	BRS 148	BRS	148	Supporter		seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	34	Max Theeuwen	Pidgeot Control	12999				papier		2026-12-20T00:45:19.126001+00:00	119:2 120:2 88:2 6:1 114:1 176:1 177:1 36:1 89:1 7:1 178:1 179:1 11:4 92:3 168:1 62:1 171:1 12:1 15:1 113:1 169:1 180:1 93:1 181:1 19:4 18:3 21:3 17:2 84:2 64:2 22:1 108:2 99:1 174:1 26:1 145:1 49:2 45:2 86:1
+k	Pidgeotto	MEW 17	MEW	17	Stage 1	No	seite
+k	Grand Tree	SCR 136	SCR	136	Stadium	Yes	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	35	Bryan de Vries	Charizard Pidgeot	13000				papier		2026-12-20T00:45:19.126001+00:00	155:3 156:1 157:2 119:2 182:1 120:2 3:2 4:1 5:1 125:1 127:1 8:1 7:1 147:1 11:4 12:2 15:2 62:1 113:1 81:1 16:4 18:4 17:4 130:2 21:2 64:1 84:1 152:1 158:1 26:1 159:1 183:1 28:5 45:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	36	Edwyn Mesman	Charizard Pidgeot	13001				papier		2026-12-20T00:45:19.126001+00:00	155:3 156:1 157:2 119:2 120:2 79:2 4:1 5:1 175:1 58:1 127:1 8:1 7:1 125:1 147:1 11:4 12:2 15:2 62:1 81:1 113:1 16:4 18:4 17:4 130:2 19:1 64:1 21:1 66:1 84:1 26:1 158:1 159:1 28:5 45:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	124	Lewis Beck	Charizard Pidgeot	13001				papier		2026-12-20T00:45:19.126001+00:00	155:3 156:1 157:2 119:2 120:2 79:2 4:1 5:1 175:1 58:1 127:1 8:1 7:1 125:1 147:1 11:4 12:2 15:2 62:1 81:1 113:1 16:4 18:4 17:4 130:2 19:1 64:1 21:1 66:1 84:1 26:1 158:1 159:1 28:5 45:1
+k	Regieleki	ASR 51	ASR	51	Basic	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	37	Riley Malik	Charizard Pidgeot	13002				papier		2026-12-20T00:45:19.126001+00:00	155:3 156:1 157:2 119:2 120:2 79:2 4:1 5:1 125:1 184:1 6:1 7:1 8:1 11:4 12:2 15:2 62:1 113:1 81:1 18:4 17:4 16:4 19:2 21:2 130:2 64:1 22:1 151:1 158:1 26:1 159:1 28:6
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	38	Grant Manley	Terapagos Noctowl	13003				papier		2026-12-20T00:45:19.126001+00:00	115:4 116:4 114:4 117:3 3:2 5:2 119:2 120:2 147:1 8:1 15:1 12:1 42:1 91:1 81:1 62:1 17:4 16:4 19:4 18:3 23:1 21:1 22:1 64:1 121:1 76:1 66:1 109:1 110:3 45:3
+k	Defiance Vest	PAR 162	PAR	162	Tool	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	39	Julius Mo Krag	Pidgeot Control	13004				papier		2026-12-20T00:45:19.126001+00:00	88:3 119:2 120:2 179:1 114:1 36:1 176:1 6:1 7:1 177:1 11:4 92:3 168:1 169:1 180:1 113:1 12:1 171:1 15:1 18:4 19:4 21:3 84:3 64:2 17:2 16:1 22:1 108:2 185:1 26:1 174:1 158:1 99:1 100:1 49:2 45:2
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	40	Ashwin van Gool	Raging Bolt Ogerpon	13005				papier		2026-12-20T00:45:19.126001+00:00	78:4 77:3 115:2 116:2 117:1 59:1 8:1 39:1 80:4 12:1 15:1 19:4 20:4 67:2 22:2 18:2 83:2 84:1 63:1 66:1 76:1 64:1 82:1 108:2 110:2 27:1 85:6 51:3 86:3
+k	Comfey	LOR 79	LOR	79	Basic	No	seite
+k	Cramorant	LOR 50	LOR	50	Basic	No	seite
+k	Sableye	LOR 70	LOR	70	Basic	No	seite
+k	Cobalion	SIT 126	SIT	126	Basic	No	seite
+k	Iron Leaves	TWM 19	TWM	19	Basic	No	seite
+k	Colress's Experiment	LOR 155	LOR	155	Supporter	No	seite
+k	Mirage Gate	LOR 163	LOR	163	Item	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	41	Rasmus Wagner	Lost Zone Box	13006				papier		2026-12-20T00:45:19.126001+00:00	186:4 187:1 188:1 59:1 35:1 8:1 189:1 40:1 36:1 190:1 191:4 14:1 15:1 19:4 192:4 130:4 83:4 16:3 76:2 23:2 21:1 64:1 107:1 82:1 99:1 25:1 145:2 70:3 29:2 51:2 85:2 47:1
+k	Energy Loto	ASR 140	ASR	140	Item	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	42	Alex Bortolini	Iron Thorns	13007				papier		2026-12-20T00:45:19.126001+00:00	87:4 41:4 15:4 11:4 90:3 169:3 193:4 94:4 82:4 76:2 19:2 20:1 66:1 65:1 97:4 98:2 99:1 51:8 45:4
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	43	Jack Oliver	Charizard Pidgeot	13008				papier		2026-12-20T00:45:19.126001+00:00	155:3 156:1 157:2 119:2 120:2 3:1 79:1 4:1 5:1 7:1 6:1 127:1 8:1 125:1 11:4 12:2 15:2 81:1 113:1 62:1 18:4 17:4 16:4 19:3 21:2 130:2 151:1 22:1 26:1 158:1 133:1 28:5 49:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	44	Benjamin Cheynubrata	Charizard Pidgeot	13009				papier		2026-12-20T00:45:19.126001+00:00	155:3 156:1 157:2 119:2 120:2 3:2 4:1 5:1 6:1 147:1 7:1 8:1 125:1 11:4 12:3 15:2 62:1 81:1 113:1 17:4 18:4 16:4 130:2 19:2 21:2 84:1 151:1 76:1 158:1 26:1 159:1 28:5
+k	Chi-Yu ex	PAL 40	PAL	40	Basic	No	seite
+k	Luxurious Cape	PAR 166	PAR	166	Tool	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	45	Bartosz Pawlik	Snorlax Stall	13010				papier		2026-12-20T00:45:19.126001+00:00	166:4 89:2 6:2 88:2 167:1 178:1 36:1 194:1 92:3 11:3 169:2 168:2 93:1 180:1 171:1 170:1 15:1 21:4 82:4 19:3 84:2 172:2 83:1 64:1 22:1 173:2 195:1 174:1 26:1 108:1 133:1 145:1 49:3 28:2
+k	Giovanni's Charisma	MEW 161	MEW	161	Supporter		seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	47	Chatez Jones	Iron Thorns	13011				papier		2026-12-20T00:45:19.126001+00:00	87:4 11:4 90:3 41:3 15:3 92:2 91:2 12:1 196:1 82:4 94:4 132:3 96:2 65:2 76:1 66:1 20:1 97:3 98:1 99:1 100:3 51:7 45:4
+k	Mela	PAR 167	PAR	167	Supporter		seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	48	Alberto Conti	Dragapult Pidgeot	13012				papier		2026-12-20T00:45:19.126001+00:00	0:4 1:3 2:3 119:2 120:2 3:2 4:1 5:1 6:2 7:1 8:1 11:4 12:2 113:1 15:1 197:1 17:4 16:4 18:4 19:2 21:2 20:1 22:1 25:1 26:1 24:1 27:1 133:1 29:3 28:3
+k	Haxorus	SFA 46	SFA	46	Stage 2	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	49	Miloslav Posledni	Regidrago	13013				papier		2026-12-20T00:45:19.126001+00:00	78:4 122:3 123:3 2:2 126:1 128:1 74:1 124:1 165:1 127:1 39:1 198:1 41:4 12:2 15:2 18:4 20:4 19:4 129:4 63:2 65:1 22:1 66:1 27:1 85:7 28:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	50	Toby Clark	Iron Thorns	13014				papier		2026-12-20T00:45:19.126001+00:00	87:4 41:4 90:4 11:4 15:4 82:4 94:4 132:4 76:2 65:2 193:2 66:1 20:1 96:1 19:1 97:3 99:1 98:1 100:2 51:7 45:4
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	51	Thomas Ducrot	Palkia Dusknoir	13015				papier		2026-12-20T00:45:19.126001+00:00	79:3 4:1 5:2 55:2 56:2 72:1 73:1 59:1 74:1 36:1 8:1 39:1 12:4 61:2 18:4 19:4 17:4 22:4 75:3 20:2 21:1 64:1 16:1 23:1 66:1 76:1 68:3 70:7
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	52	Finn Looft	Regidrago	13016				papier		2026-12-20T00:45:19.126001+00:00	122:3 123:3 78:3 2:2 8:1 74:1 127:1 128:1 125:1 124:1 39:1 126:1 41:4 12:2 15:2 92:1 129:4 19:4 18:4 20:4 130:2 66:1 65:1 63:1 69:1 85:7 28:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	53	Vincent Fatunz	Charizard Pidgeot	13017				papier		2026-12-20T00:45:19.126001+00:00	155:3 156:1 157:2 119:2 120:2 79:2 4:1 5:1 7:1 6:1 8:1 125:1 11:4 15:2 12:1 171:1 81:1 113:1 62:1 16:4 17:4 18:4 19:3 21:2 130:2 151:1 65:1 84:1 158:1 26:1 99:1 159:1 28:5
+k	Frigibax	PAF 17	PAF	17	Basic	No	seite
+k	Frigibax	PAL 57	PAL	57	Basic	No	seite
+k	Baxcalibur	PAL 60	PAL	60	Stage 2	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	54	Timo Dell	Chien-Pao Baxcalibur	13018				papier		2026-12-20T00:45:19.126001+00:00	199:2 200:1 201:2 163:3 175:1 57:1 58:2 8:1 59:1 35:1 40:1 61:4 15:1 12:1 63:4 19:4 16:4 17:3 18:3 130:2 20:1 65:1 64:1 66:1 22:1 76:1 95:1 68:2 70:8 51:1
+k	Gouging Fire ex	TEF 38	TEF	38	Basic	No	seite
+k	Kieran	TWM 154	TWM	154	Supporter	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	55	Philipp Leciejewski	Charizard Pidgeot	13019				papier		2026-12-20T00:45:19.126001+00:00	155:3 156:1 157:2 119:2 120:2 125:1 202:1 127:1 6:1 7:1 8:1 11:4 12:3 15:2 62:1 203:1 81:1 17:4 18:4 16:4 19:2 130:2 64:1 84:1 21:1 66:1 99:2 158:1 26:1 159:1 28:7
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	151	Bastian Sellmaier	Charizard Pidgeot	13019				papier		2026-12-20T00:45:19.126001+00:00	155:3 156:1 157:2 119:2 120:2 125:1 202:1 127:1 6:1 7:1 8:1 11:4 12:3 15:2 62:1 203:1 81:1 17:4 18:4 16:4 19:2 130:2 64:1 84:1 21:1 66:1 99:2 158:1 26:1 159:1 28:7
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	56	Vincenzo Cannata	Raging Bolt Ogerpon	13020				papier		2026-12-20T00:45:19.126001+00:00	77:4 78:4 59:1 131:1 8:1 39:1 80:4 15:1 12:1 19:4 20:4 67:3 22:3 75:3 82:2 83:2 132:2 76:1 66:1 84:1 108:2 68:2 85:6 51:3 86:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	57	Steven Mao	Charizard Pidgeot	13021				papier		2026-12-20T00:45:19.126001+00:00	155:3 156:1 157:2 119:2 120:2 3:2 4:1 5:1 6:2 125:1 147:1 8:1 11:4 12:3 15:2 113:1 81:1 18:4 19:4 16:4 17:4 130:2 76:1 21:1 66:1 22:1 26:1 158:1 159:1 28:5
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	58	Nozomu Okamoto	Charizard Pidgeot	13022				papier		2026-12-20T00:45:19.126001+00:00	155:3 156:1 157:2 119:2 120:2 79:2 4:1 5:1 125:1 6:1 7:1 8:1 127:1 11:4 15:2 12:2 113:1 81:1 18:4 17:4 16:4 19:3 21:2 22:2 130:1 76:1 151:1 26:1 158:1 99:1 28:5 45:1
+k	Minccino	BRS 124	BRS	124	Basic	No	seite
+k	Carmine	TWM 145	TWM	145	Supporter	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	59	Ali Salame	Lugia Archeops	13023				papier		2026-12-20T00:45:19.126001+00:00	30:4 31:3 32:3 33:1 204:1 34:2 7:2 35:1 40:1 36:1 37:1 39:1 8:1 112:1 15:3 41:2 12:2 113:1 42:1 205:1 43:4 18:4 19:2 44:1 47:4 46:4 45:4 49:2 48:1 50:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	60	Andrea Ceolin	Snorlax Stall	13024				papier		2026-12-20T00:45:19.126001+00:00	166:4 88:3 6:2 167:1 89:1 87:1 178:1 11:4 168:3 92:3 169:3 170:1 15:1 12:1 171:1 82:4 19:4 21:4 172:4 64:1 83:1 22:1 84:1 173:3 144:2 26:1 174:1 27:2 145:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	61	Gunter Van Roey	Terapagos Noctowl	13025				papier		2026-12-20T00:45:19.126001+00:00	79:3 4:1 5:2 115:3 116:3 114:3 119:2 120:1 117:2 8:1 143:1 36:1 12:3 15:2 41:2 17:4 16:4 19:4 18:3 22:2 23:1 121:1 21:1 66:1 110:4 45:4 47:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	62	Ruben van der Sluis	Gholdengo	13026				papier		2026-12-20T00:45:19.126001+00:00	52:4 54:4 57:1 58:1 55:1 56:1 59:1 8:1 60:3 15:2 12:2 61:2 62:1 16:4 63:4 19:4 20:3 22:2 18:2 66:1 64:1 67:1 23:1 65:1 69:1 68:1 70:6 71:4
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	63	Tim Peters	Snorlax Stall	13027				papier		2026-12-20T00:45:19.126001+00:00	166:4 89:2 6:2 88:2 167:1 11:4 92:4 169:2 168:2 180:1 93:1 15:1 171:1 12:1 170:1 19:4 82:4 21:4 172:3 84:3 22:1 64:1 83:1 173:2 174:1 26:1 108:1 195:1 145:2 49:2
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	64	Joah Wiegner	Snorlax Stall	13028				papier		2026-12-20T00:45:19.126001+00:00	166:4 88:2 89:2 6:2 167:1 11:4 92:4 168:2 169:2 15:2 171:1 170:1 19:4 82:4 172:4 21:4 84:3 22:1 76:1 64:1 108:2 173:2 174:1 26:1 145:2 49:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	65	Juho Kallama	Raging Bolt Ogerpon	13029				papier		2026-12-20T00:45:19.126001+00:00	77:4 78:3 8:1 39:1 134:1 59:1 40:1 80:4 12:1 15:1 81:1 19:4 20:4 82:3 75:3 22:3 67:3 132:2 83:2 66:1 18:1 84:1 68:2 85:6 86:3 51:3
+k	Iron Leaves ex	TEF 25	TEF	25	Basic	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	66	Alex Dao	Palkia Noctowl	13030				papier		2026-12-20T00:45:19.126001+00:00	115:4 116:4 117:4 55:2 56:2 114:2 59:1 8:1 74:1 206:1 12:3 15:2 61:1 113:1 13:1 18:4 19:4 20:2 164:2 16:1 65:1 66:1 130:1 76:1 64:1 110:3 70:6 85:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	67	Hlieb Smirnov	Terapagos Noctowl	13031				papier		2026-12-20T00:45:19.126001+00:00	154:3 116:3 3:3 4:1 5:2 114:3 119:2 120:2 117:2 8:1 36:1 39:1 12:3 41:1 15:1 81:1 91:1 17:4 19:4 18:3 16:2 22:2 21:2 121:1 66:1 23:1 110:4 45:4 47:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	68	Tammo Hauft	Raging Bolt Ogerpon	13032				papier		2026-12-20T00:45:19.126001+00:00	77:4 78:3 59:1 134:1 39:1 8:1 80:4 81:1 90:1 15:1 20:4 75:4 19:4 82:3 67:3 132:2 83:2 76:1 84:1 66:1 22:1 108:2 68:2 85:6 51:3 86:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	69	Janne-Niklas Römer	Lost Zone Box	13033				papier		2026-12-20T00:45:19.126001+00:00	186:4 87:2 40:1 187:1 8:1 147:1 36:1 35:1 59:1 188:1 191:4 15:1 14:1 83:4 192:4 130:4 23:3 16:3 76:3 19:3 82:1 66:1 84:1 64:1 25:1 68:3 51:3 70:3 29:2
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	70	Florian Mansuy	Terapagos Noctowl	13034				papier		2026-12-20T00:45:19.126001+00:00	79:3 4:1 5:2 115:3 116:3 114:3 119:2 120:2 117:2 36:1 8:1 39:1 12:3 81:1 41:1 91:1 15:1 17:4 19:4 18:3 21:2 22:2 16:2 66:1 121:1 23:1 110:4 45:4 47:1
+k	Slowpoke	SVI 42	SVI	42	Basic	No	seite
+k	Slowbro	PGO 20	PGO	20	Stage 1	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	71	Oliver Elwick	Pidgeot Control	13035				papier		2026-12-20T00:45:19.126001+00:00	79:4 4:2 5:3 160:3 119:2 182:1 120:2 207:1 208:1 7:1 36:1 6:1 8:1 11:4 12:2 113:1 14:1 91:1 17:4 16:4 18:4 22:3 19:2 21:2 158:2 25:1 26:1 183:1 161:4
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	72	César Carbajo García	Miraidon	13036				papier		2026-12-20T00:45:19.126001+00:00	102:2 35:2 38:2 39:2 74:1 8:1 36:1 7:1 105:1 104:1 59:1 40:1 11:4 15:3 12:1 106:4 19:4 18:3 83:2 66:1 108:1 26:1 25:1 110:3 51:15 45:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	73	Kevin Krueger	Lugia Archeops	13037				papier		2026-12-20T00:45:19.126001+00:00	30:4 31:3 32:3 33:1 204:1 34:1 7:2 37:1 36:1 38:1 35:1 8:1 39:1 40:1 15:4 41:3 12:2 42:1 18:4 43:4 19:2 20:1 44:1 46:4 47:4 45:3 49:2 51:1 48:1 50:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	74	Aarni Karjala	Gardevoir	13038				papier		2026-12-20T00:45:19.126001+00:00	138:4 140:4 141:2 59:1 147:1 143:1 149:1 148:1 142:1 162:1 112:1 11:4 12:4 62:1 15:1 16:4 18:2 20:2 21:2 130:2 19:2 64:1 151:1 108:2 152:2 99:1 145:2 29:7 153:2
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	75	Bolly Olufon	Miraidon	13039				papier		2026-12-20T00:45:19.126001+00:00	102:2 39:2 38:2 103:1 104:1 74:1 59:1 40:1 36:1 105:1 8:1 35:1 11:4 15:4 19:4 106:4 83:2 18:1 76:1 64:1 130:1 107:1 26:1 25:1 108:1 110:2 51:16 45:1
+k	Salvatore	TEF 160	TEF	160	Supporter	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	76	Merlin Bresinski	Banette Dusknoir	13040				papier		2026-12-20T00:45:19.126001+00:00	135:4 136:2 137:1 3:3 4:1 5:3 36:1 9:1 74:1 39:1 7:1 12:4 41:2 209:1 18:4 17:4 22:4 16:3 19:3 23:2 20:1 21:1 76:1 130:1 66:1 64:1 68:3 29:5
+k	Exp. Share	SVI 174	SVI	174	Tool	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	77	Jake Gamblen	Dragapult Pidgeot	13041				papier		2026-12-20T00:45:19.126001+00:00	0:4 1:2 2:3 119:2 120:2 3:1 4:1 5:1 147:1 6:1 7:1 8:1 11:4 12:2 15:1 13:1 81:1 17:4 16:4 18:4 21:3 19:2 20:1 22:1 76:1 210:1 24:1 26:1 25:1 159:1 28:3 29:3
+k	Great Ball	PAL 183	PAL	183	Item	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	78	Joshua Vanoverschelde	Lugia Archeops	12230				papier		2026-12-20T00:45:19.126001+00:00	30:4 31:3 32:3 33:3 34:3 7:2 35:1 36:1 41:3 15:3 12:2 42:1 205:1 18:4 43:4 211:4 69:2 46:4 47:4 45:3 49:3 48:1 50:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	79	Gabriel Smart	Charizard Pidgeot	13043				papier		2026-12-20T00:45:19.126001+00:00	155:3 156:1 157:2 119:2 120:2 3:2 4:1 5:1 6:1 7:1 8:1 125:1 11:4 12:2 15:2 62:1 113:1 81:1 18:4 19:4 16:4 17:4 130:2 21:2 22:1 84:1 151:1 26:1 158:1 159:1 28:5
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	80	Max Van Leeuwen	Dragapult Pidgeot	13044				papier		2026-12-20T00:45:19.126001+00:00	0:4 1:2 2:3 119:2 120:2 6:1 127:1 147:1 125:1 8:1 7:1 11:4 12:2 15:2 14:1 62:1 13:1 16:4 18:4 17:4 19:3 21:2 76:1 130:1 20:1 25:1 26:1 24:1 27:1 28:3 29:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	81	Anthony Blanchard	Lugia Archeops	13045				papier		2026-12-20T00:45:19.126001+00:00	30:4 31:3 32:3 33:2 204:1 34:3 7:2 35:1 36:1 38:1 15:3 41:3 12:2 205:1 42:1 181:1 18:4 211:4 43:4 47:4 46:4 49:3 45:3 50:1 48:1
+k	Morty's Conviction	TEF 155	TEF	155	Supporter	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	82	Joshua Bausch	Terapagos Noctowl	13046				papier		2026-12-20T00:45:19.126001+00:00	115:3 116:3 114:3 79:2 4:1 5:1 119:2 120:2 117:2 118:2 8:1 36:1 12:3 212:1 14:1 92:1 15:1 41:1 19:4 18:3 17:2 22:2 16:2 121:1 64:1 21:1 130:1 66:1 25:1 108:1 158:1 110:4 45:4
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	83	Alessandro Bax	Terapagos Noctowl	13047				papier		2026-12-20T00:45:19.126001+00:00	114:4 79:3 5:2 115:2 154:1 116:3 119:2 120:2 117:2 8:1 90:2 12:2 15:1 81:1 41:1 203:1 19:4 18:4 17:4 16:3 22:2 121:1 21:1 66:1 23:1 158:1 110:4 45:4
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	84	Michael Hunter	Terapagos Noctowl	13048				papier		2026-12-20T00:45:19.126001+00:00	79:3 5:2 115:3 116:3 114:3 119:2 120:2 117:2 8:1 160:1 7:1 6:1 12:3 41:2 15:1 81:1 17:4 19:4 18:3 22:2 16:2 23:1 84:1 21:1 121:1 66:1 26:1 110:3 45:4 161:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	85	Rone Nielsen	Snorlax Stall	13049				papier		2026-12-20T00:45:19.126001+00:00	166:4 88:3 6:2 89:2 167:1 11:4 92:4 168:3 171:2 15:2 169:2 180:1 170:1 21:4 82:4 19:4 172:4 84:3 64:1 66:1 173:2 108:2 26:1 145:1 49:2
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	86	Frank Donald Dewald	Iron Thorns	13050				papier		2026-12-20T00:45:19.126001+00:00	87:4 11:4 15:3 41:3 90:3 91:2 92:2 12:1 196:1 82:4 94:4 132:3 65:2 19:1 96:1 76:1 20:1 66:1 193:1 97:3 99:1 98:1 100:2 51:7 45:4
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	87	Mick de Jong	Terapagos Noctowl	13051				papier		2026-12-20T00:45:19.126001+00:00	115:3 116:3 79:3 4:1 5:2 114:3 119:2 120:2 117:2 36:1 143:1 8:1 12:3 41:1 81:1 15:1 91:1 19:4 17:4 18:3 16:3 22:2 121:1 66:1 23:1 21:1 110:4 45:4 47:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	88	Filippo Colamorea	Terapagos Noctowl	13052				papier		2026-12-20T00:45:19.126001+00:00	115:3 116:3 3:3 4:1 5:2 114:3 117:2 119:1 120:1 7:1 8:1 36:1 12:3 41:1 11:1 91:1 81:1 15:1 19:4 17:4 16:3 18:3 22:2 121:1 66:1 21:1 23:1 26:1 158:1 110:3 45:4 47:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	89	Philip Schulz	Terapagos Noctowl	13053				papier		2026-12-20T00:45:19.126001+00:00	154:3 116:3 79:2 4:1 5:2 114:2 117:2 118:2 119:1 120:1 122:1 123:1 36:1 8:1 12:2 41:2 15:1 81:1 62:1 19:4 18:4 16:3 17:3 22:3 21:2 121:1 64:1 151:1 23:1 110:3 45:4
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	123	Robin Schulz	Terapagos Noctowl	13053				papier		2026-12-20T00:45:19.126001+00:00	154:3 116:3 79:2 4:1 5:2 114:2 117:2 118:2 119:1 120:1 122:1 123:1 36:1 8:1 12:2 41:2 15:1 81:1 62:1 19:4 18:4 16:3 17:3 22:3 21:2 121:1 64:1 151:1 23:1 110:3 45:4
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	90	Kevin Balgar	Gardevoir	13054				papier		2026-12-20T00:45:19.126001+00:00	138:4 140:4 141:2 142:2 148:1 88:1 150:1 112:1 147:1 149:1 11:4 12:4 62:1 15:1 16:4 20:2 21:2 18:2 130:2 151:1 95:1 22:1 64:1 108:2 152:2 99:1 145:2 29:7 153:2
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	91	Ethan Wilde	Lugia Archeops	13055				papier		2026-12-20T00:45:19.126001+00:00	30:4 31:3 32:3 7:2 33:1 34:2 37:1 35:1 177:1 36:1 40:1 39:1 41:4 15:4 12:2 42:1 113:1 43:4 18:4 19:1 44:2 46:4 45:4 47:4 49:2 50:1 48:1
+k	Serena	SIT 164	SIT	164	Supporter	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	92	Julian Patz	Lugia Archeops	13056				papier		2026-12-20T00:45:19.126001+00:00	30:4 31:3 32:3 33:1 204:1 34:2 7:2 112:1 37:1 36:1 35:1 39:1 41:3 15:3 12:2 213:1 113:1 42:1 18:4 43:4 211:1 19:1 69:1 44:1 46:4 47:4 45:4 49:2 50:1 48:1
+k	Entei V	BRS 22	BRS	22	Basic	No	seite
+k	Delphox V	LOR 27	LOR	27	Basic	No	seite
+k	Hearthflame Mask Ogerpon ex	TWM 40	TWM	40	Basic	No	seite
+k	Magma Basin	BRS 144	BRS	144	Stadium	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	93	Luke Kirkham	Gouging Fire	13057				papier		2026-12-20T00:45:19.126001+00:00	202:3 214:1 142:1 215:1 216:1 39:1 8:1 150:1 59:1 7:1 74:1 80:4 15:3 90:1 18:4 129:3 19:3 20:3 75:3 83:2 107:1 108:2 26:1 217:4 28:7 47:4 153:2
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	94	Christoph Stein	Raging Bolt Ogerpon	13058				papier		2026-12-20T00:45:19.126001+00:00	77:4 78:4 39:1 134:1 8:1 59:1 80:4 81:1 12:1 15:1 19:4 20:4 75:3 82:3 22:3 132:3 63:1 67:1 76:1 66:1 83:1 84:1 68:3 85:6 51:3 86:3
+k	Roaring Moon ex	PAR 124	PAR	124	Basic	No	seite
+k	Pecharunt ex	SFA 39	SFA	39	Basic	No	seite
+k	Roaring Moon	TEF 109	TEF	109	Basic	No	seite
+k	Dark Patch	ASR 139	ASR	139	Item	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	95	Michael Cornwall	Roaring Moon	13059				papier		2026-12-20T00:45:19.126001+00:00	218:3 219:2 39:2 220:1 8:1 59:1 80:4 90:2 15:1 221:4 75:4 132:4 18:4 19:4 20:4 82:2 66:1 22:1 84:1 68:4 27:1 153:9
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	96	James Cox	Regidrago	12956				papier		2026-12-20T00:45:19.126001+00:00	122:3 123:3 78:3 2:2 128:1 124:1 74:1 39:1 125:1 126:1 127:1 8:1 41:4 12:2 15:2 18:4 19:4 20:4 129:4 130:2 66:1 23:1 65:1 27:1 69:1 85:7 28:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	136	Fabrizio Tallone	Regidrago	12956				papier		2026-12-20T00:45:19.126001+00:00	122:3 123:3 78:3 2:2 128:1 124:1 74:1 39:1 125:1 126:1 127:1 8:1 41:4 12:2 15:2 18:4 19:4 20:4 129:4 130:2 66:1 23:1 65:1 27:1 69:1 85:7 28:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	97	Steffen From	Raging Bolt Ogerpon	13060				papier		2026-12-20T00:45:19.126001+00:00	77:4 78:4 39:1 59:1 134:1 8:1 80:4 12:1 81:1 15:1 19:4 20:4 75:3 82:3 67:2 132:2 83:2 22:2 66:1 18:1 76:1 84:1 68:3 85:6 51:3 86:3
+k	Noibat	PAL 152	PAL	152	Basic	No	seite
+k	Noivern ex	PAL 153	PAL	153	Stage 1	No	seite
+k	Diancie	SCR 86	SCR	86	Basic	No	seite
+k	Scoop Up Cyclone	TWM 162	TWM	162	Item	Yes	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	98	Fabrizio Cremascoli	Ogerpon Noivern	13061				papier		2026-12-20T00:45:19.126001+00:00	222:4 223:3 89:4 224:2 191:4 12:3 91:3 41:3 92:2 15:2 82:4 18:4 19:2 22:2 20:1 193:1 16:1 225:1 100:2 86:5 45:4 49:3
+k	Giacomo	PAL 182	PAL	182	Supporter	No	seite
+k	Survival Brace	TWM 164	TWM	164	Tool	Yes	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	99	Kevin Kral	Pidgeot Control	13062				papier		2026-12-20T00:45:19.126001+00:00	119:2 120:2 88:2 7:1 36:1 89:1 177:1 114:1 6:1 176:1 179:1 11:4 92:3 15:1 12:1 169:1 168:1 113:1 181:1 171:1 226:1 19:4 18:3 84:3 21:3 17:2 64:1 22:1 172:1 108:2 99:1 26:1 185:1 227:1 145:1 100:1 49:2 45:2 86:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	100	Andrea Mario Schroder	Lugia Archeops	13063				papier		2026-12-20T00:45:19.126001+00:00	31:4 32:3 30:4 33:2 204:1 34:2 7:2 36:1 35:1 15:3 12:2 41:2 205:1 42:1 181:1 43:4 18:4 211:2 19:2 44:2 46:4 47:4 45:3 49:3 48:1 50:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	101	Owyn Kamerman	Banette Dusknoir	13064				papier		2026-12-20T00:45:19.126001+00:00	135:4 136:2 137:1 79:2 3:2 4:1 5:3 9:1 74:1 39:1 36:1 12:4 41:2 22:4 18:4 17:4 19:3 16:3 23:2 75:2 64:1 20:1 21:1 66:1 76:1 68:3 29:5
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	108	Magnus Pedersen	Banette Dusknoir	13064				papier		2026-12-20T00:45:19.126001+00:00	135:4 136:2 137:1 79:2 3:2 4:1 5:3 9:1 74:1 39:1 36:1 12:4 41:2 22:4 18:4 17:4 19:3 16:3 23:2 75:2 64:1 20:1 21:1 66:1 76:1 68:3 29:5
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	102	Janek Jagiełło	Charizard Pidgeot	13065				papier		2026-12-20T00:45:19.126001+00:00	155:3 156:1 157:2 79:2 4:1 5:1 119:2 120:2 6:1 7:1 8:1 125:1 11:4 15:2 12:2 113:1 62:1 18:4 17:4 16:4 19:3 130:2 21:2 76:1 151:1 65:1 22:1 26:1 158:1 159:1 28:5 49:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	103	Fabien Pujol	Terapagos Noctowl	13066				papier		2026-12-20T00:45:19.126001+00:00	115:4 116:3 114:4 79:2 5:2 117:2 118:2 119:1 120:1 8:1 36:1 41:2 12:2 15:1 81:1 62:1 113:1 19:4 18:4 17:3 22:3 16:3 21:1 121:1 64:1 66:1 84:1 110:3 45:4
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	104	Youry De Bruyn	Gardevoir	13067				papier		2026-12-20T00:45:19.126001+00:00	138:4 140:4 141:2 142:2 147:1 112:1 8:1 149:1 150:1 148:1 11:4 12:4 15:1 62:1 41:1 16:4 20:2 130:2 18:2 21:2 107:1 64:1 17:1 19:1 108:2 152:1 99:1 145:1 133:1 29:7 153:2
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	105	Pedro Eugenio Torres	Regidrago	13068				papier		2026-12-20T00:45:19.126001+00:00	122:3 123:3 78:3 2:2 128:1 124:1 74:1 39:1 223:1 126:1 127:1 41:4 15:3 12:2 92:1 18:4 19:4 20:4 129:4 63:1 22:1 225:1 130:1 84:1 65:1 27:1 85:7 28:2
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	106	Oscar Rivas Perez	Snorlax Stall	13069				papier		2026-12-20T00:45:19.126001+00:00	166:4 88:2 89:2 6:2 167:1 11:4 92:3 169:2 168:2 12:1 93:1 180:1 15:1 171:1 170:1 19:4 82:4 172:4 21:4 84:3 64:1 22:1 83:1 107:1 173:3 108:1 26:1 185:1 145:2 49:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	107	Andrew Hayward	Charizard Pidgeot	13070				papier		2026-12-20T00:45:19.126001+00:00	155:4 156:1 157:3 119:2 120:2 3:2 4:1 5:1 147:1 125:1 8:1 6:1 7:1 11:4 15:2 12:2 81:1 113:1 62:1 17:4 16:4 18:4 21:2 130:2 19:2 151:1 64:1 26:1 158:1 159:1 28:5
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	109	Eemeli Reijonen	Terapagos Noctowl	13071				papier		2026-12-20T00:45:19.126001+00:00	154:4 116:3 79:3 5:2 114:3 119:2 120:2 117:2 36:1 8:1 41:2 12:2 15:1 81:1 19:4 16:4 17:4 18:3 22:3 121:1 23:1 21:1 66:1 110:4 45:4 47:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	110	Samuel Scime	Lugia Archeops	13072				papier		2026-12-20T00:45:19.126001+00:00	31:4 32:3 30:4 33:3 34:3 7:2 39:1 35:1 36:1 15:4 41:3 12:3 205:1 18:4 43:4 44:2 46:4 47:4 45:3 49:3 50:2 48:1
+k	Cheren's Care	BRS 134	BRS	134	Supporter	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	111	Riccardo Coviello	Terapagos Noctowl	13073				papier		2026-12-20T00:45:19.126001+00:00	115:4 116:3 79:3 5:2 114:3 119:2 120:2 117:2 36:1 8:1 12:2 41:2 91:1 81:1 228:1 15:1 17:4 19:4 18:4 16:3 22:2 23:1 121:1 21:1 66:1 110:3 45:4 47:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	112	Andreas Møller	Raging Bolt Ogerpon	13074				papier		2026-12-20T00:45:19.126001+00:00	77:4 78:4 39:1 134:1 8:1 59:1 80:4 15:1 12:1 81:1 19:4 20:4 82:3 75:3 132:3 22:2 67:2 63:1 83:1 84:1 66:1 108:1 68:3 85:6 51:3 86:3
+k	Mawile	LOR 71	LOR	71	Basic	No	seite
+k	Mantine	ASR 34	ASR	34	Basic	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	113	Julius Hoeptner	Pidgeot Control	13075				papier		2026-12-20T00:45:19.126001+00:00	119:2 120:2 89:2 88:2 167:1 229:1 230:1 6:1 179:1 177:1 194:1 36:1 11:4 92:3 93:1 113:1 169:1 12:1 180:1 171:1 15:1 168:1 19:4 18:3 21:3 17:2 84:2 83:1 16:1 64:1 22:1 174:1 26:1 108:1 100:1 27:1 49:2 45:2 28:1 86:1
+k	Charmander	SVP 47	SVP	47	Basic	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	114	Alessio Cefola	Charizard Pidgeot	13076				papier		2026-12-20T00:45:19.126001+00:00	155:2 231:1 156:1 157:2 119:2 120:2 79:1 4:1 5:1 125:1 127:1 6:1 7:1 8:1 11:3 12:3 15:2 62:1 113:1 16:4 17:4 19:3 18:3 130:2 64:1 65:1 22:1 21:1 66:1 26:1 158:1 159:1 69:1 28:5 49:1 45:1
+k	Klawf	PAR 105	PAR	105	Basic	No	seite
+k	Brute Bonnet	PAR 123	PAR	123	Basic	No	seite
+k	Radiant Hisuian Sneasler	LOR 123	LOR	123	Basic	No	seite
+k	Pecharunt	SVP 149	SVP	149	Basic	No	seite
+k	Hisuian Electrode V	SP 294	SP	294	Basic	No	seite
+k	Binding Mochi	SFA 55	SFA	55	Tool	No	seite
+k	Ancient Booster Energy Capsule	TEF 140	TEF	140	Tool	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	115	Mikołaj Łaniecki	Klawf	13077				papier		2026-12-20T00:45:19.126001+00:00	232:4 233:2 7:1 234:1 189:1 8:1 40:1 36:1 235:1 236:1 39:1 11:4 15:3 12:1 91:1 41:1 18:4 19:4 83:3 75:3 22:2 64:1 107:1 237:4 238:3 26:1 25:1 145:2 101:1 159:1 45:4
+k	Iron Crown ex	TEF 81	TEF	81	Basic	No	seite
+k	Miraidon	TEF 121	TEF	121	Basic	No	seite
+k	Dangerous Laser	SFA 58	SFA	58	Item	Yes	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	116	Tim Schauder	Future Thorns	13078				papier		2026-12-20T00:45:19.126001+00:00	87:4 239:4 240:2 41:4 11:4 90:2 15:2 12:2 92:1 96:4 94:4 193:2 82:2 19:2 76:2 21:1 83:1 241:1 97:4 100:1 159:1 51:6 45:4
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	117	Luke Doran	Lugia Archeops	13079				papier		2026-12-20T00:45:19.126001+00:00	31:4 32:3 30:4 33:2 204:1 34:3 7:2 36:1 35:1 177:1 41:3 15:3 12:2 205:1 213:1 42:1 18:4 43:4 211:3 46:4 47:4 49:3 50:2 45:2 48:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	118	Bo Vinke	Charizard Pidgeot	13080				papier		2026-12-20T00:45:19.126001+00:00	155:2 231:1 156:1 157:2 119:2 120:2 79:2 4:1 5:1 127:1 125:1 8:1 7:1 6:1 11:4 15:2 12:2 62:1 81:1 113:1 16:4 18:4 17:4 19:2 130:2 21:2 151:1 22:1 26:1 158:1 99:1 159:1 28:5 45:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	119	Niels Jürgensen	Regidrago	13081				papier		2026-12-20T00:45:19.126001+00:00	122:3 123:3 78:3 126:1 128:1 2:1 74:1 124:1 165:1 8:1 127:1 39:1 125:1 41:4 12:2 15:2 18:4 20:4 129:4 19:4 130:2 23:1 65:1 66:1 22:1 69:1 85:7 28:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	120	Maximilian Teubert	Pidgeot Control	13082				papier		2026-12-20T00:45:19.126001+00:00	88:3 119:2 120:2 6:2 114:1 176:1 177:1 166:1 89:1 36:1 11:4 92:3 169:2 168:1 170:1 180:1 93:1 171:1 113:1 15:1 12:1 226:1 19:4 21:3 84:2 17:2 64:1 83:1 22:1 16:1 18:1 185:1 26:1 108:1 99:1 100:1 145:1 45:2 49:2 48:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	121	James Whitby	Terapagos Noctowl	13083				papier		2026-12-20T00:45:19.126001+00:00	115:3 116:3 79:3 5:2 114:3 119:2 120:2 117:2 118:2 36:1 39:1 8:1 12:3 41:2 81:1 15:1 91:1 19:4 17:4 18:3 16:2 22:2 21:1 66:1 121:1 23:1 110:3 45:4 47:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	122	Sebastian Uziuk	Raging Bolt Ogerpon	13084				papier		2026-12-20T00:45:19.126001+00:00	77:3 78:3 134:1 8:1 39:1 59:1 80:4 15:1 12:1 19:4 20:4 132:4 75:3 82:3 83:3 67:3 22:2 84:1 151:1 108:2 68:2 85:6 86:3 51:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	125	Samuele Roma	Raging Bolt Ogerpon	13085				papier		2026-12-20T00:45:19.126001+00:00	77:4 78:4 59:1 134:1 39:1 8:1 80:4 15:1 12:1 81:1 20:4 19:4 75:3 82:3 83:2 22:2 18:2 132:2 67:2 66:1 84:1 63:1 68:2 85:6 86:3 51:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	126	Lukas Dellenbach	Iron Thorns	13086				papier		2026-12-20T00:45:19.126001+00:00	87:4 11:4 41:3 90:3 15:3 91:2 92:1 12:1 132:4 82:4 94:4 96:2 65:2 66:1 193:1 76:1 20:1 97:3 99:1 98:1 100:3 51:7 45:4
+k	Beldum	TEF 113	TEF	113	Basic	No	seite
+k	Metang	TEF 114	TEF	114	Stage 1	No	seite
+k	Origin Forme Dialga V	ASR 113	ASR	113	Basic	No	seite
+k	Origin Forme Dialga VSTAR	ASR 114	ASR	114	VSTAR	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	127	Nam Paul Nguyen	Dialga Metang	13087				papier		2026-12-20T00:45:19.126001+00:00	242:3 243:3 244:3 245:3 8:1 59:1 74:1 12:4 41:4 15:3 130:4 18:4 19:4 16:2 66:1 21:1 82:1 111:2 71:15
+k	Frogadier	TWM 57	TWM	57	Stage 1	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	128	Tobias Thesing	Palkia	13088				papier		2026-12-20T00:45:19.126001+00:00	72:3 246:1 73:2 55:2 56:2 79:2 5:1 57:1 58:1 59:1 8:1 114:1 7:1 36:1 12:3 61:2 15:1 62:1 17:4 19:3 18:3 16:3 22:2 64:1 20:1 76:1 21:1 66:1 130:1 110:1 69:1 70:7 45:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	129	Jose De Las Casas	Dragapult Pidgeot	13089				papier		2026-12-20T00:45:19.126001+00:00	0:4 1:2 2:3 119:2 120:2 6:1 7:1 8:1 147:1 9:1 11:4 15:2 12:2 62:1 13:1 14:1 16:4 18:4 17:4 21:2 19:2 22:1 20:1 130:1 76:1 26:1 24:1 25:1 27:1 133:1 28:3 29:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	130	Marco Ceccon	Raging Bolt Ogerpon	13090				papier		2026-12-20T00:45:19.126001+00:00	77:4 78:3 59:1 39:1 134:1 40:1 8:1 80:4 15:2 12:1 19:4 20:4 129:2 83:2 22:2 75:2 18:2 82:2 84:1 76:1 64:1 66:1 63:1 108:2 68:2 85:6 51:3 86:3
+k	Raging Bolt	SCR 111	SCR	111	Basic	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	131	Kevin Lenhardt	Raging Bolt Ogerpon	13091				papier		2026-12-20T00:45:19.126001+00:00	77:4 78:4 247:1 39:1 59:1 8:1 80:4 13:1 12:1 15:1 20:4 82:4 19:4 67:3 132:3 83:2 18:2 66:1 130:1 84:1 108:2 68:2 85:6 51:3 86:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	132	Nicky Paradis	Roaring Moon	13092				papier		2026-12-20T00:45:19.126001+00:00	218:3 219:2 220:1 39:1 59:1 8:1 74:1 80:4 90:2 15:1 18:4 19:4 221:4 20:4 132:3 82:3 75:3 22:2 66:1 84:1 95:1 76:1 68:3 153:9
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	133	Stefano Conti	Regidrago	13093				papier		2026-12-20T00:45:19.126001+00:00	122:3 123:3 78:3 2:1 165:1 128:1 124:1 125:1 39:1 8:1 74:1 127:1 126:1 41:4 12:2 15:2 171:1 18:4 19:4 129:4 20:3 130:2 23:1 65:1 66:1 27:1 69:1 85:7 28:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	134	Stepan Suchanek	Regidrago	13094				papier		2026-12-20T00:45:19.126001+00:00	122:3 123:3 78:3 2:2 128:1 74:1 124:1 8:1 39:1 127:1 126:1 125:1 41:4 12:2 15:2 18:4 20:4 129:4 19:4 130:2 23:1 65:1 66:1 63:1 27:1 85:7 28:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	135	Ward Knuts	Lugia Archeops	13095				papier		2026-12-20T00:45:19.126001+00:00	31:4 32:3 30:4 33:2 34:2 7:2 35:1 37:1 36:1 177:1 112:1 15:3 41:2 12:2 213:1 205:1 42:1 43:4 18:4 211:2 44:2 47:4 45:4 46:4 49:2 50:1 48:1
+k	Picnic Basket	SVI 184	SVI	184	Item	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	137	Simon Kolbe	Roaring Moon	13096				papier		2026-12-20T00:45:19.126001+00:00	218:3 219:2 220:1 8:1 59:1 40:1 74:1 39:1 80:4 90:2 15:1 18:4 20:4 19:4 221:4 132:3 75:3 82:2 22:2 95:1 84:1 66:1 248:1 68:4 153:8
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	139	Benjamin Martinsen	Lugia Archeops	13097				papier		2026-12-20T00:45:19.126001+00:00	30:4 31:3 32:3 33:2 34:2 7:2 35:1 36:1 39:1 37:1 41:3 15:3 12:2 205:1 213:1 42:1 18:4 43:4 19:2 44:2 47:4 45:4 46:4 49:3 50:1 48:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	140	David Booij	Raging Bolt Ogerpon	13098				papier		2026-12-20T00:45:19.126001+00:00	78:4 77:3 115:2 116:2 117:2 8:1 59:1 39:1 80:4 15:1 12:1 19:4 20:4 18:3 67:2 22:2 64:1 83:1 66:1 84:1 63:1 76:1 108:2 110:2 27:1 85:6 86:3 51:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	141	Leon Rehberg	Raging Bolt Ogerpon	13099				papier		2026-12-20T00:45:19.126001+00:00	78:4 77:3 8:1 39:1 59:1 134:1 80:4 12:1 15:1 81:1 19:4 20:4 75:3 82:3 22:2 67:2 132:2 83:2 63:1 84:1 76:1 66:1 108:2 68:2 85:6 86:3 51:3
+k	Pidgey	MEW 16	MEW	16	Basic	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	142	Ceylan Sakrak	Dragapult Pidgeot	13100				papier		2026-12-20T00:45:19.126001+00:00	0:4 1:2 2:3 249:2 120:2 125:1 8:1 127:1 147:1 6:1 7:1 126:1 11:4 15:2 12:2 62:1 13:1 17:4 16:4 18:4 21:2 22:1 130:1 23:1 20:1 121:1 19:1 24:1 26:1 25:1 210:1 133:1 28:3 29:2
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	143	David Cobelens	Raging Bolt Ogerpon	13101				papier		2026-12-20T00:45:19.126001+00:00	77:4 78:4 59:1 131:1 8:1 39:1 80:4 12:1 15:1 20:4 19:4 75:3 22:3 132:3 82:3 83:2 76:1 67:1 63:1 84:1 66:1 68:3 85:6 86:3 51:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	144	Kamil Colatosti	Lugia Archeops	13102				papier		2026-12-20T00:45:19.126001+00:00	30:4 31:3 32:3 7:2 33:1 34:1 39:1 37:1 36:1 35:1 38:1 41:4 15:4 12:2 42:1 43:4 18:4 19:2 20:1 44:2 46:4 47:4 45:4 49:2 50:1 48:1 51:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	145	Emil Khedher	Banette Dusknoir	13103				papier		2026-12-20T00:45:19.126001+00:00	135:4 136:2 137:1 79:3 4:1 5:3 9:1 7:1 74:1 36:1 39:1 12:4 41:2 209:1 17:4 22:4 18:4 16:3 19:3 23:2 64:1 130:1 76:1 20:1 66:1 21:1 68:3 29:5
+k	Morpeko	TWM 72	TWM	72	Basic	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	146	Rabah Zibouche	Miraidon	13104				papier		2026-12-20T00:45:19.126001+00:00	102:2 38:2 35:1 104:1 250:1 8:1 74:1 36:1 39:1 7:1 59:1 40:1 11:4 15:3 106:4 19:4 18:4 83:2 64:1 66:1 26:1 108:1 25:1 110:3 51:16 45:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	147	Angelo De Domenico	Raging Bolt Ogerpon	13105				papier		2026-12-20T00:45:19.126001+00:00	77:4 78:3 134:1 8:1 39:1 59:1 80:4 12:1 15:1 81:1 19:4 82:4 20:4 22:2 132:2 83:2 18:2 67:2 76:1 66:1 84:1 63:1 108:2 68:2 85:6 86:3 51:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	148	Arthur Van Audenrode	Snorlax Stall	13106				papier		2026-12-20T00:45:19.126001+00:00	166:3 88:2 89:2 167:1 6:1 194:1 11:4 92:4 168:3 93:1 169:1 15:1 82:4 172:4 19:4 21:4 22:4 84:3 83:1 76:1 64:1 108:2 173:2 174:1 26:1 68:3 28:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	149	Kevin Ponthieux	Raging Bolt Ogerpon	13107				papier		2026-12-20T00:45:19.126001+00:00	77:4 78:4 59:1 134:1 40:1 39:1 8:1 80:4 12:1 15:1 13:1 20:4 82:4 19:4 75:3 83:2 22:2 132:2 63:1 67:1 84:1 18:1 66:1 68:2 85:6 51:3 86:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	150	Callum Roulson	Terapagos Noctowl	13108				papier		2026-12-20T00:45:19.126001+00:00	154:3 116:3 79:3 4:1 5:2 114:3 119:2 120:2 117:2 8:1 39:1 36:1 12:3 91:1 41:1 15:1 81:1 17:4 19:4 18:3 22:2 16:2 21:2 66:1 121:1 23:1 110:4 45:4 47:1
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	152	Eyüp Vroegop	Miraidon	13109				papier		2026-12-20T00:45:19.126001+00:00	102:2 39:2 35:2 36:1 40:1 7:1 105:1 74:1 38:1 59:1 8:1 11:4 15:3 41:1 106:4 19:4 18:4 66:1 23:1 83:1 26:2 25:1 108:1 101:1 51:16 45:2
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	153	Nico Sommerfeld	Raging Bolt Ogerpon	13110				papier		2026-12-20T00:45:19.126001+00:00	77:4 78:3 89:1 134:1 59:1 39:1 8:1 40:1 80:4 12:1 15:1 81:1 20:4 19:4 67:3 132:2 83:2 75:2 22:2 82:2 66:1 84:1 76:1 108:2 68:2 85:6 86:3 51:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	154	Eric Hendrickson	Regidrago	13111				papier		2026-12-20T00:45:19.126001+00:00	122:3 123:3 78:3 2:2 39:1 74:1 128:1 126:1 125:1 127:1 124:1 8:1 41:4 12:3 15:2 19:4 18:4 129:4 20:4 130:2 65:1 66:1 23:1 69:1 85:7 28:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	155	Anabel Funk	Regidrago	13112				papier		2026-12-20T00:45:19.126001+00:00	122:3 123:3 78:3 125:1 127:1 74:1 8:1 39:1 124:1 128:1 165:1 2:1 198:1 126:1 41:3 12:2 15:2 19:4 18:4 20:4 129:4 66:1 23:1 130:1 63:1 65:1 69:1 27:1 85:7 28:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	156	Christian Ballocco	Dragapult Pidgeot	13113				papier		2026-12-20T00:45:19.126001+00:00	0:4 1:2 2:3 79:2 4:1 5:1 119:1 249:1 120:2 8:1 147:1 6:1 7:1 11:4 12:3 62:1 13:1 81:1 15:1 17:4 16:4 18:3 21:2 19:2 20:1 22:1 76:1 23:1 24:1 26:1 133:1 28:3 29:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	157	Sil Van De Water	Raging Bolt Ogerpon	13114				papier		2026-12-20T00:45:19.126001+00:00	77:4 78:4 8:1 134:1 39:1 59:1 80:4 15:1 12:1 19:4 75:4 20:4 82:3 67:3 132:3 83:2 130:1 84:1 66:1 108:2 68:2 85:6 51:3 86:3
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	159	Aimé Ducret	Terapagos Noctowl	13115				papier		2026-12-20T00:45:19.126001+00:00	115:4 116:3 114:4 119:2 120:2 79:2 5:2 117:2 8:1 12:2 15:2 90:1 81:1 171:1 92:1 41:1 19:4 17:4 16:3 18:3 22:2 193:1 23:1 21:1 66:1 108:1 110:4 45:4
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	160	Shaon Sen	Gardevoir	13116				papier		2026-12-20T00:45:19.126001+00:00	138:4 140:4 141:2 149:1 112:1 147:1 59:1 8:1 148:1 142:1 12:4 11:2 41:2 62:1 15:1 16:4 20:3 18:2 130:2 21:2 19:2 22:1 107:1 64:1 17:1 84:1 108:3 152:1 133:1 29:7 153:1
+k	Slither Wing	SFA 26	SFA	26	Basic	No	seite
+d	0002	450	Regional Dortmund – Limitless	2024-09-28	BRS-SCR	161	Mahdi Eftekhari	Raging Bolt Ogerpon	13117				papier		2026-12-20T00:45:19.126001+00:00	77:3 78:3 8:1 134:1 59:1 251:1 39:1 80:4 15:1 12:1 19:4 75:3 67:3 82:3 132:3 20:3 83:2 22:2 66:1 84:1 76:1 65:1 108:2 68:2 85:6 51:3 86:3
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	1	Yerco Valencia	Lugia Archeops	12920				papier		2026-12-20T00:48:10.073592+00:00	30:4 31:3 32:3 33:1 204:1 34:2 7:2 36:1 8:1 35:1 177:1 12:3 41:3 15:3 42:1 113:1 18:4 43:4 19:2 211:2 44:1 46:4 47:4 45:3 49:3 50:1 48:1
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	2	Giovanny Sasso	Terapagos Noctowl	12921				papier		2026-12-20T00:48:10.073592+00:00	154:4 116:4 79:3 5:2 114:3 117:2 119:1 120:1 36:1 8:1 12:3 41:2 81:1 113:1 15:1 19:4 17:4 18:3 16:3 22:3 121:1 193:1 66:1 21:1 23:1 109:1 110:3 45:4
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	4	Johana Requena	Terapagos Noctowl	12921				papier		2026-12-20T00:48:10.073592+00:00	154:4 116:4 79:3 5:2 114:3 117:2 119:1 120:1 36:1 8:1 12:3 41:2 81:1 113:1 15:1 19:4 17:4 18:3 16:3 22:3 121:1 193:1 66:1 21:1 23:1 109:1 110:3 45:4
+k	Supereffective Glasses	ASR 152	ASR	152	Tool	No	seite
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	3	Alejandro Luciano Eijo	Klawf	12922				papier		2026-12-20T00:48:10.073592+00:00	232:3 233:2 36:1 236:1 235:1 7:1 39:1 8:1 234:1 11:4 15:3 91:1 205:1 12:1 19:4 18:4 83:3 22:2 75:2 107:1 64:1 193:1 76:1 238:4 237:3 25:2 252:1 26:1 101:2 145:1 45:4 47:1
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	5	Matias Matricardi	Iron Thorns	12923				papier		2026-12-20T00:48:10.073592+00:00	87:4 11:4 41:3 15:3 90:2 91:2 196:1 82:4 132:4 94:4 65:3 96:2 20:1 76:1 66:1 193:1 95:1 97:3 99:1 98:1 100:2 101:1 51:7 45:4
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	6	Carlos Medina Astete	Snorlax Stall	12924				papier		2026-12-20T00:48:10.073592+00:00	166:4 88:2 6:2 89:2 167:1 194:1 11:4 168:3 92:3 15:2 169:2 170:1 180:1 93:1 171:1 21:4 82:4 172:4 19:4 84:2 64:1 83:1 22:1 173:3 26:1 174:1 108:1 145:1 28:2
+k	Maximum Belt	TEF 154	TEF	154	Tool	Yes	seite
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	7	Rafael Yuiti	Charizard Pidgeot	12925				papier		2026-12-20T00:48:10.073592+00:00	155:3 156:1 157:2 119:2 120:2 3:1 4:1 5:1 6:1 7:1 125:1 127:1 8:1 11:4 15:2 12:2 62:1 113:1 16:4 18:4 17:4 19:3 130:2 21:2 22:1 64:1 76:1 253:1 158:1 26:1 159:1 28:5 49:1
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	38	Vinicius Augusto Gomes	Charizard Pidgeot	12925				papier		2026-12-20T00:48:10.073592+00:00	155:3 156:1 157:2 119:2 120:2 3:1 4:1 5:1 6:1 7:1 125:1 127:1 8:1 11:4 15:2 12:2 62:1 113:1 16:4 18:4 17:4 19:3 130:2 21:2 22:1 64:1 76:1 253:1 158:1 26:1 159:1 28:5 49:1
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	8	Antonio Jardim	Raging Bolt Ogerpon	12926				papier		2026-12-20T00:48:10.073592+00:00	77:4 78:4 8:1 39:1 80:4 15:1 12:1 81:1 13:1 19:4 20:4 75:4 82:3 132:3 67:3 22:2 66:1 83:1 84:1 76:1 68:3 85:6 51:3 86:3
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	9	Nicolas Galaz	Terapagos Noctowl	12927				papier		2026-12-20T00:48:10.073592+00:00	115:3 116:3 79:3 5:2 114:3 119:2 120:2 117:2 8:1 36:1 12:3 41:2 81:1 15:1 19:4 18:4 17:4 16:3 22:3 21:2 66:1 121:1 23:1 110:3 45:4 47:1
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	10	Fabrizio Inga Silva	Raging Bolt Ogerpon	12928				papier		2026-12-20T00:48:10.073592+00:00	77:4 78:4 134:1 59:1 8:1 39:1 80:4 15:1 12:1 20:4 19:4 75:3 132:3 22:3 82:3 67:2 84:1 76:1 83:1 66:1 18:1 68:3 85:6 51:3 86:3
+k	Darkrai V	ASR 98	ASR	98	Basic	No	seite
+k	Darkrai VSTAR	ASR 99	ASR	99	VSTAR	No	seite
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	11	Andres Lostaunau	Roaring Moon	12929				papier		2026-12-20T00:48:10.073592+00:00	79:2 5:2 218:2 39:2 254:1 255:1 220:1 219:1 59:1 8:1 7:1 40:1 80:4 41:1 90:1 19:4 18:4 22:4 221:4 75:3 17:3 20:3 64:1 66:1 68:4 153:7
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	12	Thiago Giovannetti Marques Ricardo	Palkia Noctowl	12930				papier		2026-12-20T00:48:10.073592+00:00	115:2 116:2 55:2 56:2 117:2 114:2 8:1 59:1 74:1 7:1 206:1 177:1 61:4 12:2 15:2 203:1 41:1 13:1 19:4 18:3 164:2 22:2 129:2 20:2 66:1 65:1 21:1 64:1 110:3 70:5 85:3 51:1
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	13	Gustavo Wada	Regidrago	12931				papier		2026-12-20T00:48:10.073592+00:00	122:3 123:3 78:3 8:1 2:1 125:1 165:1 127:1 128:1 124:1 74:1 126:1 39:1 41:4 12:2 15:2 129:4 18:4 19:4 20:4 130:2 23:1 66:1 65:1 69:1 27:1 85:7 28:3
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	14	Laura Caporali Braga	Regidrago	12932				papier		2026-12-20T00:48:10.073592+00:00	122:3 123:3 78:3 2:2 127:1 39:1 128:1 124:1 8:1 126:1 165:1 41:4 12:3 15:1 19:4 18:4 129:4 20:4 130:2 21:2 66:1 23:1 63:1 27:1 69:1 85:7 28:2
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	18	João Pedro Medeiros Zambrano	Regidrago	12932				papier		2026-12-20T00:48:10.073592+00:00	122:3 123:3 78:3 2:2 127:1 39:1 128:1 124:1 8:1 126:1 165:1 41:4 12:3 15:1 19:4 18:4 129:4 20:4 130:2 21:2 66:1 23:1 63:1 27:1 69:1 85:7 28:2
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	15	Augusto Cesar Beringuer	Iron Thorns	12933				papier		2026-12-20T00:48:10.073592+00:00	87:4 11:4 41:3 90:3 15:3 91:1 12:1 92:1 196:1 82:4 94:4 132:3 19:2 65:2 193:2 76:2 66:1 20:1 97:3 98:1 99:1 100:2 51:7 45:4
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	16	Douglas Castro Santos Borges	Pidgeot Control	12934				papier		2026-12-20T00:48:10.073592+00:00	88:3 119:2 120:2 6:1 36:1 114:1 7:1 176:1 178:1 89:1 177:1 179:1 11:4 92:3 15:1 12:1 171:1 226:1 169:1 113:1 168:1 19:4 18:3 21:3 84:3 17:2 64:1 22:1 16:1 108:2 185:1 26:1 99:1 174:1 100:1 49:2 45:2 86:1
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	17	Marco Cifuentes Meta	Dragapult	12935				papier		2026-12-20T00:48:10.073592+00:00	0:4 1:2 2:3 115:2 116:2 119:1 120:1 117:1 8:1 177:1 36:1 11:3 12:2 15:1 13:1 62:1 41:1 16:4 18:4 17:3 19:2 21:2 20:1 22:1 130:1 84:1 99:1 25:1 158:1 24:1 133:2 28:3 29:3 45:1
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	19	Manuel Gonzalez	Charizard Pidgeot	12936				papier		2026-12-20T00:48:10.073592+00:00	155:2 231:1 156:1 157:2 79:2 4:1 5:1 119:2 120:2 127:1 6:1 8:1 7:1 125:1 11:4 12:2 15:2 113:1 62:1 81:1 16:4 18:4 17:4 19:3 130:2 21:2 151:1 22:1 26:1 158:1 99:1 28:5 49:1
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	20	Bastian Silva	Dragapult Pidgeot	12937				papier		2026-12-20T00:48:10.073592+00:00	0:4 1:2 2:3 119:2 120:2 79:2 4:1 5:1 9:1 6:1 8:1 7:1 11:4 197:1 12:1 13:1 81:1 16:4 17:4 18:3 19:3 21:2 64:1 22:1 20:1 76:1 25:1 24:1 158:1 26:1 152:1 28:3 29:3
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	21	Henrique Bonenti	Lugia Archeops	12938				papier		2026-12-20T00:48:10.073592+00:00	30:4 31:3 32:3 33:3 34:2 7:2 39:1 37:1 35:1 36:1 15:4 41:3 12:2 42:1 205:1 18:4 43:4 19:2 44:2 47:4 46:4 45:4 49:2 50:1 48:1
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	22	Isaac Salazar	Raging Bolt Ogerpon	12939				papier		2026-12-20T00:48:10.073592+00:00	77:4 78:4 8:1 134:1 59:1 39:1 80:4 15:1 12:1 81:1 19:4 20:4 75:3 82:3 132:3 83:2 67:2 22:2 63:1 66:1 84:1 76:1 68:2 85:6 86:3 51:3
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	23	Caio Pires	Iron Thorns	12940				papier		2026-12-20T00:48:10.073592+00:00	87:4 11:4 90:3 41:3 15:3 91:2 12:1 196:1 92:1 94:4 82:4 132:4 65:2 96:2 20:1 76:1 66:1 193:1 97:2 98:1 99:1 100:3 51:7 45:4
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	24	Jonathan Fabrizio Bellucci Lanciano	Pidgeot Control	12941				papier		2026-12-20T00:48:10.073592+00:00	119:2 120:2 88:2 6:2 7:1 89:1 177:1 114:1 36:1 224:1 179:1 176:1 178:1 11:4 92:3 12:1 169:1 168:1 15:1 113:1 171:1 19:4 18:3 21:3 84:3 17:2 64:1 16:1 76:1 22:1 108:2 26:1 99:1 174:1 100:1 49:2 45:2 86:1
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	25	Alex Douglas Pereira Junior	Raging Bolt Ogerpon	12942				papier		2026-12-20T00:48:10.073592+00:00	77:4 78:3 8:1 39:1 59:1 131:1 40:1 80:4 90:2 81:1 15:1 19:4 20:4 75:4 67:3 22:3 83:2 132:2 82:2 66:1 84:1 68:2 85:6 51:3 86:3
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	26	Gabriel Massaroth	Lugia Archeops	12943				papier		2026-12-20T00:48:10.073592+00:00	30:4 31:3 32:3 33:3 34:2 7:2 36:1 8:1 35:1 41:3 12:3 15:3 42:1 113:1 18:4 43:4 211:2 19:1 21:1 44:1 46:4 47:4 49:3 45:3 50:1 48:1
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	27	Guilherme Bonow Oliveira	Iron Thorns	12944				papier		2026-12-20T00:48:10.073592+00:00	87:4 11:4 41:4 90:3 15:3 91:2 92:1 94:4 82:4 132:4 65:2 20:1 193:1 19:1 151:1 96:1 76:1 97:3 99:1 98:1 100:3 51:7 45:4
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	28	Juan Jose Pomoli Fabregas	Charizard Pidgeot	12945				papier		2026-12-20T00:48:10.073592+00:00	155:3 156:1 157:2 119:2 120:2 3:2 4:1 5:1 7:1 6:1 125:1 147:1 8:1 11:3 12:2 15:2 113:1 62:1 171:1 81:1 18:4 17:4 16:4 19:2 130:2 21:2 65:1 84:1 151:1 26:1 158:1 69:1 28:5 49:1
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	29	Marcelo Almeida	Iron Thorns	12946				papier		2026-12-20T00:48:10.073592+00:00	87:4 11:4 41:3 90:3 15:3 91:1 92:1 196:1 94:4 82:4 132:3 65:2 76:2 96:2 20:1 193:1 64:1 95:1 66:1 97:3 99:1 98:1 100:2 51:7 45:4
+k	Giratina V	LOR 130	LOR	130	Basic	No	seite
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	30	Eric Da Silva Oliveira	Regidrago	12947				papier		2026-12-20T00:48:10.073592+00:00	122:3 123:3 78:3 256:1 128:1 2:1 198:1 124:1 165:1 39:1 125:1 126:1 127:1 8:1 41:4 15:2 12:2 113:1 19:4 18:4 129:4 20:3 66:1 63:1 130:1 23:1 65:1 69:1 85:7 28:3
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	31	Joao Paulo Senida	Charizard Pidgeot	12948				papier		2026-12-20T00:48:10.073592+00:00	155:2 231:1 156:1 157:3 79:2 4:1 5:1 119:2 120:2 57:1 58:1 7:1 6:1 8:1 125:1 11:4 15:2 81:1 62:1 113:1 12:1 16:4 17:4 18:4 19:2 21:2 130:2 76:1 22:1 151:1 26:1 158:1 28:5 49:1
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	32	Felipe William	Snorlax Stall	12949				papier		2026-12-20T00:48:10.073592+00:00	166:3 88:2 89:2 167:1 6:1 194:1 11:4 92:3 168:3 93:2 169:2 15:1 12:1 170:1 171:1 82:4 19:4 172:4 21:4 84:3 76:1 22:1 64:1 108:2 174:1 26:1 195:1 173:1 133:2 28:1 49:1
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	33	William Azevedo	Terapagos Noctowl	12950				papier		2026-12-20T00:48:10.073592+00:00	154:4 116:3 79:3 5:2 114:3 119:2 120:2 117:2 36:1 8:1 143:1 147:1 12:3 113:1 91:1 41:1 42:1 81:1 15:1 17:4 19:4 22:3 18:2 16:2 21:1 121:1 66:1 23:1 110:3 45:4
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	34	Jhonattan Nascimento	Raging Bolt Ogerpon	12951				papier		2026-12-20T00:48:10.073592+00:00	77:4 78:3 8:1 59:1 39:1 134:1 80:4 81:1 12:1 15:1 20:4 19:4 67:3 75:3 82:3 132:3 83:2 22:2 66:1 84:1 108:2 68:2 85:6 51:3 86:3
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	35	Victor Hugo Sampa Hamaguti	Terapagos Noctowl	12952				papier		2026-12-20T00:48:10.073592+00:00	115:4 116:4 79:3 5:2 114:3 117:2 119:1 120:1 8:1 36:1 12:3 41:2 113:1 15:1 81:1 19:4 17:4 16:3 18:3 22:2 130:1 21:1 66:1 193:1 121:1 23:1 109:1 110:3 45:4
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	36	Murilo Mercadante	Regidrago	12953				papier		2026-12-20T00:48:10.073592+00:00	122:3 123:3 78:3 74:1 127:1 8:1 39:1 126:1 125:1 2:1 128:1 165:1 124:1 41:4 12:2 15:2 129:4 19:4 18:4 20:3 63:1 66:1 23:1 130:1 65:1 22:1 27:1 69:1 85:7 28:3
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	37	Flavio Henriques Soares	Raging Bolt Ogerpon	12954				papier		2026-12-20T00:48:10.073592+00:00	78:4 77:4 59:1 131:1 8:1 39:1 80:4 12:1 81:1 15:1 20:4 82:4 19:4 67:3 75:3 83:2 132:2 130:1 66:1 84:1 108:2 68:2 85:6 86:3 51:3
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	39	Adilson Junior	Lost Box Charizard	12955				papier		2026-12-20T00:48:10.073592+00:00	186:4 188:2 187:1 35:1 147:1 125:1 143:1 40:1 8:1 38:1 191:4 15:1 12:1 192:4 83:4 19:4 130:3 23:3 16:3 76:2 22:1 84:1 66:1 21:1 82:1 64:1 25:1 26:1 68:2 29:3 28:2 51:2
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	40	Daniel Balbinot	Regidrago	12956				papier		2026-12-20T00:48:10.073592+00:00	122:3 123:3 78:3 2:2 128:1 124:1 74:1 39:1 125:1 126:1 127:1 8:1 41:4 12:2 15:2 18:4 19:4 20:4 129:4 130:2 66:1 23:1 65:1 27:1 69:1 85:7 28:3
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	41	Lucas Badaracco	Terapagos Noctowl	12957				papier		2026-12-20T00:48:10.073592+00:00	115:3 116:3 79:3 4:1 5:2 114:3 119:2 120:2 117:2 36:1 8:1 39:1 12:3 41:1 81:1 92:1 15:1 17:4 19:4 18:3 22:3 66:1 21:1 23:1 121:1 84:1 16:1 110:4 45:4 47:1
+k	Emergency Jelly	SIT 155	SIT	155	Tool	No	seite
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	42	Gabriel Monzani Tavares	Roaring Moon	12958				papier		2026-12-20T00:48:10.073592+00:00	218:4 219:2 220:1 40:1 74:1 39:1 8:1 59:1 80:4 12:1 15:1 75:4 19:4 20:4 221:4 18:3 132:3 82:2 66:1 84:1 95:1 22:1 257:1 68:4 153:9
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	43	Victor Muñoz	Lugia Archeops	12959				papier		2026-12-20T00:48:10.073592+00:00	30:4 31:3 32:3 33:2 34:2 7:2 35:1 36:1 40:1 177:1 15:3 41:3 12:2 42:1 61:1 113:1 18:4 43:4 211:2 19:2 44:1 47:4 46:4 45:3 49:3 48:1 50:1
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	44	Lucas Pedrosa	Klawf	12960				papier		2026-12-20T00:48:10.073592+00:00	232:4 233:2 234:1 235:1 236:1 8:1 7:1 36:1 39:1 189:1 143:1 11:4 15:3 12:1 41:1 91:1 83:4 75:4 19:4 18:4 22:2 64:1 107:1 238:3 237:3 26:1 145:2 159:1 101:1 45:4
+k	Skwovet	OBF 178	OBF	178	Basic	No	seite
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	45	Alejo Antonio Salvador Iturbe	Snorlax Stall	12961				papier		2026-12-20T00:48:10.073592+00:00	166:4 88:3 89:2 6:2 167:1 178:1 224:1 258:1 11:4 92:3 169:2 168:2 12:1 171:1 170:1 15:1 19:4 21:4 82:3 172:3 84:2 22:1 76:1 64:1 83:1 108:2 173:2 174:1 26:1 145:1 49:3
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	46	Ryan Wesley Da Costa	Charizard Pidgeot	12962				papier		2026-12-20T00:48:10.073592+00:00	155:3 156:1 157:2 119:2 120:2 79:2 4:1 5:1 6:1 8:1 127:1 125:1 7:1 11:4 15:2 12:2 113:1 62:1 16:4 18:4 17:4 21:2 19:2 130:2 22:1 151:1 76:1 95:1 99:2 26:1 158:1 28:5
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	47	Pedro Turra	Dragapult Pidgeot	12963				papier		2026-12-20T00:48:10.073592+00:00	0:4 1:2 2:3 119:2 120:2 6:1 8:1 7:1 147:1 9:1 11:4 12:4 15:2 13:1 19:4 16:4 17:4 18:3 21:2 22:1 20:1 23:1 26:1 99:1 24:1 133:1 159:1 28:3 29:3
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	48	Guilherme Cazzonato	Charizard Pidgeot	12964				papier		2026-12-20T00:48:10.073592+00:00	155:3 156:1 157:2 119:2 120:2 79:2 4:1 5:1 8:1 125:1 7:1 147:1 6:1 127:1 11:4 15:2 12:2 62:1 113:1 17:4 18:4 16:4 130:2 21:2 19:2 76:1 151:1 22:1 158:1 26:1 99:1 159:1 28:5
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	49	Diego Cassiraga	Raging Bolt Ogerpon	12965				papier		2026-12-20T00:48:10.073592+00:00	77:4 78:4 134:1 8:1 39:1 59:1 80:4 12:1 15:1 81:1 20:4 19:4 67:3 132:3 82:3 75:3 22:2 83:2 66:1 84:1 18:1 68:2 85:6 51:3 86:3
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	50	Julio Cesar Crusaro	Charizard Pidgeot	12966				papier		2026-12-20T00:48:10.073592+00:00	155:4 156:1 157:2 119:2 120:2 79:1 4:1 5:1 7:1 6:1 8:1 125:1 214:1 11:4 12:2 15:2 81:1 62:1 113:1 16:4 18:4 17:4 19:2 21:2 130:2 22:1 64:1 76:1 151:1 158:1 26:1 28:5 49:1
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	51	Henrique de Almeida Scabbia	Snorlax Stall	12967				papier		2026-12-20T00:48:10.073592+00:00	166:4 88:3 6:2 167:1 89:1 125:1 11:4 92:3 169:2 168:2 180:1 12:1 15:1 170:1 171:1 82:4 19:4 172:4 21:4 84:3 130:1 64:1 83:1 173:2 108:1 174:1 26:1 27:3 28:2
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	52	Júnio Fernandes	Raging Bolt Ogerpon	12968				papier		2026-12-20T00:48:10.073592+00:00	77:4 78:4 134:1 39:1 59:1 8:1 80:4 81:1 15:1 12:1 20:4 19:4 132:3 82:3 22:2 18:2 66:1 83:1 76:1 67:1 63:1 84:1 108:2 68:3 85:6 51:3 86:3
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	53	Wellington Luis Lins Zoobi Filho	Snorlax Stall	12969				papier		2026-12-20T00:48:10.073592+00:00	166:4 6:2 88:2 167:1 194:1 89:1 11:4 92:3 93:2 169:2 168:2 15:2 226:1 180:1 171:1 170:1 21:4 82:4 19:4 172:4 84:2 83:1 64:1 22:1 108:2 173:1 174:1 26:1 27:1 145:1 49:1 28:1
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	54	Gabriel Isaac Da Silva	Charizard Pidgeot	12970				papier		2026-12-20T00:48:10.073592+00:00	155:3 156:1 157:2 119:2 120:2 79:2 4:1 5:1 7:1 8:1 6:1 125:1 11:4 12:2 15:2 113:1 81:1 62:1 18:4 17:4 16:4 130:2 19:2 21:2 65:1 76:1 22:1 151:1 158:1 26:1 159:1 28:5 49:1
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	55	Bruno Oswaldo Bertozzi Oliveira	Snorlax Stall	12971				papier		2026-12-20T00:48:10.073592+00:00	166:4 6:2 88:2 89:2 167:1 11:4 92:3 168:3 169:2 15:2 171:1 12:1 93:1 170:1 180:1 21:4 172:4 19:4 82:4 84:3 130:1 83:1 64:1 108:2 173:2 174:1 26:1 145:1 49:1
+d	0003	451	Regional Joinville – Limitless	2024-09-28	BRS-SCR	56	Jefferson Souza	Palkia Noctowl	12972				papier		2026-12-20T00:48:10.073592+00:00	55:3 56:3 115:2 116:2 114:2 57:1 58:1 8:1 117:1 59:1 39:1 36:1 61:4 12:3 15:2 18:4 19:4 20:2 164:2 22:2 129:1 23:1 65:1 76:1 64:1 130:1 66:1 110:4 70:7

@@ -1,0 +1,362 @@
+#decklisten-kompakt 1
+S	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	card_name	card_identifier	set_code	set_number	count	type	is_ace_spec	quelle	spielerzahl	druck_quelle	scraped_at
+K	card_name	card_identifier	set_code	set_number	type	is_ace_spec	druck_quelle
+D	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	quelle	spielerzahl	scraped_at
+k	Ralts	ASR 60	ASR	60	Basic	No	seite
+k	Kirlia	SIT 68	SIT	68	Stage 1	No	seite
+k	Gardevoir ex	SVI 86	SVI	86	Stage 2	No	seite
+k	Drifloon	SVI 89	SVI	89	Basic	No	seite
+k	Scream Tail	PAR 86	PAR	86	Basic	No	seite
+k	Munkidori	TWM 95	TWM	95	Basic	No	seite
+k	Klefki	SVI 96	SVI	96	Basic	No	seite
+k	Radiant Greninja	ASR 46	ASR	46	Basic	No	seite
+k	Fezandipiti ex	SFA 38	SFA	38	Basic	No	seite
+k	Iono	PAL 185	PAL	185	Supporter	No	seite
+k	Arven	OBF 186	OBF	186	Supporter	No	seite
+k	Professor's Research	SVI 189	SVI	189	Supporter	No	seite
+k	Boss's Orders	PAL 172	PAL	172	Supporter	No	seite
+k	Professor Turo's Scenario	PAR 171	PAR	171	Supporter	No	seite
+k	Buddy-Buddy Poffin	TEF 144	TEF	144	Item	No	seite
+k	Earthen Vessel	PAR 163	PAR	163	Item	No	seite
+k	Ultra Ball	SVI 196	SVI	196	Item	No	seite
+k	Nest Ball	SVI 181	SVI	181	Item	No	seite
+k	Counter Catcher	PAR 160	PAR	160	Item	No	seite
+k	Super Rod	PAL 188	PAL	188	Item	No	seite
+k	Rare Candy	SVI 191	SVI	191	Item	No	seite
+k	Hisuian Heavy Ball	ASR 146	ASR	146	Item	No	seite
+k	Night Stretcher	SFA 61	SFA	61	Item	No	seite
+k	Secret Box	TWM 163	TWM	163	Item	Yes	seite
+k	Pal Pad	SVI 182	SVI	182	Item	No	seite
+k	Bravery Charm	PAL 173	PAL	173	Tool	No	seite
+k	Technical Machine: Evolution	PAR 178	PAR	178	Tool	No	seite
+k	Pokémon League Headquarters	OBF 192	OBF	192	Stadium	No	seite
+k	Psychic Energy	SVE 5	SVE	5	Basic Energy	No	seite
+k	Darkness Energy	SVE 7	SVE	7	Basic Energy	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	1	Henry Chao	Gardevoir	12721				papier		2026-12-20T00:43:06.396006+00:00	0:4 1:4 2:2 3:1 4:1 5:1 6:1 7:1 8:1 9:4 10:2 11:2 12:1 13:1 14:4 15:3 16:2 17:2 18:2 19:2 20:2 21:1 22:1 23:1 24:1 25:3 26:1 27:1 28:7 29:1
+k	Archeops	SIT 147	SIT	147	Stage 2	No	seite
+k	Lugia V	SIT 138	SIT	138	Basic	No	seite
+k	Lugia VSTAR	SIT 139	SIT	139	VSTAR	No	seite
+k	Minccino	TEF 136	TEF	136	Basic	No	seite
+k	Cinccino	TEF 137	TEF	137	Stage 1	No	seite
+k	Lumineon V	BRS 40	BRS	40	Basic	No	seite
+k	Squawkabilly ex	PAL 169	PAL	169	Basic	No	seite
+k	Wyrdeer V	ASR 134	ASR	134	Basic	No	seite
+k	Iron Hands ex	PAR 70	PAR	70	Basic	No	seite
+k	Bloodmoon Ursaluna ex	TWM 141	TWM	141	Basic	No	seite
+k	Jacq	SVI 175	SVI	175	Supporter	No	seite
+k	Capturing Aroma	SIT 153	SIT	153	Item	No	seite
+k	Mesagoza	SVI 178	SVI	178	Stadium	No	seite
+k	Gift Energy	LOR 171	LOR	171	Special Energy	No	seite
+k	Jet Energy	PAL 190	PAL	190	Special Energy	No	seite
+k	Double Turbo Energy	BRS 151	BRS	151	Special Energy	No	seite
+k	Mist Energy	TEF 161	TEF	161	Special Energy	No	seite
+k	V Guard Energy	SIT 169	SIT	169	Special Energy	No	seite
+k	Legacy Energy	TWM 167	TWM	167	Special Energy	Yes	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	2	Ciaran Farah	Lugia Archeops	13175				papier		2026-12-20T00:43:06.396006+00:00	30:4 31:3 32:3 33:2 34:2 35:2 36:1 37:1 38:1 39:1 11:4 12:4 9:2 40:1 16:4 41:4 17:2 42:2 43:4 44:4 45:4 46:3 47:1 48:1
+k	Roaring Moon ex	PAR 124	PAR	124	Basic	No	seite
+k	Pecharunt ex	SFA 39	SFA	39	Basic	No	seite
+k	Roaring Moon	TEF 109	TEF	109	Basic	No	seite
+k	Mew ex	MEW 151	MEW	151	Basic	No	seite
+k	Iron Bundle	PAR 56	PAR	56	Basic	No	seite
+k	Professor Sada's Vitality	PAR 170	PAR	170	Supporter	No	seite
+k	Judge	SVI 176	SVI	176	Supporter	No	seite
+k	Dark Patch	ASR 139	ASR	139	Item	No	seite
+k	Pokémon Catcher	SVI 187	SVI	187	Item	No	seite
+k	Trekking Shoes	ASR 156	ASR	156	Item	No	seite
+k	Pokégear 3.0	SVI 186	SVI	186	Item	No	seite
+k	Enhanced Hammer	TWM 148	TWM	148	Item	No	seite
+k	Prime Catcher	TEF 157	TEF	157	Item	Yes	seite
+k	PokéStop	PGO 68	PGO	68	Stadium	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	3	Emmet Hurley	Roaring Moon	12723				papier		2026-12-20T00:43:06.396006+00:00	49:3 50:2 51:1 36:1 52:1 8:1 7:1 53:1 54:4 55:2 12:1 16:4 15:4 17:4 56:4 57:3 58:3 59:2 22:2 60:1 24:1 61:1 62:4 29:9
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	4	Steven Varesko	Lugia Archeops	12724				papier		2026-12-20T00:43:06.396006+00:00	30:4 31:3 32:3 33:2 34:2 35:2 53:1 36:1 8:1 39:1 37:1 38:1 12:4 11:3 9:2 40:1 16:4 41:4 17:2 42:2 43:4 44:4 45:4 46:2 47:1 48:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	81	Cobi Kawasaki	Lugia Archeops	12724				papier		2026-12-20T00:43:06.396006+00:00	30:4 31:3 32:3 33:2 34:2 35:2 53:1 36:1 8:1 39:1 37:1 38:1 12:4 11:3 9:2 40:1 16:4 41:4 17:2 42:2 43:4 44:4 45:4 46:2 47:1 48:1
+k	Raikou V	BRS 48	BRS	48	Basic	No	seite
+k	Lightning Energy	SVE 4	SVE	4	Basic Energy	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	5	Rahul Reddy	Lugia Archeops	12220				papier		2026-12-20T00:43:06.396006+00:00	30:4 31:3 32:3 35:2 33:1 34:1 38:1 39:1 37:1 63:1 8:1 36:1 53:1 12:4 11:3 9:2 40:1 16:4 41:4 17:2 15:1 42:2 45:4 43:4 44:4 48:1 46:1 47:1 64:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	100	Tony Quach	Lugia Archeops	12220				papier		2026-12-20T00:43:06.396006+00:00	30:4 31:3 32:3 35:2 33:1 34:1 38:1 39:1 37:1 63:1 8:1 36:1 53:1 12:4 11:3 9:2 40:1 16:4 41:4 17:2 15:1 42:2 45:4 43:4 44:4 48:1 46:1 47:1 64:1
+k	Cornerstone Mask Ogerpon ex	TWM 112	TWM	112	Basic	No	seite
+k	Noibat	PAL 152	PAL	152	Basic	No	seite
+k	Noivern ex	PAL 153	PAL	153	Stage 1	No	seite
+k	Penny	SVI 183	SVI	183	Supporter	No	seite
+k	Colress's Experiment	LOR 155	LOR	155	Supporter	No	seite
+k	Colress's Tenacity	SFA 57	SFA	57	Supporter	No	seite
+k	Scoop Up Cyclone	TWM 162	TWM	162	Item	Yes	seite
+k	Energy Loto	ASR 140	ASR	140	Item	No	seite
+k	Technical Machine: Turbo Energize	PAR 179	PAR	179	Tool	No	seite
+k	Rock Chestplate	SVI 192	SVI	192	Tool	No	seite
+k	Exp. Share	SVI 174	SVI	174	Tool	No	seite
+k	Rescue Board	TEF 159	TEF	159	Tool	No	seite
+k	Town Store	OBF 196	OBF	196	Stadium	No	seite
+k	Artazon	PAL 171	PAL	171	Stadium	No	seite
+k	Fighting Energy	SVE 6	SVE	6	Basic Energy	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	6	Nolan Randall	Ogerpon Noivern	12725				papier		2026-12-20T00:43:06.396006+00:00	65:4 66:3 67:2 10:4 68:3 69:3 9:3 70:2 12:1 16:4 59:4 22:2 17:2 71:1 18:1 72:1 15:1 14:1 73:1 74:1 75:1 76:1 77:1 78:1 79:5 45:4 46:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	21	Dennis Peroff	Ogerpon Noivern	12725				papier		2026-12-20T00:43:06.396006+00:00	65:4 66:3 67:2 10:4 68:3 69:3 9:3 70:2 12:1 16:4 59:4 22:2 17:2 71:1 18:1 72:1 15:1 14:1 73:1 74:1 75:1 76:1 77:1 78:1 79:5 45:4 46:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	42	Bradley Lippert	Ogerpon Noivern	12725				papier		2026-12-20T00:43:06.396006+00:00	65:4 66:3 67:2 10:4 68:3 69:3 9:3 70:2 12:1 16:4 59:4 22:2 17:2 71:1 18:1 72:1 15:1 14:1 73:1 74:1 75:1 76:1 77:1 78:1 79:5 45:4 46:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	49	Eric Aubertin	Ogerpon Noivern	12725				papier		2026-12-20T00:43:06.396006+00:00	65:4 66:3 67:2 10:4 68:3 69:3 9:3 70:2 12:1 16:4 59:4 22:2 17:2 71:1 18:1 72:1 15:1 14:1 73:1 74:1 75:1 76:1 77:1 78:1 79:5 45:4 46:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	58	Jay Cristiano	Ogerpon Noivern	12725				papier		2026-12-20T00:43:06.396006+00:00	65:4 66:3 67:2 10:4 68:3 69:3 9:3 70:2 12:1 16:4 59:4 22:2 17:2 71:1 18:1 72:1 15:1 14:1 73:1 74:1 75:1 76:1 77:1 78:1 79:5 45:4 46:3
+k	Regidrago V	SIT 135	SIT	135	Basic	No	seite
+k	Regidrago VSTAR	SIT 136	SIT	136	VSTAR	No	seite
+k	Teal Mask Ogerpon ex	TWM 25	TWM	25	Basic	No	seite
+k	Dragapult ex	TWM 130	TWM	130	Stage 2	No	seite
+k	Giratina VSTAR	LOR 131	LOR	131	VSTAR	No	seite
+k	Hisuian Goodra VSTAR	LOR 136	LOR	136	VSTAR	No	seite
+k	Kyurem	SFA 47	SFA	47	Basic	No	seite
+k	Radiant Charizard	CRZ 20	CRZ	20	Basic	No	seite
+k	Cleffa	OBF 80	OBF	80	Basic	No	seite
+k	Hawlucha	SVI 118	SVI	118	Basic	No	seite
+k	Energy Switch	SVI 173	SVI	173	Item	No	seite
+k	Switch	SVI 194	SVI	194	Item	No	seite
+k	Collapsed Stadium	BRS 137	BRS	137	Stadium	No	seite
+k	Grass Energy	SVE 1	SVE	1	Basic Energy	No	seite
+k	Fire Energy	SVE 2	SVE	2	Basic Energy	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	7	Rowan Stavenow	Regidrago	12719				papier		2026-12-20T00:43:06.396006+00:00	80:3 81:3 82:3 83:1 84:1 85:1 86:1 52:1 8:1 36:1 87:1 88:1 89:1 53:1 11:4 9:3 12:2 16:4 17:4 15:4 90:4 19:2 61:1 91:1 92:1 93:7 94:3
+k	Superior Energy Retrieval	PAL 189	PAL	189	Item	No	seite
+k	Temple of Sinnoh	ASR 155	ASR	155	Stadium	No	seite
+k	Jamming Tower	TWM 153	TWM	153	Stadium	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	8	Ian Robb	Regidrago	12720				papier		2026-12-20T00:43:06.396006+00:00	80:3 81:3 82:3 83:1 84:1 85:1 86:1 52:1 8:1 36:1 87:1 88:1 89:1 11:4 9:2 12:2 16:4 17:4 15:4 90:4 19:2 95:1 61:1 91:1 96:1 97:1 93:7 94:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	16	Charlie Lockyer	Regidrago	12720				papier		2026-12-20T00:43:06.396006+00:00	80:3 81:3 82:3 83:1 84:1 85:1 86:1 52:1 8:1 36:1 87:1 88:1 89:1 11:4 9:2 12:2 16:4 17:4 15:4 90:4 19:2 95:1 61:1 91:1 96:1 97:1 93:7 94:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	45	Luke Morsa	Regidrago	12720				papier		2026-12-20T00:43:06.396006+00:00	80:3 81:3 82:3 83:1 84:1 85:1 86:1 52:1 8:1 36:1 87:1 88:1 89:1 11:4 9:2 12:2 16:4 17:4 15:4 90:4 19:2 95:1 61:1 91:1 96:1 97:1 93:7 94:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	55	Jake Santiago	Regidrago	12720				papier		2026-12-20T00:43:06.396006+00:00	80:3 81:3 82:3 83:1 84:1 85:1 86:1 52:1 8:1 36:1 87:1 88:1 89:1 11:4 9:2 12:2 16:4 17:4 15:4 90:4 19:2 95:1 61:1 91:1 96:1 97:1 93:7 94:3
+k	Duskull	SFA 18	SFA	18	Basic	No	seite
+k	Dusclops	SFA 19	SFA	19	Stage 1	No	seite
+k	Dusknoir	SFA 20	SFA	20	Stage 2	No	seite
+k	Origin Forme Palkia V	ASR 39	ASR	39	Basic	No	seite
+k	Origin Forme Palkia VSTAR	ASR 40	ASR	40	VSTAR	No	seite
+k	Froakie	OBF 56	OBF	56	Basic	No	seite
+k	Greninja ex	TWM 106	TWM	106	Stage 2	No	seite
+k	Rotom V	LOR 58	LOR	58	Basic	No	seite
+k	Irida	ASR 147	ASR	147	Supporter	No	seite
+k	Lost Vacuum	LOR 162	LOR	162	Item	No	seite
+k	Water Energy	SVE 3	SVE	3	Basic Energy	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	9	Grafton Roll	Palkia Dusknoir	12726				papier		2026-12-20T00:43:06.396006+00:00	98:3 99:1 100:2 101:2 102:2 103:1 104:1 105:1 7:1 36:1 52:1 39:1 8:1 9:4 106:1 16:4 17:4 20:4 22:4 58:3 15:2 18:1 107:1 21:1 14:1 91:1 61:1 62:3 108:7
+k	Snorlax	PGO 55	PGO	55	Basic	No	seite
+k	Mimikyu	PAL 97	PAL	97	Basic	No	seite
+k	Pidgey	OBF 162	OBF	162	Basic	No	seite
+k	Pidgeot ex	OBF 164	OBF	164	Stage 2	No	seite
+k	Luxray V	ASR 50	ASR	50	Basic	No	seite
+k	Wellspring Mask Ogerpon ex	TWM 64	TWM	64	Basic	No	seite
+k	Eri	TEF 146	TEF	146	Supporter	No	seite
+k	Miss Fortune Sisters	LOR 164	LOR	164	Supporter	No	seite
+k	Erika's Invitation	MEW 160	MEW	160	Supporter	No	seite
+k	Cyllene	ASR 138	ASR	138	Supporter	No	seite
+k	Thorton	LOR 167	LOR	167	Supporter	No	seite
+k	Giacomo	PAL 182	PAL	182	Supporter	No	seite
+k	Accompanying Flute	TWM 142	TWM	142	Item	No	seite
+k	Switch Cart	ASR 154	ASR	154	Item	No	seite
+k	Defiance Vest	PAR 162	PAR	162	Tool	No	seite
+k	Forest Seal Stone	SIT 156	SIT	156	Tool	No	seite
+k	Technical Machine: Devolution	PAR 177	PAR	177	Tool	No	seite
+k	Lost City	LOR 161	LOR	161	Stadium	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	10	Jeremy Gibson	Snorlax Pidgeot	12727				papier		2026-12-20T00:43:06.396006+00:00	109:3 110:3 111:1 112:2 113:1 105:1 39:1 65:1 114:1 10:4 68:3 115:2 116:1 12:1 117:1 118:1 119:1 120:1 9:1 18:4 17:4 24:3 20:2 16:1 21:1 59:1 121:1 22:1 122:1 23:1 25:1 123:1 124:1 125:1 78:1 126:1 45:2 46:2
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	35	Liam Halliburton	Snorlax Pidgeot	12727				papier		2026-12-20T00:43:06.396006+00:00	109:3 110:3 111:1 112:2 113:1 105:1 39:1 65:1 114:1 10:4 68:3 115:2 116:1 12:1 117:1 118:1 119:1 120:1 9:1 18:4 17:4 24:3 20:2 16:1 21:1 59:1 121:1 22:1 122:1 23:1 25:1 123:1 124:1 125:1 78:1 126:1 45:2 46:2
+k	Flutter Mane	TEF 78	TEF	78	Basic	No	seite
+k	Carmine	TWM 145	TWM	145	Supporter	No	seite
+k	Serena	SIT 164	SIT	164	Supporter	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	11	Joe Figliano	Lugia Archeops	12728				papier		2026-12-20T00:43:06.396006+00:00	31:4 32:3 30:4 35:2 39:1 53:1 37:1 38:1 127:1 12:4 11:3 9:2 128:1 40:1 129:1 119:1 16:4 41:4 15:1 42:2 44:4 45:4 43:4 47:2 46:2 48:1 64:1
+k	Pidgeot V	LOR 137	LOR	137	Basic	No	seite
+k	Sandshrew	MEW 27	MEW	27	Basic	No	seite
+k	Team Yell's Cheer	BRS 149	BRS	149	Supporter		seite
+k	Handheld Fan	TWM 150	TWM	150	Tool	No	seite
+k	Hero's Cape	TEF 152	TEF	152	Tool	Yes	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	12	Hasan Kunukcu	Snorlax Stall	12729				papier		2026-12-20T00:43:06.396006+00:00	109:3 110:2 105:2 65:2 130:1 39:1 131:1 10:4 68:4 12:2 116:2 115:2 117:1 132:1 118:1 17:4 59:4 18:4 24:3 22:2 121:2 21:1 107:1 25:2 133:1 124:1 134:1 78:1 46:3 44:1
+k	Xerosic's Machinations	SFA 64	SFA	64	Supporter	No	seite
+k	Neutralization Zone	SFA 60	SFA	60	Stadium	Yes	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	13	Maxwell Johnson	Snorlax Stall	12730				papier		2026-12-20T00:43:06.396006+00:00	109:4 65:2 110:2 105:1 130:1 10:4 68:3 115:2 116:2 12:2 9:1 117:1 135:1 132:1 118:1 17:4 121:4 59:4 18:4 24:3 21:1 22:1 133:3 123:1 124:1 25:1 27:2 136:1 46:2
+k	Raging Bolt ex	TEF 123	TEF	123	Basic	No	seite
+k	Sandy Shocks	TEF 98	TEF	98	Basic	No	seite
+k	Energy Retrieval	SVI 171	SVI	171	Item	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	14	George Illidge	Raging Bolt Ogerpon	12731				papier		2026-12-20T00:43:06.396006+00:00	137:4 82:3 36:1 8:1 7:1 138:1 54:4 9:1 12:1 17:4 15:4 58:3 59:3 57:3 139:3 122:2 22:2 61:1 24:1 107:1 25:2 62:2 93:6 64:3 79:3
+k	Great Ball	PAL 183	PAL	183	Item	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	15	DC Devos	Lugia Archeops	12732				papier		2026-12-20T00:43:06.396006+00:00	30:4 31:3 32:3 33:2 34:2 35:2 53:1 36:1 39:1 38:1 37:1 8:1 12:4 11:3 9:2 41:4 16:4 17:2 140:1 42:2 43:4 44:4 45:4 46:2 48:1 47:1
+k	Manaphy	BRS 41	BRS	41	Basic	No	seite
+k	Unfair Stamp	TWM 165	TWM	165	Item	Yes	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	17	Adam Kalamat	Gardevoir	12733				papier		2026-12-20T00:43:06.396006+00:00	0:4 1:4 2:2 5:2 127:1 6:1 4:1 3:1 141:1 7:1 10:4 9:4 13:2 12:1 14:4 16:2 19:2 18:2 15:2 21:1 17:1 142:1 107:1 26:2 125:1 25:1 78:1 96:1 28:7 29:2
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	18	Ryan Ginsburg	Snorlax Stall	12734				papier		2026-12-20T00:43:06.396006+00:00	109:4 105:2 65:2 110:2 130:1 10:4 68:4 115:2 116:2 12:1 9:1 118:1 132:1 117:1 135:1 121:4 59:4 17:4 18:4 24:3 21:1 122:1 19:1 133:2 123:1 124:1 134:1 25:1 78:2 46:1
+k	Great Tusk	TEF 97	TEF	97	Basic	No	seite
+k	Koraidon	TEF 119	TEF	119	Basic	No	seite
+k	Explorer's Guidance	TEF 147	TEF	147	Supporter	No	seite
+k	Ancient Booster Energy Capsule	TEF 140	TEF	140	Tool	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	19	Andrew Kennett	Ancient Box	12735				papier		2026-12-20T00:43:06.396006+00:00	51:4 143:4 144:3 65:2 7:1 54:4 145:4 12:1 68:1 115:1 17:4 15:4 59:4 16:2 19:2 18:2 24:1 23:1 95:1 146:4 62:2 29:6 79:2
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	20	Prin Basser	Raging Bolt Ogerpon	12736				papier		2026-12-20T00:43:06.396006+00:00	137:4 82:3 7:1 8:1 36:1 138:1 127:1 53:1 54:4 9:1 12:1 17:4 15:4 22:3 139:3 59:3 16:2 122:2 57:2 24:2 61:1 62:3 93:6 64:3 79:3
+k	Walking Wake	TWM 63	TWM	63	Basic	No	seite
+k	Cobalion	SIT 126	SIT	126	Basic	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	22	Scotty Chesser	Ancient Box	12737				papier		2026-12-20T00:43:06.396006+00:00	51:4 127:4 147:2 143:1 7:1 148:1 53:1 8:1 50:1 54:4 145:4 12:1 15:4 16:3 17:3 59:3 22:3 18:2 19:1 95:1 24:1 23:1 146:4 62:3 29:6
+k	Canceling Cologne	ASR 136	ASR	136	Item	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	23	Justin Kim	Regidrago	12738				papier		2026-12-20T00:43:06.396006+00:00	80:3 81:3 82:3 83:2 85:1 84:1 86:1 87:1 52:1 36:1 88:1 8:1 11:4 9:3 12:2 16:4 17:4 90:4 15:3 19:2 61:1 91:1 149:1 96:1 97:1 93:7 94:3
+k	Luxurious Cape	PAR 166	PAR	166	Tool	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	24	Ryan Antonucci	Snorlax Stall	12739				papier		2026-12-20T00:43:06.396006+00:00	109:4 65:2 105:2 110:2 130:1 68:4 10:4 116:2 115:2 12:1 132:1 117:1 118:1 9:1 59:4 17:4 18:4 121:4 24:3 122:1 21:1 19:1 133:2 25:1 124:1 134:1 150:1 78:2 46:2
+k	Minccino	BRS 124	BRS	124	Basic	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	25	Shane McManus	Lugia Archeops	12740				papier		2026-12-20T00:43:06.396006+00:00	30:4 31:3 32:3 33:2 151:1 34:3 35:2 127:1 38:1 39:1 12:3 9:2 11:2 128:1 40:1 41:4 16:4 140:2 17:1 42:1 97:1 43:4 44:4 45:3 46:3 47:2 48:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	26	Eder Jarillo Soto	Lugia Archeops	12741				papier		2026-12-20T00:43:06.396006+00:00	31:4 32:3 30:4 33:2 34:2 35:2 127:1 39:1 37:1 38:1 11:3 12:3 9:2 128:1 40:1 16:4 41:4 140:3 97:2 45:4 44:4 43:4 46:2 47:1 48:1
+k	Shuppet	SVI 87	SVI	87	Basic	No	seite
+k	Banette ex	SVI 88	SVI	88	Stage 1	No	seite
+k	Banette	LOR 73	LOR	73	Stage 1	No	seite
+k	Radiant Alakazam	SIT 59	SIT	59	Basic	No	seite
+k	Salvatore	TEF 160	TEF	160	Supporter	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	27	Tyler Mathews	Banette Dusknoir	12742				papier		2026-12-20T00:43:06.396006+00:00	152:4 153:2 154:1 98:3 99:1 100:3 155:1 52:1 35:1 36:1 39:1 9:4 11:2 156:1 22:4 16:4 20:4 17:3 14:3 91:2 19:1 107:1 21:1 15:1 18:1 61:1 62:3 28:5
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	28	Alex Barbosa	Raging Bolt Ogerpon	12218				papier		2026-12-20T00:43:06.396006+00:00	137:4 82:4 36:1 8:1 7:1 138:1 54:4 12:1 9:1 17:4 15:4 58:4 139:3 59:3 57:3 122:2 61:1 24:1 19:1 25:2 62:2 93:6 64:3 79:3
+k	Darkrai V	ASR 98	ASR	98	Basic	No	seite
+k	Darkrai VSTAR	ASR 99	ASR	99	VSTAR	No	seite
+k	Roxanne	ASR 150	ASR	150	Supporter	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	29	Bodhi Robinson	Roaring Moon	12743				papier		2026-12-20T00:43:06.396006+00:00	98:2 100:1 49:2 50:2 157:1 158:1 8:1 35:1 36:1 7:1 53:1 54:4 11:1 159:1 56:4 22:4 58:4 17:4 16:4 15:3 20:2 21:1 122:1 61:1 62:4 29:8
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	30	Kevin Krueger	Ogerpon Noivern	12744				papier		2026-12-20T00:43:06.396006+00:00	65:4 66:3 67:2 88:1 130:1 39:1 10:4 69:3 9:3 68:3 12:2 70:1 59:4 17:4 16:2 18:1 14:1 15:1 72:1 71:1 74:1 73:1 75:1 124:1 76:1 77:1 79:5 45:4 46:2
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	31	Cody Byrd	Lugia Archeops	12745				papier		2026-12-20T00:43:06.396006+00:00	31:4 32:3 30:4 33:2 34:2 35:2 38:1 39:1 37:1 127:1 11:4 12:4 9:2 16:4 41:4 140:2 42:2 45:4 43:4 44:4 46:3 47:1 48:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	32	Samuel Scime	Lugia Archeops	12746				papier		2026-12-20T00:43:06.396006+00:00	31:4 32:3 30:4 33:3 34:3 35:2 36:1 38:1 39:1 12:4 11:3 9:3 128:1 16:4 41:4 140:1 42:1 43:4 46:4 44:4 45:3 48:1 47:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	33	JW Kriewall	Lugia Archeops	12747				papier		2026-12-20T00:43:06.396006+00:00	30:4 31:3 32:3 33:3 34:2 35:2 39:1 37:1 38:1 8:1 12:4 11:3 9:2 40:1 128:1 16:4 41:4 140:1 17:1 42:2 45:4 43:4 44:4 46:2 47:1 48:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	34	Rafal Gladysz	Roaring Moon	12748				papier		2026-12-20T00:43:06.396006+00:00	49:3 51:2 36:2 50:2 7:1 53:1 8:1 54:4 9:2 12:1 56:4 17:4 16:4 15:4 57:4 58:2 22:2 59:2 24:1 61:1 62:4 29:9
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	36	Kenneth Xuan	Snorlax Stall	12749				papier		2026-12-20T00:43:06.396006+00:00	109:4 110:2 65:2 105:2 130:1 10:4 68:4 116:3 115:2 12:2 117:1 9:1 118:1 132:1 17:4 18:4 59:4 121:4 24:2 21:1 122:1 19:1 133:3 25:1 123:1 124:1 134:1 78:1 46:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	37	Austen Vance	Regidrago	12750				papier		2026-12-20T00:43:06.396006+00:00	80:3 81:3 82:3 83:2 88:1 8:1 52:1 36:1 87:1 86:1 85:1 84:1 89:1 11:4 12:2 9:2 16:4 90:4 17:4 15:4 19:2 61:1 91:1 149:1 62:1 93:7 94:3
+k	Klawf	PAR 105	PAR	105	Basic	No	seite
+k	Brute Bonnet	PAR 123	PAR	123	Basic	No	seite
+k	Pecharunt	SVP 149	SVP	149	Basic	No	seite
+k	Radiant Hisuian Sneasler	LOR 123	LOR	123	Basic	No	seite
+k	Hisuian Electrode V	SP 294	SP	294	Basic	No	seite
+k	Binding Mochi	SFA 55	SFA	55	Tool	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	38	Rasmus Tang Christiansen	Klawf	12751				papier		2026-12-20T00:43:06.396006+00:00	160:4 161:2 162:1 163:1 53:1 148:1 164:1 35:1 36:1 8:1 39:1 10:4 12:3 11:1 9:1 70:1 58:4 16:4 17:4 122:3 21:1 23:1 22:1 165:4 146:3 124:1 76:1 78:2 77:1 92:1 45:4
+k	Charmander	PAF 7	PAF	7	Basic	No	seite
+k	Charmander	OBF 26	OBF	26	Basic	No	seite
+k	Charmander	SVP 47	SVP	47	Basic	No	seite
+k	Charmeleon	PAF 8	PAF	8	Stage 1	No	seite
+k	Charizard ex	OBF 125	OBF	125	Stage 2	No	seite
+k	Bidoof	CRZ 111	CRZ	111	Basic	No	seite
+k	Bibarel	BRS 121	BRS	121	Stage 1	No	seite
+k	Entei V	BRS 22	BRS	22	Basic	No	seite
+k	Defiance Band	SVI 169	SVI	169	Tool	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	39	Owen Rhoads	Charizard Pidgeot	12752				papier		2026-12-20T00:43:06.396006+00:00	166:2 167:1 168:1 169:1 170:2 111:2 112:2 171:1 172:1 35:1 8:1 173:1 88:1 87:1 10:4 9:3 13:2 12:2 16:4 20:4 14:4 17:3 19:2 18:1 107:1 22:1 61:1 124:2 174:1 92:1 94:6
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	115	Taylor Johnson	Charizard Pidgeot	12752				papier		2026-12-20T00:43:06.396006+00:00	166:2 167:1 168:1 169:1 170:2 111:2 112:2 171:1 172:1 35:1 8:1 173:1 88:1 87:1 10:4 9:3 13:2 12:2 16:4 20:4 14:4 17:3 19:2 18:1 107:1 22:1 61:1 124:2 174:1 92:1 94:6
+k	Gimmighoul	PAR 88	PAR	88	Basic	No	seite
+k	Gholdengo ex	PAR 139	PAR	139	Stage 1	No	seite
+k	Ciphermaniac's Codebreaking	TEF 145	TEF	145	Supporter	No	seite
+k	Hyper Aroma	TWM 152	TWM	152	Item	Yes	seite
+k	Metal Energy	SVE 8	SVE	8	Basic Energy	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	40	Cameron Kawasaki	Gholdengo	12753				papier		2026-12-20T00:43:06.396006+00:00	175:4 176:4 101:1 102:1 8:1 6:1 7:1 177:3 106:3 12:2 118:1 13:1 95:4 14:4 22:3 15:3 17:3 57:2 178:1 21:1 149:1 91:1 24:1 62:2 108:7 179:4
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	41	Vance Kelley	Regidrago	12754				papier		2026-12-20T00:43:06.396006+00:00	80:3 81:3 82:3 83:2 87:1 89:1 36:1 86:1 85:1 84:1 8:1 88:1 52:1 11:4 12:2 9:2 90:4 15:4 16:4 17:4 19:2 61:1 91:1 96:1 97:1 93:7 94:3
+k	Arceus V	BRS 122	BRS	122	Basic	No	seite
+k	Arceus VSTAR	BRS 123	BRS	123	VSTAR	No	seite
+k	Charcadet	SVI 40	SVI	40	Basic	No	seite
+k	Armarouge	SVI 41	SVI	41	Stage 1	No	seite
+k	Delphox V	LOR 27	LOR	27	Basic	No	seite
+k	Magma Basin	BRS 144	BRS	144	Stadium	No	seite
+k	Luminous Energy	PAL 191	PAL	191	Special Energy	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	43	Carter Malnaik	Arceus Armarouge	12755				papier		2026-12-20T00:43:06.396006+00:00	180:4 181:3 182:2 183:2 87:1 53:1 52:1 184:1 38:1 63:1 8:1 5:1 9:4 11:4 12:2 17:4 16:4 18:2 22:2 21:1 91:1 185:3 94:7 45:3 186:2 48:1 44:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	44	Benjamin Hebert	Gardevoir	12338				papier		2026-12-20T00:43:06.396006+00:00	0:4 1:4 2:2 5:2 4:1 141:1 110:1 7:1 3:1 127:1 10:4 9:4 13:1 12:1 14:4 16:2 18:2 15:2 19:2 21:1 17:1 142:1 60:1 26:2 25:2 125:1 78:2 28:7 29:2
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	46	David Zheng	Charizard Pidgeot	12756				papier		2026-12-20T00:43:06.396006+00:00	166:3 169:1 170:2 111:2 112:2 98:1 99:1 100:1 8:1 105:1 35:1 88:1 87:1 10:3 9:3 12:2 13:1 119:1 14:4 16:4 20:4 17:2 18:2 19:2 21:1 107:1 22:1 142:1 24:1 124:1 174:1 92:1 94:6
+k	Chi-Yu ex	PAL 40	PAL	40	Basic	No	seite
+k	Regieleki	ASR 51	ASR	51	Basic	No	seite
+k	Genesect	SFA 40	SFA	40	Basic	No	seite
+k	Radiant Jirachi	SIT 120	SIT	120	Basic	No	seite
+k	Mawile	LOR 71	LOR	71	Basic	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	47	Tord Reklev	Pidgeot Control	12757				papier		2026-12-20T00:43:06.396006+00:00	110:3 111:2 112:2 66:1 67:1 113:1 187:1 39:1 188:1 105:1 35:1 189:1 190:1 131:1 114:1 191:1 10:4 68:3 13:1 115:1 135:1 12:1 119:1 9:1 17:4 16:4 18:3 24:2 20:2 21:1 25:2 124:1 134:1 78:1 46:3 45:2 94:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	48	Jeremiah Schmutz	Lugia Archeops	12758				papier		2026-12-20T00:43:06.396006+00:00	30:4 31:3 32:3 35:2 33:1 34:1 53:1 36:1 37:1 38:1 114:1 39:1 11:3 12:3 9:2 128:1 106:1 40:1 16:4 41:4 17:2 18:1 42:2 45:4 44:4 43:4 46:2 48:1 47:1
+k	Duskull	BRS 60	BRS	60	Basic	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	50	Connor Chiappetta	Charizard Pidgeot	12759				papier		2026-12-20T00:43:06.396006+00:00	166:3 169:1 170:2 111:2 112:2 192:1 99:1 100:1 87:1 35:1 105:1 173:1 8:1 10:4 9:2 12:2 13:1 119:1 14:4 17:4 16:4 20:4 19:2 107:1 18:1 22:1 61:1 149:1 174:1 124:1 96:1 94:5 45:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	91	Bryan Okrey	Charizard Pidgeot	12759				papier		2026-12-20T00:43:06.396006+00:00	166:3 169:1 170:2 111:2 112:2 192:1 99:1 100:1 87:1 35:1 105:1 173:1 8:1 10:4 9:2 12:2 13:1 119:1 14:4 17:4 16:4 20:4 19:2 107:1 18:1 22:1 61:1 149:1 174:1 124:1 96:1 94:5 45:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	51	May White	Gardevoir	12760				papier		2026-12-20T00:43:06.396006+00:00	0:4 1:4 2:2 5:2 3:1 141:1 7:1 6:1 127:1 4:1 10:4 9:4 13:2 12:1 14:4 18:2 16:2 19:2 15:2 21:1 142:1 17:1 25:2 26:2 125:1 78:2 28:7 29:2
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	52	Henry Thompson	Snorlax Stall	12761				papier		2026-12-20T00:43:06.396006+00:00	109:4 65:2 110:2 105:2 130:1 39:1 68:4 10:4 116:2 115:2 132:1 118:1 135:1 12:1 9:1 18:4 59:4 17:4 121:3 24:3 21:1 122:1 25:2 133:2 124:1 134:1 78:2 46:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	53	Fabrizio Inga Silva	Raging Bolt Ogerpon	12762				papier		2026-12-20T00:43:06.396006+00:00	137:4 82:4 7:1 53:1 8:1 36:1 138:1 54:4 9:1 58:4 17:4 15:4 139:3 59:3 57:3 22:2 122:2 61:1 24:1 16:1 62:2 93:6 79:3 64:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	54	Sanjay Sundararajan	Pidgeot Control	12763				papier		2026-12-20T00:43:06.396006+00:00	111:2 112:2 105:2 110:2 109:2 114:1 65:1 39:1 113:1 189:1 35:1 10:4 68:3 118:2 116:2 115:1 12:1 119:1 9:1 117:1 18:3 16:3 24:3 17:3 20:2 21:1 22:1 14:1 25:2 134:1 124:1 78:1 46:3 45:2 79:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	56	Elsie Croizer	Roaring Moon	12764				papier		2026-12-20T00:43:06.396006+00:00	49:4 36:2 50:2 51:1 8:1 7:1 54:4 55:2 12:1 58:4 56:4 15:4 16:4 17:4 57:4 59:2 24:1 19:1 61:1 62:2 96:2 29:9
+k	Crushing Hammer	SVI 168	SVI	168	Item	No	seite
+k	Beach Court	SVI 167	SVI	167	Stadium	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	57	Shinnosuke Komiya	Pidgeot Control	12765				papier		2026-12-20T00:43:06.396006+00:00	110:3 111:2 112:2 65:2 66:1 67:1 131:1 105:1 191:1 113:1 10:4 68:2 9:2 115:1 119:1 118:1 12:1 117:1 116:1 13:1 17:4 18:3 24:2 20:2 193:2 16:2 14:1 22:1 21:1 25:2 133:1 134:1 124:1 126:1 194:1 46:2 45:2 79:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	59	Tim Tipton	Gardevoir	12766				papier		2026-12-20T00:43:06.396006+00:00	0:4 1:4 2:2 5:2 3:1 7:1 141:1 6:1 127:1 4:1 10:4 9:3 12:1 13:1 14:4 18:2 17:2 16:2 19:2 15:2 21:1 142:1 20:1 25:2 26:2 125:1 78:1 96:1 28:7 29:2
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	60	Cyrus McCane	Snorlax Stall	12767				papier		2026-12-20T00:43:06.396006+00:00	109:4 110:2 105:2 130:1 65:1 188:1 39:1 10:4 68:3 115:2 116:2 12:1 118:1 132:1 9:1 117:1 135:1 17:4 59:4 121:4 18:4 24:2 21:1 22:1 122:1 25:2 124:1 134:1 133:1 78:2 46:2 44:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	61	Zach Cohen	Regidrago	12768				papier		2026-12-20T00:43:06.396006+00:00	80:3 81:3 82:3 83:2 86:1 84:1 88:1 36:1 87:1 89:1 8:1 52:1 11:4 12:2 9:2 16:4 17:4 90:4 15:4 19:2 149:1 91:1 61:1 95:1 97:1 93:7 94:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	62	Brent Tonisson	Charizard Pidgeot	12769				papier		2026-12-20T00:43:06.396006+00:00	166:3 169:1 170:3 111:2 112:2 98:2 99:1 100:1 88:1 8:1 35:1 87:1 105:1 10:4 9:3 12:2 13:1 14:4 20:4 16:4 18:2 19:2 17:2 107:1 22:1 174:1 124:1 134:1 92:1 94:6
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	63	Eric Liu	Lugia Archeops	12770				papier		2026-12-20T00:43:06.396006+00:00	30:4 31:3 32:2 151:2 33:1 34:3 35:2 127:2 38:1 8:1 39:1 9:3 12:3 11:2 40:1 119:1 16:4 41:4 140:2 22:1 97:1 44:4 43:4 46:3 45:3 47:1 48:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	64	Harry Rachel	Roaring Moon	12771				papier		2026-12-20T00:43:06.396006+00:00	49:4 50:2 36:2 51:1 8:1 7:1 54:4 55:1 12:1 15:4 56:4 58:4 57:4 16:4 17:4 59:2 61:1 22:1 122:1 24:1 62:4 29:9
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	65	Isaiah Williams	Regidrago	12772				papier		2026-12-20T00:43:06.396006+00:00	80:3 81:3 82:3 83:2 84:1 8:1 52:1 88:1 87:1 86:1 36:1 11:4 12:2 9:2 90:4 17:4 16:4 15:4 19:2 91:2 61:1 149:1 62:1 96:1 93:7 94:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	66	Michael Bio	Charizard Dusknoir	12773				papier		2026-12-20T00:43:06.396006+00:00	192:3 99:2 100:2 166:3 169:1 170:2 141:1 8:1 52:1 53:1 87:1 36:1 9:4 11:2 20:4 16:4 22:4 14:4 17:3 58:2 19:2 59:1 149:1 18:1 61:1 21:1 62:3 94:4
+k	Slither Wing	SFA 26	SFA	26	Basic	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	67	Matthew Padget	Ancient Box	12774				papier		2026-12-20T00:43:06.396006+00:00	51:4 127:4 49:2 195:1 8:1 7:1 54:4 145:4 9:1 12:1 15:4 17:4 56:4 16:3 22:2 18:2 59:1 24:1 61:1 19:1 146:4 62:2 29:7 79:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	68	Dean Nezam	Regidrago	12775				papier		2026-12-20T00:43:06.396006+00:00	80:3 81:3 82:3 83:2 84:1 86:1 8:1 52:1 36:1 87:1 11:4 9:3 12:2 16:4 17:4 15:4 90:4 22:2 95:1 19:1 149:1 91:1 61:1 93:8 94:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	69	Joseph Hollin	Charizard Pidgeot	12776				papier		2026-12-20T00:43:06.396006+00:00	166:3 169:1 170:3 111:2 112:2 98:1 99:1 100:1 87:1 105:1 35:1 173:1 8:1 10:4 9:3 12:2 13:1 119:1 16:4 20:4 14:4 17:3 19:2 21:1 61:1 22:1 18:1 174:1 124:1 92:1 94:5 45:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	70	Akdiel Flores	Lugia Archeops	12777				papier		2026-12-20T00:43:06.396006+00:00	30:4 31:3 32:3 33:2 151:1 34:3 35:2 38:1 39:1 8:1 11:3 12:3 9:2 129:1 40:1 16:4 41:4 140:2 17:1 42:2 43:4 44:4 45:3 46:3 48:1 47:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	71	Kamal Crooks-Valdez	Regidrago	12778				papier		2026-12-20T00:43:06.396006+00:00	80:3 81:3 82:3 83:2 84:1 86:1 87:1 8:1 88:1 52:1 89:1 36:1 11:3 9:2 12:2 15:4 16:4 17:4 90:4 19:2 149:1 91:1 61:1 22:1 96:1 97:1 93:7 94:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	72	Nickales Vernon	Ancient Box	12779				papier		2026-12-20T00:43:06.396006+00:00	51:4 127:4 147:2 49:1 143:1 50:1 7:1 54:4 145:4 12:1 17:4 15:4 59:3 56:3 16:2 22:2 18:2 23:1 24:1 19:1 95:1 146:4 62:3 29:6
+k	Miraidon ex	SVI 81	SVI	81	Basic	No	seite
+k	Zapdos	PGO 29	PGO	29	Basic	No	seite
+k	Electric Generator	SVI 170	SVI	170	Item	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	73	Tony Herrera	Miraidon	12780				papier		2026-12-20T00:43:06.396006+00:00	196:2 38:2 36:2 63:1 197:1 39:1 53:1 35:1 8:1 7:1 52:1 10:4 12:3 9:1 198:4 17:4 16:4 122:2 61:1 19:1 124:2 25:1 76:1 77:1 64:15 45:2
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	74	Dean Marsh	Charizard Pidgeot	12781				papier		2026-12-20T00:43:06.396006+00:00	166:3 168:1 169:1 170:2 111:2 112:2 98:2 99:1 100:1 105:1 87:1 141:1 35:1 8:1 10:4 12:2 9:2 13:1 159:1 16:4 14:4 20:4 17:3 19:2 18:2 22:1 124:1 174:1 134:1 92:1 94:5 46:1
+k	Roseanne's Backup	BRS 148	BRS	148	Supporter		seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	75	Joseph Nawal	Lugia Archeops	12782				papier		2026-12-20T00:43:06.396006+00:00	30:4 31:3 32:3 151:2 34:2 35:2 53:1 38:1 39:1 37:1 6:1 12:3 11:3 9:2 129:1 128:1 199:1 40:1 41:4 16:4 17:1 140:1 97:1 44:4 45:4 46:3 43:3 48:1 47:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	76	Michael Davidson	Regidrago	12783				papier		2026-12-20T00:43:06.396006+00:00	80:3 81:3 82:3 83:2 8:1 85:1 86:1 84:1 36:1 89:1 88:1 87:1 11:4 9:3 12:2 17:4 16:4 15:4 90:4 19:2 95:1 61:1 18:1 91:1 97:1 93:7 94:2
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	77	Aidan Khus	Arceus Dusknoir	12784				papier		2026-12-20T00:43:06.396006+00:00	98:4 99:1 100:3 180:2 181:2 36:1 35:1 39:1 155:1 8:1 88:1 53:1 11:4 9:2 159:1 16:4 20:4 17:4 22:4 14:3 18:2 61:1 21:1 62:2 45:4 44:3 28:1 108:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	86	Joshua Proehl	Arceus Dusknoir	12784				papier		2026-12-20T00:43:06.396006+00:00	98:4 99:1 100:3 180:2 181:2 36:1 35:1 39:1 155:1 8:1 88:1 53:1 11:4 9:2 159:1 16:4 20:4 17:4 22:4 14:3 18:2 61:1 21:1 62:2 45:4 44:3 28:1 108:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	78	Stephan Blake	Snorlax Stall	12785				papier		2026-12-20T00:43:06.396006+00:00	109:4 105:2 65:2 110:2 187:1 130:1 68:4 10:4 116:3 12:2 115:2 135:1 118:1 117:1 59:4 18:4 121:4 17:4 24:2 19:1 21:1 122:1 133:2 25:2 134:1 124:1 123:1 94:2
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	79	Justin Newdorf	Regidrago	12786				papier		2026-12-20T00:43:06.396006+00:00	80:3 81:3 82:3 83:2 88:1 89:1 84:1 52:1 87:1 85:1 86:1 36:1 8:1 11:4 9:2 12:2 15:4 90:4 17:4 16:4 19:2 61:1 91:1 149:1 96:1 93:7 94:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	106	Lance Bradshaw	Regidrago	12786				papier		2026-12-20T00:43:06.396006+00:00	80:3 81:3 82:3 83:2 88:1 89:1 84:1 52:1 87:1 85:1 86:1 36:1 8:1 11:4 9:2 12:2 15:4 90:4 17:4 16:4 19:2 61:1 91:1 149:1 96:1 93:7 94:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	80	Lucas Xing	Regidrago	12787				papier		2026-12-20T00:43:06.396006+00:00	80:3 81:3 82:3 83:2 86:1 84:1 85:1 88:1 53:1 8:1 87:1 89:1 36:1 52:1 11:4 9:2 12:2 16:4 17:4 90:4 15:3 19:2 91:1 61:1 62:1 97:1 93:7 94:3
+k	Noivern	SIT 133	SIT	133	Stage 1	No	seite
+k	Morty's Conviction	TEF 155	TEF	155	Supporter	No	seite
+k	Patrol Cap	OBF 191	OBF	191	Tool		seite
+k	Community Center	TWM 146	TWM	146	Stadium	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	82	Malcolm Whelan	Ogerpon Noivern	12788				papier		2026-12-20T00:43:06.396006+00:00	110:4 65:2 66:1 67:2 200:1 130:1 105:1 7:1 69:3 68:3 201:2 12:2 119:2 118:1 115:1 17:4 24:3 16:2 58:2 21:1 23:1 22:1 25:3 124:1 202:1 126:2 203:1 46:4 45:3 79:2 28:2
+k	Morpeko	PAR 121	PAR	121	Basic	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	83	Alex Schemanske	Darkrai Dusknoir	12789				papier		2026-12-20T00:43:06.396006+00:00	192:3 100:2 157:2 158:2 49:2 7:1 53:1 50:1 8:1 36:1 35:1 204:1 11:3 54:1 159:1 12:1 56:4 17:4 16:4 22:4 20:3 58:2 15:2 61:1 24:1 62:4 29:7
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	84	Dan Hugar	Ancient Box	12790				papier		2026-12-20T00:43:06.396006+00:00	127:4 51:4 143:3 7:1 53:1 147:1 54:4 145:4 12:1 59:4 17:4 15:4 22:3 18:2 16:2 61:1 95:1 24:1 56:1 19:1 146:4 62:3 29:6
+k	Slither Wing	PAR 107	PAR	107	Basic	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	85	Adrian Monin	Raging Bolt Ogerpon	12791				papier		2026-12-20T00:43:06.396006+00:00	137:4 82:4 7:1 36:1 8:1 205:1 54:4 9:1 12:1 17:4 15:4 59:3 58:3 139:3 57:2 122:2 24:2 22:2 61:1 25:2 62:2 93:6 64:3 79:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	87	Julie Fowlkes	Snorlax Stall	12792				papier		2026-12-20T00:43:06.396006+00:00	109:4 105:2 66:1 67:1 110:1 130:1 65:1 10:4 68:3 12:2 116:2 115:2 132:1 118:1 117:1 9:1 119:1 59:4 121:4 18:4 17:3 24:3 19:1 21:1 16:1 122:1 25:1 124:1 134:1 133:1 150:1 78:1 45:1 46:1 79:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	88	Alex Wood	Charizard Pidgeot	12793				papier		2026-12-20T00:43:06.396006+00:00	166:2 167:1 169:1 170:2 111:2 112:2 98:2 99:1 100:1 8:1 35:1 105:1 173:1 87:1 10:4 9:3 12:2 13:1 119:1 17:4 16:4 20:4 14:3 19:2 22:1 18:1 61:1 124:1 174:1 185:1 92:1 94:5 45:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	89	Jack Moore	Regidrago	12794				papier		2026-12-20T00:43:06.396006+00:00	80:3 81:3 82:3 83:2 84:1 86:1 85:1 52:1 8:1 36:1 87:1 89:1 11:3 9:3 12:2 16:4 17:4 90:4 15:4 19:2 91:1 41:1 61:1 96:1 97:1 93:7 94:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	90	Tyler Unruh	Snorlax Stall	12795				papier		2026-12-20T00:43:06.396006+00:00	109:4 65:2 105:2 110:2 130:1 10:4 68:4 116:2 12:2 115:2 132:1 117:1 118:1 9:1 135:1 17:4 18:4 59:4 121:3 24:3 19:1 122:1 21:1 133:3 25:2 124:1 134:1 78:2
+k	Kieran	TWM 154	TWM	154	Supporter	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	92	Rosh Patel	Ancient Box	12796				papier		2026-12-20T00:43:06.396006+00:00	51:4 127:4 143:2 147:2 7:1 8:1 54:4 145:4 12:1 206:1 15:4 16:3 59:3 17:3 18:2 22:2 23:1 21:1 24:1 95:1 19:1 146:4 62:3 29:7
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	93	Saumit Kukkadapu	Ancient Box	12797				papier		2026-12-20T00:43:06.396006+00:00	127:4 51:4 143:3 7:1 8:1 53:1 145:4 54:4 12:1 15:4 59:4 16:3 17:3 18:2 22:2 107:1 19:1 95:1 24:1 23:1 146:4 62:3 29:7
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	94	Tyler Vencill	Ancient Box	12798				papier		2026-12-20T00:43:06.396006+00:00	51:4 127:4 143:4 8:1 7:1 145:4 54:4 12:1 206:1 59:4 15:4 17:4 16:2 18:2 19:2 95:1 24:1 22:1 23:1 146:4 62:3 29:7
+k	Iron Valiant ex	PAR 89	PAR	89	Basic	No	seite
+k	Bloodmoon Ursaluna	SFA 25	SFA	25	Basic	No	seite
+k	Lana's Aid	TWM 155	TWM	155	Supporter	No	seite
+k	Grant	ASR 144	ASR	144	Supporter		seite
+k	Future Booster Energy Capsule	TEF 149	TEF	149	Tool	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	95	Ed Rickard	Ursaluna Iron Valiant	12799				papier		2026-12-20T00:43:06.396006+00:00	207:4 208:3 8:1 39:1 52:1 36:1 7:1 11:3 209:2 12:1 9:1 210:1 122:4 22:4 17:4 91:4 139:4 15:3 16:3 61:1 211:2 62:2 79:6 44:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	96	Alexander Dokuchaev	Ancient Box	12800				papier		2026-12-20T00:43:06.396006+00:00	51:4 127:4 143:3 147:1 7:1 53:1 54:4 145:4 12:1 59:4 17:4 15:4 18:2 22:2 16:2 23:1 24:1 95:1 19:1 107:1 146:4 62:3 29:7
+k	Iron Thorns ex	TWM 77	TWM	77	Basic	No	seite
+k	Techno Radar	PAR 180	PAR	180	Item	No	seite
+k	Dangerous Laser	SFA 58	SFA	58	Item	Yes	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	97	Aaron Walker	Iron Thorns	12801				papier		2026-12-20T00:43:06.396006+00:00	212:4 10:4 55:4 12:3 68:2 11:2 9:2 193:4 59:4 57:3 107:2 72:2 213:2 214:1 15:1 211:4 73:1 126:3 64:8 45:4
+k	Dreepy	TWM 128	TWM	128	Basic	No	seite
+k	Drakloak	TWM 129	TWM	129	Stage 1	No	seite
+k	Comfey	LOR 79	LOR	79	Basic	No	seite
+k	Cramorant	LOR 50	LOR	50	Basic	No	seite
+k	Sableye	LOR 70	LOR	70	Basic	No	seite
+k	Mirage Gate	LOR 163	LOR	163	Item	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	98	Aaron Arturo Aguirre Osuna	Dragapult LZ Box	12802				papier		2026-12-20T00:43:06.396006+00:00	215:4 216:3 83:2 217:4 218:1 53:1 87:1 219:1 141:1 69:4 9:2 12:1 14:4 122:4 19:3 17:3 220:3 59:2 20:2 91:2 21:1 18:1 61:1 76:1 96:1 78:1 94:3 28:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	99	Grant Monson	Gardevoir	12803				papier		2026-12-20T00:43:06.396006+00:00	0:4 1:4 2:2 5:2 4:1 127:1 3:1 6:1 141:1 7:1 9:4 10:4 12:1 13:1 14:4 16:2 19:2 15:2 18:2 17:2 21:1 142:1 26:2 25:2 125:1 78:1 96:1 28:7 29:2
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	101	William Whaley	Regidrago	12804				papier		2026-12-20T00:43:06.396006+00:00	80:3 81:3 82:3 83:2 84:1 85:1 36:1 52:1 8:1 86:1 87:1 89:1 88:1 11:4 9:2 12:2 16:4 17:4 15:4 90:4 91:1 22:1 19:1 149:1 61:1 96:1 93:7 94:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	102	Gabriel Smart	Ancient Box	12805				papier		2026-12-20T00:43:06.396006+00:00	51:4 127:4 143:2 147:2 53:1 7:1 54:4 145:4 12:1 17:4 59:4 22:4 15:4 18:2 19:1 16:1 24:1 23:1 95:1 146:4 62:4 29:6
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	103	Zachary Trybus	Iron Thorns	12806				papier		2026-12-20T00:43:06.396006+00:00	212:4 10:4 11:3 55:3 12:3 70:2 9:1 68:1 193:4 59:4 57:4 213:2 149:2 15:1 72:1 107:1 61:1 211:3 73:1 125:1 126:3 64:7 45:4
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	104	Kenneth Mauder	Regidrago	12807				papier		2026-12-20T00:43:06.396006+00:00	80:3 81:3 82:3 83:2 84:1 86:1 87:1 88:1 89:1 8:1 52:1 36:1 11:4 9:2 12:2 17:4 16:4 15:4 90:4 19:2 91:1 149:1 61:1 96:1 97:1 93:7 94:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	105	Kenneth Gilman	Regidrago	12808				papier		2026-12-20T00:43:06.396006+00:00	80:3 81:3 82:3 83:2 88:1 89:1 87:1 36:1 52:1 8:1 84:1 85:1 86:1 11:4 9:2 12:2 90:4 17:4 16:4 15:4 19:2 61:1 91:1 22:1 97:1 96:1 93:6 94:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	107	Christian LaBella	Regidrago	12809				papier		2026-12-20T00:43:06.396006+00:00	80:3 81:3 82:3 83:2 52:1 8:1 36:1 84:1 85:1 86:1 88:1 87:1 11:4 9:3 12:2 16:4 17:4 15:4 90:4 19:2 91:1 149:1 61:1 97:1 93:7 94:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	108	Ming Weng	Roaring Moon	12810				papier		2026-12-20T00:43:06.396006+00:00	49:3 50:2 53:1 8:1 52:1 51:1 7:1 36:1 54:4 9:2 12:1 15:4 56:4 17:4 16:4 58:4 57:3 22:2 59:2 61:1 24:1 62:3 96:1 29:9
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	109	Brandon Gilbert	Snorlax Stall	12811				papier		2026-12-20T00:43:06.396006+00:00	109:4 105:2 65:2 110:2 130:1 10:4 68:4 116:3 115:2 12:2 118:1 132:1 117:1 121:4 17:4 59:4 18:4 24:3 21:1 122:1 23:1 22:1 133:3 25:2 124:1 27:2
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	110	Bailey Cleavenger	Raging Bolt Ogerpon	12812				papier		2026-12-20T00:43:06.396006+00:00	137:4 82:4 36:1 7:1 138:1 8:1 54:4 12:1 55:1 15:4 17:4 59:3 57:3 139:3 58:3 122:2 19:1 61:1 22:1 24:1 25:2 62:2 93:6 64:3 79:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	111	Mike Messina	Ancient Box	12813				papier		2026-12-20T00:43:06.396006+00:00	144:4 127:4 51:4 143:1 7:1 145:4 54:4 12:1 59:4 17:4 15:4 16:2 18:2 22:2 19:2 24:1 95:1 23:1 146:4 62:3 29:6 79:1
+k	Choice Belt	PAL 176	PAL	176	Tool	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	112	Colin Alber	Lost Box Charizard	12814				papier		2026-12-20T00:43:06.396006+00:00	217:4 218:2 219:2 141:1 53:1 87:1 39:1 8:1 69:4 12:1 9:1 159:1 17:4 91:4 122:4 14:3 220:3 19:3 18:2 107:2 21:1 59:1 23:1 221:1 174:1 76:1 125:1 78:1 185:1 94:3 28:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	113	Jerrick Gumila	Ancient Box	12815				papier		2026-12-20T00:43:06.396006+00:00	51:4 127:4 143:3 53:1 7:1 54:4 145:4 12:1 59:4 15:4 17:4 16:2 18:2 22:2 24:2 19:1 95:1 21:1 23:1 146:4 62:3 29:7
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	114	Tiger Hickman	Charizard Pidgeot	12816				papier		2026-12-20T00:43:06.396006+00:00	166:2 168:1 169:1 170:2 111:2 112:2 192:1 99:1 127:1 35:1 8:1 87:1 50:1 105:1 10:4 12:2 9:2 11:1 119:1 13:1 20:4 16:4 14:4 19:2 18:2 17:2 142:1 107:1 21:1 165:2 124:1 92:1 94:5 46:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	116	Gwen Tran	Roaring Moon	12239				papier		2026-12-20T00:43:06.396006+00:00	49:4 50:2 36:2 51:1 8:1 7:1 54:4 55:2 12:1 56:4 15:4 17:4 16:4 58:4 57:4 59:2 61:1 22:1 24:1 62:4 29:9
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	117	Andres David Torres	Roaring Moon	12817				papier		2026-12-20T00:43:06.396006+00:00	51:3 49:3 50:2 36:2 7:1 8:1 54:4 12:1 55:1 17:4 15:4 16:4 56:4 58:4 57:4 59:2 22:2 142:1 24:1 62:4 29:8
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	118	Brock Davis	Charizard Pidgeot	12818				papier		2026-12-20T00:43:06.396006+00:00	166:3 169:1 170:3 111:2 112:2 98:1 99:1 100:1 173:1 8:1 35:1 105:1 88:1 87:1 10:4 12:2 9:2 13:1 119:1 14:4 16:4 20:4 18:2 19:2 17:2 24:1 22:1 174:1 124:1 134:1 92:1 94:6
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	119	Jose Luis Sanchez	Raging Bolt Ogerpon	12819				papier		2026-12-20T00:43:06.396006+00:00	137:4 82:3 53:1 7:1 36:1 138:1 8:1 54:4 9:2 12:1 17:4 15:4 16:3 59:3 122:2 57:2 139:2 61:1 95:1 24:1 22:1 25:2 62:2 93:7 64:3 79:3
+k	Spiritomb	PAL 89	PAL	89	Basic	No	seite
+k	Hassel	TWM 151	TWM	151	Supporter	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	120	Landen Kaetler	Lost Box Charizard	12820				papier		2026-12-20T00:43:06.396006+00:00	217:4 219:2 141:2 222:1 5:1 148:1 218:1 87:1 69:4 223:1 159:1 17:4 122:4 14:3 91:3 220:3 19:3 107:2 18:2 59:2 21:1 22:1 24:1 61:1 174:1 76:1 125:1 77:1 28:3 94:2 29:2
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	121	Kellan Jarvis	Raging Bolt Ogerpon	12821				papier		2026-12-20T00:43:06.396006+00:00	137:4 82:3 127:1 8:1 36:1 53:1 7:1 54:4 12:1 9:1 59:4 58:4 17:4 15:4 139:3 122:2 57:2 61:1 19:1 24:1 107:1 22:1 62:2 93:6 64:3 79:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	122	Kristopher Kemp	Regidrago	12822				papier		2026-12-20T00:43:06.396006+00:00	80:3 81:3 82:3 83:2 84:1 36:1 89:1 87:1 8:1 86:1 52:1 85:1 88:1 11:4 9:3 12:2 17:4 90:4 16:4 15:3 91:1 149:1 95:1 19:1 22:1 61:1 97:1 93:7 94:2
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	123	Matthew Dennery	Raging Bolt Ogerpon	12823				papier		2026-12-20T00:43:06.396006+00:00	82:4 137:3 8:1 36:1 138:1 7:1 54:4 12:1 9:1 17:4 58:4 15:4 59:3 57:2 16:2 122:2 139:2 61:1 107:1 24:1 19:1 25:2 62:2 93:6 64:3 79:3
+k	Frigibax	PAL 57	PAL	57	Basic	No	seite
+k	Frigibax	PAF 17	PAF	17	Basic	No	seite
+k	Baxcalibur	PAL 60	PAL	60	Stage 2	No	seite
+k	Chien-Pao ex	PAL 61	PAL	61	Basic	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	124	Stephen Hernandez	Chien-Pao Baxcalibur	12824				papier		2026-12-20T00:43:06.396006+00:00	224:2 225:1 226:2 171:2 172:2 227:2 101:1 102:1 7:1 38:1 53:1 8:1 106:4 177:2 9:1 17:4 16:4 95:4 14:4 20:3 19:2 15:1 21:1 61:1 22:1 62:2 108:8 64:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	125	Qifei Fu	Lugia Archeops	12825				papier		2026-12-20T00:43:06.396006+00:00	31:4 32:3 30:4 33:2 34:2 35:2 39:1 38:1 127:1 8:1 36:1 53:1 12:4 11:2 9:2 128:1 16:4 41:4 140:2 17:2 43:4 44:4 46:3 45:3 47:1 48:1
+k	Gallade	ASR 62	ASR	62	Stage 2	No	seite
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	126	Ari Spruill	Gardevoir	12826				papier		2026-12-20T00:43:06.396006+00:00	0:4 1:4 2:2 228:1 5:3 127:2 4:1 6:1 141:1 10:4 9:4 13:2 12:1 14:4 15:3 19:2 16:2 18:2 17:1 26:2 125:1 134:1 78:2 28:7 29:3
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	127	Renjie Ye	Lugia Archeops	12827				papier		2026-12-20T00:43:06.396006+00:00	31:4 32:3 30:4 33:2 34:2 35:2 38:1 39:1 8:1 127:1 36:1 12:3 11:2 9:2 128:1 40:1 129:1 41:4 16:4 140:2 42:1 97:1 44:4 43:4 46:3 45:3 48:1 47:1
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	128	Matthew Ellison	Ancient Box	12828				papier		2026-12-20T00:43:06.396006+00:00	51:4 127:4 147:2 53:1 143:1 7:1 145:4 54:4 11:1 15:4 59:4 17:4 16:3 22:3 18:2 19:1 95:1 24:1 61:1 146:4 62:3 29:7
+d	0001	449	Regional Baltimore, MD – Limitless	2024-09-14	BRS-SFA	129	Thomas Deemter	Charizard Pidgeot	12829				papier		2026-12-20T00:43:06.396006+00:00	166:2 167:1 169:1 170:2 111:2 112:2 171:1 172:1 141:1 88:1 35:1 87:1 105:1 8:1 10:4 12:3 9:2 13:2 119:1 16:4 14:4 20:4 17:3 19:2 18:1 21:1 149:1 134:1 124:1 174:1 92:1 94:5 45:1

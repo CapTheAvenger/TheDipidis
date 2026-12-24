@@ -401,7 +401,7 @@ jobs:
       # Major."
       #
       # WARUM HIER UND NICHT ALS COMMIT: die Quelle
-      # data/tournament_decklists_per_player_*.csv (seit SC-45 Auszuege je
+      # data/tournament_decklists_per_player_*.txt (seit SC-45 Auszuege je
       # Format und Monat; 04.11.2026 zusammen 99,5 MiB, 470.777 Zeilen —
       # der Monolith lag ueber GitHubs 100-MiB-Grenze) ist zu gross fuer
       # den Browser. posts/index.html laeuft im Browser, oft am

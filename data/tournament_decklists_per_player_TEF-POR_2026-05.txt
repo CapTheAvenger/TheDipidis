@@ -1,0 +1,819 @@
+#decklisten-kompakt 1
+S	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	card_name	card_identifier	set_code	set_number	count	type	is_ace_spec	quelle	spielerzahl	druck_quelle	scraped_at
+K	card_name	card_identifier	set_code	set_number	type	is_ace_spec	druck_quelle
+D	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	quelle	spielerzahl	scraped_at
+k	Buneary	PFL 83	PFL	83	Basic	No	seite
+k	Mega Lopunny ex	PFL 84	PFL	84	Stage 1	No	seite
+k	Dunsparce	TEF 128	TEF	128	Basic	No	seite
+k	Dunsparce	JTG 120	JTG	120	Basic	No	seite
+k	Dudunsparce	TEF 129	TEF	129	Stage 1	No	seite
+k	Fan Rotom	SCR 118	SCR	118	Basic	No	seite
+k	Abra	TWM 80	TWM	80	Basic	No	seite
+k	Moltres	PFL 14	PFL	14	Basic	No	seite
+k	Hilda	WHT 84	WHT	84	Supporter	No	seite
+k	Wally's Compassion	MEG 132	MEG	132	Supporter	No	seite
+k	Boss's Orders	MEG 114	MEG	114	Supporter	No	seite
+k	Lillie's Determination	MEG 119	MEG	119	Supporter	No	seite
+k	Pokégear 3.0	SVI 186	SVI	186	Item	No	seite
+k	Ultra Ball	MEG 131	MEG	131	Item	No	seite
+k	Poké Pad	POR 81	POR	81	Item	No	seite
+k	Buddy-Buddy Poffin	TEF 144	TEF	144	Item	No	seite
+k	Air Balloon	ASC 181	ASC	181	Tool	No	seite
+k	Battle Cage	PFL 85	PFL	85	Stadium	No	seite
+k	Mist Energy	TEF 161	TEF	161	Special Energy	No	seite
+k	Fire Energy	MEE 10	MEE	10	Basic Energy	No	seite
+k	Enriching Energy	SSP 191	SSP	191	Special Energy	Yes	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	1	Miloslav Posledni	Lopunny Dudunsparce	26823	15	1	2	papier		2026-12-19T21:51:52.838708+00:00	0:3 1:3 2:2 3:2 4:3 5:1 6:1 7:1 8:4 9:4 10:4 11:3 12:4 13:4 14:4 15:3 16:3 17:3 18:4 19:3 20:1
+k	Dreepy	TWM 128	TWM	128	Basic	No	seite
+k	Drakloak	TWM 129	TWM	129	Stage 1	No	seite
+k	Dragapult ex	TWM 130	TWM	130	Stage 2	No	seite
+k	Munkidori	TWM 95	TWM	95	Basic	No	seite
+k	Meowth ex	POR 62	POR	62	Basic	No	seite
+k	Fezandipiti ex	ASC 142	ASC	142	Basic	No	seite
+k	Budew	ASC 16	ASC	16	Basic	No	seite
+k	Crispin	SCR 133	SCR	133	Supporter	No	seite
+k	Judge	POR 76	POR	76	Supporter	No	seite
+k	Crushing Hammer	POR 71	POR	71	Item	No	seite
+k	Night Stretcher	ASC 196	ASC	196	Item	No	seite
+k	Unfair Stamp	TWM 165	TWM	165	Item	Yes	seite
+k	Risky Ruins	MEG 127	MEG	127	Stadium	No	seite
+k	Psychic Energy	MEE 13	MEE	13	Basic Energy	No	seite
+k	Darkness Energy	MEE 15	MEE	15	Basic Energy	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	2	Hasan Kunukcu	Dragapult	26507	14	3	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 3:1 4:1 25:1 26:1 27:1 11:4 28:3 10:3 29:1 14:4 15:4 13:4 30:4 31:2 32:1 33:2 34:4 19:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	23	Yoann Barszezak	Dragapult	26507	10	2	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 3:1 4:1 25:1 26:1 27:1 11:4 28:3 10:3 29:1 14:4 15:4 13:4 30:4 31:2 32:1 33:2 34:4 19:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	74	Samuel Scime	Dragapult	26507	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 3:1 4:1 25:1 26:1 27:1 11:4 28:3 10:3 29:1 14:4 15:4 13:4 30:4 31:2 32:1 33:2 34:4 19:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	149	Flavien Duquesne	Dragapult	26507	8	3	3	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 3:1 4:1 25:1 26:1 27:1 11:4 28:3 10:3 29:1 14:4 15:4 13:4 30:4 31:2 32:1 33:2 34:4 19:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	150	Max Van Leeuwen	Dragapult	26507	8	3	3	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 3:1 4:1 25:1 26:1 27:1 11:4 28:3 10:3 29:1 14:4 15:4 13:4 30:4 31:2 32:1 33:2 34:4 19:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	151	Kamil Colatosti	Dragapult	26507	8	3	3	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 3:1 4:1 25:1 26:1 27:1 11:4 28:3 10:3 29:1 14:4 15:4 13:4 30:4 31:2 32:1 33:2 34:4 19:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	199	Idan Polak‬‏	Dragapult	26507	7	3	4	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 3:1 4:1 25:1 26:1 27:1 11:4 28:3 10:3 29:1 14:4 15:4 13:4 30:4 31:2 32:1 33:2 34:4 19:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	334	Yonathan Nachmias	Dragapult	26507	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 3:1 4:1 25:1 26:1 27:1 11:4 28:3 10:3 29:1 14:4 15:4 13:4 30:4 31:2 32:1 33:2 34:4 19:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	352	Bas Juffer	Dragapult	26507	6	6	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 3:1 4:1 25:1 26:1 27:1 11:4 28:3 10:3 29:1 14:4 15:4 13:4 30:4 31:2 32:1 33:2 34:4 19:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	368	Declan Woolley	Dragapult	26507	5	5	4	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 3:1 4:1 25:1 26:1 27:1 11:4 28:3 10:3 29:1 14:4 15:4 13:4 30:4 31:2 32:1 33:2 34:4 19:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	392	Ashley Richards	Dragapult	26507	5	5	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 3:1 4:1 25:1 26:1 27:1 11:4 28:3 10:3 29:1 14:4 15:4 13:4 30:4 31:2 32:1 33:2 34:4 19:3 35:3
+k	Yveltal	MEG 88	MEG	88	Basic	No	seite
+k	Team Rocket's Watchtower	DRI 180	DRI	180	Stadium	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	3	Kim Pobega	Dragapult	26827	13	1	3	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 26:1 25:1 36:1 27:1 11:4 10:4 28:3 29:2 15:4 14:4 30:4 13:3 31:3 32:1 37:2 34:3 19:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	31	Mattia Lorusso	Dragapult	26827	10	3	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 26:1 25:1 36:1 27:1 11:4 10:4 28:3 29:2 15:4 14:4 30:4 13:3 31:3 32:1 37:2 34:3 19:3 35:3
+k	Team Rocket's Murkrow	DRI 127	DRI	127	Basic	No	seite
+k	Team Rocket's Honchkrow	ASC 127	ASC	127	Stage 1	No	seite
+k	Team Rocket's Porygon	DRI 153	DRI	153	Basic	No	seite
+k	Team Rocket's Porygon2	DRI 154	DRI	154	Stage 1	No	seite
+k	Team Rocket's Articuno	DRI 51	DRI	51	Basic	No	seite
+k	Team Rocket's Ariana	DRI 171	DRI	171	Supporter	No	seite
+k	Team Rocket's Archer	DRI 170	DRI	170	Supporter	No	seite
+k	Team Rocket's Giovanni	DRI 174	DRI	174	Supporter	No	seite
+k	Team Rocket's Proton	DRI 177	DRI	177	Supporter	No	seite
+k	Team Rocket's Petrel	DRI 176	DRI	176	Supporter	No	seite
+k	Team Rocket's Transceiver	DRI 178	DRI	178	Item	No	seite
+k	Roto-Stick	PRE 127	PRE	127	Item	No	seite
+k	Miracle Headset	SSP 183	SSP	183	Item	Yes	seite
+k	Team Rocket's Factory	DRI 173	DRI	173	Stadium	No	seite
+k	Team Rocket's Energy	DRI 182	DRI	182	Special Energy	No	seite
+k	Ignition Energy	WHT 86	WHT	86	Special Energy	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	4	Joshua Vanoverschelde	Rocket's Honchkrow	26267	13	2	2	papier		2026-12-19T21:51:52.838708+00:00	38:4 39:3 40:2 41:1 42:2 43:4 44:4 45:4 46:4 47:4 14:4 48:4 49:4 31:3 13:1 50:1 51:3 52:4 53:4
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	58	Julian Selimi	Rocket's Honchkrow	26267	9	2	3	papier		2026-12-19T21:51:52.838708+00:00	38:4 39:3 40:2 41:1 42:2 43:4 44:4 45:4 46:4 47:4 14:4 48:4 49:4 31:3 13:1 50:1 51:3 52:4 53:4
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	99	Gabriele Ferrera	Rocket's Honchkrow	26267	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	38:4 39:3 40:2 41:1 42:2 43:4 44:4 45:4 46:4 47:4 14:4 48:4 49:4 31:3 13:1 50:1 51:3 52:4 53:4
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	342	Florian Devos	Rocket's Honchkrow	26267	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	38:4 39:3 40:2 41:1 42:2 43:4 44:4 45:4 46:4 47:4 14:4 48:4 49:4 31:3 13:1 50:1 51:3 52:4 53:4
+k	Bloodmoon Ursaluna ex	TWM 141	TWM	141	Basic	No	seite
+k	Latias ex	SSP 76	SSP	76	Basic	No	seite
+k	Chien-Pao	SSP 56	SSP	56	Basic	No	seite
+k	Rare Candy	MEG 125	MEG	125	Item	No	seite
+k	Area Zero Underdepths	SCR 131	SCR	131	Stadium	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	5	Edwyn Mesman	Dragapult	26825	12	2	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 25:2 27:1 26:1 54:1 55:1 56:1 11:4 10:4 28:3 15:4 14:4 13:4 57:3 31:2 32:1 58:2 34:4 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	173	Jory Koot	Dragapult	26825	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 25:2 27:1 26:1 54:1 55:1 56:1 11:4 10:4 28:3 15:4 14:4 13:4 57:3 31:2 32:1 58:2 34:4 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	204	Francesco Colucci	Dragapult	26825	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 25:2 27:1 26:1 54:1 55:1 56:1 11:4 10:4 28:3 15:4 14:4 13:4 57:3 31:2 32:1 58:2 34:4 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	6	Jari Bonsee	Dragapult	26824	12	2	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 3:1 4:1 25:1 26:1 27:1 36:1 11:4 28:3 10:3 29:1 14:4 15:4 13:4 30:4 31:2 32:1 33:2 34:3 19:3 35:3
+k	Duskull	PRE 35	PRE	35	Basic	No	seite
+k	Dusclops	PRE 36	PRE	36	Stage 1	No	seite
+k	Dusknoir	PRE 37	PRE	37	Stage 2	No	seite
+k	Rosa's Encouragement	POR 84	POR	84	Supporter	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	7	Luke Burke	Dragapult Dusknoir	26828	12	3	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 59:2 60:1 61:1 27:2 24:2 26:1 25:1 11:4 10:3 28:2 29:1 62:1 15:4 13:4 14:4 31:2 57:2 32:1 37:2 34:4 19:3 35:2
+k	Mega Kangaskhan ex	MEG 104	MEG	104	Basic	No	seite
+k	Teal Mask Ogerpon ex	TWM 25	TWM	25	Basic	No	seite
+k	Wellspring Mask Ogerpon ex	TWM 64	TWM	64	Basic	No	seite
+k	Lillie's Clefairy ex	JTG 56	JTG	56	Basic	No	seite
+k	Iron Leaves ex	TEF 25	TEF	25	Basic	No	seite
+k	Passimian	SSP 111	SSP	111	Basic	No	seite
+k	Cyrano	SSP 170	SSP	170	Supporter	No	seite
+k	Ciphermaniac's Codebreaking	TEF 145	TEF	145	Supporter	No	seite
+k	Brock's Scouting	JTG 146	JTG	146	Supporter	No	seite
+k	Energy Switch	MEG 115	MEG	115	Item	No	seite
+k	Tool Scrapper	ASC 212	ASC	212	Item	No	seite
+k	Lillie's Pearl	JTG 151	JTG	151	Tool	No	seite
+k	Grass Energy	MEE 9	MEE	9	Basic Energy	No	seite
+k	Prism Energy	ASC 216	ASC	216	Special Energy	No	seite
+k	Water Energy	MEE 11	MEE	11	Basic Energy	No	seite
+k	Fighting Energy	MEE 14	MEE	14	Basic Energy	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	8	Fabio Battistella	Basic Box	26826	12	3	1	papier		2026-12-19T21:51:52.838708+00:00	25:3 63:2 64:2 65:2 66:2 55:2 26:1 67:1 68:1 7:1 56:1 28:4 69:3 10:3 70:2 71:1 72:4 13:4 31:2 73:1 32:1 74:2 58:3 75:5 76:3 34:2 77:1 78:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	9	Ted Tobyn	Dragapult	26829	11	3	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 3:1 4:1 25:1 7:1 27:1 26:1 11:4 28:3 10:3 29:1 13:4 15:4 30:4 14:4 31:2 32:1 33:2 19:4 34:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	46	Gabriel Smart	Dragapult	26829	10	3	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 3:1 4:1 25:1 7:1 27:1 26:1 11:4 28:3 10:3 29:1 13:4 15:4 30:4 14:4 31:2 32:1 33:2 19:4 34:3 35:2
+k	Snorunt	ASC 46	ASC	46	Basic	No	seite
+k	Froslass	TWM 53	TWM	53	Stage 1	No	seite
+k	Paldean Tauros	SSP 18	SSP	18	Basic	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	10	Maciej Chojnacki	Dragapult	26830	11	3	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 27:2 24:2 79:1 80:1 81:1 7:1 66:1 55:1 26:1 25:1 54:1 11:4 10:3 28:2 15:4 14:4 13:4 31:2 32:1 33:3 35:3 19:3 34:3
+k	N's Zorua	JTG 97	JTG	97	Basic	No	seite
+k	N's Zoroark ex	JTG 98	JTG	98	Stage 1	No	seite
+k	N's Zekrom	ASC 155	ASC	155	Basic	No	seite
+k	Pecharunt ex	SFA 39	SFA	39	Basic	No	seite
+k	N's Darumaka	JTG 26	JTG	26	Basic	No	seite
+k	N's Darmanitan	JTG 27	JTG	27	Stage 1	No	seite
+k	Black Belt's Training	JTG 143	JTG	143	Supporter	No	seite
+k	N's PP Up	JTG 153	JTG	153	Item	No	seite
+k	Secret Box	TWM 163	TWM	163	Item	Yes	seite
+k	Binding Mochi	PRE 95	PRE	95	Tool	No	seite
+k	Lumiose City	POR 77	POR	77	Stadium	No	seite
+k	N's Castle	JTG 152	JTG	152	Stadium	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	11	Hermanni Hietalahti	N's Zoroark	26831	11	3	1	papier		2026-12-19T21:51:52.838708+00:00	82:4 83:4 84:2 85:2 86:1 87:1 36:1 24:1 26:1 11:4 10:4 69:3 88:2 15:4 14:4 89:4 13:2 31:2 73:1 90:1 91:2 92:1 93:1 35:8
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	157	Konsta Kallama	N's Zoroark	26831	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	82:4 83:4 84:2 85:2 86:1 87:1 36:1 24:1 26:1 11:4 10:4 69:3 88:2 15:4 14:4 89:4 13:2 31:2 73:1 90:1 91:2 92:1 93:1 35:8
+k	Abra	MEG 54	MEG	54	Basic	No	seite
+k	Kadabra	MEG 55	MEG	55	Stage 1	No	seite
+k	Alakazam	MEG 56	MEG	56	Stage 2	No	seite
+k	Shaymin	DRI 10	DRI	10	Basic	No	seite
+k	Dedenne	SSP 87	SSP	87	Basic	No	seite
+k	Genesect	SFA 40	SFA	40	Basic	No	seite
+k	Dawn	PFL 87	PFL	87	Supporter	No	seite
+k	Lana's Aid	TWM 155	TWM	155	Supporter	No	seite
+k	Enhanced Hammer	TWM 148	TWM	148	Item	No	seite
+k	Sacred Ash	DRI 168	DRI	168	Item	No	seite
+k	Handheld Fan	TWM 150	TWM	150	Tool	No	seite
+k	Lucky Helmet	TWM 158	TWM	158	Tool	No	seite
+k	Telepathic Psychic Energy	POR 88	POR	88	Special Energy	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	12	Joris van Dijk	Alakazam Dudunsparce	26832	11	3	0	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:4 96:3 3:2 2:1 4:3 97:1 98:1 99:1 26:1 100:4 8:4 10:3 101:1 15:4 14:4 57:3 102:2 31:1 103:1 104:2 105:1 17:3 106:4 34:1 20:1
+k	Cynthia's Roselia	DRI 7	DRI	7	Basic	No	seite
+k	Cynthia's Roserade	DRI 8	DRI	8	Stage 1	No	seite
+k	Cynthia's Gible	DRI 102	DRI	102	Basic	No	seite
+k	Cynthia's Gabite	DRI 103	DRI	103	Stage 1	No	seite
+k	Cynthia's Garchomp ex	DRI 104	DRI	104	Stage 2	No	seite
+k	Cynthia's Spiritomb	DRI 129	DRI	129	Basic	No	seite
+k	Fighting Gong	MEG 116	MEG	116	Item	No	seite
+k	Premium Power Pro	MEG 124	MEG	124	Item	No	seite
+k	Switch	MEG 130	MEG	130	Item	No	seite
+k	Cynthia's Power Weight	DRI 162	DRI	162	Tool	No	seite
+k	Rocky Fighting Energy	POR 87	POR	87	Special Energy	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	13	Constantin Geisbüsch	Cynthia's Garchomp	26833	11	3	0	papier		2026-12-19T21:51:52.838708+00:00	107:4 108:3 109:4 110:4 111:3 112:1 11:4 10:4 47:2 15:4 14:4 113:3 12:2 114:2 57:1 32:1 31:1 115:1 116:4 117:4 78:4
+k	Froakie	TWM 56	TWM	56	Basic	No	seite
+k	Frogadier	TWM 57	TWM	57	Stage 1	No	seite
+k	Greninja ex	TWM 106	TWM	106	Stage 2	No	seite
+k	Mega Froslass ex	ASC 47	ASC	47	Stage 1	No	seite
+k	Glalie	TWM 52	TWM	52	Stage 1	No	seite
+k	Colress's Tenacity	SFA 57	SFA	57	Supporter	No	seite
+k	Surfer	SSP 187	SSP	187	Supporter	No	seite
+k	Gravity Mountain	SSP 177	SSP	177	Stadium	No	seite
+k	Grand Tree	SCR 136	SCR	136	Stadium	Yes	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	14	Niklas Leitz	Greninja	26834	11	3	0	papier		2026-12-19T21:51:52.838708+00:00	118:3 119:2 120:2 59:2 60:2 61:2 79:2 121:1 122:1 25:2 26:1 55:1 27:1 11:4 8:2 123:2 10:2 124:1 29:1 15:4 13:4 14:3 57:3 31:1 125:1 126:1 77:6 53:3
+k	Dudunsparce ex	JTG 121	JTG	121	Stage 1	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	15	Oscar Madsen	Dragapult Dudunsparce	26835	10	2	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 3:2 4:2 127:1 24:2 26:1 25:1 27:1 7:1 11:4 10:3 28:3 29:1 14:4 15:4 13:4 31:2 32:1 33:2 19:4 35:3 34:3
+k	Applin	TWM 17	TWM	17	Basic	No	seite
+k	Dipplin	TWM 18	TWM	18	Stage 1	No	seite
+k	Hydrapple ex	SCR 14	SCR	14	Stage 2	No	seite
+k	Chikorita	MEG 8	MEG	8	Basic	No	seite
+k	Bayleef	MEG 9	MEG	9	Stage 1	No	seite
+k	Meganium	MEG 10	MEG	10	Stage 2	No	seite
+k	Celebi	MEG 12	MEG	12	Basic	No	seite
+k	Tapu Bulu	SFA 6	SFA	6	Basic	No	seite
+k	Briar	SCR 132	SCR	132	Supporter	No	seite
+k	Bug Catching Set	TWM 143	TWM	143	Item	No	seite
+k	Forest of Vitality	MEG 117	MEG	117	Stadium	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	16	Fabian Kern	Hydrapple	26836	10	2	2	papier		2026-12-19T21:51:52.838708+00:00	64:4 128:2 129:2 130:2 131:2 132:2 133:2 134:1 25:1 135:1 26:1 11:4 100:2 10:2 136:1 101:1 137:4 13:4 14:2 31:1 32:1 138:4 75:14
+k	Raging Bolt ex	TEF 123	TEF	123	Basic	No	seite
+k	Glass Trumpet	SCR 135	SCR	135	Item	No	seite
+k	Lightning Energy	MEE 12	MEE	12	Basic Energy	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	17	Christian Fontenot	Raging Bolt Ogerpon	26533	10	2	2	papier		2026-12-19T21:51:52.838708+00:00	63:3 64:3 25:3 55:2 139:2 56:1 68:1 66:1 65:1 26:1 28:4 10:2 69:2 70:1 11:1 13:4 72:4 31:2 140:2 32:1 58:4 75:8 34:2 141:2 78:2 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	45	Simon Fritz	Raging Bolt Ogerpon	26533	10	3	1	papier		2026-12-19T21:51:52.838708+00:00	63:3 64:3 25:3 55:2 139:2 56:1 68:1 66:1 65:1 26:1 28:4 10:2 69:2 70:1 11:1 13:4 72:4 31:2 140:2 32:1 58:4 75:8 34:2 141:2 78:2 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	78	Niklaus Christen	Raging Bolt Ogerpon	26533	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	63:3 64:3 25:3 55:2 139:2 56:1 68:1 66:1 65:1 26:1 28:4 10:2 69:2 70:1 11:1 13:4 72:4 31:2 140:2 32:1 58:4 75:8 34:2 141:2 78:2 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	79	Youri Van Der Lans	Raging Bolt Ogerpon	26533	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	63:3 64:3 25:3 55:2 139:2 56:1 68:1 66:1 65:1 26:1 28:4 10:2 69:2 70:1 11:1 13:4 72:4 31:2 140:2 32:1 58:4 75:8 34:2 141:2 78:2 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	86	Fabrizio Tallone	Raging Bolt Ogerpon	26533	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	63:3 64:3 25:3 55:2 139:2 56:1 68:1 66:1 65:1 26:1 28:4 10:2 69:2 70:1 11:1 13:4 72:4 31:2 140:2 32:1 58:4 75:8 34:2 141:2 78:2 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	106	Nathan Doyle	Raging Bolt Ogerpon	26533	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	63:3 64:3 25:3 55:2 139:2 56:1 68:1 66:1 65:1 26:1 28:4 10:2 69:2 70:1 11:1 13:4 72:4 31:2 140:2 32:1 58:4 75:8 34:2 141:2 78:2 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	176	Nino Anderluh	Raging Bolt Ogerpon	26533	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	63:3 64:3 25:3 55:2 139:2 56:1 68:1 66:1 65:1 26:1 28:4 10:2 69:2 70:1 11:1 13:4 72:4 31:2 140:2 32:1 58:4 75:8 34:2 141:2 78:2 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	190	Mattia Giuseppe Gambino	Raging Bolt Ogerpon	26533	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	63:3 64:3 25:3 55:2 139:2 56:1 68:1 66:1 65:1 26:1 28:4 10:2 69:2 70:1 11:1 13:4 72:4 31:2 140:2 32:1 58:4 75:8 34:2 141:2 78:2 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	214	Albert Hadacek	Raging Bolt Ogerpon	26533	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	63:3 64:3 25:3 55:2 139:2 56:1 68:1 66:1 65:1 26:1 28:4 10:2 69:2 70:1 11:1 13:4 72:4 31:2 140:2 32:1 58:4 75:8 34:2 141:2 78:2 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	216	Nathan Hargreaves	Raging Bolt Ogerpon	26533	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	63:3 64:3 25:3 55:2 139:2 56:1 68:1 66:1 65:1 26:1 28:4 10:2 69:2 70:1 11:1 13:4 72:4 31:2 140:2 32:1 58:4 75:8 34:2 141:2 78:2 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	228	Tiago Figueira	Raging Bolt Ogerpon	26533	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	63:3 64:3 25:3 55:2 139:2 56:1 68:1 66:1 65:1 26:1 28:4 10:2 69:2 70:1 11:1 13:4 72:4 31:2 140:2 32:1 58:4 75:8 34:2 141:2 78:2 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	247	Christoph Kochseder	Raging Bolt Ogerpon	26533	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	63:3 64:3 25:3 55:2 139:2 56:1 68:1 66:1 65:1 26:1 28:4 10:2 69:2 70:1 11:1 13:4 72:4 31:2 140:2 32:1 58:4 75:8 34:2 141:2 78:2 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	269	Samuele Roma	Raging Bolt Ogerpon	26533	7	4	3	papier		2026-12-19T21:51:52.838708+00:00	63:3 64:3 25:3 55:2 139:2 56:1 68:1 66:1 65:1 26:1 28:4 10:2 69:2 70:1 11:1 13:4 72:4 31:2 140:2 32:1 58:4 75:8 34:2 141:2 78:2 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	273	Hamid Azmani	Raging Bolt Ogerpon	26533	7	4	3	papier		2026-12-19T21:51:52.838708+00:00	63:3 64:3 25:3 55:2 139:2 56:1 68:1 66:1 65:1 26:1 28:4 10:2 69:2 70:1 11:1 13:4 72:4 31:2 140:2 32:1 58:4 75:8 34:2 141:2 78:2 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	18	Lennart Omerovic	Raging Bolt Ogerpon	26837	10	2	2	papier		2026-12-19T21:51:52.838708+00:00	63:4 64:3 25:3 55:2 139:2 26:1 68:1 67:1 56:1 65:1 66:1 28:4 10:2 70:1 11:1 69:1 72:4 13:4 140:2 31:2 32:1 58:4 75:7 34:2 141:2 78:2 77:1
+k	Torchic	DRI 40	DRI	40	Basic	No	seite
+k	Combusken	DRI 41	DRI	41	Stage 1	No	seite
+k	Blaziken ex	JTG 24	JTG	24	Stage 2	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	19	Matteo Fellico	Dragapult Blaziken	26838	10	2	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 142:2 143:1 144:2 24:2 66:1 25:1 26:1 27:1 7:1 11:4 10:3 28:2 100:1 15:4 13:4 14:4 57:3 31:2 32:1 33:1 37:1 19:3 34:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	127	Vincenzo Cipolla	Dragapult Blaziken	26838	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 142:2 143:1 144:2 24:2 66:1 25:1 26:1 27:1 7:1 11:4 10:3 28:2 100:1 15:4 13:4 14:4 57:3 31:2 32:1 33:1 37:1 19:3 34:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	168	Alessandro Bax	Dragapult Blaziken	26838	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 142:2 143:1 144:2 24:2 66:1 25:1 26:1 27:1 7:1 11:4 10:3 28:2 100:1 15:4 13:4 14:4 57:3 31:2 32:1 33:1 37:1 19:3 34:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	20	Carsten Ebertz	Dragapult Dudunsparce	26839	10	2	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 3:2 4:1 127:1 24:2 25:1 26:1 27:1 11:4 10:3 28:3 29:1 15:4 14:4 13:4 30:4 31:2 32:1 33:2 19:3 34:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	29	Jaden Berberich	Dragapult Dudunsparce	26839	10	3	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 3:2 4:1 127:1 24:2 25:1 26:1 27:1 11:4 10:3 28:3 29:1 15:4 14:4 13:4 30:4 31:2 32:1 33:2 19:3 34:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	62	Clark Pacheco	Dragapult Dudunsparce	26839	10	4	0	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 3:2 4:1 127:1 24:2 25:1 26:1 27:1 11:4 10:3 28:3 29:1 15:4 14:4 13:4 30:4 31:2 32:1 33:2 19:3 34:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	90	Joah Wiegner	Dragapult Dudunsparce	26839	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 3:2 4:1 127:1 24:2 25:1 26:1 27:1 11:4 10:3 28:3 29:1 15:4 14:4 13:4 30:4 31:2 32:1 33:2 19:3 34:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	186	Mustaf Ibishi	Dragapult Dudunsparce	26839	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 3:2 4:1 127:1 24:2 25:1 26:1 27:1 11:4 10:3 28:3 29:1 15:4 14:4 13:4 30:4 31:2 32:1 33:2 19:3 34:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	196	Vincent Fatunz	Dragapult Dudunsparce	26839	7	3	4	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 3:2 4:1 127:1 24:2 25:1 26:1 27:1 11:4 10:3 28:3 29:1 15:4 14:4 13:4 30:4 31:2 32:1 33:2 19:3 34:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	268	Marcel Czarnowski	Dragapult Dudunsparce	26839	7	4	3	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 3:2 4:1 127:1 24:2 25:1 26:1 27:1 11:4 10:3 28:3 29:1 15:4 14:4 13:4 30:4 31:2 32:1 33:2 19:3 34:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	305	Mahdi Eftekhari	Dragapult Dudunsparce	26839	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 3:2 4:1 127:1 24:2 25:1 26:1 27:1 11:4 10:3 28:3 29:1 15:4 14:4 13:4 30:4 31:2 32:1 33:2 19:3 34:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	343	Oliver Friedrich	Dragapult Dudunsparce	26839	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 3:2 4:1 127:1 24:2 25:1 26:1 27:1 11:4 10:3 28:3 29:1 15:4 14:4 13:4 30:4 31:2 32:1 33:2 19:3 34:3 35:3
+k	Psyduck	ASC 39	ASC	39	Basic	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	21	Rebecca Van Der Lee	Alakazam Dudunsparce	26840	10	2	2	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:4 96:3 3:3 4:3 97:1 26:1 99:1 145:1 8:4 10:3 100:3 101:1 14:4 15:4 102:3 57:3 31:1 103:1 104:3 17:3 106:4 34:1 20:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	222	Friedrich Illbruck	Alakazam Dudunsparce	26840	7	3	4	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:4 96:3 3:3 4:3 97:1 26:1 99:1 145:1 8:4 10:3 100:3 101:1 14:4 15:4 102:3 57:3 31:1 103:1 104:3 17:3 106:4 34:1 20:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	361	Jordan Rickett	Alakazam Dudunsparce	26840	5	4	5	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:4 96:3 3:3 4:3 97:1 26:1 99:1 145:1 8:4 10:3 100:3 101:1 14:4 15:4 102:3 57:3 31:1 103:1 104:3 17:3 106:4 34:1 20:1
+k	Team Rocket's Tarountula	DRI 19	DRI	19	Basic	No	seite
+k	Team Rocket's Spidops	DRI 20	DRI	20	Stage 1	No	seite
+k	Team Rocket's Mewtwo ex	DRI 81	DRI	81	Basic	No	seite
+k	Team Rocket's Mimikyu	DRI 87	DRI	87	Basic	No	seite
+k	Team Rocket's Wobbuffet	DRI 82	DRI	82	Basic	No	seite
+k	Team Rocket's Kangaskhan ex	ASC 162	ASC	162	Basic	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	22	Jasper Van Der Meulen	Rocket's Mewtwo	26841	10	2	2	papier		2026-12-19T21:51:52.838708+00:00	146:4 147:4 148:2 42:2 149:1 150:1 151:1 66:1 45:4 43:3 46:3 11:3 44:1 48:4 13:4 103:1 137:1 31:1 72:1 90:1 105:2 104:2 51:2 75:6 52:4 34:1
+k	Iron Crown ex	TEF 81	TEF	81	Basic	No	seite
+k	Frillish	WHT 44	WHT	44	Basic	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	24	Hugo De Torres	Clefairy Ogerpon	26842	10	2	2	papier		2026-12-19T21:51:52.838708+00:00	64:3 25:3 63:3 66:3 55:2 68:1 26:1 67:1 152:1 56:1 153:1 145:1 28:3 10:3 11:1 69:1 70:1 71:1 13:4 72:4 31:2 32:1 74:3 58:3 75:5 34:3 106:3 78:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	25	Nicolas Darge	Alakazam Dudunsparce	26843	10	2	2	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:4 96:3 3:3 4:3 99:1 97:1 145:1 26:1 8:4 100:4 10:2 101:1 15:4 14:4 57:3 102:3 31:1 103:1 104:3 17:3 106:4 34:1 20:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	72	Nerses Fatunz	Alakazam Dudunsparce	26843	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:4 96:3 3:3 4:3 99:1 97:1 145:1 26:1 8:4 100:4 10:2 101:1 15:4 14:4 57:3 102:3 31:1 103:1 104:3 17:3 106:4 34:1 20:1
+k	Mega Diancie ex	PFL 41	PFL	41	Basic	No	seite
+k	Flutter Mane	TEF 78	TEF	78	Basic	No	seite
+k	Wondrous Patch	PFL 94	PFL	94	Item	No	seite
+k	Powerglass	SFA 63	SFA	63	Tool	No	seite
+k	Mystery Garden	MEG 122	MEG	122	Stadium	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	26	Jimmy Wuyts	Diancie Dusknoir	26844	10	2	2	papier		2026-12-19T21:51:52.838708+00:00	59:3 60:2 61:2 154:3 66:2 55:1 25:1 155:1 11:4 29:4 10:3 13:4 156:4 14:2 31:2 57:2 90:1 157:2 74:1 158:4 34:8 106:4
+k	Nighttime Mine	ASC 197	ASC	197	Stadium	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	27	Leo Meyer	Alakazam Dudunsparce	26845	10	2	2	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:3 96:3 3:3 4:3 26:1 99:1 145:1 8:4 100:4 10:3 101:1 14:4 15:4 57:4 30:3 31:1 103:1 104:2 16:1 159:3 106:4 20:1 34:1
+k	Staryu	POR 20	POR	20	Basic	No	seite
+k	Mega Starmie ex	POR 21	POR	21	Stage 1	No	seite
+k	Legacy Energy	TWM 167	TWM	167	Special Energy	Yes	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	28	Ville Koponen	Starmie Froslass	26846	10	2	2	papier		2026-12-19T21:51:52.838708+00:00	79:3 121:2 80:2 24:3 3:2 4:2 160:2 161:2 25:1 8:4 11:4 10:3 28:2 9:1 14:4 15:4 13:4 31:1 105:2 33:3 35:4 77:4 162:1
+k	Jamming Tower	TWM 153	TWM	153	Stadium	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	30	Alberto Conti	Dragapult Dusknoir	26847	10	3	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 59:2 60:1 61:1 25:2 24:1 26:1 27:1 11:4 10:3 28:2 62:1 100:1 15:4 13:4 14:4 31:3 57:3 32:1 163:1 37:1 19:3 34:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	32	Christian D'Onofrio	Dragapult Blaziken	26848	10	3	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 142:2 143:1 144:2 24:2 25:1 66:1 7:1 27:1 26:1 11:4 10:3 28:2 100:1 15:4 14:4 13:4 57:3 31:2 32:1 33:1 58:1 34:3 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	33	Owyn Kamerman	Lopunny Dudunsparce	26849	10	3	1	papier		2026-12-19T21:51:52.838708+00:00	0:3 1:3 2:2 3:1 4:3 5:1 6:1 7:1 11:4 8:4 9:4 10:4 12:4 13:4 14:4 15:3 16:3 17:2 159:1 18:4 19:3 20:1
+k	Grookey	TWM 14	TWM	14	Basic	No	seite
+k	Thwackey	TWM 15	TWM	15	Stage 1	No	seite
+k	Rellor	TEF 23	TEF	23	Basic	No	seite
+k	Rabsca	TEF 24	TEF	24	Stage 1	No	seite
+k	Goldeen	TWM 44	TWM	44	Basic	No	seite
+k	Kieran	TWM 154	TWM	154	Supporter	No	seite
+k	Brave Bangle	WHT 80	WHT	80	Tool	No	seite
+k	Festival Grounds	TWM 149	TWM	149	Stadium	No	seite
+k	Growing Grass Energy	POR 86	POR	86	Special Energy	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	34	Caroline Ferino	Festival Lead	26850	10	3	1	papier		2026-12-19T21:51:52.838708+00:00	128:4 129:4 164:4 165:4 166:1 167:1 168:1 97:1 145:1 11:4 10:2 88:2 100:1 101:1 169:1 15:4 14:4 137:3 31:2 115:1 90:1 170:2 16:2 171:4 75:4 172:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	35	Kian Blount	Dragapult Blaziken	26851	10	3	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 142:2 143:1 144:2 24:2 27:1 97:1 66:1 26:1 25:1 11:4 10:3 100:1 28:1 47:1 29:1 15:4 14:4 13:4 57:2 31:2 32:1 58:2 19:3 34:3 35:2
+k	Chi-Yu	TWM 39	TWM	39	Basic	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	36	Reuben Davidson	Dragapult Blaziken	26852	10	3	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 142:2 143:1 144:2 24:2 173:1 25:1 26:1 66:1 27:1 11:4 10:3 28:2 100:1 29:1 15:4 13:4 14:4 57:2 31:2 32:1 33:1 58:1 34:3 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	37	Atilla Gedik	Dragapult Dudunsparce	26508	10	3	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 3:2 4:2 127:1 24:2 25:1 26:1 27:1 11:4 28:3 10:3 29:1 13:4 14:4 15:4 57:2 31:2 32:1 33:2 19:3 34:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	128	Carlos Alejandro Altamirano	Dragapult Dudunsparce	26508	8	2	4	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 3:2 4:2 127:1 24:2 25:1 26:1 27:1 11:4 28:3 10:3 29:1 13:4 14:4 15:4 57:2 31:2 32:1 33:2 19:3 34:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	165	Baran Güntekin	Dragapult Dudunsparce	26508	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 3:2 4:2 127:1 24:2 25:1 26:1 27:1 11:4 28:3 10:3 29:1 13:4 14:4 15:4 57:2 31:2 32:1 33:2 19:3 34:3 35:3
+k	Ethan's Cyndaquil	DRI 32	DRI	32	Basic	No	seite
+k	Ethan's Quilava	DRI 33	DRI	33	Stage 1	No	seite
+k	Ethan's Typhlosion	DRI 34	DRI	34	Stage 2	No	seite
+k	Victini	SSP 21	SSP	21	Basic	No	seite
+k	Ethan's Adventure	DRI 165	DRI	165	Supporter	No	seite
+k	Harlequin	WHT 83	WHT	83	Supporter	No	seite
+k	Redeemable Ticket	JTG 156	JTG	156	Item	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	38	Yasmin Kiss	Ethan's Typhlosion	26853	10	3	1	papier		2026-12-19T21:51:52.838708+00:00	174:4 175:4 176:3 21:3 22:3 177:2 26:1 97:1 178:4 11:3 10:2 179:1 169:1 14:4 13:4 15:3 31:3 57:2 180:1 90:1 103:1 170:2 17:2 19:5
+k	Rillaboom	TWM 16	TWM	16	Stage 2	No	seite
+k	Applin	TWM 126	TWM	126	Basic	No	seite
+k	Seaking	PRE 21	PRE	21	Stage 1	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	39	Viktor Fehér	Festival Lead	26854	10	3	1	papier		2026-12-19T21:51:52.838708+00:00	164:4 165:3 181:1 128:3 182:1 129:3 166:1 167:1 168:1 183:1 97:1 145:1 11:4 10:2 169:2 101:1 100:1 88:1 14:4 15:4 137:3 31:2 73:1 115:1 32:1 170:2 16:1 171:4 75:4 172:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	40	Richard Herrmann	Greninja	26855	10	3	1	papier		2026-12-19T21:51:52.838708+00:00	118:3 119:2 120:2 59:2 60:2 61:2 79:2 122:1 121:1 55:1 25:1 26:1 27:1 11:4 10:3 8:2 123:2 15:4 14:3 57:3 31:2 13:2 73:1 103:1 115:1 16:1 37:1 126:1 77:5 53:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	41	Aarni Karjala	Dragapult Dusknoir	26856	10	3	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 59:2 60:2 61:1 24:2 25:2 27:1 7:1 26:1 11:4 10:3 28:2 62:1 29:1 13:4 15:4 14:4 31:3 32:1 33:2 19:3 34:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	42	Josh Bond	Dragapult Dusknoir	26857	10	3	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 59:2 60:1 61:1 24:2 25:2 26:1 27:1 11:4 10:3 28:2 62:1 29:1 100:1 15:4 14:4 13:4 31:2 57:2 32:1 37:1 33:1 34:3 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	43	Benjamin Pham	Hydrapple	26858	10	3	1	papier		2026-12-19T21:51:52.838708+00:00	64:4 128:2 129:2 130:2 131:2 132:2 133:2 134:2 135:1 25:1 26:1 11:4 100:2 10:2 29:1 101:1 137:4 13:4 32:1 31:1 138:4 75:15
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	44	Leon Rehberg	Raging Bolt Ogerpon	26859	10	3	1	papier		2026-12-19T21:51:52.838708+00:00	63:4 64:3 25:3 139:2 55:2 65:1 66:1 26:1 67:1 56:1 68:1 28:4 10:2 70:1 11:1 69:1 13:4 72:4 31:2 140:2 32:1 58:3 75:8 34:2 78:2 141:2 77:1
+k	Mega Audino ex	ASC 172	ASC	172	Basic	No	seite
+k	Xerosic's Machinations	SFA 64	SFA	64	Supporter	No	seite
+k	Energy Retrieval	SVI 171	SVI	171	Item	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	47	Tobias Niedziella	Raging Bolt Ogerpon	26860	10	3	1	papier		2026-12-19T21:51:52.838708+00:00	63:3 25:3 64:3 139:2 55:2 184:1 65:1 67:1 66:1 26:1 68:1 56:1 28:4 10:2 69:1 11:1 185:1 70:1 13:4 72:4 140:2 186:1 31:1 32:1 58:3 75:8 78:2 141:2 34:1 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	48	Keno Mandrysch	Basic Box	26861	10	3	1	papier		2026-12-19T21:51:52.838708+00:00	63:3 25:3 66:2 55:2 64:2 26:1 68:1 7:1 65:1 145:1 56:1 67:1 54:1 28:4 10:3 69:2 70:2 71:1 13:4 72:4 31:2 73:1 32:1 58:3 75:5 76:2 77:2 34:2 78:1 19:1
+k	Larry's Skill	PRE 115	PRE	115	Supporter	No	seite
+k	Neo Upper Energy	TEF 162	TEF	162	Special Energy	Yes	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	49	Fiete Diekamp	Cynthia's Garchomp	26862	10	3	1	papier		2026-12-19T21:51:52.838708+00:00	107:4 108:4 109:4 110:4 111:3 112:1 11:4 10:4 8:2 187:1 15:4 14:4 113:3 114:2 12:2 31:1 115:1 116:4 117:4 78:3 188:1
+k	Applin	SCR 12	SCR	12	Basic	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	50	Emanuele Conti	Festival Lead	26863	10	3	1	papier		2026-12-19T21:51:52.838708+00:00	164:4 165:4 189:3 182:1 129:3 168:2 183:1 166:1 167:1 97:1 11:4 10:3 101:1 169:1 100:1 88:1 15:4 14:4 137:3 90:1 103:1 31:1 115:1 170:2 16:1 171:4 138:1 75:5
+k	Bayleef	ASC 9	ASC	9	Stage 1	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	51	Nikolaj Busow	Hydrapple	26864	9	1	4	papier		2026-12-19T21:51:52.838708+00:00	64:4 131:2 190:2 133:2 128:2 129:2 130:2 25:2 134:2 26:1 135:1 11:4 10:1 101:1 100:1 47:1 13:4 137:4 14:2 90:1 186:1 16:2 138:3 75:13
+k	Explorer's Guidance	TEF 147	TEF	147	Supporter	No	seite
+k	Maximum Belt	TEF 154	TEF	154	Tool	Yes	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	52	Juho Kallama	Rocket's Mewtwo	26865	10	3	1	papier		2026-12-19T21:51:52.838708+00:00	146:4 147:4 148:2 149:2 42:2 66:1 11:3 191:3 43:3 45:3 46:2 47:1 48:4 13:4 31:3 137:2 72:1 105:2 192:1 51:2 75:6 52:4 34:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	53	Keito Arai	Dragapult	26866	10	4	0	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 3:1 127:1 4:1 26:1 25:1 27:1 11:4 28:3 10:3 15:4 13:4 14:4 30:3 31:2 57:2 32:1 33:2 34:3 35:3 19:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	54	Ashley Baldry	Dragapult Blaziken	26867	10	4	0	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 142:3 143:1 144:2 24:2 27:1 66:1 26:1 11:4 10:3 100:2 29:1 28:1 13:4 14:4 15:4 57:3 31:2 32:1 37:1 33:1 19:3 34:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	55	Bert Wolters	Dragapult	26868	10	4	0	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 160:3 161:2 24:2 25:1 26:1 11:4 8:4 28:3 10:3 13:4 15:4 14:4 31:2 16:1 33:2 34:3 19:2 35:2 77:1 53:1 162:1
+k	Riolu	PRE 50	PRE	50	Basic	No	seite
+k	Riolu	MEG 76	MEG	76	Basic	No	seite
+k	Mega Lucario ex	MEG 77	MEG	77	Stage 1	No	seite
+k	Solrock	MEG 75	MEG	75	Basic	No	seite
+k	Lunatone	MEG 74	MEG	74	Basic	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	56	Malthe Kusk Lauritsen	Mega Lucario	26869	10	4	0	papier		2026-12-19T21:51:52.838708+00:00	193:3 194:1 195:3 3:3 4:2 127:1 196:2 197:2 11:4 10:4 8:3 113:4 14:4 114:4 13:2 15:2 125:2 163:1 78:8 117:4 162:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	98	Nicolai Stiborg	Mega Lucario	26869	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	193:3 194:1 195:3 3:3 4:2 127:1 196:2 197:2 11:4 10:4 8:3 113:4 14:4 114:4 13:2 15:2 125:2 163:1 78:8 117:4 162:1
+k	Maractus	JTG 8	JTG	8	Basic	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	57	Brando Longino	Dragapult	26272	9	2	3	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 0:1 1:1 27:1 66:1 55:1 26:1 198:1 7:1 25:1 11:4 10:3 28:2 62:1 185:1 15:4 14:4 13:4 31:2 32:1 37:1 58:1 33:1 34:3 19:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	59	Daniel Jiménez	Dragapult Dusknoir	26870	9	2	3	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 59:2 60:1 61:2 24:2 25:2 27:1 26:1 11:4 10:2 28:2 62:1 100:1 15:4 14:4 13:4 57:3 31:2 32:1 33:2 34:3 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	60	Xem Vermeij	Alakazam Dudunsparce	26871	9	2	3	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:4 96:3 3:3 4:3 99:1 97:1 145:1 98:1 26:1 8:4 100:3 10:3 101:1 15:4 14:4 57:3 102:2 31:1 103:1 104:3 17:3 106:4 20:1 34:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	61	Ciaran Farah	Dragapult Dusknoir	26872	9	2	3	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 59:2 60:2 61:1 24:2 26:1 25:1 27:1 11:4 10:3 28:2 100:2 62:1 29:1 13:4 15:4 14:4 31:2 32:1 37:2 33:1 34:3 19:3 35:2
+k	Riolu	SCR 81	SCR	81	Basic	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	63	Rasmus Wagner	Mega Lucario	26873	10	4	0	papier		2026-12-19T21:51:52.838708+00:00	193:2 199:1 194:1 195:3 3:3 4:2 127:1 197:2 196:2 10:4 11:4 8:3 114:4 14:4 113:4 15:2 13:2 73:1 192:1 125:2 78:8 117:4
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	241	Malthe Bogø	Mega Lucario	26873	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	193:2 199:1 194:1 195:3 3:3 4:2 127:1 197:2 196:2 10:4 11:4 8:3 114:4 14:4 113:4 15:2 13:2 73:1 192:1 125:2 78:8 117:4
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	254	Vincent Marcus Munk	Mega Lucario	26873	8	6	0	papier		2026-12-19T21:51:52.838708+00:00	193:2 199:1 194:1 195:3 3:3 4:2 127:1 197:2 196:2 10:4 11:4 8:3 114:4 14:4 113:4 15:2 13:2 73:1 192:1 125:2 78:8 117:4
+k	Salvatore	TEF 160	TEF	160	Supporter	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	64	Carlo Mancini	Starmie Froslass	26874	10	4	0	papier		2026-12-19T21:51:52.838708+00:00	79:3 80:2 121:2 160:3 161:2 24:2 25:1 11:4 8:3 9:2 200:2 10:2 28:1 13:4 15:4 14:4 12:3 31:2 115:1 16:1 33:3 77:5 35:2 53:1 162:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	65	Lara Bartnick	Dragapult	26875	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 3:1 127:1 4:1 27:1 25:1 26:1 11:4 10:3 28:2 62:1 29:1 14:4 13:4 30:4 15:4 31:2 32:1 33:2 35:3 34:3 19:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	66	Kieran Wainwright	Dragapult	26876	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 3:1 4:1 27:1 25:1 26:1 11:4 28:3 10:3 29:1 62:1 14:4 13:4 30:4 15:4 31:2 32:1 33:2 19:3 35:3 34:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	67	Jonas Oertel	Dragapult Blaziken	26877	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 142:2 143:1 144:2 24:2 26:1 27:1 25:1 66:1 11:4 10:3 100:2 28:2 14:4 13:4 15:4 57:3 31:2 32:1 37:1 33:1 19:3 34:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	68	Arthur Trutzschler	Basic Box	26878	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	25:4 63:2 55:2 66:2 64:2 24:2 65:1 26:1 85:1 36:1 145:1 7:1 68:1 56:1 28:4 10:3 70:2 69:2 71:1 13:4 72:3 31:2 32:1 58:3 75:5 76:2 35:2 34:2 77:1 78:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	69	Marco Passantino	Lopunny Dudunsparce	26879	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	3:3 2:1 4:3 127:1 0:3 1:3 79:1 121:1 25:1 5:1 145:1 11:4 9:4 8:3 10:3 15:4 14:4 13:3 12:2 31:1 16:2 17:3 18:4 77:2 20:1 53:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	70	Max Roberts	Dragapult Dusknoir	26880	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 59:2 60:1 61:1 24:2 25:2 26:1 27:1 11:4 28:3 10:3 62:1 14:4 15:4 13:4 57:3 31:2 32:1 37:1 33:1 34:3 19:3 35:2
+k	Makuhita	MEG 72	MEG	72	Basic	No	seite
+k	Hariyama	MEG 73	MEG	73	Stage 1	No	seite
+k	Scoop Up Cyclone	TWM 162	TWM	162	Item	Yes	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	71	Jason Pham	Mega Lucario	26881	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	193:3 195:3 196:3 2:2 4:2 197:2 201:1 202:1 11:4 10:3 9:2 29:2 114:4 14:4 113:4 13:3 15:3 115:1 203:1 125:1 78:9 117:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	73	Alessio Cefola	Dragapult	26882	8	1	5	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 25:1 27:1 66:1 55:1 54:1 26:1 7:1 56:1 97:1 11:4 10:3 28:2 100:1 47:1 15:4 14:4 13:4 31:3 32:1 58:2 19:4 34:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	75	Jack Culkin	Dragapult	26883	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 66:2 25:2 24:2 26:1 55:1 56:1 27:1 11:4 10:4 28:3 29:1 13:4 14:4 15:4 31:2 32:1 58:2 34:4 19:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	76	Tadej Zinreih	Dragapult	26884	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 3:1 4:1 127:1 27:1 25:1 11:4 10:3 28:3 29:1 15:4 14:4 13:4 30:4 31:2 32:1 33:2 34:4 19:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	77	Reiji Nishiguchi	Dragapult	26885	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 27:2 24:2 3:1 4:1 127:1 25:1 26:1 11:4 10:3 28:3 29:1 15:4 13:4 14:4 30:3 31:2 32:1 33:2 35:3 19:3 34:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	346	Alejandro Hijuelos	Dragapult	26885	6	5	3	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 27:2 24:2 3:1 4:1 127:1 25:1 26:1 11:4 10:3 28:3 29:1 15:4 13:4 14:4 30:3 31:2 32:1 33:2 35:3 19:3 34:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	80	Bolly Olufon	Hydrapple	26886	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	64:4 189:2 129:2 130:2 131:2 132:2 133:2 25:2 26:1 145:1 134:1 11:4 10:2 101:1 47:1 136:1 100:1 137:4 13:4 32:1 31:1 138:4 171:1 75:14
+k	Chikorita	ASC 8	ASC	8	Basic	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	81	Renaud Levain	Hydrapple	26887	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	64:4 128:2 129:2 130:2 204:2 132:2 133:2 134:2 135:1 25:1 26:1 145:1 11:4 10:2 100:2 29:1 101:1 136:1 137:4 13:2 14:2 186:1 31:1 32:1 138:3 75:13
+k	Marnie's Impidimp	DRI 134	DRI	134	Basic	No	seite
+k	Marnie's Morgrem	DRI 135	DRI	135	Stage 1	No	seite
+k	Marnie's Grimmsnarl ex	DRI 136	DRI	136	Stage 2	No	seite
+k	Tatsugiri	TWM 131	TWM	131	Basic	No	seite
+k	Spikemuth Gym	DRI 169	DRI	169	Stadium	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	82	Nicklas Rosu	Grimmsnarl Froslass	26254	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	24:4 205:3 206:2 207:2 79:2 80:2 27:2 208:1 97:1 36:1 11:4 47:4 10:3 15:4 14:4 31:3 57:2 32:1 72:1 16:1 209:4 35:9
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	83	Maé Brusasco	Raging Bolt Ogerpon	26888	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	63:3 25:3 64:3 139:2 55:2 66:1 65:1 67:1 68:1 56:1 26:1 28:4 10:2 69:2 11:1 70:1 72:4 13:4 31:2 140:2 32:1 58:3 75:8 141:2 78:2 34:2 77:1
+k	Cornerstone Mask Ogerpon ex	TWM 112	TWM	112	Basic	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	84	Hinata Shimbayashi	Basic Box	26889	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	63:2 66:2 55:2 25:2 24:2 64:1 65:1 210:1 54:1 67:1 26:1 7:1 68:1 145:1 149:1 28:4 69:3 10:3 70:2 71:1 11:1 13:4 72:3 31:2 32:1 58:3 163:1 75:3 34:2 35:2 76:2 77:1 78:1 19:1
+k	Carmine	TWM 145	TWM	145	Supporter	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	85	Harry Miller	Lucario Hariyama	26890	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	194:3 195:3 201:2 202:2 196:2 197:2 99:1 25:1 11:4 211:2 29:2 10:2 47:1 9:1 88:1 114:4 113:4 13:3 14:3 31:1 115:1 90:1 16:2 37:1 125:1 78:8 117:2
+k	Dwebble	DRI 11	DRI	11	Basic	No	seite
+k	Crustle	DRI 12	DRI	12	Stage 1	No	seite
+k	Feebas	SSP 41	SSP	41	Basic	No	seite
+k	Milotic ex	SSP 42	SSP	42	Stage 1	No	seite
+k	Eri	TEF 146	TEF	146	Supporter	No	seite
+k	Pokémon Center Lady	MEG 123	MEG	123	Supporter	No	seite
+k	Jumbo Ice Cream	PFL 91	PFL	91	Item	No	seite
+k	Super Potion	JTG 158	JTG	158	Item	No	seite
+k	Hero's Cape	TEF 152	TEF	152	Tool	Yes	seite
+k	Spiky Energy	JTG 159	JTG	159	Special Energy	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	87	Elmar Tresp	Crustle	26891	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	212:3 213:3 63:3 214:2 215:1 210:1 11:4 10:4 47:4 8:3 185:1 216:1 217:1 218:4 12:3 15:2 13:2 219:1 115:1 220:1 51:1 18:4 172:4 221:3 77:2 117:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	88	Adam Luck	Alakazam Dudunsparce	26892	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:4 96:3 3:3 4:3 97:1 99:1 26:1 145:1 100:4 8:4 10:3 101:1 15:4 14:4 57:3 102:2 31:1 103:1 104:2 105:1 17:3 106:3 34:2 20:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	89	Roman Patzer-Meyer	Alakazam Dudunsparce	26893	9	3	2	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:4 96:3 3:3 4:3 99:1 97:1 26:1 145:1 8:4 100:4 10:2 101:1 15:4 14:4 57:3 102:3 31:1 103:1 104:2 105:1 17:3 106:4 34:1 20:1
+k	Regigigas	PRE 86	PRE	86	Basic	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	91	Luca Kempenaers	Hydrapple	26894	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	64:4 128:2 129:2 130:2 131:2 132:2 133:2 25:2 222:1 26:1 11:4 10:2 136:1 47:1 101:1 100:1 13:4 137:4 31:2 32:1 14:1 138:4 75:14
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	92	Antoine Boullin	Lucario Hariyama	26895	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	194:4 195:3 196:3 201:2 202:2 197:2 25:1 11:4 29:4 10:2 9:1 113:4 13:4 114:4 14:3 31:1 16:2 192:1 125:1 37:1 78:10 117:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	93	Paul Windibank	Raging Bolt Ogerpon	26896	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	25:3 63:3 64:3 139:2 55:2 26:1 65:1 68:1 210:1 56:1 66:1 28:4 10:2 69:2 11:1 70:1 13:4 72:4 31:2 140:2 32:1 58:3 75:8 141:2 78:2 34:2 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	94	Benny Billinger	Lopunny Dudunsparce	26897	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	3:4 4:3 127:1 0:2 1:2 79:1 121:1 5:1 145:1 6:1 11:4 9:4 10:3 8:1 70:1 13:4 14:4 15:4 12:3 31:1 16:2 220:1 105:1 17:3 18:4 77:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	95	Fabio Lembo	Festival Lead	26898	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	164:4 165:4 189:4 129:3 168:1 183:1 166:1 167:1 97:1 145:1 11:4 10:2 88:2 101:1 169:1 100:1 15:4 14:4 137:3 31:2 90:1 73:1 170:2 16:2 171:4 75:5
+k	N's Reshiram	JTG 116	JTG	116	Basic	No	seite
+k	Janine's Secret Art	PRE 112	PRE	112	Supporter	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	96	Stéphane Ivanoff	N's Zoroark	26899	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	82:4 83:4 84:2 86:1 87:1 223:1 36:1 24:1 85:1 208:1 11:4 69:3 10:3 224:1 185:1 88:1 15:4 14:4 13:3 89:3 31:2 90:1 12:1 91:2 93:2 35:8
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	97	Raphaël Paquis	Raging Bolt Ogerpon	26570	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	63:3 25:3 64:3 139:2 55:2 65:1 66:1 26:1 56:1 155:1 68:1 28:4 10:2 69:2 70:1 11:1 13:4 72:4 140:2 31:2 32:1 58:3 75:8 141:2 34:2 78:2 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	100	Vo Nguyen	Festival Lead	26900	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	128:4 129:4 164:4 165:3 168:1 183:1 166:1 167:1 97:1 145:1 11:4 10:2 169:2 101:1 100:1 88:1 15:4 14:4 137:4 115:1 73:1 31:1 90:1 170:2 16:1 171:4 75:4 172:1
+k	Relicanth	TEF 84	TEF	84	Basic	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	101	Jet Waterman	Cynthia's Garchomp	26901	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	109:4 110:4 111:3 107:4 108:3 112:1 225:1 145:1 11:4 10:4 8:2 124:1 15:4 14:4 113:3 31:2 73:1 114:1 116:4 138:1 117:4 78:3 188:1
+k	Hoothoot	SCR 114	SCR	114	Basic	No	seite
+k	Noctowl	SCR 115	SCR	115	Stage 1	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	102	Ethan Pippard	Hydrapple	26902	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	64:4 131:2 132:2 133:2 128:2 129:2 130:2 226:1 227:1 135:1 26:1 25:1 11:4 10:2 100:2 101:1 136:1 137:4 13:3 14:3 31:1 32:1 138:4 75:13
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	103	Julian Patz	Dragapult Dudunsparce	26903	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 3:2 4:2 127:1 24:2 166:1 167:1 27:1 25:1 11:4 10:3 28:3 100:1 29:1 15:4 14:4 13:4 31:2 32:1 138:1 33:1 34:4 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	104	Neddy Kosek	Mega Lucario	26904	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	193:3 194:1 195:3 3:3 4:2 127:1 196:3 197:2 10:4 11:4 8:3 113:4 114:4 14:4 15:2 13:2 125:2 78:8 117:4 162:1
+k	Bronzor	PRE 66	PRE	66	Basic	No	seite
+k	Bronzong	TEF 69	TEF	69	Stage 1	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	105	Daniel James	Dragapult	26905	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 228:2 229:2 25:2 24:2 79:1 121:1 80:1 55:1 85:1 56:1 26:1 27:1 36:1 11:4 28:2 10:2 62:1 8:1 13:4 15:3 14:3 31:2 32:1 58:2 35:2 34:2 19:2 77:1 106:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	107	Ethan Chow	Clefairy Ogerpon	26906	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	66:3 64:3 63:2 25:2 55:2 152:1 67:1 26:1 145:1 56:1 68:1 11:4 28:3 10:2 29:1 71:1 70:1 13:4 72:4 31:2 32:1 74:3 58:3 75:6 106:3 34:2 78:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	139	Jayden Chow	Clefairy Ogerpon	26906	9	5	0	papier		2026-12-19T21:51:52.838708+00:00	66:3 64:3 63:2 25:2 55:2 152:1 67:1 26:1 145:1 56:1 68:1 11:4 28:3 10:2 29:1 71:1 70:1 13:4 72:4 31:2 32:1 74:3 58:3 75:6 106:3 34:2 78:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	108	Magnus Pedersen	Alakazam Dudunsparce	26907	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:4 96:3 3:3 4:2 99:1 97:1 26:1 66:1 8:4 100:4 10:2 101:1 15:4 14:4 57:3 102:3 156:2 103:1 74:3 17:2 106:4 34:2 20:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	109	Aston Sargeant	Rocket's Mewtwo	26908	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	146:4 147:4 42:2 149:2 148:2 151:1 66:1 43:3 45:3 46:3 11:3 44:2 47:1 48:4 13:4 137:2 31:2 72:1 170:1 192:1 51:3 75:7 52:4
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	110	Daniel Powell	Dragapult Dusknoir	26608	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 59:2 60:1 61:1 25:2 24:2 27:1 26:1 11:4 10:3 28:2 62:1 100:1 14:4 15:4 13:4 57:3 31:2 32:1 33:1 163:1 19:3 34:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	115	Ryan Tagawa	Dragapult Dusknoir	26608	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 59:2 60:1 61:1 25:2 24:2 27:1 26:1 11:4 10:3 28:2 62:1 100:1 14:4 15:4 13:4 57:3 31:2 32:1 33:1 163:1 19:3 34:3 35:2
+k	Bouffalant	SCR 119	SCR	119	Basic	No	seite
+k	Bouffalant	SSP 151	SSP	151	Basic	No	seite
+k	Joltik	SCR 50	SCR	50	Basic	No	seite
+k	Galvantula ex	SCR 51	SCR	51	Stage 1	No	seite
+k	Galvantula	SFA 2	SFA	2	Stage 1	No	seite
+k	Precious Trolley	SSP 185	SSP	185	Item	Yes	seite
+k	Lively Stadium	SSP 180	SSP	180	Stadium	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	111	Eliot Liversidge	Kangaskhan Bouffalant	26909	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	63:3 24:3 230:2 231:1 232:2 233:1 234:1 55:1 10:4 47:4 28:2 70:2 11:1 185:1 29:1 218:4 12:4 31:2 13:1 72:1 115:1 235:1 219:1 236:1 51:1 18:4 141:4 35:3 75:3
+k	Tapu Koko ex	JTG 51	JTG	51	Basic	No	seite
+k	Koraidon ex	ASC 121	ASC	121	Basic	No	seite
+k	N's Plan	BLK 83	BLK	83	Supporter	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	112	Luke Doran	Basic Box	26910	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	64:3 25:3 63:2 66:2 55:2 26:1 67:1 152:1 237:1 238:1 65:1 69:3 28:3 10:3 29:2 70:1 239:1 13:4 72:3 12:2 31:1 32:1 58:3 75:7 34:3 18:2 77:1 141:1 78:1
+k	Terapagos ex	SCR 128	SCR	128	Basic	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	113	Marijn van Duivenboden	Raging Bolt Ogerpon	26911	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	64:3 25:3 63:3 139:2 66:1 65:1 67:1 152:1 238:1 240:1 56:1 26:1 55:1 28:4 10:2 69:1 70:1 11:1 136:1 72:4 13:4 140:2 32:1 31:1 58:3 75:8 34:2 141:2 78:2 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	114	Gioele Angelo Valentino Reitano	Festival Lead	26912	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	189:4 129:4 164:4 165:4 166:2 167:1 97:1 27:1 11:4 169:2 100:2 10:2 101:1 88:1 14:4 15:4 137:4 90:1 31:1 16:2 170:2 171:4 75:5
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	260	Jianjun Liu	Festival Lead	26912	8	6	0	papier		2026-12-19T21:51:52.838708+00:00	189:4 129:4 164:4 165:4 166:2 167:1 97:1 27:1 11:4 169:2 100:2 10:2 101:1 88:1 14:4 15:4 137:4 90:1 31:1 16:2 170:2 171:4 75:5
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	367	Björn Wehner	Festival Lead	26912	6	7	1	papier		2026-12-19T21:51:52.838708+00:00	189:4 129:4 164:4 165:4 166:2 167:1 97:1 27:1 11:4 169:2 100:2 10:2 101:1 88:1 14:4 15:4 137:4 90:1 31:1 16:2 170:2 171:4 75:5
+k	Smoliv	DRI 21	DRI	21	Basic	No	seite
+k	Dolliv	DRI 22	DRI	22	Stage 1	No	seite
+k	Arboliva ex	DRI 23	DRI	23	Stage 2	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	116	Jasmin Kirchherr	Ogerpon Meganium	26452	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	64:4 204:2 132:2 133:2 226:2 227:2 241:2 242:2 243:2 26:1 27:1 11:4 100:3 10:2 136:1 101:1 137:4 14:3 13:2 15:1 72:1 32:1 138:3 75:12
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	117	Sander Wojcik	Hydrapple	26913	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	64:4 131:2 132:2 133:2 128:2 129:2 130:2 226:1 227:1 134:1 25:1 26:1 11:4 100:2 10:2 136:1 101:1 137:4 14:3 13:3 31:1 32:1 138:3 75:14
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	118	Josemaa Lopez Romero	Rocket's Mewtwo	26914	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	146:4 147:4 42:2 148:2 150:1 149:1 151:1 66:1 45:4 46:3 43:3 11:3 44:1 48:4 13:4 31:1 103:1 72:1 137:1 90:1 105:2 170:1 51:3 75:6 52:4 34:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	119	Louis Boisson	Dragapult Blaziken	26915	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 142:2 143:1 144:2 24:2 25:1 26:1 27:1 66:1 11:4 10:3 28:2 100:2 14:4 15:4 13:4 57:3 31:2 32:1 163:1 58:1 19:3 34:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	120	Leonardo Lattanzi	Dragapult Blaziken	26916	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 142:2 143:1 144:2 24:2 27:1 7:1 25:1 66:1 26:1 11:4 10:3 28:2 100:1 15:4 13:4 14:4 57:3 31:2 32:1 37:1 58:1 34:3 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	121	Maarten den Haan	Dragapult	26917	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 54:1 7:1 27:1 26:1 25:1 55:1 11:4 10:3 28:2 29:1 62:1 14:4 15:4 13:4 30:4 31:2 32:1 163:1 33:1 34:4 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	122	Louis Mowatt	Dragapult Dusknoir	26918	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 59:2 60:2 61:1 24:2 55:1 26:1 25:1 27:1 11:4 10:3 28:2 62:1 100:1 29:1 15:4 13:4 14:4 31:2 32:1 33:2 37:1 34:3 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	123	Jan Wiggers	Festival Lead	26919	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	128:4 129:4 164:4 165:4 166:2 167:1 168:1 183:1 97:1 145:1 11:4 10:2 88:1 169:1 101:1 137:4 14:4 15:4 31:2 32:1 73:1 170:2 16:1 171:4 75:5
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	124	Kai Wainwright	Dragapult Dusknoir	26920	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 59:2 60:1 61:1 25:1 24:1 27:1 26:1 11:4 10:3 28:2 100:2 62:1 15:4 14:4 13:4 57:3 31:2 32:1 37:2 163:1 19:3 34:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	125	Raphael Duriez	Dragapult	26921	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 36:2 24:2 85:1 25:1 81:1 27:1 97:1 56:1 11:4 10:4 28:3 29:1 13:4 15:4 14:4 31:2 32:1 58:2 35:4 19:3 34:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	126	Bastian Käfer	Ogerpon Meganium	26922	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	64:4 241:2 242:2 243:2 131:2 132:2 133:2 226:1 227:1 26:1 25:1 27:1 11:4 10:2 100:2 101:1 136:1 137:4 13:4 14:2 31:1 72:1 32:1 138:4 75:12
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	226	Stephan Pennenburg	Ogerpon Meganium	26922	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	64:4 241:2 242:2 243:2 131:2 132:2 133:2 226:1 227:1 26:1 25:1 27:1 11:4 10:2 100:2 101:1 136:1 137:4 13:4 14:2 31:1 72:1 32:1 138:4 75:12
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	129	Simran Sahota	Crustle	26923	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	212:4 213:3 63:2 210:1 11:4 47:4 10:4 8:3 123:2 185:1 217:1 218:4 12:3 15:2 13:2 115:1 219:1 220:1 51:2 172:4 18:4 221:4 117:2 75:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	130	Jari Honraedt	Lopunny Dudunsparce	26924	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	3:4 4:3 127:1 79:2 121:2 0:2 1:2 56:1 145:1 5:1 97:1 25:1 11:4 9:4 10:3 8:2 14:4 15:4 13:4 31:1 12:1 16:2 220:1 17:2 18:4 77:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	131	Paavo Naapila	Festival Lead	26925	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	164:4 165:4 128:3 182:1 129:4 168:1 183:1 166:1 167:1 97:1 11:4 10:2 100:1 169:1 101:1 88:1 15:4 14:4 137:3 31:2 115:1 73:1 90:1 16:2 170:2 171:4 75:5
+k	Enamorus	TWM 93	TWM	93	Basic	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	132	Mario Jiang	Clefairy Ogerpon	26926	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	63:3 66:3 64:3 55:2 25:2 244:1 152:1 238:1 26:1 67:1 145:1 56:1 10:3 28:3 11:2 69:1 70:1 72:4 13:4 31:2 32:1 74:3 58:3 75:7 106:3 34:2 78:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	133	Elia Perrone	Dragapult Dusknoir	26927	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 59:2 60:1 61:1 24:2 27:1 26:1 25:1 11:4 10:3 100:2 28:2 29:1 62:1 15:4 13:4 14:4 57:2 31:2 32:1 163:1 37:1 34:3 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	134	Shane Bell	Dragapult	26928	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 160:2 161:2 24:2 25:1 26:1 7:1 27:1 11:4 10:3 28:3 9:1 8:1 13:4 15:4 14:4 31:2 32:1 16:1 33:2 37:1 19:3 77:2 34:2 35:2
+k	Lucian	TWM 157	TWM	157	Supporter	No	seite
+k	Acerola's Mischief	MEG 113	MEG	113	Supporter	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	135	Luke Ayla Mallia	Dragapult Dudunsparce	26929	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 3:2 4:2 127:1 24:2 27:1 11:4 10:3 28:3 245:2 246:1 13:4 15:4 14:4 31:2 12:1 220:1 33:2 34:4 19:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	136	Timo Mertens	Lucario Hariyama	26930	9	4	1	papier		2026-12-19T21:51:52.838708+00:00	194:4 195:3 201:2 202:2 196:2 197:2 11:4 29:3 10:2 9:1 211:1 113:4 13:4 114:4 14:3 115:1 31:1 12:1 16:2 192:1 125:2 78:11
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	137	Bo Vinke	Lopunny Dudunsparce	26931	9	5	0	papier		2026-12-19T21:51:52.838708+00:00	3:2 2:2 4:3 127:1 0:3 1:3 5:1 7:1 145:1 6:1 9:4 8:4 10:3 11:3 12:4 14:4 13:4 15:3 16:2 17:3 18:4 19:2 221:1 20:1
+k	Raging Bolt	SCR 111	SCR	111	Basic	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	138	Kyle Best	Raging Bolt Ogerpon	26932	9	5	0	papier		2026-12-19T21:51:52.838708+00:00	63:4 64:3 25:3 55:2 139:2 26:1 66:1 247:1 68:1 56:1 28:4 10:2 11:1 70:1 69:1 13:4 72:4 140:2 31:1 32:1 58:4 75:8 141:3 78:3 34:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	140	Alexander Nazemi	N's Zoroark	26933	8	3	3	papier		2026-12-19T21:51:52.838708+00:00	82:4 83:4 24:3 230:1 231:1 0:1 1:1 26:1 223:1 84:1 7:1 208:1 11:4 10:4 69:2 185:2 15:4 89:3 31:3 14:2 203:1 13:1 16:2 92:2 37:1 35:7 19:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	141	James Cox	Dragapult Dusknoir	26934	9	5	0	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 59:2 60:1 61:1 25:1 24:1 27:1 26:1 11:4 28:3 10:3 100:2 15:4 14:4 13:4 31:3 57:3 32:1 33:1 37:1 34:3 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	142	Julian Flaugnatti	Starmie Dusknoir	26935	9	5	0	papier		2026-12-19T21:51:52.838708+00:00	160:3 161:2 59:3 60:3 61:2 24:2 25:2 27:1 55:1 54:1 26:1 11:4 8:3 10:2 29:1 9:1 187:1 15:4 13:4 14:3 12:2 31:2 33:3 77:4 35:2 53:2 162:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	143	Tybalt Lescouzeres	Lopunny Dudunsparce	26936	8	3	3	papier		2026-12-19T21:51:52.838708+00:00	3:3 2:1 4:3 127:1 0:3 1:3 5:1 145:1 6:1 11:4 8:4 9:4 10:3 12:4 13:4 14:4 15:3 16:2 17:3 18:4 221:3 20:1
+k	Blaziken	DRI 42	DRI	42	Stage 2	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	144	Flavio Manuel Sampaio Goncalves	Dragapult Blaziken	26937	8	3	3	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 142:3 143:1 144:2 248:1 24:2 25:1 66:1 26:1 27:1 11:4 10:3 28:2 29:1 13:4 15:4 14:3 57:3 31:2 32:1 33:1 37:1 19:3 34:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	145	Joe Bates	Alakazam Dudunsparce	26938	9	5	0	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:4 96:3 3:3 4:3 99:1 97:1 26:1 145:1 100:4 8:4 10:3 14:4 15:4 57:3 31:2 102:2 103:1 104:2 105:1 17:3 106:4 34:1 20:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	146	Tobias Prüß	Alakazam Dudunsparce	26939	8	3	3	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:4 96:3 3:3 4:3 98:1 99:1 26:1 145:1 8:4 100:3 10:3 101:1 57:4 14:4 15:4 102:2 103:1 31:1 104:3 17:3 106:4 20:1 34:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	147	Glenn Bauwens	Raging Bolt Ogerpon	26940	9	5	0	papier		2026-12-19T21:51:52.838708+00:00	64:3 25:3 63:3 139:2 55:2 65:1 56:1 68:1 66:1 26:1 28:4 10:2 11:1 69:1 185:1 70:1 72:4 13:4 31:2 140:2 32:1 58:4 75:8 34:2 141:2 78:2 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	148	Alessandro Cremascoli	Festival Lead	26941	8	3	3	papier		2026-12-19T21:51:52.838708+00:00	164:4 165:3 128:4 129:4 166:2 167:1 168:1 183:1 145:1 97:1 11:4 10:3 101:2 88:1 169:1 8:1 15:4 14:4 137:4 31:1 115:1 73:1 170:2 16:1 171:4 75:3 162:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	152	András Hunor Jilg	Greninja	26942	9	5	0	papier		2026-12-19T21:51:52.838708+00:00	118:3 119:2 120:2 59:2 60:2 61:2 25:2 79:1 121:1 26:1 55:1 27:1 11:4 10:2 8:2 123:2 245:1 15:4 13:4 57:3 14:3 31:2 37:1 163:1 126:1 77:7 53:3
+k	Hoothoot	TEF 126	TEF	126	Basic	No	seite
+k	Pikachu ex	SSP 57	SSP	57	Basic	No	seite
+k	Tera Orb	SSP 189	SSP	189	Item	No	seite
+k	Sparkling Crystal	SCR 142	SCR	142	Tool	Yes	seite
+k	Metal Energy	MEE 16	MEE	16	Basic Energy	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	153	Panagiotis Karlos	Tera Box	26943	8	3	3	papier		2026-12-19T21:51:52.838708+00:00	249:3 227:3 66:2 64:2 55:2 240:1 26:1 65:1 63:1 5:1 250:1 56:1 25:1 7:1 67:1 28:3 10:2 29:1 69:1 11:1 14:4 72:3 13:3 251:2 102:1 31:1 140:1 252:1 58:3 75:4 34:2 76:1 253:1 141:1 77:1 19:1
+k	Slowpoke	SCR 57	SCR	57	Basic	No	seite
+k	Slowking	SCR 58	SCR	58	Stage 1	No	seite
+k	Kyurem	SFA 47	SFA	47	Basic	No	seite
+k	Conkeldurr	TWM 105	TWM	105	Stage 2	No	seite
+k	Annihilape	SSP 100	SSP	100	Stage 2	No	seite
+k	Haxorus	BLK 70	BLK	70	Stage 2	No	seite
+k	Academy at Night	SFA 54	SFA	54	Stadium	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	154	Martin Schmitz	Slowking	26944	8	3	3	papier		2026-12-19T21:51:52.838708+00:00	254:4 255:3 55:2 63:2 256:2 27:1 257:1 258:1 66:1 259:1 26:1 70:4 11:4 101:1 14:4 13:4 31:3 156:3 90:1 115:1 105:2 260:4 34:6 106:4
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	155	Maximilian Just	Hydrapple	26945	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	64:4 128:2 129:2 130:2 131:2 132:2 133:2 25:2 26:1 135:1 134:1 11:4 10:2 100:2 101:1 136:1 137:4 13:4 14:2 32:1 31:1 138:4 75:13
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	156	Ingvar Hjartarson	Alakazam Dudunsparce	26946	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:4 96:3 3:3 4:2 166:2 167:1 26:1 97:1 99:1 100:4 8:4 10:3 101:1 14:4 15:4 57:4 102:3 31:1 103:1 104:3 106:4 20:1 34:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	233	Marcus Munkholm	Alakazam Dudunsparce	26946	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:4 96:3 3:3 4:2 166:2 167:1 26:1 97:1 99:1 100:4 8:4 10:3 101:1 14:4 15:4 57:4 102:3 31:1 103:1 104:3 106:4 20:1 34:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	158	Victor Zhao	Lucario Hariyama	26947	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	194:4 195:3 196:3 201:2 202:2 197:2 25:1 11:4 29:2 10:2 47:1 113:4 13:4 14:4 114:4 115:2 73:1 16:1 192:1 125:2 78:11
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	159	Toki Aso	Rocket's Mewtwo	26948	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	146:4 147:4 148:2 149:2 42:2 66:1 97:1 11:3 45:3 46:3 43:2 44:2 47:1 13:4 48:4 137:3 31:2 14:1 32:1 72:1 51:3 75:7 52:4
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	160	Bernd Büker	Lopunny Dudunsparce	26949	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	3:3 2:1 4:3 127:1 0:2 1:2 79:2 121:2 5:1 145:1 11:4 9:4 10:3 8:2 15:4 14:4 13:4 12:3 31:1 16:2 220:1 17:3 18:4 77:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	161	Dale Rose	Dragapult Dudunsparce	26950	7	2	5	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 3:2 4:2 127:1 24:2 25:1 27:1 36:1 11:4 10:3 28:3 71:2 29:1 14:4 13:4 15:4 31:2 32:1 33:2 34:3 35:3 19:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	162	Leon Thiemann	Alakazam Dudunsparce	26525	7	2	5	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:4 96:3 3:3 4:3 98:1 145:1 97:1 99:1 26:1 100:4 8:4 10:3 101:1 14:4 15:4 57:3 102:2 103:1 104:3 17:3 106:4 34:1 20:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	163	Ilan Louboff	Dragapult Blaziken	26951	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 142:2 143:1 144:2 24:2 66:1 27:1 26:1 25:1 11:4 10:3 100:2 28:2 47:1 15:4 14:4 13:3 57:3 31:2 32:1 33:1 58:1 19:3 34:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	164	Dennis Kühl	N's Zoroark	26952	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	82:4 83:4 84:2 86:1 87:1 0:1 1:1 223:1 208:1 36:1 24:1 26:1 85:1 11:4 69:4 10:4 88:1 185:1 15:4 14:4 89:3 31:2 90:1 91:2 93:2 35:8
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	327	Janek Sudbrink	N's Zoroark	26952	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	82:4 83:4 84:2 86:1 87:1 0:1 1:1 223:1 208:1 36:1 24:1 26:1 85:1 11:4 69:4 10:4 88:1 185:1 15:4 14:4 89:3 31:2 90:1 91:2 93:2 35:8
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	166	Ashton Moseley	Dragapult Dusknoir	26953	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 59:2 60:2 61:1 24:2 26:1 25:1 97:1 66:1 27:1 11:4 10:3 28:2 47:1 62:1 15:4 13:4 14:4 57:2 31:2 32:1 163:1 33:1 34:3 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	167	Glorian Yapinus	Lopunny Dudunsparce	26954	7	2	5	papier		2026-12-19T21:51:52.838708+00:00	3:4 4:3 127:1 79:2 121:2 0:2 1:2 56:1 5:1 25:1 97:1 11:4 9:4 10:3 8:2 14:4 15:4 13:4 12:2 31:1 73:1 16:2 17:2 18:4 77:2 162:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	169	Alexander Wagner	N's Zoroark	26955	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	82:4 83:4 84:2 86:1 87:1 223:1 27:1 26:1 36:1 24:1 85:1 11:4 10:4 69:2 29:1 88:1 185:1 14:4 15:4 13:3 89:3 31:2 91:2 220:1 93:2 35:8
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	170	Sanjeev Viswan	Dragapult	26956	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 27:2 66:1 26:1 54:1 25:1 7:1 11:4 10:3 28:3 47:1 15:4 14:4 13:4 31:2 32:1 30:1 37:2 163:1 19:4 34:4 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	171	Caleb Barber	Alakazam Dudunsparce	26957	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:4 96:3 3:3 4:3 98:1 97:1 99:1 145:1 26:1 8:4 100:3 10:3 101:1 15:4 14:4 57:3 102:2 103:1 31:1 104:2 105:1 17:3 106:4 34:1 20:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	172	Thijn de Mol	Festival Lead	26568	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	164:4 165:4 128:3 189:1 129:3 168:2 183:1 166:1 167:1 97:1 11:4 10:2 88:1 100:1 169:1 101:1 15:4 137:4 14:4 31:2 90:1 73:1 16:2 170:2 171:4 75:5
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	174	Baptiste Massok	Dragapult Blaziken	26958	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 142:2 143:1 144:2 24:2 26:1 173:1 25:1 27:1 11:4 10:3 100:2 28:2 14:4 15:4 57:4 13:3 31:2 32:1 33:1 58:1 19:3 34:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	175	Béla Balogh	Alakazam Dudunsparce	26959	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:3 96:3 3:3 2:1 4:3 97:1 26:1 5:1 8:4 100:4 10:3 101:1 14:4 57:4 15:4 102:3 156:2 31:2 17:4 34:3 20:1 106:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	177	Nina Eisenblätter	Dragapult Dudunsparce	26960	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 3:2 4:1 127:1 24:2 27:1 26:1 25:1 11:4 10:3 28:3 15:4 13:4 14:4 30:4 31:2 32:1 163:1 33:1 19:3 34:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	178	Karl Blake	Alakazam Dudunsparce	26961	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:4 96:3 3:3 4:3 98:1 99:1 97:1 145:1 26:1 100:4 10:3 8:3 101:1 15:4 14:4 57:3 102:2 31:1 103:1 104:2 16:1 17:3 106:4 34:1 20:1
+k	Hop's Phantump	ASC 95	ASC	95	Basic	No	seite
+k	Hop's Trevenant	ASC 96	ASC	96	Stage 1	No	seite
+k	Hop's Snorlax	JTG 117	JTG	117	Basic	No	seite
+k	Hop's Wooloo	JTG 135	JTG	135	Basic	No	seite
+k	Hop's Dubwool	JTG 136	JTG	136	Stage 1	No	seite
+k	Hop's Zacian ex	JTG 111	JTG	111	Basic	No	seite
+k	Hop's Cramorant	JTG 138	JTG	138	Basic	No	seite
+k	Hassel	TWM 151	TWM	151	Supporter	No	seite
+k	Hop's Bag	JTG 147	JTG	147	Item	No	seite
+k	Hop's Choice Band	JTG 148	JTG	148	Tool	No	seite
+k	Postwick	JTG 154	JTG	154	Stadium	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	179	Gergely Kis	Hop's Trevenant	26962	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	261:4 262:3 263:2 264:1 265:1 266:1 66:1 97:1 267:1 99:1 11:4 47:4 10:3 268:2 14:4 12:3 31:3 269:2 90:1 115:1 13:1 270:4 16:1 271:4 106:4 18:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	180	Marius Blumenthal	Lopunny Dudunsparce	26963	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	2:2 3:2 4:3 127:1 79:2 121:2 0:2 1:2 145:1 5:1 9:4 11:4 10:3 8:2 29:1 13:4 15:4 14:4 12:2 31:1 16:2 17:3 18:4 77:3 20:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	181	Damiano Taccia	Lopunny Dudunsparce	26964	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	3:3 2:1 4:3 0:3 1:3 7:2 5:1 145:1 9:4 8:4 10:3 11:3 14:4 12:4 13:4 15:3 16:3 17:3 18:4 19:3 20:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	182	Oscar Espejo	Rocket's Mewtwo	26336	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	146:4 147:4 149:2 148:2 42:2 66:1 11:3 43:3 46:3 45:3 44:2 47:1 48:4 13:4 137:3 31:1 103:1 72:1 170:1 192:1 51:3 75:6 52:4 34:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	183	Dylan Vargas	Dragapult Dusknoir	26965	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 59:2 60:1 61:1 24:2 25:1 26:1 27:1 11:4 10:3 100:2 28:2 29:1 13:4 15:4 14:4 57:3 31:2 32:1 33:2 34:3 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	184	Filippo Colamorea	Alakazam Dudunsparce	26966	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:4 96:3 3:3 4:2 166:2 167:1 26:1 99:1 97:1 98:1 145:1 8:4 100:4 10:2 101:1 15:4 14:4 57:3 102:2 31:1 103:1 104:2 138:2 106:4 20:1 34:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	185	Lasse Lilienthal	Dragapult Dusknoir	26967	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 59:2 60:2 61:1 25:2 24:2 26:1 27:1 11:4 10:3 28:2 100:1 29:1 14:4 13:4 15:4 31:3 57:2 32:1 163:1 33:1 19:3 34:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	187	Alex Selander Holm	Raging Bolt Ogerpon	26968	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	63:3 64:3 55:2 139:2 25:2 68:1 56:1 26:1 65:1 66:1 67:1 28:4 10:3 69:2 70:1 72:4 13:4 31:2 140:2 32:1 58:4 75:8 34:2 141:2 78:2 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	188	Jason Clause	Dragapult Blaziken	26969	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 142:2 143:1 144:2 24:2 173:1 27:1 66:1 26:1 25:1 11:4 10:3 28:2 100:1 179:1 15:4 13:4 14:3 57:3 31:2 32:1 58:1 33:1 19:3 34:3 35:2
+k	Okidogi	TWM 111	TWM	111	Basic	No	seite
+k	Binacle	POR 42	POR	42	Basic	No	seite
+k	Barbaracle	POR 43	POR	43	Stage 1	No	seite
+k	Bloodmoon Ursaluna	PRE 54	PRE	54	Basic	No	seite
+k	Morty's Conviction	TEF 155	TEF	155	Supporter	No	seite
+k	Tarragon	POR 85	POR	85	Supporter	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	189	Bas van Dijk	Okidogi Barbaracle	26293	8	4	2	papier		2026-12-19T21:51:52.838708+00:00	272:3 196:3 273:2 274:2 197:2 7:1 275:1 99:1 66:1 11:4 10:3 276:2 70:2 277:2 14:4 113:4 31:2 12:2 13:1 186:1 72:1 16:3 78:8 76:4 162:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	191	Maxime Launay	Okidogi Barbaracle	26970	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	272:3 273:2 274:2 24:2 196:2 197:2 275:1 7:1 11:4 10:4 276:2 277:2 113:4 14:4 12:3 31:2 16:2 17:3 78:9 76:4 35:1 162:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	192	Martin Leclercq	Dragapult Dudunsparce	26971	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 3:2 4:2 127:1 24:2 27:1 11:4 28:3 10:3 100:1 246:1 15:4 14:4 13:4 12:2 31:2 73:1 220:1 33:2 34:4 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	193	Jacopo Filardi	Cynthia's Garchomp	26972	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	109:4 110:4 111:3 107:4 108:4 225:1 10:4 11:4 187:2 47:1 14:4 15:4 113:3 114:2 31:1 32:1 115:1 116:4 78:5 117:4
+k	Petilil	BLK 6	BLK	6	Basic	No	seite
+k	Lilligant	JTG 7	JTG	7	Stage 1	No	seite
+k	Rellor	DRI 24	DRI	24	Basic	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	194	Eamon Keating	Festival Lead	26973	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	164:3 165:3 181:1 128:2 189:1 129:3 278:1 279:1 168:1 183:1 280:1 167:1 145:1 97:1 11:4 101:2 10:2 169:1 100:1 88:1 14:4 15:4 137:4 90:1 73:1 31:1 16:2 170:2 171:4 75:5
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	195	Luca Cantoro	Hydrapple	26974	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	64:4 189:2 129:2 130:2 204:2 132:1 190:1 133:2 25:2 134:2 26:1 135:1 11:4 10:2 47:1 101:1 100:1 137:4 13:3 31:1 115:1 32:1 14:1 251:1 138:3 75:14
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	197	Benjamin Schneckenburger	Lopunny Dudunsparce	26505	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	0:3 1:3 2:2 3:2 4:3 127:1 5:1 145:1 6:1 11:4 8:4 9:4 10:3 12:4 13:4 14:4 15:3 16:2 17:3 18:4 221:3 20:1
+k	Buneary	MEG 107	MEG	107	Basic	No	seite
+k	Stunfisk	ASC 62	ASC	62	Basic	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	198	Thomas Grotenhuis	Lopunny Dudunsparce	26975	7	3	4	papier		2026-12-19T21:51:52.838708+00:00	3:3 2:1 4:3 127:1 0:1 281:1 1:2 282:1 97:1 145:1 5:1 11:4 9:4 8:4 10:3 15:4 13:4 14:4 12:2 31:2 16:3 17:3 18:4 141:2 20:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	200	Julius Brunfeldt	Dragapult Dusknoir	26976	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 59:2 60:2 61:1 24:2 27:1 25:1 26:1 11:4 10:3 28:2 62:1 14:4 15:4 13:4 57:3 31:3 32:1 37:2 34:3 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	201	Mattia Carpineti	Dragapult Dusknoir	26977	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 59:2 60:1 61:1 27:2 24:2 25:1 26:1 11:4 10:3 28:2 62:1 15:4 14:4 13:4 57:3 31:2 32:1 33:1 37:1 163:1 34:3 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	202	Sebastian Fernandez	Rocket's Mewtwo	26978	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	146:4 147:4 42:2 149:2 148:2 66:1 11:4 45:3 46:3 43:3 44:2 47:1 48:4 13:4 137:2 31:1 72:1 103:1 192:1 170:1 51:3 75:6 52:4 34:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	203	Lukas Diekmann	Dragapult	26506	6	1	7	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 0:1 1:1 25:1 26:1 85:1 36:1 27:1 97:1 11:4 10:4 28:3 15:4 14:4 13:4 31:3 32:1 58:2 35:4 19:3 34:3
+k	Judge	DRI 167	DRI	167	Supporter	No	seite
+k	Poké Pad	ASC 198	ASC	198	Item	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	205	Oliver Brice	Lucario Hariyama	24442	7	3	4	papier		2026-12-19T21:51:52.838708+00:00	194:4 195:3 196:3 197:2 201:2 202:2 25:1 11:4 283:2 10:2 9:2 13:4 113:4 114:4 284:3 115:2 16:1 192:1 125:2 78:10 117:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	235	Brandon Baughn	Lucario Hariyama	24442	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	194:4 195:3 196:3 197:2 201:2 202:2 25:1 11:4 283:2 10:2 9:2 13:4 113:4 114:4 284:3 115:2 16:1 192:1 125:2 78:10 117:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	206	Levi Aanen	Festival Lead	26979	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	164:4 165:4 189:4 129:4 168:2 183:1 166:1 167:1 97:1 145:1 11:4 10:2 169:2 101:1 88:1 15:4 14:4 137:4 73:1 31:1 90:1 170:2 16:1 171:4 75:4 172:1
+k	Marill	ASC 83	ASC	83	Basic	No	seite
+k	Azumarill	SSP 74	SSP	74	Stage 1	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	207	Stanislaus Dusek	Dragapult	26389	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 285:2 286:2 25:2 65:1 27:1 66:1 55:1 97:1 26:1 24:1 11:4 10:3 28:2 29:1 14:4 15:4 13:4 31:2 32:1 58:3 34:4 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	208	Yury Aleksanyan	Hydrapple	26980	7	3	4	papier		2026-12-19T21:51:52.838708+00:00	64:4 131:2 190:2 133:2 128:2 129:2 130:2 25:2 135:1 145:1 26:1 134:1 11:4 10:2 100:2 101:1 13:4 137:4 14:2 31:1 32:1 138:4 75:13
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	209	Pablo Pijper	N's Zoroark	26981	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	82:4 83:4 24:2 84:2 0:1 1:1 86:1 87:1 85:1 36:1 223:1 26:1 11:4 10:4 69:3 88:1 185:1 70:1 15:4 89:3 14:3 31:2 13:2 91:1 220:1 93:2 35:8
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	210	Antoine Boulay	Dragapult Dudunsparce	26982	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 3:2 4:1 127:1 24:2 27:1 25:1 11:4 10:3 28:3 29:1 14:4 15:4 13:4 30:4 31:2 32:1 33:2 19:3 34:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	211	Vojtěch Kotlán	Raging Bolt Ogerpon	26983	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	64:4 25:3 63:2 55:2 139:2 26:1 65:1 66:1 28:4 11:2 10:2 69:1 70:1 72:4 13:4 140:2 31:2 32:1 58:4 75:10 141:2 78:2 34:2 77:1
+k	Iris's Fighting Spirit	JTG 149	JTG	149	Supporter	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	212	Noah Hustadt	Froslass Munkidori	26984	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	79:3 80:2 121:1 24:3 228:2 229:2 160:1 161:1 25:1 36:1 27:1 11:4 28:2 287:2 200:2 10:2 8:1 245:1 101:1 15:4 13:3 14:2 115:2 31:2 12:1 16:1 33:2 77:3 35:3 34:3 162:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	213	Ricki Madsen	Starmie Froslass	26985	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	79:4 121:2 80:2 122:1 160:3 161:2 24:3 27:1 25:1 11:4 8:3 10:3 187:2 28:1 9:1 13:4 14:4 15:4 12:1 16:1 33:3 77:5 35:3 162:1 53:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	215	Tim Peters	Dragapult	26986	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 25:2 27:1 7:1 26:1 11:4 28:3 10:3 29:1 15:4 14:4 13:4 57:3 31:2 32:1 33:2 37:1 19:4 35:3 34:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	217	Lisa Steinmüller	Festival Lead	26987	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	164:4 165:4 128:3 189:1 129:3 168:2 183:1 166:1 167:1 97:1 11:4 100:2 10:2 169:1 88:1 101:1 15:4 14:4 31:2 137:2 115:1 90:1 73:1 16:2 170:2 171:4 75:5
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	218	Timo Klein	N's Zoroark	26988	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	82:4 83:4 84:2 86:1 87:1 0:1 1:1 223:1 24:1 85:1 25:1 27:1 26:1 11:4 69:3 10:3 88:1 224:1 15:4 14:3 89:3 13:2 31:1 73:1 203:1 91:2 93:2 37:1 35:8
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	219	Denise Negraszus	Alakazam Dudunsparce	26989	7	3	4	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:4 96:3 3:3 4:3 99:1 145:1 97:1 26:1 8:4 100:4 10:3 101:1 15:4 14:4 57:3 102:2 31:1 103:1 16:2 17:4 106:4 20:1 34:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	220	Mike Davies	Festival Lead	26990	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	164:4 165:4 128:2 189:2 129:3 168:2 183:1 166:1 167:1 97:1 11:4 100:2 10:2 88:1 101:1 169:1 15:4 14:4 137:4 90:1 103:1 73:1 170:2 16:2 171:4 75:5
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	221	Rasmus Mejldal	Dragapult Blaziken	26991	7	3	4	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 142:2 143:1 144:2 24:2 25:1 66:1 27:1 26:1 173:1 11:4 10:3 28:2 100:1 15:4 13:4 14:3 57:3 31:2 32:1 37:2 58:1 34:3 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	223	Sicco Verwer	Raging Bolt Ogerpon	26992	7	3	4	papier		2026-12-19T21:51:52.838708+00:00	25:3 64:3 63:3 24:2 55:2 139:2 68:1 210:1 26:1 65:1 28:4 10:2 185:1 11:1 70:1 69:1 72:4 13:4 31:2 140:2 32:1 58:3 75:8 78:2 141:2 35:2 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	224	Ethan Wilde	Raging Bolt Ogerpon	26993	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	63:3 64:3 25:3 139:2 55:2 65:1 66:1 68:1 7:1 56:1 26:1 28:4 10:2 69:1 70:1 11:1 13:4 72:4 140:2 31:2 32:1 58:3 75:8 78:2 141:2 34:2 19:1 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	317	Matthew Clarke	Raging Bolt Ogerpon	26993	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	63:3 64:3 25:3 139:2 55:2 65:1 66:1 68:1 7:1 56:1 26:1 28:4 10:2 69:1 70:1 11:1 13:4 72:4 140:2 31:2 32:1 58:3 75:8 78:2 141:2 34:2 19:1 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	225	Bastien Lamotte	Dragapult Dusknoir	26994	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 59:2 60:2 61:1 24:2 27:1 25:1 26:1 10:4 11:4 28:2 62:1 15:4 13:4 14:4 31:2 32:1 57:1 33:1 163:1 37:1 19:3 34:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	227	Benjamin Bladh	Rocket's Mewtwo	26995	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	146:4 147:4 42:2 148:2 149:2 150:1 66:1 11:4 45:4 46:3 43:3 47:1 48:4 13:4 137:1 90:1 31:1 103:1 72:1 105:1 170:1 51:3 75:6 52:4 34:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	229	Jelle van Kampen	Dragapult Dusknoir	26996	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 59:2 60:1 61:1 24:2 25:2 27:1 26:1 11:4 10:3 28:2 100:1 62:1 15:4 14:4 13:4 31:2 57:2 73:1 32:1 33:1 37:1 19:3 34:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	230	Guillaume Flament	Alakazam Dudunsparce	26997	7	3	4	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:4 96:3 3:2 2:1 4:3 26:1 97:1 145:1 99:1 8:4 10:3 100:3 11:1 101:1 15:4 14:4 57:3 102:2 31:1 156:1 103:1 104:2 17:3 106:3 34:2 20:1
+k	Carvanha	PFL 60	PFL	60	Basic	No	seite
+k	Mega Sharpedo ex	PFL 61	PFL	61	Stage 1	No	seite
+k	Toxel	PFL 67	PFL	67	Basic	No	seite
+k	Toxtricity	PFL 68	PFL	68	Stage 1	No	seite
+k	Mega Signal	MEG 121	MEG	121	Item	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	231	Yunus Emre Piroglu	Sharpedo Toxtricity	26998	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	288:3 289:3 24:3 63:3 290:2 291:2 85:2 7:1 11:4 29:3 10:3 70:2 13:4 14:4 292:2 15:2 31:2 91:1 220:1 125:2 159:1 35:8 76:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	232	Niels Van Ravenzwaaij	Dragapult Dusknoir	26999	7	3	4	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 59:2 60:2 61:1 25:2 24:2 26:1 27:1 11:4 10:3 28:2 100:1 62:1 15:4 13:4 14:4 31:2 32:1 73:1 37:2 33:1 34:3 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	234	Krzysztof Figas	Lopunny Dudunsparce	27000	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	3:3 2:1 4:3 127:1 0:2 1:2 79:2 121:2 5:1 145:1 56:1 25:1 11:4 9:4 8:3 10:3 47:1 15:4 14:4 13:3 31:2 16:2 220:1 17:2 18:4 77:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	236	Jannik Bölch	Festival Lead	27001	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	164:4 165:4 181:1 128:3 189:1 129:4 168:2 183:1 166:1 167:1 97:1 11:4 10:2 169:1 88:1 101:1 15:4 14:4 137:3 73:2 31:1 115:1 90:1 170:2 16:1 171:4 75:5
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	237	James-Andrew Sannad	Alakazam Dudunsparce	27002	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	94:3 6:1 95:3 96:3 3:2 2:1 4:3 26:1 97:1 145:1 99:1 10:3 100:3 8:3 101:1 15:4 14:4 102:3 57:3 31:1 156:1 103:1 104:2 105:1 17:3 106:4 34:2 20:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	238	Zlatko Ristic	Lopunny Dudunsparce	27003	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	3:2 2:2 4:3 127:1 0:2 1:2 79:2 121:2 145:1 25:1 5:1 11:3 9:3 10:3 8:2 29:2 15:4 14:4 13:4 12:1 31:1 16:3 17:3 18:4 77:3 20:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	239	Simone Fiorito	Lopunny Dudunsparce	27004	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	3:2 2:2 4:3 0:3 1:3 264:1 265:1 7:1 5:1 6:1 11:4 9:4 10:4 8:3 13:4 14:4 15:3 12:3 16:2 17:3 18:4 19:3 20:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	240	Stefan Wagenaar	Lopunny Dudunsparce	27005	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	3:3 2:1 4:3 127:1 0:2 1:2 79:2 121:2 56:1 5:1 145:1 9:4 11:4 10:3 8:3 179:1 14:4 15:4 13:3 12:2 31:1 16:2 17:2 18:4 77:3 20:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	242	Max Kempe	Dragapult Dudunsparce	26782	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 3:2 4:2 127:1 24:2 27:1 11:4 10:3 28:3 245:2 246:1 13:4 14:4 15:4 31:2 12:2 220:1 33:2 34:4 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	272	Jan-Patrick Strohmeier	Dragapult Dudunsparce	26782	7	4	3	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 3:2 4:2 127:1 24:2 27:1 11:4 10:3 28:3 245:2 246:1 13:4 14:4 15:4 31:2 12:2 220:1 33:2 34:4 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	243	Bilal Ziyani	Rocket's Mewtwo	27006	7	3	4	papier		2026-12-19T21:51:52.838708+00:00	146:4 147:4 148:2 42:2 149:2 150:1 66:1 11:4 45:3 46:3 43:2 44:1 47:1 48:4 13:4 137:1 31:1 103:1 72:1 90:1 15:1 170:2 105:1 104:1 51:2 75:5 52:4 34:1
+k	Team Rocket's Porygon-Z	DRI 155	DRI	155	Stage 2	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	244	Julien Naa	Rocket's Honchkrow	27007	7	3	4	papier		2026-12-19T21:51:52.838708+00:00	38:4 39:3 40:2 41:2 293:1 149:1 42:1 44:4 43:4 47:4 46:4 45:4 48:4 14:4 49:3 31:2 50:1 51:4 52:4 53:4
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	245	Javier Rosano	Raging Bolt Ogerpon	27008	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	25:4 63:3 64:3 139:2 67:1 247:1 56:1 65:1 55:1 26:1 66:1 28:4 10:2 69:1 11:1 70:1 13:4 72:4 31:2 140:2 32:1 58:3 75:8 78:3 141:3 77:1 34:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	246	Echo Stuart	Rocket's Mewtwo	27009	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	146:4 147:4 148:2 42:2 149:1 66:1 150:1 26:1 46:4 11:4 45:3 44:2 43:1 47:1 48:4 13:4 31:2 14:2 156:1 170:1 220:1 51:3 75:5 52:4 34:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	248	Martin Desombre	Dragapult Blaziken	27010	7	3	4	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 142:2 143:1 144:2 24:2 27:1 66:1 25:1 173:1 26:1 11:4 10:4 100:2 15:4 13:4 14:4 57:3 31:2 32:1 58:1 33:1 19:3 34:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	249	Willi Schiebelbein	Lucario Hariyama	27011	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	194:4 195:3 196:3 201:2 202:2 197:2 25:1 11:4 29:2 10:2 70:1 88:1 277:1 13:4 113:4 14:4 114:4 73:1 203:1 16:3 125:1 78:10
+k	Black Kyurem ex	SSP 48	SSP	48	Basic	No	seite
+k	Counter Gain	SSP 169	SSP	169	Tool	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	250	Cem Kara	Dragapult Dudunsparce	27012	7	3	4	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:3 3:2 4:1 127:1 294:1 27:1 11:4 28:3 10:3 246:1 15:4 14:4 13:4 31:2 72:1 32:1 295:1 33:2 34:4 35:3 19:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	251	Samuel Deng	Dragapult Blaziken	27013	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 142:2 143:1 144:2 24:2 173:1 66:1 27:1 26:1 25:1 208:1 11:4 10:3 100:2 28:1 14:4 15:4 13:4 57:2 31:2 32:1 33:2 34:3 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	252	Patrick Wesenhagen	Crustle	27014	8	5	1	papier		2026-12-19T21:51:52.838708+00:00	212:4 213:3 63:3 210:1 10:4 11:4 47:4 123:2 8:2 185:1 217:1 218:4 12:4 15:2 13:2 219:1 115:1 220:1 125:1 51:1 172:4 18:4 221:3 117:2 75:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	253	Emanuel da Silva	Dragapult	27015	7	3	4	papier		2026-12-19T21:51:52.838708+00:00	21:3 22:3 23:1 24:2 66:2 228:1 229:1 25:1 7:1 208:1 27:1 145:1 11:4 29:2 28:2 10:2 15:4 14:4 30:4 13:4 31:2 102:2 32:1 16:2 34:5 35:2 19:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	255	Kira Hendy	Festival Lead	27016	7	4	3	papier		2026-12-19T21:51:52.838708+00:00	164:4 165:4 128:3 189:1 129:3 168:1 183:1 166:1 167:1 97:1 145:1 11:4 100:2 10:2 169:2 101:1 88:1 15:4 14:4 137:3 31:1 103:1 73:1 115:1 16:1 170:1 192:1 171:4 75:4 172:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	256	Christoph Wiederker	Raging Bolt Ogerpon	27017	8	6	0	papier		2026-12-19T21:51:52.838708+00:00	25:3 64:3 63:3 55:2 139:2 67:1 56:1 66:1 65:1 26:1 68:1 28:4 10:2 69:2 70:1 11:1 13:4 72:4 140:2 31:2 32:1 58:4 75:8 78:2 141:2 34:1 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	257	Larry Joe Snellink	Dragapult	27018	7	4	3	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 25:2 24:2 97:1 26:1 7:1 55:1 27:1 10:4 11:4 28:2 62:1 13:4 15:4 14:4 57:3 31:2 32:1 33:2 34:4 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	258	Koen Smid	Raging Bolt Ogerpon	27019	7	4	3	papier		2026-12-19T21:51:52.838708+00:00	63:4 25:3 64:3 139:2 55:2 65:1 66:1 26:1 68:1 56:1 28:4 69:2 10:2 70:1 11:1 13:4 72:4 31:2 140:2 32:1 58:3 75:8 141:2 78:2 34:2 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	259	Jason Sayle	Hydrapple	27020	7	4	3	papier		2026-12-19T21:51:52.838708+00:00	64:4 204:2 132:2 133:2 128:2 129:2 130:2 134:2 25:2 135:1 26:1 11:4 10:2 136:1 100:1 101:1 70:1 137:4 13:3 31:2 14:1 32:1 138:4 75:13
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	261	Tom Van Geenhoven	Clefairy Ogerpon	27021	7	4	3	papier		2026-12-19T21:51:52.838708+00:00	25:4 66:4 63:4 64:4 55:2 26:1 56:1 11:4 10:3 28:1 169:1 13:4 72:4 32:1 74:4 58:4 75:7 106:4 34:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	262	Roberto Zavagnin	Lucario Hariyama	27022	7	4	3	papier		2026-12-19T21:51:52.838708+00:00	194:3 195:3 196:3 201:2 202:2 197:2 25:1 11:4 29:2 10:2 211:1 47:1 88:1 9:1 114:4 113:4 13:4 14:3 90:1 31:1 115:1 16:1 125:2 78:9 117:2
+k	Pokémon Catcher	POR 82	POR	82	Item	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	263	Ashwin van Gool	Lopunny Dudunsparce	27023	7	4	3	papier		2026-12-19T21:51:52.838708+00:00	3:4 4:4 0:3 1:3 5:2 79:1 121:1 8:4 9:4 11:4 10:2 13:4 14:4 15:4 296:3 16:3 17:3 18:4 77:2 20:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	264	Jonathan Gorgos	Lopunny Dudunsparce	27024	7	4	3	papier		2026-12-19T21:51:52.838708+00:00	3:3 2:1 4:3 127:1 0:3 1:2 79:2 121:2 56:1 5:1 6:1 145:1 11:4 9:4 10:3 8:3 15:4 14:4 13:3 12:1 16:2 17:3 18:4 77:3 20:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	313	Benjamin Gorgos	Lopunny Dudunsparce	27024	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	3:3 2:1 4:3 127:1 0:3 1:2 79:2 121:2 56:1 5:1 6:1 145:1 11:4 9:4 10:3 8:3 15:4 14:4 13:3 12:1 16:2 17:3 18:4 77:3 20:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	265	Emmanouil Vamvoukas	Dragapult Dudunsparce	27025	7	4	3	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 3:2 4:2 24:2 27:1 7:1 36:1 25:1 11:4 10:4 28:3 29:1 15:4 13:4 14:4 31:2 32:1 33:2 19:4 35:3 34:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	266	Saâd Mednouny	Crustle	27026	7	4	3	papier		2026-12-19T21:51:52.838708+00:00	212:4 213:3 63:2 210:1 11:4 123:4 47:4 10:3 30:4 12:4 218:4 102:2 15:1 115:1 13:1 104:2 220:1 159:2 18:4 172:4 221:3 75:1 117:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	267	Anton Kuvshinnikov	Raging Bolt Ogerpon	27027	7	4	3	papier		2026-12-19T21:51:52.838708+00:00	63:3 64:3 25:3 139:2 55:2 85:1 26:1 66:1 65:1 56:1 68:1 28:4 10:2 69:2 185:1 70:1 11:1 72:4 13:3 31:2 140:2 73:1 32:1 58:3 75:8 78:2 141:2 34:1 77:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	270	Edward Rayner	Lopunny Dudunsparce	27028	7	4	3	papier		2026-12-19T21:51:52.838708+00:00	2:4 4:3 127:1 0:3 1:3 145:1 6:1 5:1 8:4 11:4 9:4 10:4 13:4 14:4 12:4 15:3 16:2 17:3 18:4 221:2 20:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	271	Javier Palomera	Rocket's Mewtwo	27029	7	4	3	papier		2026-12-19T21:51:52.838708+00:00	146:4 147:4 149:2 148:2 42:2 66:1 151:1 11:4 43:3 45:3 46:3 44:1 48:4 13:4 90:1 72:1 103:1 156:1 31:1 105:2 104:1 51:2 75:5 52:4 34:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	274	Rune Heiremans	Dragapult Dudunsparce	27030	7	4	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 3:2 4:2 24:2 27:2 25:1 26:1 7:1 11:4 10:3 28:3 29:1 15:4 14:4 13:4 31:2 32:1 33:2 19:4 34:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	275	Arvydas Skripka	Mega Lucario	27031	7	5	2	papier		2026-12-19T21:51:52.838708+00:00	193:3 195:3 3:3 4:2 127:1 197:2 196:2 11:4 10:3 246:1 8:1 29:1 113:4 114:4 13:4 15:3 14:3 31:1 192:1 125:2 78:8 117:4
+k	Energy Search	POR 72	POR	72	Item	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	276	Yoav Mandaloui	Rocket's Mewtwo	27032	7	5	2	papier		2026-12-19T21:51:52.838708+00:00	146:4 147:4 149:2 42:2 148:2 150:1 66:1 43:3 45:3 46:3 11:3 44:1 48:4 13:4 31:2 72:1 297:1 90:1 105:2 104:2 170:1 51:2 75:6 52:4 34:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	277	Leyton Hindle-Cain	Cynthia's Garchomp	27033	7	5	2	papier		2026-12-19T21:51:52.838708+00:00	109:4 110:4 111:3 107:4 108:3 112:1 225:1 11:4 10:4 47:1 187:1 179:1 15:4 14:4 113:4 12:3 31:1 32:1 116:4 117:4 78:4
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	278	Daniel Monticelli	Dragapult	27034	7	5	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 27:2 24:2 25:2 281:1 1:1 36:1 7:1 97:1 85:1 26:1 11:4 10:4 28:2 15:4 13:4 14:4 31:2 32:1 58:1 33:1 19:3 34:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	279	Norman Borchardt	Dragapult Dusknoir	27035	7	5	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 59:2 60:2 61:1 24:2 26:1 25:1 27:1 11:4 10:3 28:2 100:1 62:1 29:1 15:4 13:4 14:4 57:2 31:2 32:1 33:1 163:1 19:3 34:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	280	Julian Möller	Ogerpon Meganium	27036	7	5	2	papier		2026-12-19T21:51:52.838708+00:00	64:3 241:2 242:2 243:2 131:2 132:2 133:2 226:1 227:1 135:1 27:1 25:1 26:1 11:4 100:2 10:2 101:1 136:1 137:4 13:4 14:3 73:1 31:1 72:1 32:1 138:4 75:10
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	281	Goncalo Ferreira	Lopunny Dudunsparce	27037	7	5	2	papier		2026-12-19T21:51:52.838708+00:00	3:3 2:1 4:3 127:1 0:3 1:2 66:2 5:1 145:1 11:4 9:4 10:3 8:2 70:1 13:4 14:4 15:3 12:2 156:2 31:1 16:2 17:3 18:4 34:3 162:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	282	Matteo Daiki Rizzio	Dragapult Dudunsparce	27038	7	5	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 3:2 4:2 127:1 24:2 27:1 97:1 25:1 11:4 28:3 10:3 71:2 14:4 13:4 15:4 31:2 73:1 32:1 58:1 33:1 34:4 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	283	Stef Jonge	Clefairy Ogerpon	27039	7	5	2	papier		2026-12-19T21:51:52.838708+00:00	64:3 66:3 226:2 227:2 25:1 26:1 65:1 55:1 63:1 240:1 5:1 11:3 69:2 28:2 10:2 136:1 13:4 72:4 140:2 31:2 90:1 74:3 58:3 75:8 77:3 34:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	284	Sebastian Rytter Hall	Dragapult	27040	6	3	5	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 3:1 4:1 27:1 7:1 25:1 26:1 11:4 10:3 28:3 185:1 15:4 13:4 14:4 30:3 31:2 32:1 12:1 33:2 19:4 34:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	285	Loris Jaumot	N's Zoroark	27041	7	5	2	papier		2026-12-19T21:51:52.838708+00:00	82:4 83:4 86:2 87:1 84:2 223:1 24:1 36:1 26:1 85:1 25:1 11:3 69:3 10:3 70:1 224:1 88:1 29:1 15:4 31:3 89:3 13:2 14:2 203:1 91:2 93:2 37:1 35:8
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	286	Kristian Hodas	Dragapult Dudunsparce	27042	7	5	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 3:2 127:1 4:1 25:2 24:2 85:1 36:1 26:1 27:1 11:4 10:3 28:2 62:1 13:4 14:4 15:4 31:2 32:1 33:2 58:1 19:3 34:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	287	Brendan Cobner	Festival Lead	27043	7	5	2	papier		2026-12-19T21:51:52.838708+00:00	164:4 165:3 128:2 189:2 129:3 168:1 183:1 278:1 279:1 166:1 167:1 97:1 145:1 11:4 169:2 10:2 88:1 101:1 14:4 15:4 137:3 31:2 90:1 73:1 170:2 16:1 171:4 138:1 75:5
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	288	Michael Peuyn	Festival Lead	27044	7	5	2	papier		2026-12-19T21:51:52.838708+00:00	189:4 129:4 164:4 165:3 166:1 167:1 168:1 183:1 97:1 145:1 11:4 10:2 29:1 101:1 88:1 169:1 14:4 137:4 15:4 31:2 115:1 103:1 170:2 16:1 192:1 171:4 75:5
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	289	Emir Cökerim	Dragapult	27045	7	5	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 27:2 25:2 7:1 55:1 66:1 97:1 198:1 26:1 11:4 10:3 28:3 62:1 14:4 15:4 13:4 31:2 32:1 33:2 34:4 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	290	Ömer Sahin	Lucario Hariyama	27046	7	5	2	papier		2026-12-19T21:51:52.838708+00:00	194:4 195:3 201:2 202:2 3:2 4:2 196:2 197:2 11:4 29:2 10:2 9:1 169:1 14:4 114:4 113:4 13:3 203:1 31:1 16:2 125:2 78:10
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	291	Xueao Hu	Dragapult Dudunsparce	27047	7	5	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 3:2 4:2 127:1 24:2 27:1 11:4 71:3 28:3 10:3 62:1 14:4 15:4 13:3 57:2 31:2 32:1 33:2 163:1 19:3 34:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	292	Robyn Spamer	Mega Lucario	27048	7	5	2	papier		2026-12-19T21:51:52.838708+00:00	193:3 194:1 195:3 3:3 4:2 127:1 196:3 197:2 11:4 10:3 9:2 8:2 114:4 113:4 15:3 14:2 13:2 31:1 220:1 125:2 78:9 117:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	293	Benjamin Omar	Lopunny Dudunsparce	27049	7	5	2	papier		2026-12-19T21:51:52.838708+00:00	3:4 4:3 127:1 0:2 1:2 79:2 121:2 5:2 145:1 6:1 11:4 9:4 10:3 8:1 15:4 14:4 13:4 12:3 16:2 220:1 17:3 18:4 77:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	294	Taha Erkan	Okidogi Barbaracle	27050	6	3	5	papier		2026-12-19T21:51:52.838708+00:00	272:3 196:3 273:2 274:2 197:2 24:1 275:1 210:1 7:1 11:4 10:3 277:2 276:2 123:2 185:1 113:4 14:4 31:2 12:2 186:1 16:1 17:2 78:8 76:4 162:1 117:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	295	Benjamin Stenzel	Dragapult Dudunsparce	27051	6	3	5	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 3:2 4:2 127:1 24:2 25:1 26:1 66:1 27:1 11:4 10:3 28:2 62:1 29:1 13:4 14:4 15:4 57:2 31:2 32:1 33:2 19:3 34:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	296	Daniel Berner	Lopunny Dudunsparce	27052	6	3	5	papier		2026-12-19T21:51:52.838708+00:00	3:2 2:2 4:3 127:1 0:2 1:2 79:2 121:2 145:1 5:1 11:4 9:4 8:3 10:3 14:4 13:4 12:3 15:3 31:1 16:2 220:1 17:3 18:4 77:3
+k	Zoroark	WHT 62	WHT	62	Stage 1	No	seite
+k	Smoochum	SSP 75	SSP	75	Basic	No	seite
+k	Cofagrigus	SSP 83	SSP	83	Stage 1	No	seite
+k	Boomerang Energy	TWM 166	TWM	166	Special Energy	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	297	Alessandro Bertagna	Slowking	27053	7	5	2	papier		2026-12-19T21:51:52.838708+00:00	254:4 255:3 256:2 298:1 299:1 25:1 257:1 258:1 55:1 63:1 66:1 300:1 26:1 11:4 8:2 123:1 169:1 10:1 70:1 47:1 101:1 14:4 13:3 156:3 31:3 102:1 90:1 157:1 260:4 34:4 106:4 301:1
+k	Sacred Charm	PFL 93	PFL	93	Tool	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	298	Tom Boom	Kangaskhan Bouffalant	27054	7	5	2	papier		2026-12-19T21:51:52.838708+00:00	230:3 63:2 25:2 24:2 299:2 42:1 54:1 55:1 26:1 11:4 47:4 10:4 28:2 29:1 218:4 12:4 31:2 102:1 235:1 48:1 13:1 302:2 159:1 34:6 35:3 77:2 18:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	299	Marc Tobis	Festival Lead	27055	7	5	2	papier		2026-12-19T21:51:52.838708+00:00	128:4 129:4 164:4 165:4 181:1 168:1 183:1 166:1 167:1 145:1 97:1 11:4 10:2 29:1 101:1 100:1 88:1 169:1 15:4 14:4 137:3 90:1 103:1 170:2 16:2 171:4 75:4 172:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	300	Drägo van Meenen	Dragapult Blaziken	27056	7	5	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 142:2 143:1 144:2 24:2 27:1 66:1 26:1 25:1 11:4 10:3 100:2 28:2 15:4 13:4 14:4 57:3 31:2 32:1 58:1 37:1 19:3 34:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	301	Kajetan Patzker	Hydrapple	27057	7	5	2	papier		2026-12-19T21:51:52.838708+00:00	64:4 131:2 132:2 133:2 189:2 129:2 130:2 134:1 135:1 25:1 26:1 11:4 100:2 10:2 101:1 136:1 70:1 137:4 13:4 31:2 14:1 32:1 138:4 75:13
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	302	Berry Agricola	Alakazam Dudunsparce	27058	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:4 96:3 3:3 4:3 99:1 97:1 26:1 100:4 8:4 10:3 101:1 15:4 14:4 57:3 102:3 31:1 103:1 104:3 17:3 106:4 34:1 20:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	303	Leif Koalenz	N's Zoroark	27059	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	82:4 83:4 24:2 84:2 86:1 87:1 26:1 208:1 223:1 85:1 27:1 11:4 69:3 10:3 224:2 185:2 88:1 15:4 14:4 31:2 89:2 90:1 13:1 91:2 93:2 35:8
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	304	Cynthia Scholtus	Ogerpon Meganium	26253	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	64:4 131:2 132:2 133:2 241:2 242:2 243:2 226:1 227:1 27:1 26:1 25:1 11:4 100:2 10:2 136:1 101:1 13:4 137:4 14:3 32:1 31:1 72:1 138:4 75:11
+k	Totodile	TEF 39	TEF	39	Basic	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	306	Koen van Meijel	Starmie Froslass	27060	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	160:3 161:2 79:3 80:2 121:1 24:3 303:1 25:1 26:1 27:1 11:4 10:3 28:2 8:2 124:1 9:1 15:4 13:4 14:3 31:2 12:1 16:2 33:3 77:5 35:3 162:1 53:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	307	Dustin Hoffmann	Rocket's Mewtwo	27061	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	146:4 147:4 42:2 149:2 148:2 151:1 66:1 43:4 46:3 45:3 11:3 44:1 48:4 13:4 31:2 297:2 72:1 90:1 104:2 170:1 51:2 17:1 75:5 52:4 34:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	308	Albéric Lutz	Festival Lead	27062	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	164:4 165:4 181:1 189:2 128:2 129:4 168:1 183:1 166:1 167:1 11:4 10:2 88:2 100:1 101:1 169:1 15:4 14:4 137:3 73:1 31:1 115:1 90:1 170:2 16:2 171:4 75:5
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	309	Francesca M Mizzi	Grimmsnarl Froslass	27063	6	4	4	papier		2026-12-19T21:51:52.838708+00:00	24:4 205:3 206:2 207:2 79:2 80:2 3:2 4:2 54:1 27:1 36:1 25:1 26:1 11:3 47:2 10:2 123:1 14:4 15:3 57:2 31:2 32:1 72:1 13:1 73:1 16:1 209:3 35:7 34:1 76:1
+k	Ralts	MEG 58	MEG	58	Basic	No	seite
+k	Kirlia	MEG 59	MEG	59	Stage 1	No	seite
+k	Mega Gardevoir ex	MEG 60	MEG	60	Stage 2	No	seite
+k	Azumarill ex	ASC 84	ASC	84	Stage 1	No	seite
+k	Zacian	PFL 45	PFL	45	Basic	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	310	Anar Guliyev	Mega Gardevoir	27064	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	304:3 305:2 306:2 24:2 55:2 285:1 307:1 26:1 308:1 25:1 66:1 154:1 11:4 123:4 9:3 10:2 29:2 12:4 156:3 13:3 57:2 126:1 163:1 158:1 34:7 106:3 76:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	311	Jonas Habekost	Lopunny Dudunsparce	27065	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	3:3 2:1 4:3 127:1 79:2 121:2 0:2 1:2 5:1 25:1 145:1 9:4 11:4 8:3 10:3 29:1 15:4 14:4 13:3 31:2 16:2 220:1 17:3 18:4 77:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	312	Jonas Schuler	Hop's Trevenant	26298	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	261:4 262:3 263:2 267:2 99:1 55:1 26:1 66:1 97:1 266:1 11:4 10:4 47:4 268:3 14:4 269:2 31:2 12:2 13:1 90:1 270:4 16:1 271:4 106:4 18:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	314	Niels van Rijn	Dragapult Blaziken	27066	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 142:2 143:1 144:2 24:2 66:1 25:1 27:1 26:1 173:1 97:1 11:4 10:3 100:2 28:1 15:4 13:4 57:3 14:3 31:2 32:1 33:1 58:1 34:3 19:3 35:2
+k	Duraludon	SCR 106	SCR	106	Basic	No	seite
+k	Archaludon ex	SSP 130	SSP	130	Stage 1	No	seite
+k	Mega Mawile ex	MEG 94	MEG	94	Basic	No	seite
+k	Full Metal Lab	TEF 148	TEF	148	Stadium	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	315	Enzo Louvet	Archaludon Dudunsparce	27067	6	4	4	papier		2026-12-19T21:51:52.838708+00:00	309:4 310:3 3:3 4:2 127:1 5:2 311:1 26:1 25:1 225:1 11:4 10:4 211:2 185:1 14:4 13:4 218:4 31:3 12:2 220:1 312:2 253:10
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	316	Kevin Stuber	Starmie Dusknoir	27068	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	59:4 60:3 61:2 160:3 161:2 24:2 27:1 26:1 54:1 55:1 25:1 11:4 8:3 10:2 9:1 179:1 13:4 15:4 14:3 12:3 31:2 33:3 77:3 53:3 35:2 162:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	318	Enrique Real Perdomo	Dragapult	27069	6	4	4	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:2 25:2 56:1 26:1 55:1 54:1 27:1 97:1 11:4 10:3 28:3 29:1 13:4 14:4 15:4 57:2 31:2 220:1 58:1 33:1 34:4 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	319	Brian Kentgens	Dragapult	27070	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 24:3 27:2 25:2 26:1 66:1 97:1 11:4 28:3 10:2 29:1 15:4 13:4 14:4 31:2 57:2 32:1 58:2 33:1 35:3 34:3 19:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	320	Gavin Hoebeeck	Dragapult Blaziken	27071	6	4	4	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 142:2 143:1 144:2 24:2 27:1 66:1 26:1 25:1 11:4 10:3 28:2 100:1 47:1 15:4 13:4 14:4 31:2 57:2 32:1 58:1 33:1 37:1 19:3 34:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	321	Robin Schrijvers	Greninja	27072	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	118:3 119:2 120:2 79:2 121:1 59:2 60:2 61:2 25:2 55:1 26:1 27:1 11:4 8:3 10:2 123:2 88:1 29:1 15:4 14:3 57:3 13:3 31:2 125:1 126:1 77:7 53:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	322	Rubèn Schonewille	N's Zoroark	27073	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	82:4 83:4 84:2 86:1 87:1 223:1 208:1 36:1 24:1 85:1 26:1 11:4 10:3 69:2 71:1 29:1 70:1 224:1 88:1 15:4 14:3 13:3 89:3 31:2 91:1 220:1 93:2 37:1 35:8
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	323	Alexandre Mabire	Archaludon Dudunsparce	27074	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	309:4 310:4 3:4 4:3 127:1 311:1 225:1 5:1 25:1 145:1 11:4 10:4 191:3 29:3 47:1 13:4 14:4 31:2 203:1 17:3 253:10
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	324	Floris Muis	Dragapult Blaziken	27075	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 142:2 143:1 144:2 248:1 24:2 26:1 25:1 66:1 27:1 97:1 11:4 10:3 47:1 28:1 29:1 15:4 13:4 57:3 14:3 31:2 32:1 163:1 33:1 19:3 34:3 35:2
+k	Haban Berry	PRE 111	PRE	111	Tool	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	325	Alicia Tichelaar	Okidogi Barbaracle	27076	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	272:3 196:3 273:2 274:2 197:2 275:1 7:1 66:1 11:4 10:3 277:2 276:2 70:2 113:4 14:4 31:2 186:1 114:1 72:1 16:2 313:1 17:3 78:8 76:4 162:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	326	Florian Giesa	Starmie Dusknoir	27077	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	59:4 60:3 61:1 160:3 161:2 79:2 80:1 121:1 24:1 27:1 25:1 55:1 11:4 8:4 10:2 9:1 29:1 13:4 14:4 15:4 31:2 12:2 33:3 77:4 53:2 35:1 162:1
+k	Chi-Yu	MEG 31	MEG	31	Basic	No	seite
+k	Prime Catcher	TEF 157	TEF	157	Item	Yes	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	328	Lukas Boaventura Uhde	Basic Box	27078	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	64:4 63:2 25:2 68:1 55:1 65:1 66:1 314:1 149:1 56:1 26:1 11:3 10:2 239:2 136:1 70:1 137:4 72:4 13:4 31:2 251:2 315:1 58:3 75:11 76:4
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	329	Lukas Striswald	Dragapult	27079	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 25:2 24:2 27:2 85:1 56:1 26:1 36:1 11:4 10:4 28:3 15:4 14:4 13:4 31:3 32:1 58:2 35:4 34:3 19:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	330	Jeffrey Boer	Starmie Froslass	27080	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	79:4 121:2 80:2 160:3 161:2 24:3 2:2 4:1 127:1 25:1 27:1 8:4 11:4 29:2 28:2 10:2 246:1 14:4 15:4 13:3 33:2 77:4 35:3 53:2 162:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	331	Yitian Gu	Dragapult Dudunsparce	27081	6	4	4	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 3:2 127:1 4:1 24:2 25:1 26:1 27:1 11:4 10:3 28:3 29:1 13:4 14:4 15:4 30:3 31:2 32:1 33:2 19:3 34:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	332	Johannes Forster	Lopunny Dudunsparce	27082	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	3:3 2:1 4:3 127:1 0:2 1:2 79:2 121:2 5:1 145:1 56:1 11:4 9:4 10:3 8:2 29:1 14:4 15:4 13:4 12:2 31:1 16:2 17:2 18:4 77:3 20:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	333	Ludovic Orban	Dragapult Dusknoir	27083	6	4	4	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 59:2 60:1 61:1 24:2 25:1 54:1 7:1 27:1 26:1 11:4 10:3 28:3 100:1 15:4 14:4 13:4 31:3 57:2 32:1 33:2 34:3 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	335	Simone Colnaghi	Festival Lead	27084	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	189:4 129:4 164:4 165:3 166:2 167:1 168:1 183:1 145:1 97:1 11:4 10:3 88:1 169:1 101:1 8:1 15:4 14:4 137:4 115:1 31:1 73:1 103:1 170:2 16:1 171:4 75:3 162:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	336	Matthew Wong	Cynthia's Garchomp	27085	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	109:4 110:4 111:3 107:4 108:3 112:1 225:1 11:4 10:3 47:1 29:1 8:1 187:1 15:4 14:4 113:3 114:2 31:1 115:1 32:1 12:1 73:1 116:3 117:4 78:4
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	337	Thomas Junk	Starmie Froslass	27086	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	160:3 161:2 79:3 80:2 121:2 24:2 25:2 11:4 9:3 10:3 28:2 8:2 200:2 47:2 245:1 15:4 13:4 297:3 14:2 315:1 33:3 77:5 35:3
+k	Zeraora	DRI 78	DRI	78	Basic	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	338	Jannes Bellmann	Slowking	27087	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	254:4 255:3 59:2 61:1 256:2 55:1 26:1 66:1 25:1 299:1 298:1 258:1 259:1 63:1 316:1 11:4 70:3 10:1 31:4 14:4 13:3 57:2 156:2 115:1 90:1 157:1 260:4 106:4 34:4
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	339	Callum Barnett	Rocket's Mewtwo	24436	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	146:4 147:4 148:2 42:2 149:2 66:1 11:4 43:3 46:3 45:3 44:2 47:1 13:4 48:4 284:2 31:2 137:1 72:1 192:1 51:3 75:5 52:4 34:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	340	Kevin Caron	Dragapult Dusknoir	27088	7	6	1	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 59:2 60:1 61:1 24:2 27:1 25:1 11:4 28:3 10:3 62:1 29:1 15:4 14:4 57:3 13:3 31:3 32:1 33:2 163:1 34:3 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	341	Guus Hinrichs	Ogerpon Meganium	27089	6	4	4	papier		2026-12-19T21:51:52.838708+00:00	64:4 241:2 242:2 243:2 131:2 132:2 133:2 25:2 27:1 26:1 11:4 100:3 10:2 101:1 29:1 136:1 47:1 137:4 13:4 14:2 31:1 32:1 138:4 75:11
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	344	Dominik Fink	Hydrapple	27090	7	7	0	papier		2026-12-19T21:51:52.838708+00:00	64:4 189:2 129:2 130:2 131:2 132:2 133:2 134:2 25:2 135:1 26:1 11:4 10:2 100:1 101:1 136:1 47:1 137:4 13:4 32:1 14:1 31:1 138:3 75:14
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	345	Melf Jäkel	Rocket's Honchkrow	27091	6	5	3	papier		2026-12-19T21:51:52.838708+00:00	38:4 39:3 40:2 41:2 149:1 42:1 46:4 47:4 44:4 43:4 45:4 48:4 14:3 31:2 49:2 50:1 105:3 51:4 53:4 52:4
+k	Dusk Ball	SSP 175	SSP	175	Item	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	347	Patrick McKay	Basic Box	27092	6	3	3	papier		2026-12-19T21:51:52.838708+00:00	64:4 65:2 25:2 68:1 7:1 55:1 63:1 26:1 66:1 11:3 239:2 136:1 10:1 69:1 29:1 137:4 72:4 251:4 13:4 31:2 315:1 317:1 58:2 75:11 76:4
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	348	Patrick Buhse	Festival Lead	27093	6	5	3	papier		2026-12-19T21:51:52.838708+00:00	164:4 165:4 189:2 128:2 129:3 168:1 183:1 166:1 167:1 97:1 145:1 11:4 10:2 169:2 101:1 100:1 88:1 14:4 15:4 137:3 31:2 90:1 73:1 115:1 170:2 16:1 171:4 75:5
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	349	Willy Böstro	Ogerpon Meganium	27094	6	5	3	papier		2026-12-19T21:51:52.838708+00:00	64:4 241:2 242:2 243:2 131:2 132:2 133:2 249:1 227:1 27:1 26:1 25:1 11:4 100:2 10:2 29:1 101:1 136:1 137:4 13:3 14:2 31:1 73:1 32:1 72:1 138:4 75:11
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	350	Robin Schmitz	Dragapult Dusknoir	27095	5	3	6	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 59:2 60:1 61:1 25:2 26:1 27:1 55:1 24:1 54:1 11:4 10:3 28:2 100:1 29:1 13:4 14:4 15:4 57:3 31:2 32:1 163:1 58:1 34:3 19:3 35:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	351	Oliver Duncan	Dragapult Dusknoir	27096	6	6	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 59:2 60:1 61:1 24:2 26:1 25:1 27:1 11:4 10:3 28:2 62:1 100:1 29:1 15:4 13:4 14:4 57:2 31:2 32:1 163:1 33:1 37:1 34:3 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	353	Kay Müller	Rocket's Honchkrow	27097	6	6	2	papier		2026-12-19T21:51:52.838708+00:00	38:4 39:3 40:2 41:2 293:1 42:1 46:4 44:4 43:4 45:4 47:4 48:4 49:3 14:3 31:2 13:1 50:1 73:1 51:3 159:1 53:4 52:4
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	354	Kevin Mukaschew	Dragapult Dudunsparce	27098	6	6	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 3:2 4:2 127:1 24:2 36:1 27:1 11:4 10:4 28:3 13:4 15:4 14:4 31:2 12:1 73:1 32:1 33:2 34:4 19:3 35:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	355	Pyr Tromp	Ogerpon Meganium	27099	6	6	2	papier		2026-12-19T21:51:52.838708+00:00	64:4 131:2 132:2 133:2 241:2 242:2 243:2 226:1 227:1 27:1 26:1 25:1 100:4 11:4 10:2 136:1 101:1 137:4 13:4 14:2 31:1 32:1 138:4 75:11
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	356	Nicolo Castignoli	Alakazam Dudunsparce	27100	6	4	2	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:4 96:3 3:3 4:3 97:1 145:1 98:1 99:1 26:1 100:4 8:4 10:3 101:1 15:4 14:4 57:3 102:2 31:1 103:1 104:2 17:3 106:4 20:1 34:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	357	Lars Claessens	Lopunny Dudunsparce	27101	6	6	2	papier		2026-12-19T21:51:52.838708+00:00	3:3 2:1 4:3 127:1 0:3 1:3 5:1 7:1 6:1 145:1 8:4 9:4 10:3 11:3 29:1 12:4 13:4 14:4 15:3 16:2 17:3 18:4 19:2 20:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	358	Ward Knuts	Raging Bolt Ogerpon	26516	5	4	5	papier		2026-12-19T21:51:52.838708+00:00	64:4 226:3 227:3 139:2 63:2 5:2 247:1 55:1 67:1 26:1 240:1 28:4 10:2 11:1 13:4 14:3 31:2 140:2 251:1 72:1 297:1 186:1 32:1 58:3 163:1 75:6 78:3 141:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	359	Patrick Schafft	Raging Bolt Ogerpon	26630	6	6	2	papier		2026-12-19T21:51:52.838708+00:00	25:3 63:3 64:3 139:2 55:2 65:1 155:1 68:1 66:1 26:1 67:1 56:1 28:4 69:2 10:2 70:1 11:1 72:4 13:4 140:2 31:2 32:1 58:3 75:8 141:2 78:2 77:1 34:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	360	Emanuel Renato Stan	Dragapult Blaziken	27102	5	4	5	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:2 142:2 143:1 144:2 24:2 27:1 26:1 145:1 25:1 66:1 11:4 10:3 28:2 100:1 13:4 14:4 15:4 57:3 31:2 32:1 33:1 163:1 19:3 34:3 35:2
+k	Repel	MEG 126	MEG	126	Item	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	362	Steve Van Den Broeck	Lopunny Dudunsparce	27103	6	6	2	papier		2026-12-19T21:51:52.838708+00:00	2:2 3:2 4:3 127:1 0:3 1:3 5:2 145:1 6:1 11:4 9:4 8:3 10:3 14:4 13:4 15:3 12:3 318:1 16:2 17:3 18:4 221:3 20:1
+k	Petilil	JTG 6	JTG	6	Basic	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	363	Daniel Czechleba	Festival Lead	27104	6	6	2	papier		2026-12-19T21:51:52.838708+00:00	189:4 129:4 164:3 165:3 181:1 319:1 279:1 168:1 183:1 145:1 97:1 11:4 10:2 88:1 169:1 101:1 29:1 14:4 15:4 137:4 31:2 73:1 90:1 170:2 16:2 171:4 75:5
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	364	Man Ho Fan	N's Zoroark	27105	6	6	2	papier		2026-12-19T21:51:52.838708+00:00	82:4 83:4 84:2 24:2 0:1 1:1 223:1 36:1 26:1 85:1 25:1 11:4 10:4 69:2 185:1 88:1 15:4 13:4 89:3 31:2 203:1 14:1 104:2 91:1 93:2 37:1 35:8
+k	Girafarig	TWM 83	TWM	83	Basic	No	seite
+k	Farigiraf ex	TEF 108	TEF	108	Stage 1	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	365	Mehdi Hafi	Kangaskhan Bouffalant	27106	6	6	2	papier		2026-12-19T21:51:52.838708+00:00	230:2 231:1 320:2 321:1 63:2 66:2 238:1 145:1 151:1 42:1 24:1 47:4 28:4 11:4 10:3 218:4 12:4 115:3 13:2 31:2 14:1 297:1 235:1 51:2 35:4 34:4 78:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	366	Karina Hinze	Lucario Hariyama	27107	5	3	4	papier		2026-12-19T21:51:52.838708+00:00	194:3 195:3 196:3 201:2 202:2 197:2 25:1 97:1 11:4 10:2 29:2 9:1 47:1 88:1 14:4 113:4 114:4 13:3 115:1 31:1 203:1 16:2 125:1 78:10 117:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	369	Jan-Philipp Merkel	Cynthia's Garchomp	26590	4	3	7	papier		2026-12-19T21:51:52.838708+00:00	109:4 110:4 111:3 107:4 108:3 112:1 225:1 11:4 10:4 187:2 47:1 15:4 14:4 113:3 114:2 12:2 32:1 116:4 78:5 117:4
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	370	Sakarias Svensson	Okidogi Barbaracle	27108	6	7	1	papier		2026-12-19T21:51:52.838708+00:00	272:3 196:3 273:2 274:2 197:2 275:1 24:1 7:1 10:4 11:4 277:2 88:1 14:4 113:4 12:2 31:2 114:2 186:1 16:2 17:2 78:10 76:4 162:1
+k	Koraidon	SSP 116	SSP	116	Basic	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	371	Kelian Aka	Raging Bolt Ogerpon	27109	6	7	1	papier		2026-12-19T21:51:52.838708+00:00	25:3 64:3 55:2 63:2 139:2 26:1 66:1 67:1 56:1 65:1 322:1 28:4 10:2 69:2 70:1 239:1 13:4 137:4 72:2 315:1 140:1 31:1 58:3 75:8 78:3 141:3 77:1 34:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	372	Drew Stephenson	Rocket's Mewtwo	27110	6	3	1	papier		2026-12-19T21:51:52.838708+00:00	146:4 147:4 42:2 149:2 148:2 66:1 11:4 43:3 45:3 46:2 44:1 47:1 48:4 13:4 137:2 31:1 15:1 72:1 90:1 103:1 105:2 51:3 75:6 52:4 34:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	373	Tygo Rouwenhorst	Rocket's Mewtwo	26550	6	7	1	papier		2026-12-19T21:51:52.838708+00:00	146:4 147:4 149:2 42:2 148:2 66:1 46:3 43:3 45:3 11:3 44:2 47:1 48:4 13:4 137:2 31:2 72:1 104:1 170:1 192:1 51:3 75:6 52:4 34:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	374	Leopoldo Mico'	Greninja	27111	6	7	1	papier		2026-12-19T21:51:52.838708+00:00	118:3 119:2 120:3 3:3 4:3 127:1 59:2 60:2 61:1 25:1 26:1 27:1 11:4 10:2 8:2 29:1 70:1 15:4 14:4 13:3 57:3 31:2 192:1 17:2 77:5 53:3
+k	Cook	TWM 147	TWM	147	Supporter		seite
+k	Community Center	TWM 146	TWM	146	Stadium	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	375	Colin Mazur	Crustle	27112	5	5	4	papier		2026-12-19T21:51:52.838708+00:00	212:4 213:3 63:3 210:1 11:4 10:4 47:4 217:1 8:1 123:1 185:1 323:1 12:4 218:4 13:2 15:2 219:1 115:1 220:1 51:2 324:1 172:4 221:4 18:4 117:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	376	Lukas Maier	Ogerpon Meganium	27113	6	7	1	papier		2026-12-19T21:51:52.838708+00:00	64:4 204:2 132:2 133:2 241:2 242:2 243:2 25:2 26:1 27:1 11:3 10:2 100:2 276:1 136:1 101:1 137:4 13:3 30:2 31:2 14:2 72:1 32:1 138:4 75:11
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	377	Rudolf Hoffmann	Rocket's Mewtwo	27114	6	7	1	papier		2026-12-19T21:51:52.838708+00:00	146:4 147:4 148:2 42:2 149:2 66:1 11:3 43:3 45:3 46:2 47:2 44:1 48:4 13:4 137:3 103:1 31:1 14:1 15:1 72:1 104:1 170:1 192:1 51:2 75:5 52:4 34:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	378	Hagen Wiedemann	Alakazam Dudunsparce	27115	6	7	1	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:4 96:3 3:3 4:3 26:1 97:1 99:1 145:1 100:4 10:3 8:3 101:1 15:4 14:4 57:3 102:3 31:1 103:1 104:3 17:3 106:4 34:1 20:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	379	Ivo Piket	Ogerpon Meganium	27116	6	7	1	papier		2026-12-19T21:51:52.838708+00:00	64:4 204:2 132:2 133:2 241:2 242:2 243:2 25:2 27:1 26:1 11:4 100:3 10:2 136:1 101:1 29:1 137:4 14:3 13:3 203:1 138:4 75:13
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	380	Lia Reitsema	N's Zoroark	27117	6	7	1	papier		2026-12-19T21:51:52.838708+00:00	82:4 83:4 86:2 87:1 84:2 0:1 1:1 36:1 24:1 85:1 26:1 223:1 11:4 10:3 69:2 70:1 88:1 185:1 15:4 89:3 14:2 31:2 13:2 73:1 90:1 91:2 93:2 37:1 35:8
+k	Punk Helmet	PFL 92	PFL	92	Tool	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	381	Michelangelo Ragni	Rocket's Honchkrow	27118	6	7	1	papier		2026-12-19T21:51:52.838708+00:00	38:4 39:3 40:2 41:1 42:2 44:4 47:4 45:4 46:4 43:4 14:4 49:4 48:4 31:3 50:1 325:1 51:3 53:4 52:4
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	382	Alex Burke	Greninja	26451	6	7	1	papier		2026-12-19T21:51:52.838708+00:00	118:3 119:2 120:2 79:2 121:1 59:2 60:2 61:2 25:2 26:1 55:1 27:1 11:4 10:2 123:2 8:2 169:1 13:4 15:4 14:3 57:3 31:2 126:1 125:1 77:7 53:3
+k	Crustle	BLK 52	BLK	52	Stage 1	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	383	Alexander Sturgess	Crustle	27119	6	7	1	papier		2026-12-19T21:51:52.838708+00:00	212:4 213:3 326:1 24:2 145:1 210:1 11:4 10:4 28:3 276:2 47:2 8:2 218:4 12:4 31:2 15:2 13:2 14:1 220:1 18:4 35:3 221:3 75:3 78:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	384	Alexander Blem	Lucario Hariyama	27120	6	7	1	papier		2026-12-19T21:51:52.838708+00:00	194:3 195:3 196:3 201:2 202:2 197:2 25:1 210:1 11:4 10:2 47:1 9:1 31:4 113:4 114:4 13:4 14:4 115:2 16:2 192:1 125:1 78:9
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	385	Alex Nicolaou	Alakazam Dudunsparce	27121	5	6	3	papier		2026-12-19T21:51:52.838708+00:00	94:4 95:4 96:3 3:3 4:3 127:1 97:1 26:1 5:1 8:4 10:3 100:3 216:1 15:4 14:4 57:3 102:3 31:1 103:1 156:1 17:3 106:3 53:2 34:2 20:1
+k	Bronzor	TEF 68	TEF	68	Basic	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	386	Rob van de Vijver	Slowking	27122	5	2	2	papier		2026-12-19T21:51:52.838708+00:00	254:3 255:3 55:2 63:2 256:2 66:2 327:1 229:1 258:1 208:1 257:1 299:1 26:1 11:4 8:2 70:2 10:1 101:1 14:4 13:4 31:3 156:3 115:1 315:1 260:4 106:4 34:4 301:1
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	387	Lucas Moch	Dragapult	27123	5	4	2	papier		2026-12-19T21:51:52.838708+00:00	21:4 22:4 23:3 25:2 24:2 27:2 0:1 1:1 7:1 26:1 11:4 28:3 10:3 15:4 14:4 13:4 57:3 31:2 220:1 58:1 33:1 34:4 19:3 35:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	388	Oguz Güven	Festival Lead	27124	5	4	2	papier		2026-12-19T21:51:52.838708+00:00	164:4 165:4 128:2 189:2 129:4 168:2 183:1 166:1 167:1 145:1 27:1 11:4 10:2 100:1 169:1 88:1 29:1 14:4 15:4 137:3 31:2 90:1 115:1 170:2 16:1 171:4 75:5
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	389	Aday Aksoy	Lopunny Dudunsparce	27125	5	7	2	papier		2026-12-19T21:51:52.838708+00:00	3:2 2:2 4:3 127:1 79:2 121:2 0:2 1:2 145:1 56:1 25:1 5:1 9:4 11:4 10:3 8:3 29:1 15:4 13:4 14:4 31:1 12:1 16:1 17:2 18:4 77:3 20:1
+k	Surfing Beach	MEG 129	MEG	129	Stadium	No	seite
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	390	Dirk Teske	Starmie Froslass	27126	5	5	2	papier		2026-12-19T21:51:52.838708+00:00	160:4 161:3 79:4 121:2 80:2 145:2 200:4 11:4 10:3 245:2 9:2 12:4 15:4 13:4 220:1 328:4 77:8 53:3
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	391	Marissa Hoek	Cynthia's Garchomp	27127	5	2	2	papier		2026-12-19T21:51:52.838708+00:00	109:4 110:4 111:3 107:3 108:3 27:1 112:1 11:4 10:3 29:2 47:2 187:2 15:4 113:4 14:4 114:2 115:1 32:1 116:3 37:1 117:4 78:4
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	393	Alessio Indelicato	Grimmsnarl Froslass	27128	4	5	5	papier		2026-12-19T21:51:52.838708+00:00	24:4 205:3 206:2 207:2 79:2 80:2 36:1 97:1 85:1 208:1 27:1 26:1 11:4 47:4 10:3 14:3 31:3 13:3 15:3 57:2 32:1 72:1 16:1 209:3 35:8
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	394	Joshua Horne	Lucario Hariyama	27129	5	4	1	papier		2026-12-19T21:51:52.838708+00:00	194:4 195:4 201:2 202:2 196:2 197:2 25:1 11:4 211:2 29:1 10:1 9:1 47:1 113:4 13:4 114:4 14:3 73:1 115:1 16:3 192:1 125:1 78:9 117:2
+d	0064	535	Regional Utrecht – Limitless	2026-05-16	TEF-POR	395	Eric Hendrickson	Starmie Dusknoir	27130	5	8	1	papier		2026-12-19T21:51:52.838708+00:00	160:3 161:2 59:3 60:2 61:2 24:2 27:1 26:1 11:4 8:3 211:2 28:2 10:2 29:1 14:4 15:4 13:3 31:3 12:2 90:1 16:2 33:3 77:3 35:3 53:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	1	Diego Varea Barrera	Dragapult Dudunsparce	26835	12	2	1	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 3:2 4:2 127:1 24:2 26:1 25:1 27:1 7:1 11:4 10:3 28:3 29:1 14:4 15:4 13:4 31:2 32:1 33:2 19:4 35:3 34:3
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	2	Fernando Chapoñan	Dragapult	27854	10	1	4	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 24:2 3:1 4:1 27:1 36:1 7:1 26:1 66:1 85:1 25:1 11:4 10:3 28:2 29:2 15:4 13:4 14:4 31:2 315:1 58:2 33:1 19:3 34:3 35:3
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	3	Angel Aranibar Huamaní	Dragapult Dusknoir	27855	10	2	2	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 59:2 60:1 61:1 24:2 27:2 26:1 7:1 54:1 25:1 55:1 11:4 10:3 28:2 62:1 15:4 14:4 13:3 57:2 31:2 32:1 37:1 33:1 19:3 34:3 35:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	4	Julian Nicolas Conde Borjas	Festival Lead	27856	10	2	2	papier		2026-12-19T21:58:21.823395+00:00	189:4 129:3 164:4 165:4 168:2 183:1 166:1 167:1 27:1 11:4 10:3 101:1 88:1 169:1 100:1 137:4 14:4 15:4 31:2 103:1 115:1 16:1 170:1 192:1 171:4 75:5
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	5	Sergio César Augusto Torres Ramírez	Slowking	27792	11	1	1	papier		2026-12-19T21:58:21.823395+00:00	254:4 255:3 55:2 256:2 25:2 257:1 299:1 258:1 259:1 26:1 66:1 11:4 8:2 70:2 101:1 123:1 124:1 14:4 13:4 31:3 156:3 90:1 105:2 260:4 106:4 34:3 301:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	6	Daichi Shimada	Dragapult Dusknoir	27857	9	2	2	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 59:2 60:1 61:1 24:2 27:1 26:1 25:1 11:4 28:3 10:3 100:2 13:4 14:4 15:4 57:3 31:2 32:1 33:2 34:3 19:3 35:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	7	Rodrigo Mathías Villalobos Vílchez	Starmie Froslass	27858	9	3	1	papier		2026-12-19T21:58:21.823395+00:00	79:3 80:2 121:2 24:3 160:2 161:2 2:1 3:1 4:2 127:1 25:1 27:1 11:4 8:4 28:2 10:2 29:2 9:1 15:4 14:4 13:3 31:1 33:2 35:3 77:3 53:2 34:1 162:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	8	Carlos Medina Astete	Crustle	27859	9	3	1	papier		2026-12-19T21:58:21.823395+00:00	63:4 212:3 213:3 214:2 215:1 210:1 11:4 10:4 47:3 8:2 28:2 217:1 276:1 216:1 218:4 12:3 13:2 15:2 115:1 219:1 220:1 18:4 172:4 77:2 221:2 75:1 78:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	9	Augusto Cesar Beringuer	Raging Bolt Ogerpon	26570	8	2	2	papier		2026-12-19T21:58:21.823395+00:00	63:3 25:3 64:3 139:2 55:2 65:1 66:1 26:1 56:1 155:1 68:1 28:4 10:2 69:2 70:1 11:1 13:4 72:4 140:2 31:2 32:1 58:3 75:8 141:2 34:2 78:2 77:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	10	Diego Makishi	Rocket's Honchkrow	26267	8	2	2	papier		2026-12-19T21:58:21.823395+00:00	38:4 39:3 40:2 41:1 42:2 43:4 44:4 45:4 46:4 47:4 14:4 48:4 49:4 31:3 13:1 50:1 51:3 52:4 53:4
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	11	Fernando Loayza Caceres	Dragapult	26829	8	3	1	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 24:2 3:1 4:1 25:1 7:1 27:1 26:1 11:4 28:3 10:3 29:1 13:4 15:4 30:4 14:4 31:2 32:1 33:2 19:4 34:3 35:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	14	Anthony Ouertani	Dragapult	26829	7	1	3	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 24:2 3:1 4:1 25:1 7:1 27:1 26:1 11:4 28:3 10:3 29:1 13:4 15:4 30:4 14:4 31:2 32:1 33:2 19:4 34:3 35:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	16	Henry Thompson	Dragapult	26829	8	3	0	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 24:2 3:1 4:1 25:1 7:1 27:1 26:1 11:4 28:3 10:3 29:1 13:4 15:4 30:4 14:4 31:2 32:1 33:2 19:4 34:3 35:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	62	Sam Rindal	Dragapult	26829	6	3	2	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 24:2 3:1 4:1 25:1 7:1 27:1 26:1 11:4 28:3 10:3 29:1 13:4 15:4 30:4 14:4 31:2 32:1 33:2 19:4 34:3 35:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	12	Fabrizio Inga Silva	Dragapult	27860	8	3	1	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 24:2 25:2 7:1 27:1 66:1 26:1 55:1 54:1 11:4 10:4 29:2 28:2 15:4 13:4 14:4 31:3 315:1 58:2 19:3 34:3 35:3
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	13	Gaston Kitela	Raging Bolt Ogerpon	27832	8	3	0	papier		2026-12-19T21:58:21.823395+00:00	63:3 64:3 25:3 139:2 55:2 66:1 26:1 238:1 56:1 65:1 28:4 10:2 69:2 70:1 11:1 13:4 72:4 140:2 31:2 32:1 58:4 75:8 141:2 78:2 34:2 77:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	15	Dylan Letona	Ogerpon Meganium	27861	7	1	3	papier		2026-12-19T21:58:21.823395+00:00	64:4 241:2 242:2 243:2 204:2 132:2 133:2 27:1 26:1 25:1 11:4 100:3 10:2 136:1 101:1 29:1 137:4 13:3 14:2 32:1 31:1 12:1 16:1 138:4 75:12
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	17	Javier Cruz	Dragapult Blaziken	27862	7	2	2	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:2 142:2 143:1 144:2 24:2 7:1 26:1 66:1 27:1 25:1 11:4 10:3 28:2 100:1 29:1 13:4 15:4 14:3 57:3 31:2 32:1 37:1 33:1 19:3 34:3 35:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	18	Jose Fuentes	Lopunny Dudunsparce	27863	7	2	2	papier		2026-12-19T21:58:21.823395+00:00	2:2 3:2 4:3 0:2 281:1 1:3 5:1 7:1 6:1 8:4 9:4 10:4 11:3 12:4 14:4 13:4 15:3 16:3 17:3 18:4 19:3 20:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	19	Ignacio Rodriguez	N's Zoroark	27864	7	2	2	papier		2026-12-19T21:58:21.823395+00:00	82:4 83:4 84:2 24:2 85:2 223:1 27:1 26:1 11:4 10:3 69:3 88:2 71:1 185:1 14:4 15:4 89:3 31:2 73:1 32:1 91:2 16:1 93:2 37:1 35:8
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	20	Alejandro Luciano Eijo	Alakazam Dudunsparce	27865	7	2	2	papier		2026-12-19T21:58:21.823395+00:00	94:4 95:4 96:3 3:3 4:2 166:1 167:1 26:1 99:1 98:1 100:4 8:4 10:2 101:1 30:4 14:4 15:4 57:3 103:1 102:1 104:2 16:1 138:2 106:4 34:1 20:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	21	Henry Gao	Dragapult Blaziken	26848	7	2	2	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:2 142:2 143:1 144:2 24:2 25:1 66:1 7:1 27:1 26:1 11:4 10:3 28:2 100:1 15:4 14:4 13:4 57:3 31:2 32:1 33:1 58:1 34:3 19:3 35:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	61	Austin Charles	Dragapult Blaziken	26848	6	3	2	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:2 142:2 143:1 144:2 24:2 25:1 66:1 7:1 27:1 26:1 11:4 10:3 28:2 100:1 15:4 14:4 13:4 57:3 31:2 32:1 33:1 58:1 34:3 19:3 35:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	22	Genaro Jean Paul Murga Olaya	Raging Bolt Ogerpon	27866	7	2	2	papier		2026-12-19T21:58:21.823395+00:00	25:3 64:3 63:3 139:2 55:2 66:1 238:1 65:1 26:1 67:1 56:1 28:4 10:2 136:1 69:1 11:1 70:1 72:4 13:4 140:2 31:2 32:1 58:3 75:8 34:2 141:2 78:2 77:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	23	Victor Freitas	Dragapult	26824	7	2	2	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 24:2 3:1 4:1 25:1 26:1 27:1 36:1 11:4 28:3 10:3 29:1 14:4 15:4 13:4 30:4 31:2 32:1 33:2 34:3 19:3 35:3
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	24	Miguel Angel Linares	Raging Bolt Ogerpon	26533	7	2	2	papier		2026-12-19T21:58:21.823395+00:00	63:3 64:3 25:3 55:2 139:2 56:1 68:1 66:1 65:1 26:1 28:4 10:2 69:2 70:1 11:1 13:4 72:4 31:2 140:2 32:1 58:4 75:8 34:2 141:2 78:2 77:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	25	Mauricio Serrano Ramirez	Alakazam Dudunsparce	27867	7	2	2	papier		2026-12-19T21:58:21.823395+00:00	94:4 95:4 96:3 3:3 4:3 98:1 26:1 145:1 97:1 99:1 8:4 100:4 10:3 101:1 15:4 14:4 57:3 102:2 103:1 104:2 105:1 17:3 106:4 20:1 34:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	26	Daiki Tokuhara	Dragapult	27868	7	2	2	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:2 228:2 229:2 85:1 97:1 36:1 26:1 25:1 27:1 66:1 24:1 11:4 10:2 8:2 28:2 29:1 62:1 13:4 15:4 14:4 31:2 32:1 58:2 34:4 19:3 35:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	27	Elias Eskaff Diaz	Rocket's Honchkrow	27869	7	2	2	papier		2026-12-19T21:58:21.823395+00:00	38:4 39:3 40:2 41:1 42:2 46:4 45:4 43:4 44:4 47:4 48:4 49:4 14:3 31:2 13:1 50:1 105:2 51:3 53:4 52:4
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	28	Sebastián Montalbán	Dragapult Dudunsparce	27870	7	2	2	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 3:2 4:2 24:2 26:1 27:1 25:1 11:4 28:3 10:3 29:1 13:4 15:4 14:4 30:4 31:2 32:1 33:2 34:3 19:3 35:2
+k	Energy Recycler	DRI 164	DRI	164	Item	No	seite
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	29	Edwin Coila	Raging Bolt Ogerpon	27871	7	3	1	papier		2026-12-19T21:58:21.823395+00:00	25:3 63:3 64:3 55:2 139:2 56:1 68:1 66:1 67:1 65:1 26:1 28:4 10:2 69:2 70:1 11:1 13:4 72:3 31:2 140:2 32:1 329:1 58:3 75:8 34:2 78:2 141:2 77:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	30	Martin Bech	Dragapult Blaziken	27872	7	3	1	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:2 142:2 143:1 144:2 248:1 24:2 25:1 26:1 27:1 66:1 11:4 10:3 28:2 100:1 29:1 13:4 15:4 14:3 57:3 31:2 32:1 33:1 163:1 34:3 19:3 35:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	31	Vinicius Passos	Festival Lead	27873	7	3	1	papier		2026-12-19T21:58:21.823395+00:00	164:4 165:4 128:4 129:4 166:1 167:1 168:1 97:1 11:4 100:2 88:2 10:1 169:1 101:1 15:4 14:4 137:4 31:2 73:1 90:1 170:2 16:2 171:4 75:5
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	32	Jose Roberto Cabriales de Hoyos	Alakazam Dudunsparce	27161	7	3	1	papier		2026-12-19T21:58:21.823395+00:00	94:4 95:4 96:3 3:3 4:3 26:1 98:1 145:1 99:1 97:1 8:4 100:3 10:2 101:1 14:4 15:4 30:4 57:3 102:1 103:1 16:2 159:3 106:4 34:1 20:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	33	Felipe Bastias	Dragapult Dusknoir	27874	7	3	1	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 59:2 60:1 61:1 24:2 7:1 27:1 26:1 25:1 11:4 10:3 28:2 100:2 62:1 29:1 14:4 15:4 13:3 31:2 57:2 32:1 37:2 19:3 34:3 35:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	34	Daifu Guzmán	Okidogi Barbaracle	27875	7	3	1	papier		2026-12-19T21:58:21.823395+00:00	272:3 196:3 273:2 274:2 197:2 275:1 7:1 210:1 66:1 99:1 24:1 11:4 10:3 277:2 70:2 276:1 71:1 113:4 14:4 31:2 72:1 186:1 16:2 17:2 78:8 76:4 162:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	35	Percy Arrieta	Mega Starmie	27876	7	3	1	papier		2026-12-19T21:58:21.823395+00:00	79:3 121:2 80:1 160:3 161:2 24:2 25:1 11:4 8:3 29:2 9:2 10:2 28:1 200:1 14:3 13:3 15:3 12:3 297:2 31:2 105:3 328:2 33:1 77:4 53:2 35:2 162:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	36	Tomas Traub	Dragapult Dudunsparce	27877	7	3	1	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 3:2 4:2 127:1 24:2 27:1 26:1 11:4 10:3 28:3 62:1 179:1 13:4 14:4 15:4 31:2 32:1 57:1 33:2 34:4 19:3 35:3
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	48	Matias Montecinos	Dragapult Dudunsparce	27877	6	3	2	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 3:2 4:2 127:1 24:2 27:1 26:1 11:4 10:3 28:3 62:1 179:1 13:4 14:4 15:4 31:2 32:1 57:1 33:2 34:4 19:3 35:3
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	37	Benjamín Ulloa Caroca	N's Zoroark	27878	7	3	1	papier		2026-12-19T21:58:21.823395+00:00	82:4 83:4 84:2 24:2 223:1 26:1 85:1 27:1 36:1 10:4 11:4 69:3 88:1 70:1 29:1 14:4 15:4 89:3 13:2 31:2 32:1 91:2 93:2 37:1 35:8
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	38	César Alberto Salinas Magaña	Dragapult Dusknoir	27879	7	3	1	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:2 59:2 60:1 61:1 24:2 27:1 25:1 26:1 11:4 10:3 28:2 100:1 62:1 47:1 29:1 15:4 13:4 14:4 31:3 57:1 32:1 37:2 163:1 19:3 34:3 35:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	39	Patricio Molina	Dragapult	27880	6	2	3	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 24:2 25:2 27:1 54:1 55:1 26:1 66:1 56:1 7:1 11:4 10:4 28:2 71:1 14:4 15:4 13:4 31:3 32:1 58:2 35:3 19:3 34:3
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	40	Damian Gabriel Riquel	Hydrapple	27881	6	2	3	papier		2026-12-19T21:58:21.823395+00:00	64:4 189:2 129:2 130:2 131:2 132:2 133:2 25:2 135:1 134:1 26:1 11:4 10:2 70:1 136:1 100:1 101:1 13:4 137:4 31:2 32:1 138:4 75:14
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	41	Matías Valencia	Dragapult Dudunsparce	27149	6	2	3	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 3:2 4:2 127:1 24:2 25:1 27:1 26:1 11:4 10:3 28:2 62:1 29:1 15:4 13:4 14:4 57:2 31:2 32:1 33:2 34:3 19:3 35:3
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	57	Hairo Garcia Torres	Dragapult Dudunsparce	27149	6	3	2	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 3:2 4:2 127:1 24:2 25:1 27:1 26:1 11:4 10:3 28:2 62:1 29:1 15:4 13:4 14:4 57:2 31:2 32:1 33:2 34:3 19:3 35:3
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	42	Benjamin Gutierrez	Dragapult	26827	6	2	3	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 24:2 26:1 25:1 36:1 27:1 11:4 10:4 28:3 29:2 15:4 14:4 30:4 13:3 31:3 32:1 37:2 34:3 19:3 35:3
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	43	Alvaro Guerrero	Dragapult Dudunsparce	27882	6	2	3	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 3:2 4:2 127:1 24:2 27:1 97:1 25:1 11:4 10:3 28:3 62:1 29:1 15:4 14:4 13:4 31:2 32:1 33:2 34:4 19:3 35:3
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	44	Manuel Urzúa	Basic Box	27883	6	2	3	papier		2026-12-19T21:58:21.823395+00:00	63:4 64:3 226:2 227:2 66:2 55:2 5:2 65:1 139:1 56:1 26:1 25:1 68:1 152:1 28:4 10:2 71:1 13:4 14:2 72:2 31:2 297:1 140:1 186:1 32:1 58:3 75:5 34:2 78:2 141:2 77:1
+k	Ruffian	JTG 157	JTG	157	Supporter	No	seite
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	45	Paolo Fabricio Castro Chavez	Alakazam Dudunsparce	27884	6	2	3	papier		2026-12-19T21:58:21.823395+00:00	94:4 95:4 96:4 2:2 3:1 4:3 5:1 97:1 98:1 10:4 8:3 100:2 101:1 330:1 185:1 14:4 15:3 57:3 30:2 31:1 115:1 103:1 102:1 17:4 106:4 34:2 20:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	46	Teo Hazard	Basic Box	27146	6	3	2	papier		2026-12-19T21:58:21.823395+00:00	63:4 64:3 226:2 227:2 55:2 66:2 5:2 26:1 68:1 56:1 65:1 139:1 25:1 28:4 10:2 69:1 71:1 13:4 14:2 31:2 72:2 297:1 186:1 32:1 140:1 58:3 75:5 34:2 78:2 141:2 77:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	47	Diego Fernando Guillen Pelaez	Rocket's Mewtwo	27144	6	3	2	papier		2026-12-19T21:58:21.823395+00:00	146:4 147:4 149:2 42:2 148:2 66:1 11:4 43:3 45:3 46:2 44:1 47:1 48:4 13:4 14:2 31:2 15:1 297:1 72:1 90:1 170:1 295:1 105:1 51:2 75:5 52:4 34:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	49	Raul Merino	Raging Bolt Ogerpon	27885	6	3	2	papier		2026-12-19T21:58:21.823395+00:00	63:3 64:3 25:3 139:2 55:2 65:1 68:1 173:1 26:1 56:1 85:1 28:4 10:2 69:2 70:1 11:1 13:4 72:4 31:2 140:2 32:1 58:4 75:8 141:2 78:2 19:1 77:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	50	Joaquín Orrego	N's Zoroark	27886	6	3	2	papier		2026-12-19T21:58:21.823395+00:00	82:4 83:4 84:2 24:2 27:1 85:1 25:1 223:1 11:4 10:4 88:2 69:2 185:1 13:4 14:4 15:4 89:3 31:2 32:1 72:1 325:2 93:2 35:8
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	51	Abraham Job Lomeli Valenzuela	Lopunny Dudunsparce	27887	6	3	2	papier		2026-12-19T21:58:21.823395+00:00	2:2 3:2 4:3 127:1 0:3 1:3 6:1 7:1 5:1 11:4 8:4 9:4 10:3 29:1 12:4 14:4 13:3 15:3 16:2 17:3 18:4 19:3 20:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	52	Shinji Alcalá Okayasu	Dragapult Dusknoir	27888	6	3	2	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 59:2 60:1 61:1 24:2 3:1 4:1 27:1 26:1 25:1 11:4 10:3 28:2 62:1 29:1 13:4 15:4 14:4 57:2 31:2 32:1 163:1 33:1 19:3 34:3 35:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	53	Oliver Rochin Montijo	Dragapult Dudunsparce	27889	5	1	5	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 3:2 4:2 127:1 24:2 25:1 26:1 27:1 7:1 11:4 10:3 28:2 62:1 29:1 13:4 15:4 14:4 31:2 32:1 33:3 19:4 34:3 35:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	54	Andy Sebastian Solís Chango	Dragapult Dusknoir	27890	5	1	5	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 59:2 60:2 61:1 27:1 66:1 26:1 25:1 24:1 11:4 10:3 28:2 62:1 100:1 14:4 13:4 15:4 57:2 31:2 115:1 32:1 33:1 163:1 19:3 34:3 35:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	55	Pablo Láscar Carvajal	Dragapult Dudunsparce	27891	6	3	2	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 3:2 4:2 127:1 24:2 36:1 27:1 7:1 11:4 10:3 28:2 29:1 71:1 15:4 13:4 14:4 31:2 57:1 32:1 12:1 33:2 19:3 34:3 35:3
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	56	Raul Chan	Basic Box	27892	6	3	2	papier		2026-12-19T21:58:21.823395+00:00	63:4 64:3 226:2 227:2 55:2 5:2 65:1 68:1 139:1 25:1 66:1 26:1 56:1 238:1 28:4 10:2 69:1 71:1 13:4 14:2 72:2 31:2 186:1 297:1 140:1 32:1 58:3 75:5 78:3 141:2 77:1 34:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	58	Matias Vivanco	Cynthia's Garchomp	27893	6	3	2	papier		2026-12-19T21:58:21.823395+00:00	109:4 110:4 111:3 107:3 108:3 112:1 11:4 10:3 47:1 187:1 8:1 29:1 113:4 14:4 15:3 114:2 57:2 12:2 115:1 32:1 31:1 116:3 78:5 117:3
+k	Bronzor	SSP 126	SSP	126	Basic	No	seite
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	59	Steven Hamula	Dragapult	27894	6	3	2	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 24:2 331:1 229:1 26:1 25:1 7:1 27:1 11:4 10:3 28:3 29:1 13:4 14:4 30:4 15:4 31:2 32:1 33:2 35:3 19:3 34:3
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	60	Filipe Passos	Dragapult	27895	6	3	2	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 24:2 25:2 7:1 27:1 26:1 55:1 54:1 56:1 11:4 10:4 28:2 13:4 15:4 14:4 57:3 31:2 32:1 58:2 19:4 34:3 35:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	63	Esteban Guzman	Lopunny Dudunsparce	27896	6	3	2	papier		2026-12-19T21:58:21.823395+00:00	3:3 2:1 4:3 127:1 0:2 1:2 79:2 121:2 5:1 145:1 56:1 11:4 8:3 9:3 10:3 245:1 15:4 14:4 13:3 12:2 31:1 16:2 17:3 18:4 77:3 20:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	64	Alexander Villacorta Maticorena	Dragapult	27897	6	4	1	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 59:2 60:2 24:2 25:2 27:1 26:1 11:4 10:3 28:2 29:1 8:1 62:1 14:4 15:4 13:4 57:2 31:2 32:1 163:1 37:1 19:3 34:3 35:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	65	Guillermo Linares	Dragapult	27323	6	4	1	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 24:2 27:1 26:1 55:1 25:1 7:1 11:4 10:4 28:3 15:4 13:4 14:4 57:3 31:2 32:1 33:1 163:1 37:1 34:4 19:3 35:3
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	66	Ricardo Vega	Dragapult Dudunsparce	27898	5	2	4	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 3:2 4:2 127:1 24:2 27:2 7:1 26:1 25:1 11:4 10:3 28:2 62:1 29:1 15:4 14:4 13:4 31:2 32:1 33:2 19:4 34:3 35:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	67	Alexander Bocanegra de la Cruz	Lucario Hariyama	27899	6	4	1	papier		2026-12-19T21:58:21.823395+00:00	194:4 195:3 196:3 201:2 202:2 197:2 25:1 11:4 29:2 10:2 9:1 113:4 114:4 14:4 13:3 31:2 115:1 16:2 192:1 125:1 163:1 78:9 117:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	68	Esteban Figueroa	Hydrapple	27900	6	4	1	papier		2026-12-19T21:58:21.823395+00:00	64:4 128:2 129:2 130:2 131:2 132:2 133:2 25:2 134:1 26:1 135:1 11:4 10:2 100:2 136:1 101:1 29:1 137:4 13:4 31:1 32:1 138:4 75:14
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	69	Matias Cisterna Nass	Hydrapple	27901	6	4	1	papier		2026-12-19T21:58:21.823395+00:00	64:4 189:2 129:2 130:2 204:2 132:2 133:2 134:2 135:1 26:1 25:1 11:4 10:2 100:2 136:1 101:1 70:1 137:4 13:3 14:1 32:1 31:1 138:4 75:14
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	70	Camilo Fernandez	Lopunny Dudunsparce	27902	6	4	1	papier		2026-12-19T21:58:21.823395+00:00	0:3 1:3 3:2 2:1 4:3 127:1 5:1 7:1 56:1 8:4 9:4 10:3 11:3 13:4 12:4 14:4 15:3 115:1 16:3 17:3 18:4 19:3 20:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	71	Fer Venegas	Dragapult Dusknoir	27903	6	4	1	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 59:2 60:1 61:1 24:2 27:1 7:1 25:1 26:1 11:4 10:3 28:2 62:1 13:4 15:4 14:4 31:3 57:2 32:1 33:1 163:1 37:1 19:3 34:3 35:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	72	Abelardo Borges	Lopunny Dudunsparce	27904	5	2	4	papier		2026-12-19T21:58:21.823395+00:00	3:3 2:1 4:3 127:1 0:3 1:3 5:1 6:1 7:1 11:4 9:4 10:3 8:2 70:2 14:4 15:4 12:3 13:3 318:1 16:2 220:1 17:3 18:4 19:3
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	73	Matías Fung	Festival Lead	27905	6	4	1	papier		2026-12-19T21:58:21.823395+00:00	164:4 165:4 128:3 189:1 129:3 166:1 167:1 168:1 183:1 145:1 97:1 11:4 10:2 88:2 101:1 169:1 100:1 14:4 137:4 15:4 31:2 90:1 115:1 170:2 16:1 171:4 75:5
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	74	Andrea Durand	Lucario Hariyama	27906	6	4	1	papier		2026-12-19T21:58:21.823395+00:00	194:3 195:3 196:3 201:2 202:2 197:2 25:1 11:4 10:3 29:2 9:1 14:4 13:4 113:4 114:4 115:2 31:1 192:1 16:1 125:1 17:1 78:9 117:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	75	Luis Venegas	Dragapult	27907	6	4	1	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 24:2 36:1 7:1 27:1 26:1 25:1 11:4 10:3 28:2 29:1 62:1 30:4 14:4 15:4 13:3 31:3 32:1 37:2 33:1 19:3 34:3 35:3
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	76	Jesus Rodriguez	Starmie Froslass	27908	6	4	1	papier		2026-12-19T21:58:21.823395+00:00	79:3 80:2 121:1 160:3 161:2 24:3 27:1 25:1 11:4 10:3 8:3 211:3 179:1 28:1 9:1 13:4 15:4 14:4 31:2 12:2 33:3 77:4 35:3 53:1 162:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	77	Gonzalo Kohatsu	Lopunny Dudunsparce	27909	5	3	3	papier		2026-12-19T21:58:21.823395+00:00	0:3 1:3 3:2 2:1 4:3 127:1 6:1 5:1 7:1 145:1 8:4 9:4 11:3 10:3 12:4 14:4 13:3 15:3 31:1 16:3 17:3 18:4 19:3 20:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	78	Renzo Rivero	Basic Box	27910	5	3	3	papier		2026-12-19T21:58:21.823395+00:00	63:3 64:3 226:2 227:2 55:2 5:2 66:2 139:1 65:1 25:1 26:1 68:1 56:1 28:4 10:2 69:1 71:1 13:4 72:3 14:2 31:2 32:1 140:1 186:1 297:1 58:3 75:5 34:2 141:2 78:2 77:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	79	Diego Castro Carrillo	Greninja	27911	5	3	3	papier		2026-12-19T21:58:21.823395+00:00	118:3 119:2 120:2 79:2 121:1 59:2 60:2 61:1 160:1 161:1 27:1 26:1 55:1 25:1 11:4 10:2 8:2 123:2 169:1 29:1 13:4 15:4 14:3 57:2 31:2 115:1 125:1 126:1 77:6 53:3
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	80	Bruno Watanabe	Raging Bolt Ogerpon	27912	5	4	2	papier		2026-12-19T21:58:21.823395+00:00	63:3 64:3 25:3 139:2 55:2 65:1 66:1 26:1 238:1 56:1 28:4 69:2 10:2 70:1 29:1 13:4 72:4 140:2 31:2 32:1 58:4 75:7 78:3 77:2 141:2 34:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	81	Adrian Palomino	Mega Lucario	27913	5	4	2	papier		2026-12-19T21:58:21.823395+00:00	194:2 193:2 195:3 196:3 3:2 4:2 127:1 197:2 25:1 11:4 10:4 29:3 14:4 114:4 113:4 13:3 15:2 203:1 125:2 78:9 117:2
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	82	David Jr Escalante Vásquez	Rocket's Mewtwo	27914	4	2	5	papier		2026-12-19T21:58:21.823395+00:00	146:4 147:4 42:2 148:2 149:2 66:1 43:3 46:3 45:3 11:3 47:2 44:1 48:4 13:4 137:2 72:2 31:2 192:1 170:1 51:3 75:6 52:4 34:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	83	Roberto Carlos Yapurasi Romero	Dragapult Dudunsparce	27915	5	4	2	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 3:2 4:2 127:1 24:2 27:1 25:1 26:1 11:4 10:3 28:3 29:1 62:1 15:4 13:4 14:4 31:2 32:1 33:2 58:1 19:3 34:3 35:3
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	84	Dante Salomón Gálvez Cano	Alakazam Dudunsparce	27916	5	4	2	papier		2026-12-19T21:58:21.823395+00:00	94:4 95:4 96:3 3:3 4:3 98:1 99:1 97:1 5:1 26:1 8:4 100:3 10:3 101:1 14:4 15:4 57:3 102:2 103:1 31:1 115:1 104:2 17:3 106:4 20:1 34:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	85	Enzo Rivera	Dragapult	27917	4	3	4	papier		2026-12-19T21:58:21.823395+00:00	21:4 22:4 23:3 24:2 3:1 4:1 27:1 26:1 25:1 66:1 11:4 10:3 28:3 29:1 15:4 14:4 13:4 30:3 31:2 32:1 33:2 34:4 35:3 19:3
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	86	Santiago Gean Paul Acevedo Serrano	Ogerpon Meganium	27918	5	5	1	papier		2026-12-19T21:58:21.823395+00:00	64:4 241:2 242:2 243:2 131:2 132:2 133:2 25:2 27:1 222:1 26:1 11:4 100:2 10:2 101:1 70:1 137:4 13:3 72:2 14:2 186:1 32:1 138:4 75:12
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	87	Hernán Claro	Clefairy Ogerpon	27919	5	5	1	papier		2026-12-19T21:58:21.823395+00:00	64:3 63:3 66:3 25:3 55:2 68:1 26:1 153:1 56:1 24:1 67:1 10:3 28:3 47:1 11:1 69:1 88:1 72:4 13:4 31:2 32:1 74:3 58:3 75:5 106:3 34:3 78:1 35:1
+d	0067	536	Special Event Lima – Limitless	2026-05-23	TEF-POR	88	Mateo Rosadio	Greninja	27920	5	5	1	papier		2026-12-19T21:58:21.823395+00:00	118:3 119:2 120:2 59:2 60:2 61:2 79:2 121:1 122:1 25:2 26:1 55:1 27:1 11:4 10:2 8:2 123:2 169:1 29:1 15:4 13:4 14:3 57:3 31:1 103:1 126:1 125:1 77:5 53:3

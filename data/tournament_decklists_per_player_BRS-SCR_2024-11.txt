@@ -1,0 +1,371 @@
+#decklisten-kompakt 1
+S	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	card_name	card_identifier	set_code	set_number	count	type	is_ace_spec	quelle	spielerzahl	druck_quelle	scraped_at
+K	card_name	card_identifier	set_code	set_number	type	is_ace_spec	druck_quelle
+D	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	quelle	spielerzahl	scraped_at
+k	Regidrago V	SIT 135	SIT	135	Basic	No	seite
+k	Regidrago VSTAR	SIT 136	SIT	136	VSTAR	No	seite
+k	Teal Mask Ogerpon ex	TWM 25	TWM	25	Basic	No	seite
+k	Dragapult ex	TWM 130	TWM	130	Stage 2	No	seite
+k	Giratina VSTAR	LOR 131	LOR	131	VSTAR	No	seite
+k	Kyurem	SFA 47	SFA	47	Basic	No	seite
+k	Squawkabilly ex	PAL 169	PAL	169	Basic	No	seite
+k	Mew ex	MEW 151	MEW	151	Basic	No	seite
+k	Fezandipiti ex	SFA 38	SFA	38	Basic	No	seite
+k	Cleffa	OBF 80	OBF	80	Basic	No	seite
+k	Radiant Charizard	CRZ 20	CRZ	20	Basic	No	seite
+k	Professor's Research	SVI 189	SVI	189	Supporter	No	seite
+k	Iono	PAL 185	PAL	185	Supporter	No	seite
+k	Boss's Orders	PAL 172	PAL	172	Supporter	No	seite
+k	Ultra Ball	SVI 196	SVI	196	Item	No	seite
+k	Nest Ball	SVI 181	SVI	181	Item	No	seite
+k	Energy Switch	SVI 173	SVI	173	Item	No	seite
+k	Earthen Vessel	PAR 163	PAR	163	Item	No	seite
+k	Super Rod	PAL 188	PAL	188	Item	No	seite
+k	Canceling Cologne	ASR 136	ASR	136	Item	No	seite
+k	Prime Catcher	TEF 157	TEF	157	Item	Yes	seite
+k	Switch	SVI 194	SVI	194	Item	No	seite
+k	Temple of Sinnoh	ASR 155	ASR	155	Stadium	No	seite
+k	Jamming Tower	TWM 153	TWM	153	Stadium	No	seite
+k	Grass Energy	SVE 1	SVE	1	Basic Energy	No	seite
+k	Fire Energy	SVE 2	SVE	2	Basic Energy	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	1	Alberto Conti	Regidrago	13521				papier		2026-12-20T00:55:15.750498+00:00	0:3 1:3 2:3 3:2 4:1 5:1 6:1 7:1 8:1 9:1 10:1 11:4 12:3 13:2 14:4 15:4 16:4 17:4 18:2 19:1 20:1 21:1 22:1 23:1 24:7 25:3
+k	Terapagos ex	SCR 128	SCR	128	Basic	No	seite
+k	Hoothoot	SCR 114	SCR	114	Basic	No	seite
+k	Noctowl	SCR 115	SCR	115	Stage 1	No	seite
+k	Pidgey	OBF 162	OBF	162	Basic	No	seite
+k	Pidgeot ex	OBF 164	OBF	164	Stage 2	No	seite
+k	Duskull	SFA 18	SFA	18	Basic	No	seite
+k	Duskull	BRS 60	BRS	60	Basic	No	seite
+k	Dusknoir	SFA 20	SFA	20	Stage 2	No	seite
+k	Fan Rotom	SCR 118	SCR	118	Basic	No	seite
+k	Bouffalant	SCR 119	SCR	119	Basic	No	seite
+k	Bloodmoon Ursaluna ex	TWM 141	TWM	141	Basic	No	seite
+k	Penny	SVI 183	SVI	183	Supporter	No	seite
+k	Professor Turo's Scenario	PAR 171	PAR	171	Supporter	No	seite
+k	Thorton	LOR 167	LOR	167	Supporter	No	seite
+k	Briar	SCR 132	SCR	132	Supporter	No	seite
+k	Rare Candy	SVI 191	SVI	191	Item	No	seite
+k	Buddy-Buddy Poffin	TEF 144	TEF	144	Item	No	seite
+k	Night Stretcher	SFA 61	SFA	61	Item	No	seite
+k	Hisuian Heavy Ball	ASR 146	ASR	146	Item	No	seite
+k	Feather Ball	ASR 141	ASR	141	Item	No	seite
+k	Counter Catcher	PAR 160	PAR	160	Item	No	seite
+k	Pal Pad	SVI 182	SVI	182	Item	No	seite
+k	Lost Vacuum	LOR 162	LOR	162	Item	No	seite
+k	Area Zero Underdepths	SCR 131	SCR	131	Stadium	No	seite
+k	Double Turbo Energy	BRS 151	BRS	151	Special Energy	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	2	Tord Reklev	Terapagos Noctowl	13522				papier		2026-12-20T00:55:15.750498+00:00	26:3 27:3 28:3 29:2 30:2 31:1 32:1 33:1 34:2 35:2 36:1 8:1 12:2 11:1 13:1 37:1 38:1 39:1 40:1 15:4 14:4 41:4 42:3 43:2 44:1 45:1 46:1 20:1 47:1 48:1 49:3 50:4
+k	Hisuian Goodra VSTAR	LOR 136	LOR	136	VSTAR	No	seite
+k	Haxorus	SFA 46	SFA	46	Stage 2	No	seite
+k	Superior Energy Retrieval	PAL 189	PAL	189	Item	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	3	Daniel Magda	Regidrago	13407				papier		2026-12-20T00:55:15.750498+00:00	2:4 0:3 1:3 3:2 4:1 7:1 5:1 51:1 9:1 6:1 52:1 11:4 12:2 13:2 14:4 17:4 15:4 16:4 53:2 43:1 20:1 21:1 19:1 22:1 24:8 25:2
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	60	Francesco Pasquale Caterino	Regidrago	13407				papier		2026-12-20T00:55:15.750498+00:00	2:4 0:3 1:3 3:2 4:1 7:1 5:1 51:1 9:1 6:1 52:1 11:4 12:2 13:2 14:4 17:4 15:4 16:4 53:2 43:1 20:1 21:1 19:1 22:1 24:8 25:2
+k	Shuppet	SVI 87	SVI	87	Basic	No	seite
+k	Banette ex	SVI 88	SVI	88	Stage 1	No	seite
+k	Banette	LOR 73	LOR	73	Stage 1	No	seite
+k	Ralts	ASR 60	ASR	60	Basic	No	seite
+k	Ralts	SIT 67	SIT	67	Basic	No	seite
+k	Kirlia	SIT 68	SIT	68	Stage 1	No	seite
+k	Gardevoir ex	SVI 86	SVI	86	Stage 2	No	seite
+k	Munkidori	TWM 95	TWM	95	Basic	No	seite
+k	Spiritomb	PAL 89	PAL	89	Basic	No	seite
+k	Scream Tail	PAR 86	PAR	86	Basic	No	seite
+k	Ciphermaniac's Codebreaking	TEF 145	TEF	145	Supporter	No	seite
+k	Trekking Shoes	ASR 156	ASR	156	Item	No	seite
+k	Gravity Gemstone	SCR 137	SCR	137	Tool	No	seite
+k	Artazon	PAL 171	PAL	171	Stadium	No	seite
+k	Psychic Energy	SVE 5	SVE	5	Basic Energy	No	seite
+k	Luminous Energy	PAL 191	PAL	191	Special Energy	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	4	Magnus Pedersen	Banette Gardevoir	13523				papier		2026-12-20T00:55:15.750498+00:00	54:4 55:3 56:1 57:2 58:1 59:4 60:2 61:2 7:1 62:1 63:1 12:4 11:2 13:2 64:1 38:1 14:4 42:4 65:2 46:2 20:1 18:1 15:1 66:2 67:2 68:6 69:3
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	5	Mateusz Łaszkiewicz	Banette Gardevoir	13524				papier		2026-12-20T00:55:15.750498+00:00	54:4 55:3 56:1 57:3 59:4 60:2 61:2 7:1 62:1 63:1 12:4 11:2 13:2 64:1 38:1 14:4 42:4 65:3 15:2 46:1 20:1 18:1 66:1 67:2 68:6 69:3
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	75	Gracjan Sass	Banette Gardevoir	13524				papier		2026-12-20T00:55:15.750498+00:00	54:4 55:3 56:1 57:3 59:4 60:2 61:2 7:1 62:1 63:1 12:4 11:2 13:2 64:1 38:1 14:4 42:4 65:3 15:2 46:1 20:1 18:1 66:1 67:2 68:6 69:3
+k	Iron Thorns ex	TWM 77	TWM	77	Basic	No	seite
+k	Arven	OBF 186	OBF	186	Supporter	No	seite
+k	Judge	SVI 176	SVI	176	Supporter	No	seite
+k	Colress's Tenacity	SFA 57	SFA	57	Supporter	No	seite
+k	Crushing Hammer	SVI 168	SVI	168	Item	No	seite
+k	Pokégear 3.0	SVI 186	SVI	186	Item	No	seite
+k	Pokémon Catcher	SVI 187	SVI	187	Item	No	seite
+k	Enhanced Hammer	TWM 148	TWM	148	Item	No	seite
+k	Techno Radar	PAR 180	PAR	180	Item	No	seite
+k	Future Booster Energy Capsule	TEF 149	TEF	149	Tool	No	seite
+k	Technical Machine: Devolution	PAR 177	PAR	177	Tool	No	seite
+k	Technical Machine: Turbo Energize	PAR 179	PAR	179	Tool	No	seite
+k	Lost City	LOR 161	LOR	161	Stadium	No	seite
+k	Lightning Energy	SVE 4	SVE	4	Basic Energy	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	6	Mathias Bøcker Jakobsen	Iron Thorns	13218				papier		2026-12-20T00:55:15.750498+00:00	70:4 71:4 72:4 13:4 11:3 73:2 37:2 74:4 75:4 76:3 77:2 78:2 17:1 48:1 20:1 79:3 80:1 81:1 82:3 83:7 50:4
+k	Giovanni's Charisma	MEW 161	MEW	161	Supporter		seite
+k	Energy Loto	ASR 140	ASR	140	Item	No	seite
+k	Switch Cart	ASR 154	ASR	154	Item	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	7	Steve Lawson	Iron Thorns	13525				papier		2026-12-20T00:55:15.750498+00:00	70:4 71:4 11:4 13:3 37:2 72:2 12:1 73:1 84:1 74:4 75:4 78:2 85:2 17:1 77:1 20:1 19:1 48:1 47:1 86:1 79:3 80:1 81:1 82:3 83:7 50:4
+k	Snorlax	PGO 55	PGO	55	Basic	No	seite
+k	Mimikyu	PAL 97	PAL	97	Basic	No	seite
+k	Rotom V	LOR 58	LOR	58	Basic	No	seite
+k	Cornerstone Mask Ogerpon ex	TWM 112	TWM	112	Basic	No	seite
+k	Regieleki	ASR 51	ASR	51	Basic	No	seite
+k	Pidgeot V	LOR 137	LOR	137	Basic	No	seite
+k	Eri	TEF 146	TEF	146	Supporter	No	seite
+k	Miss Fortune Sisters	LOR 164	LOR	164	Supporter	No	seite
+k	Xerosic's Machinations	SFA 64	SFA	64	Supporter	No	seite
+k	Erika's Invitation	MEW 160	MEW	160	Supporter	No	seite
+k	Team Yell's Cheer	BRS 149	BRS	149	Supporter		seite
+k	Cyllene	ASR 138	ASR	138	Supporter	No	seite
+k	Accompanying Flute	TWM 142	TWM	142	Item	No	seite
+k	Handheld Fan	TWM 150	TWM	150	Tool	No	seite
+k	Hero's Cape	TEF 152	TEF	152	Tool	Yes	seite
+k	Forest Seal Stone	SIT 156	SIT	156	Tool	No	seite
+k	Bravery Charm	PAL 173	PAL	173	Tool	No	seite
+k	Luxurious Cape	PAR 166	PAR	166	Tool	No	seite
+k	Mist Energy	TEF 161	TEF	161	Special Energy	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	8	Alex Scopini	Snorlax Stall	13526				papier		2026-12-20T00:55:15.750498+00:00	87:4 88:3 89:2 90:1 91:1 92:1 71:4 37:3 93:2 94:2 13:2 95:1 96:1 97:1 98:1 46:4 75:4 15:4 47:3 99:3 43:2 44:1 100:2 101:1 102:1 103:1 104:1 67:2 105:2
+k	Drifloon	SVI 89	SVI	89	Basic	No	seite
+k	Radiant Greninja	ASR 46	ASR	46	Basic	No	seite
+k	Klefki	SVI 96	SVI	96	Basic	No	seite
+k	Secret Box	TWM 163	TWM	163	Item	Yes	seite
+k	Technical Machine: Evolution	PAR 178	PAR	178	Tool	No	seite
+k	Darkness Energy	SVE 7	SVE	7	Basic Energy	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	9	Michael Hunter	Gardevoir	13527				papier		2026-12-20T00:55:15.750498+00:00	57:4 59:4 60:2 63:1 106:1 107:1 61:1 62:1 108:1 8:1 12:4 71:4 38:1 13:1 42:4 17:3 14:3 43:2 46:2 18:1 41:1 109:1 15:1 44:1 103:3 110:1 22:1 67:1 68:7 111:1
+k	Comfey	LOR 79	LOR	79	Basic	No	seite
+k	Cramorant	LOR 50	LOR	50	Basic	No	seite
+k	Sableye	LOR 70	LOR	70	Basic	No	seite
+k	Iron Hands ex	PAR 70	PAR	70	Basic	No	seite
+k	Colress's Experiment	LOR 155	LOR	155	Supporter	No	seite
+k	Roxanne	ASR 150	ASR	150	Supporter	No	seite
+k	Mirage Gate	LOR 163	LOR	163	Item	No	seite
+k	Rescue Board	TEF 159	TEF	159	Tool	No	seite
+k	PokéStop	PGO 68	PGO	68	Stadium	No	seite
+k	Water Energy	SVE 3	SVE	3	Basic Energy	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	10	Jack Blyth	Lost Zone Box	13528				papier		2026-12-20T00:55:15.750498+00:00	112:4 113:1 114:1 107:1 36:1 115:1 70:1 116:4 13:1 117:1 118:4 86:4 15:4 18:4 42:3 21:3 48:3 43:2 47:1 75:1 20:1 44:1 46:1 119:1 120:3 83:3 121:3 68:2
+k	Hoothoot	TEF 126	TEF	126	Basic	No	seite
+k	Dusclops	SFA 19	SFA	19	Stage 1	No	seite
+k	Manaphy	BRS 41	BRS	41	Basic	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	11	Caleb Rogerson	Terapagos Noctowl	13529				papier		2026-12-20T00:55:15.750498+00:00	122:3 27:1 28:4 26:3 32:2 123:1 33:2 34:2 29:1 30:1 124:1 8:1 36:1 12:3 73:1 11:1 13:1 39:1 40:1 42:4 15:4 41:3 43:3 14:2 21:1 45:1 46:1 20:1 44:1 48:1 49:3 50:4
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	112	Gabriel Smart	Terapagos Noctowl	13529				papier		2026-12-20T00:55:15.750498+00:00	122:3 27:1 28:4 26:3 32:2 123:1 33:2 34:2 29:1 30:1 124:1 8:1 36:1 12:3 73:1 11:1 13:1 39:1 40:1 42:4 15:4 41:3 43:3 14:2 21:1 45:1 46:1 20:1 44:1 48:1 49:3 50:4
+k	Origin Forme Palkia V	ASR 39	ASR	39	Basic	No	seite
+k	Origin Forme Palkia VSTAR	ASR 40	ASR	40	VSTAR	No	seite
+k	Volbeat	TWM 9	TWM	9	Basic	No	seite
+k	Illumise	TWM 10	TWM	10	Basic	No	seite
+k	Irida	ASR 147	ASR	147	Supporter	No	seite
+k	Glass Trumpet	SCR 135	SCR	135	Item	No	seite
+k	Jet Energy	PAL 190	PAL	190	Special Energy	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	12	Oscar Madsen	Palkia Noctowl	13530				papier		2026-12-20T00:55:15.750498+00:00	27:3 28:3 26:3 125:2 126:2 34:2 107:1 62:1 127:1 128:1 8:1 12:2 11:2 13:2 129:1 72:1 15:4 14:3 42:3 43:2 17:2 85:1 130:1 20:1 46:1 44:1 49:3 121:6 131:4
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	36	Uffe Axelsen	Palkia Noctowl	13530				papier		2026-12-20T00:55:15.750498+00:00	27:3 28:3 26:3 125:2 126:2 34:2 107:1 62:1 127:1 128:1 8:1 12:2 11:2 13:2 129:1 72:1 15:4 14:3 42:3 43:2 17:2 85:1 130:1 20:1 46:1 44:1 49:3 121:6 131:4
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	74	Rasmus Wagner	Palkia Noctowl	13530				papier		2026-12-20T00:55:15.750498+00:00	27:3 28:3 26:3 125:2 126:2 34:2 107:1 62:1 127:1 128:1 8:1 12:2 11:2 13:2 129:1 72:1 15:4 14:3 42:3 43:2 17:2 85:1 130:1 20:1 46:1 44:1 49:3 121:6 131:4
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	13	James Cox	Regidrago	12982				papier		2026-12-20T00:55:15.750498+00:00	0:3 1:3 2:3 3:2 4:1 5:1 27:1 28:1 6:1 8:1 7:1 9:1 10:1 11:4 12:2 13:2 14:4 15:4 16:4 17:3 18:2 19:1 21:1 20:1 23:1 22:1 24:7 25:3
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	26	Kaiwen Cabbabe	Regidrago	12982				papier		2026-12-20T00:55:15.750498+00:00	0:3 1:3 2:3 3:2 4:1 5:1 27:1 28:1 6:1 8:1 7:1 9:1 10:1 11:4 12:2 13:2 14:4 15:4 16:4 17:3 18:2 19:1 21:1 20:1 23:1 22:1 24:7 25:3
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	28	Brent Tonisson	Regidrago	12982				papier		2026-12-20T00:55:15.750498+00:00	0:3 1:3 2:3 3:2 4:1 5:1 27:1 28:1 6:1 8:1 7:1 9:1 10:1 11:4 12:2 13:2 14:4 15:4 16:4 17:3 18:2 19:1 21:1 20:1 23:1 22:1 24:7 25:3
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	95	Jamie Hindley	Regidrago	12982				papier		2026-12-20T00:55:15.750498+00:00	0:3 1:3 2:3 3:2 4:1 5:1 27:1 28:1 6:1 8:1 7:1 9:1 10:1 11:4 12:2 13:2 14:4 15:4 16:4 17:3 18:2 19:1 21:1 20:1 23:1 22:1 24:7 25:3
+k	Flutter Mane	TEF 78	TEF	78	Basic	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	14	Matthew Houtput	Gardevoir	13531				papier		2026-12-20T00:55:15.750498+00:00	57:4 59:4 60:2 61:2 106:1 63:1 132:1 108:1 107:1 124:1 71:4 12:4 13:1 38:1 42:4 17:3 14:2 15:2 18:2 46:2 44:1 109:1 110:2 103:2 67:2 68:7 111:2
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	15	Brennan Kamerman	Lost Zone Box	13532				papier		2026-12-20T00:55:15.750498+00:00	112:4 114:1 115:1 107:1 62:1 113:1 36:1 8:1 124:1 116:4 13:1 98:1 21:4 86:4 42:4 18:4 118:4 15:4 48:2 75:1 20:1 47:1 44:1 119:1 120:3 121:3 83:3 68:2
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	16	David Walerian Rzepka	Gardevoir	13533				papier		2026-12-20T00:55:15.750498+00:00	57:4 59:4 60:2 8:1 62:1 63:1 61:1 108:1 106:1 107:1 12:4 11:2 71:2 38:1 13:1 42:4 17:3 14:2 18:2 41:2 15:2 46:2 109:1 44:1 103:3 110:1 67:2 68:7 111:1
+k	Charmander	PAF 7	PAF	7	Basic	No	seite
+k	Charmeleon	PAF 8	PAF	8	Stage 1	No	seite
+k	Charizard ex	OBF 125	OBF	125	Stage 2	No	seite
+k	Lumineon V	BRS 40	BRS	40	Basic	No	seite
+k	Unfair Stamp	TWM 165	TWM	165	Item	Yes	seite
+k	Defiance Band	SVI 169	SVI	169	Tool	No	seite
+k	Collapsed Stadium	BRS 137	BRS	137	Stadium	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	17	Janek Jagiełło	Charizard Pidgeot	13534				papier		2026-12-20T00:55:15.750498+00:00	133:3 134:1 135:2 31:2 123:1 33:1 29:2 30:2 89:1 136:1 8:1 10:1 71:4 13:2 12:2 39:1 38:1 40:1 14:4 41:4 42:4 15:3 18:2 46:2 48:1 137:1 43:1 102:1 138:1 139:1 25:5 105:1
+k	Minior	PAR 99	PAR	99	Basic	No	seite
+k	Diancie	SCR 86	SCR	86	Basic	No	seite
+k	Crispin	SCR 133	SCR	133	Supporter	No	seite
+k	Town Store	OBF 196	OBF	196	Stadium	No	seite
+k	Fighting Energy	SVE 6	SVE	6	Basic Energy	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	18	Alessandro Cremascoli	Ogerpon Mimikyu	13535				papier		2026-12-20T00:55:15.750498+00:00	88:4 90:2 89:1 140:1 141:1 71:4 116:4 37:3 13:2 73:2 142:1 93:1 12:1 15:4 75:3 43:3 46:1 47:1 44:1 104:3 103:2 101:1 82:2 67:1 143:1 105:4 68:3 144:2 50:1
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	91	Dario Scarnò	Ogerpon Mimikyu	13535				papier		2026-12-20T00:55:15.750498+00:00	88:4 90:2 89:1 140:1 141:1 71:4 116:4 37:3 13:2 73:2 142:1 93:1 12:1 15:4 75:3 43:3 46:1 47:1 44:1 104:3 103:2 101:1 82:2 67:1 143:1 105:4 68:3 144:2 50:1
+k	Gimmighoul	PAR 88	PAR	88	Basic	No	seite
+k	Gholdengo ex	PAR 139	PAR	139	Stage 1	No	seite
+k	Bidoof	CRZ 111	CRZ	111	Basic	No	seite
+k	Bibarel	BRS 121	BRS	121	Stage 1	No	seite
+k	Morty's Conviction	TEF 155	TEF	155	Supporter	No	seite
+k	Metal Energy	SVE 8	SVE	8	Basic Energy	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	19	Alessio Cefola	Gholdengo	13536				papier		2026-12-20T00:55:15.750498+00:00	145:4 146:4 125:1 126:1 147:1 148:1 107:1 8:1 64:2 129:2 149:1 12:1 98:1 38:1 13:1 53:4 42:4 15:4 17:3 14:2 43:2 21:1 48:1 20:1 44:1 47:1 19:1 120:2 121:6 150:4
+k	Gouging Fire ex	TEF 38	TEF	38	Basic	No	seite
+k	Entei V	BRS 22	BRS	22	Basic	No	seite
+k	Delphox V	LOR 27	LOR	27	Basic	No	seite
+k	Professor Sada's Vitality	PAR 170	PAR	170	Supporter	No	seite
+k	Kieran	TWM 154	TWM	154	Supporter	No	seite
+k	Magma Basin	BRS 144	BRS	144	Stadium	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	20	Oscar Rivas Perez	Gouging Fire	13537				papier		2026-12-20T00:55:15.750498+00:00	151:3 152:1 153:1 6:1 8:1 7:1 136:1 107:1 61:1 132:1 154:4 13:3 72:1 155:1 14:4 15:3 65:3 16:3 17:3 86:1 109:1 43:1 103:2 102:1 156:4 25:7 131:4 111:2
+k	Energy Retrieval	SVI 171	SVI	171	Item	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	21	Bernard Kościk	Gholdengo	13538				papier		2026-12-20T00:55:15.750498+00:00	145:4 146:4 125:1 126:1 147:1 148:1 8:1 107:1 108:1 64:3 13:2 12:2 129:1 38:1 53:4 42:4 15:4 17:3 14:2 43:2 19:1 157:1 44:1 20:1 21:1 23:1 120:1 121:6 150:4
+k	Sandshrew	MEW 27	MEW	27	Basic	No	seite
+k	Giacomo	PAL 182	PAL	182	Supporter	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	22	Andrea Ceolin	Snorlax Stall	13539				papier		2026-12-20T00:55:15.750498+00:00	87:4 88:3 89:2 92:1 90:1 158:1 71:4 94:3 37:3 93:3 97:1 13:1 12:1 98:1 95:1 159:1 75:4 15:4 46:4 99:4 44:1 86:1 43:1 47:1 100:3 102:1 101:1 22:3 67:1
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	23	Eemeli Reijonen	Snorlax Stall	13540				papier		2026-12-20T00:55:15.750498+00:00	87:4 88:3 89:2 90:1 71:4 37:4 94:3 93:2 13:2 12:1 95:1 97:1 98:1 15:4 75:4 46:4 99:4 47:3 44:1 43:1 103:2 100:2 101:1 102:1 67:2 105:2
+k	Moltres	PGO 12	PGO	12	Basic	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	24	Ashley Richards	Gouging Fire	13396				papier		2026-12-20T00:55:15.750498+00:00	151:3 152:1 153:1 160:1 6:1 8:1 7:1 136:1 107:1 61:1 132:1 154:4 13:3 72:1 155:1 14:4 15:3 65:3 16:3 17:3 86:1 109:1 103:2 102:1 156:4 25:7 131:4 111:2
+k	Moonlit Hill	PAF 81	PAF	81	Stadium	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	25	Stéphane Ivanoff	Gardevoir	13196				papier		2026-12-20T00:55:15.750498+00:00	57:4 59:4 60:2 106:1 63:1 61:1 108:1 107:1 8:1 62:1 12:4 71:2 11:2 13:1 38:1 42:4 17:3 14:2 15:2 46:2 18:2 41:2 44:1 43:1 109:1 103:3 110:1 161:1 68:7 111:1
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	33	Arthur Trutzschler	Gardevoir	13196				papier		2026-12-20T00:55:15.750498+00:00	57:4 59:4 60:2 106:1 63:1 61:1 108:1 107:1 8:1 62:1 12:4 71:2 11:2 13:1 38:1 42:4 17:3 14:2 15:2 46:2 18:2 41:2 44:1 43:1 109:1 103:3 110:1 161:1 68:7 111:1
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	61	Jamie Henderson	Gardevoir	13196				papier		2026-12-20T00:55:15.750498+00:00	57:4 59:4 60:2 106:1 63:1 61:1 108:1 107:1 8:1 62:1 12:4 71:2 11:2 13:1 38:1 42:4 17:3 14:2 15:2 46:2 18:2 41:2 44:1 43:1 109:1 103:3 110:1 161:1 68:7 111:1
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	79	Matthew Shafik	Gardevoir	13196				papier		2026-12-20T00:55:15.750498+00:00	57:4 59:4 60:2 106:1 63:1 61:1 108:1 107:1 8:1 62:1 12:4 71:2 11:2 13:1 38:1 42:4 17:3 14:2 15:2 46:2 18:2 41:2 44:1 43:1 109:1 103:3 110:1 161:1 68:7 111:1
+k	Iron Bundle	PAR 56	PAR	56	Basic	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	27	Luke Kirkham	Gouging Fire	13541				papier		2026-12-20T00:55:15.750498+00:00	151:3 152:1 153:1 6:1 8:1 132:1 107:1 136:1 7:1 61:1 162:1 154:4 13:3 72:1 155:1 14:4 16:3 15:3 17:3 65:3 109:1 86:1 103:2 102:1 156:4 25:7 131:4 111:2
+k	Worker	SIT 167	SIT	167	Supporter	No	seite
+k	Boxed Order	TEF 143	TEF	143	Item	No	seite
+k	Lucky Helmet	TWM 158	TWM	158	Tool	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	29	Alessio Carmignani	Snorlax Stall	13542				papier		2026-12-20T00:55:15.750498+00:00	87:4 88:2 90:1 71:3 37:3 93:2 94:2 116:2 13:2 159:1 163:1 97:1 98:1 12:1 96:1 164:4 75:4 65:4 99:4 46:4 15:3 43:2 44:1 47:1 100:2 165:1 101:1 103:1 67:1
+k	Hawlucha	SVI 118	SVI	118	Basic	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	30	Denis Provázek	Regidrago	13543				papier		2026-12-20T00:55:15.750498+00:00	0:3 1:3 2:3 3:2 4:1 5:1 6:1 52:1 7:1 10:1 166:1 9:1 11:4 12:2 13:2 14:4 15:4 16:4 17:3 53:2 19:1 43:1 21:1 20:1 23:1 22:1 24:7 25:3
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	31	Bert Wolters	Terapagos Noctowl	13544				papier		2026-12-20T00:55:15.750498+00:00	27:3 28:3 31:3 33:2 26:3 34:2 35:2 29:1 30:1 36:1 8:1 62:1 11:2 12:2 40:1 13:1 73:1 15:4 41:4 14:3 42:3 43:2 45:1 46:1 20:1 21:1 47:1 48:1 44:1 49:3 50:4
+k	Groudon	PAR 93	PAR	93	Basic	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	32	Louis Mowatt	Lost Zone Box	13489				papier		2026-12-20T00:55:15.750498+00:00	112:4 115:1 36:1 167:1 114:1 113:1 107:1 116:4 13:1 98:1 15:4 86:4 118:4 18:4 42:3 21:3 48:3 43:2 44:1 47:1 20:1 120:4 121:3 144:3 68:2 83:2
+k	Miraidon ex	SVI 81	SVI	81	Basic	No	seite
+k	Raikou V	BRS 48	BRS	48	Basic	No	seite
+k	Raichu V	BRS 45	BRS	45	Basic	No	seite
+k	Zapdos	PGO 29	PGO	29	Basic	No	seite
+k	Mewtwo ex	PAR 58	PAR	58	Basic	No	seite
+k	Electric Generator	SVI 170	SVI	170	Item	No	seite
+k	Vitality Band	SVI 197	SVI	197	Tool	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	34	Dominik Malicki	Miraidon	13545				papier		2026-12-20T00:55:15.750498+00:00	168:3 115:2 169:2 36:1 8:1 7:1 170:1 162:1 107:1 171:1 6:1 172:1 71:4 13:3 15:4 173:4 86:2 48:1 14:1 109:1 103:2 102:1 174:1 119:1 49:2 83:15 50:2
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	35	Roberto Costanzo	Charizard Pidgeot	13546				papier		2026-12-20T00:55:15.750498+00:00	133:3 134:1 135:2 29:2 30:2 31:2 123:1 33:1 8:1 89:1 136:1 10:1 9:1 71:4 12:2 13:2 39:1 38:1 40:1 42:4 15:4 14:4 41:4 18:2 46:2 43:1 137:1 138:1 102:1 139:1 25:5
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	37	Hermanni Hietalahti	Terapagos Noctowl	13547				papier		2026-12-20T00:55:15.750498+00:00	27:3 28:3 26:3 32:2 33:2 35:2 34:2 29:1 30:1 36:1 8:1 12:3 11:1 38:1 37:1 13:1 155:1 40:1 15:4 14:4 41:4 42:3 43:3 45:1 44:1 46:1 20:1 138:1 49:3 50:4
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	93	Öjvind Svinhufvud	Terapagos Noctowl	13547				papier		2026-12-20T00:55:15.750498+00:00	27:3 28:3 26:3 32:2 33:2 35:2 34:2 29:1 30:1 36:1 8:1 12:3 11:1 38:1 37:1 13:1 155:1 40:1 15:4 14:4 41:4 42:3 43:3 45:1 44:1 46:1 20:1 138:1 49:3 50:4
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	38	Dawid Andrzejewski	Terapagos Noctowl	13548				papier		2026-12-20T00:55:15.750498+00:00	27:4 28:4 32:3 33:2 26:3 34:2 29:1 30:1 8:1 124:1 36:1 11:2 12:2 40:1 13:1 41:4 15:4 42:3 43:3 14:3 46:1 20:1 45:1 48:1 21:1 85:1 174:1 49:3 50:4
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	39	Paulo Mimoso	Regidrago	13549				papier		2026-12-20T00:55:15.750498+00:00	0:3 1:3 2:3 3:2 122:1 28:1 4:1 5:1 6:1 8:1 7:1 10:1 9:1 11:4 12:2 13:2 14:4 15:4 16:4 17:3 18:2 19:1 21:1 20:1 23:1 22:1 24:7 25:3
+k	Genesect	SFA 40	SFA	40	Basic	No	seite
+k	Wellspring Mask Ogerpon ex	TWM 64	TWM	64	Basic	No	seite
+k	Luxray V	ASR 50	ASR	50	Basic	No	seite
+k	Sparkling Crystal	SCR 142	SCR	142	Tool	Yes	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	40	Tobias Strømdahl	Pidgeot Control	13550				papier		2026-12-20T00:55:15.750498+00:00	88:3 29:2 30:2 175:1 90:1 176:1 36:1 177:1 136:1 89:1 8:1 71:4 37:3 12:1 13:1 98:1 94:1 93:1 39:1 15:4 14:3 46:3 47:3 44:2 41:2 86:1 43:1 48:1 103:2 104:1 102:1 178:1 82:1 105:4 50:2
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	62	Julius Mo Krag	Pidgeot Control	13550				papier		2026-12-20T00:55:15.750498+00:00	88:3 29:2 30:2 175:1 90:1 176:1 36:1 177:1 136:1 89:1 8:1 71:4 37:3 12:1 13:1 98:1 94:1 93:1 39:1 15:4 14:3 46:3 47:3 44:2 41:2 86:1 43:1 48:1 103:2 104:1 102:1 178:1 82:1 105:4 50:2
+k	Dreepy	TWM 128	TWM	128	Basic	No	seite
+k	Drakloak	TWM 129	TWM	129	Stage 1	No	seite
+k	Radiant Alakazam	SIT 59	SIT	59	Basic	No	seite
+k	Tatsugiri	TWM 131	TWM	131	Basic	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	41	Jakub Raczkowski	Dragapult	13551				papier		2026-12-20T00:55:15.750498+00:00	179:4 180:3 3:3 31:2 123:1 33:1 89:2 136:1 8:1 181:1 182:1 71:4 12:2 13:1 117:1 142:1 41:4 42:4 15:3 14:3 17:2 46:2 43:1 21:1 48:1 178:1 119:1 102:1 22:1 25:3 68:3
+k	Frigibax	PAL 57	PAL	57	Basic	No	seite
+k	Frigibax	PAF 17	PAF	17	Basic	No	seite
+k	Baxcalibur	PAL 60	PAL	60	Stage 2	No	seite
+k	Chien-Pao ex	PAL 61	PAL	61	Basic	No	seite
+k	Froakie	OBF 56	OBF	56	Basic	No	seite
+k	Greninja ex	TWM 106	TWM	106	Stage 2	No	seite
+k	Kyogre	CRZ 36	CRZ	36	Basic	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	42	Nicolas Baumann	Chien-Pao Baxcalibur	13552				papier		2026-12-20T00:55:15.750498+00:00	183:2 184:1 185:2 147:2 148:1 186:2 187:1 188:1 189:1 107:1 162:1 8:1 129:4 12:2 14:4 15:4 53:4 41:4 42:4 18:2 43:1 17:1 44:1 19:1 20:1 120:2 121:8 131:1
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	43	Sam Taylor	Iron Thorns	13553				papier		2026-12-20T00:55:15.750498+00:00	70:4 71:4 72:4 13:4 11:3 73:2 37:2 74:4 75:4 76:4 78:2 77:1 17:1 48:1 20:1 79:3 80:1 81:1 82:3 83:7 50:4
+k	Lugia V	SIT 138	SIT	138	Basic	No	seite
+k	Lugia VSTAR	SIT 139	SIT	139	VSTAR	No	seite
+k	Archeops	SIT 147	SIT	147	Stage 2	No	seite
+k	Minccino	TEF 136	TEF	136	Basic	No	seite
+k	Cinccino	TEF 137	TEF	137	Stage 1	No	seite
+k	Wyrdeer V	ASR 134	ASR	134	Basic	No	seite
+k	Capturing Aroma	SIT 153	SIT	153	Item	No	seite
+k	Great Ball	PAL 183	PAL	183	Item	No	seite
+k	Mesagoza	SVI 178	SVI	178	Stadium	No	seite
+k	Gift Energy	LOR 171	LOR	171	Special Energy	No	seite
+k	V Guard Energy	SIT 169	SIT	169	Special Energy	No	seite
+k	Legacy Energy	TWM 167	TWM	167	Special Energy	Yes	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	44	Konsta Kallama	Lugia Archeops	12745				papier		2026-12-20T00:55:15.750498+00:00	190:4 191:3 192:4 193:2 194:2 136:2 115:1 36:1 195:1 132:1 11:4 13:4 12:2 14:4 196:4 197:2 198:2 50:4 199:4 131:4 105:3 200:1 201:1
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	45	Sergio Ravelli	Terapagos Noctowl	13554				papier		2026-12-20T00:55:15.750498+00:00	122:4 28:4 32:3 33:2 26:3 34:2 29:1 30:1 8:1 36:1 124:1 12:3 40:1 13:1 11:1 73:1 15:4 41:4 42:4 43:3 14:3 20:1 45:1 46:1 21:1 48:1 49:3 50:4
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	46	Toby Clark	Iron Thorns	13439				papier		2026-12-20T00:55:15.750498+00:00	70:4 11:4 71:4 72:4 13:4 75:4 74:4 76:4 48:2 85:2 78:1 15:1 17:1 77:1 20:1 79:3 80:2 81:1 82:2 83:7 50:4
+k	Jacq	SVI 175	SVI	175	Supporter	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	47	Ethan Wilde	Lugia Archeops	13055				papier		2026-12-20T00:55:15.750498+00:00	192:4 190:3 191:3 136:2 193:1 194:2 195:1 115:1 176:1 36:1 162:1 6:1 11:4 13:4 12:2 202:1 39:1 196:4 14:4 15:1 198:2 199:4 50:4 131:4 105:2 200:1 201:1
+k	Carmine	TWM 145	TWM	145	Supporter	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	48	Patrik Bartosovic	Lugia Archeops	13555				papier		2026-12-20T00:55:15.750498+00:00	192:4 190:3 191:3 136:2 193:1 194:1 115:1 195:1 36:1 176:1 6:1 13:4 11:3 12:2 202:1 203:1 196:4 14:4 15:2 197:2 198:2 199:4 131:4 50:4 105:2 200:1 201:1
+k	Noivern ex	PAL 153	PAL	153	Stage 1	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	49	Stefano Conti	Regidrago	13556				papier		2026-12-20T00:55:15.750498+00:00	0:3 1:3 2:3 3:2 4:1 5:1 10:1 6:1 8:1 7:1 9:1 204:1 11:4 12:2 13:2 37:1 14:4 15:4 16:4 17:3 18:2 21:1 19:1 20:1 22:1 23:1 24:7 25:3
+k	Luxray	PAL 71	PAL	71	Stage 2	No	seite
+k	Reversal Energy	PAL 192	PAL	192	Special Energy	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	50	Dominik Blache	Charizard Pidgeot	13557				papier		2026-12-20T00:55:15.750498+00:00	133:3 134:1 135:2 29:2 30:2 32:2 123:1 33:1 205:1 10:1 9:1 136:1 8:1 89:1 71:4 12:2 13:2 38:1 39:1 42:4 14:4 41:4 15:2 46:2 18:2 19:1 43:1 137:1 102:1 138:1 139:1 25:5 206:1
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	51	Callum Griffiths	Regidrago	13558				papier		2026-12-20T00:55:15.750498+00:00	0:3 1:3 2:3 3:2 4:1 5:1 7:1 6:1 8:1 10:1 9:1 11:4 13:3 12:2 15:4 14:4 17:4 16:4 18:2 21:1 19:1 20:1 23:1 22:1 24:7 25:3
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	52	Mario Martín Núñez	Palkia Dusknoir	13559				papier		2026-12-20T00:55:15.750498+00:00	31:3 123:1 33:2 125:3 126:2 187:1 188:1 6:1 107:1 7:1 8:1 36:1 12:4 129:2 15:4 14:4 43:4 41:4 17:2 65:2 21:1 48:1 42:1 46:1 20:1 44:1 120:3 121:7
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	53	Facundo Facio	Lugia Archeops	13416				papier		2026-12-20T00:55:15.750498+00:00	192:4 190:3 191:3 193:2 194:2 136:2 36:1 195:1 115:1 176:1 6:1 11:4 13:4 12:2 202:1 14:4 196:4 15:2 198:2 131:4 199:4 50:4 105:2 200:1 201:1
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	54	Drew Stephenson	Regidrago	13560				papier		2026-12-20T00:55:15.750498+00:00	0:3 1:3 2:3 27:1 28:1 3:1 4:1 52:1 5:1 8:1 7:1 6:1 10:1 9:1 11:4 12:2 13:2 16:4 14:4 15:4 17:3 18:2 21:1 19:1 20:1 22:1 23:1 24:7 25:3
+k	Raging Bolt ex	TEF 123	TEF	123	Basic	No	seite
+k	Slither Wing	PAR 107	PAR	107	Basic	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	55	Lewis Beck	Raging Bolt Ogerpon	13561				papier		2026-12-20T00:55:15.750498+00:00	207:4 2:3 8:1 107:1 162:1 6:1 208:1 154:4 12:1 13:1 17:4 15:4 86:3 157:3 75:3 14:2 43:2 76:2 20:1 47:1 103:3 120:2 24:6 144:3 83:3
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	56	Jonathan Sharpling	Palkia Noctowl	13562				papier		2026-12-20T00:55:15.750498+00:00	27:3 28:3 34:3 125:2 126:2 26:2 147:1 148:1 107:1 8:1 36:1 129:4 13:2 155:1 39:1 12:1 14:4 17:3 15:3 130:2 42:1 18:1 20:1 16:1 21:1 43:1 19:1 44:1 48:1 49:3 121:7
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	57	Alex Robertson	Charizard Pidgeot	13563				papier		2026-12-20T00:55:15.750498+00:00	133:3 134:1 135:2 29:2 30:2 32:2 123:1 33:1 10:1 136:1 89:1 8:1 124:1 71:4 12:2 13:2 40:1 38:1 39:1 42:4 14:4 41:4 15:3 18:2 46:2 137:1 43:1 102:1 138:1 23:1 139:1 25:5
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	58	Kristian Hodas	Terapagos Noctowl	13564				papier		2026-12-20T00:55:15.750498+00:00	27:4 28:4 26:3 32:2 33:2 34:2 29:1 30:1 124:1 36:1 8:1 12:3 13:1 40:1 11:1 73:1 41:4 42:4 15:4 14:3 43:3 20:1 46:1 21:1 45:1 48:1 174:1 49:3 50:4
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	59	David Kramer	Raging Bolt Ogerpon	13565				papier		2026-12-20T00:55:15.750498+00:00	207:4 2:3 6:1 107:1 8:1 208:1 154:4 12:1 13:1 17:4 15:4 65:3 75:3 76:2 86:2 157:2 43:2 53:1 20:1 47:1 103:4 120:3 24:5 144:3 83:3
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	63	Melanie Van Der Elsen	Raging Bolt Ogerpon	13566				papier		2026-12-20T00:55:15.750498+00:00	207:4 2:3 107:1 8:1 6:1 208:1 154:4 13:1 40:1 72:1 17:4 15:4 157:3 75:3 65:3 43:2 76:2 48:1 47:1 20:1 86:1 103:4 120:2 24:5 83:3 144:3
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	64	Maximilian Müller	Dragapult Dusknoir	13567				papier		2026-12-20T00:55:15.750498+00:00	179:4 180:3 3:3 32:2 123:1 33:2 136:1 8:1 89:1 182:1 181:1 71:4 12:2 13:1 142:1 117:1 41:4 42:4 15:3 14:3 46:2 43:2 48:1 21:1 17:1 102:1 119:1 178:1 22:1 68:3 25:3
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	65	Isaac Yu	Lost Zone Box	13568				papier		2026-12-20T00:55:15.750498+00:00	112:4 62:1 107:1 113:1 114:1 36:1 70:1 115:1 116:4 117:1 13:1 21:4 86:4 118:4 18:4 15:4 42:4 48:2 44:1 43:1 47:1 75:1 20:1 119:1 120:3 121:3 83:3 68:2
+k	Chi-Yu ex	PAL 40	PAL	40	Basic	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	66	Callum Thomas	Snorlax Stall	13569				papier		2026-12-20T00:55:15.750498+00:00	87:4 88:3 209:1 90:1 92:1 89:1 71:4 37:3 93:2 94:2 13:2 98:2 12:1 96:1 95:1 97:1 75:4 15:4 46:4 47:3 99:3 86:1 44:1 18:1 103:2 101:1 100:1 102:1 22:3 25:1
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	67	Aarni Karjala	Charizard Pidgeot	13413				papier		2026-12-20T00:55:15.750498+00:00	133:3 134:1 135:2 32:2 123:1 33:1 29:2 30:2 9:1 10:1 136:1 89:1 8:1 71:4 12:2 13:2 38:1 40:1 39:1 42:4 41:4 14:4 15:4 46:2 18:2 43:1 137:1 138:1 102:1 139:1 25:5
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	68	Tobias Gervin	Raging Bolt Ogerpon	13570				papier		2026-12-20T00:55:15.750498+00:00	207:4 2:3 8:1 107:1 6:1 208:1 162:1 154:4 12:1 13:1 17:4 15:4 65:3 157:3 75:3 86:2 43:2 76:2 20:1 47:1 48:1 103:3 120:2 24:5 144:3 83:3
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	69	Aldra Carrillo	Terapagos Noctowl	13571				papier		2026-12-20T00:55:15.750498+00:00	27:4 28:4 32:3 123:1 33:2 26:3 34:2 29:1 30:1 36:1 8:1 11:2 12:2 39:1 40:1 13:1 38:1 15:4 14:3 42:3 41:3 43:3 46:2 45:1 20:1 48:1 47:1 49:3 50:4
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	70	Ali Salame	Lugia Archeops	13572				papier		2026-12-20T00:55:15.750498+00:00	192:4 190:3 191:3 136:2 193:1 194:2 115:1 36:1 195:1 6:1 108:1 176:1 162:1 13:3 11:3 12:2 39:1 202:1 203:1 196:4 14:4 15:1 198:2 131:4 199:4 50:4 105:2 201:1 200:1
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	71	Amir Oppenheim-Nevo	Raging Bolt Ogerpon	13573				papier		2026-12-20T00:55:15.750498+00:00	207:4 2:3 6:1 208:1 107:1 8:1 154:4 13:1 17:4 65:4 157:4 15:4 75:3 43:2 86:2 76:2 20:1 47:1 103:4 120:2 24:5 144:3 83:3
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	72	Oliver Newson	Iron Thorns	13574				papier		2026-12-20T00:55:15.750498+00:00	70:4 72:4 71:4 11:3 13:3 73:2 37:2 74:4 75:4 76:3 48:2 78:2 77:2 17:1 20:1 85:1 79:3 80:1 81:1 82:2 83:7 50:4
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	73	Vincenzo Cannata	Raging Bolt Ogerpon	13575				papier		2026-12-20T00:55:15.750498+00:00	207:4 2:3 107:1 208:1 8:1 6:1 154:4 13:1 12:1 15:4 17:4 157:3 43:3 65:3 75:2 86:2 76:2 48:1 20:1 47:1 19:1 103:2 120:2 24:6 83:3 144:3
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	76	Adam Lásko	Miraidon	13576				papier		2026-12-20T00:55:15.750498+00:00	168:2 115:2 6:2 7:1 8:1 136:1 169:1 171:1 162:1 107:1 36:1 71:4 13:3 173:4 15:4 14:3 86:2 20:1 48:1 102:2 174:1 119:1 103:1 143:1 83:16 50:2
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	77	Sebastian Fernandez	Terapagos Noctowl	13577				papier		2026-12-20T00:55:15.750498+00:00	122:4 28:4 26:3 32:2 33:2 34:2 29:1 30:1 8:1 36:1 124:1 11:2 12:2 40:1 39:1 13:1 73:1 15:4 41:4 42:3 43:3 14:3 46:1 45:1 20:1 21:1 103:1 174:1 49:3 50:4
+k	Letter of Encouragement	OBF 189	OBF	189	Item		seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	78	Jelle van Kampen	Gholdengo	13578				papier		2026-12-20T00:55:15.750498+00:00	145:4 146:4 125:1 126:1 147:1 148:1 107:1 8:1 64:3 13:2 12:2 38:1 129:1 53:4 42:4 15:4 17:3 14:2 43:2 44:1 19:1 20:1 21:1 157:1 210:1 120:1 23:1 121:6 150:4
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	80	Marcel Coucouvis	Banette Gardevoir	12981				papier		2026-12-20T00:55:15.750498+00:00	54:4 55:3 56:1 57:2 58:1 59:4 60:2 61:2 62:1 7:1 181:1 12:4 11:2 13:2 64:1 38:1 42:4 14:4 65:3 15:2 18:1 46:1 20:1 66:1 67:2 68:6 69:3
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	81	Anthony Blanchard	Lugia Archeops	13579				papier		2026-12-20T00:55:15.750498+00:00	192:4 190:3 191:3 193:3 194:2 136:2 6:1 36:1 169:1 115:1 108:1 11:3 13:3 12:2 202:1 196:4 14:4 15:2 197:1 198:2 199:4 131:4 105:3 50:3 200:1 201:1
+k	Morpeko	TWM 72	TWM	72	Basic	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	82	Federico Gallo	Miraidon	13580				papier		2026-12-20T00:55:15.750498+00:00	168:2 115:2 169:1 136:1 211:1 171:1 8:1 162:1 36:1 7:1 6:1 107:1 170:1 71:4 13:3 15:4 173:4 14:3 86:2 48:1 20:1 102:2 119:1 103:1 174:1 143:1 83:15 50:2
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	83	Marijn van Duivenboden	Raging Bolt Ogerpon	13581				papier		2026-12-20T00:55:15.750498+00:00	207:4 2:3 8:1 6:1 107:1 208:1 154:4 13:1 12:1 15:4 17:4 76:3 157:3 65:3 43:2 75:2 47:1 20:1 86:1 103:4 120:3 24:6 83:3 144:3
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	84	Emilio Jose Montoro Fernandez	Lost Zone Box	13582				papier		2026-12-20T00:55:15.750498+00:00	112:4 114:1 115:1 62:1 113:1 8:1 70:1 107:1 36:1 116:4 13:1 21:4 86:4 118:4 18:4 15:4 42:3 48:3 20:1 44:1 75:1 43:1 47:1 119:1 120:3 83:3 121:3 68:2
+k	Okidogi	TWM 111	TWM	111	Basic	No	seite
+k	Gible	PAR 94	PAR	94	Basic	No	seite
+k	Garchomp ex	PAR 38	PAR	38	Stage 2	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	85	Teodor Skjæveland	Okidogi Garchomp	13583				papier		2026-12-20T00:55:15.750498+00:00	212:4 213:3 214:2 107:1 8:1 136:1 36:1 129:4 11:4 13:2 12:2 14:4 15:4 41:3 86:2 17:2 48:1 18:1 46:1 103:3 67:1 139:1 144:7 69:4 201:1
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	86	Maciej Chojnacki	Raging Bolt Ogerpon	13584				papier		2026-12-20T00:55:15.750498+00:00	207:4 2:3 8:1 6:1 140:1 162:1 107:1 208:1 154:4 72:1 13:1 15:4 17:4 75:3 157:3 65:3 76:3 86:2 43:2 20:1 14:1 47:1 120:2 24:6 83:3 144:3
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	87	Nico Alabas	Terapagos Noctowl	13408				papier		2026-12-20T00:55:15.750498+00:00	122:3 28:3 26:3 32:2 33:2 34:2 35:2 29:1 30:1 36:1 8:1 11:2 12:2 13:1 38:1 40:1 37:1 39:1 15:4 41:4 14:4 42:3 43:3 44:1 46:1 45:1 20:1 47:1 49:3 50:4
+k	Minccino	BRS 124	BRS	124	Basic	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	88	Vincenzo Enrico Zappalà	Lugia Archeops	13585				papier		2026-12-20T00:55:15.750498+00:00	192:4 190:3 191:3 193:2 215:1 194:3 136:2 115:1 36:1 12:3 13:3 11:3 202:1 203:1 14:4 196:4 197:3 23:2 131:4 199:4 105:3 50:3 200:1 201:1
+k	Girafarig	TEF 66	TEF	66	Basic	No	seite
+k	Farigiraf ex	TEF 108	TEF	108	Stage 1	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	89	Ricki Madsen	Dragapult Iron Thorns	13586				papier		2026-12-20T00:55:15.750498+00:00	179:4 180:4 3:2 70:4 216:1 217:1 181:1 142:4 71:4 13:2 12:2 75:4 14:3 42:2 43:2 15:1 44:1 48:1 46:1 137:1 110:2 119:1 79:1 68:4 25:4 83:3
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	90	Jake Walvin	Lugia Archeops	13587				papier		2026-12-20T00:55:15.750498+00:00	192:4 190:3 191:3 193:2 194:2 136:2 36:1 8:1 115:1 195:1 176:1 6:1 13:4 11:3 12:3 14:4 196:4 15:2 198:2 199:4 131:4 50:4 105:2 200:1 201:1
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	92	Quentin Maternat	Raging Bolt Ogerpon	13588				papier		2026-12-20T00:55:15.750498+00:00	207:4 2:3 8:1 6:1 107:1 154:4 12:1 13:1 15:4 17:4 65:3 76:3 157:3 75:2 43:2 20:1 14:1 48:1 86:1 47:1 103:4 120:2 24:6 83:3 144:3
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	94	Marcus Munkholm	Raging Bolt Ogerpon	13589				papier		2026-12-20T00:55:15.750498+00:00	207:4 2:3 107:1 6:1 8:1 208:1 154:4 12:1 13:1 15:4 17:4 65:3 157:3 75:2 76:2 43:2 86:2 20:1 47:1 48:1 103:4 120:3 24:5 144:3 83:3
+k	Scoop Up Cyclone	TWM 162	TWM	162	Item	Yes	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	96	Kieren Reynolds	Dragapult Iron Thorns	13590				papier		2026-12-20T00:55:15.750498+00:00	179:4 180:3 3:2 70:4 216:1 217:1 181:1 71:4 142:4 13:2 12:2 75:4 42:2 15:2 14:2 46:1 17:1 48:1 43:1 18:1 44:1 218:1 110:2 79:1 119:1 25:4 68:4 83:3
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	97	Zac France	Raging Bolt Ogerpon	13591				papier		2026-12-20T00:55:15.750498+00:00	207:4 2:3 8:1 107:1 208:1 6:1 154:4 40:1 13:1 12:1 17:4 15:4 157:3 65:3 75:3 43:2 76:2 86:1 20:1 47:1 103:4 120:2 24:6 144:3 83:3
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	98	Gracjan Lampka	Iron Thorns	13592				papier		2026-12-20T00:55:15.750498+00:00	70:4 71:4 13:3 72:3 11:3 37:2 73:2 12:1 74:4 76:3 75:3 78:2 19:2 17:1 85:1 48:1 77:1 79:3 100:1 80:1 81:1 82:3 83:6 50:4 201:1
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	99	Ben Cook	Raging Bolt Ogerpon	13593				papier		2026-12-20T00:55:15.750498+00:00	207:4 2:3 208:1 8:1 136:1 6:1 162:1 107:1 154:4 12:1 13:1 157:4 17:4 15:4 14:2 76:2 86:2 75:2 43:2 47:1 20:1 103:3 120:3 24:5 83:3 144:3
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	100	Oliver Brice	Iron Thorns	13594				papier		2026-12-20T00:55:15.750498+00:00	70:4 71:4 72:4 13:4 11:3 73:2 12:1 37:1 75:4 74:4 76:3 78:2 48:1 17:1 85:1 19:1 20:1 79:3 80:1 81:1 82:3 83:7 50:4
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	101	Alp Ehliz	Iron Thorns	13595				papier		2026-12-20T00:55:15.750498+00:00	70:4 13:4 72:4 71:4 11:4 73:2 37:2 74:4 75:4 76:2 48:2 78:2 77:1 20:1 17:1 79:3 80:1 81:1 82:3 83:7 50:4
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	102	Sebastian Teague	Lugia Archeops	13596				papier		2026-12-20T00:55:15.750498+00:00	192:4 190:3 191:3 193:2 194:2 136:2 36:1 115:1 195:1 176:1 8:1 6:1 11:3 13:3 12:2 203:1 202:1 39:1 196:4 14:4 15:2 198:1 131:4 199:4 50:4 105:2 200:1 201:1
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	103	Sebastian Emtell	Dragapult Dusknoir	12973				papier		2026-12-20T00:55:15.750498+00:00	179:4 180:3 3:3 32:2 123:1 33:2 89:2 136:1 8:1 181:1 182:1 71:4 12:2 142:1 117:1 13:1 42:4 41:4 14:3 15:3 17:2 46:2 43:1 21:1 178:1 119:1 102:1 22:1 25:3 68:3
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	104	Johannes Rieck	Chien-Pao Baxcalibur	13597				papier		2026-12-20T00:55:15.750498+00:00	183:2 184:1 185:3 186:3 147:2 148:2 8:1 115:1 162:1 107:1 36:1 129:4 13:1 12:1 53:4 41:3 42:3 15:3 46:2 18:2 14:2 17:1 43:1 20:1 48:1 21:1 44:1 120:2 121:8 83:1
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	105	Angelo Calì	Lugia Archeops	13398				papier		2026-12-20T00:55:15.750498+00:00	190:3 191:3 192:4 136:2 193:1 194:1 115:1 36:1 195:1 176:1 6:1 11:4 13:4 12:2 202:1 14:4 196:4 15:2 197:2 198:2 50:4 199:4 131:4 105:2 201:1 200:1
+k	Serena	SIT 164	SIT	164	Supporter	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	106	Andrew Elliott	Lugia Archeops	13598				papier		2026-12-20T00:55:15.750498+00:00	192:4 190:3 191:3 193:2 194:2 136:2 6:1 195:1 115:1 8:1 36:1 108:1 13:3 11:3 12:2 202:1 219:1 196:4 14:4 15:2 198:2 131:4 199:4 50:4 105:2 201:1 200:1
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	107	Bas Juffer	Lugia Archeops	12220				papier		2026-12-20T00:55:15.750498+00:00	192:4 190:3 191:3 136:2 193:1 194:1 115:1 36:1 195:1 169:1 8:1 6:1 162:1 13:4 11:3 12:2 202:1 14:4 196:4 15:2 17:1 198:2 50:4 199:4 131:4 201:1 105:1 200:1 83:1
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	108	Robin MacMoffat	Snorlax Stall	13599				papier		2026-12-20T00:55:15.750498+00:00	87:4 88:2 91:1 90:1 37:3 94:2 98:2 71:2 13:2 116:2 12:1 163:1 93:1 95:1 97:1 65:4 46:4 99:4 75:4 15:3 43:2 164:2 44:1 20:1 47:1 103:2 100:2 67:2 199:2
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	109	Philip Schulz	Terapagos Noctowl	13600				papier		2026-12-20T00:55:15.750498+00:00	122:3 28:3 26:3 29:2 30:2 32:2 33:1 34:2 35:2 36:1 8:1 12:2 11:1 13:1 39:1 37:1 38:1 40:1 15:4 14:4 41:4 42:3 43:2 44:1 45:1 46:1 20:1 47:1 48:1 49:3 50:4
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	110	Lucas Brausch	Raging Bolt Ogerpon	13601				papier		2026-12-20T00:55:15.750498+00:00	207:4 2:3 8:1 6:1 107:1 154:4 13:1 12:1 15:4 157:4 17:4 75:3 65:3 76:2 43:2 86:2 47:1 20:1 14:1 103:4 120:2 24:5 83:3 144:3
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	111	Connor Mehew	Palkia Dusknoir	13183				papier		2026-12-20T00:55:15.750498+00:00	32:3 123:1 33:2 125:2 126:2 187:2 188:1 107:1 8:1 6:1 7:1 36:1 12:4 129:2 15:4 14:4 41:4 43:4 65:2 17:2 44:1 42:1 48:1 20:1 46:1 21:1 120:3 121:7
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	113	Robert Raizada	Raging Bolt Ogerpon	13602				papier		2026-12-20T00:55:15.750498+00:00	207:4 2:3 6:1 208:1 8:1 162:1 107:1 136:1 154:4 13:1 17:4 15:4 86:3 43:3 14:2 75:2 76:2 157:1 53:1 20:1 47:1 103:3 120:3 24:6 144:3 83:3
+k	Roaring Moon ex	PAR 124	PAR	124	Basic	No	seite
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	114	Mario Milano	Lost Zone Box	13603				papier		2026-12-20T00:55:15.750498+00:00	112:4 113:1 114:1 107:1 115:1 36:1 220:1 62:1 116:4 13:1 117:1 86:4 21:4 18:4 118:4 15:4 42:3 48:2 20:1 44:1 47:1 75:1 43:1 119:1 120:3 121:3 111:3 83:2 68:1
+d	0007	455	Regional Gdańsk – Limitless	2024-11-02	BRS-SCR	115	Raz Shamir	Terapagos Noctowl	13604				papier		2026-12-20T00:55:15.750498+00:00	122:4 28:4 32:3 33:2 26:3 124:2 34:2 29:1 30:1 36:1 8:1 12:3 40:1 13:1 73:1 11:1 15:4 41:4 43:3 42:3 14:3 20:1 46:1 21:1 48:1 45:1 49:3 50:4
+d	0008	456	Special Event Buenos Aires – Limitless	2024-11-09	BRS-SCR	1	Jeremy Gumila	Palkia Dusknoir	13771				papier		2026-12-20T00:57:13.206706+00:00	125:2 126:2 31:3 123:1 33:2 187:1 188:1 107:1 36:1 6:1 8:1 7:1 12:4 129:1 15:4 14:4 41:4 43:4 65:2 17:2 42:2 48:2 44:1 46:1 20:1 21:1 120:3 121:7
+d	0008	456	Special Event Buenos Aires – Limitless	2024-11-09	BRS-SCR	2	Giovanny Sasso	Terapagos Noctowl	13796				papier		2026-12-20T00:57:13.206706+00:00	122:4 28:4 31:3 33:2 26:3 34:2 29:1 30:1 36:1 8:1 12:3 11:1 39:1 13:1 40:1 15:4 41:4 42:3 14:3 43:3 45:1 85:1 20:1 46:1 21:1 48:1 174:1 49:3 50:4
+d	0008	456	Special Event Buenos Aires – Limitless	2024-11-09	BRS-SCR	3	Fabrizio Inga Silva	Lost Zone Box	13774				papier		2026-12-20T00:57:13.206706+00:00	112:4 114:1 113:1 107:1 169:1 115:1 36:1 8:1 124:1 62:1 116:4 13:1 98:1 118:4 15:4 86:4 21:4 18:4 42:3 48:2 44:1 75:1 47:1 20:1 119:1 120:3 121:3 83:3 68:2
+d	0008	456	Special Event Buenos Aires – Limitless	2024-11-09	BRS-SCR	4	Isaac Salazar	Raging Bolt Ogerpon	13970				papier		2026-12-20T00:57:13.206706+00:00	207:4 2:3 8:1 136:1 6:1 208:1 107:1 154:4 13:1 12:1 17:4 15:4 157:4 86:3 75:2 14:2 76:2 43:2 47:1 20:1 103:3 120:3 24:5 144:3 83:3
+d	0008	456	Special Event Buenos Aires – Limitless	2024-11-09	BRS-SCR	5	Justin Hoy	Miraidon	13772				papier		2026-12-20T00:57:13.206706+00:00	168:3 169:2 115:2 171:2 6:2 36:1 8:1 7:1 172:1 162:1 71:4 13:4 173:4 15:4 86:2 109:1 14:1 48:1 102:2 119:1 103:1 49:2 83:15 50:2
+d	0008	456	Special Event Buenos Aires – Limitless	2024-11-09	BRS-SCR	6	Matias Campos	Snorlax Stall	13971				papier		2026-12-20T00:57:13.206706+00:00	87:4 88:3 89:2 91:1 90:1 71:4 37:4 93:2 94:2 95:1 98:1 97:1 13:1 159:1 46:4 75:4 15:4 47:3 99:2 43:1 44:1 48:1 100:2 102:1 101:1 104:1 103:1 22:4 105:2
+d	0008	456	Special Event Buenos Aires – Limitless	2024-11-09	BRS-SCR	7	Tim Franklin	Terapagos Noctowl	13773				papier		2026-12-20T00:57:13.206706+00:00	26:3 122:3 28:3 32:2 33:2 34:2 35:2 29:1 30:1 36:1 8:1 0:1 1:1 12:2 11:1 13:1 39:1 40:1 73:1 15:4 14:4 41:4 42:3 43:2 44:1 45:1 20:1 46:1 21:1 48:1 49:3 50:4
+d	0008	456	Special Event Buenos Aires – Limitless	2024-11-09	BRS-SCR	8	Matias Matricardi	Gardevoir	13847				papier		2026-12-20T00:57:13.206706+00:00	57:4 59:4 60:2 106:1 63:1 61:1 108:1 62:1 107:1 8:1 12:4 71:2 11:2 13:1 38:1 42:4 17:3 15:2 14:2 46:2 41:2 18:2 44:1 43:1 109:1 103:3 110:1 22:1 68:7 111:1
+d	0008	456	Special Event Buenos Aires – Limitless	2024-11-09	BRS-SCR	9	Juan Andree Mejía	Palkia Dusknoir	13559				papier		2026-12-20T00:57:13.206706+00:00	31:3 123:1 33:2 125:3 126:2 187:1 188:1 6:1 107:1 7:1 8:1 36:1 12:4 129:2 15:4 14:4 43:4 41:4 17:2 65:2 21:1 48:1 42:1 46:1 20:1 44:1 120:3 121:7
+d	0008	456	Special Event Buenos Aires – Limitless	2024-11-09	BRS-SCR	10	Matias Velazquez	Gouging Fire	13972				papier		2026-12-20T00:57:13.206706+00:00	151:3 153:1 132:1 7:1 136:1 107:1 152:1 8:1 61:1 6:1 154:4 13:3 72:1 155:1 37:1 14:3 15:3 17:3 65:3 16:3 86:2 109:1 103:2 102:1 156:4 25:7 131:4 111:2
+d	0008	456	Special Event Buenos Aires – Limitless	2024-11-09	BRS-SCR	11	Nicolas Galaz	Palkia Noctowl	13973				papier		2026-12-20T00:57:13.206706+00:00	27:3 28:3 26:3 125:2 126:2 34:2 128:1 127:1 107:1 62:1 8:1 12:2 11:2 13:2 72:1 129:1 15:4 42:3 14:3 17:2 43:2 130:1 20:1 85:1 48:1 44:1 49:3 121:6 131:4
+d	0008	456	Special Event Buenos Aires – Limitless	2024-11-09	BRS-SCR	12	Pedro Eugenio Torres	Lugia Archeops	13829				papier		2026-12-20T00:57:13.206706+00:00	192:4 190:3 191:3 193:2 194:2 136:2 176:1 169:1 115:1 36:1 6:1 13:4 11:3 12:2 203:1 202:1 14:4 196:4 15:2 198:2 131:4 199:4 50:3 105:3 201:1 200:1
+d	0008	456	Special Event Buenos Aires – Limitless	2024-11-09	BRS-SCR	13	Murilo Mercadante	Regidrago	12738				papier		2026-12-20T00:57:13.206706+00:00	0:3 1:3 2:3 3:2 51:1 4:1 5:1 10:1 7:1 6:1 9:1 8:1 11:4 12:3 13:2 14:4 15:4 16:4 17:3 18:2 20:1 21:1 19:1 22:1 23:1 24:7 25:3
+d	0008	456	Special Event Buenos Aires – Limitless	2024-11-09	BRS-SCR	14	Yerco Valencia	Lugia Archeops	13974				papier		2026-12-20T00:57:13.206706+00:00	192:4 190:3 191:3 215:2 193:1 194:2 136:2 36:1 115:1 176:1 13:4 11:3 12:2 202:1 14:4 196:4 15:3 197:1 198:2 199:4 131:4 50:3 105:3 200:1 201:1
+d	0008	456	Special Event Buenos Aires – Limitless	2024-11-09	BRS-SCR	15	Alejo Antonio Salvador Iturbe	Terapagos Noctowl	13975				papier		2026-12-20T00:57:13.206706+00:00	27:3 28:3 26:3 31:2 33:2 34:2 35:2 29:1 30:1 0:1 1:1 36:1 8:1 12:3 13:1 40:1 38:1 11:1 39:1 14:4 15:4 41:4 42:3 43:2 48:1 44:1 45:1 46:1 20:1 49:3 50:4
+d	0008	456	Special Event Buenos Aires – Limitless	2024-11-09	BRS-SCR	16	Brayan Ramos	Lugia Archeops	13980				papier		2026-12-20T00:57:13.206706+00:00	190:4 191:3 192:4 215:1 193:1 194:2 136:2 36:1 115:1 176:1 11:3 13:3 12:2 129:1 39:1 202:1 14:4 196:4 197:3 198:2 199:4 131:4 50:3 105:3 200:1 201:1
+d	0008	456	Special Event Buenos Aires – Limitless	2024-11-09	BRS-SCR	17	Manuel Collazos	Gardevoir	13976				papier		2026-12-20T00:57:13.206706+00:00	57:4 59:4 60:2 61:2 106:1 63:1 108:1 182:1 124:1 71:4 12:3 38:1 13:1 42:4 17:3 15:2 14:2 18:2 46:2 44:1 43:1 137:1 110:2 103:2 80:1 67:2 68:7 111:2
+d	0008	456	Special Event Buenos Aires – Limitless	2024-11-09	BRS-SCR	18	Otavio Gouveia	Regidrago	13811				papier		2026-12-20T00:57:13.206706+00:00	0:3 1:3 2:3 3:2 4:1 5:1 9:1 166:1 6:1 8:1 10:1 7:1 11:4 12:3 13:1 14:4 15:4 17:4 16:4 18:2 21:1 20:1 46:1 22:1 23:1 24:7 25:3
+d	0008	456	Special Event Buenos Aires – Limitless	2024-11-09	BRS-SCR	19	Sheldon Kuppan	Dragapult Iron Thorns	13977				papier		2026-12-20T00:57:13.206706+00:00	179:4 180:4 3:2 70:4 216:1 217:1 181:1 71:4 142:4 13:2 12:1 72:1 38:1 75:4 42:2 15:2 43:2 14:2 46:1 17:1 48:1 21:1 137:1 110:2 79:1 119:1 83:3 68:3 25:3
+k	Iron Valiant ex	PAR 89	PAR	89	Basic	No	seite
+d	0008	456	Special Event Buenos Aires – Limitless	2024-11-09	BRS-SCR	20	Marco Cifuentes Meta	Lost Zone Box	13809				papier		2026-12-20T00:57:13.206706+00:00	112:4 107:1 124:1 62:1 114:1 169:1 115:1 36:1 221:1 116:4 117:1 13:1 15:4 118:4 86:4 21:4 18:4 42:3 48:2 20:1 44:1 47:1 43:1 102:1 79:1 120:2 143:1 121:3 68:3 83:2
+k	Klawf	PAR 105	PAR	105	Basic	No	seite
+k	Brute Bonnet	PAR 123	PAR	123	Basic	No	seite
+k	Pecharunt	SVP 149	SVP	149	Basic	No	seite
+k	Hisuian Electrode V	SP 294	SP	294	Basic	No	seite
+k	Radiant Hisuian Sneasler	LOR 123	LOR	123	Basic	No	seite
+k	Ancient Booster Energy Capsule	TEF 140	TEF	140	Tool	No	seite
+k	Binding Mochi	SFA 55	SFA	55	Tool	No	seite
+k	Supereffective Glasses	ASR 152	ASR	152	Tool	No	seite
+d	0008	456	Special Event Buenos Aires – Limitless	2024-11-09	BRS-SCR	21	Alejandro Luciano Eijo	Klawf	13978				papier		2026-12-20T00:57:13.206706+00:00	222:3 223:2 224:2 225:1 136:1 8:1 226:1 6:1 36:1 71:4 13:3 203:1 12:1 11:1 73:1 15:4 14:4 86:3 43:2 48:1 109:1 44:1 227:4 228:3 229:1 119:1 102:1 143:2 139:1 67:1 50:4 131:2
+d	0008	456	Special Event Buenos Aires – Limitless	2024-11-09	BRS-SCR	22	Tobias Basin	Lost Box Charizard	13979				papier		2026-12-20T00:57:13.206706+00:00	112:4 114:2 113:1 36:1 8:1 10:1 70:1 116:4 13:1 117:1 12:1 15:4 118:4 18:4 86:4 42:3 21:3 46:2 48:2 43:1 20:1 75:1 47:1 44:1 119:1 120:3 68:3 25:2 83:2

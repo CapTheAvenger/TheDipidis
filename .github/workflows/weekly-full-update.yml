@@ -240,7 +240,7 @@ jobs:
           # nach den Scrapern teilt "Decklisten je Spieler als Auszuege"
           # ihn wieder auf. Ohne Saat liefe --resume gegen einen leeren
           # Bestand und holte jedes Major neu.
-          for chunk in data/tournament_decklists_per_player_*.csv \
+          for chunk in data/tournament_decklists_per_player_*.txt \
                        data/tournament_decklists_per_player_verzeichnis.json; do
               if [ -f "$chunk" ]; then
                   cp "$chunk" "backend/core/data/$(basename "$chunk")"
@@ -1026,7 +1026,7 @@ jobs:
           python3 scripts/repariere_ace_spec.py --schreiben
 
       - name: Kartentyp im Decklistenbestand nachziehen
-        # WOZU: data/tournament_decklists_per_player_*.csv (SC-45: Auszuege
+        # WOZU: data/tournament_decklists_per_player_*.txt (SC-45: Auszuege
         # je Format und Monat, alle nacheinander) fuehrt eine
         # Spalte `type` (Basic, Item, Supporter …). Sie kommt aus der
         # Kartendatenbank; ein Druck, den die Datenbank nicht kennt,

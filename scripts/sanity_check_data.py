@@ -43,6 +43,9 @@ import subprocess
 import sys
 from typing import Dict
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import per_player_auszuege as ppa  # noqa: E402
+
 # Per-file minimum row count (excluding header). Tuned conservatively
 # from the 2026-06-12 snapshot (AUDIT_DATA_PIPELINE.md scorecard) at
 # ~50 % of observed row count so a normal weekly delta passes but a
@@ -130,7 +133,7 @@ THRESHOLDS: Dict[str, int] = {
     'cardmarket_id_mapping.csv':             10_000,  # 17 220 observed
 
     # ── Per-decklist: seit SC-45 (04.11.2026) Auszuege je Format und
-    # Monat (tournament_decklists_per_player_*.csv), siehe GLOB_RULES.
+    # Monat (tournament_decklists_per_player_*.txt), siehe GLOB_RULES.
 
     # ── City League Japan: in summer break as of 2026-06; the four
     # "current" CSVs are intentionally header-only. Threshold 0
@@ -192,7 +195,8 @@ GLOB_RULES: tuple = (
     'online_api_matchups_*.csv',
     # SC-45 (04.11.2026): die Decklisten je Spieler, je Format und Monat —
     # der Monolith lag mit Puebla/Danzig bei 106,5 MiB, GitHub nimmt 100.
-    'tournament_decklists_per_player_*_*.csv',
+    # SC-78 (24.12.2026): kompakt, gezaehlt werden weiter die KARTENZEILEN.
+    'tournament_decklists_per_player_*_*.txt',
 )
 GLOB_MAX_LOSS = 0.10   # mehr als 10 % weniger Zeilen als in HEAD = Revert
 
@@ -254,6 +258,8 @@ def head_csv_rows(path: str, repo_root: str) -> int:
         if res.returncode != 0 or not res.stdout:
             return -1
         text = res.stdout.decode('utf-8', errors='replace')
+        if ppa.ist_kompakt(path):
+            return ppa.anzahl_in_text(text)
         zeilen = text.count(chr(10))
         # Kopfzeile abziehen; eine Datei ohne abschliessenden Zeilenumbruch
         # zaehlt eine Zeile weniger, das faellt bei der 10-%-Grenze nicht
@@ -289,6 +295,9 @@ ANOMALY_WATCH: Dict[str, str] = {
 def count_csv_rows(path: str) -> int:
     """Count non-header rows in `path`. Returns -1 on read error."""
     try:
+        if ppa.ist_kompakt(path):
+            ppa.spalten_von(path)      # ohne Kennung: kaputt, nicht leer
+            return ppa.zeilen_in_datei(path)
         with open(path, 'r', encoding='utf-8-sig', newline='') as f:
             # csv.reader handles any delimiter without sniffing — we
             # only care about row count, not field count
@@ -296,7 +305,7 @@ def count_csv_rows(path: str) -> int:
             if not first:
                 return 0
             return sum(1 for _ in f)
-    except (OSError, UnicodeDecodeError):
+    except (OSError, ValueError):
         return -1
 
 

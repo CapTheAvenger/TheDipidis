@@ -1,0 +1,535 @@
+#decklisten-kompakt 1
+S	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	card_name	card_identifier	set_code	set_number	count	type	is_ace_spec	quelle	spielerzahl	druck_quelle	scraped_at
+K	card_name	card_identifier	set_code	set_number	type	is_ace_spec	druck_quelle
+D	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	quelle	spielerzahl	scraped_at
+k	Comfey	LOR 79	LOR	79	Basic	No	seite
+k	Sableye	LOR 70	LOR	70	Basic	No	seite
+k	Cramorant	LOR 50	LOR	50	Basic	No	seite
+k	Radiant Greninja	ASR 46	ASR	46	Basic	No	seite
+k	Bloodmoon Ursaluna ex	TWM 141	TWM	141	Basic	No	seite
+k	Iron Hands ex	PAR 70	PAR	70	Basic	No	seite
+k	Iron Thorns ex	TWM 77	TWM	77	Basic	No	seite
+k	Iron Bundle	PAR 56	PAR	56	Basic	No	seite
+k	Colress's Experiment	LOR 155	LOR	155	Supporter	No	seite
+k	Roxanne	ASR 150	ASR	150	Supporter	No	seite
+k	Boss's Orders	PAL 172	PAL	172	Supporter	No	seite
+k	Mirage Gate	LOR 163	LOR	163	Item	No	seite
+k	Nest Ball	SVI 181	SVI	181	Item	No	seite
+k	Switch Cart	ASR 154	ASR	154	Item	No	seite
+k	Switch	SVI 194	SVI	194	Item	No	seite
+k	Super Rod	PAL 188	PAL	188	Item	No	seite
+k	Buddy-Buddy Poffin	TEF 144	TEF	144	Item	No	seite
+k	Lost Vacuum	LOR 162	LOR	162	Item	No	seite
+k	Prime Catcher	TEF 157	TEF	157	Item	Yes	seite
+k	Pokégear 3.0	SVI 186	SVI	186	Item	No	seite
+k	Pal Pad	SVI 182	SVI	182	Item	No	seite
+k	Hisuian Heavy Ball	ASR 146	ASR	146	Item	No	seite
+k	Rescue Board	TEF 159	TEF	159	Tool	No	seite
+k	PokéStop	PGO 68	PGO	68	Stadium	No	seite
+k	Water Energy	SVE 3	SVE	3	Basic Energy	No	seite
+k	Lightning Energy	SVE 4	SVE	4	Basic Energy	No	seite
+k	Psychic Energy	SVE 5	SVE	5	Basic Energy	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	1	Andrew Hedrick	Lost Zone Box	11920	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 1:1 2:1 3:1 4:1 5:1 6:1 7:1 8:4 9:1 10:1 11:4 12:4 13:4 14:4 15:4 16:3 17:3 18:1 19:1 20:1 21:1 22:1 23:4 24:3 25:3 26:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	81	Michael Davidson	Lost Zone Box	11920	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 1:1 2:1 3:1 4:1 5:1 6:1 7:1 8:4 9:1 10:1 11:4 12:4 13:4 14:4 15:4 16:3 17:3 18:1 19:1 20:1 21:1 22:1 23:4 24:3 25:3 26:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	91	Aaron Friedman	Lost Zone Box	11920	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 1:1 2:1 3:1 4:1 5:1 6:1 7:1 8:4 9:1 10:1 11:4 12:4 13:4 14:4 15:4 16:3 17:3 18:1 19:1 20:1 21:1 22:1 23:4 24:3 25:3 26:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	277	Edwin Arrollo	Lost Zone Box	11920	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 1:1 2:1 3:1 4:1 5:1 6:1 7:1 8:4 9:1 10:1 11:4 12:4 13:4 14:4 15:4 16:3 17:3 18:1 19:1 20:1 21:1 22:1 23:4 24:3 25:3 26:2
+k	Ralts	ASR 60	ASR	60	Basic	No	seite
+k	Kirlia	SIT 68	SIT	68	Stage 1	No	seite
+k	Gardevoir ex	SVI 86	SVI	86	Stage 2	No	seite
+k	Munkidori	TWM 95	TWM	95	Basic	No	seite
+k	Drifloon	SVI 89	SVI	89	Basic	No	seite
+k	Scream Tail	PAR 86	PAR	86	Basic	No	seite
+k	Flutter Mane	TEF 78	TEF	78	Basic	No	seite
+k	Cresselia	LOR 74	LOR	74	Basic	No	seite
+k	Klefki	SVI 96	SVI	96	Basic	No	seite
+k	Manaphy	BRS 41	BRS	41	Basic	No	seite
+k	Arven	OBF 186	OBF	186	Supporter	No	seite
+k	Iono	PAL 185	PAL	185	Supporter	No	seite
+k	Professor Turo's Scenario	PAR 171	PAR	171	Supporter	No	seite
+k	Ultra Ball	SVI 196	SVI	196	Item	No	seite
+k	Earthen Vessel	PAR 163	PAR	163	Item	No	seite
+k	Counter Catcher	PAR 160	PAR	160	Item	No	seite
+k	Hyper Aroma	TWM 152	TWM	152	Item	Yes	seite
+k	Enhanced Hammer	TWM 148	TWM	148	Item	No	seite
+k	Bravery Charm	PAL 173	PAL	173	Tool	No	seite
+k	Technical Machine: Evolution	PAR 178	PAR	178	Tool	No	seite
+k	Artazon	PAL 171	PAL	171	Stadium	No	seite
+k	Temple of Sinnoh	ASR 155	ASR	155	Stadium	No	seite
+k	Darkness Energy	SVE 7	SVE	7	Basic Energy	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	2	Stéphane Ivanoff	Gardevoir	11921	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 30:1 31:1 32:1 33:1 34:1 35:1 3:1 36:1 37:4 38:4 39:2 10:1 16:4 40:2 12:2 15:2 41:2 42:2 43:1 21:1 44:1 45:2 46:1 47:1 48:1 26:7 49:2
+k	Tatsugiri	TWM 131	TWM	131	Basic	No	seite
+k	Unfair Stamp	TWM 165	TWM	165	Item	Yes	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	3	Keito Arai	Gardevoir	11916	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 30:2 31:1 32:1 33:1 34:1 35:1 50:1 37:4 38:4 10:1 39:1 16:4 41:3 40:2 15:2 42:2 51:1 44:1 12:1 21:1 45:2 46:2 47:2 26:7 49:2
+k	Technical Machine: Devolution	PAR 177	PAR	177	Tool	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	4	Kaiwen Cabbabe	Gardevoir	11917	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 30:1 31:1 32:1 33:1 34:1 3:1 36:1 37:4 38:4 10:1 39:1 16:4 40:2 12:2 15:2 41:2 42:2 51:1 44:1 21:1 45:2 46:2 52:1 47:2 26:7 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	7	Natalie Millar	Gardevoir	11917	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 30:1 31:1 32:1 33:1 34:1 3:1 36:1 37:4 38:4 10:1 39:1 16:4 40:2 12:2 15:2 41:2 42:2 51:1 44:1 21:1 45:2 46:2 52:1 47:2 26:7 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	9	Brent Tonisson	Gardevoir	11917	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 30:1 31:1 32:1 33:1 34:1 3:1 36:1 37:4 38:4 10:1 39:1 16:4 40:2 12:2 15:2 41:2 42:2 51:1 44:1 21:1 45:2 46:2 52:1 47:2 26:7 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	29	James Cox	Gardevoir	11917	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 30:1 31:1 32:1 33:1 34:1 3:1 36:1 37:4 38:4 10:1 39:1 16:4 40:2 12:2 15:2 41:2 42:2 51:1 44:1 21:1 45:2 46:2 52:1 47:2 26:7 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	5	Sebastian Lashmet	Gardevoir	11922	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 30:1 31:1 32:1 34:1 35:1 3:1 36:1 37:4 38:4 39:2 10:1 16:4 40:3 12:2 15:2 41:2 42:2 51:1 21:1 45:2 46:2 48:1 26:8 49:2
+k	Mimikyu	PAL 97	PAL	97	Basic	No	seite
+k	Irida	ASR 147	ASR	147	Supporter	No	seite
+k	Luxurious Cape	PAR 166	PAR	166	Tool	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	6	Henry Chao	Gardevoir	11918	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 30:2 33:2 32:1 34:1 53:1 3:1 36:1 38:4 37:3 39:2 10:1 54:1 16:4 40:2 15:2 42:2 43:1 41:1 12:1 21:1 44:1 46:1 52:1 55:1 47:2 26:7 49:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	193	Hasan Kunukcu	Gardevoir	11918	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 30:2 33:2 32:1 34:1 53:1 3:1 36:1 38:4 37:3 39:2 10:1 54:1 16:4 40:2 15:2 42:2 43:1 41:1 12:1 21:1 44:1 46:1 52:1 55:1 47:2 26:7 49:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	8	Andrew Gantner	Lost Zone Box	11919	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 1:1 2:1 3:1 4:1 5:1 6:1 7:1 36:1 8:4 9:1 10:1 11:4 12:4 13:4 15:4 16:3 14:3 17:3 19:2 18:1 21:1 20:1 22:1 23:3 24:3 25:3 26:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	54	Cameron Kawasaki	Lost Zone Box	11919	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 1:1 2:1 3:1 4:1 5:1 6:1 7:1 36:1 8:4 9:1 10:1 11:4 12:4 13:4 15:4 16:3 14:3 17:3 19:2 18:1 21:1 20:1 22:1 23:3 24:3 25:3 26:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	105	Cobi Kawasaki	Lost Zone Box	11919	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 1:1 2:1 3:1 4:1 5:1 6:1 7:1 36:1 8:4 9:1 10:1 11:4 12:4 13:4 15:4 16:3 14:3 17:3 19:2 18:1 21:1 20:1 22:1 23:3 24:3 25:3 26:2
+k	Snorlax	PGO 55	PGO	55	Basic	No	seite
+k	Rotom V	LOR 58	LOR	58	Basic	No	seite
+k	Pidgeot V	LOR 137	LOR	137	Basic	No	seite
+k	Penny	SVI 183	SVI	183	Supporter	No	seite
+k	Eri	TEF 146	TEF	146	Supporter	No	seite
+k	Miss Fortune Sisters	LOR 164	LOR	164	Supporter	No	seite
+k	Erika's Invitation	MEW 160	MEW	160	Supporter	No	seite
+k	Giacomo	PAL 182	PAL	182	Supporter	No	seite
+k	Cyllene	ASR 138	ASR	138	Supporter	No	seite
+k	Team Yell's Cheer	BRS 149	BRS	149	Supporter		seite
+k	Accompanying Flute	TWM 142	TWM	142	Item	No	seite
+k	Hero's Cape	TEF 152	TEF	152	Tool	Yes	seite
+k	Defiance Vest	PAR 162	PAR	162	Tool	No	seite
+k	Handheld Fan	TWM 150	TWM	150	Tool	No	seite
+k	Forest Seal Stone	SIT 156	SIT	156	Tool	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	10	Ben Cryer	Snorlax Stall	11923	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	56:4 57:2 58:1 53:1 37:4 59:4 60:3 61:2 62:1 63:1 64:1 65:1 38:1 10:1 19:4 12:4 42:4 66:4 20:3 13:2 15:1 21:1 67:1 55:1 45:1 68:1 69:1 70:1 48:4
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	36	Alec Geissler	Snorlax Stall	11923	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	56:4 57:2 58:1 53:1 37:4 59:4 60:3 61:2 62:1 63:1 64:1 65:1 38:1 10:1 19:4 12:4 42:4 66:4 20:3 13:2 15:1 21:1 67:1 55:1 45:1 68:1 69:1 70:1 48:4
+k	Miraidon ex	SVI 81	SVI	81	Basic	No	seite
+k	Squawkabilly ex	PAL 169	PAL	169	Basic	No	seite
+k	Raikou V	BRS 48	BRS	48	Basic	No	seite
+k	Zapdos	PGO 29	PGO	29	Basic	No	seite
+k	Mew ex	MEW 151	MEW	151	Basic	No	seite
+k	Lumineon V	BRS 40	BRS	40	Basic	No	seite
+k	Electric Generator	SVI 170	SVI	170	Item	No	seite
+k	Town Store	OBF 196	OBF	196	Stadium	No	seite
+k	Double Turbo Energy	BRS 151	BRS	151	Special Energy	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	11	Mike Gibbs	Miraidon	11924	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	71:2 5:2 72:2 73:1 74:1 75:1 7:1 3:1 76:1 4:1 10:4 37:4 77:4 12:4 40:4 13:2 17:1 18:1 45:2 70:1 22:1 78:1 25:16 79:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	12	Grant Manley	Gardevoir	11925	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 32:1 3:1 30:1 36:1 33:1 31:1 34:1 38:4 37:4 39:2 10:1 16:4 40:2 15:2 12:2 41:2 42:2 51:1 21:1 44:1 46:2 45:2 47:2 26:8 49:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	35	Ryan Antonucci	Gardevoir	11925	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 32:1 3:1 30:1 36:1 33:1 31:1 34:1 38:4 37:4 39:2 10:1 16:4 40:2 15:2 12:2 41:2 42:2 51:1 21:1 44:1 46:2 45:2 47:2 26:8 49:1
+k	Raging Bolt ex	TEF 123	TEF	123	Basic	No	seite
+k	Teal Mask Ogerpon ex	TWM 25	TWM	25	Basic	No	seite
+k	Sandy Shocks	TEF 98	TEF	98	Basic	No	seite
+k	Sandy Shocks ex	PAR 108	PAR	108	Basic	No	seite
+k	Professor Sada's Vitality	PAR 170	PAR	170	Supporter	No	seite
+k	Trekking Shoes	ASR 156	ASR	156	Item	No	seite
+k	Energy Retrieval	SVI 171	SVI	171	Item	No	seite
+k	Pokémon Catcher	SVI 187	SVI	187	Item	No	seite
+k	Grass Energy	SVE 1	SVE	1	Basic Energy	No	seite
+k	Fighting Energy	SVE 6	SVE	6	Basic Energy	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	13	Brandon Salazar	Raging Bolt Ogerpon	11926	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:4 3:1 72:1 82:1 83:1 84:4 38:1 10:1 12:4 85:4 41:4 86:4 19:3 13:2 87:2 18:1 20:1 17:1 21:1 23:2 88:7 89:3 25:3
+k	Regidrago V	SIT 135	SIT	135	Basic	No	seite
+k	Regidrago VSTAR	SIT 136	SIT	136	VSTAR	No	seite
+k	Dragapult ex	TWM 130	TWM	130	Stage 2	No	seite
+k	Hisuian Goodra VSTAR	LOR 136	LOR	136	VSTAR	No	seite
+k	Cleffa	OBF 80	OBF	80	Basic	No	seite
+k	Noivern ex	PAL 153	PAL	153	Stage 1	No	seite
+k	Professor's Research	SVI 189	SVI	189	Supporter	No	seite
+k	Energy Switch	SVI 173	SVI	173	Item	No	seite
+k	Superior Energy Retrieval	PAL 189	PAL	189	Item	No	seite
+k	Fire Energy	SVE 2	SVE	2	Basic Energy	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	14	Jacob Eye	Regidrago	11927	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	90:4 91:3 81:4 92:2 93:1 94:1 80:1 95:1 75:1 96:4 10:3 38:2 59:1 97:4 41:4 40:4 12:4 98:2 14:1 18:1 88:9 99:3
+k	Hassel	TWM 151	TWM	151	Supporter	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	15	Maia Melban	Lost Zone Box	11928	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 4:1 6:1 2:1 5:1 7:1 1:1 3:1 8:4 100:1 10:1 16:4 12:4 13:4 11:4 15:4 14:3 17:3 21:1 20:1 18:1 19:1 22:1 23:4 24:3 25:3 26:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	59	Nathan Stratford	Lost Zone Box	11928	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 4:1 6:1 2:1 5:1 7:1 1:1 3:1 8:4 100:1 10:1 16:4 12:4 13:4 11:4 15:4 14:3 17:3 21:1 20:1 18:1 19:1 22:1 23:4 24:3 25:3 26:2
+k	Rare Candy	SVI 191	SVI	191	Item	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	16	Edwyn Mesman	Gardevoir	11929	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 30:2 31:1 32:1 33:1 34:1 36:1 94:1 3:1 38:4 37:4 39:2 10:1 16:4 41:2 15:2 42:2 12:2 40:2 51:1 44:1 21:1 101:1 46:1 45:1 47:1 26:7 49:2
+k	Frigibax	PAL 57	PAL	57	Basic	No	seite
+k	Frigibax	PAF 17	PAF	17	Basic	No	seite
+k	Baxcalibur	PAL 60	PAL	60	Stage 2	No	seite
+k	Bidoof	CRZ 111	CRZ	111	Basic	No	seite
+k	Bidoof	BRS 120	BRS	120	Basic	No	seite
+k	Bibarel	BRS 121	BRS	121	Stage 1	No	seite
+k	Chien-Pao ex	PAL 61	PAL	61	Basic	No	seite
+k	Ciphermaniac's Codebreaking	TEF 145	TEF	145	Supporter	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	17	Nicholas Moffitt	Chien-Pao Baxcalibur	11930	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	102:2 103:1 104:2 105:2 106:1 107:2 108:2 5:1 7:1 3:1 54:4 109:2 40:4 16:4 12:4 101:4 98:4 15:3 41:2 21:1 18:1 23:3 24:8 25:1
+k	Charmander	PAF 7	PAF	7	Basic	No	seite
+k	Charmeleon	PAF 8	PAF	8	Stage 1	No	seite
+k	Charizard ex	OBF 125	OBF	125	Stage 2	No	seite
+k	Dreepy	TWM 128	TWM	128	Basic	No	seite
+k	Drakloak	TWM 129	TWM	129	Stage 1	No	seite
+k	Pidgey	MEW 16	MEW	16	Basic	No	seite
+k	Pidgey	OBF 162	OBF	162	Basic	No	seite
+k	Pidgeot ex	OBF 164	OBF	164	Stage 2	No	seite
+k	Radiant Charizard	CRZ 20	CRZ	20	Basic	No	seite
+k	Defiance Band	SVI 169	SVI	169	Tool	No	seite
+k	Collapsed Stadium	BRS 137	BRS	137	Stadium	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	18	Tord Reklev	Charizard Pidgeot	11931	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	110:3 111:1 112:2 113:2 114:1 92:1 115:1 116:1 117:2 105:1 107:1 94:1 36:1 76:1 118:1 37:4 38:2 39:2 10:1 16:4 40:4 101:4 15:2 42:2 20:1 17:1 51:1 119:1 46:1 70:1 48:1 120:1 99:5 26:2
+k	Raichu V	BRS 45	BRS	45	Basic	No	seite
+k	Heavy Baton	TEF 151	TEF	151	Tool	No	seite
+k	Future Booster Energy Capsule	TEF 149	TEF	149	Tool	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	19	Ian Robb	Miraidon	11932	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	71:2 5:2 6:1 73:1 121:1 4:1 75:1 72:1 7:1 74:1 96:4 38:3 10:3 37:2 12:4 77:4 13:2 21:1 40:1 18:1 17:1 15:1 22:1 122:1 123:1 70:1 78:1 25:14 79:2
+k	Iron Crown ex	TEF 81	TEF	81	Basic	No	seite
+k	Miraidon	TEF 121	TEF	121	Basic	No	seite
+k	Techno Radar	PAR 180	PAR	180	Item	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	20	Nico Gist	Future Iron Hands	11933	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	124:4 5:3 125:2 75:1 6:1 7:1 96:4 37:4 38:4 10:1 77:4 126:4 42:2 17:1 18:1 19:1 12:1 123:4 122:2 25:14 26:1
+k	Lugia V	SIT 138	SIT	138	Basic	No	seite
+k	Lugia VSTAR	SIT 139	SIT	139	VSTAR	No	seite
+k	Archeops	SIT 147	SIT	147	Stage 2	No	seite
+k	Drapion V	LOR 118	LOR	118	Basic	No	seite
+k	Wyrdeer V	ASR 134	ASR	134	Basic	No	seite
+k	Carmine	TWM 145	TWM	145	Supporter	No	seite
+k	Serena	SIT 164	SIT	164	Supporter	No	seite
+k	Jacq	SVI 175	SVI	175	Supporter	No	seite
+k	Thorton	LOR 167	LOR	167	Supporter	No	seite
+k	Capturing Aroma	SIT 153	SIT	153	Item	No	seite
+k	Great Ball	PAL 183	PAL	183	Item	No	seite
+k	Mesagoza	SVI 178	SVI	178	Stadium	No	seite
+k	Jamming Tower	TWM 153	TWM	153	Stadium	No	seite
+k	Gift Energy	LOR 171	LOR	171	Special Energy	No	seite
+k	Jet Energy	PAL 190	PAL	190	Special Energy	No	seite
+k	Mist Energy	TEF 161	TEF	161	Special Energy	No	seite
+k	Legacy Energy	TWM 167	TWM	167	Special Energy	Yes	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	21	Alex Schemanske	Lugia Archeops	11934	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	127:4 128:3 129:4 5:2 76:2 4:1 7:1 130:1 131:1 10:3 96:2 132:2 38:2 133:1 134:1 135:1 136:4 40:4 41:1 137:1 138:1 139:1 79:4 140:4 141:4 142:2 25:2 143:1
+k	Mela	PAR 167	PAR	167	Supporter		seite
+k	Roseanne's Backup	BRS 148	BRS	148	Supporter		seite
+k	Kieran	TWM 154	TWM	154	Supporter	No	seite
+k	Neo Upper Energy	TEF 162	TEF	162	Special Energy	Yes	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	22	Chaz Finchum	Dragapult Pidgeot	11935	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	113:4 114:2 92:3 116:2 117:2 105:1 107:1 57:1 118:1 36:1 37:4 38:2 39:1 10:1 144:1 145:1 146:1 101:4 40:4 16:4 42:2 12:2 44:1 20:1 41:1 15:1 52:1 70:1 119:1 120:1 99:3 26:3 147:1
+k	Chi-Yu ex	PAL 40	PAL	40	Basic	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	23	Alex Kuphal	Snorlax Stall	11936	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	56:4 57:2 58:1 148:1 53:1 37:4 59:4 60:2 61:2 10:2 63:1 38:1 62:1 65:1 64:1 12:4 42:4 66:4 19:4 20:2 21:1 15:1 13:1 45:2 67:1 70:1 68:1 48:3 47:1 99:2
+k	Canceling Cologne	ASR 136	ASR	136	Item	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	24	Dylan Gunn	Chien-Pao Baxcalibur	11937	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	102:2 103:1 104:2 105:2 106:1 107:2 108:2 3:1 7:1 5:1 54:4 109:2 64:1 98:4 12:4 16:4 40:4 101:3 15:3 41:1 149:1 18:1 21:1 23:3 24:8 25:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	25	Isaiah Bradner	Gardevoir	11938	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 76:1 31:1 32:1 3:1 33:1 36:1 30:1 34:1 37:4 38:3 10:1 39:1 96:1 40:3 16:3 42:2 41:2 15:2 12:1 21:1 44:1 20:1 51:1 46:2 45:2 47:1 120:1 26:8 49:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	128	Rahul Reddy	Gardevoir	11938	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 76:1 31:1 32:1 3:1 33:1 36:1 30:1 34:1 37:4 38:3 10:1 39:1 96:1 40:3 16:3 42:2 41:2 15:2 12:1 21:1 44:1 20:1 51:1 46:2 45:2 47:1 120:1 26:8 49:1
+k	Charmander	OBF 26	OBF	26	Basic	No	seite
+k	Charmander	SVP 47	SVP	47	Basic	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	26	Ethan Rible	Charizard Pidgeot	11939	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	110:2 150:1 151:1 111:1 112:3 115:2 117:2 105:1 107:1 57:1 76:1 118:1 36:1 94:1 37:3 38:3 10:2 146:1 39:1 40:4 101:4 16:4 42:2 15:2 51:1 44:1 12:1 20:1 17:1 149:1 70:1 119:1 120:1 99:6
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	27	Gabriel Smart	Gardevoir	11940	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 32:1 34:1 31:1 30:1 35:1 33:1 36:1 37:4 38:4 39:2 10:1 16:4 15:2 40:2 12:2 41:2 42:2 21:1 44:1 51:1 46:2 45:2 47:2 26:8 49:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	28	Cameron Shenoy	Future Iron Hands	11941	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	124:4 6:3 5:2 125:2 75:1 7:1 37:4 38:3 96:3 10:2 77:4 126:4 12:3 17:1 13:1 18:1 123:4 122:1 78:1 25:15
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	30	Shashi Naraine	Raging Bolt Ogerpon	11942	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:4 3:1 75:1 33:1 72:1 84:4 10:2 38:1 19:4 12:4 40:4 41:4 86:3 13:2 85:2 20:1 18:1 139:2 48:1 88:7 25:3 89:3
+k	Ralts	SIT 67	SIT	67	Basic	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	31	Henry Brand	Gardevoir	11943	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:3 152:1 28:4 29:2 30:2 75:1 36:1 3:1 33:1 32:1 72:1 38:4 37:2 39:2 10:1 96:1 16:4 12:3 41:3 40:2 101:2 42:2 15:2 20:1 44:1 21:1 51:1 46:1 26:7 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	58	Luke Morsa	Gardevoir	11943	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:3 152:1 28:4 29:2 30:2 75:1 36:1 3:1 33:1 32:1 72:1 38:4 37:2 39:2 10:1 96:1 16:4 12:3 41:3 40:2 101:2 42:2 15:2 20:1 44:1 21:1 51:1 46:1 26:7 49:2
+k	Minccino	TEF 136	TEF	136	Basic	No	seite
+k	Minccino	BRS 124	BRS	124	Basic	No	seite
+k	Cinccino	TEF 137	TEF	137	Stage 1	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	32	Isaiah Cheville	Lugia Archeops	11944	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:2 153:2 154:1 155:3 76:2 7:1 4:1 5:1 96:3 10:3 38:2 134:1 145:1 132:1 40:4 136:4 137:2 139:3 140:4 141:4 142:4 79:3 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	33	Lucas Xing	Chien-Pao Baxcalibur	11945	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	102:2 103:1 104:2 108:3 105:2 107:2 3:1 7:1 5:1 54:4 109:2 40:4 98:4 12:4 16:4 101:3 15:3 41:2 21:1 18:1 44:1 23:3 24:8 25:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	115	Jon Eng	Chien-Pao Baxcalibur	11945	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	102:2 103:1 104:2 108:3 105:2 107:2 3:1 7:1 5:1 54:4 109:2 40:4 98:4 12:4 16:4 101:3 15:3 41:2 21:1 18:1 44:1 23:3 24:8 25:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	153	Grant Shen	Chien-Pao Baxcalibur	11945	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	102:2 103:1 104:2 108:3 105:2 107:2 3:1 7:1 5:1 54:4 109:2 40:4 98:4 12:4 16:4 101:3 15:3 41:2 21:1 18:1 44:1 23:3 24:8 25:1
+k	Spiritomb	PAL 89	PAL	89	Basic	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	34	Adam Kalamat	Gardevoir	11946	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 31:1 32:1 33:1 34:1 30:1 156:1 3:1 36:1 37:4 38:4 39:2 10:1 16:4 12:2 40:2 42:2 15:2 41:2 21:1 51:1 45:2 46:2 48:1 26:8 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	37	William Azevedo	Charizard Pidgeot	11947	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	110:3 150:1 111:1 112:3 116:2 117:2 105:1 107:1 118:1 57:1 76:1 36:1 94:1 37:3 38:2 10:2 39:1 40:4 101:4 16:4 15:2 42:2 12:1 149:1 20:1 51:1 44:1 119:1 70:1 120:1 48:1 139:1 99:6 142:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	57	Pedro Pertusi	Charizard Pidgeot	11947	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	110:3 150:1 111:1 112:3 116:2 117:2 105:1 107:1 118:1 57:1 76:1 36:1 94:1 37:3 38:2 10:2 39:1 40:4 101:4 16:4 15:2 42:2 12:1 149:1 20:1 51:1 44:1 119:1 70:1 120:1 48:1 139:1 99:6 142:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	38	Michael Pramawat	Dragapult Pidgeot	11948	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	113:3 114:2 92:3 116:2 117:2 110:1 112:1 105:1 107:1 36:1 118:1 94:1 76:1 37:4 38:3 10:1 39:1 146:1 101:4 40:4 16:4 42:2 20:1 21:1 15:1 44:1 17:1 119:1 70:1 22:1 120:1 99:4 26:2 147:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	39	Joshua Frink	Gardevoir	11949	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 36:1 34:1 30:1 31:1 3:1 32:1 33:1 37:4 38:4 39:2 10:1 16:4 41:2 15:2 40:2 42:2 12:2 21:1 51:1 46:2 45:2 47:1 48:1 26:8 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	78	Jeremy Lim	Gardevoir	11949	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 36:1 34:1 30:1 31:1 3:1 32:1 33:1 37:4 38:4 39:2 10:1 16:4 41:2 15:2 40:2 42:2 12:2 21:1 51:1 46:2 45:2 47:1 48:1 26:8 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	197	Victor Manuel Garcia Montes	Gardevoir	11949	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 36:1 34:1 30:1 31:1 3:1 32:1 33:1 37:4 38:4 39:2 10:1 16:4 41:2 15:2 40:2 42:2 12:2 21:1 51:1 46:2 45:2 47:1 48:1 26:8 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	40	Michele Schiraldi	Gardevoir	11950	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 36:1 3:1 34:1 31:1 30:1 32:1 33:1 35:1 37:4 38:3 10:1 39:1 16:4 12:2 40:2 15:2 42:2 41:2 21:1 44:1 51:1 46:2 45:2 52:1 78:1 47:1 26:7 49:2
+k	Girafarig	CRZ 61	CRZ	61	Basic	No	seite
+k	Farigiraf ex	TEF 108	TEF	108	Stage 1	No	seite
+k	Wellspring Mask Ogerpon ex	TWM 64	TWM	64	Basic	No	seite
+k	Luxray V	ASR 50	ASR	50	Basic	No	seite
+k	Bouffalant	LOR 148	LOR	148	Basic	No	seite
+k	Sandshrew	MEW 27	MEW	27	Basic	No	seite
+k	Lost City	LOR 161	LOR	161	Stadium	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	41	Alessandro Cremascoli	Pidgeot Control	11951	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	115:2 117:2 157:1 158:1 148:1 159:1 160:1 4:1 57:1 76:1 118:1 161:1 162:1 53:1 37:4 59:3 64:1 60:1 10:1 135:1 38:1 145:1 12:4 40:3 42:3 20:3 101:2 21:2 17:1 15:1 13:1 45:2 70:1 67:1 163:1 79:2 26:1 24:1 99:1 142:1
+k	Walking Wake	TWM 63	TWM	63	Basic	No	seite
+k	Roaring Moon	TEF 109	TEF	109	Basic	No	seite
+k	Great Tusk	TEF 97	TEF	97	Basic	No	seite
+k	Explorer's Guidance	TEF 147	TEF	147	Supporter	No	seite
+k	Secret Box	TWM 163	TWM	163	Item	Yes	seite
+k	Ancient Booster Energy Capsule	TEF 140	TEF	140	Tool	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	42	Andrew Kennett	Ancient Box	11952	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	164:4 33:4 165:4 3:1 166:1 167:4 84:4 10:1 96:1 59:1 12:4 41:4 19:4 42:2 15:2 40:2 168:1 20:1 98:1 169:4 23:2 47:1 49:7
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	43	Ryan Miller	Regidrago	11953	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	90:3 91:3 81:3 92:2 93:1 80:1 118:1 72:1 7:1 75:1 96:4 38:3 10:2 12:4 97:4 41:4 40:4 15:2 18:1 14:1 48:2 139:1 88:8 99:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	44	Cyrus McCane	Snorlax Stall	11954	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	56:4 53:2 57:2 58:1 148:1 37:4 59:3 60:2 61:2 63:2 10:2 64:1 65:1 38:1 62:1 12:4 19:4 66:4 42:4 20:2 21:1 15:1 45:2 70:1 67:1 55:1 68:1 48:3 99:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	45	Collin Merli-Matthews	Raging Bolt Ogerpon	11955	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:4 82:1 3:1 7:1 72:1 75:1 84:4 10:1 38:1 19:4 12:4 41:4 40:3 87:3 86:3 13:2 18:1 20:1 15:1 98:1 23:2 88:6 25:3 89:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	46	Christian Moreno	Gardevoir	11956	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 31:1 32:1 33:1 36:1 3:1 34:1 30:1 38:4 37:3 39:2 10:1 16:4 42:3 15:2 41:2 40:2 12:1 21:1 44:1 51:1 17:1 45:2 46:2 47:1 26:8 49:2
+k	Roaring Moon ex	PAR 124	PAR	124	Basic	No	seite
+k	Cynthia's Ambition	BRS 138	BRS	138	Supporter	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	47	Öjvind Svinhufvud	Lost Zone Box	11957	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 4:1 170:1 6:1 5:1 76:1 57:1 1:1 2:1 3:1 8:4 10:1 171:1 9:1 13:4 12:4 11:4 15:4 14:3 16:3 17:2 18:1 21:1 40:1 149:1 70:1 22:1 78:1 49:3 24:3 25:2 26:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	157	Juho Kallama	Lost Zone Box	11957	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 4:1 170:1 6:1 5:1 76:1 57:1 1:1 2:1 3:1 8:4 10:1 171:1 9:1 13:4 12:4 11:4 15:4 14:3 16:3 17:2 18:1 21:1 40:1 149:1 70:1 22:1 78:1 49:3 24:3 25:2 26:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	48	Nathian Beck	Miraidon	11958	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	71:3 5:2 7:1 121:1 4:1 72:1 75:1 74:1 6:1 73:1 38:4 37:4 10:3 77:4 12:4 13:2 40:1 17:1 18:1 45:2 22:1 70:1 122:1 78:1 25:15 79:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	49	Allan Xu	Gardevoir	11959	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 75:1 30:1 34:1 32:1 31:1 3:1 36:1 33:1 37:4 38:3 39:2 10:1 16:4 40:2 41:2 42:2 15:2 12:2 51:1 21:1 44:1 17:1 45:2 46:2 47:1 26:8 49:1
+k	V Guard Energy	SIT 169	SIT	169	Special Energy	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	50	Konsta Kallama	Lugia Archeops	11960	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	127:4 128:3 129:4 153:3 155:3 76:2 5:1 4:1 33:1 96:3 10:3 38:2 133:1 40:4 136:4 137:2 138:2 140:4 142:4 141:4 79:3 143:1 172:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	51	Rose Gregson	Gardevoir	11961	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 30:1 34:1 31:1 32:1 36:1 3:1 33:1 37:4 38:3 39:2 10:1 16:4 12:2 42:2 40:2 41:2 15:2 51:1 17:1 21:1 20:1 44:1 45:2 46:2 26:8 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	52	Pedro Eugenio Torres	Lost Zone Box	11962	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 1:1 2:1 3:1 170:1 73:1 7:1 5:1 156:1 4:1 8:4 10:1 9:1 11:4 12:4 15:4 13:4 14:3 16:3 17:2 21:1 18:1 19:1 42:1 70:1 22:1 47:2 24:3 49:3 25:2 26:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	53	Larry Russano	Raging Bolt Ogerpon	11963	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:3 3:1 72:1 82:1 84:4 38:1 10:1 12:4 41:4 40:3 86:3 19:3 87:2 85:2 13:2 18:1 15:1 20:1 17:1 45:2 23:2 88:7 89:3 25:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	55	Makani Tran	Lost Zone Box	11964	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 5:1 6:1 4:1 2:1 1:1 7:1 3:1 8:4 10:1 100:1 11:4 13:4 12:4 15:4 16:4 17:3 14:3 19:2 21:1 18:1 22:1 23:4 24:3 25:3 26:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	56	Jeremy Gibson	Lugia Archeops	11965	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 4:2 76:2 154:1 155:1 5:1 131:1 7:1 96:4 10:3 38:2 145:1 40:4 136:4 137:3 12:3 139:1 79:4 141:4 140:3 142:3 172:1 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	145	Liam Halliburton	Lugia Archeops	11965	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 4:2 76:2 154:1 155:1 5:1 131:1 7:1 96:4 10:3 38:2 145:1 40:4 136:4 137:3 12:3 139:1 79:4 141:4 140:3 142:3 172:1 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	60	Kristian Hodas	Lost Zone Box	11966	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 1:1 2:1 170:1 5:1 3:1 156:1 7:1 4:1 73:1 8:4 10:1 9:1 100:1 13:4 15:4 11:4 12:4 16:3 14:3 17:2 21:1 18:1 42:1 70:1 22:1 47:2 24:3 49:3 25:2 26:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	61	Ian McGregor	Gardevoir	11967	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 31:1 34:1 30:1 36:1 3:1 32:1 33:1 37:4 38:3 39:2 10:1 16:4 40:3 41:2 42:2 15:2 12:2 21:1 44:1 51:1 17:1 46:2 45:2 47:1 26:8 49:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	62	Marco Cifuentes Meta	Lost Box Charizard	11968	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 2:2 1:2 7:1 36:1 156:1 118:1 4:1 30:1 8:4 10:1 9:1 38:1 100:1 16:4 12:4 13:4 14:3 15:3 11:3 19:2 18:1 21:1 17:1 42:1 22:1 119:1 52:1 48:2 99:2 49:2 26:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	63	Liam Petrie	Lost Zone Box	11969	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 1:1 2:1 3:1 7:1 170:1 73:1 5:1 4:1 8:4 9:1 10:1 12:4 15:4 11:4 13:4 16:3 14:3 17:2 21:1 19:1 18:1 22:1 70:1 48:1 78:1 23:1 49:4 24:3 25:2 26:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	64	Aidan Khus	Lost Zone Box	11970	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 3:1 1:1 2:1 7:1 156:1 6:1 73:1 4:1 5:1 8:4 10:1 9:1 11:4 12:4 13:4 15:4 14:3 16:3 17:2 21:1 19:1 20:1 18:1 70:1 22:1 23:3 25:3 24:3 26:2
+k	Mantine	ASR 34	ASR	34	Basic	No	seite
+k	Radiant Alakazam	SIT 59	SIT	59	Basic	No	seite
+k	Grabber	MEW 162	MEW	162	Item	No	seite
+k	Hand Trimmer	TEF 150	TEF	150	Item	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	65	Niklaus Christen	Snorlax Stall	11971	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	56:4 57:2 173:1 53:1 174:1 59:3 37:2 109:2 60:2 61:2 64:2 65:1 38:1 62:1 12:4 19:4 42:4 66:4 20:3 85:3 21:1 15:1 18:1 175:1 176:1 45:1 68:1 69:1 23:2 48:2 141:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	66	Bryan de Vries	Gardevoir	11972	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 30:2 34:1 33:1 32:1 31:1 3:1 36:1 37:4 38:4 39:2 10:1 16:4 40:3 12:2 41:2 42:2 15:2 21:1 101:1 44:1 51:1 45:1 46:1 26:8 49:2
+k	Exp. Share	SVI 174	SVI	174	Tool	No	seite
+k	Vitality Band	SVI 197	SVI	197	Tool	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	67	Ben Dobberstein	Miraidon	11973	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	71:2 5:2 75:2 73:1 121:1 74:1 72:1 76:1 7:1 3:1 37:4 10:3 40:4 77:4 12:3 13:2 18:1 15:1 17:1 70:2 22:1 177:1 122:1 178:1 78:1 25:15 79:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	68	Yosha Riley	Lost Zone Box	11974	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 1:2 5:1 73:1 4:1 57:1 2:1 3:1 7:1 8:4 10:1 9:1 11:4 15:4 13:4 12:4 14:3 16:3 17:2 18:1 19:1 21:1 20:1 22:1 70:1 23:3 24:3 25:3 26:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	69	Austin Charles	Raging Bolt Ogerpon	11975	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:3 3:1 82:1 72:1 7:1 84:4 38:1 10:1 19:4 12:4 41:4 40:3 86:3 87:2 13:2 18:1 15:1 20:1 17:1 45:2 23:3 88:6 25:3 89:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	70	Facundo Facio	Ancient Box	11976	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	165:4 164:4 33:4 3:1 166:1 84:4 167:4 10:1 59:1 12:4 41:4 19:3 40:2 15:2 42:2 20:1 98:1 168:1 17:1 44:1 169:4 23:3 49:7
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	71	Joel Bergman	Lugia Archeops	11977	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	127:4 128:3 129:4 153:2 154:1 155:3 4:1 5:1 76:1 33:1 38:3 10:3 132:2 96:2 134:1 40:4 136:4 137:2 139:2 142:4 140:4 141:4 79:3 143:1
+k	Giratina V	LOR 130	LOR	130	Basic	No	seite
+k	Giratina VSTAR	LOR 131	LOR	131	VSTAR	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	72	Addie Ward	Giratina LZ Box	11978	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 179:3 180:3 2:1 1:1 4:1 3:1 7:1 36:1 8:4 10:2 9:2 12:4 11:4 15:3 16:2 13:2 14:2 17:2 51:1 42:1 48:2 26:4 88:3 24:3 141:3
+k	Judge	SVI 176	SVI	176	Supporter	No	seite
+k	Crushing Hammer	SVI 168	SVI	168	Item	No	seite
+k	Energy Loto	ASR 140	ASR	140	Item	No	seite
+k	Technical Machine: Turbo Energize	PAR 179	PAR	179	Tool	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	73	Ross Cawthon	Iron Thorns	11979	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	6:4 37:4 96:4 10:4 38:3 181:3 182:4 19:4 17:2 126:2 183:2 41:1 149:1 123:4 184:1 163:4 25:8 79:4 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	74	Nicholas Cucinelli	Miraidon	11980	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	71:3 5:2 7:1 3:1 4:1 75:1 72:1 73:1 121:1 37:4 96:3 10:3 77:4 12:4 13:2 40:1 18:1 17:1 15:1 45:1 177:1 70:1 22:1 122:1 78:1 25:16 79:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	75	Stefan Tabaco	Gardevoir	11981	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 31:2 32:1 33:1 3:1 36:1 30:1 34:1 37:4 38:3 10:1 39:1 16:4 42:2 15:2 12:2 41:2 40:2 21:1 51:1 44:1 17:1 45:2 46:2 47:1 26:8 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	76	Michael Bio	Charizard Pidgeot	11982	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	110:2 150:1 151:1 111:2 112:3 115:2 117:2 105:1 107:1 57:1 76:1 36:1 118:1 94:1 37:4 10:2 38:2 39:1 9:1 101:4 40:4 16:3 42:2 15:2 51:1 12:1 17:1 20:1 149:1 70:1 119:1 48:1 120:1 99:6
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	77	Phillip Myers	Miraidon	11983	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	71:3 5:2 72:1 3:1 73:1 75:1 7:1 121:1 74:1 4:1 96:4 37:3 10:3 77:4 12:4 13:2 40:1 17:1 15:1 18:1 45:2 22:1 122:1 70:1 78:1 25:15 79:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	79	Cory Tangman	Raging Bolt Ogerpon	11984	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:3 82:1 83:1 72:1 3:1 84:4 59:1 10:1 38:1 12:4 40:3 86:3 19:3 41:3 87:3 13:2 20:2 18:1 21:1 17:1 15:1 23:3 88:6 89:3 25:3
+k	Gimmighoul	PAR 87	PAR	87	Basic	No	seite
+k	Gimmighoul	PAR 88	PAR	88	Basic	No	seite
+k	Gholdengo ex	PAR 139	PAR	139	Stage 1	No	seite
+k	Varoom	OBF 154	OBF	154	Basic	No	seite
+k	Revavroom	SVI 142	SVI	142	Stage 1	No	seite
+k	Origin Forme Palkia V	ASR 39	ASR	39	Basic	No	seite
+k	Origin Forme Palkia VSTAR	ASR 40	ASR	40	VSTAR	No	seite
+k	Metal Energy	SVE 8	SVE	8	Basic Energy	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	80	Pedro Hernandez	Gholdengo	11985	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	185:2 186:2 187:4 188:1 189:1 190:1 191:1 36:1 3:1 54:3 109:3 10:2 64:1 9:1 98:4 41:3 16:3 12:3 40:2 14:1 149:1 86:1 42:1 43:1 15:1 20:1 21:1 44:1 23:1 24:7 192:4
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	82	Felipe Luna Herrera	Miraidon	11986	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	5:2 74:2 71:2 75:1 3:1 7:1 72:1 121:1 73:1 37:4 10:3 96:2 77:4 12:4 13:3 21:1 40:1 17:1 18:1 22:2 122:1 70:1 45:1 78:1 25:17 79:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	83	Michael Ejeta	Lugia Archeops	11987	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	127:4 128:3 129:4 154:3 155:3 76:2 4:1 5:1 159:1 10:3 96:2 38:2 132:1 134:1 133:1 136:4 40:4 137:3 139:1 142:4 140:4 141:4 79:3 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	84	Juan Cardenas	Gardevoir	11988	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 31:1 32:1 33:1 36:1 30:1 35:1 38:4 37:4 10:1 39:1 16:4 15:3 12:2 40:2 42:2 41:2 44:1 21:1 51:1 46:2 45:2 55:1 47:2 26:7 49:2
+k	Morty's Conviction	TEF 155	TEF	155	Supporter	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	85	Gabriel Cruz	Lugia Archeops	11989	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 153:2 154:1 155:3 76:1 4:1 5:1 159:1 10:3 38:3 96:2 133:1 193:1 134:1 40:4 136:4 137:2 12:1 139:2 140:4 141:4 142:4 79:3 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	86	Felix Wong	Gardevoir	11990	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 31:1 32:1 30:1 34:1 33:1 3:1 36:1 37:4 38:3 39:2 10:1 16:4 40:3 41:2 15:2 42:2 12:1 21:1 20:1 51:1 46:2 45:2 48:1 47:1 26:8 49:2
+k	Panic Mask	LOR 165	LOR	165	Tool	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	87	Josh Stapler	Dragapult Pidgeot	11991	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	113:4 114:3 92:3 115:2 117:2 57:1 174:1 76:1 38:3 37:3 10:2 144:1 145:1 39:1 40:4 101:4 16:4 42:2 14:1 17:1 15:1 12:1 44:1 41:1 119:1 70:1 194:1 139:1 120:1 26:3 99:3 147:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	88	Jack Moore	Lost Zone Box	11992	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 1:2 2:1 3:1 7:1 4:1 5:1 6:1 8:4 10:1 9:1 14:4 13:4 11:4 15:4 12:4 16:3 17:3 19:2 20:1 21:1 18:1 23:3 25:3 24:3 26:2
+k	Charmeleon	MEW 5	MEW	5	Stage 1	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	89	Michael He	Charizard Pidgeot	11993	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	110:3 150:1 195:1 111:1 112:3 116:1 115:1 117:2 105:1 107:1 118:1 94:1 36:1 57:1 76:1 38:3 37:3 10:2 146:1 39:1 101:4 40:4 16:4 42:2 15:2 17:1 20:1 44:1 12:1 67:1 119:1 70:1 120:1 99:6
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	90	Drew Cate	Gardevoir	11994	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 30:2 32:1 75:1 33:1 35:1 3:1 37:4 38:4 39:2 10:1 16:4 40:3 12:2 41:2 42:2 15:2 21:1 101:1 44:1 51:1 46:2 52:1 47:1 26:7 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	265	Zander Bennett	Gardevoir	11994	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 30:2 32:1 75:1 33:1 35:1 3:1 37:4 38:4 39:2 10:1 16:4 40:3 12:2 41:2 42:2 15:2 21:1 101:1 44:1 51:1 46:2 52:1 47:1 26:7 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	92	Cali White	Gardevoir	11996	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 31:1 34:1 30:1 36:1 3:1 32:1 33:1 37:4 38:4 39:2 10:1 16:4 40:2 41:2 42:2 15:2 12:2 21:1 51:1 44:1 46:2 45:2 48:1 47:1 26:8 49:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	93	Tristan Rojas	Gardevoir	11997	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 31:1 32:1 34:1 36:1 3:1 30:1 33:1 38:4 37:4 39:2 10:1 16:4 12:2 40:2 41:2 15:2 42:2 51:1 21:1 45:2 46:2 55:1 78:1 26:8 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	94	Jordon Gaubert	Lugia Archeops	11998	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 153:2 154:1 155:3 76:1 33:1 5:1 4:1 96:3 10:3 38:2 133:1 132:1 134:1 40:4 136:4 137:3 139:2 140:4 142:4 141:4 79:3 143:1
+k	Natu	PAR 71	PAR	71	Basic	No	seite
+k	Xatu	PAR 72	PAR	72	Stage 1	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	95	Gabriel Kuchera	Dragapult	11999	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	113:4 114:3 92:3 196:2 197:2 105:1 107:1 118:1 36:1 94:1 76:1 37:4 38:2 39:1 10:1 16:4 40:4 42:2 15:2 41:2 101:2 17:1 51:1 14:1 46:2 22:1 70:1 119:1 48:1 26:4 99:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	96	Will Jenkins	Lost Zone Box	12000	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 73:1 6:1 4:1 76:1 3:1 2:1 7:1 1:1 5:1 8:4 9:1 10:1 12:4 15:4 13:4 11:4 16:3 17:3 14:3 18:1 20:1 21:1 70:2 22:1 23:2 25:3 24:3 26:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	108	Rune Heiremans	Lost Zone Box	12000	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 73:1 6:1 4:1 76:1 3:1 2:1 7:1 1:1 5:1 8:4 9:1 10:1 12:4 15:4 13:4 11:4 16:3 17:3 14:3 18:1 20:1 21:1 70:2 22:1 23:2 25:3 24:3 26:2
+k	Iron Valiant ex	PAR 89	PAR	89	Basic	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	97	Ryan Simons	Lost Zone Box	12001	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 1:2 2:1 3:1 36:1 198:1 4:1 73:1 58:1 8:4 10:1 11:4 12:4 15:4 13:4 14:3 16:3 17:3 21:1 20:1 149:1 18:1 70:2 22:1 23:2 24:3 26:3 25:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	98	João Pedro Medeiros Zambrano	Charizard Pidgeot	12002	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	151:3 150:1 111:1 112:3 115:1 116:1 117:2 105:1 107:1 94:1 118:1 57:1 36:1 76:1 37:4 38:3 10:3 39:1 16:4 40:4 101:4 44:2 42:2 15:2 12:1 51:1 17:1 119:1 70:1 163:1 99:6
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	99	Braiden Elfert	Charizard Pidgeot	12003	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	110:3 150:1 111:1 112:3 116:1 115:1 117:2 105:1 107:1 57:1 76:1 94:1 36:1 118:1 38:3 37:3 10:2 146:1 39:1 40:4 16:4 101:4 42:2 15:2 51:1 12:1 20:1 44:1 17:1 149:1 70:1 119:1 120:1 99:6
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	100	Jordan Dumlao	Lugia Archeops	12004	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	127:4 128:3 129:4 153:2 154:1 155:3 76:1 5:1 4:1 33:1 96:4 10:3 38:2 134:1 40:4 136:4 137:3 138:2 142:4 140:4 141:4 79:3 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	101	Vinícius Fernandez	Gardevoir	12005	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 36:1 33:1 32:1 31:1 30:1 34:1 3:1 37:4 38:3 10:1 39:1 16:4 40:3 12:2 41:2 42:2 15:2 51:1 21:1 44:1 45:2 46:2 47:2 26:8 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	102	Ethan Hegyi	Lost Zone Box	12006	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 2:1 7:1 3:1 4:1 6:1 5:1 1:1 73:1 8:4 10:1 9:1 13:4 15:4 11:4 12:4 16:3 14:3 17:2 21:1 20:1 19:1 18:1 22:1 70:1 23:3 24:4 25:3 26:2
+k	Koraidon	TEF 119	TEF	119	Basic	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	103	Zach Lesage	Ancient Box	12007	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	165:4 199:4 33:4 166:1 3:1 84:4 167:4 10:1 146:1 12:4 41:4 19:3 40:3 42:2 15:2 168:1 98:1 20:1 169:4 23:3 49:7 89:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	104	Dennis Garcia	Giratina LZ Box	12008	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 179:3 180:3 2:1 36:1 3:1 4:1 1:1 8:4 9:2 10:2 13:4 11:4 12:4 15:2 16:2 42:1 18:1 19:1 17:1 70:1 22:1 48:2 26:4 88:3 24:3 141:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	106	Kenny Hernandez	Lost Zone Box	12009	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 2:1 1:1 73:1 5:1 4:1 7:1 36:1 3:1 8:4 10:1 9:1 12:4 11:4 15:4 13:4 14:3 16:3 17:2 18:1 42:1 44:1 20:1 21:1 70:1 22:1 23:2 47:1 24:4 25:2 26:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	107	James Musser	Lugia Archeops	12010	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 153:2 154:1 155:3 76:2 5:1 4:1 33:1 38:3 10:3 96:2 132:2 134:1 40:4 136:4 137:2 139:2 140:4 141:4 79:3 142:3 143:1 172:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	109	Michael Hopkins	Lugia Archeops	12011	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 153:2 154:1 155:3 76:2 5:1 4:1 159:1 10:4 96:2 38:2 132:1 134:1 40:4 136:4 137:2 139:2 140:4 141:4 142:4 79:3 143:1 172:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	110	Rohit Potti	Dragapult	12012	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	113:4 114:4 92:3 196:2 197:2 50:1 36:1 118:1 57:1 37:4 38:3 10:2 16:4 40:3 15:2 101:2 12:2 42:2 41:2 44:1 51:1 22:2 70:1 46:1 119:1 48:1 26:4 99:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	111	Ray Chen	Lost Zone Box	12013	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 2:1 7:1 1:1 4:1 3:1 5:1 6:1 8:4 9:1 10:1 12:4 13:4 14:4 11:4 15:4 17:3 16:3 18:1 21:1 20:1 19:1 22:1 23:3 47:1 24:3 25:3 26:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	112	Tom Hellkamp	Chien-Pao Baxcalibur	12014	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	105:3 107:2 102:2 103:1 104:2 108:2 5:1 3:1 7:1 54:4 109:2 64:1 38:1 40:4 16:4 98:4 101:3 15:3 12:3 41:2 149:1 21:1 18:1 23:2 24:8 25:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	113	Noah Yoshida	Raging Bolt Ogerpon	12015	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:4 76:1 3:1 33:1 7:1 72:1 84:4 10:2 38:1 19:4 12:4 40:4 41:4 86:3 13:2 20:1 18:1 17:1 45:3 88:7 89:3 25:3
+k	Dark Patch	ASR 139	ASR	139	Item	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	114	Aiden Toler	Ancient Box	12016	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	165:4 33:4 3:1 7:1 166:1 170:1 167:4 84:4 146:1 59:1 41:4 12:4 19:3 200:3 15:2 40:2 42:1 87:1 18:1 13:1 20:1 169:4 23:3 49:8
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	116	Matthew Gibson	Raging Bolt Ogerpon	12017	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:4 72:1 3:1 82:1 7:1 84:4 10:1 38:1 12:4 41:4 40:3 19:3 13:2 86:2 85:2 20:1 17:1 15:1 18:1 98:1 45:2 23:2 88:7 89:3 25:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	117	James Kloss	Raging Bolt Ogerpon	12018	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:3 82:1 3:1 72:1 84:4 38:1 10:1 59:1 85:4 12:4 19:3 41:3 86:3 40:2 13:2 17:1 15:1 20:1 18:1 87:1 45:2 23:2 88:7 25:3 89:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	118	Calvin Connor	Gardevoir	12019	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 33:2 34:1 30:1 36:1 3:1 31:1 32:1 37:4 38:3 10:1 39:1 16:4 42:2 41:2 40:2 12:2 15:2 51:1 21:1 20:1 44:1 45:2 46:2 47:2 26:8 49:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	119	Alex Dao	Charizard Pidgeot	12020	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	110:3 150:1 111:1 112:3 115:2 117:2 105:1 107:1 57:1 36:1 118:1 76:1 37:4 38:3 10:2 146:1 39:1 101:4 40:4 16:4 15:2 42:2 51:1 149:1 17:1 20:1 12:1 119:1 70:1 120:1 48:1 99:6
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	120	Daniel Sopko	Dragapult LZ Box	12021	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	113:4 114:4 92:2 0:4 2:2 1:1 36:1 118:1 8:4 10:2 38:2 16:4 13:4 11:3 12:2 14:2 15:2 42:2 101:2 51:1 22:1 47:1 48:1 26:3 99:3 141:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	130	Eduardo Melendez	Dragapult LZ Box	12021	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	113:4 114:4 92:2 0:4 2:2 1:1 36:1 118:1 8:4 10:2 38:2 16:4 13:4 11:3 12:2 14:2 15:2 42:2 101:2 51:1 22:1 47:1 48:1 26:3 99:3 141:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	190	Jay Roberts	Dragapult LZ Box	12021	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	113:4 114:4 92:2 0:4 2:2 1:1 36:1 118:1 8:4 10:2 38:2 16:4 13:4 11:3 12:2 14:2 15:2 42:2 101:2 51:1 22:1 47:1 48:1 26:3 99:3 141:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	238	John Orgel	Dragapult LZ Box	12021	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	113:4 114:4 92:2 0:4 2:2 1:1 36:1 118:1 8:4 10:2 38:2 16:4 13:4 11:3 12:2 14:2 15:2 42:2 101:2 51:1 22:1 47:1 48:1 26:3 99:3 141:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	121	Maxwell Johnson	Lost Zone Box	12022	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 2:1 3:1 1:1 6:1 7:1 4:1 5:1 170:1 156:1 8:4 10:1 9:1 11:4 15:4 13:4 12:4 14:3 16:3 17:2 20:1 18:1 19:1 21:1 22:1 23:1 47:1 24:3 49:3 26:2 25:2
+k	Hawlucha	SVI 118	SVI	118	Basic	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	122	Jan Hausmann	Dragapult Pidgeot	12023	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	113:4 114:2 92:3 115:2 117:2 105:1 107:1 36:1 57:1 201:1 118:1 37:4 38:3 10:2 146:1 144:1 40:4 101:4 16:4 12:3 41:2 42:1 17:1 119:1 22:1 70:1 48:1 99:3 26:3 147:1
+k	Snorunt	PAR 37	PAR	37	Basic	No	seite
+k	Froslass	TWM 53	TWM	53	Stage 1	No	seite
+k	Froakie	OBF 56	OBF	56	Basic	No	seite
+k	Froakie	TWM 56	TWM	56	Basic	No	seite
+k	Frogadier	TWM 57	TWM	57	Stage 1	No	seite
+k	Greninja ex	TWM 106	TWM	106	Stage 2	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	123	Zach Elliott	Greninja Froslass	12024	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	202:4 203:4 204:3 205:1 206:1 207:3 115:1 117:1 57:1 30:1 96:4 37:3 38:2 16:4 101:4 40:3 42:1 41:1 12:1 15:1 51:1 177:2 52:2 70:1 120:1 24:5 79:2 49:2
+k	Luxray	PAL 71	PAL	71	Stage 2	No	seite
+k	Reversal Energy	PAL 192	PAL	192	Special Energy	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	124	Luke Levy	Lugia Archeops	12025	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 153:2 154:1 155:3 76:2 5:1 4:1 208:1 10:3 96:3 38:2 133:1 132:1 134:1 40:4 136:4 137:2 139:1 140:4 142:4 141:4 79:3 209:1 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	125	Andrea Zorat	Dragapult LZ Box	12026	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	113:4 114:3 92:2 0:4 2:2 7:1 1:1 118:1 36:1 8:4 38:2 10:2 16:4 13:4 11:3 12:2 14:2 101:2 42:2 15:2 51:1 22:1 163:1 48:1 99:3 26:3 141:2
+k	Delphox V	LOR 27	LOR	27	Basic	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	126	Daniel Merlo	Charizard Pidgeot	12027	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	110:3 151:1 111:1 112:3 115:2 117:2 105:1 107:1 118:1 210:1 36:1 94:1 76:1 57:1 37:3 38:2 10:2 39:1 146:1 40:4 101:4 16:3 12:2 42:2 15:2 44:1 20:1 17:1 51:1 119:1 70:1 120:1 99:7
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	127	Neo Erlandsson	Lost Zone Box	12028	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 4:1 5:1 3:1 2:1 7:1 1:1 6:1 8:4 9:1 10:1 16:4 12:4 13:4 14:4 15:4 11:4 17:3 18:1 19:1 20:1 21:1 22:1 23:3 24:3 25:3 26:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	129	Jared Grimes	Chien-Pao Baxcalibur	10873	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	108:3 102:2 103:1 104:2 105:2 107:2 3:1 5:1 7:1 54:4 109:2 64:1 98:4 16:4 12:4 40:4 101:3 15:3 41:1 21:1 18:1 149:1 23:3 24:8 25:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	249	Tristan Bennett	Chien-Pao Baxcalibur	10873	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	108:3 102:2 103:1 104:2 105:2 107:2 3:1 5:1 7:1 54:4 109:2 64:1 98:4 16:4 12:4 40:4 101:3 15:3 41:1 21:1 18:1 149:1 23:3 24:8 25:1
+k	Awakening Drum	TEF 141	TEF	141	Item	Yes	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	131	Terrence Miller	Ancient Box	12029	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	165:4 33:4 164:4 3:1 167:4 84:4 59:1 10:1 41:4 19:4 12:4 40:3 15:2 42:2 211:1 98:1 20:1 44:1 169:4 23:3 49:7
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	132	Yerco Valencia	Lugia Archeops	12030	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 153:2 154:1 155:3 76:2 4:1 5:1 159:1 96:3 38:3 10:3 134:1 40:4 136:4 137:3 138:1 139:1 142:4 140:4 141:4 79:3 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	133	Hunter Swanzy	Lugia Archeops	12031	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 153:2 154:1 155:3 76:2 4:1 5:1 10:3 96:3 38:2 137:4 40:4 136:4 12:2 139:1 138:1 142:4 140:4 141:4 79:3 143:1
+k	Cornerstone Mask Ogerpon ex	TWM 112	TWM	112	Basic	No	seite
+k	Beach Court	SVI 167	SVI	167	Stadium	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	134	Rahim Ameti	Lost Zone Box	12032	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 1:1 3:1 2:1 170:1 73:1 7:1 5:1 4:1 212:1 8:4 9:1 10:1 13:4 11:4 12:4 15:4 16:3 17:2 14:2 42:1 21:1 18:1 70:1 22:1 47:1 213:1 24:3 49:3 25:2 26:1 89:1 79:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	135	Saumit Kukkadapu	Lost Zone Box	12033	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 2:1 1:1 3:1 5:1 73:1 4:1 76:1 7:1 8:4 9:1 10:1 13:4 15:4 11:4 12:4 16:3 14:3 17:2 42:1 21:1 20:1 18:1 40:1 22:1 70:1 23:2 78:1 24:4 25:2 26:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	136	Michael Chen	Gardevoir	12034	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 34:1 32:1 31:1 30:1 33:1 36:1 3:1 37:4 38:3 39:2 10:1 16:4 40:3 15:2 42:2 12:2 41:2 21:1 51:1 45:2 46:2 47:1 48:1 26:8 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	137	Colton Meahl	Lost Box Charizard	12035	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 1:2 36:1 118:1 156:1 2:1 7:1 30:1 6:1 4:1 8:4 9:1 37:1 100:1 15:4 12:4 11:4 13:4 16:3 14:2 17:2 18:1 21:1 42:1 22:2 47:2 26:3 25:2 99:2 49:1 141:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	138	Leonardo Rios	Lugia Archeops	12036	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 153:2 154:1 155:3 76:2 4:1 159:1 5:1 10:3 38:2 132:2 96:1 135:1 134:1 145:1 136:4 40:4 137:2 138:1 139:1 141:4 140:4 142:4 79:3 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	139	Victor Villarreal	Raging Bolt Ogerpon	12037	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:3 72:1 82:1 3:1 84:4 38:2 10:2 12:4 19:4 86:4 41:3 40:2 13:2 15:2 44:1 20:1 17:1 18:1 45:2 23:2 88:7 89:3 25:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	140	Shinnosuke Komiya	Lost Zone Box	12038	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 1:2 4:1 5:1 2:1 6:1 3:1 76:1 7:1 8:4 9:1 10:1 15:4 13:4 11:4 17:3 16:3 12:3 14:3 21:1 18:1 20:1 40:1 70:2 22:1 23:2 25:3 24:3 26:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	141	Christian Cruz Esquivel	Gardevoir	12039	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 53:1 31:1 34:1 30:1 36:1 3:1 33:1 32:1 38:4 37:4 39:1 10:1 16:4 41:2 12:2 42:2 15:2 40:2 21:1 44:1 51:1 46:2 45:2 47:2 26:8 49:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	142	Noah Kaiser	Gardevoir	12040	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 30:1 34:1 32:1 33:1 35:1 31:1 36:1 37:4 38:4 39:2 10:1 16:4 12:2 40:2 41:2 42:2 15:2 21:1 51:1 45:2 46:2 48:1 47:1 26:8 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	143	Andy Zhang	Chien-Pao Baxcalibur	12041	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	102:2 103:1 104:2 108:3 105:2 107:2 5:1 76:1 3:1 54:4 109:1 64:1 10:1 16:4 40:4 12:4 98:4 101:3 15:2 149:2 21:1 20:1 41:1 18:1 23:2 24:8 25:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	144	Scarlet Harris	Lost Zone Box	12042	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 1:2 2:1 3:1 7:1 5:1 73:1 4:1 8:4 10:1 9:1 12:4 11:4 15:4 13:4 16:3 17:3 14:2 149:1 20:1 21:1 18:1 119:1 70:1 22:1 23:1 78:1 24:3 25:2 26:2 141:2
+k	Survival Brace	TWM 164	TWM	164	Tool	Yes	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	146	James Kowalski	Pidgeot Control	12043	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	115:2 117:2 57:2 4:1 162:1 36:1 53:1 159:1 208:1 76:1 160:1 148:1 37:4 59:3 38:2 145:1 10:1 64:1 60:1 61:1 12:4 40:3 42:3 20:3 101:2 21:1 16:1 44:1 17:1 15:1 45:2 214:1 70:1 163:1 79:2 142:2 99:1 209:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	147	Brendan Cevasco	Lugia Archeops	12044	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	153:3 154:1 155:3 129:4 127:3 128:3 4:1 5:1 76:1 10:3 96:3 38:3 133:1 134:1 136:4 40:4 12:2 139:2 138:1 141:4 142:4 140:4 79:3 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	148	Pearce Blend	Future Iron Hands	12045	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	124:4 5:3 125:2 7:1 75:1 6:1 96:4 37:4 38:3 10:1 77:4 126:4 42:2 18:1 17:1 19:1 12:1 123:4 122:2 78:1 25:14 26:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	149	Frank Diaz	Lost Zone Box	12046	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 3:1 2:1 57:1 71:1 73:1 5:1 4:1 6:1 1:1 8:4 10:2 11:4 12:4 15:4 13:4 14:3 17:3 16:3 21:1 18:1 70:2 22:1 25:4 24:4 26:2 79:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	171	Kevin Abernathy	Lost Zone Box	12046	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 3:1 2:1 57:1 71:1 73:1 5:1 4:1 6:1 1:1 8:4 10:2 11:4 12:4 15:4 13:4 14:3 17:3 16:3 21:1 18:1 70:2 22:1 25:4 24:4 26:2 79:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	150	Christian Fontenot	Gardevoir	12047	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 31:1 32:1 33:1 53:1 34:1 30:1 3:1 36:1 37:4 38:4 39:2 10:1 16:4 40:2 12:2 41:2 42:2 15:2 51:1 44:1 17:1 21:1 45:2 46:1 47:1 26:8 49:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	151	Andrew Ryals	Raging Bolt Ogerpon	12048	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:4 3:1 82:1 7:1 72:1 84:4 38:1 10:1 12:4 41:4 40:3 19:3 86:2 13:2 87:2 20:1 17:1 15:1 98:1 18:1 45:2 23:2 88:7 25:3 89:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	152	Drew Ahlberg	Miraidon	12049	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	71:3 5:2 74:2 121:1 73:1 72:1 3:1 75:1 4:1 7:1 96:4 10:3 37:3 12:4 77:4 13:2 40:1 17:1 18:1 22:1 177:1 45:1 122:1 70:1 78:1 25:15 79:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	154	Tony Santos	Raging Bolt Ogerpon	12050	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:4 82:1 3:1 72:1 84:4 10:1 19:4 12:4 41:4 86:4 85:4 13:3 21:1 17:1 44:1 20:1 18:1 45:2 23:2 88:6 25:3 89:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	155	Charlie Kim	Raging Bolt Ogerpon	12051	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:3 3:1 72:1 82:1 84:4 38:1 12:4 41:4 87:4 19:3 85:3 86:3 13:2 17:2 18:1 15:1 20:1 45:3 23:2 88:6 25:3 89:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	156	Alex Hamilton	Gardevoir	12052	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 32:1 34:1 31:1 30:1 33:1 3:1 36:1 37:4 38:4 39:2 10:1 16:4 40:3 41:2 42:2 15:2 12:1 21:1 44:1 17:1 51:1 45:2 46:2 47:1 26:8 49:1
+k	Radiant Gardevoir	LOR 69	LOR	69	Basic	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	158	Rose Little	Lugia Archeops	12053	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	127:4 128:3 129:4 76:2 4:1 5:1 215:1 159:1 131:1 10:4 38:3 132:2 96:2 134:1 136:4 137:4 40:4 138:2 141:4 140:4 142:4 79:3 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	159	AviLashan UmaShankar	Lugia Archeops	12054	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 154:2 153:1 155:3 76:2 4:1 5:1 130:1 10:3 132:2 96:2 38:2 133:1 40:4 137:4 136:4 139:1 140:4 142:4 141:4 79:3 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	246	Brandon Oviatt	Lugia Archeops	12054	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 154:2 153:1 155:3 76:2 4:1 5:1 130:1 10:3 132:2 96:2 38:2 133:1 40:4 137:4 136:4 139:1 140:4 142:4 141:4 79:3 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	160	Jacob Smith	Giratina LZ Box	12055	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 179:3 180:3 4:1 1:1 2:1 3:1 36:1 8:4 10:1 9:1 11:4 12:4 16:3 13:3 15:2 42:2 17:2 14:2 51:1 22:1 70:1 48:1 26:4 88:3 24:3 141:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	161	Darren Bui	Raging Bolt Ogerpon	12056	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:3 3:1 72:1 82:1 84:4 10:2 38:1 12:4 41:4 19:3 86:3 85:3 40:2 13:2 18:1 20:1 15:1 44:1 17:1 45:2 23:2 163:1 88:6 89:3 25:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	162	Sky DelaCruz	Iron Thorns	12057	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	6:4 37:4 38:4 10:4 181:3 60:3 8:2 182:4 19:4 126:2 41:2 17:2 183:1 149:1 18:1 123:3 52:2 184:1 163:2 25:7 79:4
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	166	Callie Moore	Iron Thorns	12057	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	6:4 37:4 38:4 10:4 181:3 60:3 8:2 182:4 19:4 126:2 41:2 17:2 183:1 149:1 18:1 123:3 52:2 184:1 163:2 25:7 79:4
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	163	Chris Urcinola	Lugia Archeops	12058	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	127:4 128:3 129:4 154:3 155:3 76:2 4:1 5:1 38:3 10:3 96:2 132:1 40:4 136:4 12:2 137:2 139:1 138:1 141:4 142:4 140:4 79:2 143:1 172:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	164	Murat Gursoz	Gardevoir	12059	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 33:1 3:1 31:1 30:1 34:1 36:1 32:1 37:4 38:3 39:1 10:1 16:4 40:3 41:2 15:2 42:2 12:2 51:1 44:1 21:1 17:1 45:2 46:2 47:1 26:8 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	165	Alex Gesalman	Miraidon	12060	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	71:2 5:2 72:2 73:1 121:1 76:1 74:1 75:1 7:1 3:1 37:4 10:3 40:4 12:4 77:4 13:2 17:1 18:1 45:2 70:1 22:1 78:2 25:16 79:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	188	Reed Casterlin	Miraidon	12060	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	71:2 5:2 72:2 73:1 121:1 76:1 74:1 75:1 7:1 3:1 37:4 10:3 40:4 12:4 77:4 13:2 17:1 18:1 45:2 70:1 22:1 78:2 25:16 79:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	272	Christopher Choquette	Miraidon	12060	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	71:2 5:2 72:2 73:1 121:1 76:1 74:1 75:1 7:1 3:1 37:4 10:3 40:4 12:4 77:4 13:2 17:1 18:1 45:2 70:1 22:1 78:2 25:16 79:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	167	Haruki Miwa	Gardevoir	12061	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 30:2 31:1 33:1 35:1 32:1 50:1 34:1 37:4 38:4 10:1 39:1 16:4 41:3 40:2 15:2 42:2 12:1 21:1 44:1 51:1 46:2 52:1 45:1 47:2 26:7 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	168	Malachi Ryder	Gardevoir	12062	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 33:1 32:1 35:1 31:1 30:1 3:1 36:1 34:1 37:4 38:3 39:2 10:1 16:4 40:3 12:2 15:2 41:2 42:2 21:1 51:1 44:1 45:2 46:2 47:1 26:8 49:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	169	Steven Bates	Gardevoir	12063	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 34:1 31:1 30:1 53:1 3:1 36:1 50:1 33:1 32:1 37:4 38:3 10:1 39:1 16:4 42:2 12:2 40:2 15:2 41:2 21:1 44:1 51:1 45:2 46:2 55:1 47:1 26:8 49:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	170	Alberto Conti	Giratina LZ Box	12064	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 179:3 180:3 1:2 2:1 3:1 4:1 8:4 9:2 10:2 12:4 11:4 13:4 19:2 16:2 15:2 42:1 18:1 48:2 139:1 141:4 88:4 26:3 24:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	172	Jason Whittle	Gardevoir	12065	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 31:2 32:1 33:1 34:1 30:1 36:1 3:1 37:4 38:3 39:2 10:1 16:4 40:2 15:2 41:2 42:2 12:1 21:1 44:1 51:1 46:2 45:2 47:1 48:1 26:8 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	173	Hector Ibarra	Gardevoir	12066	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 32:2 3:1 36:1 34:1 30:1 31:1 53:1 37:4 38:3 39:2 10:1 16:4 42:2 15:2 40:2 12:2 41:2 44:1 17:1 51:1 21:1 101:1 45:2 46:1 47:1 26:8 49:1
+k	Ralts	SVI 84	SVI	84	Basic	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	174	Alexys Rodriguez	Gardevoir	12067	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:3 216:1 28:4 29:2 36:1 3:1 32:1 33:1 53:1 31:1 30:1 37:4 38:4 10:1 39:1 16:4 40:3 42:2 41:2 15:2 12:2 21:1 51:1 45:2 46:2 48:1 47:1 26:8 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	175	Takuya Yamaguchi	Lugia Archeops	12068	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	127:4 128:3 153:4 155:3 129:4 4:1 5:1 76:1 96:4 10:3 38:2 133:1 40:4 136:4 137:2 139:2 142:4 141:4 140:4 79:3 172:1 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	176	Sam Chen	Lost Zone Box	12069	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 2:1 1:1 73:1 5:1 170:1 4:1 3:1 7:1 36:1 8:4 10:1 9:1 12:4 13:4 11:4 15:4 14:3 16:2 17:2 19:1 21:1 20:1 18:1 22:1 70:1 47:1 49:4 24:3 25:2 26:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	177	Andrew Nisen	Raging Bolt Ogerpon	12070	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	81:4 80:4 33:1 3:1 82:1 72:1 75:1 84:4 10:1 38:1 41:4 12:4 40:3 19:3 13:2 86:2 87:2 20:2 17:1 15:1 18:1 45:2 23:2 88:6 25:3 89:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	178	JW Kriewall	Gholdengo	12071	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	185:3 186:1 187:4 190:1 191:1 105:1 107:1 3:1 54:3 109:2 38:1 64:1 39:1 10:1 16:4 12:4 98:4 41:3 40:3 18:1 86:1 149:1 15:1 21:1 17:1 20:1 23:2 24:7 192:4
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	235	Jesse Parker	Gholdengo	12071	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	185:3 186:1 187:4 190:1 191:1 105:1 107:1 3:1 54:3 109:2 38:1 64:1 39:1 10:1 16:4 12:4 98:4 41:3 40:3 18:1 86:1 149:1 15:1 21:1 17:1 20:1 23:2 24:7 192:4
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	179	Jacob Cantus	Regidrago	12072	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	90:3 91:3 81:3 92:2 93:1 95:1 80:1 118:1 72:1 75:1 201:1 96:4 38:3 10:2 12:4 40:4 97:4 41:4 18:1 14:1 98:1 15:1 48:1 139:1 88:8 99:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	180	Calvin Tathanhlong	Lugia Archeops	12073	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	127:4 128:3 129:4 153:2 154:1 155:3 5:1 4:1 76:1 96:3 10:3 38:3 133:1 136:4 40:4 137:3 139:2 141:4 142:4 140:4 79:3 172:1 143:1
+k	Diancie	ASR 68	ASR	68	Basic	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	181	Samantha Turner	Snorlax Stall	12074	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	56:4 57:1 53:1 58:1 148:1 162:1 217:1 37:4 59:3 60:2 61:2 10:2 63:1 38:1 64:1 65:1 62:1 12:4 42:4 19:4 66:4 20:2 21:1 15:1 69:2 45:1 67:1 70:1 55:1 68:1 48:3 99:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	182	Sammy Allen	Raging Bolt LZ Box	12075	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 80:2 83:1 3:1 2:1 5:1 7:1 1:1 4:1 8:4 84:2 12:4 11:4 14:4 13:4 15:4 16:3 19:2 17:2 18:1 21:1 22:1 89:4 25:3 24:3 26:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	183	Gabriel Brownfield	Raging Bolt Ogerpon	12076	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:3 3:1 72:1 82:1 75:1 84:4 10:1 38:1 41:4 12:4 40:3 19:3 85:3 86:3 87:2 20:2 13:2 18:1 15:1 17:1 23:2 88:5 89:4 25:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	184	Alexander Wenceslao	Gardevoir	12077	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 34:1 31:1 36:1 33:1 30:1 32:1 53:1 3:1 37:4 38:3 39:2 10:1 16:4 40:3 15:2 41:2 42:2 21:1 51:1 20:1 12:1 45:2 46:2 47:1 48:1 26:8 49:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	185	Sergio Rodriguez	Chien-Pao Baxcalibur	12078	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	103:2 102:1 104:3 108:3 105:1 106:1 107:2 3:1 7:1 5:1 54:4 109:2 40:4 101:4 98:4 16:4 12:3 15:2 149:2 18:1 41:1 21:1 23:3 24:8 25:1
+k	Luminous Energy	PAL 191	PAL	191	Special Energy	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	186	Walter Contreras	Lugia Archeops	12079	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 154:2 155:2 33:1 76:1 4:1 118:1 5:1 159:1 132:3 10:3 96:2 38:2 134:1 40:4 136:4 12:2 139:2 141:4 140:4 142:3 79:3 143:1 218:1 172:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	187	Nick Foltz	Gardevoir	12080	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 34:1 31:1 30:1 33:1 32:1 36:1 3:1 37:4 38:4 10:1 39:1 16:4 40:2 12:2 42:2 41:2 15:2 21:1 20:1 51:1 45:2 46:2 47:1 48:1 26:8 49:2
+k	Energy Sticker	MEW 159	MEW	159	Item	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	189	Andrew Mondak	Miraidon	12081	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	71:3 5:2 74:2 121:1 73:1 72:1 76:1 3:1 96:4 10:3 37:2 38:1 77:4 219:4 12:4 40:3 13:2 18:1 70:1 22:1 78:1 25:15 79:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	191	William Harbuck	Raging Bolt Ogerpon	12082	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:4 3:1 72:1 82:1 84:4 38:1 10:1 12:4 41:4 86:3 85:3 19:3 40:2 13:2 87:2 15:1 18:1 20:1 45:2 23:2 88:7 89:3 25:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	209	Avery Appleby	Raging Bolt Ogerpon	12082	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:4 3:1 72:1 82:1 84:4 38:1 10:1 12:4 41:4 86:3 85:3 19:3 40:2 13:2 87:2 15:1 18:1 20:1 45:2 23:2 88:7 89:3 25:3
+k	Garchomp V	ASR 117	ASR	117	Basic	No	seite
+k	Gardenia's Vigor	ASR 143	ASR	143	Supporter	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	192	Yehoshua Tate	Regidrago	12083	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	90:4 91:3 81:3 92:2 220:1 75:1 95:1 80:1 93:1 201:1 3:1 33:1 10:2 221:2 132:2 39:1 38:1 109:1 40:4 97:4 41:4 12:2 98:2 18:1 15:1 14:1 88:9 99:3
+k	Beldum	SIT 117	SIT	117	Basic	No	seite
+k	Beldum	TEF 113	TEF	113	Basic	No	seite
+k	Metang	TEF 114	TEF	114	Stage 1	No	seite
+k	Origin Forme Dialga V	ASR 113	ASR	113	Basic	No	seite
+k	Origin Forme Dialga VSTAR	ASR 114	ASR	114	VSTAR	No	seite
+k	Zamazenta	CRZ 97	CRZ	97	Basic	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	194	Nathan Schaal	Dialga Metang	12084	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	222:3 223:1 224:4 225:3 226:3 75:1 227:1 3:1 38:4 96:4 10:2 40:4 15:4 12:4 16:2 42:2 18:1 139:1 192:15
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	195	Andrew Murley	Raging Bolt Ogerpon	12085	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	81:4 80:4 72:1 3:1 82:1 33:1 84:4 10:2 38:1 41:4 12:4 19:3 86:3 20:2 85:2 13:2 44:1 17:1 18:1 45:2 23:3 88:7 89:3 25:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	196	Yoann Barszezak	Gardevoir	12086	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 3:1 36:1 33:1 30:1 35:1 32:1 53:1 31:1 34:1 38:4 37:4 39:2 10:1 16:4 40:2 15:2 42:2 41:2 12:2 21:1 43:1 44:1 45:2 46:1 47:1 26:7 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	198	Frank Luciano	Charizard Pidgeot	12087	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	110:3 150:1 111:2 112:3 115:2 117:2 105:1 107:1 118:1 57:1 76:1 36:1 94:1 37:3 38:3 10:2 39:1 145:1 146:1 40:4 16:4 101:4 15:2 12:1 42:1 17:1 20:1 67:1 70:1 119:1 163:1 120:1 99:6
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	199	Aaron Santos	Raging Bolt Ogerpon	12088	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	81:3 80:3 72:1 3:1 82:1 33:1 7:1 84:4 64:1 38:1 12:4 19:4 41:4 40:3 13:2 86:2 87:2 21:1 17:1 98:1 18:1 20:1 15:1 44:1 23:3 88:6 89:3 25:3
+k	Bug Catching Set	TWM 143	TWM	143	Item	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	200	Kris Krueger	Raging Bolt Ogerpon	12089	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:4 7:1 82:1 72:1 3:1 84:4 10:1 38:1 19:4 12:4 41:4 13:2 40:2 20:2 87:2 86:2 15:1 228:1 18:1 45:2 23:2 88:7 89:3 25:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	201	Zachary Herson	Dragapult LZ Box	12090	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	113:4 114:4 92:2 0:4 2:2 1:1 118:1 36:1 8:4 38:2 10:2 16:4 13:4 11:3 42:2 14:2 101:2 15:2 12:2 51:1 17:1 22:1 48:1 99:3 26:3 141:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	202	Gavin Zhou	Dragapult LZ Box	12091	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	113:4 114:4 92:2 0:4 2:2 1:1 36:1 118:1 8:4 38:2 10:2 13:4 16:4 11:3 101:2 42:2 15:2 12:2 51:1 14:1 44:1 22:1 47:1 48:1 99:3 26:3 141:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	203	Edgardo Rey	Raging Bolt Ogerpon	12092	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	81:4 80:4 7:1 3:1 82:1 72:1 84:4 10:1 38:1 59:1 41:4 12:4 86:3 19:3 40:3 20:2 87:2 13:2 17:1 18:1 15:1 23:3 88:6 89:3 25:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	204	Tanner Faucheux	Giratina LZ Box	12093	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 179:3 180:3 2:2 3:1 1:1 36:1 4:1 8:4 10:2 9:1 12:4 11:4 16:3 15:2 14:2 13:2 42:1 19:1 18:1 17:1 22:1 70:1 48:1 26:4 141:3 88:3 24:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	205	Jackson Ford	Lost Zone Box	12094	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 2:1 1:1 73:1 5:1 3:1 76:1 4:1 7:1 8:4 9:1 10:1 11:4 12:4 15:4 13:4 17:4 16:3 14:3 21:1 18:1 20:1 70:2 22:1 23:2 24:3 25:3 26:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	206	Rain Keuma	Snorlax Stall	12095	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	56:4 57:2 53:2 58:1 173:1 148:1 37:4 59:3 64:2 60:2 61:2 10:1 62:1 65:1 38:1 63:1 19:4 42:4 12:4 66:4 20:2 15:1 41:1 21:1 45:2 70:1 67:1 68:1 48:3 99:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	207	Daniel Rao	Charizard Pidgeot	12096	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	110:2 150:1 151:1 195:1 111:1 112:3 115:1 116:1 117:2 105:1 107:1 36:1 118:1 94:1 76:1 57:1 37:3 38:3 10:2 39:1 146:1 16:4 40:4 101:4 15:2 42:2 17:1 12:1 20:1 44:1 67:1 70:1 119:1 120:1 99:6
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	208	Kyle Sanchez	Lugia Archeops	12097	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 154:2 153:1 155:3 76:2 4:1 5:1 159:1 132:4 10:3 38:2 145:1 134:1 133:1 40:4 136:4 137:2 138:1 140:4 142:4 141:4 79:3 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	210	José Torres	Dragapult Pidgeot	12098	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	113:3 114:2 92:2 115:2 117:2 151:1 110:1 111:1 112:2 76:1 57:1 36:1 30:1 118:1 37:4 38:2 10:2 9:1 39:1 40:4 101:4 16:3 42:2 20:1 17:1 15:1 44:1 12:1 119:1 70:1 47:1 99:4 218:3 147:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	211	Tom Savady	Lugia Archeops	12099	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	127:4 128:3 129:4 153:2 154:1 155:3 4:1 5:1 76:1 159:1 10:3 96:3 38:3 132:2 134:1 40:4 136:4 137:2 139:1 142:4 140:4 141:4 79:3 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	212	Andrew Martin	Raging Bolt Ogerpon	12100	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	81:4 80:4 72:1 3:1 33:1 82:1 84:4 10:2 38:1 12:4 41:4 19:4 40:2 86:2 13:2 87:2 15:1 20:1 18:1 98:1 45:2 23:2 88:7 25:3 89:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	213	Joseph Post	Lugia Archeops	12101	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	153:2 154:2 155:3 129:4 127:3 128:3 76:2 4:1 5:1 33:1 96:3 38:3 10:3 40:4 136:4 137:2 139:1 138:1 140:4 142:4 141:4 79:3 143:1 172:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	214	Jerryd Ruby	Raging Bolt Ogerpon	12102	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:3 82:1 3:1 75:1 72:1 84:4 181:1 10:1 38:1 19:4 12:4 87:3 41:3 86:2 20:2 40:2 13:2 98:1 18:1 15:1 17:1 45:2 23:2 88:6 25:3 89:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	215	Andy Francis	Lost Zone Box	12103	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 73:1 36:1 1:1 7:1 2:1 5:1 4:1 3:1 8:4 10:1 9:1 13:4 11:4 12:4 15:4 16:3 14:3 17:2 21:1 42:1 18:1 20:1 149:1 19:1 70:1 22:1 23:2 24:4 26:2 25:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	216	Angelo Robinson	Lugia Archeops	12104	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 153:2 154:1 155:3 4:1 159:1 5:1 76:1 96:3 10:3 38:2 133:1 145:1 134:1 136:4 40:4 137:3 138:1 139:1 140:4 141:4 79:4 142:3 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	217	Matthew Wood	Lost Zone Box	12105	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 5:1 4:1 170:1 3:1 73:1 2:1 7:1 1:1 156:1 8:4 10:1 9:1 11:4 12:4 15:4 13:4 16:3 14:3 17:2 21:1 20:1 18:1 70:1 22:1 23:2 49:4 24:3 25:2 26:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	218	Jeremy Castro	Lugia Archeops	12106	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 154:3 155:3 76:2 5:1 4:1 38:3 10:3 96:2 132:1 145:1 40:4 136:4 137:2 12:2 139:2 140:4 142:4 141:4 79:3 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	247	Ryan Harris	Lugia Archeops	12106	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 154:3 155:3 76:2 5:1 4:1 38:3 10:3 96:2 132:1 145:1 40:4 136:4 137:2 12:2 139:2 140:4 142:4 141:4 79:3 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	219	Isaac Windham-Johnson	Lugia Archeops	12107	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 153:2 154:1 155:3 76:2 33:1 5:1 4:1 132:3 10:3 96:2 38:2 134:1 40:4 136:4 137:2 139:2 140:4 141:4 142:4 79:3 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	220	Kamal Crooks-Valdez	Dragapult LZ Box	12108	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	113:4 114:3 92:2 0:4 2:2 1:1 36:1 118:1 7:1 8:4 10:2 9:1 13:4 16:4 12:3 11:3 15:2 14:2 17:1 51:1 42:1 101:1 19:1 22:1 52:1 47:1 48:1 26:3 99:3 141:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	221	Luis Olivera	Lost Zone Box	12109	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 1:2 2:1 4:1 73:1 5:1 7:1 36:1 3:1 8:4 9:2 10:1 12:4 11:4 13:4 16:4 14:3 15:3 17:2 20:1 18:1 21:1 22:1 70:1 47:1 48:1 25:3 26:3 24:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	222	Marcus Bishop	Miraidon	12110	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	5:2 71:2 72:1 121:1 75:1 3:1 73:1 74:1 7:1 96:4 10:3 37:3 38:2 77:4 12:4 13:2 21:1 17:1 18:1 20:1 122:2 45:2 70:1 22:1 78:1 25:14 79:2
+k	Klawf ex	OBF 120	OBF	120	Basic	No	seite
+k	Cheren's Care	BRS 134	BRS	134	Supporter	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	223	Samuel Gay	Pidgeot Control	12111	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	115:2 117:2 57:1 160:1 229:1 162:1 148:1 76:1 118:1 4:1 159:1 53:1 37:4 59:3 65:1 63:1 64:1 145:1 60:1 230:1 38:1 10:1 12:4 20:3 42:3 101:2 40:2 15:1 21:1 17:1 45:2 67:1 68:1 70:1 48:2 163:1 79:2 142:2 99:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	224	Nam Kim	Future Iron Hands	12112	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	6:3 124:3 5:2 75:1 125:1 7:1 37:4 96:4 38:4 10:1 126:4 77:4 18:1 17:1 12:1 19:1 42:1 13:1 123:3 122:2 45:1 25:15 26:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	225	Grant Walworth	Lost Zone Box	12113	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 170:1 5:1 2:1 4:1 36:1 156:1 30:1 7:1 3:1 1:1 8:4 10:1 9:1 12:4 13:4 15:4 11:4 16:3 14:3 20:1 21:1 17:1 18:1 22:1 47:1 48:1 49:4 24:3 25:2 141:1 26:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	226	Alex Cruz	Gardevoir	12114	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 31:1 32:1 30:1 33:1 34:1 3:1 36:1 53:1 37:4 38:3 39:2 10:1 16:4 12:2 40:2 42:2 15:2 41:2 51:1 20:1 21:1 45:2 46:2 48:1 26:8 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	227	Wojtek Gronek	Gardevoir	12115	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 31:2 32:1 36:1 35:1 33:1 30:1 34:1 37:4 38:3 10:1 39:1 16:4 41:2 40:2 12:2 42:2 15:2 51:1 21:1 44:1 45:3 46:2 47:1 26:8 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	228	Leandro Fernandes	Charizard Pidgeot	12116	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	110:3 150:1 111:1 195:1 112:3 116:2 117:2 105:1 107:1 57:1 76:1 94:1 118:1 36:1 37:3 38:3 10:2 146:1 39:1 40:4 101:4 16:4 15:2 42:2 20:1 12:1 17:1 44:1 70:1 67:1 119:1 120:1 99:6
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	229	Justin Perea	Lugia Archeops	12117	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	127:4 128:3 129:4 153:2 154:1 155:3 76:1 4:1 5:1 159:1 132:3 38:3 10:3 134:1 96:1 40:4 136:4 12:2 139:1 138:1 141:4 140:4 142:4 79:3 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	230	Matthew Molloy	Lugia Archeops	12118	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 153:2 154:1 155:2 76:2 5:1 4:1 72:1 132:3 10:3 38:3 145:1 96:1 40:4 136:4 137:3 138:1 120:1 142:4 140:4 141:4 79:3 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	231	Dre Alderette	Gardevoir	12119	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 31:1 32:1 33:1 34:1 30:1 36:1 3:1 53:1 37:4 38:3 39:2 10:1 16:4 41:2 40:2 12:2 42:2 15:2 51:1 21:1 46:2 45:2 47:1 48:1 26:8 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	232	Matthew McClain	Raging Bolt Ogerpon	12120	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:3 75:1 72:1 82:1 3:1 84:4 10:2 38:1 19:4 41:4 12:4 87:2 40:2 13:2 86:2 18:1 20:1 21:1 17:1 15:1 98:1 45:2 23:2 88:6 25:3 89:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	233	William Kiefer	Dragapult LZ Box	12121	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	113:4 114:4 92:2 0:4 2:2 1:1 118:1 36:1 8:4 10:2 38:1 9:1 16:4 13:4 11:3 14:3 12:2 101:2 15:2 42:1 18:1 19:1 22:1 48:2 99:3 26:3 141:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	234	Patrick McKay	Gardevoir	12122	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 33:1 35:1 30:1 34:1 32:1 31:1 3:1 36:1 50:1 37:4 38:3 10:1 39:1 16:4 40:2 41:2 15:2 42:2 21:1 12:1 51:1 44:1 46:2 45:2 47:2 26:8 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	236	Bradley Dalton	Gardevoir	12123	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 33:1 32:1 3:1 36:1 31:1 30:1 34:1 37:4 38:3 39:2 10:1 16:4 15:2 42:2 12:2 41:2 40:2 20:1 21:1 51:1 44:1 46:2 45:2 47:1 26:8 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	237	David Cooper	Raging Bolt Ogerpon	12124	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:4 82:1 3:1 72:1 84:4 10:1 38:1 41:4 12:4 19:4 86:3 87:3 40:3 13:2 18:1 15:1 20:1 21:1 45:2 23:1 88:7 89:3 25:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	239	Daichi Tamai	Giratina LZ Box	12125	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	179:4 180:3 0:4 2:1 3:1 1:1 4:1 8:4 10:2 9:1 38:1 37:1 100:1 11:4 12:4 13:3 15:2 42:2 17:2 14:1 51:1 22:1 70:1 48:1 26:4 141:3 24:3 88:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	240	Jonathan Valenzuela	Lost Zone Box	12126	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 4:1 2:1 5:1 3:1 1:1 73:1 170:1 36:1 8:4 10:1 9:1 100:1 11:4 12:4 15:4 13:4 14:3 16:3 17:2 19:1 21:1 18:1 22:1 70:1 47:1 48:1 24:3 49:3 25:2 26:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	241	Dominic Price	Lugia Archeops	12127	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:2 153:2 154:1 155:3 76:2 5:1 4:1 10:3 132:2 38:2 96:2 133:1 137:4 136:4 40:4 139:2 138:1 142:4 140:4 141:4 79:3 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	242	Weiqi Ding	Lugia Archeops	12128	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 153:2 154:1 155:3 4:1 5:1 76:1 33:1 38:3 10:3 132:2 96:2 134:1 40:4 136:4 137:2 139:2 142:4 141:4 140:4 79:3 172:1 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	243	Adam Reinhardt	Miraidon	12129	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	71:2 5:2 73:1 121:1 75:1 72:1 74:1 3:1 7:1 50:1 96:3 10:3 37:3 38:1 12:4 77:4 40:1 15:1 13:1 17:1 18:1 22:2 45:1 178:1 122:1 70:1 78:1 25:16 79:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	244	Edison Sears	Lugia Archeops	12130	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 154:2 153:1 155:3 76:2 4:1 5:1 10:3 38:3 96:2 145:1 132:1 136:4 40:4 12:2 137:2 139:2 140:4 141:4 142:4 79:3 143:1
+k	Darkrai V	ASR 98	ASR	98	Basic	No	seite
+k	Darkrai VSTAR	ASR 99	ASR	99	VSTAR	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	245	David Arnett	Roaring Moon	12131	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	170:3 231:1 232:1 165:1 33:1 7:1 76:1 72:1 3:1 75:1 84:4 10:1 200:4 12:4 40:4 97:4 85:4 41:3 13:2 20:1 15:1 149:1 18:1 23:4 49:7 24:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	248	Eric Ridgeway	Raging Bolt Ogerpon	12132	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:3 82:1 72:1 3:1 84:4 10:1 38:1 59:1 12:4 19:4 41:4 40:2 87:2 20:2 86:2 13:2 98:1 17:1 44:1 18:1 15:1 45:2 23:2 88:6 89:3 25:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	250	Corey Robinson	Raging Bolt Ogerpon	12133	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:3 7:1 72:1 3:1 82:1 84:4 10:1 38:1 12:4 40:4 85:4 19:4 41:3 86:3 13:2 20:1 18:1 17:1 45:2 23:2 88:6 25:3 89:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	251	Zach Laska	Gardevoir	12134	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 31:2 32:1 33:1 3:1 36:1 30:1 37:4 38:3 39:2 10:1 16:4 40:2 12:2 41:2 15:2 42:2 51:1 21:1 45:3 46:2 47:1 48:1 26:8 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	252	Daniel Casas	Miraidon	12135	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	71:2 5:2 72:1 121:1 75:1 3:1 7:1 74:1 73:1 4:1 37:4 96:3 10:3 77:4 12:4 40:3 13:2 17:1 18:1 22:2 70:1 122:1 45:1 78:1 25:15 79:2
+k	Fezandipiti	TWM 96	TWM	96	Basic	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	253	Weston Gibbon	Gardevoir	12136	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 31:1 34:1 3:1 36:1 30:1 233:1 33:1 32:1 37:4 38:3 10:1 39:1 16:4 12:2 40:2 15:2 42:2 85:1 41:1 20:1 43:1 44:1 101:1 21:1 45:2 46:1 47:1 26:8 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	254	Matthew Marsh	Lost Zone Box	12137	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 1:1 2:1 7:1 3:1 73:1 57:1 5:1 4:1 8:4 10:1 9:1 12:4 15:4 11:4 13:4 14:3 16:3 17:2 19:1 20:1 18:1 21:1 149:1 22:1 70:1 123:1 78:1 48:1 24:3 25:3 26:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	255	Anthony Bulone	Raging Bolt Ogerpon	12138	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:3 75:1 33:1 82:1 72:1 3:1 84:4 10:2 38:2 41:4 12:4 19:3 87:2 40:2 13:2 86:2 18:1 20:1 17:1 98:1 45:3 23:2 88:6 25:3 89:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	256	John Lopez	Raging Bolt Ogerpon	12139	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:3 83:1 75:1 72:1 3:1 82:1 84:4 10:2 41:4 19:4 12:4 40:3 86:2 13:2 87:2 15:1 20:1 21:1 168:1 45:2 23:1 48:1 88:7 89:3 25:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	257	Melanie Stamm	Lugia Archeops	12140	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 154:2 153:1 155:3 76:2 5:1 4:1 118:1 96:2 38:2 132:2 10:2 133:1 134:1 136:4 40:4 137:2 12:1 138:2 140:4 141:4 79:3 142:3 218:1 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	258	Roberto Lozada	Lugia Archeops	12141	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 154:2 153:1 155:3 5:1 4:1 76:1 33:1 10:3 38:3 96:2 132:1 134:1 135:1 40:4 136:4 137:2 139:2 140:4 141:4 142:4 79:3 172:1 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	259	Patrik Bartosovic	Lugia Archeops	12142	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 154:3 155:3 5:1 4:1 76:1 96:4 38:3 10:3 134:1 145:1 136:4 40:4 137:3 139:2 141:4 140:4 79:3 142:3 143:1 172:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	260	Pablo Carrizales	Raging Bolt Ogerpon	12143	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:3 72:1 212:1 3:1 33:1 84:4 10:2 38:2 12:4 19:4 41:4 13:3 86:3 85:2 21:1 18:1 20:1 15:1 17:1 45:2 23:1 48:1 88:6 89:3 25:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	261	JW Jobson	Pidgeot Control	12144	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	115:2 117:2 57:2 160:1 208:1 53:1 162:1 4:1 159:1 148:1 76:1 118:1 37:4 59:3 38:2 10:1 60:1 135:1 145:1 64:1 12:3 40:3 42:3 20:3 101:2 21:1 16:1 17:1 15:1 45:2 70:1 22:1 214:1 163:1 79:2 142:2 99:2 209:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	262	Daniel Thompson	Dragapult LZ Box	12145	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 113:3 114:3 92:2 2:2 1:1 36:1 7:1 118:1 8:4 9:1 10:1 38:1 13:4 16:4 11:3 14:3 12:3 15:2 101:2 19:2 17:1 18:1 21:1 22:1 48:1 47:1 99:3 26:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	263	Omar Taha	Gardevoir	12146	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 32:1 36:1 30:1 31:1 35:1 34:1 33:1 3:1 37:4 38:3 39:1 10:1 16:4 40:3 12:2 42:2 15:2 41:2 20:1 51:1 44:1 21:1 45:2 46:2 47:1 26:7 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	264	Rudy Paras	Lugia Archeops	12147	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 154:2 153:1 155:3 76:2 4:1 5:1 10:3 38:2 132:2 96:2 145:1 136:4 40:4 137:3 12:1 139:2 142:4 140:4 141:4 79:3 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	266	Ryan Silva	Lugia Archeops	12148	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	127:4 128:3 129:4 153:2 154:1 155:3 4:1 159:1 75:1 76:1 5:1 10:3 38:2 96:2 132:2 145:1 134:1 40:4 136:4 137:3 140:4 142:4 141:4 79:3 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	267	Destynn Hatcher	Gardevoir	12149	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 31:1 36:1 34:1 33:1 35:1 32:1 3:1 30:1 37:4 38:3 39:2 10:1 16:4 12:2 40:2 41:2 15:2 42:2 44:1 21:1 51:1 46:2 45:2 47:1 26:8 49:2
+k	Lance	SIT 159	SIT	159	Supporter	No	seite
+k	Feather Ball	ASR 141	ASR	141	Item	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	268	Andres David Torres	Dragapult Pidgeot	12150	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	113:4 114:4 92:3 115:2 117:2 76:1 57:1 36:1 50:1 118:1 38:4 37:3 10:2 234:2 144:1 39:1 16:4 12:3 101:3 40:2 41:2 235:1 42:1 20:1 70:1 22:1 48:1 99:3 26:3 147:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	269	Holden Soileau	Gardevoir	12151	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 3:1 33:1 31:1 32:1 36:1 34:1 30:1 37:4 38:3 39:2 10:1 16:4 40:3 12:2 42:2 15:2 41:2 20:1 21:1 51:1 45:2 46:2 48:1 26:8 49:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	270	Jordan Holmes	Lugia Archeops	12152	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 153:3 155:3 118:1 56:1 76:1 4:1 5:1 38:3 132:2 10:2 96:1 135:1 133:1 40:4 137:4 136:3 139:1 141:4 142:4 140:3 79:3 143:1 172:1 218:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	271	Christian Kennedy	Raging Bolt Ogerpon	12153	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:3 83:1 75:1 72:1 3:1 82:1 84:4 10:2 38:1 40:4 12:4 19:4 41:3 86:3 13:2 20:2 18:1 45:3 23:2 88:7 25:3 89:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	273	Bradley Ziege	Miraidon	12154	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	71:3 5:2 3:1 50:1 73:1 74:1 72:1 7:1 121:1 75:1 10:3 37:3 96:3 12:4 77:4 17:2 40:1 18:1 13:1 22:2 122:1 45:1 177:1 70:1 78:1 25:16 79:2
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	274	Emmet Hurley	Giratina LZ Box	12155	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	179:3 180:3 0:3 2:1 1:1 156:1 36:1 3:1 4:1 8:4 9:2 10:2 11:4 13:4 12:3 16:3 15:3 19:2 42:1 51:1 139:2 48:1 141:4 26:3 88:3 24:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	275	Trevor Bales	Lugia Archeops	12156	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	127:4 128:3 129:4 154:2 153:1 155:2 76:2 5:1 4:1 38:3 10:3 96:2 134:1 133:1 132:1 40:4 136:4 137:3 138:2 140:4 79:4 141:4 142:3 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	276	Graham West	Lugia Archeops	12157	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 153:2 154:1 155:3 76:2 5:1 4:1 10:3 96:3 38:2 132:2 134:1 40:4 136:4 137:3 139:2 140:4 142:4 141:4 79:3 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	278	Ryan Rafferty	Lugia Archeops	12158	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 154:3 155:3 76:2 4:1 5:1 10:3 96:2 38:2 132:2 133:1 134:1 40:4 136:4 137:3 139:2 141:4 140:4 79:3 142:3 172:1 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	279	Cam Tingle	Raging Bolt Ogerpon	12159	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:4 81:3 33:1 3:1 72:1 84:4 10:2 38:2 41:4 86:4 19:4 12:4 13:3 15:2 21:1 17:1 44:1 20:1 18:1 45:2 23:2 88:6 89:3 25:3
+k	Energy Search	SVI 172	SVI	172	Item	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	280	Adrian Falcon	Dragapult Pidgeot	12160	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	113:4 114:2 92:3 115:2 117:2 105:1 107:1 57:1 94:1 118:1 37:4 38:2 146:1 9:1 10:1 144:1 101:4 16:4 40:3 12:2 42:2 44:1 17:1 236:1 235:1 41:1 15:1 22:1 70:1 119:1 99:4 26:3 147:1
+k	Morpeko	TWM 72	TWM	72	Basic	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	281	Michael Lehotsky	Miraidon	12161	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	71:3 74:2 5:2 237:1 121:1 73:1 72:1 3:1 7:1 96:4 37:3 10:3 77:4 12:4 40:1 17:1 13:1 18:1 45:2 22:2 122:1 70:1 78:1 25:16 79:2
+k	Entei V	BRS 22	BRS	22	Basic	No	seite
+k	Regieleki	ASR 51	ASR	51	Basic	No	seite
+k	Magma Basin	BRS 144	BRS	144	Stadium	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	282	Cooper Kull	Pidgeot Control	12162	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	115:2 117:2 150:1 112:1 148:1 238:1 76:1 57:1 160:1 239:1 118:1 4:1 94:1 36:1 159:1 37:4 59:2 39:1 38:1 60:1 135:1 10:1 12:3 40:3 101:3 42:3 16:2 20:2 21:1 15:1 17:1 45:2 119:1 70:1 240:1 99:4 143:1 141:1 79:1 142:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	283	Michael Obear	Raging Bolt Ogerpon	12163	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	80:3 81:3 72:2 212:1 3:1 82:1 84:4 10:1 19:4 12:4 41:3 13:2 87:2 228:2 15:2 20:2 40:2 85:2 86:1 18:1 98:1 45:2 23:2 88:6 89:3 25:3
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	284	Shane McManus	Lugia Archeops	12164	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	129:4 127:3 128:3 153:2 154:1 155:3 76:2 4:1 5:1 33:1 10:3 132:2 38:2 133:1 134:1 40:4 136:4 137:2 12:1 138:1 139:1 140:4 142:4 141:4 79:3 172:1 143:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	285	Ian Brazeal	Gardevoir	12165	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	27:4 28:4 29:2 31:2 33:1 30:1 32:1 36:1 3:1 53:1 34:1 37:4 38:3 39:1 10:1 16:4 15:2 40:2 42:2 41:2 12:2 101:1 51:1 44:1 45:2 46:2 47:1 48:1 26:8 49:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	286	Kobe Harris	Lost Zone Box	12166	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	0:4 5:1 73:1 4:1 7:1 1:1 3:1 36:1 2:1 8:4 10:1 11:4 13:4 12:4 16:3 14:3 15:3 17:2 19:2 20:1 18:1 21:1 70:1 22:1 23:2 78:1 24:4 25:3 26:2 141:1
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	287	Curt Newsome	Miraidon	12167	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	71:2 5:2 72:2 74:1 7:1 3:1 121:1 76:1 75:1 73:1 37:4 10:3 77:4 40:4 12:4 13:2 18:1 17:1 45:2 178:1 22:1 70:1 78:2 25:15 79:2
+k	Salvatore	TEF 160	TEF	160	Supporter	No	seite
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	288	Timothy Aicard	Dragapult	12168	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	113:4 114:3 92:3 196:2 197:2 118:1 57:1 36:1 76:1 37:4 38:2 10:2 241:1 39:1 16:4 12:3 40:2 19:2 41:1 17:1 51:1 14:1 42:1 101:1 22:1 70:1 46:1 119:1 48:2 26:5 99:4
+d		406	NAIC 2024, New Orleans – Limitless	2024-06-07	BRS-TWM	289	Brenden Clark	Dialga Metang	12169	0	0	0	papier		2026-12-20T00:22:25.635112+00:00	222:4 224:4 225:3 226:3 3:1 75:1 4:1 227:1 96:4 38:4 10:3 12:4 40:4 15:4 16:3 18:1 192:15

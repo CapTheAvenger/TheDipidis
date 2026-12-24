@@ -45,6 +45,9 @@ import subprocess
 import sys
 from datetime import datetime, timezone
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import per_player_auszuege as ppa  # noqa: E402
+
 # Positivliste statt Glob ueber data/: 145 Zeitstempel auszuliefern, von denen
 # ein Dutzend gelesen wird, waere Ballast — und ein Glob nimmt beim naechsten
 # Scraper stillschweigend Dateien auf, die niemand anzeigt.
@@ -158,7 +161,7 @@ DATEIEN_GLOB = (
     # SC-45: die Decklisten je Spieler, je Format und Monat; das Verzeichnis
     # daneben (tournament_decklists_per_player_verzeichnis.json) traegt kein
     # Turnierdatum und bleibt draussen.
-    "tournament_decklists_per_player_*_*.csv",
+    "tournament_decklists_per_player_*_*.txt",
     # SC-76: Paarungen je Spieler, je Format eine Datei.
     "major_paarungen_*.csv",
 )
@@ -373,6 +376,9 @@ def inhalt_bis(datei, spalte):
         return None
     try:
         import csv as _csv
+        if ppa.ist_kompakt(datei):   # SC-78
+            tage = {_als_iso_tag(d) for d in ppa.deckwerte(pfad, spalte)} - {None}
+            return max(tage) if tage else None
         with open(pfad, newline="", encoding="utf-8-sig") as fh:
             kopf = fh.readline()
             trenn = ";" if kopf.count(";") > kopf.count(",") else ","
@@ -398,6 +404,11 @@ def unlesbare_inhaltsspalten(tabelle):
     for datei, spalte in sorted(tabelle.items()):
         pfad = os.path.join(WURZEL, "data", datei)
         if not os.path.exists(pfad):
+            continue
+        if ppa.ist_kompakt(datei):   # SC-78
+            roh = {d.strip() for d in ppa.deckwerte(pfad, spalte)} - {""}
+            if roh and not any(_als_iso_tag(d) for d in roh):
+                heraus.append((datei, spalte, sorted(roh)[0]))
             continue
         try:
             with open(pfad, newline="", encoding="utf-8-sig") as fh:

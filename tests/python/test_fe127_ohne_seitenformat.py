@@ -69,14 +69,11 @@ def test_der_bestand_traegt_keine_2024er_zeile_unter_tef_30c():
     """Gegen die Daten: kein Einzellisten-Auszug fuehrt ein Turnier unter
     einem Meta, das es zu seinem Datum nicht gab (Stichprobe: TEF-30C
     vor 2026)."""
-    import csv
-    import glob
-    gefunden = []
-    for p in glob.glob(os.path.join(WURZEL, "data",
-                                    "tournament_decklists_per_player_TEF-30C_*.csv")):
-        with open(p, encoding="utf-8") as f:
-            for r in csv.DictReader(f):
-                if (r.get("tournament_date") or "")[:4] < "2026":
-                    gefunden.append((os.path.basename(p), r.get("limitless_tournament_id")))
-                    break
+    import sys
+    sys.path.insert(0, os.path.join(WURZEL, "scripts"))
+    import per_player_auszuege as ppa
+    pfade = ppa.pfade(os.path.join(WURZEL, "data"), "TEF-30C")
+    assert pfade, "kein Auszug von TEF-30C gefunden"
+    gefunden = [(os.path.basename(p), d) for p in pfade
+                for d in ppa.deckwerte(p, "tournament_date") if d[:4] < "2026"]
     assert not gefunden, f"TEF-30C-Zeilen aus der Zeit vor 2026: {gefunden}"

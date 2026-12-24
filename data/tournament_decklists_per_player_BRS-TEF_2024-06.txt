@@ -1,0 +1,376 @@
+#decklisten-kompakt 1
+S	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	card_name	card_identifier	set_code	set_number	count	type	is_ace_spec	quelle	spielerzahl	druck_quelle	scraped_at
+K	card_name	card_identifier	set_code	set_number	type	is_ace_spec	druck_quelle
+D	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	quelle	spielerzahl	scraped_at
+k	Iron Hands ex	PAR 70	PAR	70	Basic	No	seite
+k	Iron Crown ex	TEF 81	TEF	81	Basic	No	seite
+k	Miraidon	TEF 121	TEF	121	Basic	No	seite
+k	Mew ex	MEW 151	MEW	151	Basic	No	seite
+k	Iron Bundle	PAR 56	PAR	56	Basic	No	seite
+k	Professor's Research	SVI 189	SVI	189	Supporter	No	seite
+k	Iono	PAL 185	PAL	185	Supporter	No	seite
+k	Arven	OBF 186	OBF	186	Supporter	No	seite
+k	Boss's Orders	PAL 172	PAL	172	Supporter	No	seite
+k	Techno Radar	PAR 180	PAR	180	Item	No	seite
+k	Electric Generator	SVI 170	SVI	170	Item	No	seite
+k	Counter Catcher	PAR 160	PAR	160	Item	No	seite
+k	Prime Catcher	TEF 157	TEF	157	Item	Yes	seite
+k	Nest Ball	SVI 181	SVI	181	Item	No	seite
+k	Pokégear 3.0	SVI 186	SVI	186	Item	No	seite
+k	Switch Cart	ASR 154	ASR	154	Item	No	seite
+k	Future Booster Energy Capsule	TEF 149	TEF	149	Tool	No	seite
+k	Heavy Baton	TEF 151	TEF	151	Tool	No	seite
+k	Lightning Energy	SVE 4	SVE	4	Basic Energy	No	seite
+k	Psychic Energy	SVE 5	SVE	5	Basic Energy	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	1	Kim Pobega	Future Iron Hands	11825	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	0:4 1:4 2:2 3:1 4:1 5:4 6:4 7:4 8:1 9:4 10:4 11:2 12:1 13:1 14:1 15:1 16:4 17:2 18:14 19:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	45	Marco Spataro	Future Iron Hands	11825	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	0:4 1:4 2:2 3:1 4:1 5:4 6:4 7:4 8:1 9:4 10:4 11:2 12:1 13:1 14:1 15:1 16:4 17:2 18:14 19:1
+k	Comfey	LOR 79	LOR	79	Basic	No	seite
+k	Hoopa ex	PAR 98	PAR	98	Basic	No	seite
+k	Sableye	LOR 70	LOR	70	Basic	No	seite
+k	Cramorant	LOR 50	LOR	50	Basic	No	seite
+k	Roaring Moon ex	PAR 124	PAR	124	Basic	No	seite
+k	Raikou V	BRS 48	BRS	48	Basic	No	seite
+k	Radiant Greninja	ASR 46	ASR	46	Basic	No	seite
+k	Spiritomb	PAL 89	PAL	89	Basic	No	seite
+k	Colress's Experiment	LOR 155	LOR	155	Supporter	No	seite
+k	Roxanne	ASR 150	ASR	150	Supporter	No	seite
+k	Super Rod	PAL 188	PAL	188	Item	No	seite
+k	Mirage Gate	LOR 163	LOR	163	Item	No	seite
+k	Buddy-Buddy Poffin	TEF 144	TEF	144	Item	No	seite
+k	Switch	SVI 194	SVI	194	Item	No	seite
+k	Hisuian Heavy Ball	ASR 146	ASR	146	Item	No	seite
+k	Lost Vacuum	LOR 162	LOR	162	Item	No	seite
+k	Forest Seal Stone	SIT 156	SIT	156	Tool	No	seite
+k	Rescue Board	TEF 159	TEF	159	Tool	No	seite
+k	Artazon	PAL 171	PAL	171	Stadium	No	seite
+k	Darkness Energy	SVE 7	SVE	7	Basic Energy	No	seite
+k	Water Energy	SVE 3	SVE	3	Basic Energy	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	2	Kristian Hodas	Lost Zone Box	11826	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	20:4 21:1 22:1 23:1 24:1 25:1 0:1 26:1 27:1 4:1 3:1 28:4 8:1 29:1 15:4 30:4 31:4 13:4 32:3 33:3 34:1 12:1 35:1 14:1 36:1 37:1 38:2 39:4 40:3 18:2 19:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	27	Pedro Eugenio Torres	Lost Zone Box	11826	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	20:4 21:1 22:1 23:1 24:1 25:1 0:1 26:1 27:1 4:1 3:1 28:4 8:1 29:1 15:4 30:4 31:4 13:4 32:3 33:3 34:1 12:1 35:1 14:1 36:1 37:1 38:2 39:4 40:3 18:2 19:1
+k	Ralts	ASR 60	ASR	60	Basic	No	seite
+k	Ralts	SIT 67	SIT	67	Basic	No	seite
+k	Kirlia	SIT 68	SIT	68	Stage 1	No	seite
+k	Gardevoir ex	SVI 86	SVI	86	Stage 2	No	seite
+k	Scream Tail	PAR 86	PAR	86	Basic	No	seite
+k	Jirachi	PAR 126	PAR	126	Basic	No	seite
+k	Drifloon	SVI 89	SVI	89	Basic	No	seite
+k	Flutter Mane	TEF 78	TEF	78	Basic	No	seite
+k	Manaphy	BRS 41	BRS	41	Basic	No	seite
+k	Mimikyu	PAL 97	PAL	97	Basic	No	seite
+k	Professor Turo's Scenario	PAR 171	PAR	171	Supporter	No	seite
+k	Eri	TEF 146	TEF	146	Supporter	No	seite
+k	Ultra Ball	SVI 196	SVI	196	Item	No	seite
+k	Earthen Vessel	PAR 163	PAR	163	Item	No	seite
+k	Pal Pad	SVI 182	SVI	182	Item	No	seite
+k	Technical Machine: Evolution	PAR 178	PAR	178	Tool	No	seite
+k	Bravery Charm	PAL 173	PAL	173	Tool	No	seite
+k	Hero's Cape	TEF 152	TEF	152	Tool	Yes	seite
+k	Luxurious Cape	PAR 166	PAR	166	Tool	No	seite
+k	Pokémon League Headquarters	OBF 192	OBF	192	Stadium	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	3	Angelo Coralluzzo	Gardevoir	11661	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	41:3 42:1 43:4 44:2 45:1 46:1 26:1 47:1 48:1 49:1 50:1 6:4 7:4 8:1 51:1 52:1 32:4 11:3 53:3 30:2 13:2 34:1 54:1 55:1 56:2 57:1 58:1 59:1 60:1 19:9
+k	Lugia V	SIT 138	SIT	138	Basic	No	seite
+k	Lugia VSTAR	SIT 139	SIT	139	VSTAR	No	seite
+k	Minccino	BRS 124	BRS	124	Basic	No	seite
+k	Cinccino	TEF 137	TEF	137	Stage 1	No	seite
+k	Archeops	SIT 147	SIT	147	Stage 2	No	seite
+k	Snorlax	LOR 143	LOR	143	Basic	No	seite
+k	Lumineon V	BRS 40	BRS	40	Basic	No	seite
+k	Jacq	SVI 175	SVI	175	Supporter	No	seite
+k	Serena	SIT 164	SIT	164	Supporter	No	seite
+k	Irida	ASR 147	ASR	147	Supporter	No	seite
+k	Capturing Aroma	SIT 153	SIT	153	Item	No	seite
+k	Great Ball	PAL 183	PAL	183	Item	No	seite
+k	Collapsed Stadium	BRS 137	BRS	137	Stadium	No	seite
+k	Gift Energy	LOR 171	LOR	171	Special Energy	No	seite
+k	Jet Energy	PAL 190	PAL	190	Special Energy	No	seite
+k	Mist Energy	TEF 161	TEF	161	Special Energy	No	seite
+k	Double Turbo Energy	BRS 151	BRS	151	Special Energy	No	seite
+k	Therapeutic Energy	PAL 193	PAL	193	Special Energy	No	seite
+k	V Guard Energy	SIT 169	SIT	169	Special Energy	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	4	Christian Graziano	Lugia Archeops	11827	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	61:4 62:3 63:4 64:3 65:4 66:1 3:1 67:1 8:3 5:3 6:2 68:1 69:1 70:1 53:4 71:4 72:1 12:1 73:1 74:4 75:4 76:4 77:3 78:1 79:1
+k	Pidgey	MEW 16	MEW	16	Basic	No	seite
+k	Pidgeot ex	OBF 164	OBF	164	Stage 2	No	seite
+k	Luxray V	ASR 50	ASR	50	Basic	No	seite
+k	Mawile	LOR 71	LOR	71	Basic	No	seite
+k	Sandshrew	MEW 27	MEW	27	Basic	No	seite
+k	Chi-Yu ex	PAL 40	PAL	40	Basic	No	seite
+k	Rotom V	LOR 58	LOR	58	Basic	No	seite
+k	Radiant Charizard	CRZ 20	CRZ	20	Basic	No	seite
+k	Entei V	BRS 22	BRS	22	Basic	No	seite
+k	Snorlax	PGO 55	PGO	55	Basic	No	seite
+k	Penny	SVI 183	SVI	183	Supporter	No	seite
+k	Cyllene	ASR 138	ASR	138	Supporter	No	seite
+k	Thorton	LOR 167	LOR	167	Supporter	No	seite
+k	Miss Fortune Sisters	LOR 164	LOR	164	Supporter	No	seite
+k	Erika's Invitation	MEW 160	MEW	160	Supporter	No	seite
+k	Rare Candy	SVI 191	SVI	191	Item	No	seite
+k	Defiance Band	SVI 169	SVI	169	Tool	No	seite
+k	Magma Basin	BRS 144	BRS	144	Stadium	No	seite
+k	Fire Energy	SVE 2	SVE	2	Basic Energy	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	5	Filippo Colamorea	Pidgeot Control	11828	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	80:2 81:2 82:1 83:1 84:1 85:1 50:1 86:1 87:1 88:1 89:1 67:1 7:4 90:3 6:1 52:1 91:1 8:1 92:1 93:1 94:1 13:4 53:4 55:3 11:3 34:2 95:2 30:1 35:1 57:2 36:1 58:1 96:1 97:1 98:2 77:2 76:1 75:1
+k	Bidoof	CRZ 111	CRZ	111	Basic	No	seite
+k	Bibarel	BRS 121	BRS	121	Stage 1	No	seite
+k	Frigibax	PAL 57	PAL	57	Basic	No	seite
+k	Frigibax	PAF 17	PAF	17	Basic	No	seite
+k	Baxcalibur	PAL 60	PAL	60	Stage 2	No	seite
+k	Chien-Pao ex	PAL 61	PAL	61	Basic	No	seite
+k	Ciphermaniac's Codebreaking	TEF 145	TEF	145	Supporter	No	seite
+k	Superior Energy Retrieval	PAL 189	PAL	189	Item	No	seite
+k	Canceling Cologne	ASR 136	ASR	136	Item	No	seite
+k	PokéStop	PGO 68	PGO	68	Stadium	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	6	Cristian Sarnataro	Chien-Pao Baxcalibur	11477	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	99:3 100:3 101:2 102:1 103:2 104:2 26:1 0:1 4:1 70:4 105:1 95:4 13:4 32:4 106:4 53:4 30:3 12:1 54:1 11:1 34:1 107:1 108:2 40:8 18:1
+k	Bouffalant	LOR 148	LOR	148	Basic	No	seite
+k	Team Yell's Cheer	BRS 149	BRS	149	Supporter		seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	7	Alessandro Bax	Pidgeot Control	11829	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	80:2 81:2 83:1 109:1 84:1 88:1 87:1 50:1 86:1 82:1 85:1 7:4 90:3 6:2 110:1 93:1 8:1 52:1 91:1 13:4 14:3 95:3 11:3 53:2 34:2 55:2 15:1 30:1 35:1 57:2 36:1 96:1 58:1 97:1 98:2 77:2 76:1
+k	Arceus V	BRS 122	BRS	122	Basic	No	seite
+k	Arceus VSTAR	BRS 123	BRS	123	VSTAR	No	seite
+k	Giratina V	LOR 130	LOR	130	Basic	No	seite
+k	Giratina VSTAR	LOR 131	LOR	131	VSTAR	No	seite
+k	Iron Leaves ex	TEF 25	TEF	25	Basic	No	seite
+k	Skwovet	SVI 151	SVI	151	Basic	No	seite
+k	Radiant Gardevoir	LOR 69	LOR	69	Basic	No	seite
+k	Judge	SVI 176	SVI	176	Supporter	No	seite
+k	Cheren's Care	BRS 134	BRS	134	Supporter	No	seite
+k	Maximum Belt	TEF 154	TEF	154	Tool	Yes	seite
+k	Choice Belt	PAL 176	PAL	176	Tool	No	seite
+k	Lost City	LOR 161	LOR	161	Stadium	No	seite
+k	Grass Energy	SVE 1	SVE	1	Basic Energy	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	8	Konstantin Shapkin	Arceus Giratina	11830	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	111:4 112:3 113:2 114:2 99:2 100:2 115:1 116:1 117:1 8:4 6:3 118:3 52:1 5:1 119:1 53:4 13:4 71:1 33:1 35:1 120:1 121:1 122:2 123:6 77:4 19:3 75:1
+k	Shuppet	SVI 87	SVI	87	Basic	No	seite
+k	Banette ex	SVI 88	SVI	88	Stage 1	No	seite
+k	Banette	LOR 73	LOR	73	Stage 1	No	seite
+k	Flittle	PAR 80	PAR	80	Basic	No	seite
+k	Espathra ex	PAF 6	PAF	6	Stage 1	No	seite
+k	Radiant Alakazam	SIT 59	SIT	59	Basic	No	seite
+k	Trekking Shoes	ASR 156	ASR	156	Item	No	seite
+k	Calamitous Wasteland	PAL 175	PAL	175	Stadium	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	9	Magnus Pedersen	Banette Gardevoir	11831	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	124:4 125:3 126:1 42:3 43:3 44:2 127:1 128:1 129:1 27:1 3:1 6:4 51:2 8:2 105:1 5:1 13:4 53:4 32:4 130:3 11:2 12:1 30:1 131:2 19:8
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	10	Andrea Zorat	Arceus Giratina	11832	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	111:4 112:3 99:3 100:3 113:2 114:2 115:1 117:1 116:1 8:3 6:3 118:2 51:1 53:4 13:4 35:2 33:1 12:1 34:1 121:1 122:3 123:6 77:4 19:3 75:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	18	Benedetta Todaro	Arceus Giratina	11832	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	111:4 112:3 99:3 100:3 113:2 114:2 115:1 117:1 116:1 8:3 6:3 118:2 51:1 53:4 13:4 35:2 33:1 12:1 34:1 121:1 122:3 123:6 77:4 19:3 75:1
+k	Roseanne's Backup	BRS 148	BRS	148	Supporter		seite
+k	Giacomo	PAL 182	PAL	182	Supporter	No	seite
+k	Technical Machine: Devolution	PAR 177	PAR	177	Tool	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	11	Alessandro Cremascoli	Pidgeot Control	11833	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	80:2 81:2 85:1 83:1 50:1 87:1 82:1 109:1 86:1 84:1 88:1 7:4 90:3 132:1 91:1 52:1 8:1 6:1 92:1 133:1 13:4 55:3 11:3 14:3 95:2 34:2 30:1 15:1 35:1 36:2 57:2 134:1 96:1 58:1 98:2 77:2 76:2
+k	Beldum	SIT 117	SIT	117	Basic	No	seite
+k	Metang	TEF 114	TEF	114	Stage 1	No	seite
+k	Origin Forme Dialga V	ASR 113	ASR	113	Basic	No	seite
+k	Origin Forme Dialga VSTAR	ASR 114	ASR	114	VSTAR	No	seite
+k	Zamazenta	CRZ 97	CRZ	97	Basic	No	seite
+k	Metal Energy	SVE 8	SVE	8	Basic Energy	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	12	Kristopher Kemp	Dialga Metang	11711	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	135:4 136:4 137:3 138:3 3:1 26:1 139:1 5:4 6:3 8:3 51:1 53:4 13:4 30:4 14:2 32:2 12:1 140:15
+k	Roaring Moon	TEF 109	TEF	109	Basic	No	seite
+k	Dunsparce	TEF 128	TEF	128	Basic	No	seite
+k	Dudunsparce	TEF 129	TEF	129	Stage 1	No	seite
+k	Professor Sada's Vitality	PAR 170	PAR	170	Supporter	No	seite
+k	Explorer's Guidance	TEF 147	TEF	147	Supporter	No	seite
+k	Dark Patch	ASR 139	ASR	139	Item	No	seite
+k	Ancient Booster Energy Capsule	TEF 140	TEF	140	Tool	No	seite
+k	Temple of Sinnoh	ASR 155	ASR	155	Stadium	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	13	Andrea Calciolari	Roaring Moon Dudunsparce	11834	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	141:4 142:3 143:3 24:2 26:1 4:1 144:4 145:4 90:1 29:1 8:1 13:4 54:4 146:4 53:2 30:2 130:2 12:1 147:4 38:2 148:1 39:9
+k	Charcadet	SVI 40	SVI	40	Basic	No	seite
+k	Armarouge	SVI 41	SVI	41	Stage 1	No	seite
+k	Armarouge ex	PAR 27	PAR	27	Stage 1	No	seite
+k	Delphox V	LOR 27	LOR	27	Basic	No	seite
+k	Radiant Heatran	ASR 27	ASR	27	Basic	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	14	Morgan Brandi	Arceus Armarouge	11835	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	111:4 112:4 149:3 150:2 151:1 99:1 100:1 152:1 3:1 153:1 6:3 8:3 5:3 52:1 53:4 13:4 33:1 32:1 30:1 35:1 120:1 121:1 97:4 98:9 77:4
+k	Charmander	OBF 26	OBF	26	Basic	No	seite
+k	Charmander	PAF 7	PAF	7	Basic	No	seite
+k	Charmeleon	PAF 8	PAF	8	Stage 1	No	seite
+k	Charizard ex	OBF 125	OBF	125	Stage 2	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	15	Sai Fung Lau	Charizard Pidgeot	11836	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	154:3 155:1 156:2 157:3 80:2 81:2 99:1 100:1 49:1 86:1 87:1 67:1 7:3 8:3 118:2 51:1 29:1 53:4 32:4 95:4 30:2 35:1 12:1 55:1 11:1 13:1 134:2 96:1 36:1 122:2 98:6
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	16	Christian Fontenot	Arceus Giratina	11837	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	111:4 112:4 99:3 100:3 113:2 114:2 115:1 117:1 116:1 118:4 6:4 8:3 53:4 13:4 12:1 33:1 35:1 122:3 123:6 77:4 19:3 75:1
+k	Cobalion	SIT 126	SIT	126	Basic	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	17	Stefano Conti	Arceus	11838	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	111:4 112:4 80:2 81:2 99:1 100:1 158:1 115:1 87:1 8:3 6:3 118:2 5:1 105:1 51:1 13:4 53:4 95:2 55:1 71:1 30:1 35:1 33:1 120:1 121:1 97:1 77:4 123:4 98:3 75:1 76:1 79:1
+k	Charmander	SVP 47	SVP	47	Basic	No	seite
+k	Cleffa	OBF 80	OBF	80	Basic	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	19	Vincent Fatunz	Charizard Pidgeot	11839	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	154:2 159:2 156:1 157:3 80:2 81:2 99:1 100:1 67:1 86:1 49:1 87:1 160:1 7:4 6:3 8:2 51:1 95:4 53:4 32:4 30:2 11:2 35:1 13:1 134:2 36:1 96:1 58:1 73:1 98:6 76:1
+k	Charmeleon	OBF 27	OBF	27	Stage 1	No	seite
+k	Pidgey	OBF 162	OBF	162	Basic	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	20	Alessio Cefola	Charizard Pidgeot	11840	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	154:2 155:1 159:1 161:1 156:1 157:3 162:1 80:1 81:2 99:1 100:1 87:1 160:1 49:1 86:1 67:1 7:3 6:3 51:2 8:2 95:4 32:4 53:4 30:2 12:1 11:1 35:1 13:1 121:1 96:1 134:1 36:1 73:1 98:6 76:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	21	Artur Herdt	Chien-Pao Baxcalibur	10873	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	104:3 101:2 102:1 103:2 99:2 100:2 26:1 0:1 4:1 70:4 105:2 91:1 106:4 32:4 13:4 53:4 95:3 30:3 54:1 34:1 12:1 107:1 108:3 40:8 18:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	51	Stéphane Ivanoff	Chien-Pao Baxcalibur	10873	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	104:3 101:2 102:1 103:2 99:2 100:2 26:1 0:1 4:1 70:4 105:2 91:1 106:4 32:4 13:4 53:4 95:3 30:3 54:1 34:1 12:1 107:1 108:3 40:8 18:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	102	Leon Wenteler	Chien-Pao Baxcalibur	10873	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	104:3 101:2 102:1 103:2 99:2 100:2 26:1 0:1 4:1 70:4 105:2 91:1 106:4 32:4 13:4 53:4 95:3 30:3 54:1 34:1 12:1 107:1 108:3 40:8 18:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	114	Cedric Bürkel	Chien-Pao Baxcalibur	10873	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	104:3 101:2 102:1 103:2 99:2 100:2 26:1 0:1 4:1 70:4 105:2 91:1 106:4 32:4 13:4 53:4 95:3 30:3 54:1 34:1 12:1 107:1 108:3 40:8 18:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	22	Demi Eaton	Charizard Pidgeot	11254	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	154:4 156:2 157:3 80:2 81:2 87:1 99:1 100:1 86:1 67:1 160:1 49:1 46:1 7:3 6:3 8:2 51:1 29:1 95:4 53:4 32:4 30:2 11:2 13:1 35:1 55:1 36:1 121:1 120:1 73:1 98:6
+k	Raging Bolt ex	TEF 123	TEF	123	Basic	No	seite
+k	Sandy Shocks ex	PAR 108	PAR	108	Basic	No	seite
+k	Slither Wing	PAR 107	PAR	107	Basic	No	seite
+k	Squawkabilly ex	PAL 169	PAL	169	Basic	No	seite
+k	Energy Switch	SVI 173	SVI	173	Item	No	seite
+k	Town Store	OBF 196	OBF	196	Stadium	No	seite
+k	Fighting Energy	SVE 6	SVE	6	Basic Energy	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	23	David Díaz Roldán	Raging Bolt Sandy Shocks	11841	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	163:3 164:3 165:1 67:1 25:1 26:1 166:1 144:4 8:1 6:1 53:4 13:4 15:3 14:3 54:3 55:2 167:2 34:1 12:1 30:1 35:1 130:1 147:2 36:1 108:2 168:1 73:1 169:7 18:3
+k	Regieleki	ASR 51	ASR	51	Basic	No	seite
+k	Vitality Band	SVI 197	SVI	197	Tool	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	24	Alberto Benvenga	Charizard Pidgeot	11842	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	154:3 155:1 161:1 156:1 157:3 80:2 81:2 99:1 100:1 170:1 86:1 87:1 49:1 67:1 160:1 7:3 8:2 6:2 51:1 52:1 53:4 95:4 32:4 30:2 11:1 13:1 12:1 55:1 35:1 36:1 96:1 171:1 122:1 73:1 98:6
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	25	Fabio Spanò	Dialga Metang	11255	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	135:4 136:4 137:3 138:3 139:1 3:1 26:1 5:4 6:4 8:3 13:4 53:4 30:4 32:2 14:2 12:1 140:15
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	65	Alp Ehliz	Dialga Metang	11255	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	135:4 136:4 137:3 138:3 139:1 3:1 26:1 5:4 6:4 8:3 13:4 53:4 30:4 32:2 14:2 12:1 140:15
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	85	Alex Bortolini	Dialga Metang	11255	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	135:4 136:4 137:3 138:3 139:1 3:1 26:1 5:4 6:4 8:3 13:4 53:4 30:4 32:2 14:2 12:1 140:15
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	26	Alessio Carmignani	Pidgeot Control	11843	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	80:2 81:2 86:1 85:1 170:1 109:1 160:1 82:1 83:1 84:1 50:1 88:1 87:1 7:4 90:3 92:1 133:1 6:1 52:1 132:1 8:1 13:4 11:3 53:2 95:2 55:2 34:1 32:1 30:1 15:1 35:1 57:2 36:2 58:1 96:1 134:1 97:1 98:2 76:2 77:2
+k	Defiance Vest	PAR 162	PAR	162	Tool	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	28	José Domingo Cerdán Torres	Pidgeot Control	11623	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	80:2 81:2 154:1 157:1 87:1 88:1 85:1 82:1 86:1 67:1 160:1 50:1 83:1 170:1 84:1 49:1 7:4 90:3 52:1 6:1 8:1 92:1 53:4 13:3 95:3 11:3 32:2 55:2 30:1 34:1 35:1 58:1 57:1 96:1 172:1 36:1 98:4 77:1 76:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	34	Krzysztof Fryca	Pidgeot Control	11623	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	80:2 81:2 154:1 157:1 87:1 88:1 85:1 82:1 86:1 67:1 160:1 50:1 83:1 170:1 84:1 49:1 7:4 90:3 52:1 6:1 8:1 92:1 53:4 13:3 95:3 11:3 32:2 55:2 30:1 34:1 35:1 58:1 57:1 96:1 172:1 36:1 98:4 77:1 76:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	29	Adrian Hernandez Fernandez	Lost Zone Box	11844	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	20:4 26:1 23:1 4:1 22:1 0:1 25:1 24:1 21:1 49:1 27:1 28:4 8:1 29:1 15:4 13:4 31:4 30:4 33:3 32:3 34:1 12:1 35:1 11:1 36:1 37:1 168:1 38:1 39:4 40:3 18:2 19:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	30	Andrea Mario Schroder	Lugia Archeops	11845	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	61:4 62:3 65:4 63:3 64:3 67:1 3:1 66:1 8:3 6:3 5:3 68:1 69:1 71:4 53:4 72:2 12:1 73:1 74:4 75:4 77:3 76:3 79:2 78:1
+k	Energy Search	SVI 172	SVI	172	Item	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	31	Simone Soldo	Future Iron Hands	11846	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	1:4 0:3 2:2 115:1 4:1 3:1 5:4 7:4 8:2 6:2 10:4 9:4 14:2 15:1 35:1 30:1 12:1 11:1 173:1 13:1 16:3 17:1 18:12 123:3
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	32	Steve Lawson	Roaring Moon	11847	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	24:4 141:3 26:1 4:1 3:1 166:1 144:4 8:2 6:1 130:4 54:4 13:4 53:4 146:4 15:3 167:2 14:2 55:1 12:1 108:3 148:1 39:9
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	33	Lorenzo Cottignoli	Charizard Pidgeot	11848	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	154:4 156:1 157:3 80:2 81:2 99:1 100:1 87:1 86:1 67:1 160:1 46:1 49:1 7:3 6:3 51:2 8:2 110:1 29:1 32:4 53:4 95:4 30:2 11:1 13:1 35:1 36:1 120:1 121:1 73:1 98:6 76:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	35	Vincenzo Bastelli	Charizard Pidgeot	11849	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	154:3 159:1 156:2 157:3 80:2 81:2 99:1 100:1 160:1 87:1 49:1 67:1 86:1 7:3 6:2 8:2 51:1 29:1 52:1 32:4 53:4 95:4 30:2 11:1 12:1 13:1 35:1 33:1 55:1 36:1 96:1 121:1 73:1 98:6
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	36	Brando Longino	Lost Zone Box	11850	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	20:4 49:1 22:1 26:1 23:1 25:1 0:1 21:1 24:1 28:4 29:1 8:1 31:4 13:4 30:4 15:4 32:3 33:3 35:2 12:1 34:1 55:1 14:1 37:1 36:1 108:1 168:1 39:4 40:3 18:2 19:1
+k	Morty's Conviction	TEF 155	TEF	155	Supporter	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	37	Matteo Tenan	Lugia Archeops	11308	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	63:4 64:3 65:4 61:3 62:3 66:1 67:1 3:1 5:3 8:3 6:2 69:1 68:1 174:1 71:4 53:4 72:2 12:1 73:1 74:4 75:4 77:3 76:3 79:2 78:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	38	Manuel Penco	Lost Zone Box	11851	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	20:4 23:1 22:1 26:1 24:1 27:1 4:1 3:1 25:1 0:1 28:4 29:1 8:1 13:4 31:4 30:4 15:4 32:3 33:3 35:2 34:1 12:1 36:1 37:1 96:1 38:1 168:1 39:4 40:3 18:2 19:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	53	Marco Facchin	Lost Zone Box	11851	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	20:4 23:1 22:1 26:1 24:1 27:1 4:1 3:1 25:1 0:1 28:4 29:1 8:1 13:4 31:4 30:4 15:4 32:3 33:3 35:2 34:1 12:1 36:1 37:1 96:1 38:1 168:1 39:4 40:3 18:2 19:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	39	Stefano Bassis	Charizard Pidgeot	11852	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	154:4 156:2 157:3 80:2 81:2 99:1 100:1 160:1 87:1 49:1 86:1 67:1 7:4 6:2 8:2 51:1 91:1 32:4 95:4 53:4 30:2 13:1 11:1 35:1 55:1 12:1 36:1 96:1 121:1 73:1 122:1 98:6
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	40	Ward Knuts	Charizard Pidgeot	11853	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	154:4 156:2 157:3 80:2 81:2 99:1 100:1 49:1 87:1 86:1 160:1 7:4 6:3 8:2 52:1 51:1 53:4 32:4 95:4 30:2 13:1 55:1 35:1 11:1 120:1 36:1 134:1 96:1 73:1 98:6 76:1
+k	Gimmighoul	PAR 88	PAR	88	Basic	No	seite
+k	Gimmighoul	PAR 87	PAR	87	Basic	No	seite
+k	Gholdengo ex	PAR 139	PAR	139	Stage 1	No	seite
+k	Origin Forme Palkia V	ASR 39	ASR	39	Basic	No	seite
+k	Origin Forme Palkia VSTAR	ASR 40	ASR	40	VSTAR	No	seite
+k	Energy Retrieval	SVI 171	SVI	171	Item	No	seite
+k	Letter of Encouragement	OBF 189	OBF	189	Item		seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	41	Andreas Döring	Gholdengo	11854	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	175:3 176:1 177:4 178:2 179:2 26:1 27:1 49:1 70:3 105:2 91:1 8:1 29:1 6:1 106:4 13:3 32:3 53:3 54:2 34:1 11:1 180:1 12:1 181:1 55:1 30:1 35:1 107:1 108:2 40:6 140:4
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	42	Nino Brodar	Chien-Pao Baxcalibur	11282	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	101:3 103:2 104:3 99:2 100:2 26:1 4:1 0:1 70:4 105:2 91:1 32:4 13:4 53:4 106:4 95:3 30:3 107:1 12:1 54:1 34:1 108:3 40:8 18:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	43	Vincenzo Seva	Arceus Giratina	11855	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	111:4 112:3 99:3 100:3 113:2 114:2 115:1 116:1 8:4 6:4 118:3 51:1 53:4 13:4 33:1 35:1 30:1 120:1 122:2 123:5 19:4 77:4 75:2
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	44	Neddy Kosek	Lugia Archeops	11856	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	63:4 64:3 65:4 61:3 62:3 67:2 66:1 5:3 8:3 6:2 174:1 69:1 68:1 53:4 71:4 72:2 12:1 73:1 74:4 76:4 75:4 77:3 79:1 78:1
+k	Tinkatink	PAL 100	PAL	100	Basic	No	seite
+k	Tinkatink	PAL 101	PAL	101	Basic	No	seite
+k	Tinkatuff	PAL 104	PAL	104	Stage 1	No	seite
+k	Tinkaton ex	SVP 31	SVP	31	Stage 2	No	seite
+k	Tinkaton	PAL 105	PAL	105	Stage 2	No	seite
+k	Luxray	PAL 71	PAL	71	Stage 2	No	seite
+k	Radiant Jirachi	SIT 120	SIT	120	Basic	No	seite
+k	Arezu	LOR 153	LOR	153	Supporter	No	seite
+k	Cynthia's Ambition	BRS 138	BRS	138	Supporter	No	seite
+k	Reversal Energy	PAL 192	PAL	192	Special Energy	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	46	Simone Torrente	Tinkaton	11857	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	142:4 143:4 182:3 183:1 184:1 185:3 186:2 49:1 187:1 188:1 189:3 174:2 6:2 29:1 51:1 105:1 190:1 8:1 32:4 95:4 13:2 72:2 11:2 12:1 30:1 38:3 77:4 191:3 19:1
+k	Technical Machine: Crisis Punch	PAF 90	PAF	90	Tool	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	47	Gianluca Foglia	Lost Box Charizard	11858	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	20:4 23:2 22:1 27:1 87:1 0:1 49:1 4:1 28:4 29:2 8:2 13:4 31:4 15:4 32:3 30:3 33:2 14:2 12:1 35:1 34:1 11:1 37:1 192:1 38:2 98:3 18:3 19:2 75:2
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	48	Mikołaj Plich	Charizard Pidgeot	11859	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	154:3 159:1 156:2 157:3 80:2 81:2 99:1 100:1 87:1 86:1 67:1 160:1 49:1 7:3 6:3 8:2 51:2 52:1 29:1 32:4 53:4 95:4 30:2 13:1 12:1 11:1 35:1 55:1 36:1 96:1 73:1 98:6
+k	Gallade	ASR 62	ASR	62	Stage 2	No	seite
+k	Slowpoke	MEW 79	MEW	79	Basic	No	seite
+k	Slowbro	PGO 20	PGO	20	Stage 1	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	49	Hiroki Nakashima	Gardevoir	11860	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	41:3 42:1 43:4 44:2 193:1 194:1 195:1 49:1 26:1 48:1 45:1 47:1 46:1 6:4 7:4 51:1 92:1 8:1 32:4 53:3 30:2 11:2 13:1 55:1 54:1 34:1 56:2 57:1 59:1 58:1 38:1 19:9
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	50	Ciro Savarese	Charizard Pidgeot	11861	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	154:3 159:1 156:2 157:3 80:2 81:2 87:1 88:1 49:1 160:1 86:1 67:1 7:4 6:3 8:2 92:1 52:1 51:1 32:4 53:4 95:4 30:2 11:2 35:1 55:1 13:1 58:1 36:1 96:1 98:6 76:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	52	Fernando Karolys	Lost Zone Box	11645	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	20:4 27:1 49:1 4:1 22:1 23:1 26:1 25:1 0:1 24:1 21:1 28:4 29:1 8:1 30:4 31:4 13:4 15:4 32:3 33:3 12:1 34:1 35:1 14:1 36:1 37:1 38:2 39:4 40:3 18:2 19:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	96	Giovanni Del Prete	Lost Zone Box	11645	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	20:4 27:1 49:1 4:1 22:1 23:1 26:1 25:1 0:1 24:1 21:1 28:4 29:1 8:1 30:4 31:4 13:4 15:4 32:3 33:3 12:1 34:1 35:1 14:1 36:1 37:1 38:2 39:4 40:3 18:2 19:1
+k	Master Ball	TEF 153	TEF	153	Item	Yes	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	54	Kin Hin Fung	Lugia Archeops	11862	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	63:4 64:3 65:4 61:3 62:3 67:1 3:1 66:1 6:3 8:3 69:2 5:2 68:1 53:4 71:4 72:2 196:1 73:1 76:4 74:4 75:4 77:3 79:1 78:1
+k	Bronzor	LOR 125	LOR	125	Basic	No	seite
+k	Bronzong	TEF 69	TEF	69	Stage 1	No	seite
+k	Klefki	SVI 96	SVI	96	Basic	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	55	Matteo Quoiani	Gardevoir	11863	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	41:4 43:4 44:2 193:1 197:1 198:1 50:1 199:1 47:1 49:1 26:1 48:1 45:1 46:1 7:3 6:3 51:1 8:1 53:4 13:3 54:2 32:2 11:2 30:2 35:1 12:1 55:1 56:2 59:1 57:1 19:9
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	56	Karolina Krašna	Lugia Archeops	11864	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	63:4 64:3 61:4 62:3 65:4 3:1 67:1 66:1 8:3 5:3 6:2 174:1 69:1 68:1 71:4 53:4 72:2 12:1 73:1 75:4 74:4 76:3 77:3 79:1 78:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	57	Sebastiano Lo Presti	Charizard Pidgeot	11865	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	155:2 154:2 161:1 156:1 157:3 80:2 81:2 87:1 88:1 160:1 49:1 86:1 67:1 7:4 51:2 8:2 6:2 29:1 52:1 53:4 95:4 32:3 30:2 13:1 35:1 55:1 12:1 11:1 36:1 134:1 171:1 73:1 98:6 76:1
+k	Pidgeot V	LOR 137	LOR	137	Basic	No	seite
+k	Mantine	ASR 34	ASR	34	Basic	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	58	Alessandro Arca	Snorlax Stall	11866	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	89:4 86:2 50:2 200:1 85:1 83:1 84:1 201:1 90:4 7:3 52:3 94:3 93:2 6:1 91:1 110:1 8:1 11:4 14:4 13:4 55:3 15:1 54:1 34:1 30:1 172:2 57:2 58:1 36:1 38:1 98:2
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	59	Alfredo Oros	Lugia Archeops	11867	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	63:4 64:3 65:4 61:3 62:3 66:1 67:1 3:1 5:3 6:3 8:3 69:1 68:1 53:4 71:4 72:2 12:1 73:1 74:4 75:4 76:4 77:3 78:1 79:1
+k	Gouging Fire ex	TEF 38	TEF	38	Basic	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	60	Christian Schrader	Arceus Armarouge	11868	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	111:4 112:3 149:3 150:2 151:1 99:1 100:1 153:1 202:1 152:1 3:1 6:4 8:3 5:3 13:4 53:4 71:2 33:1 35:1 30:1 121:1 120:1 97:3 98:9 77:4
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	61	Vincenzo Cannata	Lost Zone Box	11869	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	20:4 24:2 22:1 23:1 25:1 0:1 26:1 49:1 28:4 8:2 29:1 15:4 13:4 31:4 30:4 32:3 33:3 35:2 34:1 12:1 36:1 37:1 38:2 39:5 40:3 18:2 19:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	62	Joel Bergman	Lugia Archeops	11870	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	61:4 62:3 63:4 64:3 65:4 67:2 0:1 8:3 6:3 5:2 68:1 69:1 53:4 71:4 196:1 35:1 54:1 72:1 73:1 74:4 77:4 75:4 76:2 79:1 18:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	63	Kevin Ponthieux	Future Iron Hands	11871	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	1:4 0:3 2:2 115:1 3:1 4:1 27:1 5:4 7:4 6:2 8:2 9:4 10:4 11:1 14:1 13:1 35:1 30:1 12:1 16:4 17:2 18:12 123:3
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	64	Fabrizio Tallone	Lost Zone Box	11872	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	20:4 26:1 23:1 22:1 49:1 27:1 0:1 25:1 24:1 21:1 28:4 8:1 29:1 13:4 15:4 31:4 30:4 32:3 33:3 35:2 34:1 14:1 12:1 36:1 37:1 38:1 168:1 39:4 40:3 18:2 19:1
+k	Sandy Shocks	TEF 98	TEF	98	Basic	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	66	Christian D'Onofrio	Raging Bolt Palkia	11873	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	163:3 178:2 179:2 164:2 26:1 203:1 166:1 3:1 144:4 8:2 6:1 70:1 105:1 53:4 54:4 13:4 14:4 33:2 55:2 30:1 12:1 107:1 35:1 108:2 73:1 40:4 169:4 18:3
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	67	Renato Zamporri	Charizard Pidgeot	11470	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	154:3 155:1 161:1 156:1 157:3 80:2 81:2 99:1 100:1 86:1 67:1 87:1 160:1 49:1 7:3 6:2 8:2 29:1 51:1 53:4 95:4 32:4 30:2 11:1 12:1 13:1 35:1 55:1 121:1 96:1 36:1 122:2 73:1 98:6
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	68	Tito De Angelis	Snorlax Stall	11874	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	89:4 86:2 85:1 83:1 50:1 201:1 200:1 84:1 90:4 7:4 94:3 52:3 93:2 91:1 6:1 110:1 8:1 11:4 13:4 14:4 55:3 34:1 54:1 30:1 15:1 172:2 57:2 36:1 58:1 38:1 98:2
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	69	Zakaria Erraji	Giratina LZ Box	11875	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	20:4 113:3 114:3 22:1 115:1 26:1 23:1 49:1 28:4 29:2 8:2 6:1 31:4 13:4 15:3 32:2 30:2 14:2 11:1 12:1 33:1 37:1 148:2 123:4 40:3 19:3 75:3
+k	Flittle	SVI 100	SVI	100	Basic	No	seite
+k	Natu	PAR 71	PAR	71	Basic	No	seite
+k	Xatu	PAR 72	PAR	72	Stage 1	No	seite
+k	Rigid Band	MEW 165	MEW	165	Tool	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	70	Carlos Román Cruz	Espathra Xatu	11876	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	204:3 128:3 124:2 125:1 126:1 205:2 206:2 129:1 3:1 48:1 27:1 49:1 50:1 6:4 5:3 8:2 7:1 32:4 53:4 72:3 30:2 35:1 180:1 58:1 207:1 60:2 19:11
+k	Koraidon	TEF 119	TEF	119	Basic	No	seite
+k	Great Tusk	TEF 97	TEF	97	Basic	No	seite
+k	Awakening Drum	TEF 141	TEF	141	Item	Yes	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	71	Daniele Pravettoni	Ancient Box	11877	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	141:4 208:3 48:3 26:1 24:1 209:1 145:4 144:4 90:1 8:1 13:4 54:4 53:3 14:3 30:2 210:1 55:1 35:1 106:1 146:1 11:1 147:4 108:2 39:6 169:2 98:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	72	Jan-Patrick Strohmeier	Lugia Archeops	11878	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	63:4 64:3 65:4 61:3 62:2 67:2 3:1 8:3 6:2 69:2 5:2 68:1 174:1 71:4 53:4 72:2 196:1 73:2 74:4 76:4 75:4 77:3 79:2
+k	Relicanth	TEF 84	TEF	84	Basic	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	73	Igor Pouillon	Arceus Giratina	11879	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	111:4 112:3 99:2 100:2 113:2 114:2 115:1 116:1 211:1 117:1 118:3 6:3 8:3 52:1 51:1 53:4 13:4 33:2 30:1 35:1 121:1 120:1 122:2 123:6 77:4 19:3 75:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	74	Javier Menta	Arceus	11880	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	111:4 112:3 99:3 100:3 48:1 116:1 87:1 84:1 8:3 6:3 52:2 118:2 132:1 119:1 13:4 53:4 30:1 33:1 55:1 35:1 11:1 58:1 96:1 134:1 97:1 98:6 77:4 76:2 75:2
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	75	Alejandro González Sánchez	Lost Box Charizard	11881	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	20:4 23:2 22:2 49:1 87:1 0:1 4:1 27:1 28:4 29:2 8:1 13:4 31:4 15:4 32:3 30:3 33:2 14:2 34:1 12:1 35:1 11:1 37:1 192:1 38:2 18:3 19:3 75:2 98:2
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	76	Paolo Visone	Charizard Pidgeot	11882	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	154:3 155:1 156:1 161:1 157:3 80:2 81:2 99:1 100:1 87:1 49:1 86:1 46:1 88:1 67:1 7:3 6:3 8:2 51:1 29:1 53:4 95:4 32:4 30:2 35:1 55:1 13:1 11:1 12:1 121:1 36:1 96:1 73:1 98:6
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	77	Antonio De Feudis	Charizard Pidgeot	11883	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	154:4 156:1 161:1 157:3 80:2 81:2 99:1 100:1 87:1 67:1 49:1 46:1 160:1 86:1 7:3 51:2 8:2 6:2 29:1 110:1 32:4 95:4 53:4 30:2 13:1 35:1 12:1 11:1 36:1 96:1 121:1 73:1 98:6
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	78	Christoph Kochseder	Charizard Pidgeot	11884	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	154:4 161:1 156:1 157:3 80:2 81:2 99:1 100:1 67:1 87:1 170:1 160:1 86:1 49:1 7:4 6:3 8:2 51:1 29:1 53:4 95:4 32:4 30:2 11:1 13:1 12:1 55:1 35:1 36:1 96:1 73:1 98:6
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	79	Liliana Imrichová	Lost Zone Box	11885	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	20:4 24:2 49:1 26:1 23:1 22:1 25:1 0:1 28:4 8:2 29:1 33:4 13:4 32:4 31:4 30:4 15:4 12:1 34:1 35:1 37:1 36:1 96:1 38:1 39:4 40:3 18:2 19:1
+k	Minccino	TEF 136	TEF	136	Basic	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	80	Tommaso Saturnini	Lugia Archeops	11886	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	212:3 63:1 64:3 65:4 61:3 62:3 66:1 67:1 8:3 6:3 5:2 68:1 69:1 71:4 53:4 72:2 196:1 35:1 73:2 74:4 77:4 75:4 79:2 78:2 76:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	81	Allan Dubreuil	Chien-Pao Baxcalibur	11887	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	101:3 103:2 104:3 178:1 179:1 80:1 81:1 99:1 100:1 26:1 70:4 105:2 6:1 8:1 91:1 53:4 13:4 95:4 32:4 106:3 107:2 30:2 34:1 12:1 108:2 40:9
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	82	Nerses Fatunz	Ancient Box	11485	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	141:4 48:4 208:2 209:1 158:1 26:1 144:4 145:4 8:1 90:1 54:4 13:4 14:4 53:3 30:2 11:2 106:1 55:1 210:1 147:4 108:3 39:7 169:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	83	Andrea Meucci Romboni	Charizard Pidgeot	11888	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	154:4 156:2 157:3 80:2 81:2 99:1 100:1 160:1 67:1 49:1 86:1 87:1 6:3 7:3 8:2 29:1 51:1 52:1 53:4 32:4 95:4 30:2 13:1 11:1 35:1 12:1 134:1 121:1 96:1 36:1 73:1 98:6
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	84	Adrián Gómez Muñoz	Charizard Pidgeot	11889	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	154:3 155:1 156:1 157:3 80:2 81:2 99:1 100:1 86:1 160:1 87:1 67:1 46:1 49:1 7:3 6:3 8:3 29:1 51:1 53:4 95:4 32:4 30:2 12:1 35:1 11:1 13:1 121:1 96:1 36:1 73:1 98:6 76:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	86	Aleks Rogič	Giratina LZ Box	11890	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	20:4 113:3 114:3 23:1 22:1 26:1 49:1 115:1 28:4 29:2 8:2 31:4 13:4 30:3 33:2 15:2 32:2 35:1 12:1 11:1 14:1 107:1 134:1 37:1 123:4 19:3 40:3 75:3
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	87	Stefania Davide	Future Iron Hands	11891	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	1:4 0:3 2:2 4:1 3:1 7:4 5:4 8:3 6:2 9:4 10:4 14:2 12:1 11:1 35:1 30:1 13:1 16:4 17:2 18:13 19:2
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	88	Aldra Carrillo	Lost Zone Box	11597	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	20:4 23:1 26:1 22:1 49:1 24:1 25:1 3:1 21:1 0:1 28:4 29:1 8:1 15:4 31:4 13:4 30:4 33:3 32:3 35:2 11:1 12:1 34:1 36:1 37:1 38:2 39:4 40:3 18:2 19:1
+k	Reboot Pod	TEF 158	TEF	158	Item	Yes	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	89	Matteo Rognone	Future Iron Hands	11892	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	1:4 0:3 2:2 115:2 3:1 4:1 7:4 8:3 5:3 118:2 9:4 10:3 14:2 13:1 213:1 11:1 15:1 35:1 16:4 17:2 18:11 123:4
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	90	Manuel D'Agrosa	Chien-Pao Baxcalibur	11893	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	101:3 103:3 104:3 99:2 100:2 49:1 26:1 0:1 70:4 105:2 91:1 32:4 106:4 13:4 95:3 53:3 30:2 107:1 54:1 34:1 12:1 108:4 40:8 18:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	91	Andrea Franco	Lost Zone Box	11894	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	20:4 3:1 0:1 24:1 21:1 25:1 26:1 49:1 22:1 23:1 28:4 8:1 29:1 13:4 30:4 15:4 31:4 32:3 33:3 35:3 12:1 34:1 36:1 37:1 38:1 168:1 39:4 40:3 18:2 19:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	92	De Haes Damien	Lugia Archeops	11895	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	63:4 64:3 65:4 61:3 62:3 67:1 66:1 6:3 8:3 5:2 69:2 68:1 71:4 53:4 72:2 196:1 35:1 73:1 74:4 75:4 77:3 78:2 76:2 79:2
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	93	Pavlo Merzeskul	Charizard Pidgeot	11896	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	155:3 154:1 161:2 157:3 80:2 81:2 99:1 100:1 160:1 86:1 49:1 67:1 87:1 7:4 6:3 8:2 51:1 32:4 53:4 95:4 30:2 35:2 13:1 33:1 11:1 36:1 120:1 121:1 73:1 98:6 76:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	94	Ye Wang Chen	Charizard Pidgeot	11897	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	154:3 159:1 156:1 157:3 80:2 81:2 99:1 100:1 87:1 67:1 86:1 160:1 49:1 7:4 6:2 8:2 51:1 52:1 32:4 53:4 95:4 13:2 30:2 35:1 55:1 12:1 11:1 36:1 134:1 96:1 73:1 98:6 76:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	95	Tom Miles	Ancient Box	11898	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	208:4 48:4 141:4 26:1 145:4 144:4 90:1 8:1 54:4 14:4 13:4 53:3 11:2 30:2 210:1 106:1 55:1 147:4 108:3 39:7 169:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	97	Francois Carrera	Charizard Pidgeot	11899	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	154:3 155:1 161:1 157:3 80:2 81:2 99:1 100:1 49:1 67:1 160:1 87:1 7:3 6:3 8:2 51:1 52:1 95:4 53:4 32:4 30:2 35:1 11:1 55:1 12:1 13:1 36:1 134:1 121:1 96:1 97:1 98:7 77:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	98	Matic Pirnat	Charizard Pidgeot	11900	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	154:3 159:1 156:2 157:3 80:2 81:2 99:1 100:1 160:1 87:1 49:1 67:1 46:1 86:1 7:3 6:2 8:2 29:1 51:1 52:1 110:1 32:4 95:4 53:3 30:2 35:1 12:1 13:1 11:1 96:1 121:1 36:1 134:1 73:1 98:6
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	99	Francesco Salamida	Future Iron Hands	11901	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	0:4 1:3 2:2 3:1 115:1 6:4 7:4 5:3 8:2 9:4 10:4 13:2 11:2 12:1 16:4 17:2 168:2 18:13 123:2
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	100	Elodie Maciaszek	Arceus Giratina	11902	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	111:4 112:3 99:3 100:3 113:2 114:2 115:1 116:1 211:1 8:4 6:4 118:2 53:4 13:4 33:2 35:1 11:1 120:1 121:1 122:2 123:6 77:4 19:3 75:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	101	Alberto Conti	Giratina LZ Box	11903	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	20:4 113:3 114:3 23:1 22:1 26:1 49:1 115:1 28:4 29:2 8:2 6:1 13:4 31:4 15:4 14:2 32:2 30:2 11:1 12:1 148:2 75:4 123:4 19:3 40:3
+k	Jigglypuff	MEW 39	MEW	39	Basic	No	seite
+k	Wigglytuff ex	MEW 40	MEW	40	Stage 1	No	seite
+k	Practice Studio	PAL 186	PAL	186	Stadium	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	103	Lorenzo Monselli	Pidgeot Control	11904	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	80:2 81:2 214:2 215:1 83:1 82:1 87:1 86:1 50:1 85:1 89:1 84:1 7:4 90:3 119:2 52:2 93:1 91:1 6:1 8:1 110:1 11:3 55:3 13:3 95:2 34:1 30:1 53:1 32:1 35:1 57:2 37:1 36:1 58:1 172:1 216:1 76:2 98:2 77:2
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	104	Gennaro Iervolino	Charizard Pidgeot	11560	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	154:3 155:1 156:2 157:3 80:2 81:2 99:1 100:1 86:1 170:1 67:1 87:1 49:1 6:3 7:3 8:2 52:1 51:1 29:1 95:4 53:4 32:4 30:2 12:1 11:1 13:1 35:1 55:1 36:1 96:1 134:1 73:1 98:6
+k	Ralts	SVI 84	SVI	84	Basic	No	seite
+k	Noibat	PAL 152	PAL	152	Basic	No	seite
+k	Noivern ex	PAL 153	PAL	153	Stage 1	No	seite
+k	Damage Pump	LOR 156	LOR	156	Item		seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	105	Sydney Gregorio	Gardevoir	11905	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	217:3 42:1 43:4 44:2 47:2 218:1 219:1 26:1 45:1 50:1 49:1 48:1 6:4 7:4 52:1 8:1 51:1 32:4 53:3 30:2 11:2 220:1 34:1 54:1 13:1 57:2 56:1 134:1 58:1 38:1 19:9
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	106	Kevin Zucchi	Lugia Archeops	11906	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	63:4 64:3 65:4 61:3 62:3 67:2 66:1 8:3 6:2 5:2 69:2 68:1 53:4 71:4 72:2 196:1 73:2 74:4 76:4 75:4 77:3 79:1 78:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	107	Samuel Arreytabot	Ancient Box	11174	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	141:4 48:4 208:3 209:1 158:1 26:1 144:4 145:4 8:1 90:1 54:4 14:4 13:4 11:2 53:2 30:2 55:1 106:1 210:1 147:4 108:3 39:6 169:1 98:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	108	Patrick Ton	Lugia Archeops	11624	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	61:3 62:3 65:4 63:4 64:3 66:1 67:1 3:1 5:3 8:3 6:2 68:1 69:1 174:1 53:4 71:4 72:2 12:1 73:1 74:4 75:4 76:4 77:3 79:1 78:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	109	Gabriel Hernández Ortega	Charizard Pidgeot	11907	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	154:3 159:1 156:1 157:3 80:2 81:2 99:1 100:1 87:1 46:1 67:1 86:1 49:1 7:3 8:3 6:2 51:2 29:1 95:4 53:4 32:3 13:3 30:2 55:1 35:1 11:1 120:1 36:1 121:1 73:1 98:6 76:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	110	Antonio Marrone	Giratina LZ Box	11908	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	20:4 113:3 114:3 115:1 22:1 26:1 49:1 23:1 28:4 29:1 8:1 6:1 33:4 31:4 13:4 30:3 32:3 11:1 12:1 35:1 37:1 36:1 148:1 38:1 123:4 75:3 40:3 19:3
+k	Lady	LOR 159	LOR	159	Supporter		seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	111	Gil Maure	Gholdengo	11909	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	175:4 177:4 99:1 100:1 178:1 179:1 26:1 49:1 8:3 105:2 70:2 91:1 221:1 106:4 32:3 54:3 53:3 13:2 30:2 12:1 107:1 180:1 35:1 34:1 55:1 108:3 40:6 140:5
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	112	Alessio Vaccaro	Charizard Pidgeot	11910	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	154:4 156:1 157:3 80:2 81:2 99:1 100:1 87:1 86:1 67:1 49:1 46:1 160:1 6:3 7:3 8:2 51:1 95:4 32:4 53:4 30:2 55:2 11:1 13:1 35:1 12:1 121:1 96:1 36:1 73:1 98:6 76:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	113	Giulio Nugnes	Pidgeot Control	11911	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	80:2 81:2 154:1 157:1 85:1 87:1 88:1 67:1 49:1 84:1 86:1 109:1 50:1 82:1 83:1 160:1 7:4 90:3 6:1 92:1 52:1 8:1 53:4 95:3 11:3 34:2 13:2 32:2 55:2 30:1 35:1 96:1 36:1 58:1 57:1 172:1 98:4 77:1 76:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	115	Marcin Ogórek	Lost Zone Box	11568	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	20:4 24:1 21:1 22:1 25:1 3:1 0:1 23:1 26:1 49:1 28:4 29:1 8:1 30:4 13:4 15:4 31:4 33:3 32:3 35:2 12:1 14:1 34:1 37:1 36:1 38:2 39:4 40:3 18:2 19:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	116	Isabel Pilo	Ancient Box	11912	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	141:4 48:4 208:3 26:1 144:4 145:4 90:1 8:1 54:4 13:4 14:4 53:2 11:2 30:2 210:1 55:1 106:1 34:1 35:1 147:4 108:3 39:7 169:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	117	Andrea Baldacci	Future Iron Hands	11913	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	1:4 0:3 2:2 4:2 3:1 6:4 7:4 5:3 8:1 92:1 9:4 10:4 13:1 12:1 35:1 11:1 30:1 16:4 17:2 168:1 18:14 19:1
+k	Bidoof	BRS 120	BRS	120	Basic	No	seite
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	118	Biju Turolo	Charizard Pidgeot	11914	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	155:4 156:1 157:3 80:1 162:1 81:2 222:1 100:1 87:1 86:1 49:1 7:3 6:2 8:2 90:1 51:1 68:1 91:1 95:4 33:4 13:2 35:2 30:2 32:2 12:1 55:1 107:1 11:1 34:1 36:1 96:1 38:1 97:1 98:6 76:1
+d		423	Special Event Bologna – Limitless	2024-06-01	BRS-TEF	119	Simone Marsilli	Charizard Pidgeot	11915	0	0	0	papier		2026-12-20T00:35:24.967815+00:00	154:4 161:1 156:1 157:3 80:2 81:2 99:1 100:1 46:1 67:1 86:1 49:1 160:1 87:1 7:3 6:3 8:2 51:1 29:1 32:4 53:4 95:4 30:2 11:1 12:1 55:1 13:1 35:1 36:1 96:1 121:1 73:1 98:6
+d		429	Special Event Cape Town – Limitless	2024-06-01	BRS-TEF	1	Sheldon Kuppan	Giratina LZ Box	12171	0	0	0	papier		2026-12-20T00:39:12.206381+00:00	20:4 113:3 114:3 22:1 115:1 49:1 26:1 27:1 23:1 28:4 29:2 8:2 31:4 13:4 32:3 33:2 15:2 30:2 11:1 35:1 14:1 12:1 36:1 37:1 123:4 40:3 19:3 75:3
+d		429	Special Event Cape Town – Limitless	2024-06-01	BRS-TEF	2	Aaqil Sedien	Charizard Pidgeot	10886	0	0	0	papier		2026-12-20T00:39:12.206381+00:00	154:3 155:1 156:2 157:3 80:2 81:2 99:1 100:1 87:1 160:1 49:1 67:1 86:1 7:3 6:3 8:2 51:2 110:1 29:1 95:4 32:4 53:4 30:2 13:1 35:1 12:1 11:1 96:1 36:1 121:1 73:1 98:6
+k	Kyogre	CRZ 36	CRZ	36	Basic	No	seite
+d		429	Special Event Cape Town – Limitless	2024-06-01	BRS-TEF	3	Andy Hyun	Chien-Pao Baxcalibur	12172	0	0	0	papier		2026-12-20T00:39:12.206381+00:00	101:3 103:2 99:2 100:2 104:2 0:1 26:1 4:1 223:1 70:4 105:2 91:1 6:1 53:4 32:4 106:4 13:4 30:3 95:3 34:1 12:1 54:1 107:1 108:2 40:8 18:1
+d		429	Special Event Cape Town – Limitless	2024-06-01	BRS-TEF	4	Dallas White	Dialga Metang	11255	0	0	0	papier		2026-12-20T00:39:12.206381+00:00	135:4 136:4 137:3 138:3 139:1 3:1 26:1 5:4 6:4 8:3 13:4 53:4 30:4 32:2 14:2 12:1 140:15
+d		429	Special Event Cape Town – Limitless	2024-06-01	BRS-TEF	5	Berenice Bentel	Future Iron Hands	12173	0	0	0	papier		2026-12-20T00:39:12.206381+00:00	1:4 0:3 2:2 3:1 4:1 6:4 7:4 5:4 8:1 10:4 9:4 13:2 11:2 12:1 35:1 16:4 17:2 168:1 18:13 19:2
+d		429	Special Event Cape Town – Limitless	2024-06-01	BRS-TEF	6	Kyle Bremer	Charizard Pidgeot	12174	0	0	0	papier		2026-12-20T00:39:12.206381+00:00	154:4 156:2 157:3 80:2 81:2 99:1 100:1 49:1 160:1 86:1 87:1 67:1 7:3 6:3 8:2 51:2 29:1 110:1 32:4 95:4 53:4 30:2 35:1 12:1 11:1 13:1 96:1 121:1 36:1 73:1 98:6
+d		429	Special Event Cape Town – Limitless	2024-06-01	BRS-TEF	7	Nitish Doolub	Charizard Pidgeot	11560	0	0	0	papier		2026-12-20T00:39:12.206381+00:00	154:3 155:1 156:2 157:3 80:2 81:2 99:1 100:1 86:1 170:1 67:1 87:1 49:1 6:3 7:3 8:2 52:1 51:1 29:1 95:4 53:4 32:4 30:2 12:1 11:1 13:1 35:1 55:1 36:1 96:1 134:1 73:1 98:6
+d		429	Special Event Cape Town – Limitless	2024-06-01	BRS-TEF	8	Calvin Botha	Gardevoir	12175	0	0	0	papier		2026-12-20T00:39:12.206381+00:00	42:2 41:2 43:4 44:2 48:2 47:2 46:1 26:1 49:1 45:1 50:1 7:4 6:4 51:1 8:1 32:4 53:3 11:2 30:2 54:2 34:1 55:1 13:1 56:2 58:1 57:1 59:1 134:1 19:9
+d		448	Indonesia Championships 2024 – Limitless	2024-06-01	BRS-TEF	1	Darwin Rasubala	Lost Zone Box	12176	0	0	0	papier		2026-12-20T00:42:41.428036+00:00	20:4 22:1 23:1 26:1 24:1 0:1 25:1 86:1 21:1 49:1 28:4 29:1 8:1 31:4 13:4 15:4 30:4 32:3 33:3 35:2 34:1 12:1 14:1 36:1 37:1 168:2 39:4 40:3 18:2 19:1
+d		448	Indonesia Championships 2024 – Limitless	2024-06-01	BRS-TEF	11	Terry Hilario Santoso	Lost Zone Box	12176	0	0	0	papier		2026-12-20T00:42:41.428036+00:00	20:4 22:1 23:1 26:1 24:1 0:1 25:1 86:1 21:1 49:1 28:4 29:1 8:1 31:4 13:4 15:4 30:4 32:3 33:3 35:2 34:1 12:1 14:1 36:1 37:1 168:2 39:4 40:3 18:2 19:1
+k	Frigibax	PAL 58	PAL	58	Basic	No	seite
+d		448	Indonesia Championships 2024 – Limitless	2024-06-01	BRS-TEF	2	Said Azmi	Chien-Pao Baxcalibur	12177	0	0	0	papier		2026-12-20T00:42:41.428036+00:00	104:3 224:2 102:1 103:3 99:2 100:2 0:1 26:1 49:1 70:4 105:2 91:1 8:1 106:4 32:4 53:3 13:3 95:3 30:2 54:1 34:1 12:1 107:1 35:1 108:2 40:9 18:1
+d		448	Indonesia Championships 2024 – Limitless	2024-06-01	BRS-TEF	3	Angga Fachrurrozi	Charizard Pidgeot	11686	0	0	0	papier		2026-12-20T00:42:41.428036+00:00	154:4 156:2 157:3 80:2 81:2 99:1 100:1 87:1 67:1 86:1 49:1 46:1 160:1 6:3 7:3 8:2 51:1 29:1 95:4 32:4 53:4 30:2 11:1 35:1 12:1 13:1 55:1 36:1 121:1 96:1 73:1 98:6
+k	Ditto	MEW 132	MEW	132	Basic	No	seite
+d		448	Indonesia Championships 2024 – Limitless	2024-06-01	BRS-TEF	4	Anggie Tjakra	Chien-Pao Baxcalibur	12178	0	0	0	papier		2026-12-20T00:42:41.428036+00:00	224:2 102:1 103:2 99:2 100:2 104:2 26:1 0:1 4:1 49:1 225:1 70:4 105:2 91:1 106:4 32:4 13:4 95:4 53:3 30:2 54:2 34:1 12:1 107:1 108:2 40:8 18:1
+d		448	Indonesia Championships 2024 – Limitless	2024-06-01	BRS-TEF	5	Rafli Attar Ricco	Charizard	12179	0	0	0	papier		2026-12-20T00:42:41.428036+00:00	154:4 156:2 157:3 99:3 100:3 116:1 87:1 67:1 49:1 46:1 7:4 6:3 8:3 51:1 53:4 32:4 95:3 30:2 13:1 11:1 35:1 33:1 36:1 56:1 120:1 121:1 73:1 60:1 98:6
+d		448	Indonesia Championships 2024 – Limitless	2024-06-01	BRS-TEF	6	Christian	Charizard	12180	0	0	0	papier		2026-12-20T00:42:41.428036+00:00	154:4 156:2 157:3 99:3 100:3 116:1 87:1 86:1 67:1 49:1 46:1 7:4 6:3 8:2 51:1 53:4 32:4 95:3 30:2 11:2 13:1 35:1 33:1 36:1 56:1 120:1 121:1 73:1 98:6
+d		448	Indonesia Championships 2024 – Limitless	2024-06-01	BRS-TEF	7	Audityo Pramudya Mulyo	Giratina LZ Box	12181	0	0	0	papier		2026-12-20T00:42:41.428036+00:00	20:4 113:3 114:3 22:1 23:1 26:1 115:1 28:4 29:2 8:2 31:4 13:4 32:2 15:2 33:2 14:2 30:2 34:1 12:1 11:1 35:1 36:1 148:1 75:4 123:4 40:3 19:3
+d		448	Indonesia Championships 2024 – Limitless	2024-06-01	BRS-TEF	8	Cai	Charizard Pidgeot	12182	0	0	0	papier		2026-12-20T00:42:41.428036+00:00	154:4 156:1 157:3 80:2 81:2 99:1 100:1 87:1 86:1 67:1 49:1 7:3 6:2 8:2 51:1 29:1 52:1 95:4 53:4 32:4 30:2 13:1 12:1 11:1 35:1 55:1 33:1 36:1 134:1 96:1 121:1 73:1 98:6 76:1
+d		448	Indonesia Championships 2024 – Limitless	2024-06-01	BRS-TEF	9	Alexander Kusumapradja	Lugia Archeops	12183	0	0	0	papier		2026-12-20T00:42:41.428036+00:00	61:4 62:3 65:4 63:3 64:3 66:2 67:1 6:3 5:2 8:2 69:2 68:1 53:4 71:4 72:2 196:1 73:2 74:4 75:4 76:4 77:3 78:2
+k	Flittle	SVI 102	SVI	102	Basic	No	seite
+k	Espathra	PAR 81	PAR	81	Stage 1	No	seite
+k	Tulip	PAR 181	PAR	181	Supporter	No	seite
+d		448	Indonesia Championships 2024 – Limitless	2024-06-01	BRS-TEF	10	Muhamad Adystia Nugraha	Espathra Xatu	12184	0	0	0	papier		2026-12-20T00:42:41.428036+00:00	226:3 128:3 227:1 205:3 206:3 129:1 50:1 160:1 49:1 5:4 6:3 8:2 228:2 52:1 32:4 53:4 34:1 54:1 30:1 55:1 37:2 207:2 58:1 60:3 19:9 74:2
+d		448	Indonesia Championships 2024 – Limitless	2024-06-01	BRS-TEF	12	Cedriec	Charizard	12185	0	0	0	papier		2026-12-20T00:42:41.428036+00:00	154:2 155:2 156:2 157:3 99:2 100:2 80:1 81:1 116:1 87:1 67:1 49:1 46:1 6:4 7:3 8:2 51:1 53:4 32:4 95:3 30:2 13:1 12:1 11:1 35:1 33:1 36:1 56:1 96:1 121:1 73:1 98:7
+d		448	Indonesia Championships 2024 – Limitless	2024-06-01	BRS-TEF	13	Ilyyas Sukmadjarna	Lugia Archeops	12186	0	0	0	papier		2026-12-20T00:42:41.428036+00:00	61:3 62:3 65:4 63:4 64:3 66:1 67:1 3:1 6:3 8:3 5:2 69:1 68:1 174:1 53:4 71:4 72:2 196:1 73:1 74:4 75:4 76:3 77:3 79:2 78:1
+d		448	Indonesia Championships 2024 – Limitless	2024-06-01	BRS-TEF	14	Jonathan	Lugia Archeops	12187	0	0	0	papier		2026-12-20T00:42:41.428036+00:00	61:3 62:3 65:4 63:4 64:3 66:1 67:1 3:1 5:3 8:3 6:2 69:1 68:1 53:4 71:4 72:3 13:1 12:1 73:1 75:4 74:3 76:3 77:3 79:2 78:1
+d		448	Indonesia Championships 2024 – Limitless	2024-06-01	BRS-TEF	15	Effendy Sanjaya	Charizard	12188	0	0	0	papier		2026-12-20T00:42:41.428036+00:00	154:3 155:1 156:1 161:1 157:3 99:3 100:2 116:1 87:1 67:1 49:1 7:4 6:3 8:2 51:1 105:1 53:4 32:4 95:2 30:2 13:1 12:1 11:1 35:1 33:1 54:1 56:2 134:1 121:1 36:1 73:1 98:7
+d		448	Indonesia Championships 2024 – Limitless	2024-06-01	BRS-TEF	16	Paskalis Paskal	Roaring Moon Dudunsparce	10871	0	0	0	papier		2026-12-20T00:42:41.428036+00:00	141:4 24:3 142:3 143:3 26:1 144:4 145:4 8:1 90:1 146:4 54:4 13:4 130:3 53:2 12:1 11:1 30:1 147:4 38:2 148:1 39:9

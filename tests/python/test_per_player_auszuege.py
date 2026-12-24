@@ -80,7 +80,7 @@ def test_schluessel_ist_format_und_monat():
     assert m.meta_aus_schluessel('TEF-30C_2026-10') == 'TEF-30C'
     assert m.monat_aus_schluessel('TEF-30C_2026-10') == '2026-10'
     assert m.meta_aus_schluessel('_unsorted') == ''
-    assert m.dateiname('TEF-30C_2026-10') == 'tournament_decklists_per_player_TEF-30C_2026-10.csv'
+    assert m.dateiname('TEF-30C_2026-10') == 'tournament_decklists_per_player_TEF-30C_2026-10.txt'
 
 
 def test_aufteilen_und_zusammensetzen_sind_verlustfrei(tmp_path):
@@ -90,11 +90,11 @@ def test_aufteilen_und_zusammensetzen_sind_verlustfrei(tmp_path):
     assert m.aufteilen(ordner) == 0
     dateien = sorted(os.path.basename(p) for p in m.pfade(ordner))
     assert dateien == [
-        'tournament_decklists_per_player_TEF-30C_2026-10.csv',
-        'tournament_decklists_per_player_TEF-30C_2026-11.csv',
-        'tournament_decklists_per_player_TEF-30C_unbekannt.csv',
-        'tournament_decklists_per_player_TEF-PBL_2026-08.csv',
-        'tournament_decklists_per_player__unsorted.csv',
+        'tournament_decklists_per_player_TEF-30C_2026-10.txt',
+        'tournament_decklists_per_player_TEF-30C_2026-11.txt',
+        'tournament_decklists_per_player_TEF-30C_unbekannt.txt',
+        'tournament_decklists_per_player_TEF-PBL_2026-08.txt',
+        'tournament_decklists_per_player__unsorted.txt',
     ]
     vz = json.load(open(os.path.join(ordner, m.VERZEICHNIS), encoding='utf-8'))
     assert vz['zeilen'] == len(BEISPIEL)
@@ -104,8 +104,7 @@ def test_aufteilen_und_zusammensetzen_sind_verlustfrei(tmp_path):
         'TEF-PBL_2026-08': 1, '_unsorted': 1}
     # Jeder Auszug traegt dieselbe Kopfzeile
     for p in m.pfade(ordner):
-        with open(p, newline='', encoding='utf-8') as f:
-            assert next(csv.reader(f)) == KOPF
+        assert m.spalten_von(p) == KOPF
     ziel = str(tmp_path / 'mono.csv')
     os.remove(os.path.join(ordner, m.MONOLITH))
     assert m.zusammensetzen(ordner, ziel) == len(BEISPIEL)
@@ -163,15 +162,15 @@ def test_pfade_je_format_aus_dem_verzeichnis(tmp_path):
     _schreibe_monolith(ordner, BEISPIEL)
     assert m.aufteilen(ordner) == 0
     nur_30c = [os.path.basename(p) for p in m.pfade(ordner, meta='TEF-30C')]
-    assert nur_30c == ['tournament_decklists_per_player_TEF-30C_2026-10.csv',
-                       'tournament_decklists_per_player_TEF-30C_2026-11.csv',
-                       'tournament_decklists_per_player_TEF-30C_unbekannt.csv']
+    assert nur_30c == ['tournament_decklists_per_player_TEF-30C_2026-10.txt',
+                       'tournament_decklists_per_player_TEF-30C_2026-11.txt',
+                       'tournament_decklists_per_player_TEF-30C_unbekannt.txt']
     assert [z['tournament_id'] for z in m.zeilen(ordner, meta='TEF-PBL')] == ['0071']
     assert m.metas(ordner) == ['TEF-30C', 'TEF-PBL']
     # Eine Datei, die neben dem Verzeichnis liegt, aber nicht drinsteht, zaehlt nicht
     fremd = os.path.join(ordner, m.dateiname('TEF-30C_2026-12'))
     with open(fremd, 'w', encoding='utf-8') as f:
-        f.write(','.join(KOPF) + '\n')
+        f.write(m.KENNUNG + '\nS\t' + '\t'.join(KOPF) + '\n')
     assert fremd not in m.pfade(ordner)
 
 
@@ -228,7 +227,7 @@ def test_der_ablauf_setzt_vor_dem_scraper_zusammen_und_teilt_danach_auf(ablauf, 
     assert 0 <= zusammen < lauf < teilen, (ablauf, zusammen, lauf, teilen)
     alles = _ohne_kommentare('\n'.join(str(s.get('run', '')) for s in schritte))
     assert 'cp "data/$f" "backend/core/data/$f"' in alles or 'cp "$f" "backend/core/data/$(basename "$f")"' in alles
-    assert 'data/tournament_decklists_per_player_*.csv' in alles, 'die Auszuege werden nicht gesaet'
+    assert 'data/tournament_decklists_per_player_*.txt' in alles, 'die Auszuege werden nicht gesaet'
     # Der Monolith darf nie nach data/ kopiert werden
     for zeile in alles.splitlines():
         if 'tournament_decklists_per_player.csv' in zeile and 'data/tournament_decklists_per_player.csv' in zeile:
@@ -248,3 +247,100 @@ def test_prepare_card_data_synct_den_monolithen_nicht_mehr():
 def test_gitignore_sperrt_den_monolithen():
     text = open(os.path.join(WURZEL, '.gitignore'), encoding='utf-8').read().splitlines()
     assert 'data/tournament_decklists_per_player.csv' in text
+
+
+# ---------------------------------------------------------------------------
+# SC-78 (24.12.2026): kompakt statt CSV
+# ---------------------------------------------------------------------------
+KNIFFLIG = [
+    {**_zeile('0078', '2026-10-25', 'TEF-30C'), 'player_name': 'Müller, "Tab\tMax"'},
+    {**_zeile('0078', '2026-10-25', 'TEF-30C', name='Pfad\\n kein Umbruch'), 'player_name': 'Müller, "Tab\tMax"'},
+    {**_zeile('0078', '2026-10-25', 'TEF-30C', name='zwei\r\nZeilen'), 'count': ''},
+    _zeile('0078', '2026-10-25', 'TEF-30C'),
+    {**_zeile('0078', '2026-10-25', 'TEF-30C'), 'place': '2'},
+    _zeile('0078', '2026-10-25', 'TEF-30C'),   # dasselbe Deck noch einmal, spaeter
+]
+
+
+def test_kompakt_gibt_jede_zeile_in_derselben_reihenfolge_zurueck(tmp_path):
+    m = _modul()
+    p = str(tmp_path / m.dateiname('TEF-30C_2026-10'))
+    assert m.datei_schreiben(p, KOPF, KNIFFLIG) == len(KNIFFLIG)
+    assert m.spalten_von(p) == KOPF
+    assert list(m.zeilen_aus_datei(p)) == KNIFFLIG
+    assert m.zeilen_in_datei(p) == len(KNIFFLIG)
+    assert m.deckwerte(p, 'place') == {'1', '2'}
+
+
+def test_kompakt_verschluckt_keine_zu_lange_zeile(tmp_path):
+    m = _modul()
+    with pytest.raises(ValueError):
+        m.kompakt_schreiben(str(tmp_path / 'x.txt'), KOPF, [['a'] * (len(KOPF) + 1)])
+
+
+def test_eine_unbekannte_spalte_geht_nicht_verloren(tmp_path):
+    m = _modul()
+    kopf = KOPF + ['neu']
+    zeilen = [{**z, 'neu': str(i)} for i, z in enumerate(BEISPIEL)]
+    p = str(tmp_path / 'x.txt')
+    m.datei_schreiben(p, kopf, zeilen)
+    assert list(m.zeilen_aus_datei(p)) == zeilen
+
+
+def test_node_liest_dasselbe_wie_python(tmp_path):
+    import subprocess
+    m = _modul()
+    m.datei_schreiben(str(tmp_path / m.dateiname('TEF-30C_2026-10')), KOPF, KNIFFLIG)
+    aus = subprocess.run(
+        ['node', '-e', "const p=require('./scripts/per-player-auszuege.js');"
+         "const d=process.argv[1];const f=p.pfade(d);"
+         "console.log(JSON.stringify({z:[...p.zeilen(d," + json.dumps(KOPF) + ")],n:p.anzahlZeilen(d),csv:p.csvText(f[0])}))",
+         str(tmp_path)], cwd=WURZEL, capture_output=True, text=True, check=True)
+    r = json.loads(aus.stdout)
+    assert r['z'] == KNIFFLIG and r['n'] == len(KNIFFLIG)
+    import io
+    assert list(csv.DictReader(io.StringIO(r['csv'], newline=''))) == KNIFFLIG
+
+
+def test_umstellen_ersetzt_die_csv_und_zieht_das_verzeichnis_nach(tmp_path):
+    m = _modul()
+    ordner = str(tmp_path)
+    alt = os.path.join(ordner, 'tournament_decklists_per_player_TEF-30C_2026-10.csv')
+    m.datei_schreiben(alt, KOPF, KNIFFLIG)
+    with open(os.path.join(ordner, m.VERZEICHNIS), 'w', encoding='utf-8') as f:
+        json.dump({'auszuege': [{'schluessel': 'TEF-30C_2026-10', 'meta': 'TEF-30C',
+                                 'datei': os.path.basename(alt), 'zeilen': 6, 'bytes': 1}]}, f)
+    assert m.umstellen(ordner) == 0
+    assert not os.path.exists(alt)
+    a = m.verzeichnis_lesen(ordner)['auszuege'][0]
+    neu = os.path.join(ordner, a['datei'])
+    assert a['datei'].endswith('.txt') and a['bytes'] == os.path.getsize(neu)
+    assert list(m.zeilen(ordner)) == KNIFFLIG
+    m.entpacken(ordner, str(tmp_path / 'csv'))
+    with open(tmp_path / 'csv' / os.path.basename(alt), newline='', encoding='utf-8') as f:
+        assert list(csv.DictReader(f)) == KNIFFLIG
+
+
+def test_aufteilen_raeumt_die_alte_csv_weg(tmp_path):
+    m = _modul()
+    ordner = str(tmp_path)
+    m.datei_schreiben(os.path.join(ordner, 'tournament_decklists_per_player_TEF-PBL_2026-08.csv'), KOPF, BEISPIEL[4:5])
+    _schreibe_monolith(ordner, BEISPIEL)
+    assert m.aufteilen(ordner) == 0
+    assert not [n for n in os.listdir(ordner) if n.startswith(m.PRAEFIX + '_') and n.endswith('.csv')]
+
+
+def test_im_repo_liest_niemand_einen_auszug_als_csv():
+    """Wer `tournament_decklists_per_player_*.csv` sucht, findet seit SC-78 still nichts."""
+    import re
+    muster = re.compile(r"tournament_decklists_per_player_[^\s'\"`]*\.csv")
+    treffer = []
+    for ordner in ('scripts', 'backend', 'js', '.github/workflows'):
+        for wurzel, _, namen in os.walk(os.path.join(WURZEL, ordner)):
+            for n in namen:
+                if n.endswith(('.py', '.js', '.yml')):
+                    p = os.path.join(wurzel, n)
+                    for nr, z in enumerate(open(p, encoding='utf-8', errors='replace'), 1):
+                        if muster.search(z) and not z.lstrip().startswith(('#', '//', '*', '/*')):
+                            treffer.append(f'{os.path.relpath(p, WURZEL)}:{nr}')
+    assert treffer == [], treffer

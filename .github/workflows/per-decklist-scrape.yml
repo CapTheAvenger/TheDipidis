@@ -2,7 +2,7 @@ name: Per-Decklist Scrape
 
 # Per-decklist scraper — preserves per-(tournament × player × card)
 # resolution that the existing aggregated pipeline collapses into
-# archetype-level averages. Output: data/tournament_decklists_per_player_*.csv
+# archetype-level averages. Output: data/tournament_decklists_per_player_*.txt
 # (Auszuege je Format und Monat, SC-45).
 #
 # Three trigger modes:
@@ -36,7 +36,7 @@ on:
         type: string
         default: ''
       resume:
-        description: 'Skip tournaments already in the decklist store (tournament_decklists_per_player_*.csv)'
+        description: 'Skip tournaments already in the decklist store (tournament_decklists_per_player_*.txt)'
         type: boolean
         default: true
       max_tournaments:
@@ -168,7 +168,7 @@ jobs:
           # Puebla/Danzig bei 106,5 MiB, GitHub nimmt 100). Der Scraper
           # kennt weiter nur den Monolithen in seinem Arbeitsordner —
           # also Auszuege saeen und dort zusammensetzen.
-          for f in data/tournament_decklists_per_player_*.csv \
+          for f in data/tournament_decklists_per_player_*.txt \
                    data/tournament_decklists_per_player_verzeichnis.json; do
             cp "$f" "backend/core/data/$(basename "$f")"
           done

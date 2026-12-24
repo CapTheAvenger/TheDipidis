@@ -72,7 +72,7 @@ function liesPerPlayer() {
     const aus = [];
     const gesehen = new Set();
     for (const p of ppa.pfade(path.join(WURZEL, 'data'))) {
-        Papa.parse(fs.readFileSync(p, 'utf8').replace(/^\ufeff/, ''), {
+        Papa.parse(ppa.csvText(p), {
             header: true, skipEmptyLines: true,
             step: (r) => {
                 const z = r.data;
@@ -209,7 +209,7 @@ const ONLINE_FELD_AUS_ZEILE = (() => {
     try {
         // WZ-56: je Auszug, nicht als ein Text (Speicher, s. liesPerPlayer)
         for (const p of ppa.pfade(path.join(WURZEL, 'data'))) {
-            const zeilen = fs.readFileSync(p, 'utf8').split('\n');
+            const zeilen = ppa.csvText(p).split('\n');
             const kopf = zeilen[0].replace(/^﻿/, '').split(',');
             const iQ = kopf.indexOf('quelle');
             const iL = kopf.indexOf('limitless_tournament_id');
@@ -285,9 +285,11 @@ function ladeMotor(ersatz) {
             return Promise.resolve({
                 ok: true,
                 json: () => Promise.resolve(JSON.parse(fs.readFileSync(D(rein), 'utf8'))),
+                text: () => Promise.resolve(fs.readFileSync(D(rein), 'utf8')),
             });
         },
         getLang: () => 'de',
+        DecklistenKompakt: require(path.join(WURZEL, 'js', 'decklisten-kompakt.js')),
     };
     g.window = g;
     g.globalThis = g;

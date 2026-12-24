@@ -464,7 +464,7 @@ def drucke_ohne_kartentyp():
                      f"({anzahl}x)",
             "titelEn": f"{name} ({schluessel}) — no card type in the database "
                        f"({anzahl}x)",
-            "wo": "data/tournament_decklists_per_player_<META>_<JJJJ-MM>.csv → Spalte type",
+            "wo": "data/tournament_decklists_per_player_<META>_<JJJJ-MM>.txt → Spalte type",
             "ansicht": "deck-builder",
             "vorschlag": None,
         })

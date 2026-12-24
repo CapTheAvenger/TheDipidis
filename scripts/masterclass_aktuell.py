@@ -262,7 +262,7 @@ def beste_online(name):
 def beste_vor_ort(wuensche, turniere=None):
     """wuensche: {(deck_name_lower, meta): id}. Die VOR_ORT_LISTEN
     bestplatzierten Papier-Listen je Deck im Format, eine Zeile je Karte in
-    tournament_decklists_per_player_*.csv (Auszuege, einmal gelesen)."""
+    tournament_decklists_per_player_*.txt (Auszuege, einmal gelesen)."""
     gef = {}
     for r in ppa.quelle_zeilen(LISTEN_VOR_ORT):
         if r.get("quelle") != "papier":

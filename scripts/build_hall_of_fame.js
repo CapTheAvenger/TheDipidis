@@ -5,7 +5,7 @@
  * aeltesten, je Turnier die Archetypen nach bester Platzierung mit den drei
  * besten Listen, dazu je Archetyp eine Konsens-Liste des Metas.
  *
- * Quelle: data/tournament_decklists_per_player_<META>_<MONAT>.csv, NUR
+ * Quelle: data/tournament_decklists_per_player_<META>_<MONAT>.txt, NUR
  * Zeilen mit quelle=papier (Majors). Online-Listen gehoeren nicht hinein.
  * Die Konsens-Liste rechnet der echte Deckbau-Motor (js/deck-builder-
  * consistency.js, „Most consistent“) — in einem vm-Kontext, gefuettert mit
@@ -17,6 +17,7 @@
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
+const ppa = require('./per-player-auszuege.js');
 
 const ROOT = path.join(__dirname, '..');
 const argDaten = process.argv.indexOf('--daten');
@@ -268,7 +269,7 @@ async function main() {
         if (!a || !a.datei || !a.meta) continue;
         const datei = path.join(DATEN, a.datei);
         if (!fs.existsSync(datei)) continue;
-        const major = csvLesen(fs.readFileSync(datei, 'utf8')).filter((r) => (r.quelle || '').trim() === 'papier');
+        const major = csvLesen(ppa.csvText(datei)).filter((r) => (r.quelle || '').trim() === 'papier');
         if (!major.length) continue;
         if (!jeMeta.has(a.meta)) jeMeta.set(a.meta, []);
         jeMeta.get(a.meta).push(...major);

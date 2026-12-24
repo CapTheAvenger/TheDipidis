@@ -3,7 +3,7 @@
     "zweck": "Regeln fuer den CPU-Gegner in TCG Showdown (thedipidis.app/showdown/). Leer = allgemeine Regeln.",
     "quellen": "Aus Masterclasses (Matchup-Plaene), Hausis Rueckmeldungen nach einer Partie oder einem gemessenen A/B-Vergleich im Massentest (scripts/cpu-lernen.ts im Showdown-Repo; nur Regeln mit mindestens 5 Prozentpunkten mehr Siegen) — jede Regel nennt ihre Quelle.",
     "schema": {
-      "decks": "Archetypname -> { angreifer, bankZuerst, nichtAufBank, unterstuetzer, nieSpielen, zieleZuerst, bossNurBeiKo, quelle }",
+      "decks": "Archetypname -> { angreifer, bankZuerst, nichtAufBank, unterstuetzer, nieSpielen, zieleZuerst, bossNurBeiKo, taktik, vorzug, verteilen, handEnergieSparen, keineEnergie, quelle }",
       "matchups": "'Eigenes Deck|Gegnerdeck' -> dieselben Felder, ergaenzen die Deckregeln"
     }
   },
@@ -48,6 +48,30 @@
         "Dudunsparce"
       ],
       "quelle": "Massentest 06.11.2026 (scripts/cpu-lernen.ts, Auftrag Hausi): angreifer Mega Lopunny ex, Dudunsparce hebt die Siegquote CPU gegen CPU von 40 % auf 46.3 % (je 160 Partien gegen alle 20 Meta-Vorlagen, gleiche Startwerte, Schwelle 5 Punkte)."
+    },
+    "Sharpedo Toxtricity": {
+      "quelle": "Hausi 24.12.2026 (Chat TCG Showdown)",
+      "angreifer": [
+        "Mega Sharpedo ex"
+      ],
+      "taktik": true,
+      "verteilen": true
+    },
+    "Ogerpon Meganium Hydrapple": {
+      "quelle": "Hausi 24.12.2026 (Chat TCG Showdown)",
+      "angreifer": [
+        "Hydrapple ex",
+        "Teal Mask Ogerpon ex"
+      ],
+      "vorzug": [
+        "Hydrapple ex",
+        "Teal Mask Ogerpon ex"
+      ],
+      "keineEnergie": [
+        "Meganium"
+      ],
+      "taktik": true,
+      "handEnergieSparen": true
     }
   },
   "matchups": {}

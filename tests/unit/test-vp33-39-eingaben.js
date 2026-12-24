@@ -27,7 +27,7 @@ describe('VP-33: BO3 verliert keine Eingabe', () => {
     const BJ = lies('battle-journal.js');
     function eintrag(werte) {
         const ctx = { NO_SHOW: 'noshow', activeTab: 'x', sourceArchetype: '', Date, Math,
-            getBattleJournalActiveTab: () => 'x', getBattleJournalCurrentOwnDeck: () => '', deriveOverallResult: () => ({ turnOrder: 'first', result: 'win' }), window: {} };
+            getBattleJournalActiveTab: () => 'x', getBattleJournalCurrentOwnDeck: () => '', matchErgebnis: () => ({ turnOrder: 'first', result: 'win' }), window: {} };
         vm.createContext(ctx);
         // Der Block am Ende haengt an gespeicherten Decks; hier zaehlen nur die Felder.
         const q = schneide(BJ, 'buildBattleJournalEntry').replace(/\.\.\.\(function \(\) \{[\s\S]*?\}\)\(\)/g, '...{}');

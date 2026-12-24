@@ -1,0 +1,15 @@
+name: tmp JP-Karten holen
+on: { push: { branches: [tmp-jp-karten-holen] } }
+permissions: { contents: write }
+jobs:
+  holen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - run: |
+          pip install requests beautifulsoup4
+          python3 scripts/showdown_jp_karten.py
+          for u in $(python3 -c "import json;print(*[k['imageUrl'] for k in json.load(open('data/showdown_jp_karten.json'))['karten']])"); do echo "$(curl -s -o /dev/null -w '%{http_code} %{content_type}' -A Mozilla/5.0 "$u") $u"; sleep 0.2; done | sort | awk '{print $1,$2}' | uniq -c | tee data/bildcheck.txt
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add data/showdown_jp_karten.json data/bildcheck.txt; git commit -m "JP-Karten geholt"; git push

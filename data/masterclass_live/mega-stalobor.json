@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "erzeugt_am": "2026-12-23T03:45:17Z",
+  "erzeugt_am": "2026-12-24T03:45:24Z",
   "id": "mega-stalobor",
   "quelle": "data/ (Turnierdaten), erzeugt von scripts/masterclass_zahlen_nachziehen.py und scripts/masterclass_listen_nachziehen.py"
  },
@@ -8,11 +8,11 @@
   "deck": "mega-excadrill-ex",
   "gegner": [
    {
-    "anteil": "9,06",
+    "anteil": "8,95",
     "name": "Dragapult",
     "online": [
      200,
-     190,
+     194,
      4
     ],
     "slug": "dragapult-ex",
@@ -23,11 +23,11 @@
     ]
    },
    {
-    "anteil": "6,41",
+    "anteil": "6,37",
     "name": "Mega Rayquaza",
     "online": [
-     107,
-     121,
+     108,
+     124,
      0
     ],
     "slug": "mega-rayquaza-ex",
@@ -38,11 +38,11 @@
     ]
    },
    {
-    "anteil": "6,22",
+    "anteil": "6,17",
     "name": "Basic Box",
     "online": [
-     121,
-     134,
+     124,
+     138,
      3
     ],
     "slug": "basic-box-m",
@@ -53,11 +53,11 @@
     ]
    },
    {
-    "anteil": "4,78",
+    "anteil": "4,76",
     "name": "N's Zoroark",
     "online": [
-     123,
-     101,
+     126,
+     104,
      2
     ],
     "slug": "n-zoroark",
@@ -68,11 +68,11 @@
     ]
    },
    {
-    "anteil": "4,63",
+    "anteil": "4,61",
     "name": "Slowking",
     "online": [
-     88,
-     102,
+     91,
+     106,
      0
     ],
     "slug": "slowking-scr",
@@ -83,11 +83,11 @@
     ]
    },
    {
-    "anteil": "4,26",
+    "anteil": "4,23",
     "name": "Ogerpon Meganium Hydrapple",
     "online": [
-     63,
-     120,
+     68,
+     122,
      2
     ],
     "slug": "ogerpon-meganium-hydrapple",
@@ -98,11 +98,11 @@
     ]
    },
    {
-    "anteil": "3,40",
+    "anteil": "3,43",
     "name": "Alakazam Dudunsparce",
     "online": [
-     50,
-     88,
+     51,
+     96,
      0
     ],
     "slug": "alakazam-dudunsparce",
@@ -113,11 +113,11 @@
     ]
    },
    {
-    "anteil": "3,07",
+    "anteil": "3,06",
     "name": "Talonflame Dusknoir",
     "online": [
-     42,
-     55,
+     44,
+     56,
      2
     ],
     "slug": "talonflame-dusknoir",
@@ -128,11 +128,11 @@
     ]
    },
    {
-    "anteil": "2,48",
+    "anteil": "2,51",
     "name": "Dhelmise",
     "online": [
-     61,
-     38,
+     66,
+     40,
      1
     ],
     "slug": "dhelmise-pbl",
@@ -143,11 +143,11 @@
     ]
    },
    {
-    "anteil": "2,42",
+    "anteil": "2,44",
     "name": "Rocket's Honchkrow",
     "online": [
-     35,
-     67,
+     37,
+     69,
      0
     ],
     "slug": "rockets-honchkrow",
@@ -158,26 +158,11 @@
     ]
    },
    {
-    "anteil": "2,36",
-    "name": "Crustle",
-    "online": [
-     83,
-     24,
-     1
-    ],
-    "slug": "crustle-dri",
-    "vor_ort": [
-     87,
-     23,
-     11
-    ]
-   },
-   {
-    "anteil": "2,36",
+    "anteil": "2,42",
     "name": "Lucario Hariyama",
     "online": [
-     37,
-     80,
+     39,
+     83,
      1
     ],
     "slug": "lucario-hariyama",
@@ -188,11 +173,11 @@
     ]
    },
    {
-    "anteil": "2,35",
+    "anteil": "2,34",
     "name": "Mega Lucario",
     "online": [
-     30,
-     70,
+     31,
+     73,
      1
     ],
     "slug": "mega-lucario-ex",
@@ -203,11 +188,26 @@
     ]
    },
    {
-    "anteil": "2,04",
+    "anteil": "2,34",
+    "name": "Crustle",
+    "online": [
+     87,
+     25,
+     1
+    ],
+    "slug": "crustle-dri",
+    "vor_ort": [
+     87,
+     23,
+     11
+    ]
+   },
+   {
+    "anteil": "2,12",
     "name": "Mega Venusaur",
     "online": [
      38,
-     68,
+     69,
      1
     ],
     "slug": "mega-venusaur-ex",
@@ -218,11 +218,11 @@
     ]
    },
    {
-    "anteil": "1,97",
+    "anteil": "1,99",
     "name": "Dragapult Dudunsparce",
     "online": [
-     41,
-     43,
+     42,
+     44,
      2
     ],
     "slug": "dragapult-dudunsparce",
@@ -233,10 +233,10 @@
     ]
    },
    {
-    "anteil": "1,97",
+    "anteil": "1,99",
     "name": "Festival Lead",
     "online": [
-     50,
+     55,
      36,
      1
     ],
@@ -248,11 +248,11 @@
     ]
    },
    {
-    "anteil": "1,93",
+    "anteil": "1,97",
     "name": "Dragapult Blaziken",
     "online": [
-     34,
-     50,
+     36,
+     53,
      1
     ],
     "slug": "dragapult-blaziken",
@@ -263,7 +263,7 @@
     ]
    },
    {
-    "anteil": "1,73",
+    "anteil": "1,74",
     "name": "Greninja",
     "online": [
      34,
@@ -278,10 +278,10 @@
     ]
    },
    {
-    "anteil": "1,60",
+    "anteil": "1,58",
     "name": "Lopunny Dudunsparce",
     "online": [
-     39,
+     40,
      30,
      0
     ],
@@ -293,11 +293,11 @@
     ]
    },
    {
-    "anteil": "1,48",
+    "anteil": "1,49",
     "name": "Cynthia's Garchomp",
     "online": [
-     21,
-     37,
+     23,
+     40,
      1
     ],
     "slug": "cynthia-garchomp-ex",
@@ -308,11 +308,11 @@
     ]
    },
    {
-    "anteil": "1,43",
+    "anteil": "1,44",
     "name": "Ethan's Typhlosion",
     "online": [
-     17,
-     60,
+     18,
+     63,
      3
     ],
     "slug": "ethan-typhlosion",
@@ -323,11 +323,11 @@
     ]
    },
    {
-    "anteil": "1,38",
+    "anteil": "1,39",
     "name": "Dragapult Dusknoir",
     "online": [
-     28,
-     26,
+     29,
+     27,
      0
     ],
     "slug": "dragapult-dusknoir",
@@ -338,7 +338,7 @@
     ]
    },
    {
-    "anteil": "1,27",
+    "anteil": "1,32",
     "name": "Mega Greninja",
     "online": [
      29,
@@ -353,11 +353,11 @@
     ]
    },
    {
-    "anteil": "1,22",
+    "anteil": "1,21",
     "name": "Sharpedo Toxtricity",
     "online": [
      20,
-     23,
+     24,
      1
     ],
     "slug": "sharpedo-toxtricity",
@@ -368,11 +368,11 @@
     ]
    },
    {
-    "anteil": "0,91",
+    "anteil": "0,92",
     "name": "Toucannon",
     "online": [
      20,
-     31,
+     32,
      0
     ],
     "slug": "toucannon-pbl",
@@ -386,7 +386,7 @@
     "anteil": "0,90",
     "name": "Mega Golisopod",
     "online": [
-     17,
+     18,
      11,
      0
     ],
@@ -398,7 +398,7 @@
     ]
    },
    {
-    "anteil": "0,74",
+    "anteil": "0,73",
     "name": "Alakazam Dusknoir",
     "online": [
      8,
@@ -416,8 +416,8 @@
     "anteil": "0,72",
     "name": "Grimmsnarl Froslass",
     "online": [
-     11,
-     15,
+     12,
+     16,
      0
     ],
     "slug": "grimmsnarl-froslass",
@@ -428,10 +428,10 @@
     ]
    },
    {
-    "anteil": "0,63",
+    "anteil": "0,64",
     "name": "Beedrill",
     "online": [
-     20,
+     21,
      13,
      0
     ],
@@ -458,7 +458,7 @@
     ]
    },
    {
-    "anteil": "0,59",
+    "anteil": "0,58",
     "name": "Mega Charizard Y",
     "online": [
      7,
@@ -470,21 +470,6 @@
      3,
      3,
      0
-    ]
-   },
-   {
-    "anteil": "0,56",
-    "name": "Rocket's Mewtwo",
-    "online": [
-     17,
-     6,
-     0
-    ],
-    "slug": "rocket-mewtwo-ex",
-    "vor_ort": [
-     16,
-     2,
-     3
     ]
    },
    {
@@ -503,7 +488,37 @@
     ]
    },
    {
-    "anteil": "0,51",
+    "anteil": "0,54",
+    "name": "Rocket's Mewtwo",
+    "online": [
+     17,
+     6,
+     0
+    ],
+    "slug": "rocket-mewtwo-ex",
+    "vor_ort": [
+     16,
+     2,
+     3
+    ]
+   },
+   {
+    "anteil": "0,50",
+    "name": "Raging Bolt Ogerpon",
+    "online": [
+     15,
+     12,
+     1
+    ],
+    "slug": "raging-bolt-ogerpon",
+    "vor_ort": [
+     6,
+     4,
+     1
+    ]
+   },
+   {
+    "anteil": "0,49",
     "name": "Iron Thorns",
     "online": [
      7,
@@ -518,56 +533,11 @@
     ]
    },
    {
-    "anteil": "0,50",
-    "name": "Raging Bolt Ogerpon",
-    "online": [
-     14,
-     10,
-     1
-    ],
-    "slug": "raging-bolt-ogerpon",
-    "vor_ort": [
-     6,
-     4,
-     1
-    ]
-   },
-   {
     "anteil": "0,49",
-    "name": "Mega Malamar",
-    "online": [
-     8,
-     8,
-     0
-    ],
-    "slug": "mega-malamar-ex",
-    "vor_ort": [
-     0,
-     0,
-     0
-    ]
-   },
-   {
-    "anteil": "0,48",
-    "name": "Manectric Eelektrik",
-    "online": [
-     2,
-     14,
-     0
-    ],
-    "slug": "manectric-eelektrik",
-    "vor_ort": [
-     5,
-     3,
-     3
-    ]
-   },
-   {
-    "anteil": "0,48",
     "name": "Ogerpon Meganium Arboliva",
     "online": [
      8,
-     14,
+     15,
      0
     ],
     "slug": "ogerpon-meganium-arboliva",
@@ -578,7 +548,7 @@
     ]
    },
    {
-    "anteil": "0,47",
+    "anteil": "0,48",
     "name": "Kangaskhan Bouffalant",
     "online": [
      8,
@@ -597,7 +567,7 @@
     "name": "Ceruledge",
     "online": [
      5,
-     12,
+     13,
      1
     ],
     "slug": "ceruledge-ex",
@@ -608,11 +578,41 @@
     ]
    },
    {
-    "anteil": "0,45",
+    "anteil": "0,47",
+    "name": "Manectric Eelektrik",
+    "online": [
+     4,
+     14,
+     0
+    ],
+    "slug": "manectric-eelektrik",
+    "vor_ort": [
+     5,
+     3,
+     3
+    ]
+   },
+   {
+    "anteil": "0,47",
+    "name": "Mega Malamar",
+    "online": [
+     8,
+     8,
+     0
+    ],
+    "slug": "mega-malamar-ex",
+    "vor_ort": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "anteil": "0,44",
     "name": "Seaking Festival Lead",
     "online": [
      7,
-     17,
+     18,
      0
     ],
     "slug": "seaking-pre",
@@ -626,8 +626,8 @@
     "anteil": "0,43",
     "name": "Starmie Froslass",
     "online": [
-     9,
-     7,
+     10,
+     8,
      0
     ],
     "slug": "starmie-froslass",
@@ -638,7 +638,7 @@
     ]
    },
    {
-    "anteil": "0,42",
+    "anteil": "0,41",
     "name": "Igglybuff",
     "online": [
      8,
@@ -653,7 +653,7 @@
     ]
    },
    {
-    "anteil": "0,40",
+    "anteil": "0,39",
     "name": "Okidogi Barbaracle",
     "online": [
      6,
@@ -668,10 +668,10 @@
     ]
    },
    {
-    "anteil": "0,39",
+    "anteil": "0,38",
     "name": "Starmie Dusknoir",
     "online": [
-     11,
+     12,
      13,
      0
     ],
@@ -694,6 +694,21 @@
     "vor_ort": [
      0,
      0,
+     0
+    ]
+   },
+   {
+    "anteil": "0,35",
+    "name": "Mega Camerupt",
+    "online": [
+     5,
+     11,
+     0
+    ],
+    "slug": "mega-camerupt-ex",
+    "vor_ort": [
+     0,
+     1,
      0
     ]
    },
@@ -743,21 +758,6 @@
     ]
    },
    {
-    "anteil": "0,34",
-    "name": "Mega Camerupt",
-    "online": [
-     4,
-     11,
-     0
-    ],
-    "slug": "mega-camerupt-ex",
-    "vor_ort": [
-     0,
-     1,
-     0
-    ]
-   },
-   {
     "anteil": "0,33",
     "name": "Cinccino",
     "online": [
@@ -773,10 +773,10 @@
     ]
    },
    {
-    "anteil": "0,31",
+    "anteil": "0,30",
     "name": "Hop's Trevenant",
     "online": [
-     3,
+     4,
      8,
      0
     ],
@@ -785,6 +785,21 @@
      2,
      4,
      2
+    ]
+   },
+   {
+    "anteil": "0,25",
+    "name": "Metagross",
+    "online": [
+     5,
+     15,
+     0
+    ],
+    "slug": "metagross-cri",
+    "vor_ort": [
+     0,
+     0,
+     0
     ]
    },
    {
@@ -799,21 +814,6 @@
     "vor_ort": [
      1,
      1,
-     0
-    ]
-   },
-   {
-    "anteil": "0,24",
-    "name": "Metagross",
-    "online": [
-     5,
-     14,
-     0
-    ],
-    "slug": "metagross-cri",
-    "vor_ort": [
-     0,
-     0,
      0
     ]
    },
@@ -836,8 +836,8 @@
     "anteil": "0,22",
     "name": "Iono's Bellibolt",
     "online": [
-     3,
-     1,
+     4,
+     2,
      0
     ],
     "slug": "iono-bellibolt",
@@ -863,41 +863,11 @@
     ]
    },
    {
-    "anteil": "0,19",
-    "name": "Joltik Box",
-    "online": [
-     1,
-     4,
-     0
-    ],
-    "slug": "joltik-box",
-    "vor_ort": [
-     0,
-     2,
-     0
-    ]
-   },
-   {
-    "anteil": "0,19",
-    "name": "Mega Darkrai",
-    "online": [
-     5,
-     5,
-     0
-    ],
-    "slug": "mega-darkrai-ex",
-    "vor_ort": [
-     0,
-     0,
-     0
-    ]
-   },
-   {
     "anteil": "0,18",
     "name": "Flareon Noctowl",
     "online": [
      4,
-     2,
+     3,
      0
     ],
     "slug": "flareon-noctowl",
@@ -905,21 +875,6 @@
      0,
      1,
      1
-    ]
-   },
-   {
-    "anteil": "0,18",
-    "name": "Hop's Zacian",
-    "online": [
-     3,
-     2,
-     0
-    ],
-    "slug": "hop-zacian",
-    "vor_ort": [
-     0,
-     1,
-     0
     ]
    },
    {
@@ -938,6 +893,51 @@
     ]
    },
    {
+    "anteil": "0,18",
+    "name": "Joltik Box",
+    "online": [
+     1,
+     4,
+     0
+    ],
+    "slug": "joltik-box",
+    "vor_ort": [
+     0,
+     2,
+     0
+    ]
+   },
+   {
+    "anteil": "0,18",
+    "name": "Mega Darkrai",
+    "online": [
+     5,
+     5,
+     0
+    ],
+    "slug": "mega-darkrai-ex",
+    "vor_ort": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "anteil": "0,17",
+    "name": "Hop's Zacian",
+    "online": [
+     3,
+     2,
+     0
+    ],
+    "slug": "hop-zacian",
+    "vor_ort": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
     "anteil": "0,17",
     "name": "Mega Absol Box",
     "online": [
@@ -948,6 +948,21 @@
     "slug": "mega-absol-box",
     "vor_ort": [
      0,
+     0,
+     0
+    ]
+   },
+   {
+    "anteil": "0,17",
+    "name": "Mega Abomasnow",
+    "online": [
+     4,
+     2,
+     0
+    ],
+    "slug": "mega-abomasnow-ex",
+    "vor_ort": [
+     1,
      0,
      0
     ]
@@ -969,25 +984,10 @@
    },
    {
     "anteil": "0,16",
-    "name": "Mega Manectric",
-    "online": [
-     4,
-     0,
-     0
-    ],
-    "slug": "mega-manectric-ex-meg",
-    "vor_ort": [
-     0,
-     0,
-     0
-    ]
-   },
-   {
-    "anteil": "0,16",
     "name": "Doublade",
     "online": [
      3,
-     8,
+     9,
      0
     ],
     "slug": "doublade-por",
@@ -999,30 +999,15 @@
    },
    {
     "anteil": "0,16",
-    "name": "Mega Abomasnow",
+    "name": "Mega Manectric",
     "online": [
-     3,
-     2,
-     0
-    ],
-    "slug": "mega-abomasnow-ex",
-    "vor_ort": [
-     1,
+     4,
      0,
      0
-    ]
-   },
-   {
-    "anteil": "0,14",
-    "name": "Mega Froslass",
-    "online": [
-     2,
-     1,
-     0
     ],
-    "slug": "mega-froslass-ex",
+    "slug": "mega-manectric-ex-meg",
     "vor_ort": [
-     4,
+     0,
      0,
      0
     ]
@@ -1043,16 +1028,16 @@
     ]
    },
    {
-    "anteil": "0,13",
-    "name": "Palafin",
+    "anteil": "0,14",
+    "name": "Mega Froslass",
     "online": [
      2,
-     3,
+     1,
      0
     ],
-    "slug": "palafin-ex",
+    "slug": "mega-froslass-ex",
     "vor_ort": [
-     0,
+     4,
      0,
      0
     ]
@@ -1061,7 +1046,7 @@
     "anteil": "0,13",
     "name": "Decidueye",
     "online": [
-     4,
+     5,
      1,
      0
     ],
@@ -1074,43 +1059,13 @@
    },
    {
     "anteil": "0,13",
-    "name": "Mega Lopunny",
+    "name": "Palafin",
     "online": [
-     4,
      2,
-     0
-    ],
-    "slug": "mega-lopunny-ex",
-    "vor_ort": [
-     1,
-     0,
-     0
-    ]
-   },
-   {
-    "anteil": "0,12",
-    "name": "Froslass Dudunsparce",
-    "online": [
-     1,
      3,
      0
     ],
-    "slug": "mega-froslass-dudunsparce",
-    "vor_ort": [
-     0,
-     0,
-     1
-    ]
-   },
-   {
-    "anteil": "0,12",
-    "name": "Ogerpon Meganium",
-    "online": [
-     2,
-     1,
-     0
-    ],
-    "slug": "ogerpon-meganium",
+    "slug": "palafin-ex",
     "vor_ort": [
      0,
      0,
@@ -1134,13 +1089,43 @@
    },
    {
     "anteil": "0,12",
-    "name": "Yanmega",
+    "name": "Froslass Dudunsparce",
     "online": [
-     2,
+     3,
      3,
      0
     ],
-    "slug": "yanmega-ex",
+    "slug": "mega-froslass-dudunsparce",
+    "vor_ort": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "anteil": "0,12",
+    "name": "Mega Lopunny",
+    "online": [
+     4,
+     2,
+     0
+    ],
+    "slug": "mega-lopunny-ex",
+    "vor_ort": [
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "anteil": "0,12",
+    "name": "Ogerpon Meganium",
+    "online": [
+     2,
+     1,
+     0
+    ],
+    "slug": "ogerpon-meganium",
     "vor_ort": [
      0,
      0,
@@ -1148,7 +1133,7 @@
     ]
    },
    {
-    "anteil": "0,11",
+    "anteil": "0,12",
     "name": "Toxtricity",
     "online": [
      2,
@@ -1156,6 +1141,21 @@
      0
     ],
     "slug": "toxtricity-pfl",
+    "vor_ort": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "anteil": "0,12",
+    "name": "Yanmega",
+    "online": [
+     2,
+     3,
+     0
+    ],
+    "slug": "yanmega-ex",
     "vor_ort": [
      0,
      0,
@@ -1239,6 +1239,21 @@
    },
    {
     "anteil": "0,08",
+    "name": "Archaludon Dudunsparce",
+    "online": [
+     1,
+     2,
+     0
+    ],
+    "slug": "archaludon-dudunsparce",
+    "vor_ort": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "anteil": "0,08",
     "name": "Slaking",
     "online": [
      4,
@@ -1269,6 +1284,21 @@
    },
    {
     "anteil": "0,07",
+    "name": "Dragapult Froslass",
+    "online": [
+     2,
+     1,
+     0
+    ],
+    "slug": "dragapult-froslass",
+    "vor_ort": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "anteil": "0,07",
     "name": "Dragapult Iron Thorns",
     "online": [
      2,
@@ -1284,21 +1314,6 @@
    },
    {
     "anteil": "0,06",
-    "name": "Archaludon Dudunsparce",
-    "online": [
-     1,
-     2,
-     0
-    ],
-    "slug": "archaludon-dudunsparce",
-    "vor_ort": [
-     0,
-     1,
-     0
-    ]
-   },
-   {
-    "anteil": "0,06",
     "name": "Eelektrik",
     "online": [
      0,
@@ -1309,21 +1324,6 @@
     "vor_ort": [
      1,
      1,
-     0
-    ]
-   },
-   {
-    "anteil": "0,06",
-    "name": "Dragapult Froslass",
-    "online": [
-     1,
-     1,
-     0
-    ],
-    "slug": "dragapult-froslass",
-    "vor_ort": [
-     0,
-     0,
      0
     ]
    },
@@ -1651,6 +1651,21 @@
      0
     ],
     "slug": "relicanth-pbl",
+    "vor_ort": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "anteil": "0,01",
+    "name": "Rocket's Porygon-Z",
+    "online": [
+     0,
+     1,
+     0
+    ],
+    "slug": "rocket-porygon-z",
     "vor_ort": [
      0,
      0,
@@ -2088,26 +2103,26 @@
    "anteil": "4,54",
    "anteil14": "6,22",
    "bilanz": [
-    1970,
-    2323,
+    2035,
+    2396,
     34
    ],
-   "bis": "22.12.2026",
+   "bis": "23.12.2026",
    "fenster14": "08.12.–22.12.2026",
    "format": "TEF–DLR",
-   "kurz_anteil": "4,84",
+   "kurz_anteil": "4,55",
    "kurz_bilanz": [
-    393,
-    490,
+    394,
+    467,
     7
    ],
-   "kurz_listen": 183,
-   "kurz_turniere": 24,
-   "kurz_von": "16.12.2026",
-   "listen": 858,
+   "kurz_listen": 169,
+   "kurz_turniere": 23,
+   "kurz_von": "17.12.2026",
+   "listen": 883,
    "seit": "06.11.2026",
    "trend14": "1,88",
-   "turniere": 117
+   "turniere": 121
   },
   "vor_ort": {
    "format": "TEF–DLR",
@@ -2350,7 +2365,7 @@
    "majors-satz": "sind die letzten Majors (IC São Paulo, Stuttgart und Las Vegas), schon im laufenden Format.",
    "majors-turniere": "81, 82 und 83",
    "stand-online-davor": "2026-11-09",
-   "stand-online-jetzt": "2026-12-23"
+   "stand-online-jetzt": "2026-12-24"
   },
   "zellen": {
    "alakazam-dudunsparce": {
@@ -2362,9 +2377,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "36,2 % Win % nach Matchpunkten, aus 138 Matches, Bilanz 50–88–0 (W–L–T)",
-     "36,2 %",
-     "<i>(138)</i>"
+     "34,7 % Win % nach Matchpunkten, aus 147 Matches, Bilanz 51–96–0 (W–L–T)",
+     "34,7 %",
+     "<i>(147)</i>"
     ],
     "majors": [
      "mcl-wrz",
@@ -2474,9 +2489,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "47,3 % Win % nach Matchpunkten, aus 258 Matches, Bilanz 121–134–3 (W–L–T)",
-     "47,3 %",
-     "<i>(258)</i>"
+     "47,2 % Win % nach Matchpunkten, aus 265 Matches, Bilanz 124–138–3 (W–L–T)",
+     "47,2 %",
+     "<i>(265)</i>"
     ],
     "majors": [
      "mcl-wrz",
@@ -2494,9 +2509,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "60,6 % Win % nach Matchpunkten, aus 33 Matches, Bilanz 20–13–0 (W–L–T)",
-     "60,6 %",
-     "<i>(33)</i>"
+     "61,8 % Win % nach Matchpunkten, aus 34 Matches, Bilanz 21–13–0 (W–L–T)",
+     "61,8 %",
+     "<i>(34)</i>"
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
@@ -2558,9 +2573,9 @@
     ],
     "jetzt": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 5–12–1 (W–L–T) aus 18 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 5.6 Punkte.",
-     "5–12–1",
-     "<i>(18)</i>"
+     "Bilanz 5–13–1 (W–L–T) aus 19 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 5.3 Punkte.",
+     "5–13–1",
+     "<i>(19)</i>"
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
@@ -2606,9 +2621,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "77,2 % Win % nach Matchpunkten, aus 108 Matches, Bilanz 83–24–1 (W–L–T)",
-     "77,2 %",
-     "<i>(108)</i>"
+     "77,3 % Win % nach Matchpunkten, aus 113 Matches, Bilanz 87–25–1 (W–L–T)",
+     "77,3 %",
+     "<i>(113)</i>"
     ],
     "majors": [
      "mcl-wrz",
@@ -2626,9 +2641,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "36,2 % Win % nach Matchpunkten, aus 59 Matches, Bilanz 21–37–1 (W–L–T)",
-     "36,2 %",
-     "<i>(59)</i>"
+     "36,5 % Win % nach Matchpunkten, aus 64 Matches, Bilanz 23–40–1 (W–L–T)",
+     "36,5 %",
+     "<i>(64)</i>"
     ],
     "majors": [
      "mcl-wrz",
@@ -2646,9 +2661,9 @@
     ],
     "jetzt": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 4–1–0 (W–L–T) aus 5 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 20.0 Punkte.",
-     "4–1–0",
-     "<i>(5)</i>"
+     "Bilanz 5–1–0 (W–L–T) aus 6 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 16.7 Punkte.",
+     "5–1–0",
+     "<i>(6)</i>"
     ]
    },
    "dhelmise-pbl": {
@@ -2660,9 +2675,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "61,3 % Win % nach Matchpunkten, aus 100 Matches, Bilanz 61–38–1 (W–L–T)",
-     "61,3 %",
-     "<i>(100)</i>"
+     "62,0 % Win % nach Matchpunkten, aus 107 Matches, Bilanz 66–40–1 (W–L–T)",
+     "62,0 %",
+     "<i>(107)</i>"
     ],
     "majors": [
      "mcl-wrz",
@@ -2694,9 +2709,9 @@
     ],
     "jetzt": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 3–8–0 (W–L–T) aus 11 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 9.1 Punkte.",
-     "3–8–0",
-     "<i>(11)</i>"
+     "Bilanz 3–9–0 (W–L–T) aus 12 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 8.3 Punkte.",
+     "3–9–0",
+     "<i>(12)</i>"
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
@@ -2722,9 +2737,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "40,4 % Win % nach Matchpunkten, aus 85 Matches, Bilanz 34–50–1 (W–L–T)",
+     "40,4 % Win % nach Matchpunkten, aus 90 Matches, Bilanz 36–53–1 (W–L–T)",
      "40,4 %",
-     "<i>(85)</i>"
+     "<i>(90)</i>"
     ],
     "majors": [
      "mcl-wrz",
@@ -2742,9 +2757,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "48,4 % Win % nach Matchpunkten, aus 86 Matches, Bilanz 41–43–2 (W–L–T)",
-     "48,4 %",
-     "<i>(86)</i>"
+     "48,5 % Win % nach Matchpunkten, aus 88 Matches, Bilanz 42–44–2 (W–L–T)",
+     "48,5 %",
+     "<i>(88)</i>"
     ],
     "majors": [
      "mcl-wrz",
@@ -2762,9 +2777,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "51,9 % Win % nach Matchpunkten, aus 54 Matches, Bilanz 28–26–0 (W–L–T)",
-     "51,9 %",
-     "<i>(54)</i>"
+     "51,8 % Win % nach Matchpunkten, aus 56 Matches, Bilanz 29–27–0 (W–L–T)",
+     "51,8 %",
+     "<i>(56)</i>"
     ],
     "majors": [
      "mcl-wrz",
@@ -2782,9 +2797,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "51,1 % Win % nach Matchpunkten, aus 394 Matches, Bilanz 200–190–4 (W–L–T)",
-     "51,1 %",
-     "<i>(394)</i>"
+     "50,6 % Win % nach Matchpunkten, aus 398 Matches, Bilanz 200–194–4 (W–L–T)",
+     "50,6 %",
+     "<i>(398)</i>"
     ],
     "majors": [
      "mcl-wrz",
@@ -2802,9 +2817,9 @@
     ],
     "jetzt": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 1–1–0 (W–L–T) aus 2 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 50.0 Punkte.",
-     "1–1–0",
-     "<i>(2)</i>"
+     "Bilanz 2–1–0 (W–L–T) aus 3 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 33.3 Punkte.",
+     "2–1–0",
+     "<i>(3)</i>"
     ]
    },
    "dragapult-iron-thorns": {
@@ -2888,9 +2903,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "22,5 % Win % nach Matchpunkten, aus 80 Matches, Bilanz 17–60–3 (W–L–T)",
-     "22,5 %",
-     "<i>(80)</i>"
+     "22,6 % Win % nach Matchpunkten, aus 84 Matches, Bilanz 18–63–3 (W–L–T)",
+     "22,6 %",
+     "<i>(84)</i>"
     ],
     "majors": [
      "mcl-wrz",
@@ -2908,9 +2923,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "57,9 % Win % nach Matchpunkten, aus 87 Matches, Bilanz 50–36–1 (W–L–T)",
-     "57,9 %",
-     "<i>(87)</i>"
+     "60,1 % Win % nach Matchpunkten, aus 92 Matches, Bilanz 55–36–1 (W–L–T)",
+     "60,1 %",
+     "<i>(92)</i>"
     ],
     "majors": [
      "mcl-wrz",
@@ -2948,9 +2963,9 @@
     ],
     "jetzt": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 4–2–0 (W–L–T) aus 6 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 16.7 Punkte.",
-     "4–2–0",
-     "<i>(6)</i>"
+     "Bilanz 4–3–0 (W–L–T) aus 7 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 14.3 Punkte.",
+     "4–3–0",
+     "<i>(7)</i>"
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
@@ -3030,9 +3045,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "42,3 % Win % nach Matchpunkten, aus 26 Matches, Bilanz 11–15–0 (W–L–T)",
-     "42,3 %",
-     "<i>(26)</i>"
+     "42,9 % Win % nach Matchpunkten, aus 28 Matches, Bilanz 12–16–0 (W–L–T)",
+     "42,9 %",
+     "<i>(28)</i>"
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
@@ -3070,9 +3085,9 @@
     ],
     "jetzt": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 3–8–0 (W–L–T) aus 11 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 9.1 Punkte.",
-     "3–8–0",
-     "<i>(11)</i>"
+     "Bilanz 4–8–0 (W–L–T) aus 12 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 8.3 Punkte.",
+     "4–8–0",
+     "<i>(12)</i>"
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
@@ -3124,9 +3139,9 @@
     ],
     "jetzt": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 3–1–0 (W–L–T) aus 4 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 25.0 Punkte.",
-     "3–1–0",
-     "<i>(4)</i>"
+     "Bilanz 4–2–0 (W–L–T) aus 6 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 16.7 Punkte.",
+     "4–2–0",
+     "<i>(6)</i>"
     ]
    },
    "iron-thorns-ex": {
@@ -3214,9 +3229,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "56,5 % Win % nach Matchpunkten, aus 69 Matches, Bilanz 39–30–0 (W–L–T)",
-     "56,5 %",
-     "<i>(69)</i>"
+     "57,1 % Win % nach Matchpunkten, aus 70 Matches, Bilanz 40–30–0 (W–L–T)",
+     "57,1 %",
+     "<i>(70)</i>"
     ],
     "majors": [
      "mcl-wrz",
@@ -3254,9 +3269,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "31,6 % Win % nach Matchpunkten, aus 118 Matches, Bilanz 37–80–1 (W–L–T)",
-     "31,6 %",
-     "<i>(118)</i>"
+     "32,0 % Win % nach Matchpunkten, aus 123 Matches, Bilanz 39–83–1 (W–L–T)",
+     "32,0 %",
+     "<i>(123)</i>"
     ],
     "majors": [
      "mcl-wrz",
@@ -3302,9 +3317,9 @@
     ],
     "jetzt": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 2–14–0 (W–L–T) aus 16 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 6.2 Punkte.",
-     "2–14–0",
-     "<i>(16)</i>"
+     "Bilanz 4–14–0 (W–L–T) aus 18 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 5.6 Punkte.",
+     "4–14–0",
+     "<i>(18)</i>"
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
@@ -3336,9 +3351,9 @@
     ],
     "jetzt": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 3–2–0 (W–L–T) aus 5 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 20.0 Punkte.",
-     "3–2–0",
-     "<i>(5)</i>"
+     "Bilanz 4–2–0 (W–L–T) aus 6 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 16.7 Punkte.",
+     "4–2–0",
+     "<i>(6)</i>"
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
@@ -3390,9 +3405,9 @@
     ],
     "jetzt": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 4–11–0 (W–L–T) aus 15 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 6.7 Punkte.",
-     "4–11–0",
-     "<i>(15)</i>"
+     "Bilanz 5–11–0 (W–L–T) aus 16 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 6.2 Punkte.",
+     "5–11–0",
+     "<i>(16)</i>"
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
@@ -3506,9 +3521,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "48,2 % Win % nach Matchpunkten, aus 236 Matches, Bilanz 113–121–2 (W–L–T)",
+     "48,2 % Win % nach Matchpunkten, aus 242 Matches, Bilanz 116–124–2 (W–L–T)",
      "48,2 %",
-     "<i>(236)</i>"
+     "<i>(242)</i>"
     ],
     "majors": [
      "mcl-wrz",
@@ -3540,9 +3555,9 @@
     ],
     "jetzt": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 1–3–0 (W–L–T) aus 4 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 25.0 Punkte.",
-     "1–3–0",
-     "<i>(4)</i>"
+     "Bilanz 3–3–0 (W–L–T) aus 6 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 16.7 Punkte.",
+     "3–3–0",
+     "<i>(6)</i>"
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
@@ -3588,9 +3603,9 @@
    "mega-golisopod-ex": {
     "jetzt": [
      "mcl-wrz",
-     "60,7 % Win % nach Matchpunkten, aus 28 Matches, Bilanz 17–11–0 (W–L–T)",
-     "60,7 %",
-     "<i>(28)</i>"
+     "62,1 % Win % nach Matchpunkten, aus 29 Matches, Bilanz 18–11–0 (W–L–T)",
+     "62,1 %",
+     "<i>(29)</i>"
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
@@ -3648,9 +3663,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "30,0 % Win % nach Matchpunkten, aus 101 Matches, Bilanz 30–70–1 (W–L–T)",
-     "30,0 %",
-     "<i>(101)</i>"
+     "29,8 % Win % nach Matchpunkten, aus 105 Matches, Bilanz 31–73–1 (W–L–T)",
+     "29,8 %",
+     "<i>(105)</i>"
     ],
     "majors": [
      "mcl-wrz",
@@ -3678,9 +3693,9 @@
    "mega-rayquaza-ex": {
     "jetzt": [
      "mcl-wrz",
-     "46,9 % Win % nach Matchpunkten, aus 228 Matches, Bilanz 107–121–0 (W–L–T)",
-     "46,9 %",
-     "<i>(228)</i>"
+     "46,6 % Win % nach Matchpunkten, aus 232 Matches, Bilanz 108–124–0 (W–L–T)",
+     "46,6 %",
+     "<i>(232)</i>"
     ],
     "majors": [
      "mcl-wrz",
@@ -3726,9 +3741,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "35,8 % Win % nach Matchpunkten, aus 107 Matches, Bilanz 38–68–1 (W–L–T)",
-     "35,8 %",
-     "<i>(107)</i>"
+     "35,5 % Win % nach Matchpunkten, aus 108 Matches, Bilanz 38–69–1 (W–L–T)",
+     "35,5 %",
+     "<i>(108)</i>"
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
@@ -3759,10 +3774,10 @@
    },
    "metagross-cri": {
     "jetzt": [
-     "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 5–14–0 (W–L–T) aus 19 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 5.3 Punkte.",
-     "5–14–0",
-     "<i>(19)</i>"
+     "mcl-wrz",
+     "25,0 % Win % nach Matchpunkten, aus 20 Matches, Bilanz 5–15–0 (W–L–T)",
+     "25,0 %",
+     "<i>(20)</i>"
     ]
    },
    "mew-ex-30c": {
@@ -3814,9 +3829,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "54,7 % Win % nach Matchpunkten, aus 226 Matches, Bilanz 123–101–2 (W–L–T)",
-     "54,7 %",
-     "<i>(226)</i>"
+     "54,6 % Win % nach Matchpunkten, aus 232 Matches, Bilanz 126–104–2 (W–L–T)",
+     "54,6 %",
+     "<i>(232)</i>"
     ],
     "majors": [
      "mcl-wrz",
@@ -3848,9 +3863,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "36,4 % Win % nach Matchpunkten, aus 22 Matches, Bilanz 8–14–0 (W–L–T)",
-     "36,4 %",
-     "<i>(22)</i>"
+     "34,8 % Win % nach Matchpunkten, aus 23 Matches, Bilanz 8–15–0 (W–L–T)",
+     "34,8 %",
+     "<i>(23)</i>"
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
@@ -3868,9 +3883,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "34,4 % Win % nach Matchpunkten, aus 185 Matches, Bilanz 63–120–2 (W–L–T)",
-     "34,4 %",
-     "<i>(185)</i>"
+     "35,8 % Win % nach Matchpunkten, aus 192 Matches, Bilanz 68–122–2 (W–L–T)",
+     "35,8 %",
+     "<i>(192)</i>"
     ],
     "majors": [
      "mcl-wrz",
@@ -3946,9 +3961,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "57,3 % Win % nach Matchpunkten, aus 25 Matches, Bilanz 14–10–1 (W–L–T)",
-     "57,3 %",
-     "<i>(25)</i>"
+     "54,8 % Win % nach Matchpunkten, aus 28 Matches, Bilanz 15–12–1 (W–L–T)",
+     "54,8 %",
+     "<i>(28)</i>"
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
@@ -3993,6 +4008,14 @@
      "<i>(21)</i>"
     ]
    },
+   "rocket-porygon-z": {
+    "jetzt": [
+     "mcl-wrz mcl-wrz-duenn",
+     "Bilanz 0–1–0 (W–L–T) aus 1 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 100.0 Punkte.",
+     "0–1–0",
+     "<i>(1)</i>"
+    ]
+   },
    "rocket-spidops": {
     "davor": [
      "mcl-wrz mcl-wrz-duenn",
@@ -4022,9 +4045,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "34,3 % Win % nach Matchpunkten, aus 102 Matches, Bilanz 35–67–0 (W–L–T)",
-     "34,3 %",
-     "<i>(102)</i>"
+     "34,9 % Win % nach Matchpunkten, aus 106 Matches, Bilanz 37–69–0 (W–L–T)",
+     "34,9 %",
+     "<i>(106)</i>"
     ],
     "majors": [
      "mcl-wrz",
@@ -4050,9 +4073,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "29,2 % Win % nach Matchpunkten, aus 24 Matches, Bilanz 7–17–0 (W–L–T)",
-     "29,2 %",
-     "<i>(24)</i>"
+     "28,0 % Win % nach Matchpunkten, aus 25 Matches, Bilanz 7–18–0 (W–L–T)",
+     "28,0 %",
+     "<i>(25)</i>"
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
@@ -4070,9 +4093,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "46,2 % Win % nach Matchpunkten, aus 44 Matches, Bilanz 20–23–1 (W–L–T)",
-     "46,2 %",
-     "<i>(44)</i>"
+     "45,2 % Win % nach Matchpunkten, aus 45 Matches, Bilanz 20–24–1 (W–L–T)",
+     "45,2 %",
+     "<i>(45)</i>"
     ],
     "majors": [
      "mcl-wrz",
@@ -4112,9 +4135,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "46,3 % Win % nach Matchpunkten, aus 190 Matches, Bilanz 88–102–0 (W–L–T)",
-     "46,3 %",
-     "<i>(190)</i>"
+     "46,2 % Win % nach Matchpunkten, aus 197 Matches, Bilanz 91–106–0 (W–L–T)",
+     "46,2 %",
+     "<i>(197)</i>"
     ],
     "majors": [
      "mcl-wrz",
@@ -4132,9 +4155,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "45,8 % Win % nach Matchpunkten, aus 24 Matches, Bilanz 11–13–0 (W–L–T)",
-     "45,8 %",
-     "<i>(24)</i>"
+     "48,0 % Win % nach Matchpunkten, aus 25 Matches, Bilanz 12–13–0 (W–L–T)",
+     "48,0 %",
+     "<i>(25)</i>"
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
@@ -4152,9 +4175,9 @@
     ],
     "jetzt": [
      "mcl-wrz mcl-wrz-duenn",
-     "Bilanz 9–7–0 (W–L–T) aus 16 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 6.2 Punkte.",
-     "9–7–0",
-     "<i>(16)</i>"
+     "Bilanz 10–8–0 (W–L–T) aus 18 Matches. Unter 20 Matches steht hier keine Quote — ein einzelnes Match verschiebt sie um 5.6 Punkte.",
+     "10–8–0",
+     "<i>(18)</i>"
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",
@@ -4186,9 +4209,9 @@
    "talonflame-dusknoir": {
     "jetzt": [
      "mcl-wrz",
-     "43,1 % Win % nach Matchpunkten, aus 99 Matches, Bilanz 42–55–2 (W–L–T)",
-     "43,1 %",
-     "<i>(99)</i>"
+     "43,8 % Win % nach Matchpunkten, aus 102 Matches, Bilanz 44–56–2 (W–L–T)",
+     "43,8 %",
+     "<i>(102)</i>"
     ],
     "majors": [
      "mcl-wrz",
@@ -4236,9 +4259,9 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "39,2 % Win % nach Matchpunkten, aus 51 Matches, Bilanz 20–31–0 (W–L–T)",
-     "39,2 %",
-     "<i>(51)</i>"
+     "38,5 % Win % nach Matchpunkten, aus 52 Matches, Bilanz 20–32–0 (W–L–T)",
+     "38,5 %",
+     "<i>(52)</i>"
     ],
     "majors": [
      "mcl-wrz mcl-wrz-duenn",

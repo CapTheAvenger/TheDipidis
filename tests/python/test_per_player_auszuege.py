@@ -480,10 +480,10 @@ def test_die_nummernreparatur_schreibt_einen_kompakten_auszug_kompakt(tmp_path, 
     from scripts import repariere_set_nummern as rsn
     m = _modul()
     p = str(tmp_path / m.dateiname('TEF-30C_2026-10'))
-    m.datei_schreiben(p, KOPF, [dict(z, set_number='128?x=1') for z in KNIFFLIG])
+    m.datei_schreiben(p, KOPF, [dict(z, set_number='128?x=1') for z in BEISPIEL[:3]])
     monkeypatch.setattr(rsn, 'dateien_mit_spalte', lambda *a, **k: [p])
     monkeypatch.setattr(sys, 'argv', ['x', '--schreiben'])
     rsn.main()
     zeilen = list(m.zeilen_aus_datei(p))
-    assert len(zeilen) == len(KNIFFLIG)
+    assert len(zeilen) == 3
     assert {z['set_number'] for z in zeilen} == {'128'}

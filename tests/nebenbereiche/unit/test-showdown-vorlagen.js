@@ -206,3 +206,34 @@ describe('Spielserver fuer „Mit Kumpel“ (data/showdown_server.json)', () => 
         assert.match(d.url, /^https:\/\/[a-z0-9.-]+$/);
     });
 });
+
+/* Hausi 24.12.2026: „es soll nur eine Fassung geben und nicht zwei verschiedene." */
+describe('TCG Showdown: genau eine Fassung unter /showdown/', () => {
+    function builds(ordner) {
+        const treffer = [];
+        (function gehe(o) {
+            for (const e of fs.readdirSync(o, { withFileTypes: true })) {
+                const p = path.join(o, e.name);
+                if (e.isDirectory()) gehe(p);
+                else if (e.name === 'index.html' && /<script[^>]+src=/.test(fs.readFileSync(p, 'utf8'))) treffer.push(path.relative(ordner, p));
+            }
+        })(ordner);
+        return treffer;
+    }
+    it('nur showdown/index.html laedt eine App; /showdown/neu/ leitet samt Raum-Link weiter', () => {
+        assert.deepEqual(builds(path.join(ROOT, 'showdown')), ['index.html']);
+        const m = /<script>([\s\S]*?)<\/script>/.exec(fs.readFileSync(path.join(ROOT, 'showdown', 'neu', 'index.html'), 'utf8'));
+        let ziel = '';
+        new Function('location', m[1])({ search: '', hash: '#match=0123456789ab', replace: (z) => { ziel = z; } });
+        assert.equal(ziel, '/showdown/#match=0123456789ab');
+    });
+    it('VERFAELSCHUNG: ein zweiter Build faellt auf', () => {
+        const os = require('node:os');
+        const t = fs.mkdtempSync(path.join(os.tmpdir(), 'showdown-'));
+        try {
+            fs.mkdirSync(path.join(t, 'neu'));
+            for (const o of ['', 'neu']) fs.writeFileSync(path.join(t, o, 'index.html'), '<script type="module" src="/x.js"></script>');
+            assert.equal(builds(t).length, 2);
+        } finally { fs.rmSync(t, { recursive: true, force: true }); }
+    });
+});

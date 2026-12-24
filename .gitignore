@@ -142,7 +142,7 @@ backend/core/data/
 
 # Die Listen der Post-Seite entstehen beim Deploy, nicht im Repo
 # (26.09.2026). .github/workflows/deploy-pages.yml baut sie aus
-# den Auszuegen data/tournament_decklists_per_player_*.csv nach _site/data/. Sie hier zu
+# den Auszuegen data/tournament_decklists_per_player_*.txt nach _site/data/. Sie hier zu
 # fuehren hiesse: bei jedem Scrape eine halbe Megabyte neu in die
 # Geschichte, und ein „letzte 7 Tage", das bis zum naechsten Commit
 # altert. Lokal darf sie liegen — fuer die Abnahme im Browser.

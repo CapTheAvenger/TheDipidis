@@ -83,9 +83,8 @@
      data/format_window.json, 54 MB statt 99,5 gemessen am 04.11.). Alte
      Formate gingen schon vorher nicht in den Bau ein: build() wirft sie
      ueber opts.minDate (in_person_legal_date) heraus. Gibt es fuer das
-     Format noch keinen Auszug (Rotation), werden alle geladen — dann
-     greift wie bisher das Formattor. */
-  const DATA_URL = 'data/tournament_decklists_per_player_<META>_<JJJJ-MM>.csv';
+     Format noch keinen Auszug (Rotation), gilt das Vorformat (SC-57). */
+  const DATA_URL = 'data/tournament_decklists_per_player_<META>_<JJJJ-MM>.txt';
   const VERZEICHNIS_URL = 'data/tournament_decklists_per_player_verzeichnis.json';
   const FORMAT_WINDOW_URL = 'data/format_window.json';
   let _geladeneAuszuege = [];   // Dateinamen der geladenen Auszuege (Nachweis)
@@ -522,6 +521,18 @@
     });
   }
 
+  /* SC-78 (24.12.2026): die Auszuege sind kompakt — jede Karte einmal je Datei,
+     jedes Deck eine Zeile (js/decklisten-kompakt.js). Das laufende Format sind
+     5,6 statt 101 MB. Eine .csv im Verzeichnis geht weiter ueber Papa. */
+  async function _ladeAuszug(datei) {
+    if (!/\.txt$/.test(datei)) return _loadCsv('data/' + datei);
+    const kompakt = global.DecklistenKompakt;
+    if (!kompakt) throw new Error('decklisten-kompakt.js nicht geladen');
+    const r = await fetch('data/' + datei + '?t=' + Date.now());
+    if (!r.ok) throw new Error(datei + ': HTTP ' + r.status);
+    return kompakt.zeilen(await r.text());
+  }
+
   // ACE-SPEC names come from data/ace_specs.json (the canonical list
   // the rest of the app already consumes via window.isAceSpec in
   // app-core.js). The per-decklist CSV's is_ace_spec column is empty
@@ -759,7 +770,7 @@
       console.warn('[MostConsistencyBuilder] keine Auszuege im Verzeichnis — kein Bestand');
       return [];
     }
-    const teile = await Promise.all(auszuege.map((a) => _loadCsv('data/' + a.datei)));
+    const teile = await Promise.all(auszuege.map((a) => _ladeAuszug(a.datei)));
     return [].concat(...teile);
   }
 

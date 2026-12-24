@@ -547,7 +547,7 @@ CI-Reihenfolge in beiden Laeufen.
 
 ## Decklisten je Spieler als Auszuege je Format und Monat (SC-45, 04.11.2026)
 
-Dateien: `tournament_decklists_per_player_<META>_<JJJJ-MM>.csv` (Waechter: `FRONTEND_PFLICHTSPALTEN` unter dem alten Namen, geprueft am laufenden Format).
+Dateien: `tournament_decklists_per_player_<META>_<JJJJ-MM>.txt` (bis 24.12.2026 `.csv`, siehe SC-78 unten; Waechter: `FRONTEND_PFLICHTSPALTEN` unter dem alten Namen, geprueft am laufenden Format).
 
 Der Monolith `tournament_decklists_per_player.csv` liegt nicht mehr im Repo: mit
 Puebla und Danzig war er 106,5 MiB gross, GitHub nimmt keine Datei ueber 100 MiB
@@ -562,6 +562,24 @@ nur die Auszuege des laufenden Formats. Die Scraper arbeiten weiter auf dem
 Monolithen in `backend/core/data/`; die Ablaeufe setzen ihn vor dem Lauf aus den
 Auszuegen zusammen (`zusammensetzen`) und teilen ihn danach wieder auf
 (`aufteilen`, Schrumpf-Waechter: unter 0,5 der bisherigen Zeilen nichts schreiben).
+
+### Kompakt statt CSV (SC-78, 24.12.2026)
+
+Als CSV stand je Karte eine Zeile, und jede wiederholte Turnier, Spieler, Platz,
+Archetyp und Bilanz: 284 MB in 21 Dateien. Jetzt steht jede Karte einmal je Datei
+und jedes Deck in einer Zeile: 16 MB. Kein Wert ist weggefallen, der Rueckweg ergibt
+dieselbe CSV Byte fuer Byte.
+
+    #decklisten-kompakt 1
+    S <alle Spalten in der Reihenfolge der CSV>
+    K <Kartenspalten>    k <Werte>                      Karte 0, 1, 2 …
+    D <Deckspalten>      d <Werte> <Nr:Anzahl Nr:Anzahl …>
+    E <Zahl der Kartenzeilen>   fehlt sie, ist die Datei abgeschnitten
+
+Trenner ist der Tabulator; Tabulator, Zeilenumbruch und `\` im Wert stehen als
+`\t`, `\n`, `\r`, `\\`. Wer weiter CSV braucht, entpackt:
+
+    python3 scripts/per_player_auszuege.py entpacken data --ziel <ordner> --meta TEF-DLR
 
 ## Zwei Spalten heissen `deck_slug` und meinen nicht dasselbe
 

@@ -134,7 +134,8 @@ describe('SC-45: das Repo fuehrt den Bestand nur als Auszuege', () => {
         const vz = JSON.parse(fs.readFileSync(path.join(data, 'tournament_decklists_per_player_verzeichnis.json'), 'utf8'));
         const imVz = new Set(vz.auszuege.map((a) => a.datei));
         const aufPlatte = fs.readdirSync(data).filter((n) =>
-            n.startsWith('tournament_decklists_per_player_') && n.endsWith('.csv'));
+            n.startsWith('tournament_decklists_per_player_') && !n.endsWith('_verzeichnis.json'));
+        assert.ok(aufPlatte.every((n) => n.endsWith('.txt')), 'SC-78: im Repo liegt nur das kompakte Format');
         assert.deepEqual(aufPlatte.sort(), [...imVz].sort());
         for (const n of aufPlatte) {
             assert.ok(fs.statSync(path.join(data, n)).size < 100 * 1024 * 1024, n + ' ist ueber 100 MiB');

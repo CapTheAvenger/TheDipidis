@@ -3,7 +3,7 @@
 
 Fuer die Wunschliste: „damit ich immer die richtige Menge in der Wishlist setzen
 kann“. Je Karte, ueber alle Major-Listen (`quelle == papier` in den Auszuegen
-`tournament_decklists_per_player_<META>_<MONAT>.csv`), die die Karte spielen:
+`tournament_decklists_per_player_<META>_<MONAT>.txt`), die die Karte spielen:
 
     decks  = Zahl der Listen mit der Karte
     meist  = haeufigste Anzahl in diesen Listen (bei Gleichstand die hoehere)
@@ -25,11 +25,13 @@ ohne Familienlogik nachschlagen kann.
 
 import collections
 import csv
-import glob
 import json
 import os
 import sys
 from datetime import datetime, timezone
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import per_player_auszuege as ppa  # noqa: E402
 
 MIN_MAJORS = 2
 
@@ -85,20 +87,18 @@ def _major_listen(data_dir, meta):
     """{(turnier, spieler): Counter{(SET, NUM): anzahl}} und die Turniernamen."""
     listen = collections.defaultdict(collections.Counter)
     turniere = set()
-    for pfad in sorted(glob.glob(os.path.join(data_dir, f"tournament_decklists_per_player_{meta}_*.csv"))):
-        with open(pfad, encoding="utf-8", newline="") as f:
-            for r in csv.DictReader(f):
-                if (r.get("quelle") or "") != "papier":
-                    continue
-                try:
-                    anzahl = int(r.get("count") or 0)
-                except ValueError:
-                    continue
-                if anzahl <= 0:
-                    continue
-                schluessel = (r.get("tournament_name") or "", r.get("player_name") or "")
-                listen[schluessel][((r.get("set_code") or "").strip(), (r.get("set_number") or "").strip())] += anzahl
-                turniere.add((r.get("tournament_date") or "", r.get("tournament_name") or ""))
+    for r in ppa.zeilen(data_dir, meta):
+        if (r.get("quelle") or "") != "papier":
+            continue
+        try:
+            anzahl = int(r.get("count") or 0)
+        except ValueError:
+            continue
+        if anzahl <= 0:
+            continue
+        schluessel = (r.get("tournament_name") or "", r.get("player_name") or "")
+        listen[schluessel][((r.get("set_code") or "").strip(), (r.get("set_number") or "").strip())] += anzahl
+        turniere.add((r.get("tournament_date") or "", r.get("tournament_name") or ""))
     return listen, turniere
 
 

@@ -14,7 +14,7 @@ Antwort „Sieht gut aus — bitte alles bauen“):
 
 WARUM EINE ABGELEITETE DATEI
 ----------------------------
-Die Quelle (data/tournament_decklists_per_player_<format>_<monat>.csv) ist
+Die Quelle (data/tournament_decklists_per_player_<format>_<monat>.txt) ist
 für das aktuelle Format rund 40 MB — am Telefon kein Ladebalken, sondern ein
 Abbruch. Dieses Skript zieht heraus, was die drei Funktionen brauchen, und
 entsteht wie data/post_decklists.json bei JEDEM Deploy aus dem Stand, der
@@ -273,7 +273,7 @@ def listen_kurzform(liste):
 def bauen(ordner=DATA):
     meta = formatschluessel(ordner)
     kopf = {
-        'quelle': 'tournament_decklists_per_player_<format>_<monat>.csv',
+        'quelle': 'tournament_decklists_per_player_<format>_<monat>.txt',
         'format': meta,
         'erzeugt_am': datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'),
         'wr_formel': 'S / (S + N + U)',

@@ -123,7 +123,7 @@ jobs:
           # kennt nur den Monolithen in seinem Arbeitsordner: saeen, dort
           # zusammensetzen, nach dem Lauf wieder aufteilen.
           shopt -s nullglob
-          for f in data/tournament_decklists_per_player_*.csv \
+          for f in data/tournament_decklists_per_player_*.txt \
                    data/tournament_decklists_per_player_verzeichnis.json; do
             cp "$f" "backend/core/data/$(basename "$f")"
           done
@@ -209,7 +209,7 @@ jobs:
           fi
 
       # DAS LUECKEN-INVENTAR (30.09.2026): scripts/datenluecken.py rechnet
-      # aus data/tournament_decklists_per_player_*.csv. Wer sie schreibt, schreibt das Inventar
+      # aus data/tournament_decklists_per_player_*.txt. Wer sie schreibt, schreibt das Inventar
       # mit — sonst urteilt data/datenluecken.json ueber den alten Stand und
       # das Tor ist zu (Online-Einzellisten #3, 30.09.2026).
       # tests/python/test_datenluecken_folgt_ihren_quellen.py haelt das fest.

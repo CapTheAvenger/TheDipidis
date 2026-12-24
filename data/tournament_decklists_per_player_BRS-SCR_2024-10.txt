@@ -1,0 +1,598 @@
+#decklisten-kompakt 1
+S	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	card_name	card_identifier	set_code	set_number	count	type	is_ace_spec	quelle	spielerzahl	druck_quelle	scraped_at
+K	card_name	card_identifier	set_code	set_number	type	is_ace_spec	druck_quelle
+D	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	quelle	spielerzahl	scraped_at
+k	Hoothoot	TEF 126	TEF	126	Basic	No	seite
+k	Noctowl	SCR 115	SCR	115	Stage 1	No	seite
+k	Duskull	SFA 18	SFA	18	Basic	No	seite
+k	Dusknoir	SFA 20	SFA	20	Stage 2	No	seite
+k	Terapagos ex	SCR 128	SCR	128	Basic	No	seite
+k	Fan Rotom	SCR 118	SCR	118	Basic	No	seite
+k	Pidgey	OBF 162	OBF	162	Basic	No	seite
+k	Pidgeot ex	OBF 164	OBF	164	Stage 2	No	seite
+k	Bloodmoon Ursaluna ex	TWM 141	TWM	141	Basic	No	seite
+k	Fezandipiti ex	SFA 38	SFA	38	Basic	No	seite
+k	Iono	PAL 185	PAL	185	Supporter	No	seite
+k	Professor's Research	SVI 189	SVI	189	Supporter	No	seite
+k	Thorton	LOR 167	LOR	167	Supporter	No	seite
+k	Boss's Orders	PAL 172	PAL	172	Supporter	No	seite
+k	Nest Ball	SVI 181	SVI	181	Item	No	seite
+k	Rare Candy	SVI 191	SVI	191	Item	No	seite
+k	Buddy-Buddy Poffin	TEF 144	TEF	144	Item	No	seite
+k	Ultra Ball	SVI 196	SVI	196	Item	No	seite
+k	Night Stretcher	SFA 61	SFA	61	Item	No	seite
+k	Feather Ball	ASR 141	ASR	141	Item	No	seite
+k	Energy Loto	ASR 140	ASR	140	Item	No	seite
+k	Prime Catcher	TEF 157	TEF	157	Item	Yes	seite
+k	Counter Catcher	PAR 160	PAR	160	Item	No	seite
+k	Switch	SVI 194	SVI	194	Item	No	seite
+k	Vitality Band	SVI 197	SVI	197	Tool	No	seite
+k	Area Zero Underdepths	SCR 131	SCR	131	Stadium	No	seite
+k	Double Turbo Energy	BRS 151	BRS	151	Special Energy	No	seite
+d	0004	452	Special Event Lima – Limitless	2024-10-05	BRS-SCR	1	Giovanny Sasso	Terapagos Noctowl	13155				papier		2026-12-20T00:49:15.922898+00:00	0:4 1:4 2:3 3:2 4:3 5:2 6:1 7:1 8:1 9:1 10:3 11:2 12:1 13:1 14:4 15:4 16:4 17:3 18:3 19:1 20:1 21:1 22:1 23:1 24:1 25:3 26:4
+k	Raging Bolt ex	TEF 123	TEF	123	Basic	No	seite
+k	Teal Mask Ogerpon ex	TWM 25	TWM	25	Basic	No	seite
+k	Squawkabilly ex	PAL 169	PAL	169	Basic	No	seite
+k	Radiant Greninja	ASR 46	ASR	46	Basic	No	seite
+k	Sandy Shocks	TEF 98	TEF	98	Basic	No	seite
+k	Professor Sada's Vitality	PAR 170	PAR	170	Supporter	No	seite
+k	Earthen Vessel	PAR 163	PAR	163	Item	No	seite
+k	Pokégear 3.0	SVI 186	SVI	186	Item	No	seite
+k	Pokémon Catcher	SVI 187	SVI	187	Item	No	seite
+k	Trekking Shoes	ASR 156	ASR	156	Item	No	seite
+k	Energy Retrieval	SVI 171	SVI	171	Item	No	seite
+k	Superior Energy Retrieval	PAL 189	PAL	189	Item	No	seite
+k	Switch Cart	ASR 154	ASR	154	Item	No	seite
+k	Pal Pad	SVI 182	SVI	182	Item	No	seite
+k	Lost Vacuum	LOR 162	LOR	162	Item	No	seite
+k	PokéStop	PGO 68	PGO	68	Stadium	No	seite
+k	Grass Energy	SVE 1	SVE	1	Basic Energy	No	seite
+k	Lightning Energy	SVE 4	SVE	4	Basic Energy	No	seite
+k	Fighting Energy	SVE 6	SVE	6	Basic Energy	No	seite
+d	0004	452	Special Event Lima – Limitless	2024-10-05	BRS-SCR	2	Miguel Angel Linares	Raging Bolt Ogerpon	13151				papier		2026-12-20T00:49:15.922898+00:00	27:4 28:4 29:1 9:1 30:1 31:1 32:4 13:1 10:1 14:4 33:4 34:3 18:3 35:3 36:2 17:2 37:2 38:1 21:1 39:1 40:1 41:1 42:2 43:6 44:3 45:3
+k	Charmander	PAF 7	PAF	7	Basic	No	seite
+k	Charmeleon	PAF 8	PAF	8	Stage 1	No	seite
+k	Charizard ex	OBF 125	OBF	125	Stage 2	No	seite
+k	Dusclops	SFA 19	SFA	19	Stage 1	No	seite
+k	Radiant Charizard	CRZ 20	CRZ	20	Basic	No	seite
+k	Rotom V	LOR 58	LOR	58	Basic	No	seite
+k	Lumineon V	BRS 40	BRS	40	Basic	No	seite
+k	Cleffa	OBF 80	OBF	80	Basic	No	seite
+k	Arven	OBF 186	OBF	186	Supporter	No	seite
+k	Professor Turo's Scenario	PAR 171	PAR	171	Supporter	No	seite
+k	Super Rod	PAL 188	PAL	188	Item	No	seite
+k	Forest Seal Stone	SIT 156	SIT	156	Tool	No	seite
+k	Defiance Band	SVI 169	SVI	169	Tool	No	seite
+k	Maximum Belt	TEF 154	TEF	154	Tool	Yes	seite
+k	Collapsed Stadium	BRS 137	BRS	137	Stadium	No	seite
+k	Fire Energy	SVE 2	SVE	2	Basic Energy	No	seite
+k	Mist Energy	TEF 161	TEF	161	Special Energy	No	seite
+d	0004	452	Special Event Lima – Limitless	2024-10-05	BRS-SCR	3	Juan Andree Mejía	Charizard Pidgeot	13157				papier		2026-12-20T00:49:15.922898+00:00	46:3 47:1 48:2 6:2 7:2 2:2 49:1 3:1 50:1 9:1 51:1 52:1 53:1 54:4 10:2 13:2 55:1 12:1 15:4 16:4 17:4 14:3 22:2 56:2 18:1 41:1 57:1 58:1 59:1 60:1 61:5 62:1
+k	Dreepy	TWM 128	TWM	128	Basic	No	seite
+k	Drakloak	TWM 129	TWM	129	Stage 1	No	seite
+k	Dragapult ex	TWM 130	TWM	130	Stage 2	No	seite
+k	Radiant Alakazam	SIT 59	SIT	59	Basic	No	seite
+k	Tatsugiri	TWM 131	TWM	131	Basic	No	seite
+k	Crispin	SCR 133	SCR	133	Supporter	No	seite
+k	Mela	PAR 167	PAR	167	Supporter		seite
+k	Sparkling Crystal	SCR 142	SCR	142	Tool	Yes	seite
+k	Rescue Board	TEF 159	TEF	159	Tool	No	seite
+k	Temple of Sinnoh	ASR 155	ASR	155	Stadium	No	seite
+k	Psychic Energy	SVE 5	SVE	5	Basic Energy	No	seite
+d	0004	452	Special Event Lima – Limitless	2024-10-05	BRS-SCR	4	Nicolas Galaz	Dragapult Dusknoir	13153				papier		2026-12-20T00:49:15.922898+00:00	63:4 64:3 65:3 2:2 49:1 3:2 51:2 52:1 9:1 66:1 67:1 54:4 10:2 68:1 13:1 69:1 15:4 16:4 14:4 17:3 22:2 33:1 18:1 23:1 70:1 57:1 71:1 72:1 61:3 73:3
+d	0004	452	Special Event Lima – Limitless	2024-10-05	BRS-SCR	7	Matías Martini Serrano	Dragapult Dusknoir	13153				papier		2026-12-20T00:49:15.922898+00:00	63:4 64:3 65:3 2:2 49:1 3:2 51:2 52:1 9:1 66:1 67:1 54:4 10:2 68:1 13:1 69:1 15:4 16:4 14:4 17:3 22:2 33:1 18:1 23:1 70:1 57:1 71:1 72:1 61:3 73:3
+k	Manaphy	BRS 41	BRS	41	Basic	No	seite
+k	Briar	SCR 132	SCR	132	Supporter	No	seite
+k	Technical Machine: Devolution	PAR 177	PAR	177	Tool	No	seite
+d	0004	452	Special Event Lima – Limitless	2024-10-05	BRS-SCR	5	Raul Nash	Dragapult Pidgeot	13152				papier		2026-12-20T00:49:15.922898+00:00	63:4 64:3 65:3 6:2 7:2 2:2 49:1 3:1 51:1 9:1 52:1 74:1 54:4 10:2 13:2 68:1 75:1 15:4 16:4 17:3 14:2 22:2 33:1 56:1 70:1 57:1 58:1 71:1 76:1 61:3 73:3
+k	Ralts	ASR 60	ASR	60	Basic	No	seite
+k	Ralts	SIT 67	SIT	67	Basic	No	seite
+k	Kirlia	SIT 68	SIT	68	Stage 1	No	seite
+k	Gardevoir ex	SVI 86	SVI	86	Stage 2	No	seite
+k	Munkidori	TWM 95	TWM	95	Basic	No	seite
+k	Drifloon	SVI 89	SVI	89	Basic	No	seite
+k	Scream Tail	PAR 86	PAR	86	Basic	No	seite
+k	Mimikyu	PAL 97	PAL	97	Basic	No	seite
+k	Klefki	SVI 96	SVI	96	Basic	No	seite
+k	Secret Box	TWM 163	TWM	163	Item	Yes	seite
+k	Hisuian Heavy Ball	ASR 146	ASR	146	Item	No	seite
+k	Enhanced Hammer	TWM 148	TWM	148	Item	No	seite
+k	Bravery Charm	PAL 173	PAL	173	Tool	No	seite
+k	Technical Machine: Evolution	PAR 178	PAR	178	Tool	No	seite
+k	Pokémon League Headquarters	OBF 192	OBF	192	Stadium	No	seite
+k	Darkness Energy	SVE 7	SVE	7	Basic Energy	No	seite
+d	0004	452	Special Event Lima – Limitless	2024-10-05	BRS-SCR	6	Miguel Angel Rojas Duk	Gardevoir	13156				papier		2026-12-20T00:49:15.922898+00:00	77:3 78:1 79:4 80:2 81:1 82:1 83:1 84:1 85:1 30:1 74:1 10:3 54:2 11:2 13:1 55:1 16:4 17:2 14:2 15:2 33:2 22:2 56:2 86:1 87:1 88:1 41:1 40:1 89:2 90:1 76:1 91:1 73:7 92:1
+k	Roxanne	ASR 150	ASR	150	Supporter	No	seite
+d	0004	452	Special Event Lima – Limitless	2024-10-05	BRS-SCR	8	Andre Vereau	Dragapult Pidgeot	13154				papier		2026-12-20T00:49:15.922898+00:00	63:4 64:2 65:3 6:2 7:2 2:2 49:1 3:1 52:1 51:1 9:1 66:1 54:4 10:1 93:1 68:1 13:1 55:1 15:4 16:4 14:3 17:3 22:2 33:1 56:1 18:1 70:1 57:1 71:1 76:1 72:1 61:3 73:3
+k	Iron Thorns ex	TWM 77	TWM	77	Basic	No	seite
+k	Judge	SVI 176	SVI	176	Supporter	No	seite
+k	Colress's Tenacity	SFA 57	SFA	57	Supporter	No	seite
+k	Giovanni's Charisma	MEW 161	MEW	161	Supporter		seite
+k	Penny	SVI 183	SVI	183	Supporter	No	seite
+k	Crushing Hammer	SVI 168	SVI	168	Item	No	seite
+k	Canceling Cologne	ASR 136	ASR	136	Item	No	seite
+k	Techno Radar	PAR 180	PAR	180	Item	No	seite
+k	Future Booster Energy Capsule	TEF 149	TEF	149	Tool	No	seite
+k	Technical Machine: Turbo Energize	PAR 179	PAR	179	Tool	No	seite
+k	Lost City	LOR 161	LOR	161	Stadium	No	seite
+k	Town Store	OBF 196	OBF	196	Stadium	No	seite
+d	0004	452	Special Event Lima – Limitless	2024-10-05	BRS-SCR	9	Carlos García Ávila Sosa	Iron Thorns	13158				papier		2026-12-20T00:49:15.922898+00:00	94:4 54:4 11:3 13:3 95:2 96:2 97:1 98:1 34:4 35:4 99:4 100:2 101:2 33:1 41:1 21:1 20:1 88:1 102:3 76:1 103:1 104:2 105:1 44:7 26:4
+k	Klawf	PAR 105	PAR	105	Basic	No	seite
+k	Brute Bonnet	PAR 123	PAR	123	Basic	No	seite
+k	Radiant Hisuian Sneasler	LOR 123	LOR	123	Basic	No	seite
+k	Pecharunt	SVP 149	SVP	149	Basic	No	seite
+k	Hisuian Electrode V	SP 294	SP	294	Basic	No	seite
+k	Iron Bundle	PAR 56	PAR	56	Basic	No	seite
+k	Carmine	TWM 145	TWM	145	Supporter	No	seite
+k	Ancient Booster Energy Capsule	TEF 140	TEF	140	Tool	No	seite
+k	Binding Mochi	SFA 55	SFA	55	Tool	No	seite
+k	Supereffective Glasses	ASR 152	ASR	152	Tool	No	seite
+k	Artazon	PAL 171	PAL	171	Stadium	No	seite
+k	Perilous Jungle	TEF 156	TEF	156	Stadium	No	seite
+k	Jet Energy	PAL 190	PAL	190	Special Energy	No	seite
+d	0004	452	Special Event Lima – Limitless	2024-10-05	BRS-SCR	10	Damian Gabriel Riquel	Klawf	13159				papier		2026-12-20T00:49:15.922898+00:00	106:3 107:2 108:1 109:1 110:1 29:1 8:1 52:1 9:1 111:1 54:4 13:3 10:1 112:1 96:1 14:4 17:4 36:3 39:3 18:2 87:1 41:1 86:1 113:4 114:3 71:1 115:1 57:1 116:1 117:1 105:1 26:4 118:1
+d	0004	452	Special Event Lima – Limitless	2024-10-05	BRS-SCR	11	Diego Cassiraga	Raging Bolt Ogerpon	12965				papier		2026-12-20T00:49:15.922898+00:00	27:4 28:4 31:1 9:1 29:1 30:1 32:4 10:1 13:1 75:1 33:4 14:4 37:3 35:3 34:3 36:3 18:2 39:2 21:1 40:1 17:1 42:2 43:6 44:3 45:3
+k	Archeops	SIT 147	SIT	147	Stage 2	No	seite
+k	Lugia V	SIT 138	SIT	138	Basic	No	seite
+k	Lugia VSTAR	SIT 139	SIT	139	VSTAR	No	seite
+k	Minccino	TEF 136	TEF	136	Basic	No	seite
+k	Cinccino	TEF 137	TEF	137	Stage 1	No	seite
+k	Iron Hands ex	PAR 70	PAR	70	Basic	No	seite
+k	Wyrdeer V	ASR 134	ASR	134	Basic	No	seite
+k	Raikou V	BRS 48	BRS	48	Basic	No	seite
+k	Jacq	SVI 175	SVI	175	Supporter	No	seite
+k	Capturing Aroma	SIT 153	SIT	153	Item	No	seite
+k	Mesagoza	SVI 178	SVI	178	Stadium	No	seite
+k	Gift Energy	LOR 171	LOR	171	Special Energy	No	seite
+k	Legacy Energy	TWM 167	TWM	167	Special Energy	Yes	seite
+k	V Guard Energy	SIT 169	SIT	169	Special Energy	No	seite
+d	0004	452	Special Event Lima – Limitless	2024-10-05	BRS-SCR	12	Victor de Velasco	Lugia Archeops	12220				papier		2026-12-20T00:49:15.922898+00:00	119:4 120:3 121:3 52:2 122:1 123:1 124:1 8:1 125:1 126:1 9:1 29:1 111:1 13:4 11:3 10:2 127:1 17:4 128:4 14:2 33:1 129:2 26:4 130:4 118:4 131:1 62:1 132:1 44:1
+k	Hoothoot	SCR 114	SCR	114	Basic	No	seite
+k	Bouffalant	SCR 119	SCR	119	Basic	No	seite
+d	0004	452	Special Event Lima – Limitless	2024-10-05	BRS-SCR	13	Steven Hamula	Terapagos Noctowl	13160				papier		2026-12-20T00:49:15.922898+00:00	4:4 133:3 1:3 2:2 49:1 3:2 134:2 5:2 6:1 7:1 9:1 8:1 10:3 11:2 96:1 75:1 13:1 14:4 18:4 17:3 16:3 15:3 23:1 22:1 21:1 19:1 25:3 26:4 118:1
+k	Wellspring Mask Ogerpon ex	TWM 64	TWM	64	Basic	No	seite
+k	Irida	ASR 147	ASR	147	Supporter	No	seite
+k	Great Ball	PAL 183	PAL	183	Item	No	seite
+d	0004	452	Special Event Lima – Limitless	2024-10-05	BRS-SCR	14	Victor Muñoz	Lugia Archeops	12959				papier		2026-12-20T00:49:15.922898+00:00	119:4 120:3 121:3 122:2 123:2 52:2 124:1 8:1 111:1 135:1 13:3 11:3 10:2 127:1 136:1 12:1 17:4 128:4 137:2 14:2 129:1 118:4 130:4 26:3 62:3 131:1 132:1
+k	Origin Forme Palkia V	ASR 39	ASR	39	Basic	No	seite
+k	Origin Forme Palkia VSTAR	ASR 40	ASR	40	VSTAR	No	seite
+k	Froakie	OBF 56	OBF	56	Basic	No	seite
+k	Greninja ex	TWM 106	TWM	106	Stage 2	No	seite
+k	Mew ex	MEW 151	MEW	151	Basic	No	seite
+k	Water Energy	SVE 3	SVE	3	Basic Energy	No	seite
+d	0004	452	Special Event Lima – Limitless	2024-10-05	BRS-SCR	15	Agustin Perkins	Palkia Dusknoir	13015				papier		2026-12-20T00:49:15.922898+00:00	2:3 49:1 3:2 138:2 139:2 140:1 141:1 30:1 142:1 8:1 9:1 29:1 10:4 136:2 17:4 14:4 15:4 18:4 36:3 33:2 22:1 87:1 16:1 23:1 21:1 41:1 42:3 143:7
+k	Duskull	BRS 60	BRS	60	Basic	No	seite
+d	0004	452	Special Event Lima – Limitless	2024-10-05	BRS-SCR	16	Zach Lesage	Terapagos Noctowl	13161				papier		2026-12-20T00:49:15.922898+00:00	133:4 1:4 144:3 3:2 4:3 5:2 6:1 7:1 8:1 9:1 74:1 10:2 11:2 13:1 75:1 96:1 16:4 14:4 15:4 17:3 18:3 22:1 23:1 19:1 21:1 25:3 26:4 118:1
+d	0004	452	Special Event Lima – Limitless	2024-10-05	BRS-SCR	17	Matias Ramirez Marianetti	Raging Bolt Ogerpon	13162				papier		2026-12-20T00:49:15.922898+00:00	27:4 28:3 30:1 31:1 29:1 9:1 32:4 13:1 10:1 75:1 14:4 33:4 35:3 34:3 37:3 36:2 18:2 17:1 40:1 39:1 21:1 89:2 42:2 72:1 43:6 44:3 45:3
+k	Charmander	OBF 26	OBF	26	Basic	No	seite
+d	0004	452	Special Event Lima – Limitless	2024-10-05	BRS-SCR	18	Carlos Sepúlveda	Charizard Pidgeot	13163				papier		2026-12-20T00:49:15.922898+00:00	46:2 145:1 47:1 48:2 6:2 7:2 2:2 49:1 3:1 50:1 51:1 52:1 9:1 53:1 54:4 13:2 10:2 93:1 12:1 55:1 17:4 15:4 16:4 14:3 22:2 56:2 18:1 57:1 58:1 59:1 60:1 61:5 62:1
+d	0004	452	Special Event Lima – Limitless	2024-10-05	BRS-SCR	20	Jonathan Fabrizio Bellucci Lanciano	Terapagos Noctowl	13164				papier		2026-12-20T00:49:15.922898+00:00	133:3 1:3 4:3 144:2 49:1 3:2 5:2 134:2 6:1 7:1 8:1 9:1 11:2 10:2 75:1 12:1 55:1 13:1 14:4 17:4 16:3 18:3 15:3 87:1 19:1 21:1 22:1 40:1 24:1 25:3 26:4
+k	Jamming Tower	TWM 153	TWM	153	Stadium	No	seite
+d	0004	452	Special Event Lima – Limitless	2024-10-05	BRS-SCR	21	Matias Diaz	Lugia Archeops	13165				papier		2026-12-20T00:49:15.922898+00:00	120:4 121:3 119:4 122:2 123:2 52:2 9:1 124:1 8:1 135:1 13:3 11:3 10:3 127:1 17:4 128:4 137:2 14:1 146:2 130:4 118:4 62:3 26:3 132:1 131:1
+d	0004	452	Special Event Lima – Limitless	2024-10-05	BRS-SCR	22	Esteban O’Compley	Raging Bolt Ogerpon	13166				papier		2026-12-20T00:49:15.922898+00:00	27:4 28:4 29:1 30:1 31:1 9:1 32:4 13:1 10:1 33:4 14:4 34:3 36:3 37:3 35:3 18:3 40:1 39:1 41:1 21:1 42:3 43:6 44:3 45:3
+k	Slither Wing	PAR 107	PAR	107	Basic	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	1	Caleb Gedemer	Raging Bolt Ogerpon	13171				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:3 29:1 9:1 52:1 30:1 111:1 147:1 32:4 13:1 14:4 33:4 37:4 39:3 17:2 34:2 18:2 35:2 21:1 40:1 89:3 42:3 43:5 45:3 44:3
+k	Comfey	LOR 79	LOR	79	Basic	No	seite
+k	Sableye	LOR 70	LOR	70	Basic	No	seite
+k	Cramorant	LOR 50	LOR	50	Basic	No	seite
+k	Spiritomb	PAL 89	PAL	89	Basic	No	seite
+k	Colress's Experiment	LOR 155	LOR	155	Supporter	No	seite
+k	Mirage Gate	LOR 163	LOR	163	Item	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	2	Michael Davidson	Lost Zone Box	13172				papier		2026-12-20T00:49:46.054015+00:00	148:4 149:1 150:1 30:1 8:1 124:1 151:1 152:4 13:1 93:1 153:4 14:4 16:4 39:4 23:4 56:4 41:2 87:1 18:1 34:1 40:1 21:1 71:1 42:4 143:3 73:3 44:2
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	53	Caleb Rogerson	Lost Zone Box	13172				papier		2026-12-20T00:49:46.054015+00:00	148:4 149:1 150:1 30:1 8:1 124:1 151:1 152:4 13:1 93:1 153:4 14:4 16:4 39:4 23:4 56:4 41:2 87:1 18:1 34:1 40:1 21:1 71:1 42:4 143:3 73:3 44:2
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	3	Kyle Lesniewicz	Palkia Dusknoir	13174				papier		2026-12-20T00:49:46.054015+00:00	2:3 49:1 3:2 138:2 139:2 140:1 141:1 30:1 8:1 29:1 9:1 142:1 51:1 10:4 136:2 14:4 17:4 15:4 18:4 33:3 36:1 16:1 87:1 22:1 21:1 23:1 41:1 42:3 143:7
+k	Unfair Stamp	TWM 165	TWM	165	Item	Yes	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	4	Sebastian Lashmet	Charizard Pidgeot	13167				papier		2026-12-20T00:49:46.054015+00:00	46:3 47:1 48:2 6:2 7:2 2:2 49:1 3:1 50:1 51:1 52:1 9:1 53:1 54:4 10:2 13:2 55:1 75:1 12:1 15:4 16:4 17:4 14:3 56:2 22:2 154:1 18:1 57:1 58:1 60:1 61:5 62:1
+k	Regidrago V	SIT 135	SIT	135	Basic	No	seite
+k	Regidrago VSTAR	SIT 136	SIT	136	VSTAR	No	seite
+k	Giratina VSTAR	LOR 131	LOR	131	VSTAR	No	seite
+k	Kyurem	SFA 47	SFA	47	Basic	No	seite
+k	Energy Switch	SVI 173	SVI	173	Item	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	5	Benjamin Hebert	Regidrago	13168				papier		2026-12-20T00:49:46.054015+00:00	155:3 156:3 28:3 65:2 157:1 158:1 29:1 9:1 142:1 53:1 50:1 133:1 1:1 11:4 10:2 13:2 17:4 14:4 159:4 33:4 56:2 21:1 23:1 100:1 72:1 43:7 61:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	6	Ciaran Farah	Lugia Archeops	13175				papier		2026-12-20T00:49:46.054015+00:00	119:4 120:3 121:3 122:2 123:2 52:2 29:1 125:1 124:1 8:1 11:4 13:4 10:2 127:1 17:4 128:4 14:2 129:2 130:4 118:4 26:4 62:3 132:1 131:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	11	Gwen Durell	Lugia Archeops	13175				papier		2026-12-20T00:49:46.054015+00:00	119:4 120:3 121:3 122:2 123:2 52:2 29:1 125:1 124:1 8:1 11:4 13:4 10:2 127:1 17:4 128:4 14:2 129:2 130:4 118:4 26:4 62:3 132:1 131:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	7	Gabriel Smart	Terapagos Noctowl	13169				papier		2026-12-20T00:49:46.054015+00:00	4:3 0:4 1:4 144:3 3:2 5:2 6:1 7:1 8:1 9:1 74:1 11:2 10:2 13:1 75:1 96:1 14:4 16:4 15:4 17:3 18:3 21:1 22:1 23:1 19:1 24:1 25:3 26:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	8	Yerco Valencia	Lugia Archeops	13170				papier		2026-12-20T00:49:46.054015+00:00	120:3 121:3 119:4 52:2 122:1 123:1 8:1 125:1 124:1 126:1 135:1 11:3 13:3 10:2 127:1 54:1 17:4 128:4 14:2 137:2 24:1 129:2 26:4 130:4 118:4 62:2 132:1 131:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	9	Brandon Dean	Palkia Dusknoir	13015				papier		2026-12-20T00:49:46.054015+00:00	2:3 49:1 3:2 138:2 139:2 140:1 141:1 30:1 142:1 8:1 9:1 29:1 10:4 136:2 17:4 14:4 15:4 18:4 36:3 33:2 22:1 87:1 16:1 23:1 21:1 41:1 42:3 143:7
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	10	Xander Pero	Raging Bolt Ogerpon	13176				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:3 30:1 9:1 29:1 32:4 13:1 75:1 10:1 14:4 33:4 36:4 37:3 34:2 35:2 18:2 17:1 39:1 21:1 40:1 89:4 42:2 43:6 45:3 44:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	41	Mustafa Tobah	Raging Bolt Ogerpon	13176				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:3 30:1 9:1 29:1 32:4 13:1 75:1 10:1 14:4 33:4 36:4 37:3 34:2 35:2 18:2 17:1 39:1 21:1 40:1 89:4 42:2 43:6 45:3 44:3
+k	Snorlax	PGO 55	PGO	55	Basic	No	seite
+k	Cornerstone Mask Ogerpon ex	TWM 112	TWM	112	Basic	No	seite
+k	Pidgeot V	LOR 137	LOR	137	Basic	No	seite
+k	Regieleki	ASR 51	ASR	51	Basic	No	seite
+k	Eri	TEF 146	TEF	146	Supporter	No	seite
+k	Miss Fortune Sisters	LOR 164	LOR	164	Supporter	No	seite
+k	Cyllene	ASR 138	ASR	138	Supporter	No	seite
+k	Erika's Invitation	MEW 160	MEW	160	Supporter	No	seite
+k	Team Yell's Cheer	BRS 149	BRS	149	Supporter		seite
+k	Xerosic's Machinations	SFA 64	SFA	64	Supporter	No	seite
+k	Accompanying Flute	TWM 142	TWM	142	Item	No	seite
+k	Handheld Fan	TWM 150	TWM	150	Tool	No	seite
+k	Hero's Cape	TEF 152	TEF	152	Tool	Yes	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	12	Simon Feng	Snorlax Stall	13177				papier		2026-12-20T00:49:46.054015+00:00	160:4 84:3 51:2 161:1 162:1 163:1 54:4 98:4 13:2 164:2 165:2 166:1 167:1 10:1 168:1 169:1 170:4 22:4 14:4 34:4 40:3 18:1 87:1 39:1 171:2 89:1 57:1 172:1 62:2
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	13	Isaiah Cheville	Charizard Pidgeot	13178				papier		2026-12-20T00:49:46.054015+00:00	46:3 47:1 48:2 6:2 7:2 144:2 49:1 3:1 51:2 9:1 52:1 50:1 54:4 10:2 13:2 12:1 93:1 75:1 55:1 17:4 15:4 16:4 14:3 22:2 56:2 18:1 59:1 57:1 58:1 60:1 61:5
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	14	Grant Walworth	Lugia Archeops	13179				papier		2026-12-20T00:49:46.054015+00:00	119:4 120:3 121:3 52:2 122:1 123:1 8:1 135:1 111:1 29:1 9:1 124:1 125:1 85:1 13:4 11:3 10:2 127:1 17:4 128:4 14:2 129:2 130:4 118:4 26:4 62:2 132:1 131:1
+k	Giacomo	PAL 182	PAL	182	Supporter	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	15	Ryan Antonucci	Snorlax Stall	13180				papier		2026-12-20T00:49:46.054015+00:00	160:4 161:2 51:2 84:2 162:1 98:4 54:4 165:2 164:2 13:1 168:1 167:1 166:1 10:1 173:1 34:4 14:4 22:4 40:3 170:3 39:1 87:1 18:1 89:2 171:2 57:1 172:1 72:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	16	Julian Gort-Barry	Terapagos Noctowl	13181				papier		2026-12-20T00:49:46.054015+00:00	0:4 1:4 144:3 3:2 4:3 5:2 6:1 7:1 9:1 8:1 10:3 11:2 13:1 75:1 16:4 14:4 15:4 17:3 18:3 19:1 23:1 21:1 22:1 20:1 24:1 25:3 26:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	17	Nathan Ginsburg	Lost Zone Box	13182				papier		2026-12-20T00:49:46.054015+00:00	148:4 149:1 151:1 150:1 30:1 9:1 124:1 8:1 152:4 13:1 93:1 23:4 39:4 16:4 14:4 56:4 153:4 41:2 87:1 40:1 18:1 21:1 71:1 42:4 143:3 73:3 44:2
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	18	Alex Schemanske	Palkia Dusknoir	13183				papier		2026-12-20T00:49:46.054015+00:00	144:3 49:1 3:2 138:2 139:2 140:2 141:1 30:1 9:1 29:1 142:1 8:1 10:4 136:2 14:4 17:4 15:4 18:4 36:2 33:2 87:1 16:1 41:1 21:1 22:1 23:1 42:3 143:7
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	19	Vincent Owen	Raging Bolt Ogerpon	13184				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:3 147:1 111:1 30:1 9:1 29:1 32:4 13:1 10:1 14:4 33:4 37:4 34:3 35:3 39:2 18:2 36:2 17:2 21:1 40:1 89:1 42:2 43:5 44:3 45:3
+k	Luxurious Cape	PAR 166	PAR	166	Tool	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	20	Calvin Connor	Snorlax Stall	13185				papier		2026-12-20T00:49:46.054015+00:00	160:4 84:3 51:2 161:1 98:4 54:4 164:2 165:2 13:2 10:1 168:1 166:1 169:1 14:4 22:4 34:4 170:4 40:3 87:1 18:1 41:1 89:2 57:1 172:1 174:1 116:2 62:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	21	Travis Beckwith	Palkia Dusknoir	12916				papier		2026-12-20T00:49:46.054015+00:00	138:2 139:2 144:3 49:1 3:2 140:1 141:1 30:1 8:1 29:1 9:1 142:1 10:4 136:2 14:4 17:4 15:4 18:4 36:3 33:2 16:1 87:1 22:1 21:1 23:1 41:1 42:3 143:7
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	148	Charles Ames	Palkia Dusknoir	12916				papier		2026-12-20T00:49:46.054015+00:00	138:2 139:2 144:3 49:1 3:2 140:1 141:1 30:1 8:1 29:1 9:1 142:1 10:4 136:2 14:4 17:4 15:4 18:4 36:3 33:2 16:1 87:1 22:1 21:1 23:1 41:1 42:3 143:7
+k	Zapdos	TWM 65	TWM	65	Basic	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	22	Tyler Mathews	Lost Zone Box	13186				papier		2026-12-20T00:49:46.054015+00:00	148:4 149:1 150:1 175:1 30:1 151:1 111:1 124:1 8:1 152:4 13:1 93:1 153:4 39:4 56:4 14:4 23:3 41:3 16:3 87:1 18:1 40:1 34:1 21:1 71:1 42:3 143:3 44:3 73:2
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	23	Ethan Sevigny	Raging Bolt Ogerpon	13187				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:4 29:1 30:1 9:1 32:4 75:1 10:1 13:1 14:4 33:4 36:4 35:3 37:3 34:3 39:2 18:2 40:1 21:1 42:3 43:6 44:3 45:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	24	Jesse Spencer	Dragapult Dusknoir	12973				papier		2026-12-20T00:49:46.054015+00:00	63:4 64:3 65:3 144:2 49:1 3:2 51:2 52:1 9:1 66:1 67:1 54:4 10:2 68:1 93:1 13:1 16:4 15:4 17:3 14:3 33:2 22:2 18:1 23:1 70:1 71:1 57:1 72:1 61:3 73:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	49	Jake Riggs	Dragapult Dusknoir	12973				papier		2026-12-20T00:49:46.054015+00:00	63:4 64:3 65:3 144:2 49:1 3:2 51:2 52:1 9:1 66:1 67:1 54:4 10:2 68:1 93:1 13:1 16:4 15:4 17:3 14:3 33:2 22:2 18:1 23:1 70:1 71:1 57:1 72:1 61:3 73:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	25	Alexander Scheller	Lugia Archeops	12220				papier		2026-12-20T00:49:46.054015+00:00	119:4 120:3 121:3 52:2 122:1 123:1 124:1 8:1 125:1 126:1 9:1 29:1 111:1 13:4 11:3 10:2 127:1 17:4 128:4 14:2 33:1 129:2 26:4 130:4 118:4 131:1 62:1 132:1 44:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	37	Brock Davis	Lugia Archeops	12220				papier		2026-12-20T00:49:46.054015+00:00	119:4 120:3 121:3 52:2 122:1 123:1 124:1 8:1 125:1 126:1 9:1 29:1 111:1 13:4 11:3 10:2 127:1 17:4 128:4 14:2 33:1 129:2 26:4 130:4 118:4 131:1 62:1 132:1 44:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	101	Rahul Reddy	Lugia Archeops	12220				papier		2026-12-20T00:49:46.054015+00:00	119:4 120:3 121:3 52:2 122:1 123:1 124:1 8:1 125:1 126:1 9:1 29:1 111:1 13:4 11:3 10:2 127:1 17:4 128:4 14:2 33:1 129:2 26:4 130:4 118:4 131:1 62:1 132:1 44:1
+k	Chi-Yu ex	PAL 40	PAL	40	Basic	No	seite
+k	Genesect	SFA 40	SFA	40	Basic	No	seite
+k	Mawile	LOR 71	LOR	71	Basic	No	seite
+k	Sandshrew	MEW 27	MEW	27	Basic	No	seite
+k	Luxray V	ASR 50	ASR	50	Basic	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	26	Malachi Ryder	Pidgeot Control	13188				papier		2026-12-20T00:49:46.054015+00:00	84:3 6:2 7:2 51:2 176:1 135:1 177:1 178:1 179:1 163:1 180:1 52:1 8:1 54:4 98:3 10:1 13:1 12:1 173:1 167:1 169:1 164:1 14:4 17:4 22:3 15:2 40:2 87:1 16:1 18:1 89:2 172:1 57:1 116:1 62:2 26:2 61:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	27	Owen Dalgard	Terapagos Noctowl	12921				papier		2026-12-20T00:49:46.054015+00:00	0:4 1:4 2:3 3:2 4:3 5:2 6:1 7:1 8:1 9:1 10:3 11:2 75:1 12:1 13:1 14:4 15:4 17:3 16:3 18:3 19:1 20:1 21:1 22:1 23:1 24:1 25:3 26:4
+k	Bidoof	CRZ 111	CRZ	111	Basic	No	seite
+k	Bibarel	BRS 121	BRS	121	Stage 1	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	28	Haruki Miwa	Charizard Pidgeot	13189				papier		2026-12-20T00:49:46.054015+00:00	46:3 47:1 48:2 6:2 7:2 2:2 49:1 3:2 181:1 182:1 51:1 50:1 52:1 9:1 54:4 10:2 13:2 55:1 12:1 75:1 17:4 15:4 16:4 56:2 14:2 41:1 21:1 22:1 58:1 57:1 60:1 61:5 62:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	29	Michael Lehotsky	Raging Bolt Ogerpon	13190				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:3 2:1 3:1 9:1 29:1 30:1 111:1 32:4 10:1 75:1 14:4 33:4 36:3 34:3 18:3 37:2 38:1 40:1 15:1 87:1 39:1 41:1 21:1 42:3 43:6 45:3 44:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	30	Cameron Shenoy	Regidrago	12982				papier		2026-12-20T00:49:46.054015+00:00	155:3 156:3 28:3 65:2 157:1 158:1 133:1 1:1 29:1 9:1 142:1 53:1 50:1 11:4 10:2 13:2 17:4 14:4 159:4 33:3 56:2 100:1 23:1 21:1 146:1 72:1 43:7 61:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	66	Pearce Blend	Regidrago	12982				papier		2026-12-20T00:49:46.054015+00:00	155:3 156:3 28:3 65:2 157:1 158:1 133:1 1:1 29:1 9:1 142:1 53:1 50:1 11:4 10:2 13:2 17:4 14:4 159:4 33:3 56:2 100:1 23:1 21:1 146:1 72:1 43:7 61:3
+k	Charmander	SVP 47	SVP	47	Basic	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	31	Dante Ambrosetti	Charizard Pidgeot	13191				papier		2026-12-20T00:49:46.054015+00:00	46:2 183:1 47:1 48:2 6:2 7:2 2:2 49:1 3:1 9:1 52:1 51:1 50:1 54:4 10:3 13:2 12:1 55:1 75:1 16:4 17:4 15:4 14:3 22:2 56:2 18:1 41:1 154:1 58:1 57:1 60:1 61:5
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	32	Dylan Gunn	Pidgeot Control	13192				papier		2026-12-20T00:49:46.054015+00:00	84:3 6:2 7:2 134:2 8:1 161:1 180:1 135:1 52:1 4:1 51:1 5:1 54:4 98:3 173:1 13:1 164:1 165:1 166:1 12:1 10:1 14:4 17:3 40:3 22:3 15:2 87:2 39:1 18:1 89:2 57:1 172:1 116:1 104:1 26:2 62:2
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	33	Dylan Smeigh	Lugia Archeops	13193				papier		2026-12-20T00:49:46.054015+00:00	119:4 120:3 121:3 52:2 122:1 123:1 8:1 126:1 125:1 124:1 9:1 29:1 135:1 13:4 11:3 10:2 127:1 17:4 128:4 14:2 33:1 129:2 26:4 130:4 118:4 131:1 44:1 62:1 132:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	34	Samuel Liggett	Charizard Pidgeot	13194				papier		2026-12-20T00:49:46.054015+00:00	46:3 47:1 48:3 6:2 7:2 2:2 49:1 3:2 51:1 52:1 9:1 50:1 10:4 54:3 13:2 55:1 12:1 75:1 16:4 17:4 15:4 14:3 22:2 56:2 87:1 57:2 172:1 61:5
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	35	Lucas Xing	Regidrago	13195				papier		2026-12-20T00:49:46.054015+00:00	155:3 156:3 28:3 133:2 1:2 65:2 158:1 157:1 9:1 50:1 29:1 53:1 11:4 10:2 13:2 17:4 14:4 159:4 33:3 56:2 23:1 21:1 100:1 72:1 43:7 61:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	73	Jon Eng	Regidrago	13195				papier		2026-12-20T00:49:46.054015+00:00	155:3 156:3 28:3 133:2 1:2 65:2 158:1 157:1 9:1 50:1 29:1 53:1 11:4 10:2 13:2 17:4 14:4 159:4 33:3 56:2 23:1 21:1 100:1 72:1 43:7 61:3
+k	Moonlit Hill	PAF 81	PAF	81	Stadium	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	36	Henry Chao	Gardevoir	13196				papier		2026-12-20T00:49:46.054015+00:00	77:4 79:4 80:2 82:1 83:1 81:1 85:1 30:1 9:1 151:1 10:4 54:2 11:2 13:1 55:1 16:4 33:3 17:2 14:2 22:2 56:2 15:2 87:1 18:1 86:1 89:3 90:1 184:1 73:7 92:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	89	Abaan Ahmed	Gardevoir	13196				papier		2026-12-20T00:49:46.054015+00:00	77:4 79:4 80:2 82:1 83:1 81:1 85:1 30:1 9:1 151:1 10:4 54:2 11:2 13:1 55:1 16:4 33:3 17:2 14:2 22:2 56:2 15:2 87:1 18:1 86:1 89:3 90:1 184:1 73:7 92:1
+k	Shuppet	SVI 87	SVI	87	Basic	No	seite
+k	Banette ex	SVI 88	SVI	88	Stage 1	No	seite
+k	Banette	LOR 73	LOR	73	Stage 1	No	seite
+k	Ciphermaniac's Codebreaking	TEF 145	TEF	145	Supporter	No	seite
+k	Gravity Gemstone	SCR 137	SCR	137	Tool	No	seite
+k	Luminous Energy	PAL 191	PAL	191	Special Energy	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	38	Piper Lepine	Banette Gardevoir	13197				papier		2026-12-20T00:49:46.054015+00:00	185:4 186:3 187:1 77:3 79:4 80:2 81:2 151:1 142:1 66:1 10:4 13:2 11:2 55:1 188:1 16:4 17:4 36:3 41:1 14:1 56:1 22:1 21:1 189:1 116:2 73:6 190:3
+k	Morty's Conviction	TEF 155	TEF	155	Supporter	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	39	Juan Mora	Terapagos Noctowl	13198				papier		2026-12-20T00:49:46.054015+00:00	0:3 133:1 1:4 4:4 2:3 3:2 5:2 6:1 7:1 8:1 9:1 10:2 191:1 96:1 127:1 11:1 13:1 75:1 16:4 15:4 14:4 17:3 18:2 22:2 21:1 23:1 19:1 25:3 26:4
+k	Glass Trumpet	SCR 135	SCR	135	Item	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	40	Kamal Crooks-Valdez	Palkia Dusknoir	13199				papier		2026-12-20T00:49:46.054015+00:00	133:3 1:3 138:2 139:2 2:2 3:2 4:2 5:2 30:1 9:1 8:1 136:2 10:1 13:1 12:1 11:1 75:1 55:1 14:4 17:3 18:3 15:3 16:2 33:2 159:1 192:1 87:1 21:1 22:1 25:3 143:6
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	42	Jeremiah Schmutz	Lugia Archeops	13200				papier		2026-12-20T00:49:46.054015+00:00	119:4 120:3 121:3 52:2 122:1 123:1 111:1 29:1 125:1 124:1 135:1 8:1 11:3 13:3 10:2 112:1 136:1 127:1 17:4 128:4 14:2 22:1 129:2 26:4 118:4 130:4 62:2 131:1 132:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	43	James Shows	Raging Bolt Ogerpon	13201				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:4 30:1 31:1 29:1 9:1 32:4 13:1 10:1 14:4 33:4 34:4 17:3 35:3 37:3 23:2 36:2 21:1 40:1 56:1 42:2 43:6 44:3 45:3
+k	Hisuian Goodra VSTAR	LOR 136	LOR	136	VSTAR	No	seite
+k	Noivern ex	PAL 153	PAL	153	Stage 1	No	seite
+k	Hawlucha	SVI 118	SVI	118	Basic	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	44	Jack Moore	Regidrago	13202				papier		2026-12-20T00:49:46.054015+00:00	155:3 156:3 28:3 65:1 193:1 157:1 158:1 194:1 29:1 142:1 9:1 53:1 195:1 50:1 10:3 11:3 13:2 17:4 14:4 159:4 33:4 56:2 23:1 21:1 72:2 43:7 61:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	45	Camden Cornwall	Regidrago	13203				papier		2026-12-20T00:49:46.054015+00:00	155:3 156:3 28:3 65:2 157:1 194:1 158:1 142:1 29:1 9:1 53:1 195:1 50:1 11:4 10:2 13:2 17:4 14:4 159:4 33:3 56:2 23:1 21:1 100:1 146:1 72:1 43:7 61:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	46	Christian Chase	Dragapult Pidgeot	13204				papier		2026-12-20T00:49:46.054015+00:00	63:4 64:2 65:3 6:2 7:2 133:1 1:1 51:1 66:1 9:1 52:1 195:1 54:4 10:4 13:2 68:1 55:1 16:4 15:4 14:3 22:2 18:2 17:2 23:1 33:1 70:1 57:1 72:1 61:3 73:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	47	Ethan Yi	Snorlax Pidgeot	13205				papier		2026-12-20T00:49:46.054015+00:00	160:3 6:2 7:2 134:2 84:2 4:1 8:1 135:1 161:1 51:1 180:1 5:1 54:4 98:3 164:2 167:1 166:1 12:1 165:1 13:1 10:1 14:4 40:3 22:3 15:2 34:2 17:1 87:1 18:1 39:1 89:2 57:1 172:1 116:1 26:2 62:2
+k	Diancie	SCR 86	SCR	86	Basic	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	48	Victor de Velasco	Snorlax Stall	13206				papier		2026-12-20T00:49:46.054015+00:00	160:4 51:2 161:2 84:2 162:1 196:1 8:1 98:4 54:4 164:2 165:2 166:1 167:1 169:1 168:1 13:1 14:4 34:4 22:4 40:3 170:2 41:1 18:1 87:1 171:2 57:1 172:1 89:1 174:1 116:1 62:2 118:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	50	Anthony Romanello	Charizard Pidgeot	13207				papier		2026-12-20T00:49:46.054015+00:00	46:3 47:1 48:2 2:2 49:1 3:1 6:2 7:2 50:1 9:1 51:1 52:1 54:4 10:2 13:2 12:1 55:1 75:1 17:4 16:4 15:4 22:2 56:2 100:2 14:1 40:1 41:1 154:1 18:1 57:1 58:1 72:1 61:5
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	51	Matt Bacnis	Charizard Pidgeot	13208				papier		2026-12-20T00:49:46.054015+00:00	46:3 47:1 48:2 6:2 7:2 2:2 49:1 3:1 52:1 51:1 9:1 50:1 54:4 10:2 13:2 75:1 12:1 55:1 17:4 16:4 15:4 14:3 22:2 56:2 154:1 100:1 18:1 57:1 58:1 60:1 72:1 61:5
+k	Haxorus	SFA 46	SFA	46	Stage 2	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	52	Tucker Louis	Regidrago	13209				papier		2026-12-20T00:49:46.054015+00:00	155:3 156:3 28:3 157:1 65:1 50:1 142:1 197:1 9:1 194:1 29:1 195:1 158:1 11:4 10:2 13:2 17:4 33:4 14:4 159:4 56:2 23:1 38:1 21:1 146:1 72:1 43:7 61:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	54	Colton Mesimer	Raging Bolt Ogerpon	13210				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:3 30:1 31:1 9:1 29:1 32:4 13:1 10:1 14:4 33:4 37:4 34:3 17:2 35:2 39:2 18:2 88:1 21:1 40:1 89:3 42:3 43:5 45:3 44:3
+k	Gimmighoul	PAR 88	PAR	88	Basic	No	seite
+k	Gholdengo ex	PAR 139	PAR	139	Stage 1	No	seite
+k	Hyper Aroma	TWM 152	TWM	152	Item	Yes	seite
+k	Metal Energy	SVE 8	SVE	8	Basic Energy	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	55	Matthew Chmielewski	Gholdengo	13211				papier		2026-12-20T00:49:46.054015+00:00	198:4 199:4 138:1 139:1 74:1 9:1 30:1 136:4 13:2 10:1 55:1 166:1 16:4 14:4 38:4 33:3 18:3 40:1 200:1 23:1 87:1 100:1 22:1 42:3 143:7 201:4
+k	Giratina V	LOR 130	LOR	130	Basic	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	56	Kaleb Jacobson	Giratina LZ Box	13212				papier		2026-12-20T00:49:46.054015+00:00	148:4 202:3 157:3 150:1 30:1 74:1 149:1 151:1 8:1 152:4 93:2 13:1 153:4 14:4 16:3 23:2 39:2 56:2 41:1 34:1 22:1 21:1 116:1 72:1 118:4 73:4 43:3 143:3
+k	Flutter Mane	TEF 78	TEF	78	Basic	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	57	Dillon Johnson	Lugia Archeops	13213				papier		2026-12-20T00:49:46.054015+00:00	119:4 120:3 121:3 122:2 123:2 52:2 9:1 124:1 8:1 135:1 203:1 11:4 13:3 10:2 127:1 128:4 17:4 137:2 14:2 129:1 130:4 118:4 62:3 26:3 132:1 131:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	58	Alex Chandler	Terapagos Noctowl	13214				papier		2026-12-20T00:49:46.054015+00:00	133:3 1:3 144:3 49:1 3:2 4:3 6:2 7:2 5:2 8:1 9:1 10:3 75:1 96:1 11:1 13:1 15:4 14:4 16:3 17:3 18:3 21:1 19:1 23:1 22:1 24:1 25:3 26:4 118:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	59	Sackett Brehmer	Palkia Dusknoir	13215				papier		2026-12-20T00:49:46.054015+00:00	2:3 49:1 3:2 138:2 139:2 140:1 141:1 30:1 29:1 8:1 9:1 142:1 10:4 136:2 15:4 14:4 17:4 18:4 33:2 36:2 21:1 22:1 23:1 41:1 16:1 87:1 88:1 42:3 143:7
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	60	Grant Shen	Regidrago	13216				papier		2026-12-20T00:49:46.054015+00:00	155:3 156:3 28:3 133:2 1:2 65:2 9:1 29:1 53:1 50:1 158:1 157:1 11:4 13:2 10:2 17:4 14:4 159:4 33:3 56:2 38:1 23:1 21:1 100:1 72:1 43:7 61:2
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	61	Scotty Chesser	Lost Zone Box	13217				papier		2026-12-20T00:49:46.054015+00:00	148:4 30:1 150:1 149:1 111:1 124:1 94:1 8:1 74:1 152:4 13:1 93:1 14:4 153:4 23:4 39:4 56:4 16:3 41:2 21:1 87:1 34:1 40:1 18:1 71:1 42:3 44:3 143:3 73:2
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	62	Maxwell Johnson	Iron Thorns	13218				papier		2026-12-20T00:49:46.054015+00:00	94:4 54:4 95:4 13:4 11:3 96:2 98:2 99:4 34:4 35:3 88:2 101:2 33:1 41:1 21:1 102:3 76:1 103:1 104:3 44:7 26:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	63	Ryan Bonham	Snorlax Stall	13219				papier		2026-12-20T00:49:46.054015+00:00	160:4 161:2 84:2 51:2 162:1 176:1 54:4 98:3 165:3 13:2 164:2 173:1 168:1 166:1 167:1 169:1 14:4 34:4 22:4 170:3 40:2 39:1 87:1 18:1 171:2 172:1 89:1 57:1 76:1 116:1 61:2
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	64	Justin Brothers	Terapagos Noctowl	13220				papier		2026-12-20T00:49:46.054015+00:00	4:4 133:3 1:3 2:2 3:2 6:2 7:2 5:2 8:1 9:1 11:2 10:2 75:1 12:1 13:1 14:4 16:4 17:4 15:4 18:3 22:1 19:1 21:1 23:1 24:1 25:3 26:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	65	Cyrus McCane	Snorlax Stall	13221				papier		2026-12-20T00:49:46.054015+00:00	160:4 84:2 51:2 161:2 162:1 163:1 54:4 98:3 165:3 164:2 13:1 166:1 168:1 10:1 167:1 169:1 14:4 34:4 170:4 22:4 40:2 87:1 18:1 39:1 89:2 171:2 57:1 172:1 116:1 62:2
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	67	Preston Rutledge	Terapagos Noctowl	13222				papier		2026-12-20T00:49:46.054015+00:00	133:3 1:3 4:3 6:2 7:2 2:2 3:2 5:2 134:2 8:1 9:1 10:2 12:1 75:1 55:1 98:1 11:1 13:1 17:4 15:4 14:4 16:3 18:2 19:1 22:1 87:1 21:1 40:1 25:3 26:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	68	Connor Chiappetta	Charizard Pidgeot	13223				papier		2026-12-20T00:49:46.054015+00:00	46:3 47:1 48:2 6:2 7:2 144:2 49:1 3:1 50:1 52:1 51:1 9:1 74:1 54:4 10:2 13:2 55:1 12:1 75:1 16:4 14:4 17:4 15:4 56:2 22:2 18:1 41:1 57:1 59:1 60:1 61:5
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	69	Ben Hays	Banette Gardevoir	13224				papier		2026-12-20T00:49:46.054015+00:00	185:4 186:3 187:1 77:2 78:1 79:4 80:2 81:2 66:1 142:1 151:1 203:1 10:4 11:2 13:2 188:1 55:1 16:4 17:4 14:2 36:2 56:1 22:1 21:1 189:1 116:2 73:6 190:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	70	Bobbie Baker	Raging Bolt Ogerpon	13225				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:3 203:1 30:1 29:1 9:1 32:4 98:1 10:1 13:1 75:1 14:4 33:4 36:4 37:3 34:3 39:2 35:2 18:2 21:1 40:1 42:2 72:1 43:6 45:3 44:3
+k	Poké Ball	SVI 185	SVI	185	Item	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	71	Corey Blankenship	Lugia Archeops	13226				papier		2026-12-20T00:49:46.054015+00:00	119:4 120:3 121:3 122:2 123:2 52:2 126:1 135:1 125:1 8:1 124:1 13:4 11:4 10:2 204:4 17:4 128:4 129:2 130:4 118:4 26:4 62:2 131:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	72	Jacob Szettella	Raging Bolt Ogerpon	13227				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:4 147:1 30:1 9:1 29:1 32:4 13:1 75:1 10:1 33:4 14:4 34:3 35:3 36:3 37:2 39:2 17:2 38:1 18:1 40:1 21:1 42:2 43:6 45:3 44:3
+k	Scoop Up Cyclone	TWM 162	TWM	162	Item	Yes	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	74	Nicholas Moffitt	Regidrago	13228				papier		2026-12-20T00:49:46.054015+00:00	155:3 156:3 28:3 65:2 157:1 158:1 194:1 29:1 9:1 142:1 53:1 195:1 11:4 13:3 10:2 55:1 33:4 14:4 17:4 159:4 56:1 18:1 38:1 205:1 72:1 43:8 61:2
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	75	Riley McKay	Regidrago	12977				papier		2026-12-20T00:49:46.054015+00:00	155:3 156:3 28:3 65:2 158:1 29:1 142:1 9:1 50:1 195:1 53:1 157:1 11:4 10:3 13:2 14:4 17:4 33:4 159:4 56:2 21:1 23:1 72:1 146:1 43:7 61:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	84	Christian LaBella	Regidrago	12977				papier		2026-12-20T00:49:46.054015+00:00	155:3 156:3 28:3 65:2 158:1 29:1 142:1 9:1 50:1 195:1 53:1 157:1 11:4 10:3 13:2 14:4 17:4 33:4 159:4 56:2 21:1 23:1 72:1 146:1 43:7 61:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	76	Jordan Childers	Iron Thorns	13229				papier		2026-12-20T00:49:46.054015+00:00	94:4 161:1 54:4 95:4 13:3 11:2 96:1 169:1 98:1 99:4 34:4 35:3 20:2 100:2 14:2 41:1 101:1 33:1 102:3 103:1 76:1 104:2 44:7 26:4 131:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	77	Scott DeGraw	Iron Thorns	13230				papier		2026-12-20T00:49:46.054015+00:00	94:4 54:4 13:3 11:3 95:3 10:1 96:1 98:1 34:4 99:4 35:4 101:2 100:2 33:1 20:1 41:1 88:1 21:1 102:3 103:1 76:1 104:3 44:7 26:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	78	Albert Centeno	Raging Bolt Ogerpon	13231				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:3 31:1 111:1 9:1 29:1 30:1 32:4 13:1 75:1 14:4 33:4 18:4 34:3 36:3 39:2 35:2 40:2 37:2 41:1 21:1 42:2 43:6 44:3 45:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	191	Brandon Allen	Raging Bolt Ogerpon	13231				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:3 31:1 111:1 9:1 29:1 30:1 32:4 13:1 75:1 14:4 33:4 18:4 34:3 36:3 39:2 35:2 40:2 37:2 41:1 21:1 42:2 43:6 44:3 45:3
+k	Roaring Moon ex	PAR 124	PAR	124	Basic	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	79	Hunter Butler	Lost Zone Box	13232				papier		2026-12-20T00:49:46.054015+00:00	148:4 67:1 111:1 150:1 149:1 30:1 206:1 124:1 126:1 8:1 152:4 13:1 14:4 153:4 56:4 39:4 23:3 41:3 16:3 87:1 40:1 21:1 71:1 42:4 92:3 143:3 44:2 73:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	80	Sanjay Sundararajan	Pidgeot Control	13233				papier		2026-12-20T00:49:46.054015+00:00	84:3 6:2 7:2 51:2 135:1 8:1 180:1 177:1 52:1 160:1 163:1 179:1 196:1 54:4 98:3 164:1 13:1 12:1 10:1 173:1 169:1 14:4 22:3 17:3 40:3 15:2 87:1 18:1 16:1 89:2 172:1 57:1 76:1 116:1 26:2 62:2 73:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	81	Blake Wray	Palkia Dusknoir	13234				papier		2026-12-20T00:49:46.054015+00:00	144:3 49:1 3:2 140:2 141:1 138:2 139:2 85:1 30:1 142:1 9:1 29:1 8:1 10:4 11:2 17:4 15:4 18:4 14:3 16:2 36:2 33:2 21:1 23:1 87:1 22:1 42:3 143:7
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	82	Tyler Ashlock	Terapagos Noctowl	13235				papier		2026-12-20T00:49:46.054015+00:00	4:4 133:3 1:3 144:2 3:2 6:2 7:2 134:2 5:2 8:1 9:1 11:1 13:1 12:1 98:1 55:1 75:1 10:1 15:4 14:4 17:4 16:3 18:2 21:1 22:1 19:1 87:1 40:1 25:3 26:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	83	Ayden Crosby	Gardevoir	13236				papier		2026-12-20T00:49:46.054015+00:00	77:3 78:1 79:4 80:2 81:2 83:1 82:1 203:1 85:1 30:1 74:1 54:4 10:3 55:2 136:1 13:1 16:4 33:2 17:2 22:2 14:1 18:1 87:1 88:1 56:1 154:1 90:2 89:2 76:1 116:1 73:7 92:2
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	85	Payne Huisman	Raging Bolt Ogerpon	13237				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:3 29:1 30:1 9:1 31:1 32:4 10:1 13:1 14:4 33:4 34:3 37:3 35:3 17:2 18:2 39:2 36:2 21:1 40:1 89:2 42:2 43:6 45:3 44:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	86	Sahil Parekh	Regidrago	13238				papier		2026-12-20T00:49:46.054015+00:00	155:3 156:3 28:3 65:2 157:1 158:1 194:1 142:1 29:1 9:1 50:1 195:1 53:1 11:4 10:3 13:2 14:4 17:4 159:4 33:3 56:2 21:1 23:1 100:1 72:1 43:7 61:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	87	Tyler Perry	Charizard Pidgeot	13239				papier		2026-12-20T00:49:46.054015+00:00	46:3 47:1 48:3 6:2 7:2 2:1 49:1 3:1 50:1 51:1 52:1 9:1 54:4 10:3 13:2 55:1 75:1 16:4 17:4 15:4 14:3 22:2 56:2 87:1 172:1 57:1 58:1 91:1 72:1 61:6
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	88	Dillon Ryan	Snorlax Stall	13240				papier		2026-12-20T00:49:46.054015+00:00	160:4 51:2 84:2 161:1 162:1 54:4 98:4 165:3 164:2 13:2 173:1 167:1 168:1 166:1 14:4 34:4 22:4 170:3 40:3 18:2 39:1 87:1 89:2 171:1 172:1 57:1 72:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	90	Bryan Funk	Snorlax Stall	13241				papier		2026-12-20T00:49:46.054015+00:00	160:4 84:2 161:2 51:2 162:1 163:1 54:4 98:3 165:2 164:2 10:1 169:1 13:1 166:1 168:1 14:4 34:4 22:4 170:4 40:2 39:1 87:1 18:1 41:1 171:3 89:2 172:1 57:1 116:1 62:1 118:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	91	Dean Nezam	Regidrago	13242				papier		2026-12-20T00:49:46.054015+00:00	155:3 156:3 28:3 65:2 157:1 194:1 158:1 9:1 142:1 29:1 50:1 53:1 11:4 10:3 13:1 17:4 14:4 33:4 159:4 38:1 56:1 18:1 23:1 100:1 21:1 72:1 43:7 61:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	92	Richard Cornwall	Snorlax Stall	13243				papier		2026-12-20T00:49:46.054015+00:00	160:4 84:2 161:2 51:2 162:1 98:4 54:4 165:2 13:2 164:2 167:1 168:1 169:1 166:1 22:4 34:4 170:4 14:4 40:2 39:1 87:1 18:1 88:1 171:3 57:1 89:1 172:1 116:1 62:2
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	93	Ethan Rible	Regidrago	13244				papier		2026-12-20T00:49:46.054015+00:00	155:3 156:3 28:3 157:1 158:1 50:1 142:1 9:1 29:1 65:1 193:1 195:1 11:4 10:3 13:2 17:4 14:4 159:4 33:4 23:1 38:1 21:1 18:1 56:1 100:1 72:1 43:7 61:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	94	Brennon Conner	Terapagos Noctowl	13245				papier		2026-12-20T00:49:46.054015+00:00	133:4 1:4 144:3 3:2 4:3 134:2 5:2 6:1 7:1 8:1 9:1 10:2 11:2 12:1 13:1 14:4 15:4 16:3 17:3 18:3 19:1 20:1 23:1 22:1 21:1 24:1 25:3 26:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	95	Francisco Bottero	Terapagos Noctowl	13246				papier		2026-12-20T00:49:46.054015+00:00	133:3 1:3 4:3 144:2 3:2 6:2 7:2 134:2 5:2 50:1 9:1 8:1 13:1 55:1 10:1 12:1 75:1 11:1 15:4 14:4 16:3 17:3 18:2 87:1 41:1 19:1 21:1 40:1 22:1 25:3 26:4 61:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	96	Noah Peltier	Terapagos Noctowl	13247				papier		2026-12-20T00:49:46.054015+00:00	4:4 0:3 1:3 5:3 6:2 7:2 2:2 3:2 8:1 9:1 127:1 55:1 10:1 75:1 11:1 13:1 12:1 15:4 16:4 14:4 17:3 18:2 40:1 87:1 19:1 21:1 22:1 24:1 25:3 26:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	97	Tony Blackthorn	Iron Thorns	13248				papier		2026-12-20T00:49:46.054015+00:00	94:4 13:4 11:4 54:4 95:3 96:2 98:2 97:1 99:4 34:4 101:2 100:2 41:2 88:1 21:1 33:1 102:3 76:1 103:1 104:2 105:1 44:7 26:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	98	James Kowalski	Pidgeot Control	13249				papier		2026-12-20T00:49:46.054015+00:00	84:3 6:2 7:2 51:2 176:1 179:1 163:1 135:1 177:1 180:1 8:1 178:1 52:1 54:4 98:3 164:1 12:1 13:1 169:1 173:1 10:1 167:1 17:4 14:4 22:3 40:2 15:2 87:1 16:1 18:1 41:1 89:2 172:1 57:1 26:2 62:2 61:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	99	Gabriel Cruz	Raging Bolt Ogerpon	13250				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:3 9:1 29:1 30:1 31:1 32:4 10:1 13:1 68:1 33:4 14:4 37:3 35:3 17:2 18:2 39:2 34:2 36:2 21:1 40:1 89:2 42:2 43:6 45:3 44:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	100	James Quick	Raging Bolt Ogerpon	13251				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:3 9:1 29:1 30:1 147:1 32:4 13:1 10:1 68:1 33:4 14:4 36:3 37:3 35:3 34:3 39:2 18:2 40:1 21:1 89:2 42:2 43:6 45:3 44:3
+k	Pecharunt ex	SFA 39	SFA	39	Basic	No	seite
+k	Roaring Moon	TEF 109	TEF	109	Basic	No	seite
+k	Dark Patch	ASR 139	ASR	139	Item	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	102	Liam Pavone	Roaring Moon	13252				papier		2026-12-20T00:49:46.054015+00:00	206:3 207:2 29:1 52:1 9:1 208:1 30:1 111:1 32:4 13:1 54:1 36:4 14:4 17:4 33:4 209:4 35:4 18:2 40:1 21:1 113:1 57:1 42:4 92:9
+k	Rock Chestplate	SVI 192	SVI	192	Tool	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	103	Lyra Kraemer	Ogerpon Mimikyu	13253				papier		2026-12-20T00:49:46.054015+00:00	161:4 84:4 13:4 10:4 152:3 98:3 54:2 96:2 34:4 14:4 56:1 18:1 40:1 88:1 33:1 172:1 174:1 89:1 210:1 104:3 26:4 62:4 73:3 45:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	104	Jake Pilch	Charizard Pidgeot	13254				papier		2026-12-20T00:49:46.054015+00:00	46:2 183:1 47:1 48:2 2:2 49:1 3:1 6:2 7:2 9:1 51:1 52:1 53:1 50:1 54:4 10:2 13:2 75:1 12:1 55:1 15:4 17:4 16:4 22:2 14:2 56:2 40:1 18:1 154:1 57:1 58:1 76:1 60:1 61:5
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	105	Alexander Remick	Raging Bolt Ogerpon	13255				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:4 9:1 29:1 30:1 32:4 13:1 10:1 33:4 14:4 36:4 35:3 34:3 39:2 37:2 18:2 21:1 38:1 40:1 89:2 42:2 43:6 45:3 44:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	106	Enrique Avila	Palkia Dusknoir	13256				papier		2026-12-20T00:49:46.054015+00:00	144:3 49:1 3:2 138:2 139:2 140:1 141:1 8:1 142:1 9:1 29:1 196:1 30:1 10:4 136:2 14:4 17:4 15:4 18:4 36:2 33:2 41:1 23:1 22:1 21:1 87:1 16:1 42:3 143:7
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	107	Austin Ellis	Terapagos Noctowl	13257				papier		2026-12-20T00:49:46.054015+00:00	0:4 1:4 2:3 3:2 4:3 5:2 6:1 7:1 8:1 9:1 151:1 10:2 11:2 13:1 75:1 14:4 15:4 17:4 16:3 18:3 22:1 20:1 19:1 21:1 23:1 24:1 25:3 26:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	108	John Maas	Terapagos Noctowl	13258				papier		2026-12-20T00:49:46.054015+00:00	0:4 1:4 144:3 3:2 4:3 5:2 6:1 7:1 8:1 9:1 10:3 11:2 55:1 75:1 12:1 14:4 15:4 16:3 18:3 17:3 22:1 23:1 87:1 19:1 21:1 24:1 25:3 26:4
+k	Gouging Fire ex	TEF 38	TEF	38	Basic	No	seite
+k	Entei V	BRS 22	BRS	22	Basic	No	seite
+k	Magma Basin	BRS 144	BRS	144	Stadium	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	109	Mauricio Patino	Gouging Fire	13259				papier		2026-12-20T00:49:46.054015+00:00	211:3 212:2 81:2 203:1 30:1 9:1 29:1 32:4 13:3 14:4 17:4 36:4 33:4 159:3 39:2 40:1 86:1 89:2 57:1 213:4 61:6 118:4 92:2
+k	Pidgey	MEW 16	MEW	16	Basic	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	110	Ramon Miranda	Charizard Pidgeot	13260				papier		2026-12-20T00:49:46.054015+00:00	145:1 46:1 183:1 47:1 48:2 6:1 214:1 7:2 144:1 49:1 3:1 181:1 182:1 50:1 52:1 9:1 51:1 212:1 54:3 10:3 13:2 75:1 12:1 55:1 17:4 15:4 16:3 14:3 56:2 87:1 100:1 18:1 21:1 22:1 58:1 57:1 213:1 61:5
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	111	Iain Harding	Regidrago	13261				papier		2026-12-20T00:49:46.054015+00:00	155:3 156:3 28:3 65:2 158:1 194:1 157:1 195:1 50:1 9:1 142:1 53:1 29:1 11:4 13:2 10:2 17:4 14:4 159:4 33:4 56:2 100:1 21:1 23:1 72:1 43:7 61:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	112	Zach Prah	Raging Bolt Ogerpon	13262				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:3 9:1 30:1 29:1 147:1 32:4 13:1 10:1 33:4 14:4 37:3 34:3 35:3 18:2 36:2 39:2 40:1 21:1 17:1 89:2 42:3 43:6 45:3 44:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	113	Samuel Scime	Lugia Archeops	13072				papier		2026-12-20T00:49:46.054015+00:00	120:4 121:3 119:4 122:3 123:3 52:2 29:1 124:1 8:1 13:4 11:3 10:3 112:1 17:4 128:4 129:2 130:4 118:4 26:3 62:3 132:2 131:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	114	Matt Marusik	Roaring Moon	13263				papier		2026-12-20T00:49:46.054015+00:00	206:3 207:2 208:1 9:1 30:1 142:1 29:1 32:4 95:2 13:1 17:4 14:4 209:4 35:4 33:4 36:4 34:2 21:1 56:1 18:1 40:1 88:1 42:4 92:8
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	115	Caleb Tomas	Snorlax Stall	12924				papier		2026-12-20T00:49:46.054015+00:00	160:4 84:2 51:2 161:2 162:1 176:1 54:4 165:3 98:3 13:2 164:2 168:1 167:1 169:1 166:1 22:4 34:4 170:4 14:4 40:2 87:1 39:1 18:1 171:3 57:1 172:1 89:1 116:1 61:2
+k	Roseanne's Backup	BRS 148	BRS	148	Supporter		seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	116	Taylor Whalen	Lugia Archeops	13264				papier		2026-12-20T00:49:46.054015+00:00	119:4 120:3 121:3 122:2 123:2 52:2 125:1 124:1 8:1 29:1 11:4 13:4 10:2 127:1 215:1 17:4 128:4 14:2 129:2 130:4 118:4 62:3 26:3 132:1 131:1
+k	Miraidon ex	SVI 81	SVI	81	Basic	No	seite
+k	Mewtwo ex	PAR 58	PAR	58	Basic	No	seite
+k	Zapdos	PGO 29	PGO	29	Basic	No	seite
+k	Electric Generator	SVI 170	SVI	170	Item	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	117	Yizhi Ren	Miraidon	13265				papier		2026-12-20T00:49:46.054015+00:00	216:2 126:2 124:1 217:1 29:1 52:1 142:1 9:1 8:1 30:1 218:1 111:1 54:4 13:3 14:4 17:4 219:4 39:2 21:1 57:1 71:1 89:1 25:4 44:16 26:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	118	Ian Robb	Palkia Dusknoir	13266				papier		2026-12-20T00:49:46.054015+00:00	2:3 49:1 3:2 140:2 141:1 138:2 139:2 85:1 30:1 142:1 9:1 29:1 8:1 10:4 11:2 17:4 15:4 18:4 14:3 16:2 36:2 33:2 21:1 23:1 87:1 22:1 42:3 143:7
+k	Janine's Secret Art	SFA 59	SFA	59	Supporter	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	119	Devin Stephens	Roaring Moon	13267				papier		2026-12-20T00:49:46.054015+00:00	206:4 30:1 142:1 207:1 208:1 29:1 203:1 32:4 220:2 209:4 159:4 14:4 35:4 17:3 33:3 36:2 18:2 21:1 40:1 34:1 87:1 42:4 92:8 143:2
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	120	Uddish Sood	Banette Gardevoir	12981				papier		2026-12-20T00:49:46.054015+00:00	185:4 186:3 187:1 77:2 78:1 79:4 80:2 81:2 151:1 142:1 66:1 10:4 11:2 13:2 188:1 55:1 16:4 17:4 36:3 14:2 56:1 22:1 21:1 189:1 116:2 73:6 190:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	121	Kenneth Xu	Raging Bolt Ogerpon	13268				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:4 30:1 29:1 9:1 147:1 32:4 10:1 13:1 75:1 33:4 14:4 35:3 34:3 39:2 36:2 18:2 40:1 21:1 37:1 38:1 41:1 89:2 42:2 43:6 45:3 44:3
+k	Energy Search	SVI 172	SVI	172	Item	No	seite
+k	Exp. Share	SVI 174	SVI	174	Tool	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	122	Ramiro Galindo	Dragapult Pidgeot	13269				papier		2026-12-20T00:49:46.054015+00:00	63:4 64:2 65:3 6:2 7:2 144:1 49:1 3:1 51:1 52:1 50:1 9:1 54:4 13:2 10:2 69:1 68:1 11:1 16:4 15:4 17:4 22:2 14:1 221:1 56:1 23:1 222:1 70:1 71:1 57:1 105:1 61:3 73:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	123	Colin Alber	Terapagos Noctowl	13270				papier		2026-12-20T00:49:46.054015+00:00	144:3 3:2 0:3 1:3 4:3 5:2 134:2 6:1 7:1 9:1 8:1 10:2 11:2 12:1 75:1 13:1 15:4 16:4 14:4 17:3 18:3 23:1 19:1 22:1 87:1 21:1 24:1 25:3 26:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	124	Stephen Lowe	Snorlax Stall	13271				papier		2026-12-20T00:49:46.054015+00:00	160:4 51:2 161:2 84:1 165:4 54:4 98:3 13:2 164:2 167:1 169:1 168:1 166:1 10:1 96:1 22:4 34:4 14:4 170:4 40:2 39:1 56:1 87:1 171:2 172:1 89:1 57:1 72:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	125	Alex LeBlanc	Terapagos Noctowl	13272				papier		2026-12-20T00:49:46.054015+00:00	133:4 1:4 144:3 3:2 4:3 5:2 6:1 7:1 9:1 8:1 11:2 10:2 75:1 13:1 12:1 14:4 15:4 16:4 17:3 18:3 19:1 23:1 20:1 22:1 21:1 24:1 25:3 26:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	126	Iyla Sutherland	Iron Thorns	13273				papier		2026-12-20T00:49:46.054015+00:00	94:4 54:4 13:4 95:3 98:3 11:3 96:1 166:1 168:1 99:4 34:4 88:2 101:2 33:1 41:1 21:1 40:1 102:2 89:2 103:1 76:1 104:3 44:7 26:4
+k	Thundurus	OBF 70	OBF	70	Basic	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	127	Solomon Shurge	Miraidon	13274				papier		2026-12-20T00:49:46.054015+00:00	216:2 126:2 29:2 223:1 218:1 51:1 124:1 111:1 52:1 142:1 9:1 8:1 217:1 54:4 13:3 10:1 219:4 17:3 14:3 87:1 21:1 39:1 41:1 89:1 57:1 71:1 25:3 44:15 26:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	128	Eric Ridgeway	Miraidon	13275				papier		2026-12-20T00:49:46.054015+00:00	216:2 124:2 218:2 126:2 8:1 52:1 111:1 142:1 30:1 9:1 29:1 217:1 54:3 13:3 10:1 11:1 219:4 17:4 39:2 14:2 21:1 56:1 71:1 57:1 89:1 25:3 44:15 26:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	129	Adrian Seidel	Raging Bolt Ogerpon	13276				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:4 144:1 3:1 29:1 9:1 30:1 147:1 32:4 13:1 75:1 14:4 33:4 36:3 37:3 39:2 18:2 17:1 15:1 40:1 34:1 21:1 89:2 42:3 43:6 45:3 44:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	130	Brandon Joestar	Raging Bolt Ogerpon	13277				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:3 30:1 29:1 111:1 9:1 147:1 32:4 13:2 10:1 75:1 33:4 34:4 14:4 37:3 17:2 39:2 41:1 87:1 21:1 40:1 18:1 38:1 89:2 42:1 43:6 44:3 45:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	131	Charlie Thompson	Snorlax Stall	13278				papier		2026-12-20T00:49:46.054015+00:00	160:4 51:2 84:2 161:2 8:1 162:1 54:4 98:3 164:2 165:2 13:1 173:1 166:1 169:1 168:1 167:1 22:4 14:4 34:4 40:2 170:2 87:1 18:1 39:1 86:1 171:2 89:1 174:1 57:1 76:1 91:2 62:2 118:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	132	Tim Vince	Snorlax Stall	13279				papier		2026-12-20T00:49:46.054015+00:00	160:4 51:2 84:2 161:1 162:1 54:4 98:3 165:2 164:2 10:2 167:1 166:1 13:1 168:1 173:1 170:4 34:4 14:4 22:4 40:3 87:1 39:1 18:1 86:1 171:3 89:2 57:1 72:2 116:1
+k	Sandy Shocks ex	PAR 108	PAR	108	Basic	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	133	Eric Petersberger	Raging Bolt Ogerpon	13280				papier		2026-12-20T00:49:46.054015+00:00	28:3 27:3 2:1 3:1 9:1 30:1 29:1 111:1 224:1 32:4 68:1 34:3 33:3 36:3 14:3 37:2 18:2 40:2 39:2 17:2 21:1 15:1 38:1 22:1 87:1 56:1 42:3 43:5 44:3 45:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	134	Justin Blanchard	Regidrago	13281				papier		2026-12-20T00:49:46.054015+00:00	155:3 156:3 28:3 65:2 157:1 158:1 29:1 9:1 50:1 142:1 53:1 195:1 11:4 10:3 13:2 14:4 17:4 33:4 159:4 56:2 23:1 21:1 100:1 72:1 43:7 61:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	135	Gabriel Kuchera	Snorlax Stall	13282				papier		2026-12-20T00:49:46.054015+00:00	160:4 84:2 161:2 51:2 162:1 98:4 54:4 164:2 165:2 166:1 173:1 168:1 13:1 10:1 169:1 14:4 22:4 34:4 170:3 40:3 39:1 86:1 18:1 87:1 171:3 89:2 57:1 72:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	136	Bryan Holkup	Regidrago	12991				papier		2026-12-20T00:49:46.054015+00:00	155:3 156:3 28:3 65:2 193:1 157:1 158:1 50:1 195:1 29:1 142:1 9:1 53:1 11:4 10:2 13:2 17:4 14:4 33:4 159:4 56:2 23:1 21:1 72:1 146:1 43:7 61:3
+k	Hassel	TWM 151	TWM	151	Supporter	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	137	Kiel Homa	Lost Box Charizard	13283				papier		2026-12-20T00:49:46.054015+00:00	148:4 151:1 8:1 149:1 150:1 124:1 9:1 50:1 111:1 74:1 152:4 225:1 93:1 13:1 10:1 16:4 39:4 14:4 153:4 56:3 23:3 41:2 87:1 21:1 34:1 18:1 22:1 71:1 76:1 116:1 44:3 61:2 73:2
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	138	Anthony Ouertani	Charizard Pidgeot	13284				papier		2026-12-20T00:49:46.054015+00:00	46:3 47:1 48:2 6:2 7:2 2:2 49:1 3:1 51:2 50:1 9:1 52:1 54:4 13:2 10:2 12:1 55:1 17:4 16:4 15:4 14:3 56:2 22:2 18:1 57:1 58:1 59:1 72:1 60:1 61:5 62:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	139	Garrett Dukes	Palkia Dusknoir	13285				papier		2026-12-20T00:49:46.054015+00:00	2:3 49:1 3:2 138:2 139:2 140:1 141:1 30:1 8:1 9:1 142:1 29:1 10:4 166:1 136:1 17:4 14:4 18:4 15:4 36:3 33:2 22:1 21:1 16:1 23:1 87:1 88:1 42:3 143:7
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	140	Casey Bennink	Snorlax Stall	13286				papier		2026-12-20T00:49:46.054015+00:00	160:4 51:2 161:2 84:2 162:1 179:1 54:4 98:3 165:2 164:2 13:1 168:1 173:1 167:1 166:1 169:1 10:1 34:4 14:4 22:4 40:3 170:3 39:1 87:1 18:1 171:2 89:1 57:1 172:1 72:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	141	Derek OBryan	Raging Bolt Ogerpon	13287				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:4 9:1 147:1 29:1 30:1 32:4 13:1 10:1 75:1 33:4 36:4 14:4 35:3 34:3 37:3 39:2 40:2 18:2 21:1 42:2 43:5 45:3 44:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	142	Nick Robinson	Pidgeot Control	13288				papier		2026-12-20T00:49:46.054015+00:00	84:3 6:2 7:2 51:2 180:1 52:1 135:1 8:1 176:1 196:1 177:1 54:4 98:3 10:1 13:1 167:1 173:1 169:1 164:1 165:1 12:1 166:1 168:1 14:4 17:3 22:3 15:2 40:2 87:1 16:1 89:2 76:1 57:1 172:1 116:1 62:2 26:2 61:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	143	James Bratton	Iron Thorns	13289				papier		2026-12-20T00:49:46.054015+00:00	94:4 54:3 11:3 13:3 95:3 96:3 98:2 10:1 173:1 99:4 34:4 101:2 20:2 41:2 100:1 88:1 33:1 102:3 76:1 103:1 171:1 104:2 44:7 26:4 131:1
+k	Noibat	PAL 152	PAL	152	Basic	No	seite
+k	Mawile V	SIT 70	SIT	70	Basic	No	seite
+k	Mawile VSTAR	SIT 71	SIT	71	VSTAR	No	seite
+k	Glimmet	PAL 124	PAL	124	Basic	No	seite
+k	Glimmora ex	OBF 123	OBF	123	Stage 1	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	144	Giancarlo Bortolon	Ogerpon Noivern	13290				papier		2026-12-20T00:49:46.054015+00:00	161:4 226:3 194:2 227:1 228:1 229:1 230:1 54:4 152:3 98:3 10:3 96:2 13:1 17:4 34:4 14:2 16:1 20:1 205:1 33:1 18:1 210:1 71:1 103:1 171:1 105:1 116:1 45:6 26:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	145	Jonathon Dunford	Snorlax Stall	13291				papier		2026-12-20T00:49:46.054015+00:00	160:4 51:2 84:2 161:2 176:1 162:1 54:4 98:3 164:2 165:2 13:2 10:1 173:1 167:1 166:1 168:1 169:1 22:4 34:4 14:4 170:3 40:2 39:1 87:1 18:1 171:3 172:1 57:1 89:1 72:2 61:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	146	Ethan Hegyi	Regidrago	13292				papier		2026-12-20T00:49:46.054015+00:00	155:3 156:3 28:3 65:2 157:1 193:1 158:1 29:1 142:1 9:1 50:1 195:1 53:1 11:4 10:2 13:2 14:4 17:4 33:4 159:4 56:2 100:1 23:1 21:1 72:1 43:7 61:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	147	Kevin Deitche	Palkia Dusknoir	13293				papier		2026-12-20T00:49:46.054015+00:00	144:3 49:1 3:2 138:2 139:2 140:1 141:1 30:1 8:1 9:1 142:1 29:1 10:4 136:2 166:1 18:4 14:4 17:4 15:4 36:3 33:2 87:1 23:1 22:1 21:1 16:1 42:3 143:7
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	149	Cory Tangman	Raging Bolt Ogerpon	13294				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:3 29:1 30:1 31:1 9:1 32:4 13:1 10:1 75:1 14:4 33:4 34:3 35:3 18:3 37:2 39:2 40:2 21:1 87:1 41:1 38:1 56:1 42:2 43:6 44:3 45:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	150	Jared Grimes	Terapagos Noctowl	13295				papier		2026-12-20T00:49:46.054015+00:00	4:4 133:3 1:3 6:2 7:2 2:2 3:2 5:2 134:2 9:1 8:1 11:2 10:2 55:1 13:1 75:1 14:4 15:4 17:3 16:3 18:3 19:1 87:1 23:1 21:1 22:1 25:3 26:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	151	Kenneth Bishop	Charizard Pidgeot	13002				papier		2026-12-20T00:49:46.054015+00:00	46:3 47:1 48:2 6:2 7:2 2:2 49:1 3:1 50:1 163:1 51:1 52:1 9:1 54:4 10:2 13:2 55:1 12:1 75:1 17:4 15:4 16:4 14:2 22:2 56:2 87:1 18:1 154:1 58:1 57:1 60:1 61:6
+k	Arceus V	BRS 122	BRS	122	Basic	No	seite
+k	Arceus VSTAR	BRS 123	BRS	123	VSTAR	No	seite
+k	Charcadet	SVI 40	SVI	40	Basic	No	seite
+k	Armarouge	SVI 41	SVI	41	Stage 1	No	seite
+k	Delphox V	LOR 27	LOR	27	Basic	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	152	Carter Malnaik	Arceus Armarouge	13296				papier		2026-12-20T00:49:46.054015+00:00	231:4 232:3 233:2 234:2 50:1 142:1 235:1 124:1 9:1 81:1 211:1 10:4 11:4 13:2 14:4 17:4 22:2 18:2 87:1 23:1 21:1 213:4 61:7 26:3 190:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	153	Axel Alvarez	Terapagos Noctowl	13297				papier		2026-12-20T00:49:46.054015+00:00	133:2 0:2 1:4 4:4 2:2 144:1 3:2 5:2 6:1 7:1 8:1 9:1 74:1 11:2 10:2 96:1 13:1 75:1 14:4 16:4 15:4 17:3 18:2 19:1 22:1 21:1 23:1 24:1 25:3 26:4
+k	Great Tusk	TEF 97	TEF	97	Basic	No	seite
+k	Explorer's Guidance	TEF 147	TEF	147	Supporter	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	154	Yihao Chen	Ancient Box	13298				papier		2026-12-20T00:49:46.054015+00:00	208:4 203:3 236:2 206:2 9:1 30:1 151:1 207:1 237:4 32:4 13:1 33:4 17:3 14:3 18:2 34:2 22:2 86:1 38:1 56:1 40:1 209:1 113:4 114:1 42:3 92:7
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	155	Sam Elliott	Iron Thorns	13299				papier		2026-12-20T00:49:46.054015+00:00	94:4 95:4 11:4 13:4 96:3 54:3 10:2 98:1 34:4 88:3 99:3 101:2 41:1 33:1 102:3 76:1 103:1 104:3 105:1 44:7 26:4 131:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	156	Stephen Eshghy	Terapagos Noctowl	13300				papier		2026-12-20T00:49:46.054015+00:00	133:4 1:4 2:3 3:2 4:3 5:2 6:1 7:1 8:1 9:1 10:2 11:2 13:1 75:1 12:1 16:4 14:4 15:4 17:3 18:3 22:1 19:1 23:1 21:1 24:1 25:4 26:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	157	Ellie Davis	Dragapult Dusknoir	13301				papier		2026-12-20T00:49:46.054015+00:00	63:4 64:2 65:3 144:2 49:1 3:2 51:2 9:1 67:1 66:1 52:1 54:4 10:2 68:1 13:1 12:1 93:1 15:4 16:4 14:3 17:3 22:2 18:1 23:1 33:1 70:1 57:1 71:1 222:1 72:1 61:3 73:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	158	David Zheng	Charizard Pidgeot	13302				papier		2026-12-20T00:49:46.054015+00:00	46:3 47:1 48:2 2:2 49:1 3:1 6:2 7:2 51:2 50:1 52:1 9:1 54:3 10:3 13:2 75:1 55:1 12:1 16:4 14:4 15:4 17:4 22:2 56:2 18:1 154:1 58:1 57:1 60:1 61:5
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	159	Brandon Woodward	Lugia Archeops	13303				papier		2026-12-20T00:49:46.054015+00:00	119:4 120:3 121:3 122:2 123:2 52:2 8:1 124:1 126:1 29:1 125:1 13:4 11:3 10:2 127:1 17:4 128:4 14:2 33:1 129:2 118:4 130:4 26:4 131:1 62:1 44:1 132:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	160	Brant Lesher	Terapagos Noctowl	13304				papier		2026-12-20T00:49:46.054015+00:00	144:3 3:2 133:3 1:3 4:3 6:2 7:2 5:2 8:1 9:1 10:3 11:2 96:1 12:1 13:1 75:1 14:4 15:4 16:3 17:3 18:3 23:1 22:1 21:1 19:1 24:1 25:3 26:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	161	Ryan Price	Raging Bolt Ogerpon	13305				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:4 9:1 29:1 147:1 30:1 32:4 10:1 13:1 75:1 14:4 33:4 34:3 37:3 36:2 35:2 18:2 39:2 21:1 41:1 40:1 89:2 42:2 43:6 45:3 44:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	162	Dylan Schmitt	Dragapult Dusknoir	13306				papier		2026-12-20T00:49:46.054015+00:00	63:4 64:3 65:3 2:2 49:1 3:2 52:1 9:1 51:1 54:4 10:2 13:1 68:1 75:1 15:4 16:4 17:4 14:3 22:2 18:1 56:1 33:1 41:1 23:1 71:1 57:1 90:1 70:1 72:1 73:3 61:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	163	Griffin Norvell	Iron Thorns	13307				papier		2026-12-20T00:49:46.054015+00:00	94:4 54:4 13:4 95:4 11:4 98:2 96:1 99:4 34:4 88:2 41:2 100:1 33:1 20:1 14:1 101:1 21:1 102:3 76:1 103:1 104:3 44:7 26:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	186	Josh Himstedt	Iron Thorns	13307				papier		2026-12-20T00:49:46.054015+00:00	94:4 54:4 13:4 95:4 11:4 98:2 96:1 99:4 34:4 88:2 41:2 100:1 33:1 20:1 14:1 101:1 21:1 102:3 76:1 103:1 104:3 44:7 26:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	164	Claudio Avendano	Gholdengo	13026				papier		2026-12-20T00:49:46.054015+00:00	198:4 199:4 181:1 182:1 138:1 139:1 30:1 9:1 188:3 13:2 10:2 136:2 55:1 16:4 38:4 14:4 33:3 18:2 17:2 21:1 87:1 37:1 23:1 100:1 146:1 42:1 143:6 201:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	183	Cory Dickman	Gholdengo	13026				papier		2026-12-20T00:49:46.054015+00:00	198:4 199:4 181:1 182:1 138:1 139:1 30:1 9:1 188:3 13:2 10:2 136:2 55:1 16:4 38:4 14:4 33:3 18:2 17:2 21:1 87:1 37:1 23:1 100:1 146:1 42:1 143:6 201:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	165	Bryce Johnson	Raging Bolt Ogerpon	13308				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:4 9:1 30:1 31:1 29:1 32:4 13:1 14:4 33:4 36:3 34:3 37:3 18:2 39:2 35:2 17:2 21:1 40:1 41:1 38:1 42:2 43:6 44:3 45:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	166	Conner Hurst	Terapagos Noctowl	13309				papier		2026-12-20T00:49:46.054015+00:00	4:4 133:3 1:3 6:2 7:2 2:2 3:2 134:2 5:2 9:1 8:1 11:1 10:1 98:1 55:1 13:1 75:1 12:1 14:4 17:4 15:4 16:3 22:1 21:1 19:1 87:1 40:1 41:1 18:1 25:3 26:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	167	Jeff Heimann	Terapagos Noctowl	13310				papier		2026-12-20T00:49:46.054015+00:00	0:4 1:4 4:3 144:2 49:1 3:2 5:2 6:1 7:1 8:1 9:1 10:3 11:2 13:1 75:1 12:1 14:4 15:4 16:3 18:3 17:3 22:1 20:1 19:1 21:1 23:1 24:1 25:3 26:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	168	Benjamin Nackman	Terapagos Noctowl	13311				papier		2026-12-20T00:49:46.054015+00:00	133:4 1:4 2:2 144:1 3:2 4:3 5:2 6:1 7:1 8:1 9:1 11:2 10:2 12:1 55:1 75:1 13:1 96:1 14:4 15:4 17:3 16:3 18:3 23:1 21:1 22:1 19:1 24:1 25:3 26:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	169	Jordon Barrow	Gardevoir	13312				papier		2026-12-20T00:49:46.054015+00:00	77:4 79:4 80:2 81:2 82:1 83:1 203:1 85:1 30:1 54:4 10:4 55:1 13:1 16:4 17:2 33:2 56:2 22:2 14:1 87:1 18:1 154:1 15:1 76:2 89:2 90:1 72:1 116:1 73:7 92:2
+k	Pidgeotto	MEW 17	MEW	17	Stage 1	No	seite
+k	Rellor	TEF 23	TEF	23	Basic	No	seite
+k	Rabsca	TEF 24	TEF	24	Stage 1	No	seite
+k	Grand Tree	SCR 136	SCR	136	Stadium	Yes	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	170	Eric Lorenzen	Charizard Pidgeot	13313				papier		2026-12-20T00:49:46.054015+00:00	46:3 47:1 48:2 6:2 238:1 7:2 2:2 49:1 3:1 239:1 240:1 50:1 51:1 9:1 52:1 54:3 10:2 13:2 12:1 55:1 16:4 17:4 15:4 14:3 56:2 22:2 57:1 90:1 58:1 241:1 60:1 61:5 26:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	171	Steven Gripshover	Raging Bolt Ogerpon	13314				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:4 30:1 29:1 9:1 31:1 32:4 13:1 10:1 14:4 33:4 34:3 35:2 39:2 17:2 18:2 37:2 40:1 38:1 41:1 21:1 89:2 42:3 43:6 45:3 44:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	172	Will Jenkins	Iron Thorns	13315				papier		2026-12-20T00:49:46.054015+00:00	94:4 13:4 11:4 95:4 54:4 98:2 34:4 99:4 35:3 88:2 101:2 33:1 41:1 20:1 21:1 102:2 76:1 103:1 171:1 104:3 44:7 26:4
+k	Grabber	MEW 162	MEW	162	Item	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	173	Christopher Butler	Iron Thorns	13316				papier		2026-12-20T00:49:46.054015+00:00	94:4 54:4 13:4 95:3 10:2 96:2 11:2 98:2 97:1 169:1 99:4 34:3 88:2 101:2 33:1 20:1 242:1 41:1 21:1 102:3 76:1 103:1 104:3 44:7 26:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	174	Jac Carter	Charizard Pidgeot	13317				papier		2026-12-20T00:49:46.054015+00:00	46:3 47:1 48:2 6:2 7:2 2:2 49:1 3:1 51:1 52:1 9:1 50:1 212:1 54:4 10:2 13:2 55:1 75:1 93:1 12:1 16:4 15:4 14:3 17:3 56:2 21:1 18:1 22:1 19:1 58:1 57:1 60:1 61:6
+k	Gimmighoul	PAR 87	PAR	87	Basic	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	175	Alek Estrada	Gholdengo	13318				papier		2026-12-20T00:49:46.054015+00:00	198:3 243:1 199:4 138:1 139:1 9:1 30:1 188:3 136:2 10:2 13:2 166:1 55:1 16:4 38:4 14:4 33:3 17:2 100:2 18:2 23:1 37:1 87:1 21:1 146:1 42:1 143:6 201:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	176	Brandon Baughn	Lugia Archeops	13319				papier		2026-12-20T00:49:46.054015+00:00	119:4 120:3 121:3 52:2 122:1 123:1 8:1 124:1 125:1 111:1 29:1 126:1 9:1 135:1 13:4 11:3 10:2 127:1 17:4 128:4 14:2 129:2 130:4 118:4 26:4 62:1 132:1 131:1 44:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	177	Chris Franco	Raging Bolt Ogerpon	13320				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:4 29:1 9:1 30:1 32:4 75:1 13:1 10:1 14:4 33:4 37:3 34:3 35:3 18:2 17:2 36:2 21:1 40:1 39:1 89:1 42:3 43:6 45:3 44:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	178	Sean Burns	Regidrago	12956				papier		2026-12-20T00:49:46.054015+00:00	155:3 156:3 28:3 65:2 157:1 158:1 142:1 29:1 50:1 195:1 53:1 9:1 11:4 10:2 13:2 17:4 14:4 33:4 159:4 56:2 21:1 23:1 100:1 72:1 146:1 43:7 61:3
+k	Minccino	BRS 124	BRS	124	Basic	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	179	Alec Imaizumi	Lugia Archeops	13321				papier		2026-12-20T00:49:46.054015+00:00	119:4 120:3 121:3 244:1 122:1 123:2 52:2 8:1 124:1 135:1 111:1 29:1 13:4 11:3 10:2 127:1 128:4 17:4 14:2 137:1 129:2 130:4 118:4 62:3 26:3 131:1 132:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	180	Jesse Parker	Lugia Archeops	13322				papier		2026-12-20T00:49:46.054015+00:00	119:4 120:3 121:3 52:2 122:1 123:1 8:1 124:1 9:1 29:1 125:1 126:1 85:1 13:4 11:3 10:2 127:1 128:4 17:4 14:2 33:1 129:2 130:4 118:4 26:4 62:1 132:1 131:1 44:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	181	James Hamilton	Charizard Pidgeot	13323				papier		2026-12-20T00:49:46.054015+00:00	46:2 145:1 47:1 48:2 144:2 49:1 3:1 6:2 7:2 53:1 51:1 52:1 9:1 50:1 54:4 10:2 55:1 13:1 12:1 17:4 16:4 15:4 18:2 14:2 41:1 100:1 40:1 56:1 22:1 59:1 57:1 58:1 72:1 60:1 61:5 62:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	182	Frank Luciano	Charizard Pidgeot	13324				papier		2026-12-20T00:49:46.054015+00:00	46:3 47:1 48:2 6:2 238:1 7:2 2:2 49:1 3:2 9:1 51:1 52:1 50:1 54:4 10:1 75:1 12:1 55:1 13:1 96:1 93:1 15:4 17:4 16:4 22:2 56:2 14:2 18:1 40:1 57:1 58:1 241:1 213:1 61:5
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	184	Jeffrey Nieslawski	Palkia Noctowl	13325				papier		2026-12-20T00:49:46.054015+00:00	138:3 139:2 133:3 1:3 4:2 5:2 8:1 52:1 142:1 9:1 30:1 136:4 13:2 10:2 14:4 17:3 18:2 159:2 192:2 23:2 33:2 87:1 88:1 21:1 16:1 100:1 25:3 143:7
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	185	Nathaniel Wilson	Palkia Dusknoir	13326				papier		2026-12-20T00:49:46.054015+00:00	2:3 49:1 3:2 138:2 139:2 140:1 141:1 111:1 8:1 30:1 9:1 142:1 29:1 10:3 136:2 12:1 18:4 17:4 14:4 15:4 33:2 36:2 23:1 21:1 22:1 41:1 16:1 87:1 42:3 143:7
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	187	Paul Miller	Dragapult Pidgeot	13327				papier		2026-12-20T00:49:46.054015+00:00	63:4 64:3 65:3 6:2 7:2 195:1 66:1 9:1 51:1 54:4 10:3 13:2 55:1 68:1 15:4 16:4 14:4 22:2 17:2 18:1 33:1 23:1 76:1 70:1 57:1 71:1 72:1 91:1 61:3 73:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	188	Grayson Jones	Terapagos Noctowl	13328				papier		2026-12-20T00:49:46.054015+00:00	133:4 1:4 2:3 3:2 4:3 5:2 6:1 7:1 8:1 9:1 151:1 11:1 55:1 10:1 13:1 96:1 127:1 75:1 15:4 16:4 14:4 17:4 18:2 21:1 22:1 19:1 23:1 24:1 25:3 26:4
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	189	I-Chen Lin	Lugia Archeops	13329				papier		2026-12-20T00:49:46.054015+00:00	119:4 120:3 121:3 122:1 244:1 123:2 52:2 85:1 8:1 124:1 126:1 135:1 13:4 11:3 10:2 127:1 17:4 128:4 137:2 33:1 14:1 129:1 130:4 118:4 26:3 62:2 132:1 131:1 44:1
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	190	Jake Reed	Raging Bolt Ogerpon	13330				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:4 29:1 9:1 147:1 30:1 32:4 13:1 10:1 68:1 75:1 33:4 14:4 34:3 39:2 37:2 18:2 36:2 35:2 40:1 41:1 21:1 89:2 42:2 43:6 45:3 44:3
+k	Calamitous Wasteland	PAL 175	PAL	175	Stadium	No	seite
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	192	Benjamin Merritt	Banette Gardevoir	13331				papier		2026-12-20T00:49:46.054015+00:00	185:4 186:3 187:1 77:3 79:3 80:2 81:2 66:1 151:1 142:1 10:4 11:2 188:1 55:1 13:1 17:4 16:4 36:3 22:2 14:2 56:1 21:1 189:2 245:2 73:6 190:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	193	Minghang Liu	Raging Bolt Ogerpon	13058				papier		2026-12-20T00:49:46.054015+00:00	27:4 28:4 29:1 31:1 9:1 30:1 32:4 75:1 10:1 13:1 14:4 33:4 36:3 34:3 18:3 35:3 38:1 37:1 41:1 21:1 39:1 40:1 42:3 43:6 44:3 45:3
+d	0005	453	Regional Louisville, KY – Limitless	2024-10-12	BRS-SCR	194	Trey Rayburn	Palkia Dusknoir	13332				papier		2026-12-20T00:49:46.054015+00:00	2:2 144:1 49:1 3:2 138:2 139:2 140:1 141:1 29:1 142:1 9:1 30:1 8:1 10:4 136:2 13:1 17:4 14:4 15:4 18:4 33:3 41:1 21:1 88:1 22:1 16:1 23:1 87:1 170:1 42:2 143:7
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	1	James Cox	Regidrago	12982				papier		2026-12-20T00:53:08.658954+00:00	155:3 156:3 28:3 65:2 157:1 158:1 133:1 1:1 29:1 9:1 142:1 53:1 50:1 11:4 10:2 13:2 17:4 14:4 159:4 33:3 56:2 100:1 23:1 21:1 146:1 72:1 43:7 61:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	5	Kaiwen Cabbabe	Regidrago	12982				papier		2026-12-20T00:53:08.658954+00:00	155:3 156:3 28:3 65:2 157:1 158:1 133:1 1:1 29:1 9:1 142:1 53:1 50:1 11:4 10:2 13:2 17:4 14:4 159:4 33:3 56:2 100:1 23:1 21:1 146:1 72:1 43:7 61:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	31	Brent Tonisson	Regidrago	12982				papier		2026-12-20T00:53:08.658954+00:00	155:3 156:3 28:3 65:2 157:1 158:1 133:1 1:1 29:1 9:1 142:1 53:1 50:1 11:4 10:2 13:2 17:4 14:4 159:4 33:3 56:2 100:1 23:1 21:1 146:1 72:1 43:7 61:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	2	Clement Courbois	Dragapult Pidgeot	13399				papier		2026-12-20T00:53:08.658954+00:00	63:4 64:2 65:3 6:2 7:2 51:1 9:1 66:1 195:1 54:4 10:3 13:2 68:1 55:1 15:4 16:4 14:3 22:3 17:2 87:1 33:1 18:1 41:1 70:1 57:1 71:1 76:1 72:1 91:1 61:3 73:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	3	Rone Nielsen	Snorlax Stall	13402				papier		2026-12-20T00:53:08.658954+00:00	160:4 84:3 51:2 161:1 196:1 54:4 98:4 165:3 166:2 13:2 164:2 167:1 168:1 173:1 22:4 34:4 14:4 40:3 170:3 87:1 21:1 18:1 89:2 57:1 171:1 116:2 62:2
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	4	Alberto Conti	Regidrago	13400				papier		2026-12-20T00:53:08.658954+00:00	155:3 156:3 28:3 65:2 157:1 158:1 29:1 142:1 9:1 53:1 50:1 11:4 10:3 13:2 98:1 17:4 14:4 159:4 33:4 56:2 100:1 21:1 72:1 146:1 43:7 61:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	6	Joshua Vanoverschelde	Lugia Archeops	12230				papier		2026-12-20T00:53:08.658954+00:00	119:4 120:3 121:3 122:3 123:3 52:2 124:1 8:1 11:3 13:3 10:2 127:1 112:1 17:4 128:4 137:4 146:2 130:4 118:4 26:3 62:3 131:1 132:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	7	Ethan Wilde	Lugia Archeops	13055				papier		2026-12-20T00:53:08.658954+00:00	119:4 120:3 121:3 52:2 122:1 123:2 125:1 124:1 135:1 8:1 111:1 29:1 11:4 13:4 10:2 127:1 12:1 128:4 17:4 14:1 129:2 130:4 26:4 118:4 62:2 132:1 131:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	8	Anthony Argente	Raging Bolt Ogerpon	13403				papier		2026-12-20T00:53:08.658954+00:00	27:4 28:3 30:1 9:1 29:1 32:4 13:1 10:1 14:4 33:4 36:4 37:3 35:3 34:2 18:2 17:1 39:1 21:1 40:1 89:4 42:2 43:6 45:3 44:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	9	Nina Eisenblätter	Regidrago	13404				papier		2026-12-20T00:53:08.658954+00:00	155:3 156:3 28:3 65:2 133:1 1:1 157:1 158:1 29:1 142:1 9:1 53:1 50:1 11:3 10:3 13:2 14:4 17:4 159:4 33:3 56:2 21:1 100:1 23:1 146:1 72:1 43:7 61:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	10	David Walerian Rzepka	Banette Gardevoir	12981				papier		2026-12-20T00:53:08.658954+00:00	185:4 186:3 187:1 77:2 78:1 79:4 80:2 81:2 151:1 142:1 66:1 10:4 11:2 13:2 188:1 55:1 16:4 17:4 36:3 14:2 56:1 22:1 21:1 189:1 116:2 73:6 190:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	11	Ondřej Škubal	Lugia Archeops	13398				papier		2026-12-20T00:53:08.658954+00:00	120:3 121:3 119:4 52:2 122:1 123:1 124:1 8:1 125:1 135:1 29:1 11:4 13:4 10:2 127:1 17:4 128:4 14:2 137:2 129:2 26:4 130:4 118:4 62:2 131:1 132:1
+k	Choy	ASR 137	ASR	137	Supporter		seite
+k	Worker	SIT 167	SIT	167	Supporter	No	seite
+k	Grusha	PAL 184	PAL	184	Supporter		seite
+k	Boxed Order	TEF 143	TEF	143	Item	No	seite
+k	Lucky Helmet	TWM 158	TWM	158	Tool	No	seite
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	12	Sander Wojcik	Snorlax Stall	13395				papier		2026-12-20T00:53:08.658954+00:00	160:4 84:2 161:1 98:3 54:2 152:2 13:2 165:2 166:2 246:1 247:1 248:1 164:1 167:1 173:1 168:1 34:4 36:4 249:4 22:4 170:4 14:3 18:2 40:1 87:1 171:2 172:1 89:1 250:1 116:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	13	Javier Tengo Jofre	Palkia Dusknoir	13397				papier		2026-12-20T00:53:08.658954+00:00	138:3 139:2 144:3 49:1 3:2 140:1 141:1 30:1 8:1 29:1 9:1 142:1 10:4 136:2 14:4 17:4 15:4 18:4 36:2 33:2 16:1 87:1 22:1 21:1 23:1 41:1 42:3 143:7
+k	Moltres	PGO 12	PGO	12	Basic	No	seite
+k	Kieran	TWM 154	TWM	154	Supporter	No	seite
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	14	Luke Kirkham	Gouging Fire	13396				papier		2026-12-20T00:53:08.658954+00:00	211:3 212:1 235:1 251:1 29:1 9:1 142:1 52:1 30:1 81:1 203:1 32:4 13:3 95:1 252:1 17:4 14:3 36:3 159:3 33:3 39:1 86:1 89:2 57:1 213:4 61:7 118:4 92:2
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	15	Daniel Magda	Regidrago	13405				papier		2026-12-20T00:53:08.658954+00:00	28:4 155:3 156:3 65:2 53:1 197:1 157:1 142:1 193:1 158:1 29:1 11:4 13:2 10:2 14:4 17:4 159:4 33:4 38:2 21:1 23:1 18:1 100:1 72:1 43:7 61:3
+k	Great Tusk ex	PAF 53	PAF	53	Basic	No	seite
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	16	Nicholas Forsinetti	Lugia Archeops	13401				papier		2026-12-20T00:53:08.658954+00:00	120:3 121:3 119:4 52:2 122:1 123:1 29:1 8:1 124:1 126:1 125:1 253:1 85:1 13:4 11:3 10:2 127:1 17:4 128:4 14:2 33:1 129:2 26:4 130:4 118:4 131:1 62:1 132:1 44:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	17	Stéphane Ivanoff	Palkia Dusknoir	13406				papier		2026-12-20T00:53:08.658954+00:00	144:3 49:1 3:2 138:2 139:2 140:1 141:1 30:1 8:1 29:1 142:1 9:1 10:4 136:2 14:4 17:4 15:4 18:4 36:2 33:2 41:2 16:1 87:1 23:1 22:1 21:1 42:3 143:7
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	18	Yoann Barszezak	Regidrago	12977				papier		2026-12-20T00:53:08.658954+00:00	155:3 156:3 28:3 65:2 158:1 29:1 142:1 9:1 50:1 195:1 53:1 157:1 11:4 10:3 13:2 14:4 17:4 33:4 159:4 56:2 21:1 23:1 72:1 146:1 43:7 61:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	19	Francesco Pasquale Caterino	Charizard Pidgeot	13178				papier		2026-12-20T00:53:08.658954+00:00	46:3 47:1 48:2 6:2 7:2 144:2 49:1 3:1 51:2 9:1 52:1 50:1 54:4 10:2 13:2 12:1 93:1 75:1 55:1 17:4 15:4 16:4 14:3 22:2 56:2 18:1 59:1 57:1 58:1 60:1 61:5
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	20	Miloslav Posledni	Regidrago	13407				papier		2026-12-20T00:53:08.658954+00:00	28:4 155:3 156:3 65:2 157:1 142:1 158:1 193:1 53:1 29:1 197:1 11:4 10:2 13:2 17:4 33:4 14:4 159:4 38:2 18:1 21:1 23:1 100:1 72:1 43:8 61:2
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	21	Nico Alabas	Terapagos Noctowl	13408				papier		2026-12-20T00:53:08.658954+00:00	0:3 1:3 4:3 144:2 3:2 5:2 134:2 6:1 7:1 8:1 9:1 11:2 10:2 13:1 55:1 75:1 98:1 12:1 14:4 15:4 17:4 16:3 18:3 87:1 22:1 19:1 21:1 40:1 25:3 26:4
+k	Emergency Jelly	SIT 155	SIT	155	Tool	No	seite
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	22	Nicky Paradis	Roaring Moon	13409				papier		2026-12-20T00:53:08.658954+00:00	206:3 207:2 208:1 29:1 30:1 142:1 9:1 32:4 95:2 13:1 17:4 14:4 209:4 33:4 35:3 34:3 36:3 18:2 21:1 40:1 88:1 254:1 42:3 92:9
+k	Defiance Vest	PAR 162	PAR	162	Tool	No	seite
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	23	Emma Hagen	Pidgeot Control	13410				papier		2026-12-20T00:53:08.658954+00:00	84:4 6:2 7:2 177:1 8:1 135:1 161:1 9:1 180:1 51:1 52:1 54:4 98:3 166:1 164:1 13:1 12:1 10:1 165:1 14:4 22:3 17:3 40:3 15:2 87:2 18:1 39:1 16:1 89:2 255:1 174:1 57:1 70:1 116:1 26:2 62:2
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	24	Matthew Houtput	Gardevoir	13411				papier		2026-12-20T00:53:08.658954+00:00	77:4 79:4 80:2 81:2 82:1 83:1 85:1 30:1 74:1 54:4 10:4 13:1 55:1 16:4 33:3 17:2 14:2 56:2 22:2 87:1 86:1 90:2 89:2 76:1 116:2 73:7 92:2
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	25	Drew Stephenson	Regidrago	13412				papier		2026-12-20T00:53:08.658954+00:00	155:3 156:3 28:3 133:2 1:2 65:2 53:1 50:1 29:1 9:1 158:1 157:1 11:4 13:2 10:2 159:4 14:4 17:4 33:3 56:2 21:1 23:1 72:1 146:1 43:7 61:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	26	Jory Koot	Gardevoir	13196				papier		2026-12-20T00:53:08.658954+00:00	77:4 79:4 80:2 82:1 83:1 81:1 85:1 30:1 9:1 151:1 10:4 54:2 11:2 13:1 55:1 16:4 33:3 17:2 14:2 22:2 56:2 15:2 87:1 18:1 86:1 89:3 90:1 184:1 73:7 92:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	27	Lukasz Gziut	Snorlax Stall	13185				papier		2026-12-20T00:53:08.658954+00:00	160:4 84:3 51:2 161:1 98:4 54:4 164:2 165:2 13:2 10:1 168:1 166:1 169:1 14:4 22:4 34:4 170:4 40:3 87:1 18:1 41:1 89:2 57:1 172:1 174:1 116:2 62:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	28	Aarni Karjala	Charizard Pidgeot	13413				papier		2026-12-20T00:53:08.658954+00:00	46:3 47:1 48:2 144:2 49:1 3:1 6:2 7:2 53:1 50:1 52:1 51:1 9:1 54:4 10:2 13:2 55:1 75:1 12:1 16:4 15:4 17:4 14:4 22:2 56:2 18:1 154:1 58:1 57:1 60:1 61:5
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	29	Matias Matricardi	Lost Zone Box	13414				papier		2026-12-20T00:53:08.658954+00:00	148:4 149:1 124:1 8:1 150:1 126:1 151:1 30:1 152:4 13:1 93:1 39:4 23:4 14:4 16:4 153:4 56:4 41:2 21:1 40:1 18:1 87:1 34:1 71:1 42:3 143:3 44:3 73:2
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	30	Joshua Galys	Palkia Dusknoir	13415				papier		2026-12-20T00:53:08.658954+00:00	144:3 49:1 3:2 138:2 139:2 140:2 141:1 30:1 8:1 29:1 9:1 142:1 10:4 136:2 14:4 17:4 15:4 18:4 33:3 36:1 16:1 87:1 22:1 21:1 23:1 41:1 42:3 143:7
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	32	Mads Jensen	Lugia Archeops	13416				papier		2026-12-20T00:53:08.658954+00:00	119:4 120:3 121:3 122:2 123:2 52:2 8:1 125:1 124:1 135:1 29:1 11:4 13:4 10:2 127:1 17:4 128:4 14:2 129:2 118:4 130:4 26:4 62:2 132:1 131:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	33	Elmar Tresp	Snorlax Stall	13417				papier		2026-12-20T00:53:08.658954+00:00	160:4 84:3 51:2 161:1 162:1 54:4 98:4 165:2 164:2 13:2 169:1 166:1 168:1 34:4 22:4 14:4 170:4 40:3 41:1 18:1 87:1 89:2 57:1 172:1 174:1 116:2 62:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	34	Stephen Kent	Iron Thorns	13418				papier		2026-12-20T00:53:08.658954+00:00	94:4 54:4 13:4 11:4 95:4 98:1 99:4 34:4 35:3 41:2 101:2 20:2 33:1 88:1 21:1 102:3 76:1 103:1 104:2 105:1 44:7 26:4
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	35	Josh Bond	Lugia Archeops	13419				papier		2026-12-20T00:53:08.658954+00:00	119:4 120:3 121:3 122:2 123:2 52:2 8:1 29:1 9:1 124:1 135:1 125:1 13:4 11:3 10:2 112:1 17:4 128:4 14:2 129:1 146:1 118:4 130:4 26:4 62:2 132:1 131:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	36	Emanuele Sirini	Raging Bolt Ogerpon	13171				papier		2026-12-20T00:53:08.658954+00:00	27:4 28:3 29:1 9:1 52:1 30:1 111:1 147:1 32:4 13:1 14:4 33:4 37:4 39:3 17:2 34:2 18:2 35:2 21:1 40:1 89:3 42:3 43:5 45:3 44:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	37	Julien Charnet	Iron Thorns	13420				papier		2026-12-20T00:53:08.658954+00:00	94:4 8:1 54:4 13:4 95:3 96:2 11:2 98:2 10:1 34:4 99:4 100:2 14:2 41:1 20:1 33:1 101:1 39:1 102:3 76:1 103:1 104:2 245:1 44:7 26:4 131:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	38	Bert Wolters	Regidrago	13421				papier		2026-12-20T00:53:08.658954+00:00	155:3 156:3 28:3 65:2 194:1 157:1 158:1 29:1 142:1 9:1 53:1 195:1 11:4 10:2 13:2 55:1 17:4 14:4 159:4 33:4 56:1 18:1 38:1 205:1 40:1 72:1 43:7 61:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	39	Arthur Vincent	Lugia Archeops	13422				papier		2026-12-20T00:53:08.658954+00:00	119:4 120:3 121:3 122:2 123:2 52:2 85:1 125:1 8:1 124:1 11:4 13:3 10:2 127:1 17:4 128:4 14:2 137:2 129:2 26:4 130:4 118:4 62:2 131:1 132:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	40	Bryan de Vries	Charizard Pidgeot	13000				papier		2026-12-20T00:53:08.658954+00:00	46:3 47:1 48:2 6:2 238:1 7:2 144:2 49:1 3:1 50:1 53:1 9:1 52:1 74:1 54:4 10:2 13:2 55:1 12:1 75:1 16:4 17:4 15:4 56:2 22:2 87:1 40:1 90:1 58:1 57:1 60:1 241:1 61:5 26:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	41	Erik Bladh	Charizard Pidgeot	13423				papier		2026-12-20T00:53:08.658954+00:00	46:2 183:1 47:1 48:2 6:2 7:2 144:2 49:1 3:2 51:1 50:1 9:1 52:1 53:1 54:4 13:2 10:2 12:1 55:1 75:1 15:4 17:4 16:4 14:3 56:2 22:1 18:1 154:1 57:1 58:1 60:1 146:1 61:5
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	42	Benjamin Martinsen	Terapagos Noctowl	13424				papier		2026-12-20T00:53:08.658954+00:00	133:2 0:1 1:3 4:3 6:2 7:2 2:2 3:2 134:2 5:2 8:1 9:1 11:2 10:2 12:1 55:1 75:1 13:1 14:4 17:4 15:4 18:3 16:2 40:1 19:1 22:1 21:1 87:1 25:3 26:4
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	43	Colin Müller-Kersting	Dragapult	13425				papier		2026-12-20T00:53:08.658954+00:00	63:4 64:4 65:3 144:1 49:1 3:1 231:1 232:1 52:1 9:1 66:1 74:1 54:4 68:3 13:2 10:1 17:4 16:4 15:3 14:2 34:2 33:1 18:1 23:1 22:1 90:2 70:1 61:4 73:4
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	44	Florian Mansuy	Terapagos Noctowl	13426				papier		2026-12-20T00:53:08.658954+00:00	133:4 1:4 2:3 3:2 4:3 5:2 6:1 7:1 8:1 9:1 74:1 11:2 10:2 75:1 13:1 96:1 15:4 14:4 16:4 18:3 17:3 21:1 19:1 23:1 22:1 24:1 25:3 26:4
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	96	Arthur Van Audenrode	Terapagos Noctowl	13426				papier		2026-12-20T00:53:08.658954+00:00	133:4 1:4 2:3 3:2 4:3 5:2 6:1 7:1 8:1 9:1 74:1 11:2 10:2 75:1 13:1 96:1 15:4 14:4 16:4 18:3 17:3 21:1 19:1 23:1 22:1 24:1 25:3 26:4
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	45	Omar Mahmood	Lugia Archeops	13427				papier		2026-12-20T00:53:08.658954+00:00	119:4 120:3 121:3 52:2 122:1 123:1 29:1 125:1 8:1 124:1 13:4 11:3 10:2 127:1 17:4 128:4 137:4 14:2 146:2 130:4 26:4 118:4 62:2 132:1 131:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	46	Oscar Rivas Perez	Snorlax Stall	13428				papier		2026-12-20T00:53:08.658954+00:00	160:4 161:2 84:2 51:2 162:1 54:4 98:4 164:2 165:2 10:1 167:1 13:1 173:1 169:1 166:1 168:1 14:4 22:4 34:4 170:3 40:3 21:1 18:1 87:1 89:2 171:2 57:1 72:4
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	47	Harry Dunn	Snorlax Stall	13429				papier		2026-12-20T00:53:08.658954+00:00	160:4 51:2 84:2 161:1 54:4 98:4 165:2 164:2 166:1 168:1 13:1 10:1 167:1 173:1 14:4 34:4 22:4 170:4 40:3 87:1 39:1 18:1 86:1 89:2 171:2 57:1 72:4 116:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	48	Tobias Gervin	Raging Bolt Ogerpon	13430				papier		2026-12-20T00:53:08.658954+00:00	27:4 28:3 9:1 30:1 29:1 147:1 111:1 32:4 10:1 13:1 33:4 14:4 36:3 37:3 34:3 35:3 39:2 18:2 21:1 40:1 89:3 42:2 43:5 45:3 44:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	49	Amer Bikic	Lugia Archeops	13431				papier		2026-12-20T00:53:08.658954+00:00	119:4 120:3 121:3 122:2 123:2 52:2 124:1 29:1 125:1 8:1 135:1 13:4 11:3 10:2 127:1 17:4 128:4 14:2 129:2 130:4 26:4 118:4 62:3 132:1 131:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	50	Łukasz Mazurkiewicz	Snorlax Stall	13432				papier		2026-12-20T00:53:08.658954+00:00	160:4 84:3 51:2 162:1 161:1 54:4 164:3 165:3 98:3 13:1 10:1 167:1 173:1 168:1 166:1 34:4 22:4 170:4 14:4 40:3 87:1 18:1 39:1 41:1 172:1 89:1 255:1 57:1 116:1 62:2
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	51	Anthony Blanchard	Lugia Archeops	13433				papier		2026-12-20T00:53:08.658954+00:00	119:4 120:3 121:3 122:2 244:1 123:3 52:2 29:1 8:1 126:1 124:1 85:1 11:3 13:3 10:2 127:1 128:4 17:4 14:2 129:2 130:4 118:4 62:3 26:3 132:1 131:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	52	Jamie Hindley	Regidrago	13203				papier		2026-12-20T00:53:08.658954+00:00	155:3 156:3 28:3 65:2 157:1 194:1 158:1 142:1 29:1 9:1 53:1 195:1 50:1 11:4 10:2 13:2 17:4 14:4 159:4 33:3 56:2 23:1 21:1 100:1 146:1 72:1 43:7 61:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	53	Stepan Suchanek	Lost Zone Box	13434				papier		2026-12-20T00:53:08.658954+00:00	148:4 149:1 124:1 30:1 151:1 150:1 8:1 175:1 152:4 93:1 13:1 23:4 39:4 16:4 56:4 153:4 14:4 41:2 87:1 18:1 34:1 21:1 40:1 42:4 143:3 44:3 73:2
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	54	Ashwin van Gool	Raging Bolt Ogerpon	13435				papier		2026-12-20T00:53:08.658954+00:00	28:4 27:3 133:2 1:2 5:2 30:1 9:1 29:1 32:4 10:1 13:1 14:4 33:4 37:2 18:2 17:2 39:2 40:1 38:1 21:1 41:1 87:1 89:2 25:2 72:1 43:6 44:3 45:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	55	Igor Nowotnik	Dragapult Dusknoir	12973				papier		2026-12-20T00:53:08.658954+00:00	63:4 64:3 65:3 144:2 49:1 3:2 51:2 52:1 9:1 66:1 67:1 54:4 10:2 68:1 93:1 13:1 16:4 15:4 17:3 14:3 33:2 22:2 18:1 23:1 70:1 71:1 57:1 72:1 61:3 73:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	64	Maxence De Lussac	Dragapult Dusknoir	12973				papier		2026-12-20T00:53:08.658954+00:00	63:4 64:3 65:3 144:2 49:1 3:2 51:2 52:1 9:1 66:1 67:1 54:4 10:2 68:1 93:1 13:1 16:4 15:4 17:3 14:3 33:2 22:2 18:1 23:1 70:1 71:1 57:1 72:1 61:3 73:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	56	Stef Jonge	Charizard Pidgeot	13436				papier		2026-12-20T00:53:08.658954+00:00	46:3 47:1 48:2 6:2 7:2 2:2 49:1 3:1 50:1 52:1 51:1 53:1 9:1 54:4 10:3 13:2 93:1 75:1 12:1 16:4 17:4 15:4 14:3 56:2 22:1 18:1 21:1 57:1 58:1 146:1 61:5 62:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	57	Gilles Garré	Terapagos Noctowl	13437				papier		2026-12-20T00:53:08.658954+00:00	2:3 3:2 0:3 1:3 4:3 5:2 155:1 156:1 6:1 7:1 9:1 8:1 74:1 11:2 10:2 12:1 75:1 13:1 15:4 14:4 16:3 17:3 18:2 23:1 21:1 20:1 22:1 19:1 41:1 24:1 25:3 26:4
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	58	Erik Støwer	Lost Zone Box	13438				papier		2026-12-20T00:53:08.658954+00:00	148:4 150:1 149:1 30:1 111:1 8:1 9:1 124:1 151:1 94:1 152:4 13:1 93:1 39:4 153:4 56:4 14:4 23:3 16:3 41:2 18:2 21:1 40:1 87:1 71:1 42:4 143:3 44:2 73:2
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	97	Tord Reklev	Lost Zone Box	13438				papier		2026-12-20T00:53:08.658954+00:00	148:4 150:1 149:1 30:1 111:1 8:1 9:1 124:1 151:1 94:1 152:4 13:1 93:1 39:4 153:4 56:4 14:4 23:3 16:3 41:2 18:2 21:1 40:1 87:1 71:1 42:4 143:3 44:2 73:2
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	59	Toby Clark	Iron Thorns	13439				papier		2026-12-20T00:53:08.658954+00:00	94:4 11:4 54:4 95:4 13:4 34:4 99:4 35:4 41:2 20:2 101:1 14:1 33:1 88:1 21:1 102:3 76:2 103:1 104:2 44:7 26:4
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	60	Joshua Bausch	Terapagos Noctowl	13440				papier		2026-12-20T00:53:08.658954+00:00	0:3 1:3 4:3 2:2 3:2 5:2 134:2 6:1 7:1 9:1 51:1 8:1 10:3 191:1 11:1 75:1 13:1 12:1 93:1 14:4 18:3 17:3 15:3 16:2 87:1 22:1 19:1 21:1 71:1 24:1 57:1 25:3 26:4
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	61	Demi Eaton	Regidrago	13441				papier		2026-12-20T00:53:08.658954+00:00	155:3 156:3 28:3 65:2 158:1 157:1 9:1 50:1 53:1 195:1 142:1 29:1 11:4 13:3 10:2 17:4 14:4 33:4 159:4 56:2 21:1 23:1 146:2 43:7 61:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	62	Jack Gregory-Campbell	Terapagos Noctowl	13442				papier		2026-12-20T00:53:08.658954+00:00	133:4 1:4 144:3 49:1 3:2 4:3 6:2 7:2 5:2 8:1 9:1 10:3 13:1 75:1 11:1 14:4 15:4 17:3 18:2 16:2 22:2 21:1 23:1 19:1 24:1 25:4 26:4
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	63	Matteo Cavani	Palkia Dusknoir	13443				papier		2026-12-20T00:53:08.658954+00:00	2:3 49:1 3:2 138:2 139:2 140:2 141:1 8:1 142:1 9:1 30:1 29:1 10:4 136:2 14:4 17:4 15:4 18:4 36:2 33:2 87:1 41:1 23:1 22:1 21:1 16:1 42:3 143:7
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	65	Hermanni Hietalahti	Lost Zone Box	13444				papier		2026-12-20T00:53:08.658954+00:00	148:4 206:1 8:1 30:1 52:1 126:1 9:1 74:1 124:1 152:4 13:1 153:4 56:4 14:4 39:4 23:3 16:3 41:3 17:1 87:1 40:1 21:1 57:2 71:1 42:3 143:3 92:3 44:2
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	66	Konsta Kallama	Lugia Archeops	13445				papier		2026-12-20T00:53:08.658954+00:00	120:4 121:3 119:4 122:2 123:2 52:2 8:1 125:1 124:1 11:4 13:4 10:2 17:4 128:4 137:3 129:2 130:4 118:4 26:4 62:3 131:1 132:1
+k	Minior	PAR 99	PAR	99	Basic	No	seite
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	67	Maciej Chojnacki	Raging Bolt Ogerpon	13446				papier		2026-12-20T00:53:08.658954+00:00	27:4 28:3 9:1 29:1 256:1 111:1 31:1 30:1 32:4 95:1 13:1 14:4 33:4 34:3 37:3 36:3 35:3 39:2 18:2 21:1 17:1 40:1 42:2 43:6 44:3 45:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	68	Jaume Torrelles	Lugia Archeops	13447				papier		2026-12-20T00:53:08.658954+00:00	119:4 120:3 121:3 122:2 123:2 52:2 8:1 124:1 125:1 111:1 29:1 11:4 13:4 10:2 127:1 128:4 17:4 14:2 129:2 26:4 130:4 118:4 62:2 132:1 131:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	69	Bo Vinke	Charizard Pidgeot	13448				papier		2026-12-20T00:53:08.658954+00:00	46:3 47:1 48:2 6:2 7:2 2:2 49:1 3:1 53:1 9:1 50:1 52:1 51:1 54:4 13:2 10:2 55:1 12:1 75:1 16:4 17:4 15:4 14:2 22:2 56:2 18:1 154:1 57:1 58:1 60:1 72:1 61:5 26:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	70	Corentin Antoine	Gardevoir	13449				papier		2026-12-20T00:53:08.658954+00:00	77:4 79:4 80:2 81:2 82:1 83:1 9:1 203:1 30:1 10:3 54:3 11:1 13:1 55:1 16:4 33:3 22:2 14:2 17:2 15:2 87:1 86:1 18:1 56:1 89:2 90:1 189:1 91:1 116:1 73:7 92:2
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	71	Kai Wainwright	Charizard Pidgeot	13450				papier		2026-12-20T00:53:08.658954+00:00	46:3 47:1 48:2 144:2 49:1 3:1 6:2 7:2 181:1 182:1 52:1 9:1 53:1 50:1 51:1 54:4 13:2 12:1 55:1 93:1 10:1 17:4 15:4 16:4 56:2 87:1 40:1 22:1 21:1 14:1 18:1 57:1 58:1 60:1 61:6
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	72	Thomas Standaert	Lugia Archeops	13193				papier		2026-12-20T00:53:08.658954+00:00	119:4 120:3 121:3 52:2 122:1 123:1 8:1 126:1 125:1 124:1 9:1 29:1 135:1 13:4 11:3 10:2 127:1 17:4 128:4 14:2 33:1 129:2 26:4 130:4 118:4 131:1 44:1 62:1 132:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	73	Laura Abbott	Raging Bolt Ogerpon	13451				papier		2026-12-20T00:53:08.658954+00:00	27:4 28:3 9:1 224:1 30:1 29:1 147:1 32:4 10:1 13:1 33:4 14:4 37:3 36:3 18:2 34:2 35:2 17:1 39:1 21:1 40:1 89:4 42:2 43:6 45:3 44:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	74	Ryan Griffiths	Palkia Dusknoir	13183				papier		2026-12-20T00:53:08.658954+00:00	144:3 49:1 3:2 138:2 139:2 140:2 141:1 30:1 9:1 29:1 142:1 8:1 10:4 136:2 14:4 17:4 15:4 18:4 36:2 33:2 87:1 16:1 41:1 21:1 22:1 23:1 42:3 143:7
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	75	Sen Caubergh	Regidrago	13094				papier		2026-12-20T00:53:08.658954+00:00	155:3 156:3 28:3 65:2 157:1 142:1 158:1 9:1 29:1 53:1 195:1 50:1 11:4 10:2 13:2 17:4 33:4 159:4 14:4 56:2 23:1 100:1 21:1 38:1 72:1 43:7 61:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	76	Bolly Olufon	Miraidon	13452				papier		2026-12-20T00:53:08.658954+00:00	216:2 29:2 126:2 217:1 142:1 30:1 111:1 8:1 218:1 9:1 124:1 54:4 13:4 14:4 219:4 39:2 17:1 41:1 87:1 56:1 86:1 57:1 71:1 89:1 24:1 25:2 44:16 26:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	77	Magnus Pedersen	Banette Gardevoir	13453				papier		2026-12-20T00:53:08.658954+00:00	185:4 186:3 187:1 77:2 78:1 79:4 80:2 81:2 142:1 151:1 66:1 10:4 11:2 13:2 188:1 55:1 17:4 16:4 36:2 22:2 56:1 21:1 14:1 189:2 116:2 73:6 190:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	84	Owyn Kamerman	Banette Gardevoir	13453				papier		2026-12-20T00:53:08.658954+00:00	185:4 186:3 187:1 77:2 78:1 79:4 80:2 81:2 142:1 151:1 66:1 10:4 11:2 13:2 188:1 55:1 17:4 16:4 36:2 22:2 56:1 21:1 14:1 189:2 116:2 73:6 190:3
+k	Serena	SIT 164	SIT	164	Supporter	No	seite
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	78	Michal Grebenár	Lugia Archeops	13454				papier		2026-12-20T00:53:08.658954+00:00	119:4 120:3 121:3 122:2 123:2 52:2 85:1 124:1 8:1 29:1 135:1 10:3 11:3 13:3 127:1 257:1 17:4 128:4 14:2 129:2 130:4 118:4 62:3 26:3 132:1 131:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	79	Rune Heiremans	Lost Zone Box	13455				papier		2026-12-20T00:53:08.658954+00:00	148:4 150:1 149:1 8:1 124:1 175:1 30:1 151:1 152:4 13:1 93:1 14:4 56:4 153:4 39:4 23:4 16:3 41:2 87:1 34:1 18:1 40:1 21:1 71:1 42:4 44:3 143:3 73:2
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	80	Kevin Balgar	Gardevoir	13054				papier		2026-12-20T00:53:08.658954+00:00	77:4 79:4 80:2 81:2 83:1 84:1 203:1 85:1 74:1 82:1 54:4 10:4 55:1 13:1 16:4 33:2 22:2 17:2 56:2 154:1 88:1 18:1 87:1 89:2 90:2 76:1 116:2 73:7 92:2
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	81	Xavier Meyniel	Lugia Archeops	13456				papier		2026-12-20T00:53:08.658954+00:00	119:4 120:3 121:3 244:1 122:1 123:2 52:2 8:1 124:1 9:1 29:1 135:1 125:1 13:3 11:3 10:2 127:1 12:1 17:4 128:4 14:2 129:1 146:1 26:4 130:4 118:4 62:2 131:1 132:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	82	Jack Culkin	Charizard Pidgeot	13457				papier		2026-12-20T00:53:08.658954+00:00	46:3 47:1 48:2 6:2 7:2 2:2 49:1 3:1 9:1 51:1 52:1 50:1 53:1 54:4 10:2 13:2 55:1 12:1 75:1 17:4 16:4 15:4 14:3 22:2 56:2 18:1 57:1 58:1 59:1 60:1 61:5 26:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	83	Thomas Williams	Regidrago	13458				papier		2026-12-20T00:53:08.658954+00:00	155:3 156:3 28:3 65:2 142:1 195:1 53:1 50:1 9:1 29:1 158:1 157:1 11:4 10:2 13:2 159:4 14:4 17:4 33:3 56:2 21:1 23:1 100:1 38:1 146:1 72:1 43:7 61:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	85	Dariusz Włodarski	Lugia Archeops	13459				papier		2026-12-20T00:53:08.658954+00:00	119:4 120:3 121:3 122:2 123:2 52:2 124:1 111:1 135:1 8:1 29:1 9:1 13:3 11:2 10:2 127:1 12:1 112:1 17:4 128:4 14:2 129:1 146:1 118:4 130:4 26:4 62:2 132:1 131:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	86	Dario Van Meenen	Snorlax Stall	13460				papier		2026-12-20T00:53:08.658954+00:00	160:4 84:3 51:2 161:2 162:1 98:4 54:4 165:2 164:2 13:2 168:1 167:1 166:1 173:1 169:1 34:4 14:4 22:4 170:4 40:3 39:1 87:1 18:1 89:2 171:2 57:1 172:1 116:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	87	Karl Blake	Dragapult Pidgeot	13461				papier		2026-12-20T00:53:08.658954+00:00	63:4 64:2 65:3 6:2 7:2 2:2 49:1 3:1 66:1 74:1 9:1 51:1 52:1 54:4 10:2 12:1 75:1 13:1 68:1 15:4 16:4 17:4 56:2 22:2 14:1 58:1 57:1 70:1 71:1 60:1 61:3 73:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	88	Julius Brunfeldt	Regidrago	12956				papier		2026-12-20T00:53:08.658954+00:00	155:3 156:3 28:3 65:2 157:1 158:1 142:1 29:1 50:1 195:1 53:1 9:1 11:4 10:2 13:2 17:4 14:4 33:4 159:4 56:2 21:1 23:1 100:1 72:1 146:1 43:7 61:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	89	Demare Victor	Lugia Archeops	13462				papier		2026-12-20T00:53:08.658954+00:00	119:4 120:3 121:3 52:2 122:1 123:1 9:1 8:1 29:1 124:1 85:1 135:1 126:1 125:1 13:4 11:3 10:2 127:1 128:4 17:4 14:2 129:2 26:4 130:4 118:4 62:2 132:1 131:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	90	Ali Salame	Lugia Archeops	13463				papier		2026-12-20T00:53:08.658954+00:00	119:4 120:3 121:3 52:2 122:1 123:1 124:1 8:1 125:1 29:1 85:1 135:1 13:3 11:2 10:2 12:1 127:1 112:1 128:4 17:4 14:2 137:2 129:2 118:4 130:4 26:4 62:2 131:1 132:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	91	Thomas Gulino	Palkia Dusknoir	13464				papier		2026-12-20T00:53:08.658954+00:00	144:3 49:1 3:2 138:2 139:2 140:1 141:1 85:1 30:1 9:1 29:1 8:1 142:1 10:4 136:2 17:4 15:4 14:4 18:4 33:2 36:2 87:1 16:1 22:1 21:1 23:1 41:1 42:3 143:7
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	92	Zubin Schweitzer	Pidgeot Control	13465				papier		2026-12-20T00:53:08.658954+00:00	84:3 6:2 7:2 51:2 177:1 179:1 180:1 52:1 135:1 8:1 161:1 54:4 98:3 164:1 173:1 10:1 166:1 12:1 215:1 13:1 14:4 17:3 40:3 22:3 15:2 16:1 87:1 18:1 41:1 171:1 89:1 57:1 76:1 172:1 104:1 62:2 26:2 45:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	93	Florian Petit	Iron Thorns	12975				papier		2026-12-20T00:53:08.658954+00:00	94:4 84:1 161:1 13:4 11:4 95:3 96:3 54:3 10:2 98:1 169:1 34:4 99:3 41:1 33:1 88:1 101:1 14:1 102:3 103:1 76:1 104:3 105:1 44:7 26:4 131:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	94	Dylan Zeller	Snorlax Stall	13466				papier		2026-12-20T00:53:08.658954+00:00	160:4 84:3 51:2 161:1 162:1 54:4 98:4 165:2 164:2 168:1 166:1 13:1 10:1 169:1 34:4 22:4 14:4 170:4 40:3 41:1 87:1 18:1 89:2 174:1 172:1 57:1 116:2 62:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	95	Matthias Philipp	Dragapult Dusknoir	13467				papier		2026-12-20T00:53:08.658954+00:00	63:4 64:3 65:3 144:1 2:1 49:1 3:2 51:2 67:1 66:1 9:1 52:1 54:4 10:2 13:1 93:1 68:1 15:4 16:4 17:3 14:3 33:2 22:2 23:1 18:1 70:1 57:1 71:1 91:1 61:3 73:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	98	Alex Northey	Klawf	13468				papier		2026-12-20T00:53:08.658954+00:00	106:3 107:2 52:1 29:1 108:1 9:1 110:1 151:1 8:1 109:1 54:4 13:3 11:1 10:1 96:1 112:1 17:4 14:4 39:3 18:2 41:1 87:1 86:1 113:4 114:3 71:2 57:1 89:1 116:2 105:1 60:1 26:4 118:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	99	Ethan Chew	Terapagos Noctowl	12921				papier		2026-12-20T00:53:08.658954+00:00	0:4 1:4 2:3 3:2 4:3 5:2 6:1 7:1 8:1 9:1 10:3 11:2 75:1 12:1 13:1 14:4 15:4 17:3 16:3 18:3 19:1 20:1 21:1 22:1 23:1 24:1 25:3 26:4
+k	Bidoof	BRS 120	BRS	120	Basic	No	seite
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	100	Pearce Wilton	Charizard Pidgeot	13469				papier		2026-12-20T00:53:08.658954+00:00	46:3 47:1 48:2 6:2 7:2 2:2 49:1 3:1 258:1 182:1 52:1 51:1 9:1 50:1 54:4 10:2 13:2 75:1 55:1 12:1 17:4 15:4 16:4 14:3 56:2 22:2 154:1 18:1 57:1 58:1 60:1 61:5
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	101	Hans van der Werf	Gholdengo	13470				papier		2026-12-20T00:53:08.658954+00:00	198:4 199:4 138:1 139:1 181:1 182:1 9:1 30:1 136:3 188:2 10:2 13:2 55:1 16:4 14:4 38:4 33:3 17:2 18:2 21:1 37:1 23:1 100:1 87:1 42:1 146:1 143:6 201:4
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	102	Thomas Heijdemann	Snorlax Stall	13471				papier		2026-12-20T00:53:08.658954+00:00	160:4 84:2 161:2 51:2 162:1 54:4 98:3 13:2 164:2 165:2 167:1 169:1 173:1 166:1 168:1 14:4 34:4 22:4 40:3 170:3 87:1 39:1 18:1 89:2 171:2 57:1 172:1 72:4
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	103	Koen Moors	Raging Bolt Ogerpon	13472				papier		2026-12-20T00:53:08.658954+00:00	27:4 28:3 30:1 29:1 147:1 9:1 32:4 10:1 13:1 14:4 33:4 36:4 37:3 39:2 18:2 34:2 35:2 40:1 21:1 89:3 42:3 43:6 44:3 45:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	104	Alex Bismara	Klawf	13473				papier		2026-12-20T00:53:08.658954+00:00	106:4 107:2 9:1 8:1 110:1 52:1 29:1 109:1 111:1 108:1 54:4 13:3 96:2 10:1 112:1 14:4 17:4 39:3 18:2 87:1 41:1 86:1 113:4 114:3 71:1 57:1 76:1 116:2 105:1 117:1 26:4 118:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	105	Oliver Newson	Iron Thorns	13474				papier		2026-12-20T00:53:08.658954+00:00	94:4 54:4 95:3 11:3 13:3 96:2 98:2 99:4 34:4 35:3 100:2 101:2 88:2 33:1 41:1 21:1 20:1 102:3 76:1 103:1 104:2 44:7 26:4
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	106	Jamie Brian Arthur Turner	Raging Bolt Ogerpon	13475				papier		2026-12-20T00:53:08.658954+00:00	27:4 28:3 30:1 111:1 147:1 29:1 9:1 32:4 13:1 75:1 10:1 14:4 33:4 37:4 34:2 35:2 39:2 18:2 17:2 40:1 21:1 89:3 42:2 43:6 44:3 45:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	107	Ruben van der Sluis	Gholdengo	13026				papier		2026-12-20T00:53:08.658954+00:00	198:4 199:4 181:1 182:1 138:1 139:1 30:1 9:1 188:3 13:2 10:2 136:2 55:1 16:4 38:4 14:4 33:3 18:2 17:2 21:1 87:1 37:1 23:1 100:1 146:1 42:1 143:6 201:4
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	108	Lucian Hargreaves	Charizard Pidgeot	13476				papier		2026-12-20T00:53:08.658954+00:00	46:3 47:1 48:2 6:2 7:2 2:2 49:1 3:1 181:1 182:1 50:1 51:1 52:1 9:1 54:4 10:2 13:2 55:1 12:1 75:1 15:4 16:4 17:4 14:3 22:2 56:2 154:1 18:1 57:1 58:1 60:1 61:5
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	109	Luke Ayla Mallia	Banette Gardevoir	13197				papier		2026-12-20T00:53:08.658954+00:00	185:4 186:3 187:1 77:3 79:4 80:2 81:2 151:1 142:1 66:1 10:4 13:2 11:2 55:1 188:1 16:4 17:4 36:3 41:1 14:1 56:1 22:1 21:1 189:1 116:2 73:6 190:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	110	Lennert De Clercq	Miraidon	13477				papier		2026-12-20T00:53:08.658954+00:00	216:3 126:2 124:2 217:1 218:1 111:1 30:1 8:1 9:1 142:1 29:1 54:4 13:3 10:1 14:4 219:4 17:1 87:1 41:1 39:1 21:1 57:2 89:1 71:1 24:1 25:3 44:14 26:2
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	111	Fabrizio Cremascoli	Ogerpon Mimikyu	13478				papier		2026-12-20T00:53:08.658954+00:00	84:4 161:3 196:1 51:1 152:4 54:4 98:3 96:3 13:2 10:2 14:4 18:3 34:2 16:2 87:1 33:1 22:1 40:1 89:3 172:1 255:1 104:2 116:1 62:4 73:3 45:2 26:1
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	112	Julius Mo Krag	Banette Gardevoir	13479				papier		2026-12-20T00:53:08.658954+00:00	185:4 186:3 187:1 77:2 78:1 79:4 80:2 81:2 142:1 66:1 151:1 10:4 11:2 13:2 55:1 188:1 17:4 16:4 36:3 14:1 21:1 22:1 56:1 41:1 189:1 116:2 73:6 190:3
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	113	Alix Dufour	Raging Bolt Ogerpon	13480				papier		2026-12-20T00:53:08.658954+00:00	27:4 28:3 29:1 9:1 52:1 30:1 111:1 147:1 32:4 13:1 14:4 33:4 37:4 39:2 17:2 34:2 35:2 18:2 36:1 21:1 40:1 89:3 42:3 43:5 44:3 45:3
+k	Radiant Tsareena	SIT 16	SIT	16	Basic	No	seite
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	114	Hailong Nguyen	Ogerpon Mimikyu	13481				papier		2026-12-20T00:53:08.658954+00:00	84:4 161:3 85:1 259:1 54:4 68:3 13:3 10:2 98:2 96:1 34:4 14:4 99:3 18:2 23:1 22:1 41:1 88:1 89:1 71:1 103:1 172:1 104:2 45:4 73:4 62:4 26:1
+k	Salvatore	TEF 160	TEF	160	Supporter	No	seite
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	115	François Frualdo	Banette Dusknoir	13482				papier		2026-12-20T00:53:08.658954+00:00	185:4 186:2 187:1 2:4 49:1 3:3 8:1 52:1 29:1 142:1 66:1 10:4 11:2 260:1 15:4 18:4 17:4 14:3 16:3 23:2 87:1 41:1 22:1 33:1 21:1 42:3 73:5
+k	Koraidon	TEF 119	TEF	119	Basic	No	seite
+d	0006	454	Regional Lille – Limitless	2024-10-19	BRS-SCR	116	Vinnie Schelfhaut	Ancient Box	13483				papier		2026-12-20T00:53:08.658954+00:00	208:4 203:4 261:3 30:1 236:1 207:1 32:4 237:4 252:1 13:1 33:4 14:3 17:3 34:3 22:3 56:2 38:1 40:1 18:1 86:1 87:1 113:4 42:3 92:6
+E	9326

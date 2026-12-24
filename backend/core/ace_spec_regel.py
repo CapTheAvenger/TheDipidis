@@ -25,6 +25,7 @@ Wochenlauf berichtigt den Bestand danach mit dieser Regel.
 
 import json
 import os
+import sys
 
 POKEMON_TYPEN = frozenset({"Basic", "Stage 1", "Stage 2", "VSTAR", "VMAX", "V-UNION"})
 KEINE_ACE_TYPEN = POKEMON_TYPEN | {"Basic Energy"}
@@ -168,6 +169,15 @@ def _belege_spalten(kopf):
             idx.get('max_count', idx.get('count')))
 
 
+def _auszuege():
+    """scripts/per_player_auszuege.py: die kompakten Decklisten (SC-78)."""
+    ordner = os.path.join(_repo_wurzel(), 'scripts')
+    if ordner not in sys.path:
+        sys.path.append(ordner)
+    import per_player_auszuege
+    return per_player_auszuege
+
+
 def sammle_belege(dateien):
     """(mehrfach, typen) aus den angegebenen CSV-Dateien.
 
@@ -179,7 +189,20 @@ def sammle_belege(dateien):
     import csv as _csv
     mehrfach = set()
     typen = {}
+    ppa = _auszuege()
     for pfad in dateien:
+        if ppa.ist_kompakt(pfad):
+            for z in ppa.zeilen_aus_datei(pfad):
+                name = (z.get('card_name') or '').strip().lower()
+                if not name:
+                    continue
+                t = (z.get('type') or '').strip()
+                if t:
+                    typen.setdefault(name, set()).add(t)
+                m = _zahl(z.get('count'))
+                if m is not None and m > 1:
+                    mehrfach.add(name)
+            continue
         try:
             with open(pfad, encoding='utf-8-sig', newline='') as fh:
                 probe = fh.read(4096)
@@ -233,6 +256,8 @@ def belege_aus_bestand(ordner=None):
             continue
         if 'card_name' in kopf:
             dateien.append(pfad)
+    # SC-78: die Decklisten liegen kompakt als .txt daneben — 1,28 Mio. der Zeilen.
+    dateien += [p for p in _auszuege().pfade(ordner) if p not in dateien]
     ergebnis = sammle_belege(dateien)
     _BELEGE_CACHE[schluessel] = ergebnis
     return ergebnis

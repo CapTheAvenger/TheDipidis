@@ -59,7 +59,9 @@ def _baue_set_map(rueckwaerts: int = 3) -> dict:
 
 SET_MAP = _baue_set_map()
 
-ASSET_RE = re.compile(r"([0-9a-z]{1,4}-\d{3}-[A-Za-z0-9'.()\-]+?-[A-Za-z0-9]{5,10}-?\.png)")
+# Vite-Hash: genau 8 Zeichen, auch „_“ und „-“; im Namen steht „_“ fuer das Leerzeichen. Ohne beides fehlten bis
+# 24.12.2026 23 von 78 M7-Karten, darunter jede „… ex“ (City League zeigte dort den japanischen Scan).
+ASSET_RE = re.compile(r"([0-9a-z]{1,4}-\d{3}-[A-Za-z0-9_'.()\-]+-[A-Za-z0-9_\-]{8}\.png)")
 
 
 def fetch(url):
@@ -77,14 +79,14 @@ def main():
 
     index = {}
     for fn in assets:
-        mm = re.match(r"^([0-9a-z]+)-(\d+)-(.+?)-[A-Za-z0-9]+-?\.png$", fn)
+        mm = re.match(r"^([0-9a-z]+)-(\d+)-", fn)
         if not mm:
             continue
         code, num = mm.group(1), mm.group(2)
         ours = SET_MAP.get(code)
         if not ours:
             continue
-        index[f"{ours}-{int(num)}"] = f"{BASE}/assets/{fn}"
+        index[f"{ours}-{int(num)}"] = f"{BASE}/assets/{urllib.parse.quote(fn, safe='-_.~()')}"
 
     if not index:
         print("::warning::no mapped pokemonproxies assets found — keeping committed JSON")

@@ -363,3 +363,38 @@ class TestPruefeBestand:
     def test_leere_kandidaten(self):
         sess = _FakeSession({})
         assert pruefe_bestand(sess, {}) == ({}, {}, {})
+
+
+# ── Befunde 24.12.2026 (Showdown zeigte japanische Scans) ─────────
+
+def test_name_mit_apostroph_wird_gefunden_und_kodiert(monkeypatch):
+    """„Korrina's Determination“ (M7 75) fehlte: das Muster kannte im Namen keinen Apostroph."""
+    import scrape_pokemonproxies_urls as m
+    praefix = next(iter(m.PREFIX_TO_SET))
+    fund = extract_urls(f"\"/assets/{praefix}-075-Korrina's_Seriousness-CnK9ngBB.png\"")
+    assert len(fund) == 1
+    karte = {}
+    merge_into_map(karte, fund, BASE_URL)
+    (adresse,) = karte.values()
+    assert "'" not in adresse and "Korrina%27s" in adresse
+
+
+def test_startseite_statt_bild_heisst_weg():
+    """Die Quelle antwortet auf tote Adressen mit 200 und ihrer Startseite — 73 M6-Adressen galten so als lebendig."""
+    class Antwort:
+        status_code = 200
+        def __init__(self, art): self.headers = {"content-type": art}
+        def close(self): pass
+    class Sitzung:
+        def head(self, url, **_): return Antwort("text/html; charset=utf-8" if "tot" in url else "image/png")
+        get = head
+    behalten, entfernt, unklar = pruefe_bestand(Sitzung(), {"M6_1": "https://x/tot.png", "M7_1": "https://x/da.png"})
+    assert (set(behalten), set(entfernt), unklar) == ({"M7_1"}, {"M6_1"}, {})
+
+
+def test_zweite_bildtabelle_kennt_ex_karten():
+    """City League liest pokemonproxies_index.json; ohne „_“ im Muster fehlte dort jede „… ex“."""
+    sys.path.insert(0, os.path.join(REPO_ROOT, "scripts"))
+    import scrape_pokemonproxies as idx
+    js = "x\"/assets/7a-057-Mega_Lucario_Z_ex-9Llh4gNo.png\" \"/assets/7a-003-Victreebel-2lfzyO_n.png\" \"7a-071-Kecleon.png\""
+    assert idx.ASSET_RE.findall(js) == ["7a-057-Mega_Lucario_Z_ex-9Llh4gNo.png", "7a-003-Victreebel-2lfzyO_n.png"]

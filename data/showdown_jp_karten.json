@@ -2,7 +2,8 @@
  "_meta": {
   "beschreibung": "Karten ohne internationalen Druck fuer TCG Showdown, inoffizielle englische Uebersetzung von limitlesstcg.com (cards/jp, translate=en). Erzeugt von scripts/showdown_jp_karten.py.",
   "quelle": "https://limitlesstcg.com/cards/jp/<SET>/<NR>?translate=en",
-  "anzahl": 11,
+  "anzahl": 85,
+  "bilder_englisch": 78,
   "fehlend": []
  },
  "karten": [
@@ -111,11 +112,830 @@
    "manual": true
   },
   {
+   "id": "jp-m7-bellsprout-1",
+   "name": "Bellsprout",
+   "setCode": "M7",
+   "number": "1",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-001-Bellsprout-tHveO2TU.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 60,
+   "energyType": "grass",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Find a Friend",
+     "cost": "G",
+     "damage": 0,
+     "effect": "Search your deck for a Pokémon, reveal it, and put it into your hand. Then, shuffle your deck.",
+     "manual": true
+    }
+   ],
+   "weakness": "fire",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_1_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-weepinbell-2",
+   "name": "Weepinbell",
+   "setCode": "M7",
+   "number": "2",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-002-Weepinbell-u_0o2XQs.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 90,
+   "energyType": "grass",
+   "stage": 1,
+   "attacks": [
+    {
+     "name": "Razor Leaf",
+     "cost": "GG",
+     "damage": 60
+    }
+   ],
+   "evolvesFrom": "Bellsprout",
+   "weakness": "fire",
+   "retreatCost": "**",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_2_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-victreebel-3",
+   "name": "Victreebel",
+   "setCode": "M7",
+   "number": "3",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-003-Victreebel-2lfzyO_n.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 150,
+   "energyType": "grass",
+   "stage": 2,
+   "attacks": [
+    {
+     "name": "Leaf Drain",
+     "cost": "GG*",
+     "damage": 120,
+     "effect": "Heal 30 damage from this Pokémon.",
+     "manual": true
+    }
+   ],
+   "evolvesFrom": "Weepinbell",
+   "ability": {
+    "name": "Acid Trap",
+    "effect": "You may use this Ability once during your turn, if there is a Stadium in play. Your opponent's Active Pokémon is now Poisoned and Burned.",
+    "manual": true
+   },
+   "weakness": "fire",
+   "retreatCost": "***",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_3_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-yanma-4",
+   "name": "Yanma",
+   "setCode": "M7",
+   "number": "4",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-004-Yanma-DnAe0DaZ.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 60,
+   "energyType": "grass",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Ram",
+     "cost": "G",
+     "damage": 10
+    },
+    {
+     "name": "Gust",
+     "cost": "G**",
+     "damage": 40
+    }
+   ],
+   "weakness": "lightning",
+   "resistance": "fighting",
+   "retreatCost": "",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_4_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-yanmega-5",
+   "name": "Yanmega",
+   "setCode": "M7",
+   "number": "5",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-005-Yanmega-Di49zD4p.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 130,
+   "energyType": "grass",
+   "stage": 1,
+   "attacks": [
+    {
+     "name": "Damage Beat",
+     "cost": "G",
+     "damage": 20,
+     "damageText": "20×",
+     "effect": "This attack does 20 damage for each damage counter on your opponent's Active Pokémon.",
+     "manual": true
+    },
+    {
+     "name": "Bug Buzz",
+     "cost": "G***",
+     "damage": 140
+    }
+   ],
+   "evolvesFrom": "Yanma",
+   "weakness": "lightning",
+   "resistance": "fighting",
+   "retreatCost": "",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_5_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-treecko-6",
+   "name": "Treecko",
+   "setCode": "M7",
+   "number": "6",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-006-Treecko-C4Sfss25.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 70,
+   "energyType": "grass",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Hide",
+     "cost": "G",
+     "damage": 0,
+     "effect": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from and effects of attacks done to this Pokémon.",
+     "manual": true
+    },
+    {
+     "name": "Cut",
+     "cost": "G",
+     "damage": 10
+    }
+   ],
+   "weakness": "fire",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_6_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-grovyle-7",
+   "name": "Grovyle",
+   "setCode": "M7",
+   "number": "7",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-007-Grovyle-DW5Gx9oh.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 90,
+   "energyType": "grass",
+   "stage": 1,
+   "attacks": [
+    {
+     "name": "Solar Cutter",
+     "cost": "G",
+     "damage": 40
+    }
+   ],
+   "evolvesFrom": "Treecko",
+   "weakness": "fire",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_7_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-sceptile-ex-8",
+   "name": "Sceptile ex",
+   "setCode": "M7",
+   "number": "8",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-008-Sceptile_ex-Dnmjd1DG.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 310,
+   "energyType": "grass",
+   "stage": 2,
+   "attacks": [
+    {
+     "name": "Poison Claws",
+     "cost": "G",
+     "damage": 40,
+     "effect": "Your opponent's Active Pokémon is now Poisoned.",
+     "manual": true
+    },
+    {
+     "name": "Assassin Blade",
+     "cost": "GG",
+     "damage": 160,
+     "damageText": "160+",
+     "effect": "If the opposing Active Pokémon is affected by any Special Conditions, this attack does 50 more damage for each of them.",
+     "manual": true
+    }
+   ],
+   "evolvesFrom": "Grovyle",
+   "weakness": "fire",
+   "retreatCost": "*",
+   "mechanic": "ex",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_8_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-karrablast-9",
+   "name": "Karrablast",
+   "setCode": "M7",
+   "number": "9",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-009-Karrablast-B7fG6taI.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 70,
+   "energyType": "grass",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Gnaw",
+     "cost": "**",
+     "damage": 20
+    }
+   ],
+   "weakness": "fire",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_9_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-shelmet-10",
+   "name": "Shelmet",
+   "setCode": "M7",
+   "number": "10",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-010-Shelmet-B2rh3tPM.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 70,
+   "energyType": "grass",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Surprise Attack",
+     "cost": "*",
+     "damage": 30,
+     "effect": "Flip a coin. If tails, this attack does nothing.",
+     "manual": true
+    }
+   ],
+   "weakness": "fire",
+   "retreatCost": "***",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_10_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-accelgor-11",
+   "name": "Accelgor",
+   "setCode": "M7",
+   "number": "11",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-011-Accelgor-Dk5Zf1eX.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 100,
+   "energyType": "grass",
+   "stage": 1,
+   "attacks": [
+    {
+     "name": "Shinobi Slash",
+     "cost": "**",
+     "damage": 50,
+     "damageText": "50×",
+     "effect": "This attack does 50 damage for each Evolution Pokémon your opponent has in play.",
+     "manual": true
+    },
+    {
+     "name": "Invade",
+     "cost": "GG",
+     "damage": 70
+    }
+   ],
+   "evolvesFrom": "Shelmet",
+   "weakness": "fire",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_11_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-vulpix-12",
+   "name": "Vulpix",
+   "setCode": "M7",
+   "number": "12",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-012-Vulpix-nUSXUwQA.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 70,
+   "energyType": "fire",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Continuous Steps",
+     "cost": "R",
+     "damage": 20,
+     "damageText": "20×",
+     "effect": "Flip a coin until you get tails. This attack does 20 damage for each heads.",
+     "manual": true
+    }
+   ],
+   "weakness": "water",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_12_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-ninetales-13",
+   "name": "Ninetales",
+   "setCode": "M7",
+   "number": "13",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-013-Ninetales-BK0VBaGv.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 110,
+   "energyType": "fire",
+   "stage": 1,
+   "attacks": [
+    {
+     "name": "Searing Flame",
+     "cost": "R",
+     "damage": 40,
+     "effect": "Your opponent's Active Pokémon is now Burned.",
+     "manual": true
+    }
+   ],
+   "evolvesFrom": "Vulpix",
+   "ability": {
+    "name": "Illusion",
+    "effect": "If this Pokémon is Knocked Out while you have exactly 5 cards in hand, your opponent doesn't take any Prize cards for it.",
+    "manual": true
+   },
+   "weakness": "water",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_13_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-squirtle-14",
+   "name": "Squirtle",
+   "setCode": "M7",
+   "number": "14",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-014-Squirtle-DjEk8puC.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 80,
+   "energyType": "water",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Splatter",
+     "cost": "W",
+     "damage": 0,
+     "effect": "This attack does 10 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
+     "manual": true
+    }
+   ],
+   "weakness": "lightning",
+   "retreatCost": "**",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_14_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-wartortle-15",
+   "name": "Wartortle",
+   "setCode": "M7",
+   "number": "15",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-015-Wartortle-yi3U12HH.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 110,
+   "energyType": "water",
+   "stage": 1,
+   "attacks": [
+    {
+     "name": "Bubble Beam",
+     "cost": "WW",
+     "damage": 50,
+     "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now paralyzed.",
+     "manual": true
+    }
+   ],
+   "evolvesFrom": "Squirtle",
+   "weakness": "lightning",
+   "retreatCost": "**",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_15_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-blastoise-16",
+   "name": "Blastoise",
+   "setCode": "M7",
+   "number": "16",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-016-Blastoise-DNVNdcJG.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 170,
+   "energyType": "water",
+   "stage": 2,
+   "attacks": [
+    {
+     "name": "Heavy Splash",
+     "cost": "WWW",
+     "damage": 140
+    }
+   ],
+   "evolvesFrom": "Wartortle",
+   "ability": {
+    "name": "Gushing Pump",
+    "effect": "Attacks used by your Water Pokémon do 30 more damage to your opponent's Benched Pokémon. The effect of this Ability doesn't stack.",
+    "manual": true
+   },
+   "weakness": "lightning",
+   "retreatCost": "***",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_16_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-wooper-17",
+   "name": "Wooper",
+   "setCode": "M7",
+   "number": "17",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-017-Wooper-DtCBjc5h.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 70,
+   "energyType": "water",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Headbutt",
+     "cost": "W",
+     "damage": 20
+    }
+   ],
+   "weakness": "lightning",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_17_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-quagsire-18",
+   "name": "Quagsire",
+   "setCode": "M7",
+   "number": "18",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-018-Quagsire-_BGsSFMD.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 130,
+   "energyType": "water",
+   "stage": 1,
+   "attacks": [
+    {
+     "name": "Hot-Blooded Head",
+     "cost": "W",
+     "damage": 20,
+     "damageText": "20+",
+     "effect": "You may reveal a Crasher Wake's Passion card from your hand. If you do, this attack does 120 more damage.",
+     "manual": true
+    }
+   ],
+   "evolvesFrom": "Wooper",
+   "weakness": "lightning",
+   "retreatCost": "***",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_18_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-buizel-19",
+   "name": "Buizel",
+   "setCode": "M7",
+   "number": "19",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-019-Buizel-BTAS_D7C.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 70,
+   "energyType": "water",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Lead",
+     "cost": "*",
+     "damage": 0,
+     "effect": "Search your deck for a Supporter card, reveal it, and put it into your hand. Then, shuffle your deck.",
+     "manual": true
+    },
+    {
+     "name": "Bite",
+     "cost": "W",
+     "damage": 10
+    }
+   ],
+   "weakness": "lightning",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_19_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-floatzel-ex-20",
+   "name": "Floatzel ex",
+   "setCode": "M7",
+   "number": "20",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-020-Floatzel_ex-Z4gbp_u-.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 260,
+   "energyType": "water",
+   "stage": 1,
+   "attacks": [
+    {
+     "name": "Hustle Screw",
+     "cost": "W*",
+     "damage": 40,
+     "damageText": "40+",
+     "effect": "Reveal any number of Crasher Wake's Passion from your hand, and this attack does 100 more damage for each card you revealed in this way. Then, shuffle any revealed cards into your deck.",
+     "manual": true
+    },
+    {
+     "name": "Waterfall",
+     "cost": "W**",
+     "damage": 150
+    }
+   ],
+   "evolvesFrom": "Buizel",
+   "weakness": "lightning",
+   "retreatCost": "*",
+   "mechanic": "ex",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_20_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-cryogonal-21",
+   "name": "Cryogonal",
+   "setCode": "M7",
+   "number": "21",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-021-Cryogonal-CPuHaCD0.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 90,
+   "energyType": "water",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Hail",
+     "cost": "WW",
+     "damage": 0,
+     "effect": "This attack does 20 damage to each of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
+     "manual": true
+    }
+   ],
+   "weakness": "metal",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_21_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-oricorio-22",
+   "name": "Oricorio",
+   "setCode": "M7",
+   "number": "22",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-022-Oricorio-B8Yrudm-.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 90,
+   "energyType": "lightning",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Welcome Dance",
+     "cost": "*",
+     "damage": 0,
+     "effect": "Look at your opponent's hand, choose up to 3 Basic Pokémon from it, and put them onto their Bench.",
+     "manual": true
+    },
+    {
+     "name": "Static Shock",
+     "cost": "L",
+     "damage": 30
+    }
+   ],
+   "weakness": "fighting",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_22_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-pawmi-23",
+   "name": "Pawmi",
+   "setCode": "M7",
+   "number": "23",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-023-Pawmi-CCMJgCTJ.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 50,
+   "energyType": "lightning",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Rapid Draw",
+     "cost": "LL",
+     "damage": 30,
+     "effect": "Draw a card.",
+     "manual": true
+    }
+   ],
+   "weakness": "fighting",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_23_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-pawmo-24",
+   "name": "Pawmo",
+   "setCode": "M7",
+   "number": "24",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-024-Pawmo-DHa6UwFf.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 90,
+   "energyType": "lightning",
+   "stage": 1,
+   "attacks": [
+    {
+     "name": "Assault Bolt",
+     "cost": "LL",
+     "damage": 50,
+     "damageText": "50+",
+     "effect": "If your opponent's Active Pokémon has a Pokémon Tool attached, this attack does 80 more damage.",
+     "manual": true
+    }
+   ],
+   "evolvesFrom": "Pawmi",
+   "weakness": "fighting",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_24_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-pawmot-25",
+   "name": "Pawmot",
+   "setCode": "M7",
+   "number": "25",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-025-Pawmot-lvQomEQ8.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 130,
+   "energyType": "lightning",
+   "stage": 2,
+   "attacks": [
+    {
+     "name": "Mach Bolt",
+     "cost": "LL",
+     "damage": 100
+    }
+   ],
+   "evolvesFrom": "Pawmo",
+   "ability": {
+    "name": "Dual Blow",
+    "effect": "This Pokémon may use attacks twice. If the first attack Knocks Out your opponent's Active Pokémon, you may attack again after your opponent chooses a new Active Pokémon.",
+    "manual": true
+   },
+   "weakness": "fighting",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_25_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-natu-26",
+   "name": "Natu",
+   "setCode": "M7",
+   "number": "26",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-026-Natu-BRyjxq0O.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 50,
+   "energyType": "psychic",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Intimidating Stare",
+     "cost": "P",
+     "damage": 0,
+     "effect": "During your opponent's next turn, attacks used by the Defending Pokémon do 30 less damage (before applying Weakness and Resistance).",
+     "manual": true
+    },
+    {
+     "name": "Flap",
+     "cost": "P",
+     "damage": 10
+    }
+   ],
+   "weakness": "darkness",
+   "resistance": "fighting",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_26_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-xatu-27",
+   "name": "Xatu",
+   "setCode": "M7",
+   "number": "27",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-027-Xatu-DX9l-QQJ.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 100,
+   "energyType": "psychic",
+   "stage": 1,
+   "attacks": [
+    {
+     "name": "Psychic",
+     "cost": "P*",
+     "damage": 20,
+     "damageText": "20+",
+     "effect": "This attack does 40 more damage for each Energy attached to your opponent's Active Pokémon.",
+     "manual": true
+    }
+   ],
+   "evolvesFrom": "Natu",
+   "ability": {
+    "name": "Energy Leap",
+    "effect": "You may use this Ability when you play this Pokémon from your hand to evolve 1 of your Pokémon. Look at your opponent's hand, choose 1 Energy card from it, and attach it to your opponent's Pokémon.",
+    "manual": true
+   },
+   "weakness": "darkness",
+   "resistance": "fighting",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_27_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-meditite-28",
+   "name": "Meditite",
+   "setCode": "M7",
+   "number": "28",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-028-Meditite-DW37RmaT.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 70,
+   "energyType": "psychic",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Chop",
+     "cost": "P",
+     "damage": 20
+    }
+   ],
+   "weakness": "darkness",
+   "resistance": "fighting",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_28_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-medicham-29",
+   "name": "Medicham",
+   "setCode": "M7",
+   "number": "29",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-029-Medicham-BNWL5p81.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 120,
+   "energyType": "psychic",
+   "stage": 1,
+   "attacks": [
+    {
+     "name": "Pure Power",
+     "cost": "P",
+     "damage": 0,
+     "effect": "Put 3 damage counters on your opponent's Pokémon in any way you like.",
+     "manual": true
+    },
+    {
+     "name": "Gutsy Fight",
+     "cost": "***",
+     "damage": 140,
+     "effect": "This Pokémon also does 20 damage to itself.",
+     "manual": true
+    }
+   ],
+   "evolvesFrom": "Meditite",
+   "weakness": "darkness",
+   "resistance": "fighting",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_29_R_JP_LG.png"
+  },
+  {
    "id": "jp-m7-mega-absol-z-ex-30",
    "name": "Mega Absol Z ex",
    "setCode": "M7",
    "number": "30",
-   "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_30_R_JP_LG.png",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-030-Mega_Absol_Z_ex-BoHNRIoo.png",
    "jp": true,
    "inoffiziell": true,
    "cardType": "pokemon",
@@ -135,14 +955,762 @@
    "resistance": "fighting",
    "retreatCost": "*",
    "mechanic": "ex",
-   "mega": true
+   "mega": true,
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_30_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-sigilyph-ex-31",
+   "name": "Sigilyph ex",
+   "setCode": "M7",
+   "number": "31",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-031-Sigilyph_ex-DM70FEfW.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 210,
+   "energyType": "psychic",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Power Cyclone",
+     "cost": "***",
+     "damage": 140,
+     "effect": "Move an Energy from this Pokémon to 1 of your Benched Pokémon.",
+     "manual": true
+    }
+   ],
+   "ability": {
+    "name": "Mega Protector",
+    "effect": "This Pokémon takes no damage from attacks from your opponent's Mega Evolution ex.",
+    "manual": true
+   },
+   "weakness": "darkness",
+   "resistance": "fighting",
+   "retreatCost": "*",
+   "mechanic": "ex",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_31_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-meloetta-32",
+   "name": "Meloetta",
+   "setCode": "M7",
+   "number": "32",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-032-Meloetta-B6mvJTR5.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 90,
+   "energyType": "psychic",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Welcome Song",
+     "cost": "*",
+     "damage": 0,
+     "effect": "Search your deck for up to 3 Basic Pokémon and put them onto your Bench. Then, shuffle your deck.",
+     "manual": true
+    },
+    {
+     "name": "Perplex",
+     "cost": "P*",
+     "damage": 30,
+     "effect": "Your opponent's Active Pokémon is now Confused.",
+     "manual": true
+    }
+   ],
+   "weakness": "darkness",
+   "resistance": "fighting",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_32_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-oranguru-33",
+   "name": "Oranguru",
+   "setCode": "M7",
+   "number": "33",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-033-Oranguru-CKxG8IN_.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 120,
+   "energyType": "psychic",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Whap Down",
+     "cost": "P",
+     "damage": 20
+    },
+    {
+     "name": "Sage's Command",
+     "cost": "***",
+     "damage": 60,
+     "damageText": "60×",
+     "effect": "This attack does 60 damage for each Mega Evolution ex on your Bench.",
+     "manual": true
+    }
+   ],
+   "weakness": "darkness",
+   "resistance": "fighting",
+   "retreatCost": "**",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_33_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-hatenna-34",
+   "name": "Hatenna",
+   "setCode": "M7",
+   "number": "34",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-034-Hatenna-BPWBhT0S.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 60,
+   "energyType": "psychic",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Future Sight",
+     "cost": "P",
+     "damage": 0,
+     "effect": "Look at the top 3 cards of either player's deck and put them back in any order.",
+     "manual": true
+    }
+   ],
+   "weakness": "darkness",
+   "resistance": "fighting",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_34_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-hattrem-35",
+   "name": "Hattrem",
+   "setCode": "M7",
+   "number": "35",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-035-Hattrem-CKF7pOIn.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 90,
+   "energyType": "psychic",
+   "stage": 1,
+   "attacks": [
+    {
+     "name": "Slap Slap",
+     "cost": "P",
+     "damage": 30,
+     "damageText": "30×",
+     "effect": "Flip 2 coins. This attack does 30 damage for each heads.",
+     "manual": true
+    }
+   ],
+   "evolvesFrom": "Hatenna",
+   "weakness": "darkness",
+   "resistance": "fighting",
+   "retreatCost": "**",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_35_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-hatterene-36",
+   "name": "Hatterene",
+   "setCode": "M7",
+   "number": "36",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-036-Hatterene-DU4kn1vT.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 150,
+   "energyType": "psychic",
+   "stage": 2,
+   "attacks": [
+    {
+     "name": "Psybeam",
+     "cost": "P",
+     "damage": 40,
+     "effect": "Your opponent's Active Pokémon is now Confused.",
+     "manual": true
+    },
+    {
+     "name": "Magic Tentacle",
+     "cost": "PP",
+     "damage": 100,
+     "damageText": "100+",
+     "effect": "Discard the top card of each player's deck, and this attack does 100 more damage for each Trainer card discarded this way.",
+     "manual": true
+    }
+   ],
+   "evolvesFrom": "Hattrem",
+   "weakness": "darkness",
+   "resistance": "fighting",
+   "retreatCost": "**",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_36_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-machop-37",
+   "name": "Machop",
+   "setCode": "M7",
+   "number": "37",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-037-Machop-B730VIG8.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 80,
+   "energyType": "fighting",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Light Punch",
+     "cost": "F",
+     "damage": 10
+    }
+   ],
+   "weakness": "psychic",
+   "retreatCost": "**",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_37_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-machoke-38",
+   "name": "Machoke",
+   "setCode": "M7",
+   "number": "38",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-038-Machoke-DazFaa2H.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 110,
+   "energyType": "fighting",
+   "stage": 1,
+   "attacks": [
+    {
+     "name": "Knuckle Punch",
+     "cost": "F",
+     "damage": 30
+    },
+    {
+     "name": "Hammer In",
+     "cost": "F**",
+     "damage": 80
+    }
+   ],
+   "evolvesFrom": "Machop",
+   "weakness": "psychic",
+   "retreatCost": "***",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_38_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-machamp-39",
+   "name": "Machamp",
+   "setCode": "M7",
+   "number": "39",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-039-Machamp-CePlTJPI.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 180,
+   "energyType": "fighting",
+   "stage": 2,
+   "attacks": [
+    {
+     "name": "Gutsy Fight",
+     "cost": "F***",
+     "damage": 250,
+     "effect": "This Pokémon also does 20 damage to itself.",
+     "manual": true
+    }
+   ],
+   "evolvesFrom": "Machoke",
+   "ability": {
+    "name": "Forged Arms",
+    "effect": "The damage of attacks used by this Pokémon is not affected by Resistance and any effects on your opponent's Active Pokémon.",
+    "manual": true
+   },
+   "weakness": "psychic",
+   "retreatCost": "***",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_39_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-hitmontop-40",
+   "name": "Hitmontop",
+   "setCode": "M7",
+   "number": "40",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-040-Hitmontop-DzGpqSgs.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 100,
+   "energyType": "fighting",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Furious Kicks",
+     "cost": "F",
+     "damage": 10,
+     "damageText": "10×",
+     "effect": "Flip 3 coins. This attack does 10 damage for each heads.",
+     "manual": true
+    },
+    {
+     "name": "Gutsy Fight",
+     "cost": "**",
+     "damage": 60,
+     "effect": "This Pokémon also does 20 damage to itself.",
+     "manual": true
+    }
+   ],
+   "weakness": "psychic",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_40_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-trapinch-41",
+   "name": "Trapinch",
+   "setCode": "M7",
+   "number": "41",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-041-Trapinch-DB45M5Hd.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 70,
+   "energyType": "fighting",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Mountain Munch",
+     "cost": "F*",
+     "damage": 20,
+     "effect": "Discard the top card of your opponent's deck.",
+     "manual": true
+    }
+   ],
+   "weakness": "grass",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_41_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-barboach-42",
+   "name": "Barboach",
+   "setCode": "M7",
+   "number": "42",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-042-Barboach-BeOKsTr6.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 60,
+   "energyType": "fighting",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Flop",
+     "cost": "F",
+     "damage": 20
+    }
+   ],
+   "weakness": "grass",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_42_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-whiscash-43",
+   "name": "Whiscash",
+   "setCode": "M7",
+   "number": "43",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-043-Whiscash-B4WbLNU7.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 130,
+   "energyType": "fighting",
+   "stage": 1,
+   "attacks": [
+    {
+     "name": "Big Sway",
+     "cost": "F*",
+     "damage": 180,
+     "effect": "Discard a Stadium in play. If you can't, this attack does nothing.",
+     "manual": true
+    },
+    {
+     "name": "Mud Shot",
+     "cost": "F**",
+     "damage": 100
+    }
+   ],
+   "evolvesFrom": "Barboach",
+   "weakness": "grass",
+   "retreatCost": "***",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_43_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-riolu-44",
+   "name": "Riolu",
+   "setCode": "M7",
+   "number": "44",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-044-Riolu-BNlew_Ub.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 80,
+   "energyType": "fighting",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Rear Kick",
+     "cost": "**",
+     "damage": 30
+    }
+   ],
+   "weakness": "psychic",
+   "retreatCost": "**",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_44_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-throh-45",
+   "name": "Throh",
+   "setCode": "M7",
+   "number": "45",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-045-Throh-BL4EAVoa.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 130,
+   "energyType": "fighting",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Circle Throw",
+     "cost": "F",
+     "damage": 20,
+     "effect": "Switch out your opponent's Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.)",
+     "manual": true
+    },
+    {
+     "name": "Gutsy Fight",
+     "cost": "***",
+     "damage": 110,
+     "effect": "This Pokémon also does 20 damage to itself.",
+     "manual": true
+    }
+   ],
+   "weakness": "psychic",
+   "retreatCost": "***",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_45_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-hawlucha-46",
+   "name": "Hawlucha",
+   "setCode": "M7",
+   "number": "46",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-046-Hawlucha-CP-Fa-d0.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 80,
+   "energyType": "fighting",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Corkscrew Punch",
+     "cost": "F*",
+     "damage": 40
+    }
+   ],
+   "ability": {
+    "name": "Overflowing Cheers",
+    "effect": "Your Pokémon's \"Gutsy Fight\" attack costs 1 Colorless less.",
+    "manual": true
+   },
+   "weakness": "psychic",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_46_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-falinks-47",
+   "name": "Falinks",
+   "setCode": "M7",
+   "number": "47",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-047-Falinks-D55me5bB.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 90,
+   "energyType": "fighting",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Strong Attack",
+     "cost": "FFF",
+     "damage": 120,
+     "effect": "Discard an Energy from this Pokémon.",
+     "manual": true
+    }
+   ],
+   "ability": {
+    "name": "Unity Squad",
+    "effect": "You may use this Ability once during your turn, if this Pokémon is in the Active Spot. For each of your Benched Pokémon with \"Falinks\" in its name, search your deck for a Basic Fighting Energy card and attach it to that Pokémon. Then, shuffle your deck.",
+    "manual": true
+   },
+   "weakness": "psychic",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_47_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-kubfu-48",
+   "name": "Kubfu",
+   "setCode": "M7",
+   "number": "48",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-048-Kubfu-DLTcuBsG.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 80,
+   "energyType": "fighting",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Jab",
+     "cost": "F*",
+     "damage": 50
+    }
+   ],
+   "weakness": "psychic",
+   "retreatCost": "**",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_48_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-single-strike-urshifu-49",
+   "name": "Single Strike Urshifu",
+   "setCode": "M7",
+   "number": "49",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-049-Single_Strike_Urshifu-3MlmE67J.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 140,
+   "energyType": "fighting",
+   "stage": 1,
+   "attacks": [
+    {
+     "name": "Darkness Brothers",
+     "cost": "FF*",
+     "damage": 120,
+     "damageText": "120+",
+     "effect": "You may discard a Darkness Energy attached to this Pokémon. If you do, this attack does 140 more damage.",
+     "manual": true
+    }
+   ],
+   "evolvesFrom": "Kubfu",
+   "weakness": "psychic",
+   "retreatCost": "**",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_49_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-rapid-strike-urshifu-50",
+   "name": "Rapid Strike Urshifu",
+   "setCode": "M7",
+   "number": "50",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-050-Rapid_Strike_Urshifu-C2zYPp4k.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 140,
+   "energyType": "fighting",
+   "stage": 1,
+   "attacks": [
+    {
+     "name": "Surging Strikes",
+     "cost": "FF*",
+     "damage": 120,
+     "effect": "You may discard a Water Energy attached to this Pokémon. If you do, this attack also does 40 damage to each of your opponent's Benched Pokémon.",
+     "manual": true
+    }
+   ],
+   "evolvesFrom": "Kubfu",
+   "weakness": "psychic",
+   "retreatCost": "**",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_50_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-inkay-51",
+   "name": "Inkay",
+   "setCode": "M7",
+   "number": "51",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-051-Inkay-ukerQNcw.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 60,
+   "energyType": "darkness",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Peck",
+     "cost": "*",
+     "damage": 10
+    },
+    {
+     "name": "Tackle",
+     "cost": "**",
+     "damage": 20
+    }
+   ],
+   "weakness": "grass",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_51_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-malamar-52",
+   "name": "Malamar",
+   "setCode": "M7",
+   "number": "52",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-052-Malamar-CpgoOELu.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 110,
+   "energyType": "darkness",
+   "stage": 1,
+   "attacks": [
+    {
+     "name": "Skill Control",
+     "cost": "*",
+     "damage": 0,
+     "effect": "If your opponent's Active Pokémon is a Mega Evolution ex, choose 1 of its attacks and use it as this attack.",
+     "manual": true
+    },
+    {
+     "name": "Gentle Slap",
+     "cost": "***",
+     "damage": 80
+    }
+   ],
+   "evolvesFrom": "Inkay",
+   "weakness": "grass",
+   "retreatCost": "**",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_52_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-glimmet-53",
+   "name": "Glimmet",
+   "setCode": "M7",
+   "number": "53",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-053-Glimmet-BUt89hYE.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 70,
+   "energyType": "darkness",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Poison Spray",
+     "cost": "D",
+     "damage": 10,
+     "effect": "Your opponent's Active Pokémon is now Poisoned.",
+     "manual": true
+    }
+   ],
+   "weakness": "fighting",
+   "retreatCost": "**",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_53_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-mega-glimmora-ex-54",
+   "name": "Mega Glimmora ex",
+   "setCode": "M7",
+   "number": "54",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-054-Mega_Glimmora_ex-D1LCjGuS.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 320,
+   "energyType": "darkness",
+   "stage": 1,
+   "attacks": [
+    {
+     "name": "Toxic Gem",
+     "cost": "DD",
+     "damage": 0,
+     "effect": "Put damage counters on 2 of your opponent's Pokémon until their remaining HP is 60.",
+     "manual": true
+    },
+    {
+     "name": "Powerful Spin",
+     "cost": "DD*",
+     "damage": 250,
+     "effect": "During your next turn, this Pokémon can't use attacks.",
+     "manual": true
+    }
+   ],
+   "evolvesFrom": "Glimmet",
+   "weakness": "fighting",
+   "retreatCost": "***",
+   "mechanic": "ex",
+   "mega": true,
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_54_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-ting-lu-55",
+   "name": "Ting-Lu",
+   "setCode": "M7",
+   "number": "55",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-055-Ting_Lu-CcRcVREb.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 140,
+   "energyType": "darkness",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Wrack Down",
+     "cost": "DD*",
+     "damage": 80
+    },
+    {
+     "name": "Heavy Slam",
+     "cost": "DDD*",
+     "damage": 250,
+     "damageText": "250-",
+     "effect": "This attack does 50 less damage for each Colorless in your opponent's Active Pokémon's Retreat Cost.",
+     "manual": true
+    }
+   ],
+   "weakness": "grass",
+   "retreatCost": "****",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_55_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-mawile-56",
+   "name": "Mawile",
+   "setCode": "M7",
+   "number": "56",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-056-Mawile-BnghW783.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 90,
+   "energyType": "metal",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Big Jaw",
+     "cost": "MMM",
+     "damage": 30,
+     "damageText": "30×",
+     "effect": "This attack does 30 damage for each card in your opponent's hand.",
+     "manual": true
+    }
+   ],
+   "weakness": "fire",
+   "resistance": "grass",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_56_R_JP_LG.png"
   },
   {
    "id": "jp-m7-mega-lucario-z-ex-57",
    "name": "Mega Lucario Z ex",
    "setCode": "M7",
    "number": "57",
-   "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_57_R_JP_LG.png",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-057-Mega_Lucario_Z_ex-9Llh4gNo.png",
    "jp": true,
    "inoffiziell": true,
    "cardType": "pokemon",
@@ -168,33 +1736,550 @@
    "resistance": "grass",
    "retreatCost": "**",
    "mechanic": "ex",
-   "mega": true
+   "mega": true,
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_57_R_JP_LG.png",
+   "evolvesFrom": "Riolu"
+  },
+  {
+   "id": "jp-m7-escavalier-58",
+   "name": "Escavalier",
+   "setCode": "M7",
+   "number": "58",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-058-Excavalier-BL4jaYu5.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 120,
+   "energyType": "metal",
+   "stage": 1,
+   "attacks": [
+    {
+     "name": "Cavalry Thrust",
+     "cost": "**",
+     "damage": 50,
+     "damageText": "50×",
+     "effect": "This attack does 50 damage for each Basic Pokémon your opponent has in play.",
+     "manual": true
+    },
+    {
+     "name": "Iron Lance",
+     "cost": "MM*",
+     "damage": 120
+    }
+   ],
+   "evolvesFrom": "Karrablast",
+   "weakness": "fire",
+   "resistance": "grass",
+   "retreatCost": "**",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_58_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-togedemaru-ex-59",
+   "name": "Togedemaru ex",
+   "setCode": "M7",
+   "number": "59",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-059-Togedemaru_ex-CPAocXhb.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 170,
+   "energyType": "metal",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Full Power Needle",
+     "cost": "MM*",
+     "damage": 180,
+     "effect": "During your next turn, this Pokémon's \"Full Power Needle\" attack does 60 damage.",
+     "manual": true
+    }
+   ],
+   "ability": {
+    "name": "Double Type",
+    "effect": "As long as this Pokémon is in play, it is both Lightning and Metal types.",
+    "manual": true
+   },
+   "weakness": "fire",
+   "resistance": "grass",
+   "retreatCost": "*",
+   "mechanic": "ex",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_59_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-varoom-60",
+   "name": "Varoom",
+   "setCode": "M7",
+   "number": "60",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-060-Varoom-BV534Coq.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 80,
+   "energyType": "metal",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Stampede",
+     "cost": "M",
+     "damage": 20
+    }
+   ],
+   "weakness": "fire",
+   "resistance": "grass",
+   "retreatCost": "**",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_60_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-revavroom-61",
+   "name": "Revavroom",
+   "setCode": "M7",
+   "number": "61",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-061-Revavroom-Dkomhh2-.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 140,
+   "energyType": "metal",
+   "stage": 1,
+   "attacks": [
+    {
+     "name": "Suffocating Gas",
+     "cost": "M",
+     "damage": 30
+    },
+    {
+     "name": "Long Drive",
+     "cost": "MMM",
+     "damage": 100,
+     "effect": "Discard all Energy attached to this Pokémon, and this attack also does 100 damage to 1 of your opponent's Benched Pokémon.",
+     "manual": true
+    }
+   ],
+   "evolvesFrom": "Varoom",
+   "weakness": "fire",
+   "resistance": "grass",
+   "retreatCost": "**",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_61_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-orthworm-62",
+   "name": "Orthworm",
+   "setCode": "M7",
+   "number": "62",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-062-Orthworm-BKlsyt13.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 150,
+   "energyType": "metal",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Dive and Resupply",
+     "cost": "M",
+     "damage": 0,
+     "effect": "Switch this Pokémon with 1 of your Benched Pokémon. If you do, attach a Basic Metal Energy card from your discard pile to this Pokémon.",
+     "manual": true
+    },
+    {
+     "name": "Smashing Headbutt",
+     "cost": "MMM",
+     "damage": 130,
+     "effect": "Discard 2 Energy from this Pokémon.",
+     "manual": true
+    }
+   ],
+   "weakness": "fire",
+   "resistance": "grass",
+   "retreatCost": "****",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_62_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-vibrava-63",
+   "name": "Vibrava",
+   "setCode": "M7",
+   "number": "63",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-063-Vibrava-CJeZnI3Q.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 90,
+   "energyType": "dragon",
+   "stage": 1,
+   "attacks": [
+    {
+     "name": "Sand Spray",
+     "cost": "GF",
+     "damage": 60
+    }
+   ],
+   "evolvesFrom": "Trapinch",
+   "ability": {
+    "name": "Quivering Feather",
+    "effect": "You may use this Ability once during your turn, if this card is in your hand. Discard this card. Then, look at the top card of your deck and put it back.",
+    "manual": true
+   },
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_63_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-flygon-64",
+   "name": "Flygon",
+   "setCode": "M7",
+   "number": "64",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-064-Flygon-De61KHn-.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 150,
+   "energyType": "dragon",
+   "stage": 2,
+   "attacks": [
+    {
+     "name": "Desert Wind",
+     "cost": "GF",
+     "damage": 90,
+     "effect": "You may shuffle 2 Energy attached to your opponent's Active Pokémon into their deck.",
+     "manual": true
+    },
+    {
+     "name": "Speed Dive",
+     "cost": "GF*",
+     "damage": 150
+    }
+   ],
+   "evolvesFrom": "Vibrava",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_64_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-gible-65",
+   "name": "Gible",
+   "setCode": "M7",
+   "number": "65",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-065-Gible-BdiNWlos.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 70,
+   "energyType": "dragon",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Dragon Pulse",
+     "cost": "WF",
+     "damage": 40,
+     "effect": "Discard the top card of your deck.",
+     "manual": true
+    }
+   ],
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_65_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-gabite-66",
+   "name": "Gabite",
+   "setCode": "M7",
+   "number": "66",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-066-Gabite-CM6yOmtc.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 100,
+   "energyType": "dragon",
+   "stage": 1,
+   "attacks": [
+    {
+     "name": "Dragon Pulse",
+     "cost": "WF",
+     "damage": 90,
+     "effect": "Discard the top 2 cards of your deck.",
+     "manual": true
+    }
+   ],
+   "evolvesFrom": "Gible",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_66_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-mega-garchomp-z-ex-67",
+   "name": "Mega Garchomp Z ex",
+   "setCode": "M7",
+   "number": "67",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-067-Mega_Garchomp_Z_ex-CdJm3w-o.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 360,
+   "energyType": "dragon",
+   "stage": 2,
+   "attacks": [
+    {
+     "name": "Drago Avenger",
+     "cost": "WF",
+     "damage": 30,
+     "damageText": "30×",
+     "effect": "This attack does 30 damage for each Dragon Pokémon in your discard pile.",
+     "manual": true
+    },
+    {
+     "name": "Sonic Edge",
+     "cost": "WF*",
+     "damage": 240,
+     "effect": "This attack's damage isn't affected by any effects on your opponent's Active Pokémon.",
+     "manual": true
+    }
+   ],
+   "evolvesFrom": "Gabite",
+   "retreatCost": "*",
+   "mechanic": "ex",
+   "mega": true,
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_67_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-drampa-68",
+   "name": "Drampa",
+   "setCode": "M7",
+   "number": "68",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-068-Drampa-BRP8Ef-H.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 130,
+   "energyType": "dragon",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Breath of Power",
+     "cost": "F",
+     "damage": 30,
+     "effect": "Search your deck for a Basic Energy card and attach it to 1 of your Dragon Pokémon. Then, shuffle your deck.",
+     "manual": true
+    },
+    {
+     "name": "Boundless Power",
+     "cost": "WF*",
+     "damage": 150,
+     "effect": "During your next turn, this Pokémon can't use attacks.",
+     "manual": true
+    }
+   ],
+   "retreatCost": "**",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_68_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-meowth-69",
+   "name": "Meowth",
+   "setCode": "M7",
+   "number": "69",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-069-Meowth-D-N8vFkV.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 80,
+   "energyType": "colorless",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Pay Day",
+     "cost": "*",
+     "damage": 10,
+     "effect": "Draw a card.",
+     "manual": true
+    },
+    {
+     "name": "Scratch",
+     "cost": "***",
+     "damage": 40
+    }
+   ],
+   "weakness": "fighting",
+   "retreatCost": "**",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_69_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-persian-70",
+   "name": "Persian",
+   "setCode": "M7",
+   "number": "70",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-070-Persian-SQXEE-uK.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 100,
+   "energyType": "colorless",
+   "stage": 1,
+   "attacks": [
+    {
+     "name": "Greedy Slash",
+     "cost": "***",
+     "damage": 20,
+     "damageText": "20×",
+     "effect": "This attack does 20 damage for each card in your hand.",
+     "manual": true
+    }
+   ],
+   "evolvesFrom": "Meowth",
+   "ability": {
+    "name": "Big Bonus",
+    "effect": "You may use this Ability once during your turn, if you have 2 or more Pokémon in play that have the \"Pay Day\" attack. Draw 2 cards.",
+    "manual": true
+   },
+   "weakness": "fighting",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_70_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-kecleon-71",
+   "name": "Kecleon",
+   "setCode": "M7",
+   "number": "71",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-071-Kecleon-BmUkQxlY.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 80,
+   "energyType": "colorless",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Ambush",
+     "cost": "***",
+     "damage": 60,
+     "damageText": "60+",
+     "effect": "Flip a coin. If heads, this attack does 60 more damage.",
+     "manual": true
+    }
+   ],
+   "ability": {
+    "name": "Synchronized Body",
+    "effect": "As long as this Pokémon is in play, it is also the same type as each of your Benched Pokémon, in addition to its original type. (If you have Pokémon of 2 or more types, it has all of those types.)",
+    "manual": true
+   },
+   "weakness": "fighting",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_71_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-munchlax-72",
+   "name": "Munchlax",
+   "setCode": "M7",
+   "number": "72",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-072-Munchlax-GEc4dNoS.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 60,
+   "energyType": "colorless",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Heavy March",
+     "cost": "",
+     "damage": 0,
+     "effect": "Search your deck for up to 3 Pokémon with a Retreat Cost of 4 and put them into your hand. Then, shuffle your deck.",
+     "manual": true
+    }
+   ],
+   "weakness": "fighting",
+   "retreatCost": "*",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_72_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-regigigas-73",
+   "name": "Regigigas",
+   "setCode": "M7",
+   "number": "73",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-073-Regigigas-BV-khd3D.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "pokemon",
+   "hp": 160,
+   "energyType": "colorless",
+   "stage": 0,
+   "attacks": [
+    {
+     "name": "Iron Hammer of Destruction",
+     "cost": "***",
+     "damage": 120,
+     "damageText": "120+",
+     "effect": "You may discard the top 10 cards of your deck. If you do, this attack does 10 more damage for each card discarded this way.",
+     "manual": true
+    }
+   ],
+   "weakness": "fighting",
+   "retreatCost": "****",
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_73_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-bonding-sash-74",
+   "name": "Bonding Sash",
+   "setCode": "M7",
+   "number": "74",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-074-Bonding_Sash-BxttWcWt.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "trainer",
+   "trainerType": "tool",
+   "effect": "If the Mega Evolution Pokémon ex this card is attached to is Knocked Out by damage from an attack from your opponent's Pokémon, search your deck for a card and put it into your hand. Then, shuffle your deck.",
+   "manual": true,
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_74_R_JP_LG.png"
   },
   {
    "id": "jp-m7-korrinas-determination-75",
    "name": "Korrina's Determination",
    "setCode": "M7",
    "number": "75",
-   "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_75_R_JP_LG.png",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-075-Korrina%27s_Seriousness-CnK9ngBB.png",
    "jp": true,
    "inoffiziell": true,
    "cardType": "trainer",
    "trainerType": "supporter",
    "effect": "During this turn, attacks used by your Mega Evolution Pokémon ex do 20 more damage to your opponent's Active Pokémon for each Prize card they have already taken.",
-   "manual": true
+   "manual": true,
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_75_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-crasher-wakes-passion-76",
+   "name": "Crasher Wake's Passion",
+   "setCode": "M7",
+   "number": "76",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-076-Crasher_Wake%27s_Fervor-Cepn93jo.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "trainer",
+   "trainerType": "supporter",
+   "effect": "Shuffle 1 of your Water Pokémon in play and all attached cards into your deck.",
+   "manual": true,
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_76_R_JP_LG.png"
+  },
+  {
+   "id": "jp-m7-reporter-77",
+   "name": "Reporter",
+   "setCode": "M7",
+   "number": "77",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-077-Reporter-Rx1JJRJe.png",
+   "jp": true,
+   "inoffiziell": true,
+   "cardType": "trainer",
+   "trainerType": "supporter",
+   "effect": "Draw 2 cards. Your opponent reveals their hand. Look at the top card of your opponent's deck.",
+   "manual": true,
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_77_R_JP_LG.png"
   },
   {
    "id": "jp-m7-fighting-arena-78",
    "name": "Fighting Arena",
    "setCode": "M7",
    "number": "78",
-   "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_78_R_JP_LG.png",
+   "imageUrl": "https://www.pokemonproxies.com/assets/7a-078-Fight_Arena-Bj_BnIXn.png",
    "jp": true,
    "inoffiziell": true,
    "cardType": "trainer",
    "trainerType": "stadium",
    "effect": "Once during each player's turn, they may heal 20 damage from each of their Pokémon in play that doesn't have a Rule Box.",
-   "manual": true
+   "manual": true,
+   "bildErsatz": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M7/M7_78_R_JP_LG.png"
   },
   {
    "id": "jp-mem-smoliv-6",

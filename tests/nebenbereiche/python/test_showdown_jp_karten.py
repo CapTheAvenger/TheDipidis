@@ -85,3 +85,40 @@ def test_datei_im_bestand_passt_zu_den_vorlagen():
     for s, n, name in M.benoetigt():
         assert (s, n) in da or (s, n) in fehlt, f"{s} {n} {name} weder geholt noch benannt"
     assert all(k["jp"] and k["inoffiziell"] for k in d["karten"])
+
+
+def test_bild_ist_der_englische_proxy_mit_scan_als_ersatz():
+    """Hausi 24.12.2026: japanische Karten zeigen wie auf der uebrigen Seite den Print von pokemonproxies."""
+    karten = [{"setCode": "M7", "number": "57"}, {"setCode": "M7", "number": "99", "bildErsatz": "alt"}]
+    assert M.setze_bilder(karten, {"M7_57": "https://www.pokemonproxies.com/assets/x.png"}) == 1
+    assert karten[0]["imageUrl"] == "https://www.pokemonproxies.com/assets/x.png"
+    assert karten[0]["bildErsatz"].endswith("/M7_57_R_JP_LG.png")
+    assert karten[1]["imageUrl"].endswith("/M7_99_R_JP_LG.png") and "bildErsatz" not in karten[1]
+
+
+def test_jede_karte_mit_proxy_in_der_tabelle_hat_ihn_auch_in_der_datei():
+    d = json.loads((ROOT / "data" / "showdown_jp_karten.json").read_text(encoding="utf-8"))
+    proxies = json.loads((ROOT / "data" / "pokemonproxies_url_map.json").read_text(encoding="utf-8"))["urls"]
+    ohne = [f"{k['setCode']} {k['number']}" for k in d["karten"]
+            if f"{k['setCode']}_{k['number']}" in proxies and "pokemonproxies.com" not in k["imageUrl"]]
+    assert not ohne, f"japanischer Scan trotz englischem Bild: {ohne}"
+
+
+def test_das_ganze_laufende_japan_set_wird_geholt():
+    laufend = M.karten_des_japan_sets()
+    intern = M.bekannte_drucke()
+    gebraucht = {(s, n) for s, n, _ in M.benoetigt()}
+    assert laufend, "kein laufendes Japan-Set gefunden"
+    assert {(s, n) for s, n, _ in laufend if (s, n) not in intern} <= gebraucht
+
+
+def test_entwicklung_ohne_vorstufe_wird_berichtigt():
+    """Limitless nennt Mega Lucario Z ex „Stage 1“ ohne Vorstufe; ohne Riolu liesse sich die Karte nie spielen."""
+    k = {"setCode": "M7", "number": "57", "name": "Mega Lucario Z ex", "cardType": "pokemon", "stage": 1}
+    M.berichtige([k])
+    assert k["evolvesFrom"] == "Riolu"
+
+
+def test_kosten_null_ist_keine_energie():
+    html = (FX / "MEM-6.html").read_text(encoding="utf-8").replace('<span class="ptcg-symbol">G</span>', '<span class="ptcg-symbol">0</span>')
+    assert M.karte_aus_html(html, "MEM", "6")["attacks"][0]["cost"] == ""

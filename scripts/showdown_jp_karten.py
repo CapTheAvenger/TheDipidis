@@ -124,7 +124,8 @@ def karte_aus_html(html: str, set_code: str, nummer: str) -> dict:
         for a in block.select(".card-text-attack"):
             info = a.select_one(".card-text-attack-info")
             sym = info.select_one(".ptcg-symbol") if info else None
-            kosten = "".join("*" if ch == "C" else ch for ch in _text(sym).replace(" ", "")) if sym else ""
+            # „0“ heisst: kostet nichts (Munchlax M7 72)
+            kosten = "".join("*" if ch == "C" else ch for ch in _text(sym).replace(" ", "") if ch != "0") if sym else ""
             if sym:
                 sym.extract()
             zeile = _text(info)
@@ -185,6 +186,21 @@ def bekannte_drucke() -> set[tuple[str, str]]:
         for z in csv.DictReader(f):
             aus.add((z["set"].upper(), str(z["number"])))
     return aus
+
+
+# Was auf der Kartenseite von Limitless fehlt, aber auf der Karte steht — mit Beleg, je (Set, Nummer).
+BERICHTIGT = {
+    # „リオルから進化“ auf der Karte (Foto Hausi, 24.12.2026); Limitless nennt „Stage 1“ ohne Vorstufe.
+    ("M7", "57"): {"evolvesFrom": "Riolu"},
+}
+
+
+def berichtige(karten: list[dict]) -> None:
+    for k in karten:
+        for feld, wert in BERICHTIGT.get((k["setCode"], k["number"]), {}).items():
+            k.setdefault(feld, wert)
+        if k.get("cardType") == "pokemon" and k.get("stage") and not k.get("evolvesFrom"):
+            print(f"::warning::JP-Karte {k['setCode']} {k['number']} ({k['name']}): Entwicklung ohne Vorstufe — auf der Karte nachsehen und in BERICHTIGT eintragen")
 
 
 def setze_bilder(karten: list[dict], proxies: dict[str, str]) -> int:
@@ -267,6 +283,7 @@ def main(argv: list[str]) -> int:
     liste = sorted(karten.values(), key=lambda k: (k["setCode"], int(re.sub(r"\D", "", k["number"]) or 0), k["number"]))
     proxies = json.loads(PROXIES.read_text(encoding="utf-8")).get("urls", {}) if PROXIES.exists() else {}
     mit_proxy = setze_bilder(liste, proxies)
+    berichtige(liste)
     neu = {
         "_meta": {
             "beschreibung": "Karten ohne internationalen Druck fuer TCG Showdown, inoffizielle englische Uebersetzung von limitlesstcg.com (cards/jp, translate=en). Erzeugt von scripts/showdown_jp_karten.py.",

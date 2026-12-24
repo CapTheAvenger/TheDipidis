@@ -73,7 +73,7 @@ import sys
 import time
 from datetime import datetime, timezone
 from typing import Dict, Iterable, List, Optional, Tuple
-from urllib.parse import urljoin, urlparse
+from urllib.parse import quote, urljoin, urlparse
 
 BASE_URL    = "https://www.pokemonproxies.com"
 USER_AGENT  = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0 Safari/537.36"
@@ -200,7 +200,8 @@ PREFIX_TO_SET = baue_prefix_karte(_jp_set_aus_formatfenster())
 _ASSET_RE = re.compile(
     r"/assets/("
     + "|".join(re.escape(p) for p in PREFIX_TO_SET)
-    + r")-(\d{1,3})-([A-Za-z0-9_]+)-([A-Za-z0-9_-]+)\.png"
+    # Apostroph, Punkt und Klammern gehoeren zum Namen: „7a-075-Korrina's_Seriousness-…“ fehlte bis 24.12.2026.
+    + r")-(\d{1,3})-([A-Za-z0-9_'.()]+)-([A-Za-z0-9_-]+)\.png"
 )
 
 # Well-known static routes worth poking at as a fallback. Most SPA
@@ -250,6 +251,10 @@ def _fetch(session, url: str, debug: bool = False) -> Optional[str]:
 # ───────────────────── Bestandspruefung ──────────────────────────
 
 
+def _inhaltsart(resp) -> str:
+    return str((getattr(resp, "headers", None) or {}).get("content-type", "")).lower()
+
+
 def pruefe_bestand(session, kandidaten, debug: bool = False):
     """Fuer jede URL, die dieser Lauf NICHT gefunden hat: liefert die
     Fremdseite sie noch aus?
@@ -266,7 +271,10 @@ def pruefe_bestand(session, kandidaten, debug: bool = False):
     Der Unterschied zwischen beiden Faellen ist nicht die Menge,
     sondern die Antwort der Fremdseite. Also fragen wir sie:
 
-      * HTTP 200  -> Eintrag bleibt (der Lauf hat ihn nur uebersehen)
+      * HTTP 200 mit Bild -> Eintrag bleibt (der Lauf hat ihn nur uebersehen)
+      * HTTP 200 mit HTML -> Eintrag faellt: die Seite ist eine SPA und
+        beantwortet jede unbekannte Adresse mit ihrer Startseite. So blieben
+        73 tote M6-Adressen stehen (Befund 24.12.2026).
       * HTTP 404/410 -> Eintrag faellt (die Seite kennt ihn nicht mehr)
       * alles andere (Timeout, 5xx, Verbindungsfehler) -> unklar,
         Eintrag bleibt. Wir loeschen nur, was nachweislich weg ist.
@@ -277,11 +285,11 @@ def pruefe_bestand(session, kandidaten, debug: bool = False):
     for schluessel, url in sorted(kandidaten.items()):
         try:
             resp = session.head(url, timeout=15, allow_redirects=True)
-            code = resp.status_code
+            code, art = resp.status_code, _inhaltsart(resp)
             # Manche CDNs beantworten HEAD nicht sauber; dann GET.
             if code in (403, 405, 501):
                 resp = session.get(url, timeout=20, stream=True)
-                code = resp.status_code
+                code, art = resp.status_code, _inhaltsart(resp)
                 resp.close()
         except Exception as e:                      # noqa: BLE001
             if debug:
@@ -290,9 +298,9 @@ def pruefe_bestand(session, kandidaten, debug: bool = False):
             continue
         if debug:
             print(f"  [bestand] {code} {schluessel}", file=sys.stderr)
-        if code == 200:
+        if code == 200 and not art.startswith("text/html"):
             behalten[schluessel] = url
-        elif code in (404, 410):
+        elif code in (200, 404, 410):
             entfernt[schluessel] = url
         else:
             unklar[schluessel] = url
@@ -336,7 +344,8 @@ def merge_into_map(
         except ValueError:
             continue
         key = f"{set_code}_{n}"
-        full_url = urljoin(base_url, rel)
+        # Apostroph als %27: die Adresse steht spaeter in HTML-Attributen.
+        full_url = urljoin(base_url, quote(rel, safe="/-_.~()"))
         prev = urls_map.get(key)
         if prev != full_url:
             urls_map[key] = full_url

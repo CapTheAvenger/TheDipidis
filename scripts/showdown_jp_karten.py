@@ -10,12 +10,21 @@ WELCHE KARTEN
   Jede Karte der Japan-Vorlagen (data/showdown_vorlagen_jp.json), deren Druck
   (Set, Nummer) der Kartenstamm von Showdown (showdown/assets/en-*.json) nicht
   kennt — also kein internationaler Druck. Verbunden wird ueber (Set, Nummer),
-  nie ueber den Namen.
+  nie ueber den Namen. Dazu JEDE Karte des laufenden Japan-Sets
+  (format_window.json -> current_set_jp), damit ein neues Set ganz da ist und
+  nicht nur die paar Karten der Vorlagen (Hausi 24.12.2026; da standen 4 von 78).
 
 WOHER
   https://limitlesstcg.com/cards/jp/<SET>/<NR>?translate=en — Kartenblock
   `.card-text` (dieselben Klassen wie auf den englischen Seiten, s.
   backend/core/kartentext.py). Die Seite sagt selbst: „unofficial translation“.
+
+BILD
+  Zuerst der englische Proxy aus data/pokemonproxies_url_map.json — dieselbe
+  Tabelle wie auf der uebrigen Seite —, sonst der japanische Scan von Limitless.
+  Die Adressen tragen einen Hash, der sich aendern kann: deshalb wird das Bild
+  bei JEDEM Lauf neu gesetzt, auch fuer Karten im Bestand. `bildErsatz` ist
+  immer der Scan; Showdown nimmt ihn, wenn der Proxy nicht laedt.
 
 REGELN
   * Eine einmal geholte Karte wird nie wieder geholt (Limitless schonen).
@@ -42,6 +51,10 @@ ZIEL = DATA / "showdown_jp_karten.json"
 VORLAGEN = DATA / "showdown_vorlagen_jp.json"
 URL = "https://limitlesstcg.com/cards/jp/{set}/{nr}?translate=en"
 BILD = "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/{set}/{set}_{nr}_R_JP_LG.png"
+
+PROXIES = DATA / "pokemonproxies_url_map.json"
+JP_DATENBANK = DATA / "japanese_cards_database.csv"
+FORMAT = DATA / "format_window.json"
 
 TYP = {"Grass": "grass", "Fire": "fire", "Water": "water", "Lightning": "lightning", "Psychic": "psychic",
        "Fighting": "fighting", "Darkness": "darkness", "Metal": "metal", "Dragon": "dragon", "Colorless": "colorless",
@@ -174,18 +187,43 @@ def bekannte_drucke() -> set[tuple[str, str]]:
     return aus
 
 
-def benoetigt() -> list[tuple[str, str, str]]:
-    """(Set, Nummer, Name laut Liste) jeder Karte der Japan-Vorlagen ohne internationalen Druck."""
-    if not VORLAGEN.exists():
+def setze_bilder(karten: list[dict], proxies: dict[str, str]) -> int:
+    """Bild je Karte: englischer Proxy, sonst der Scan. Rueckgabe: Anzahl mit Proxy."""
+    n = 0
+    for k in karten:
+        scan = BILD.format(set=k["setCode"], nr=k["number"])
+        proxy = proxies.get(f"{k['setCode']}_{k['number']}")
+        k["imageUrl"] = proxy or scan
+        if proxy:
+            k["bildErsatz"] = scan
+            n += 1
+        else:
+            k.pop("bildErsatz", None)
+    return n
+
+
+def karten_des_japan_sets() -> list[tuple[str, str, str]]:
+    """(Set, Nummer, Name) jeder Karte des laufenden Japan-Sets."""
+    if not (FORMAT.exists() and JP_DATENBANK.exists()):
         return []
+    jp_set = str(json.loads(FORMAT.read_text(encoding="utf-8")).get("current_set_jp") or "").upper()
+    with open(JP_DATENBANK, encoding="utf-8-sig") as f:
+        return [(jp_set, str(z["number"]), z["name"]) for z in csv.DictReader(f) if jp_set and z["set"].upper() == jp_set]
+
+
+def benoetigt() -> list[tuple[str, str, str]]:
+    """(Set, Nummer, Name laut Liste) jeder Karte ohne internationalen Druck: Japan-Vorlagen und laufendes Japan-Set."""
     intern = bekannte_drucke()
-    vorlagen = json.loads(VORLAGEN.read_text(encoding="utf-8")).get("vorlagen", [])
+    vorlagen = json.loads(VORLAGEN.read_text(encoding="utf-8")).get("vorlagen", []) if VORLAGEN.exists() else []
     aus: dict[tuple[str, str], str] = {}
     for v in vorlagen:
         for k in v.get("karten", []):
             key = (str(k["set"]).upper(), str(k["nummer"]))
             if key not in intern:
                 aus.setdefault(key, k["name"])
+    for s, n, name in karten_des_japan_sets():
+        if (s, n) not in intern:
+            aus.setdefault((s, n), name)
     return sorted((s, n, name) for (s, n), name in aus.items())
 
 
@@ -227,17 +265,20 @@ def main(argv: list[str]) -> int:
             fehlend.append({"set": set_code, "nummer": nr, "name": name, "grund": str(e)[:200]})
             print(f"::warning::JP-Karte {set_code} {nr} ({name}) nicht gelesen: {e}")
     liste = sorted(karten.values(), key=lambda k: (k["setCode"], int(re.sub(r"\D", "", k["number"]) or 0), k["number"]))
+    proxies = json.loads(PROXIES.read_text(encoding="utf-8")).get("urls", {}) if PROXIES.exists() else {}
+    mit_proxy = setze_bilder(liste, proxies)
     neu = {
         "_meta": {
             "beschreibung": "Karten ohne internationalen Druck fuer TCG Showdown, inoffizielle englische Uebersetzung von limitlesstcg.com (cards/jp, translate=en). Erzeugt von scripts/showdown_jp_karten.py.",
             "quelle": "https://limitlesstcg.com/cards/jp/<SET>/<NR>?translate=en",
             "anzahl": len(liste),
+            "bilder_englisch": mit_proxy,
             "fehlend": fehlend,
         },
         "karten": liste,
     }
     ZIEL.write_text(json.dumps(neu, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"JP-Karten: {len(liste)} im Bestand, {len(fehlend)} fehlend")
+    print(f"JP-Karten: {len(liste)} im Bestand, {mit_proxy} mit englischem Bild, {len(fehlend)} fehlend")
     return 0
 
 

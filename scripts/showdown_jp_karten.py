@@ -188,6 +188,19 @@ def bekannte_drucke() -> set[tuple[str, str]]:
     return aus
 
 
+# Japanischer Druck -> englischer Druck, sobald das Set international erschienen ist (Hausi 25.12.2026: „statt M6 nutzen
+# wir doch DLR“). Solche Karten stehen nicht mehr in `karten`; Showdown leitet alte Decks ueber `abgeloest` um. Verglichen
+# wurden KP, Kosten, Schaden und Wirkung, nicht der Name (die inoffizielle Uebersetzung heisst oft anders).
+ABGELOEST = {
+    "M6|58": "DLR|84",   # Mega Rayquaza ex
+    "M6|62": "DLR|88",   # Talonflame ex
+    "M6|64": "DLR|90",   # Adventuring Lantern -> Adventure Lantern
+    "M6|75": "DLR|94",   # Legendary Lava Cave -> Legendary Pyroduct (linke Haelfte)
+    "M6|76": "DLR|95",   # rechte Haelfte
+    "MEM|6": "DLR|15",   # Smoliv
+    "MEM|7": "DLR|16",   # Dolliv
+}
+
 # Was auf der Kartenseite von Limitless fehlt, aber auf der Karte steht — mit Beleg, je (Set, Nummer).
 BERICHTIGT = {
     # „リオルから進化“ auf der Karte (Foto Hausi, 24.12.2026); Limitless nennt „Stage 1“ ohne Vorstufe.
@@ -268,7 +281,7 @@ def main(argv: list[str]) -> int:
     karten = {(k["setCode"], k["number"]): k for k in alt.get("karten", [])}
     fehlend = []
     for set_code, nr, name in benoetigt():
-        if (set_code, nr) in karten:
+        if (set_code, nr) in karten or f"{set_code}|{nr}" in ABGELOEST:
             continue
         if ohne_netz:
             fehlend.append({"set": set_code, "nummer": nr, "name": name, "grund": "ohne Netz nicht geholt"})
@@ -280,6 +293,11 @@ def main(argv: list[str]) -> int:
         except Exception as e:  # noqa: BLE001 — jede Ursache wird benannt, nicht verschluckt
             fehlend.append({"set": set_code, "nummer": nr, "name": name, "grund": str(e)[:200]})
             print(f"::warning::JP-Karte {set_code} {nr} ({name}) nicht gelesen: {e}")
+    for s, n in [key for key in karten if f"{key[0]}|{key[1]}" in ABGELOEST]:
+        del karten[(s, n)]
+    laufend = {(s, n) for s, n, _ in karten_des_japan_sets()}
+    for s, n in sorted(key for key in karten if key not in laufend):
+        print(f"::warning::JP-Karte {s} {n} ({karten[(s, n)]['name']}) gehoert nicht zum laufenden Japan-Set — englischen Druck suchen und in ABGELOEST eintragen")
     liste = sorted(karten.values(), key=lambda k: (k["setCode"], int(re.sub(r"\D", "", k["number"]) or 0), k["number"]))
     proxies = json.loads(PROXIES.read_text(encoding="utf-8")).get("urls", {}) if PROXIES.exists() else {}
     mit_proxy = setze_bilder(liste, proxies)
@@ -292,6 +310,7 @@ def main(argv: list[str]) -> int:
             "bilder_englisch": mit_proxy,
             "fehlend": fehlend,
         },
+        "abgeloest": ABGELOEST,
         "karten": liste,
     }
     ZIEL.write_text(json.dumps(neu, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

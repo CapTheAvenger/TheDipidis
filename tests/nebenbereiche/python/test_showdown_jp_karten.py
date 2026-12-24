@@ -81,7 +81,7 @@ def test_datei_im_bestand_passt_zu_den_vorlagen():
     oder ist mit Grund als fehlend benannt — keine stille Luecke."""
     d = json.loads((ROOT / "data" / "showdown_jp_karten.json").read_text(encoding="utf-8"))
     da = {(k["setCode"], k["number"]) for k in d["karten"]}
-    fehlt = {(f["set"], f["nummer"]) for f in d["_meta"]["fehlend"]}
+    fehlt = {(f["set"], f["nummer"]) for f in d["_meta"]["fehlend"]} | {tuple(x.split("|")) for x in d["abgeloest"]}
     for s, n, name in M.benoetigt():
         assert (s, n) in da or (s, n) in fehlt, f"{s} {n} {name} weder geholt noch benannt"
     assert all(k["jp"] and k["inoffiziell"] for k in d["karten"])
@@ -122,3 +122,12 @@ def test_entwicklung_ohne_vorstufe_wird_berichtigt():
 def test_kosten_null_ist_keine_energie():
     html = (FX / "MEM-6.html").read_text(encoding="utf-8").replace('<span class="ptcg-symbol">G</span>', '<span class="ptcg-symbol">0</span>')
     assert M.karte_aus_html(html, "MEM", "6")["attacks"][0]["cost"] == ""
+
+
+def test_was_es_auf_englisch_gibt_steht_nicht_mehr_japanisch_da():
+    """Hausi 25.12.2026: statt M6 die DLR-Karten."""
+    d = json.loads((ROOT / "data" / "showdown_jp_karten.json").read_text(encoding="utf-8"))
+    da = {f"{k['setCode']}|{k['number']}" for k in d["karten"]}
+    assert not da & set(d["abgeloest"])
+    intern = {f"{s}|{n}" for s, n in M.bekannte_drucke()}
+    assert set(d["abgeloest"].values()) <= intern, "Ziel der Umleitung kennt Showdown nicht"

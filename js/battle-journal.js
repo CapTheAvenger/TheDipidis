@@ -3,6 +3,11 @@
     const BATTLE_JOURNAL_DRAFT_KEY = 'battleJournalDraftV1';
     const BATTLE_JOURNAL_THEME_KEY = 'battleJournalThemeV1';
     const BATTLE_JOURNAL_MAX_PREVIEW = 5;
+    // Muss zu client/src/online/journal.ts (JOURNAL_KEY) im Showdown-Repo passen.
+    const SHOWDOWN_UEBERGABE_KEY = 'thedipidis-journal-uebergabe';
+    const SHOWDOWN_UEBERGABE_MAX_MS = 10 * 60 * 1000;
+    // Beim Laden gemerkt: der Tieflink-Router schreibt die Adresse spaeter um.
+    const JOURNAL_VERLANGT = /^#journal\b/i.test(window.location?.hash || '');
 
     let battleJournalSyncPromise = null;
     let battleJournalLastStatus = 'ready';
@@ -550,18 +555,97 @@
             els.ownDeckValue.value = fr.deck;
             try { persistBattleJournalDraftFromForm(); } catch (e) { /* Entwurf ist Komfort */ }
         }
-        if (nameEl && nameEl.parentNode) {
-            let hinweis = document.getElementById('battleJournalRundenHinweis');
-            if (!hinweis) {
-                hinweis = document.createElement('div');
-                hinweis.id = 'battleJournalRundenHinweis';
-                hinweis.className = 'bj-runden-hinweis';
-                hinweis.setAttribute('aria-live', 'polite');
-                nameEl.parentNode.insertBefore(hinweis, nameEl.nextSibling);
-            }
-            hinweis.textContent = battleJournalText('bj.rundeN', 'Runde {n}').replace('{n}', String(fr.runde))
-                + (fr.deck ? ' \u00b7 ' + fr.deck : '');
+        journalHinweis(battleJournalText('bj.rundeN', 'Runde {n}').replace('{n}', String(fr.runde))
+            + (fr.deck ? ' \u00b7 ' + fr.deck : ''));
+    }
+
+    /* Die Zeile unter dem Turniernamen: Rundennummer (FE-61) oder Herkunft
+       aus TCG Showdown (TS-10). openBattleJournalSheet leert sie. */
+    function journalHinweis(text) {
+        const nameEl = document.getElementById('battleJournalTournamentName');
+        if (!nameEl || !nameEl.parentNode) return;
+        let hinweis = document.getElementById('battleJournalRundenHinweis');
+        if (!hinweis) {
+            hinweis = document.createElement('div');
+            hinweis.id = 'battleJournalRundenHinweis';
+            hinweis.className = 'bj-runden-hinweis';
+            hinweis.setAttribute('aria-live', 'polite');
+            nameEl.parentNode.insertBefore(hinweis, nameEl.nextSibling);
         }
+        hinweis.textContent = text;
+    }
+
+    /* TS-10 (24.12.2026): ein Match aus TCG Showdown. Showdown legt das
+       Ergebnis in localStorage ab (gleiche Herkunft) und oeffnet /#journal;
+       hier geht das Formular vorausgefuellt auf. Gespeichert wird erst mit
+       „Match speichern". Fremde Daten: nur bekannte Werte kommen durch. */
+    function showdownUebergabePruefen(roh, jetzt) {
+        const d = battleJournalSafeJsonParse(roh, null);
+        if (!d || typeof d !== 'object' || d.v !== 1) return null;
+        if (typeof d.ts !== 'number' || Math.abs(jetzt - d.ts) > SHOWDOWN_UEBERGABE_MAX_MS) return null;
+        const wertung = (x) => (['win', 'loss', 'tie'].indexOf(x) >= 0 ? x : '');
+        const deck = (x) => (typeof x === 'string' ? x.replace(/[\u0000-\u001f\u007f]/g, ' ').trim().slice(0, 60) : '');
+        if (d.bestOf !== 'bo1' && d.bestOf !== 'bo3') return null;
+        const games = (Array.isArray(d.games) ? d.games : []).slice(0, d.bestOf === 'bo3' ? 3 : 1).map((g) => ({
+            turnOrder: g && (g.turnOrder === 'first' || g.turnOrder === 'second') ? g.turnOrder : '',
+            result: wertung(g && g.result)
+        }));
+        if (!wertung(d.result) || !games.some((g) => g.result)) return null;
+        // BO3 hat im Formular immer drei Zeilen; so passt der Vergleich in spieleKennung.
+        while (d.bestOf === 'bo3' && games.length < 3) games.push({ turnOrder: '', result: '' });
+        return { ownDeck: deck(d.ownDeck), opponentDeck: deck(d.opponentDeck), bestOf: d.bestOf, games: games, result: d.result };
+    }
+
+    /* Nur die Ergebnisse, Zeile fuer Zeile: wer die Reihenfolge korrigiert,
+       aendert den Ausgang nicht; BO1 (eine Zeile) ist nicht BO3 (drei). */
+    function spieleKennung(games) {
+        return (games || []).map((g) => (g && g.result) || '-').join('|');
+    }
+
+    /* Wer ein Match bei 1:0 aufgibt, hat es verloren, obwohl die Games 1:1
+       stehen; ein vereinbartes Tie bei 1:0 ist ein Tie. Das weiss nur
+       Showdown. Es gilt, solange die Games so bleiben, wie sie kamen —
+       aendert jemand eines, rechnet das Journal wieder selbst. */
+    let showdownWertung = null;
+    function matchErgebnis(games) {
+        const abgeleitet = deriveOverallResult(games);
+        if (showdownWertung && showdownWertung.kennung === spieleKennung(games)) {
+            return { turnOrder: abgeleitet.turnOrder, result: showdownWertung.result };
+        }
+        return abgeleitet;
+    }
+
+    // Der Hinweis nennt das Showdown-Ergebnis nur, solange es auch gilt.
+    function showdownHinweisSetzen() {
+        if (!showdownWertung) return;
+        journalHinweis(showdownWertung.kennung === spieleKennung(getGameDetails()) ? showdownWertung.hinweis : '');
+    }
+
+    function showdownUebergabeEinlesen() {
+        if (!JOURNAL_VERLANGT) return false;
+        let roh = null;
+        try {
+            roh = localStorage.getItem(SHOWDOWN_UEBERGABE_KEY);
+            if (roh) localStorage.removeItem(SHOWDOWN_UEBERGABE_KEY);
+        } catch (_e) { return false; }
+        const u = roh ? showdownUebergabePruefen(roh, Date.now()) : null;
+        if (!u) return false;
+        openBattleJournalSheet();
+        const els = battleJournalElements();
+        if (els.ownDeckValue) els.ownDeckValue.value = u.ownDeck;
+        if (els.opponentValue) els.opponentValue.value = u.opponentDeck;
+        selectJournalType('Testing');
+        setBattleJournalChoice('bestOf', u.bestOf);
+        applyGameDetails(u.games);
+        const wort = { win: ['bj.win', 'Win'], loss: ['bj.loss', 'Loss'], tie: ['bj.tie', 'Tie'] }[u.result];
+        showdownWertung = {
+            kennung: spieleKennung(u.games),
+            result: u.result,
+            hinweis: battleJournalText('bj.ausShowdown', 'Aus TCG Showdown: {ergebnis}. Prüfen, dann speichern.')
+                .replace('{ergebnis}', battleJournalText(wort[0], wort[1]))
+        };
+        persistBattleJournalDraftFromForm(); // setzt auch den Hinweis
+        return true;
     }
 
     // ── Dynamic game rows ────────────────────────────────────
@@ -968,7 +1052,7 @@
         const games = nichtErschienen ? [] : getGameDetails();
         const derived = nichtErschienen
             ? { turnOrder: '', result: NO_SHOW }
-            : deriveOverallResult(games);
+            : matchErgebnis(games);
         return {
             tournamentName: String(els.tournamentName?.value || '').trim(),
             ownDeck: String(els.ownDeckValue?.value || '').trim(),
@@ -990,6 +1074,7 @@
 
     function persistBattleJournalDraftFromForm() {
         saveBattleJournalDraft(getBattleJournalFormValues());
+        showdownHinweisSetzen();
     }
 
     function applyBattleJournalDraft() {
@@ -1015,6 +1100,7 @@
 
     function resetBattleJournalForm() {
         const els = battleJournalElements();
+        showdownWertung = null;
         if (els.form) els.form.reset();
         if (els.tournamentName) els.tournamentName.value = '';
         if (els.ownDeckValue) els.ownDeckValue.value = '';
@@ -1080,7 +1166,7 @@
         const nichtErschienen = values.result === NO_SHOW || !!values.noShow;
         const derived = nichtErschienen
             ? { turnOrder: '', result: NO_SHOW }
-            : deriveOverallResult(games);
+            : matchErgebnis(games);
         const isBo3 = !nichtErschienen && (values.bestOf || 'bo1') === 'bo3';
         // For BO3 the brick + mulligan + notes live per-game (inside
         // bo3Games[i]). The match-level fields still get stored — for BO3
@@ -1471,6 +1557,10 @@
 
         document.addEventListener('visibilitychange', handleBattleJournalVisibilitySync);
         flushBattleJournalOutbox(false);
+
+        // TS-10: erst wenn die Seite steht — vorher fehlen Format und Texte.
+        if (window.__appResourcesSettled) showdownUebergabeEinlesen();
+        else window.addEventListener('app:ui-ready', () => showdownUebergabeEinlesen(), { once: true });
     }
 
     // ── Journal History (Profile Tab) ───────────────────────
@@ -2917,6 +3007,9 @@
         if (isBo3) {
             const games = _readEditBo3Games();
             const derived = deriveOverallResult(games);
+            // TS-10: unveraenderte Games behalten das gespeicherte Ergebnis
+            // (aufgegebenes Match, vereinbartes Tie).
+            if (cached.result && spieleKennung(cached.bo3Games) === spieleKennung(games)) derived.result = cached.result;
             const matchBrick    = games.some(g => g && g.brick);
             const matchMulligan = games.some(g => g && g.mulligan);
             const matchNotes = games

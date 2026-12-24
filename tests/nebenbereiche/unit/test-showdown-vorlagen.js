@@ -175,7 +175,7 @@ describe('Showdown-Vorlagen: Nachdruck-Gruppen fuer unbekannte Drucke', () => {
 
 describe('CPU-Wissen fuer TCG Showdown (data/cpu_wissen.json)', () => {
     const w = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'cpu_wissen.json'), 'utf8'));
-    const FELDER = new Set(['angreifer', 'bankZuerst', 'nichtAufBank', 'unterstuetzer', 'nieSpielen', 'zieleZuerst', 'bossNurBeiKo', 'quelle']);
+    const FELDER = new Set(['angreifer', 'bankZuerst', 'nichtAufBank', 'unterstuetzer', 'nieSpielen', 'zieleZuerst', 'bossNurBeiKo', 'taktik', 'vorzug', 'verteilen', 'handEnergieSparen', 'keineEnergie', 'quelle']);
     it('jede Regel nennt ihre Quelle (Masterclass oder Rueckmeldung Hausi) und kennt nur bekannte Felder', () => {
         assert.ok(w.decks && typeof w.decks === 'object' && w.matchups && typeof w.matchups === 'object', 'decks/matchups fehlen');
         for (const [bereich, eintraege] of [['decks', w.decks], ['matchups', w.matchups]]) {

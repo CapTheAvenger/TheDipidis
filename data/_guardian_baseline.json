@@ -125,7 +125,7 @@
    "PLS 130"
   ]
  },
- "champions_teams": 115,
+ "champions_teams": 102,
  "champions_ueber_grenze": 0,
  "empty_files": {
   "labs_tournament_decks__unsorted.csv": true
@@ -141,17 +141,17 @@
   "champions_type_chart.json": 183,
   "cm_expansions.csv": 797,
   "japanese_cards_database.csv": 1192,
-  "online_api_archetypes.csv": 30000,
-  "online_api_cards_TEF-DLR.csv": 167875,
-  "online_api_matchups_TEF-DLR.csv": 52501,
-  "online_api_tournaments.csv": 679,
+  "online_api_archetypes.csv": 30188,
+  "online_api_cards_TEF-DLR.csv": 173536,
+  "online_api_matchups_TEF-DLR.csv": 54321,
+  "online_api_tournaments.csv": 683,
   "opgg_champions_moves.json": 5486,
   "pokemon_go_liste.json": 981,
   "pokemon_go_shiny.json": 1011,
   "price_data.csv": 20797,
   "prizepack_official_images.csv": 266
  },
- "generated": "2026-12-23 09:35 UTC",
+ "generated": "2026-12-24 09:34 UTC",
  "jp_set_rows": {
   "HSP": 9,
   "M4": 83,
@@ -166,7 +166,7 @@
  },
  "kartentext_de_gefuellt": 14812,
  "price_integrity": {
-  "duplicate_idproducts": 56,
+  "duplicate_idproducts": 57,
   "match_methods": {
    "live-verified": 6126,
    "manual-pin": 91,

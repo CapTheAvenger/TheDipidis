@@ -3,12 +3,12 @@
     "urlPrefix": "https://r2.limitlesstcg.net/pokemon/gen9/",
     "urlSuffix": ".png",
     "description": "Maps current-meta archetype names to the sequence of Pokémon species/form identifiers that identify them visually. The helper getArchetypeIconUrls() resolves each array entry into a Limitless R2 icon URL. Add new archetypes or fix guesses as they surface; broken URLs are handled gracefully by the img onerror fallback in the UI.",
-    "lastScrapedAt": "2026-12-22T06:57:51",
-    "lastScrapedCount": 152,
+    "lastScrapedAt": "2026-12-25T07:06:28",
+    "lastScrapedCount": 155,
     "lastBackfilledAt": "2026-05-05T13:19:27",
     "lastBackfillCount": 342,
     "lastHarvestedFrom": "city_league_archetype_scraper",
-    "lastHarvestedAt": "2026-12-22T06:51:09"
+    "lastHarvestedAt": "2026-12-25T06:59:39"
   },
   "archetypes": {
     "Dragapult": [
@@ -2749,6 +2749,45 @@
     "Mega Dragonite Dudunsparce": [
       "dragonite-mega",
       "dudunsparce"
+    ],
+    "Mega Dragonite Mega Eelektross": [
+      "dragonite-mega",
+      "eelektross-mega"
+    ],
+    "Igglybuff Poltchageist": [
+      "igglybuff",
+      "poltchageist"
+    ],
+    "Garchomp Dusknoir": [
+      "garchomp",
+      "dusknoir"
+    ],
+    "Mega Lucario-Z Dudunsparce": [
+      "lucario-mega-z",
+      "dudunsparce"
+    ],
+    "Metagross Mega Kangaskhan": [
+      "metagross",
+      "kangaskhan-mega"
+    ],
+    "Dragapult Grimmsnarl": [
+      "dragapult",
+      "grimmsnarl"
+    ],
+    "Mega Eelektross Mega Zeraora": [
+      "eelektross-mega",
+      "zeraora-mega"
+    ],
+    "Yanmega Arboliva": [
+      "yanmega",
+      "arboliva"
+    ],
+    "Persian": [
+      "persian"
+    ],
+    "Alakazam Gothitelle": [
+      "alakazam",
+      "gothitelle"
     ]
   }
 }

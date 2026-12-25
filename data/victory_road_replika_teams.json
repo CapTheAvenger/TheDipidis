@@ -1,14 +1,14 @@
 {
  "_meta": {
   "title": "Victory Road — Replika-Sammlung",
-  "erzeugt_am": "2026-12-18",
+  "erzeugt_am": "2026-12-25",
   "quelle": "https://victoryroad.pro/champions-replica/",
   "eintraege_mit_code": 147,
   "team_count": 6,
   "davon_auf_der_seite": 6,
   "behalten_vom_bestand": 0,
-  "entfallen_nach_frist": 0,
-  "behalten_tage": 28,
+  "regelsatz": "M-C",
+  "entfallen_formatwechsel": 0,
   "ohne_paste": 141,
   "ohne_paste_codes": [
    "1V4XVBR3Y6",
@@ -153,13 +153,9 @@
    "08DGXVMXNN",
    "FH4H7J3X0Y"
   ],
-  "ohne_paste_stand": "2026-12-18",
+  "ohne_paste_stand": "2026-12-25",
   "hat_ev": false,
-  "hinweis": "Die verlinkten Listen sind Open Team Lists und fuehren keine EVs und IVs.",
-  "quellenhinweis": {
-   "datum": "2026-12-22",
-   "grund": "Die Replika-Sammlung gibt nur 0 Eintraege mit Code her (erwartet mindestens 20) — die Seite hat vermutlich ihren Aufbau geaendert."
-  }
+  "hinweis": "Die verlinkten Listen sind Open Team Lists und fuehren keine EVs und IVs."
  },
  "teams": [
   {
@@ -391,7 +387,8 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-replika",
-   "zuletzt_gesehen": "2026-12-18"
+   "zuletzt_gesehen": "2026-12-25",
+   "regelsatz": "M-C"
   },
   {
    "rank": 2,
@@ -623,7 +620,8 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-replika",
-   "zuletzt_gesehen": "2026-12-18"
+   "zuletzt_gesehen": "2026-12-25",
+   "regelsatz": "M-C"
   },
   {
    "rank": 3,
@@ -855,7 +853,8 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-replika",
-   "zuletzt_gesehen": "2026-12-18"
+   "zuletzt_gesehen": "2026-12-25",
+   "regelsatz": "M-C"
   },
   {
    "rank": 4,
@@ -1086,7 +1085,8 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-replika",
-   "zuletzt_gesehen": "2026-12-18"
+   "zuletzt_gesehen": "2026-12-25",
+   "regelsatz": "M-C"
   },
   {
    "rank": 5,
@@ -1317,7 +1317,8 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-replika",
-   "zuletzt_gesehen": "2026-12-18"
+   "zuletzt_gesehen": "2026-12-25",
+   "regelsatz": "M-C"
   },
   {
    "rank": 6,
@@ -1549,7 +1550,8 @@
    ],
    "hat_ev": false,
    "quelle": "victory-road-replika",
-   "zuletzt_gesehen": "2026-12-18"
+   "zuletzt_gesehen": "2026-12-25",
+   "regelsatz": "M-C"
   }
  ]
 }

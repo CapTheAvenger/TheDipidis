@@ -1868,7 +1868,7 @@ d		6aa122dbab080c8c957fee32	Circuito TCG #5 | Z2 Gaming	2026-09-09	TEF-PBL	12	Fr
 d		6aa122dbab080c8c957fee32	Circuito TCG #5 | Z2 Gaming	2026-09-09	TEF-PBL	13	arnaull06	Rocket's Mewtwo	rocket-mewtwo-ex	3	2	0	online	63	2026-09-11T06:31:43.602776+00:00	266:4 267:4 268:2 188:2 123:2 31:1 11:4 124:4 125:3 127:2 82:1 129:4 19:4 20:3 183:2 102:1 117:2 168:1 39:2 131:1 61:6 132:4 23:1
 k	Team Rocket's Hypnotizer	ASC 206	ASC	206	Tool	No	seite
 d		6aa122dbab080c8c957fee32	Circuito TCG #5 | Z2 Gaming	2026-09-09	TEF-PBL	14	finnem7	Rocket's Mewtwo	rocket-mewtwo-ex	3	2	0	online	63	2026-09-11T06:31:43.602776+00:00	266:4 267:4 123:2 188:2 268:2 31:1 337:1 288:1 125:3 127:3 124:3 126:2 11:1 67:1 82:1 129:3 102:2 20:2 183:2 57:1 19:1 59:1 253:1 615:1 131:3 61:6 132:4 23:2
-k	Cook	TWM 147	TWM	147	Supporter		seite
+k	Cook	TWM 147	TWM	147	Supporter	No	seite
 d		6aa122dbab080c8c957fee32	Circuito TCG #5 | Z2 Gaming	2026-09-09	TEF-PBL	15	EmmettRuddle	Crustle	crustle-dri	3	2	0	online	63	2026-09-11T06:31:43.602776+00:00	91:4 152:3 153:3 11:4 82:4 12:3 114:2 67:2 113:1 616:1 17:4 157:4 70:4 16:2 71:2 72:1 146:1 60:1 131:1 74:4 160:4 159:4 61:1
 d		6aa122dbab080c8c957fee32	Circuito TCG #5 | Z2 Gaming	2026-09-09	TEF-PBL	16	Joel Högberg	Dragapult Dudunsparce	dragapult-dudunsparce	3	2	0	online	63	2026-09-11T06:31:43.602776+00:00	0:4 1:4 2:3 4:2 6:2 5:1 7:2 8:2 10:1 224:1 11:4 12:3 13:2 15:1 112:1 113:1 16:4 18:4 19:3 20:2 45:1 72:1 22:2 24:3 25:3 23:3
 d		6aa122dbab080c8c957fee32	Circuito TCG #5 | Z2 Gaming	2026-09-09	TEF-PBL	17	fuchutrain	Alakazam Dudunsparce	alakazam-dudunsparce	3	2	0	online	63	2026-09-11T06:31:43.602776+00:00	108:4 109:4 110:3 4:3 6:3 335:1 344:1 9:1 111:1 65:1 112:4 67:3 114:2 12:2 115:1 18:4 16:4 85:3 116:2 20:1 58:1 146:1 117:1 38:1 73:2 40:4 23:1 118:1

@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "erzeugt_am": "2026-12-25T03:45:11Z",
+  "erzeugt_am": "2026-12-25T07:31:34Z",
   "id": "mega-tohaido",
   "quelle": "data/ (Turnierdaten), erzeugt von scripts/masterclass_zahlen_nachziehen.py und scripts/masterclass_listen_nachziehen.py"
  },
@@ -1951,14 +1951,14 @@
   "name": "Sharpedo Toxtricity",
   "online": {
    "anteil": "1,18",
-   "anteil14": "0,91",
+   "anteil14": "0,85",
    "bilanz": [
     505,
     589,
     3
    ],
    "bis": "25.12.2026",
-   "fenster14": "08.12.–22.12.2026",
+   "fenster14": "11.12.–25.12.2026",
    "format": "TEF–DLR",
    "kurz_anteil": "0,94",
    "kurz_bilanz": [
@@ -1971,7 +1971,7 @@
    "kurz_von": "19.12.2026",
    "listen": 238,
    "seit": "06.11.2026",
-   "trend14": "-0,59",
+   "trend14": "-0,52",
    "turniere": 126
   },
   "vor_ort": {

@@ -1659,7 +1659,7 @@ k	Bronzor	PRE 66	PRE	66	Basic	No	seite
 d		6afdf0fe2b9e244e6cee4e26	Rare Candy Club Showdown #53 DELTA REIGN LEGAL	2026-11-23	TEF-DLR	137	victormota	Mega Golisopod	mega-golisopod-ex	2	2	0	online	244	2026-11-24T06:40:57.847340+00:00	381:3 382:2 27:3 28:2 29:2 30:1 578:1 31:2 44:1 34:1 35:1 48:1 11:4 12:3 14:2 13:2 16:4 17:4 15:3 38:3 230:1 18:1 19:1 484:1 71:1 199:3 25:2 175:2 24:2 62:1
 k	Fomantis	PBL 3	PBL	3	Basic	No	seite
 k	Lurantis ex	PBL 4	PBL	4	Stage 1	No	seite
-k	Cook	TWM 147	TWM	147	Supporter		seite
+k	Cook	TWM 147	TWM	147	Supporter	No	seite
 k	Poké Vital A	SFA 62	SFA	62	Item	Yes	seite
 d		6afdf0fe2b9e244e6cee4e26	Rare Candy Club Showdown #53 DELTA REIGN LEGAL	2026-11-23	TEF-DLR	138	Edgar Garcia	Other	other	1	3	1	online	244	2026-11-24T06:40:57.847340+00:00	0:3 1:3 579:3 580:3 267:2 47:1 34:1 11:4 285:3 13:2 581:1 16:4 195:4 15:4 82:3 18:2 17:2 582:1 19:1 480:1 71:3 24:5 199:4
 d		6afdf0fe2b9e244e6cee4e26	Rare Candy Club Showdown #53 DELTA REIGN LEGAL	2026-11-23	TEF-DLR	139	xabro	N's Zoroark	n-zoroark	1	2	0	online	244	2026-11-24T06:40:57.847340+00:00	150:4 151:4 45:2 44:2 155:2 34:1 47:1 35:1 11:4 13:3 67:2 156:1 104:1 15:4 158:4 16:3 17:3 18:2 19:1 70:1 159:2 61:2 160:1 134:1 62:8

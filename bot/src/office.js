@@ -10,6 +10,9 @@
  *   • ✏️  → Knopf wird zu „✏️ Korrektur erbeten · HH:MM“, danach fragt der Bot
  *          sofort nach der Korrektur (Antwortfeld); Text, Sprache oder Foto
  *          wird diesem Teil zugeordnet und mit „📥 Angekommen“ quittiert.
+ *   • A/B/C → Antwort auf eine Frage, „alle“ nimmt alle Empfehlungen einer Runde an; die Fragen
+ *          verschwinden sofort. „👍 Gelesen“ nimmt eine reine Mitteilung weg (Hausi 25.12.:
+ *          „der Telegram-Feed muss clean bleiben“).
  * Jedes Ereignis landet in einer Warteschlange (Firestore `office_events`,
  * sonst Speicher), die das Office über GET /office/abholen?key=… abholt.
  *
@@ -22,7 +25,7 @@
  */
 import { Telegraf } from 'telegraf';
 import { firestore } from './store.js';
-import { anstosser, ausloeser, fehlerKurz, holeEreignisse, loeschIds, nachrichtEreignis, statusKnopf, uhrzeit, zerlege } from './office-logik.js';
+import { anstosser, ausloeser, entscheidung, fehlerKurz, holeEreignisse, loeschIds, nachrichtEreignis, rueckfrage, statusKnopf, uhrzeit, zerlege } from './office-logik.js';
 
 const TOKEN = process.env.OFFICE_BOT_TOKEN || '';
 const CHAT = String(process.env.OFFICE_CHAT_ID || '');
@@ -89,6 +92,11 @@ export function mountOffice(app, webhookBase) {
     bot.on('callback_query', async (ctx) => {
         const data = ctx.callbackQuery?.data || '';
         if (data === 'erledigt') return ctx.answerCbQuery('Schon angekommen 👍').catch(() => {});
+        if (data === 'gelesen') {
+            await ctx.answerCbQuery('Weg damit 👍').catch(() => {});
+            await loesche(ctx.telegram, loeschIds(null, ctx.callbackQuery.message?.message_id));
+            return;
+        }
         const z = zerlege(data);
         if (!z) return ctx.answerCbQuery().catch(() => {});
         const zeit = uhrzeit();
@@ -97,16 +105,16 @@ export function mountOffice(app, webhookBase) {
         korrekturFuer = z.wahl === 'fix' ? z.teil : null;
         const knopf = ctx.callbackQuery.message?.message_id || null;
         offen = z.wahl === 'fix' ? { von: z.von || knopf, bis: knopf, frage: null } : null;
-        await merke({ art: 'entscheidung', teil: z.teil, status: z.wahl === 'ok' ? 'ok' : 'korrektur', message_id: knopf, von: z.von || null });
-        await ctx.answerCbQuery(z.wahl === 'ok' ? 'Freigabe angekommen ✅' : 'Korrektur notiert ✏️').catch(() => {});
-        if (z.wahl === 'ok') {
-            // ✅: Bilder und Knopf-Nachricht verschwinden sofort; klappt das nicht, bleibt der Statusknopf.
-            if (!(await loesche(ctx.telegram, loeschIds(z.von, knopf)))) await ctx.editMessageReplyMarkup(statusKnopf('ok', zeit)).catch(() => {});
+        await merke(entscheidung(z, knopf));
+        await ctx.answerCbQuery(z.wahl === 'ok' ? 'Freigabe angekommen ✅' : z.wahl === 'fix' ? 'Notiert ✏️' : 'Antwort angekommen ✅').catch(() => {});
+        if (z.wahl !== 'fix') {
+            // ✅ oder Antwort: Bilder und Knopf-Nachricht verschwinden sofort; klappt das nicht, bleibt der Statusknopf.
+            if (!(await loesche(ctx.telegram, loeschIds(z.von, knopf)))) await ctx.editMessageReplyMarkup(statusKnopf(z.wahl, zeit)).catch(() => {});
             return;
         }
         await ctx.editMessageReplyMarkup(statusKnopf(z.wahl, zeit)).catch(() => {});
-        const frage = await ctx.reply(`✏️ Was soll an „${z.teil}“ anders sein? Schreib oder sprich es einfach hier – es geht direkt ans Team.`, {
-            reply_markup: { force_reply: true, input_field_placeholder: 'Deine Korrektur …' },
+        const frage = await ctx.reply(rueckfrage(z.teil), {
+            reply_markup: { force_reply: true, input_field_placeholder: 'Deine Antwort …' },
         }).catch(() => null);
         if (offen && frage) offen.frage = frage.message_id;
     });
@@ -114,17 +122,16 @@ export function mountOffice(app, webhookBase) {
     bot.on('message', async (ctx) => {
         const e = nachrichtEreignis(ctx.message || {}, korrekturFuer);
         if (!e) return;
-        const zuLoeschen = e.fuer && offen ? offen : null;
+        const zuLoeschen = e.fuer && offen ? offen : { von: null, bis: null, frage: null };
         korrekturFuer = null;
         offen = null;
         await merke(e);
         anstoss(e.fuer);
         const q = await ctx.reply(e.fuer ? `📥 Angekommen – Korrektur zu „${e.fuer}“ ist beim Team.` : '📥 Angekommen – ist beim Team.').catch(() => null);
-        if (zuLoeschen) {
-            // ✏️ erledigt: Bilder, Knopf, Frage und Hausis Antwort sofort weg; die Quittung nach 4 s.
-            await loesche(ctx.telegram, loeschIds(zuLoeschen.von, zuLoeschen.bis, [zuLoeschen.frage, e.message_id]));
-            if (q) setTimeout(() => { loesche(ctx.telegram, loeschIds(null, null, [q.message_id])); }, 4000);
-        }
+        // Erledigt: Bilder, Knopf, Frage und Hausis Nachricht sofort weg, die Quittung nach 4 s —
+        // auch bei Nachrichten ohne Zuordnung, sie liegen da schon in der Warteschlange (Hausi 25.12.).
+        await loesche(ctx.telegram, loeschIds(zuLoeschen.von, zuLoeschen.bis, [zuLoeschen.frage, e.message_id]));
+        if (q) setTimeout(() => { loesche(ctx.telegram, loeschIds(null, null, [q.message_id])); }, 4000);
     });
 
     const pfad = '/office/hook/' + bot.secretPathComponent();

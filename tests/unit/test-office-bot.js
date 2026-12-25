@@ -170,3 +170,23 @@ describe('Office-Bot: jedes Ereignis genau einmal, keins verloren', () => {
         await assert.rejects(L.holeEreignisse([], datenbank([], true), () => {}));
     });
 });
+
+describe('Office-Bot: Fragen mit einem Knopfdruck beantworten (Hausi 25.12.2026)', () => {
+    it('A bis D und „alle Empfehlungen“ sind Antworten, mit Beginn der Fragerunde', () => {
+        assert.deepEqual(L.zerlege('f-since-lv|b'), { teil: 'f-since-lv', wahl: 'b' });
+        assert.deepEqual(L.zerlege('f-runde-2512|alle|951'), { teil: 'f-runde-2512', wahl: 'alle', von: 951 });
+        for (const d of ['f-x|e', 'f-x|A', 'f-x|', 'gelesen']) assert.equal(L.zerlege(d), null, d);
+    });
+    it('eine Antwort ist nie eine Freigabe und keine Korrektur', () => {
+        assert.deepEqual(L.entscheidung({ teil: 'f-x', wahl: 'a' }, 7), { art: 'entscheidung', teil: 'f-x', message_id: 7, von: null, status: 'antwort', wahl: 'a' });
+        assert.equal(L.entscheidung({ teil: 't', wahl: 'ok' }, 7).status, 'ok');
+        assert.equal(L.entscheidung({ teil: 't', wahl: 'fix' }, 7).status, 'korrektur');
+        assert.equal('wahl' in L.entscheidung({ teil: 't', wahl: 'ok' }, 7), false);
+    });
+    it('Statusknopf nennt die Antwort, ✏️ fragt bei Fragen nach der Antwort statt nach einer Korrektur', () => {
+        assert.equal(L.statusKnopf('b', '10:00').inline_keyboard[0][0].text, '✅ Antwort B · 10:00');
+        assert.equal(L.statusKnopf('alle', '10:00').inline_keyboard[0][0].text, '✅ Empfehlungen angenommen · 10:00');
+        assert.match(L.rueckfrage('f-since-lv'), /deine Antwort/);
+        assert.match(L.rueckfrage('skizze-x'), /skizze-x/);
+    });
+});

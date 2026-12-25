@@ -6,18 +6,22 @@
 /**
  * "teil|ok" / "teil|fix" → { teil, wahl }; mit Bildern davor "teil|ok|<von>" → { teil, wahl, von }
  * (von = erste Nachrichten-ID der Bilder, damit der Bot sie mit loeschen kann, Hausi 22.12.).
+ * Fragen mit Auswahl (Hausi 25.12.: „alle Fragen direkt mit einem Knopfdruck beantworten“):
+ * "<frage>|a" bis "<frage>|d" ist eine Antwort, "<gruppe>|alle|<von>" nimmt alle Empfehlungen an.
  * Alles andere → null. Teil darf "|" enthalten.
  */
+const WAHLEN = ['ok', 'fix', 'a', 'b', 'c', 'd', 'alle'];
+
 export function zerlege(data) {
     let s = String(data || '');
     let von = null;
-    const m = s.match(/\|(ok|fix)\|(\d{1,12})$/);
+    const m = s.match(/\|(ok|fix|[a-d]|alle)\|(\d{1,12})$/);
     if (m) { von = Number(m[2]); s = s.slice(0, s.length - m[2].length - 1); }
     const i = s.lastIndexOf('|');
     if (i <= 0) return null;
     const teil = s.slice(0, i);
     const wahl = s.slice(i + 1);
-    if (wahl !== 'ok' && wahl !== 'fix') return null;
+    if (!WAHLEN.includes(wahl)) return null;
     return von ? { teil, wahl, von } : { teil, wahl };
 }
 
@@ -42,9 +46,25 @@ export function loeschIds(von, bis, extra = []) {
     return bloecke;
 }
 
+/** Was ein Knopf fuer das Office bedeutet: Freigabe, Korrektur oder Antwort auf eine Frage (mit `wahl`). */
+export function entscheidung(z, knopf) {
+    const e = { art: 'entscheidung', teil: z.teil, message_id: knopf || null, von: z.von || null };
+    if (z.wahl === 'ok') return { ...e, status: 'ok' };
+    if (z.wahl === 'fix') return { ...e, status: 'korrektur' };
+    return { ...e, status: 'antwort', wahl: z.wahl };
+}
+
+/** Rueckfrage nach ✏️: bei einer Frage (ID beginnt mit „f-“) nach der Antwort, sonst nach der Korrektur. */
+export function rueckfrage(teil) {
+    return String(teil).startsWith('f-')
+        ? '✏️ Was ist deine Antwort? Schreib oder sprich sie einfach hier – sie geht direkt ans Team.'
+        : `✏️ Was soll an „${teil}“ anders sein? Schreib oder sprich es einfach hier – es geht direkt ans Team.`;
+}
+
 /** Ersetzt die zwei Knoepfe durch EINEN Statusknopf mit Uhrzeit. */
 export function statusKnopf(wahl, zeit) {
-    const text = wahl === 'ok' ? `✅ Freigegeben · ${zeit}` : `✏️ Korrektur erbeten · ${zeit}`;
+    const text = wahl === 'ok' ? `✅ Freigegeben · ${zeit}` : wahl === 'fix' ? `✏️ Korrektur erbeten · ${zeit}`
+        : `✅ ${wahl === 'alle' ? 'Empfehlungen angenommen' : `Antwort ${wahl.toUpperCase()}`} · ${zeit}`;
     return { inline_keyboard: [[{ text, callback_data: 'erledigt' }]] };
 }
 

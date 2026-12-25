@@ -76,7 +76,7 @@ function legendaryTeilen(karten, helfer) {
     let mehr = 0;
     for (const k of karten) {
         if (!helfer.istLegendaryStadion(k.set, k.nummer)) { aus.push(k); continue; }
-        const partner = helfer.legendaryPartnerNummer(k.nummer);
+        const partner = helfer.legendaryPartnerNummer(k.nummer, k.set);
         if (!partner || hat.has(`${k.set} ${partner}`)) { aus.push(k); continue; }
         const je = Math.min(2, Math.ceil(k.anzahl / 2));
         mehr += 2 * je - k.anzahl;

@@ -62,6 +62,25 @@ describe('Japan-Vorlagen: die Liste', () => {
     });
 });
 
+describe('Japan-Vorlagen: Legendary-Stadion als Paar (Hausi 25.12.2026)', () => {
+    it('DLR 94 teilt auf 94 + 95 (nicht 93 = Grisham), M6 75 auf 75 + 76', () => {
+        const nr = (set, nummer) => J.legendaryTeilen([{ anzahl: 4, name: 'Legendary X', set, nummer }], H).map((k) => `${k.anzahl}x${k.nummer}`);
+        assert.deepEqual(nr('DLR', '94'), ['2x94', '2x95']);
+        assert.deepEqual(nr('DLR', '99'), ['2x99', '2x98']);
+        assert.deepEqual(nr('M6', '75'), ['2x75', '2x76']);
+    });
+    it('im Bestand steht jede Haelfte mit ihrem Partner', () => {
+        for (const datei of ['showdown_vorlagen_jp.json', 'showdown_vorlagen.json']) {
+            const d = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', datei), 'utf8'));
+            for (const v of d.vorlagen) for (const k of v.karten) {
+                if (!/^Legendary (Pyroduct|Summit|Trench|Lava)/.test(k.name)) continue;
+                assert.ok(H.istLegendaryStadion(k.set, k.nummer), `${datei} ${v.archetyp}: ${k.name} ${k.set} ${k.nummer} ist keine Haelfte`);
+                assert.ok(v.karten.some((x) => x.set === k.set && x.nummer === H.legendaryPartnerNummer(k.nummer, k.set)), `${datei} ${v.archetyp}: Partner zu ${k.set} ${k.nummer} fehlt`);
+            }
+        }
+    });
+});
+
 describe('Japan-Vorlagen: Datei im Bestand und Wochenlauf', () => {
     it('jede Vorlage im Bestand hat 60 Karten und einen Platz', () => {
         // Regel, kein Wochenwert: die Datei wird im Wochenlauf neu erzeugt.

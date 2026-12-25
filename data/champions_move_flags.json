@@ -2,12 +2,12 @@
  "_meta": {
   "quelle": "https://raw.githubusercontent.com/smogon/pokemon-showdown/master/data/moves.ts",
   "lizenz": "Pokemon Showdown, MIT",
-  "erzeugt_am": "2026-12-24T04:04:21+00:00",
+  "erzeugt_am": "2026-12-25T04:04:02+00:00",
   "erzeuger": "scripts/build_champions_move_flags.py",
-  "attacken_im_bestand": 518,
-  "davon_belegt": 518,
+  "attacken_im_bestand": 519,
+  "davon_belegt": 519,
   "zaehlung": {
-   "contact": 170,
+   "contact": 171,
    "punch": 15,
    "bite": 8,
    "slicing": 18,
@@ -15,7 +15,7 @@
    "pulse": 6,
    "bullet": 19,
    "recoil": 12,
-   "zusatzeffekt": 125
+   "zusatzeffekt": 126
   },
   "uebernommene_merkmale": [
    "contact",
@@ -28,7 +28,7 @@
   ],
   "hinweis": "Nur Attacken, die data/champions_resources.json schon fuehrt. Diese Datei ergaenzt keine Attacke und korrigiert keine Staerke.",
   "ohne_eintrag": [],
-  "ohne_eintrag_stand": "2026-12-24"
+  "ohne_eintrag_stand": "2026-12-25"
  },
  "attacken": {
   "Accelerock": {
@@ -3096,6 +3096,13 @@
    "zusatzeffekt": true
   },
   "Zen Headbutt": {
+   "flags": [
+    "contact"
+   ],
+   "recoil": false,
+   "zusatzeffekt": true
+  },
+  "Zing Zap": {
    "flags": [
     "contact"
    ],

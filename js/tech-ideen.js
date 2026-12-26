@@ -134,6 +134,12 @@ function _normArch(name) {
     return roh.toLowerCase();
 }
 
+/* DA-101 (26.12.2026): S/(S+N+U) aus der Bilanz, dieselbe Zahl wie Tabelle und Limitless. */
+function _wieLimitless(z) {
+    var m = /^\s*(\d+)\s*-\s*(\d+)\s*-\s*(\d+)\s*$/.exec(String((z && z.record) || ''));
+    var n = m ? (+m[1]) + (+m[2]) + (+m[3]) : 0;
+    return n > 0 ? +m[1] / n * 100 : _zahl(z.win_rate);
+}
 function _zahl(s) {
     var n = parseFloat(String(s == null ? '' : s).replace(',', '.'));
     return isFinite(n) ? n : NaN;
@@ -225,7 +231,7 @@ function _laden() {
                    Verglichen wird über den Schlüssel daneben. */
                 gegner: g,
                 gegnerKey: _normArch(g),
-                quote: _zahl(z.win_rate),
+                quote: _wieLimitless(z),
                 partien: _zahl(z.total_games)
             });
         });

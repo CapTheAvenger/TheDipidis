@@ -2502,20 +2502,10 @@
             const wkDe = (typeof getLang === 'function' && getLang() === 'de');
             const wkKurz = WK ? WK.kurz('matchpunkte') : '';
             const wkFormel = (WK && WK.hol('matchpunkte')) ? WK.hol('matchpunkte').formel : '';
-            // DA-47 (05.10.2026): die Deck-Analyse rechnet S / (S + N).
-            const wkMit = WK ? WK.kurz('ohneUnentschieden') : '';
-            const wkFormelMit = (WK && WK.hol('ohneUnentschieden'))
-                ? WK.hol('ohneUnentschieden').formel : '';
             const winPctKonvSatz = WK
                 ? (wkDe
-                    ? `Konvention: ${wkKurz} (${wkFormel}) — die Spalte win_pct dieser `
-                      + `Major-Datei. Der Reiter „Deck-Analyse“ rechnet aus derselben `
-                      + `Datei ${wkMit} (${wkFormelMit}); deshalb steht dort für `
-                      + `dasselbe Deck eine andere Zahl.`
-                    : `Convention: ${wkKurz} (${wkFormel}) — the win_pct column of this `
-                      + `major file. The Deck Analysis tab computes ${wkMit} `
-                      + `(${wkFormelMit}) from the same file; that is why the same deck `
-                      + `reads differently there.`)
+                    ? `${wkKurz} wie bei Limitless Labs (${wkFormel}): ein Win zählt 3 Punkte, ein Tie 1.`
+                    : `${wkKurz} like Limitless Labs (${wkFormel}): a win counts 3 points, a tie 1.`)
                 : '';
             const winPctTitle = [winPctHinweis, winPctKonvSatz].filter(Boolean).join('  ');
             const day2Label = (typeof t === 'function' ? t('pm.perfStatDay2Conv') : 'Day-2 Conversion');

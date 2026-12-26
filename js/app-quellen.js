@@ -58,8 +58,8 @@
      * noch nicht da, und die Sprache kann sich spaeter noch aendern.
      * Faellt das Modul aus, steht die FORMEL da; die ist kein vierter
      * Name und nie falsch. */
-    // DA-47 (05.10.2026): die Win-Rate des Glossars ist S/(S+N).
-    var QU_GLOSSAR_KONVENTION = 'ohneUnentschieden';
+    // DA-101 (26.12.2026): wie Limitless; Majors stehen im selben Eintrag.
+    var QU_GLOSSAR_KONVENTION = 'mitUnentschieden';
 
     function quotenFormel(id) {
         var K = window.WinRateKonvention;
@@ -241,13 +241,17 @@
                         // 48,69 %. 6430 / 13.206 = 48,69. Unentschieden stehen
                         // im Nenner, nicht als halber Sieg im Zähler.
                         ['{quote} ({formel})',
-                         // DA-47 (05.10.2026, Entscheidung Hausi): S/(S+N).
-                         'Gewonnene Matches geteilt durch entschiedene (Wins + ' +
-                         'Losses). Ties zählen nicht mit — so ist die ' +
-                         'Zahl online und auf Majors vergleichbar, obwohl dort viel ' +
-                         'häufiger Ties gespielt werden. Beispiel: 6.430 Wins, ' +
-                         '6.666 Losses und 110 Ties ergeben ' +
-                         '6.430 / 13.096 = 49,1 %.'],
+                         'Dieselbe Zahl wie bei Limitless. Online: gewonnene Matches ' +
+                         'durch alle gespielten, Ties zählen als Match mit. Beispiel: ' +
+                         '6.430 Wins, 6.666 Losses und 110 Ties ergeben ' +
+                         '6.430 / 13.206 = 48,7 %. Majors (Limitless Labs): ein Win zählt ' +
+                         '3 Punkte, ein Tie 1, geteilt durch 3 Punkte je Match. Weil auf ' +
+                         'Majors viel mehr Ties gespielt werden, liegt eine ausgeglichene ' +
+                         'Bilanz dort unter 50 %.'],
+                        ['Siegchance (Schätzung)',
+                         'Nur im Meta Call: Major- und Online-Ergebnisse eines Matchups ' +
+                         'gemischt (80 zu 20), ohne Ties. Damit rechnet die Simulation; ' +
+                         'bei Limitless steht diese Zahl nirgends.'],
                         ['Tier',
                          'Gruppierung nach Share und Erfolg. Die Schwellen stehen in der ' +
                          'Tier-Liste selbst.'],
@@ -450,10 +454,15 @@
                            Haus verworfen hat. Jetzt woertlich dieselbe
                            Aussage samt Beleg. */
                         ['{quote} ({formel})',
-                         'Matches won divided by decided matches (wins + losses). Ties are ' +
-                         'left out — that keeps online and major figures comparable, although ' +
-                         'majors draw far more often. Example: 6,430 wins, 6,666 losses and ' +
-                         '110 ties give 6,430 / 13,096 = 49.1 %.'],
+                         'The same number Limitless shows. Online: matches won divided by all ' +
+                         'matches played, ties count as a match. Example: 6,430 wins, 6,666 ' +
+                         'losses and 110 ties give 6,430 / 13,206 = 48.7 %. Majors (Limitless ' +
+                         'Labs): a win counts 3 points, a tie 1, divided by 3 points per match. ' +
+                         'Majors draw far more often, so an even record sits below 50 % there.'],
+                        ['Win chance (estimate)',
+                         'Meta Call only: major and online results of a matchup blended (80 to ' +
+                         '20), ties left out. The simulation runs on it; Limitless does not ' +
+                         'show this number anywhere.'],
                         ['Tier',
                          'Grouping by share and success. The thresholds are stated in the ' +
                          'tier list itself.'],

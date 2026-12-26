@@ -120,8 +120,17 @@
         return quote(b.siege, b.niederlagen, k);
     }
 
+    /* DA-101 (26.12.2026): die Zahl, die Limitless zeigt — Wins durch alle Matches, Ties zaehlen
+       als Match mit. Fuer die ANZEIGE; die geglaettete Quote oben ordnet und faerbt nur noch.
+       null ohne Bilanz. */
+    function wieLimitless(record) {
+        var b = bilanz(record), n = b.siege + b.niederlagen + b.unentschieden;
+        return n > 0 ? b.siege / n * 100 : null;
+    }
+
     window.DsGlaettung = {
         K: K,
+        wieLimitless: wieLimitless,
         bilanz: bilanz,
         quote: quote,
         varianz: varianz,

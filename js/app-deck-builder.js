@@ -4627,8 +4627,8 @@ if (typeof window.addEventListener === 'function') {
                    schlimmer als keiner. */
                 const _wkLuecke = (typeof window !== 'undefined')
                     ? window.WinRateKonvention : null;
-                const _konvName = _wkLuecke ? _wkLuecke.kurz('ohneUnentschieden') : '';
-                const _konvHinweis = _wkLuecke ? _wkLuecke.hinweis('ohneUnentschieden') : '';
+                const _konvName = _wkLuecke ? _wkLuecke.kurz('mitUnentschieden') : '';
+                const _konvHinweis = _wkLuecke ? _wkLuecke.hinweis('mitUnentschieden') : '';
                 const liste = _ohne.slice(0, 5).map(g =>
                     t('buildInfo.techIdeenOhneEintrag')
                         .replace('{name}', g.name)

@@ -11,6 +11,13 @@
  * rechnen unterschiedlich — zu Recht, denn sie messen Verschiedenes —,
  * und die Oberflaeche hat das nie hingeschrieben.
  *
+ * SEIT 26.12.2026 (DA-101, Hausi 24.12.: „die Zahlen … die auch Limitless
+ * zeigt“) heisst jede gemessene Quote „Win Rate“ und ist die Zahl der Quelle:
+ * online mitUnentschieden (play.limitlesstcg.com), Majors matchpunkte
+ * (Limitless Labs). ohneUnentschieden bleibt die Rechengroesse der Simulation
+ * im Meta Call und heisst dort „Siegchance (Schaetzung)“. Aeltere Kommentare
+ * unten beschreiben den Weg dorthin.
+ *
  * DREI KONVENTIONEN SIND ECHT. Alle drei wurden gegen die Rohdaten
  * nachgewiesen:
  *
@@ -94,8 +101,8 @@
     var KONVENTIONEN = {
         matchpunkte: {
             id: 'matchpunkte',
-            kuerzelDe: 'Win %',
-            kuerzelEn: 'Win %',
+            kuerzelDe: 'WR',
+            kuerzelEn: 'WR',
             formel: '(3S + U) / (3 · Matches)',
             /* DER NAME KOMMT VON DER QUELLE (05.09.2026).
                Bis heute hiess diese Konvention im Haus "Matchpunkte" — richtig
@@ -112,8 +119,8 @@
                Der interne Bezeichner heisst weiter 'matchpunkte': er steht in
                ueber 30 Kommentaren und in vier Testdateien, und ihn
                umzubenennen aendert keine einzige angezeigte Zahl. */
-            kurzDe: 'Win %',
-            kurzEn: 'Win %',
+            kurzDe: 'Win Rate',
+            kurzEn: 'Win rate',
             /* Wo diese Konvention herkommt und woran sie nachgerechnet
                ist. `beleg` ist der Pruefauftrag fuer
                tests/unit/test-win-rate-konventionen-belegt.js: die Zahlen
@@ -129,13 +136,12 @@
                 toleranz: 0.0051,
                 treffer: 4713,
             },
-            langDe: 'Win % — so nennt Limitless diese Spalte: ein Win zaehlt 3, '
-                  + 'ein Tie 1, eine Loss 0. Das ist, was über die '
-                  + 'Platzierung entscheidet. Bei Ties liegt der '
-                  + 'Gleichstand deshalb unter 50 %.',
-            langEn: 'Win % — the label Limitless uses for this column: a win counts 3, '
-                  + 'a tie 1, a loss 0. This is what decides standings. With ties '
-                  + 'present, an even record therefore sits below 50 %.',
+            langDe: 'Majors, gerechnet wie Limitless Labs: ein Win zaehlt 3 Punkte, '
+                  + 'ein Tie 1. Mit vielen Ties liegt eine ausgeglichene Bilanz '
+                  + 'deshalb unter 50 %.',
+            langEn: 'In-person events, calculated like Limitless Labs: a win counts 3 '
+                  + 'points, a tie 1. With many ties an even record therefore sits '
+                  + 'below 50 %.',
             rechne: function (s, n, u) {
                 var p = (s || 0) + (n || 0) + (u || 0);
                 return p > 0 ? ((3 * (s || 0) + (u || 0)) / (3 * p)) * 100 : NaN;
@@ -143,8 +149,8 @@
         },
         mitUnentschieden: {
             id: 'mitUnentschieden',
-            kuerzelDe: 'WR*',
-            kuerzelEn: 'WR*',
+            kuerzelDe: 'WR',
+            kuerzelEn: 'WR',
             formel: 'W / (W + L + T)',
             /* DIE KURZNAMEN MUESSEN AUSEINANDERZUHALTEN SEIN (07.09.2026).
                Bis heute hiessen die beiden Nicht-Win-%-Konventionen
@@ -168,17 +174,12 @@
                ohneUnentschieden). Diese Konvention steht nur noch dort, wo
                die Quelle keine Bilanz liefert (Pocket, Bildkarten) — mit
                ihrem eigenen, unverwechselbaren Namen. */
-            kurzDe: 'Win Rate inkl. Ties',
-            kurzEn: 'Win share incl. ties',
-            langDe: 'Anteil gewonnener Matches an allen gespielten — Ties '
-                  + 'zaehlen im Nenner mit, aber nicht als halber Win. Die Zahl '
-                  + 'sinkt, je haeufiger Ties gespielt werden; zwischen zwei '
-                  + 'Metas mit verschiedener Tie-Quote ist sie deshalb '
-                  + 'nicht vergleichbar.',
-            langEn: 'Share of matches won out of all matches played — ties count in the '
-                  + 'denominator, but not as half a win. The figure drops as ties get '
-                  + 'more common, so it cannot be compared across two metas with '
-                  + 'different tie rates.',
+            kurzDe: 'Win Rate',
+            kurzEn: 'Win rate',
+            langDe: 'Gewonnene durch alle gespielten Matches, Ties zählen als '
+                  + 'Match mit. So rechnet Limitless für Online-Turniere.',
+            langEn: 'Matches won divided by all matches played, ties count as a match. '
+                  + 'This is how Limitless calculates online tournaments.',
             quelle: 'data/limitless_online_decks.csv (Spalte win_rate_numeric)',
             beleg: {
                 datei: 'data/limitless_online_decks.csv',
@@ -208,15 +209,15 @@
         },
         ohneUnentschieden: {
             id: 'ohneUnentschieden',
-            kuerzelDe: 'WR',
-            kuerzelEn: 'WR',
+            kuerzelDe: 'Siegchance',
+            kuerzelEn: 'Win chance',
             formel: 'W / (W + L)',
             /* DA-47 (05.10.2026): die EINE Win-Rate der Seite. Bis heute
                trug sie den langen Namen „Siegquote ohne Unentschieden" und
                „Win-Rate" hiess S/(S+N+U) — fuer dieselbe Bilanz standen
                45,9 / 39,2 / 44,0 % (Mega Excadrill, Major) auf einer Seite. */
-            kurzDe: 'Win Rate',
-            kurzEn: 'Win rate',
+            kurzDe: 'Siegchance (Schätzung)',
+            kurzEn: 'Win chance (estimate)',
             langDe: 'Anteil gewonnener an den entschiedenen Matches — Ties '
                   + 'bleiben ganz aussen vor. Als einzige der drei Konventionen '
                   + 'haengt sie nicht davon ab, wie oft im Meta ein Tie '
@@ -304,10 +305,10 @@
         var k = hol(id);
         if (!k) return '';
         var zusatz = de()
-            ? { matchpunkte: 'Win % · Win 3, Tie 1',
+            ? { matchpunkte: 'Win 3 Punkte, Tie 1',
                 mitUnentschieden: 'Ties zählen mit',
                 ohneUnentschieden: 'ohne Ties' }
-            : { matchpunkte: 'Win % · win 3, tie 1',
+            : { matchpunkte: 'win 3 points, tie 1',
                 mitUnentschieden: 'ties count in the denominator',
                 ohneUnentschieden: 'ties left out' };
         return k.formel + ' · ' + (zusatz[k.id] || '');

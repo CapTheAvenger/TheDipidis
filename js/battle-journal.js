@@ -54,17 +54,16 @@
      * ist kein vierter Name und nie falsch. Auf der LEINWAND
      * (shareTournamentSummary) gibt es keine Sprechblase, also muss
      * Name UND Formel mit aufs Bild. */
-    const BJ_KONVENTION = 'ohneUnentschieden';
-    /* DA-47 (Zahlenvertrag, Hausi 05.10.2026: „Rechnung angleichen"):
-       das Journal rechnet die Win-Rate wie die ganze Seite, S / (S + N).
-       Unentschieden und No-Shows stehen daneben, in keinem Bruch.
+    const BJ_KONVENTION = 'mitUnentschieden';
+    /* DA-101 (26.12.2026): S / (S + N + U) wie Limitless und die ganze Seite.
+       No-Shows stehen daneben, in keinem Bruch.
        Ohne Sieg und ohne Niederlage gibt es keine Quote (null), nicht 0 %. */
-    function bjQuote(siege, niederlagen) {
-        const s = Number(siege) || 0, n = Number(niederlagen) || 0;
-        return (s + n) > 0 ? Math.round((s / (s + n)) * 100) : null;
+    function bjQuote(siege, niederlagen, unentschieden) {
+        const s = Number(siege) || 0, n = Number(niederlagen) || 0, u = Number(unentschieden) || 0;
+        return (s + n) > 0 ? Math.round((s / (s + n + u)) * 100) : null;
     }
-    function bjQuoteText(siege, niederlagen) {
-        const q = bjQuote(siege, niederlagen);
+    function bjQuoteText(siege, niederlagen, unentschieden) {
+        const q = bjQuote(siege, niederlagen, unentschieden);
         return q == null ? '\u2014' : q + '%';
     }
 
@@ -1701,7 +1700,7 @@
         // 0 von 0 Spielen ist nicht 0 %, sondern undefiniert. Der leere Journal
         // zeigte "0 % Win Rate" — ein neuer Nutzer liest das als "du verlierst
         // alles", bevor er das erste Match eingetragen hat.
-        const winRateLabel = bjQuoteText(totalW, totalL);
+        const winRateLabel = bjQuoteText(totalW, totalL, totalT);
         const noShowKachel = totalN > 0
             ? `<div class="bj-history-stat is-noshow" title="${escapeHtml(battleJournalText('bj.noshowHint', 'Gewonnen, weil der Gegner nicht erschienen ist — zaehlt nicht in die Quote.'))}"><strong>${totalN}</strong><span>${escapeHtml(battleJournalText('bj.noshow', 'No-Show'))}</span></div>`
             : '';
@@ -1791,8 +1790,8 @@
                 // Zaehler UND Nenner. Ohne gespielte Partie ist sie nicht 0,
                 // sondern undefiniert.
                 // FE-61: tW sind jetzt nur gespielte Siege (No-Show steht als
-                // tN daneben); Quote DA-47: S / (S + N).
-                const tWinRate = bjQuoteText(tW, tL);
+                // tN daneben).
+                const tWinRate = bjQuoteText(tW, tL, tT);
                 const safeTournKey = escapeHtml(tournKey).replace(/'/g, "\\'");
                 const groupType = (entries[0]?.tournamentType || '').replace(/'/g, "\\'");
                 // Die Platzierung haengt am Turnier, gespeichert ist sie an
@@ -2001,8 +2000,7 @@
         // `wins` enthaelt den No-Show (so hat die Turnierleitung gewertet),
         // die Quote darf ihn nicht enthalten — in keinem der beiden
         // Brueche. Dieselbe Regel wie nurGespielte() und wie js/ds-share.js.
-        // DA-47: Quote S / (S + N) ueber gespielte Partien.
-        const _bildQ = bjQuote(wins - noShows, losses);
+        const _bildQ = bjQuote(wins - noShows, losses, ties);
         const winRate = _bildQ == null ? '\u2014' : _bildQ;
 
         const W = 600;
@@ -2245,7 +2243,7 @@
         const l = entries.filter(e => e.result === 'loss').length;
         const t = entries.filter(e => e.result === 'tie').length;
         const tot = entries.length;
-        const wr = bjQuoteText(w, l);
+        const wr = bjQuoteText(w, l, t);
         const uniqueDecks = new Set(entries.map(e => e.ownDeck).filter(Boolean)).size;
         const uniqueOpps = new Set(entries.map(e => e.opponentArchetype).filter(Boolean)).size;
         el.innerHTML = `
@@ -2326,9 +2324,7 @@
                 if (!cell || cell.total === 0) {
                     html += `<td class="ma-heatmap-cell ma-heatmap-empty" style="min-width:${COL_W}px">–</td>`;
                 } else {
-                    /* VP-05: dieselbe Quote wie ueberall, W/(W+L) — Unentschieden
-                     * stehen daneben, in keinem Bruch (2-0-2 ist 100 %, nicht 50 %). */
-                    const wr = bjQuote(cell.w, cell.l);
+                    const wr = bjQuote(cell.w, cell.l, cell.t);
                     const cls = wr == null ? 'ma-heatmap-mid' : (wr >= 60 ? 'ma-heatmap-good' : (wr >= 40 ? 'ma-heatmap-mid' : 'ma-heatmap-bad'));
                     const wrTxt = wr == null ? '\u2014' : `${wr}<span class="ma-heatmap-pct">%</span>`;
                     html += `<td class="ma-heatmap-cell ${cls}" style="min-width:${COL_W}px" title="${escapeHtml(my)} vs ${escapeHtml(opp)}: ${cell.w}-${cell.l}-${cell.t} (${wr == null ? '\u2014' : wr + '%'})">${wrTxt}<div class="ma-heatmap-sub">${cell.w}-${cell.l}-${cell.t}</div></td>`;
@@ -2365,7 +2361,7 @@
             : '';
 
         const rowsHtml = pairs.map(({ name, cell }) => {
-            const wr  = bjQuote(cell.w, cell.l);   /* VP-05: W/(W+L) */
+            const wr  = bjQuote(cell.w, cell.l, cell.t);
             const cls = wr == null ? 'ma-wr-mid' : (wr >= 60 ? 'ma-wr-good' : (wr >= 40 ? 'ma-wr-mid' : 'ma-wr-bad'));
             const record = `${cell.w}W-${cell.l}L${cell.t > 0 ? '-' + cell.t + 'T' : ''}`;
             const ic = window.ArchetypeIcons
@@ -2407,7 +2403,7 @@
         const sorted = Object.entries(opp)
             .filter(([, s]) => s.total >= 2)
             .filter(([, s]) => (s.w + s.l) > 0)
-            .map(([name, s]) => ({ name, ...s, wr: bjQuote(s.w, s.l) }))
+            .map(([name, s]) => ({ name, ...s, wr: bjQuote(s.w, s.l, s.t) }))
             .sort((a, b) => b.wr - a.wr || b.total - a.total);
 
         const best = sorted.slice(0, 5);
@@ -2454,7 +2450,7 @@
         const sorted = Object.entries(matchups).sort((a, b) => b[1].total - a[1].total);
         let html = '<div class="bj-matchup-grid">';
         sorted.forEach(function([opp, stats]) {
-            const _q = bjQuote(stats.wins, stats.losses);
+            const _q = bjQuote(stats.wins, stats.losses, stats.ties);
             const winRate = _q == null ? 0 : _q;
             const barColor = winRate >= 60 ? '#1f8b4d' : (winRate >= 40 ? '#e67e22' : '#c0392b');
             const brickTag = stats.bricks > 0
@@ -3570,8 +3566,8 @@
             if (m.total >= minGames) {
                 result[opp] = {
                     wins: m.wins, losses: m.losses, ties: m.ties, total: m.total,
-                    // DA-47: S / (S + N); nur Unentschieden -> null.
-                    winRate: bjQuote(m.wins, m.losses),
+                    // Eingabe der Simulation im Meta Call, darum ohne Ties: S / (S + N).
+                    winRate: bjQuote(m.wins, m.losses, 0),
                 };
             }
         });

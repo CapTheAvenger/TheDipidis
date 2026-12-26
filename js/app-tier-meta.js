@@ -275,7 +275,7 @@
             /* DA-47 (05.10.2026): der Name der Quote kommt aus
                js/win-rate-konvention.js — S/(S+N), die Zahl der Tier-Karte. */
             const _WK = (typeof window !== 'undefined' && window.WinRateKonvention) || null;
-            const wrN = _WK ? _WK.kurz('ohneUnentschieden') : 'W/(W+L)';
+            const wrN = _WK ? _WK.kurz('mitUnentschieden') : 'Win Rate';
             const z = (x, st) => {
                 const n = Number(x);
                 if (!Number.isFinite(n)) return '?';
@@ -1644,8 +1644,8 @@
                 new_share: parseLocaleNumber(deck.new_share, 0),
                 old_share: parseLocaleNumber(deck.old_share, 0),
                 winrate: _ohne != null ? _ohne : _mit,
-                winrateKonvention: _ohne != null ? 'ohneUnentschieden' : 'mitUnentschieden',
-                winrateMitU: _mit,
+                /* DA-101: `winrate` (S/(S+N)) sortiert nur in Tiers, gezeigt wird winrateMitU wie bei Limitless. */
+                winrateMitU: (_b && (_b.s + _b.n + _b.u) > 0) ? _b.s / (_b.s + _b.n + _b.u) * 100 : _mit,
                 bilanz: _b,
                 new_winrate: _ohne != null ? _ohne : _mit,
                 count_change: parseInt(deck.count_change || 0),
@@ -1674,7 +1674,7 @@
                         totalCount: 0,
                         totalShare: 0,
                         weightedWinrateSum: 0,
-                        siege: 0, niederlagen: 0, mitBilanz: true,
+                        siege: 0, niederlagen: 0, unentschieden: 0, mitBilanz: true,
                         variants: [],
                         representativeVariant: archetypeName,
                         representativeDeckCount: 0
@@ -1685,7 +1685,7 @@
                 group.totalCount += deckCount;
                 group.totalShare += share;
                 group.weightedWinrateSum += winrate * Math.max(1, deckCount);
-                if (deck.bilanz) { group.siege += deck.bilanz.s; group.niederlagen += deck.bilanz.n; }
+                if (deck.bilanz) { group.siege += deck.bilanz.s; group.niederlagen += deck.bilanz.n; group.unentschieden += deck.bilanz.u || 0; }
                 else group.mitBilanz = false;
                 group.variants.push(archetypeName);
 
@@ -1700,10 +1700,10 @@
                 .slice(0, 5)
                 .map(item => ({
                     ...item,
-                    // DA-47: Familie = Summe der Bilanzen, S/(S+N) — nicht der
-                    // Mittelwert der Varianten-Quoten.
+                    // DA-47/DA-101: Familie = Summe der Bilanzen, S/(S+N+U) wie bei
+                    // Limitless — nicht der Mittelwert der Varianten-Quoten.
                     weightedWinrate: (item.mitBilanz && (item.siege + item.niederlagen) > 0)
-                        ? item.siege / (item.siege + item.niederlagen) * 100
+                        ? item.siege / (item.siege + item.niederlagen + item.unentschieden) * 100
                         : (item.totalCount > 0 ? (item.weightedWinrateSum / item.totalCount) : 0)
                 }));
 
@@ -1779,12 +1779,12 @@
                        die Formel nennt; den liefert tierQuotenHinweis(). Die
                        Zahl ist der mit den Antritten gewichtete Mittelwert der
                        Spalte new_winrate, also MIT_UNENTSCHIEDEN. */
-                    const wrTitel = tierQuotenHinweis(item.mitBilanz ? 'ohneUnentschieden' : 'mitUnentschieden') + '  ' + (getLang() === 'de'
+                    const wrTitel = tierQuotenHinweis('mitUnentschieden') + '  ' + (getLang() === 'de'
                         ? (item.mitBilanz
-                            ? `Wins und Losses aller Varianten zusammen: ${item.siege.toLocaleString('de-DE')}–${item.niederlagen.toLocaleString('de-DE')}${antritte > 0 ? `, über ${nZahl} Listen` : ''}.`
+                            ? `Bilanz aller Varianten zusammen (W-L-T): ${item.siege.toLocaleString('de-DE')}–${item.niederlagen.toLocaleString('de-DE')}–${item.unentschieden.toLocaleString('de-DE')}${antritte > 0 ? `, über ${nZahl} Listen` : ''}.`
                             : (antritte > 0 ? `Gewichteter Durchschnitt über ${nZahl} Listen.` : 'Gewichteter Durchschnitt.'))
                         : (item.mitBilanz
-                            ? `Wins and losses of all variants combined: ${item.siege.toLocaleString('en-US')}–${item.niederlagen.toLocaleString('en-US')}${antritte > 0 ? `, across ${nZahl} entries` : ''}.`
+                            ? `Record of all variants combined (W-L-T): ${item.siege.toLocaleString('en-US')}–${item.niederlagen.toLocaleString('en-US')}–${item.unentschieden.toLocaleString('en-US')}${antritte > 0 ? `, across ${nZahl} entries` : ''}.`
                             : (antritte > 0 ? `Weighted average across ${nZahl} entries.` : 'Weighted average.')));
 
                     heroHtml += `
@@ -1805,7 +1805,7 @@
                                             : `Sum across ${variantCount} variants — the individual variant is smaller and listed in the table below.`)
                                         : (getLang() === 'de' ? 'Eine einzelne Variante' : 'Single variant')}">${
                                         fmtPct(parseFloat(shareText))}</span>
-                                    <span class="stat-badge" title="${escapeHtmlAttr(wrTitel)}" data-quote-konvention="${item.mitBilanz ? 'ohneUnentschieden' : 'mitUnentschieden'}">WR ${fmtPct(parseFloat(winrateText))}</span>
+                                    <span class="stat-badge" title="${escapeHtmlAttr(wrTitel)}" data-quote-konvention="mitUnentschieden">WR ${fmtPct(parseFloat(winrateText))}</span>
                                 </div>
                             </div>
                         </div>`;
@@ -2297,7 +2297,7 @@
                         if (!labsByName || !(_majorSumme > 0)) return null;
                         const e = labsByName[name] || labsByName[kanon(name)] || null;
                         if (!e || !(e.games > 0)) return null;
-                        return { anteil: (e.players / _majorSumme) * 100, wr: (e.winPctOhneU != null ? e.winPctOhneU : e.winPct) };
+                        return { anteil: (e.players / _majorSumme) * 100, wr: e.matchPointPct };
                     };
                     const reihen = [...alleNamen].map(name => {
                         const t = turnierVon.get(name) || null;
@@ -2328,7 +2328,7 @@
                             listen:  l ? l.new_count : null,
                             anteil:  l ? l.share : (t ? t.broughtPct : null),
                             anteilAusTurnier: !l && !!t,
-                            wr:      l && l.winrate > 0 ? l.winrate : null,
+                            wr:      l && l.winrateMitU > 0 ? l.winrateMitU : null,
                             antritte,
                             antritteGew,
                             quote:   t ? t.top8ConvPct : null,
@@ -2369,19 +2369,19 @@
                            aus limitless_online_decks_comparison.csv, und das
                            ist S/(S+N+U) — nicht die Matchpunkte, die
                            Limitless „Win %" nennt. */
-                        { k: 'wr',       de: tierQuotenName('ohneUnentschieden'),
-                                         en: tierQuotenName('ohneUnentschieden'),    num: true,
-                          tip: { de: tierQuotenHinweis('ohneUnentschieden'),
-                                 en: tierQuotenHinweis('ohneUnentschieden') } },
+                        { k: 'wr',       de: tierQuotenName('mitUnentschieden'),
+                                         en: tierQuotenName('mitUnentschieden'),    num: true,
+                          tip: { de: tierQuotenHinweis('mitUnentschieden'),
+                                 en: tierQuotenHinweis('mitUnentschieden') } },
                         /* FE-6: die Major-Werte daneben — nur sichtbar, wenn der
                            Auszug des laufenden Formats Zeilen traegt. */
                         { k: 'majorAnteil', de: 'Major-Share', en: 'Major share', num: true,
                           tip: { de: 'Share an den Listen der Majors im laufenden Format.',
                                  en: 'Share of entries at in-person events (majors) in the current format.' } },
-                        { k: 'majorWr', de: 'Major ' + tierQuotenName('ohneUnentschieden'),
-                                        en: 'Major ' + tierQuotenName('ohneUnentschieden'), num: true,
-                          tip: { de: tierQuotenHinweis('ohneUnentschieden') + ' Gemessen auf den Majors des laufenden Formats.',
-                                 en: tierQuotenHinweis('ohneUnentschieden') + ' Measured at the in-person events of the current format.' } },
+                        { k: 'majorWr', de: 'Major ' + tierQuotenName('matchpunkte'),
+                                        en: 'Major ' + tierQuotenName('matchpunkte'), num: true,
+                          tip: { de: tierQuotenHinweis('matchpunkte') + ' Gemessen auf den Majors des laufenden Formats.',
+                                 en: tierQuotenHinweis('matchpunkte') + ' Measured at the in-person events of the current format.' } },
                         /* DREI UEBERSCHRIFTEN NEU BENANNT AM 01.09.2026.
                            Gemeldet: "was sind denn bitte 618,5 Antritte?
                            Was ist das fuer eine Kennzahl? … 'davon Top 8,
@@ -2943,7 +2943,12 @@
                     // Zahl da, nach der auch einsortiert wird; die rohe steht
                     // im Titel, wo man sie nachschlagen kann.
                     const sc = deck._tierScore;
-                    const zeigWR = (sc && isFinite(sc.adjWR)) ? sc.adjWR : winRate;
+                    /* DA-101 (26.12.2026): gezeigt wird die Zahl von Limitless; bei wenigen
+                       Matches steht die Bilanz statt einer Prozentzahl (Festlegung DA-50, 20 Matches). */
+                    const zeigWR = Number.isFinite(deck.winrateMitU) ? deck.winrateMitU : winRate;
+                    const _bl = deck.bilanz;
+                    const _blN = _bl ? _bl.s + _bl.n + (_bl.u || 0) : null;
+                    const wrText = (_blN != null && _blN < 20) ? `${_bl.s}–${_bl.n}–${_bl.u || 0}` : `${fmtPct(zeigWR)} WR`;
                     const listenN = parseInt(deck.new_count || 0) || 0;
                     // Und ab wann eine Zahl hier als duenn markiert wird.
                     // Die Glaettung zieht kleine Stichproben schon Richtung
@@ -2965,11 +2970,11 @@
                        vollen Namen und die Formel; der Glaettungssatz kommt
                        dahinter, wo es einen gibt. */
                     const wrGlatt = (sc && isFinite(sc.adjWR)) ? ((getLang() === 'de'
-                        ? `  Geglättet (k = 50) — roh ${winRate.toFixed(1)} % aus ${listenN} Listen.`
-                        : `  Smoothed (k = 50) — raw ${winRate.toFixed(1)} % from ${listenN} lists.`)) : '';
+                        ? `  Fürs Tier zählt der zum Mittel gezogene Wert ${fmtPct(sc.adjWR)} (${listenN} Listen).`
+                        : `  The tier uses the value pulled toward the mean, ${fmtPct(sc.adjWR)} (${listenN} lists).`)) : '';
                     // DA-47: S/(S+N) aus der Bilanz (alle 114 Zeilen der Vergleichsdatei haben
                     // eine, gemessen 05.10. in tests/unit/test-w1-konvention-passt.js).
-                    const wrTitel = escapeHtml(tierQuotenHinweis('ohneUnentschieden') + wrGlatt);
+                    const wrTitel = escapeHtml(tierQuotenHinweis('mitUnentschieden') + wrGlatt);
                     
                     // Get archetype image
                     const archetypeCards = fuzzyArchetypeLookup(archetypeName, cardDataByArchetype);
@@ -3029,11 +3034,9 @@
                             // Unterschied betraegt bis zu 6,4 pp auf identischer
                             // Bilanz. Trainer Hill macht das vor und schreibt die
                             // Formel neben die Zahl.
-                            const _wpName = tierQuotenName('matchpunkte');
-                            const _wpFormel = tierQuotenFormel('matchpunkte');
-                            const _labsTitle = tierQuotenHinweis('ohneUnentschieden') + '  ' + (getLang() === 'de'
-                                ? `Turnierdaten aus Limitless Labs · ${ent.tournaments} Turniere, ${ent.games} Matches. Die Spalte, die Limitless „${_wpName}“ nennt ${_wpFormel}, steht bei denselben Zeilen auf ${fmtPct(ent.matchPointPct)} — angezeigt wird sie hier NICHT.`
-                                : `Limitless Labs tournament data · ${ent.tournaments} tournaments, ${ent.games} games. The column Limitless calls “${_wpName}” ${_wpFormel} sits at ${fmtPct(ent.matchPointPct)} for the same rows — it is NOT what is shown here.`);
+                            const _labsTitle = tierQuotenHinweis('matchpunkte') + '  ' + (getLang() === 'de'
+                                ? `Turnierdaten aus Limitless Labs · ${ent.tournaments} Turniere, ${ent.games} Matches.`
+                                : `Limitless Labs tournament data · ${ent.tournaments} tournaments, ${ent.games} matches.`);
                             /* DA-35 (03.10.2026, Tiefenanalyse D-09): die Quote kam
                                teils aus 4–7 Spielern („40,5 %" aus 4 Spielern) ohne
                                Hinweis. Unter RUTSCH_MIN_SPIELER steht die Bilanz
@@ -3042,8 +3045,8 @@
                             const _duennMajor = Number.isFinite(ent.players) && ent.players < RUTSCH_MIN_SPIELER;
                             const _wert = _duennMajor
                                 ? `${ent.wins}–${ent.losses}–${ent.ties} · ${ent.players} ${getLang() === 'de' ? 'Spieler' : 'players'}`
-                                : `${fmtPct(ent.winPctOhneU != null ? ent.winPctOhneU : ent.winPct)} WR`;
-                            labsBadge = `<span class="stat-badge stat-labs" title="${escapeHtml(_labsTitle)}" data-quote-konvention="ohneUnentschieden">🏆 ${_wert} · ${ent.tournaments}T</span>`;
+                                : `${fmtPct(ent.matchPointPct)} WR`;
+                            labsBadge = `<span class="stat-badge stat-labs" title="${escapeHtml(_labsTitle)}" data-quote-konvention="matchpunkte">🏆 ${_wert} · ${ent.tournaments}T</span>`;
                         }
                     }
 
@@ -3061,7 +3064,7 @@
                             <div class="deck-banner-content">
                                 <div class="deck-banner-name">${archetypeName}</div>
                                 <div class="deck-banner-stats">
-                                    <span class="stat-badge" title="${wrTitel}" data-quote-konvention="ohneUnentschieden">${fmtPct(share)} · ${fmtPct(zeigWR)} WR</span>
+                                    <span class="stat-badge" title="${wrTitel}" data-quote-konvention="mitUnentschieden">${fmtPct(share)} · ${wrText}</span>
                                     ${listenN > 0
                                       ? `<span class="stat-badge stat-sample-size${listenN < ROGUE_MIN_LISTEN ? ' tier-listen-duenn' : ''}" title="${escapeHtml(listenN < ROGUE_MIN_LISTEN ? tierMitQuote(t('tier.rogueThinTip'), 'mitUnentschieden').replace('{n}', String(ROGUE_MIN_LISTEN)) : t('tier.rogueSampleTip'))}">${
                                           getLang() === 'de'

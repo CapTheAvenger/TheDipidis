@@ -1478,7 +1478,7 @@ jobs:
           fi
           # TS-01 (26.12.2026, Hausi 22.12.: ja): neue Sets und Promos fuer Showdown,
           # ohne den Simulator neu zu bauen. Quelle PokemonTCG/pokemon-tcg-data.
-          python3 scripts/showdown_neue_karten.py
+          timeout 300 python3 scripts/showdown_neue_karten.py
           rc=$?
           if [ "$rc" -ne 0 ]; then
             git checkout -- data/showdown_neue_karten.json 2>/dev/null

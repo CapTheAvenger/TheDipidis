@@ -78,7 +78,7 @@ describe('Navigation — fuenf Ziele, auf beiden Breiten dieselben', () => {
         assert.ok(!/id:\s*'start'/.test(g));
     });
 
-    it('die fuenf heissen Meta, Decks, Meta Call, Champions, Pocket', () => {
+    it('die Ziele heissen Meta, Decks, Meta Call, Showdown, Champions, Pocket (UI-181)', () => {
         /* UMGESTELLT AM 15.09.2026, auf Ansage des Betreibers:
            "Event sollte in Meta Prognose oder Meta Call oder so benannt
            werden weil Event / Turnier könnte verwirren. Dann kann Cards
@@ -91,7 +91,7 @@ describe('Navigation — fuenf Ziele, auf beiden Breiten dieselben', () => {
            LABEL, und das wird eine Zeile tiefer geprueft. */
         const g = /var GROUPS = \[([\s\S]*?)\n    \];/.exec(NAV)[1];
         const ids = [...g.matchAll(/id:\s*'([^']+)'/g)].map(m => m[1]);
-        assert.deepStrictEqual(ids, ['meta', 'decks', 'turnier', 'champions', 'pocket']);
+        assert.deepStrictEqual(ids, ['meta', 'decks', 'turnier', 'showdown', 'champions', 'pocket']);
     });
 
     it('die dritte Gruppe heisst in BEIDEN Sprachen "Meta Call"', () => {
@@ -139,9 +139,10 @@ describe('Navigation — fuenf Ziele, auf beiden Breiten dieselben', () => {
     it('Champions steht endlich auch in der Mobil-Leiste', () => {
         // Vorher belegte "Start" den fuenften Platz, und es gab null
         // sichtbare Wege zu side-quest ausserhalb des Pokeball-Menues.
-        assert.ok(!/GROUPS\.filter\(function \(g\) \{ return !g\.alt; \}\)\.map/.test(NAV),
-            'die Mobil-Leiste filtert Champions noch heraus');
-        assert.match(NAV, /bar\.innerHTML = GROUPS\.map/);
+        // Seit UI-181 liegt es unten im Menue "Side Quest" (ausgefuehrt
+        // geprueft in test-ui181-untere-leiste.js).
+        assert.match(NAV, /var andere = GROUPS\.filter\(function \(g\) \{ return g\.alt; \}\)/);
+        assert.match(NAV, /andere\.map\(/);
     });
 
     it('kein Label heisst mehr "Start" oder "Home"', () => {

@@ -124,6 +124,37 @@
     @media (max-width: 345px) { .ds-tabbar-btn { text-transform: none; } }
     .ds-tabbar-btn[aria-current="page"] { color: var(--brand-ink); }
 
+    /* UI-181: Champions und Pocket klappen ueber "Side Quest" auf. */
+    .ds-tabbar-menue {
+        position: absolute;
+        right: var(--s-2);
+        bottom: calc(100% + 8px);
+        min-width: 170px;
+        background: var(--surface-1);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        box-shadow: 0 6px 24px rgba(16, 24, 40, .28);
+        overflow: hidden;
+    }
+    .ds-tabbar-menue-btn {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+        min-height: 48px;
+        padding: 0 var(--s-4);
+        border: 0;
+        background: none;
+        color: var(--ink);
+        font: inherit;
+        font-size: var(--fs-md);
+        font-weight: 700;
+        text-align: left;
+        cursor: pointer;
+    }
+    .ds-tabbar-menue-btn + .ds-tabbar-menue-btn { border-top: 1px solid var(--line); }
+    .ds-tabbar-menue-btn[aria-current="page"] { color: var(--brand-ink); }
+
     /* Damit die Leiste den letzten Inhalt nicht verdeckt.
      * ACHTUNG: die Fusszeile steht AUSSERHALB von .tabs-container
      * (index.html: main endet Zeile 2882, footer folgt 2889). Sie

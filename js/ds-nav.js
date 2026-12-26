@@ -73,6 +73,10 @@
            Kennung. */
         { id: 'turnier',   go: 'meta-call',         gl: '★',
           tabs: ['meta-call'] },            // Profil ist geteilt, siehe unten
+        /* SHOWDOWN BEKOMMT EINEN EIGENEN KNOPF (UI-181, Hausi 25.12.2026).
+           Kein Reiter dieser Seite, sondern eine eigene unter /showdown/:
+           `href` statt `go`. */
+        { id: 'showdown',  href: '/showdown/',      gl: '\u25B6\uFE0E', tabs: [] },
         /* "Karten" IST HIER WEG (15.09.2026).
            ---------------------------------
            Gemeldet: "Dann kann Cards aus der Schnellwahl weg weil wir
@@ -114,9 +118,9 @@
 
     var LABELS = {
         de: { meta: 'Meta', decks: 'Deck-Analyse', turnier: 'Meta Call',
-              champions: 'Champions', pocket: 'Pocket' },
+              showdown: 'Showdown', sidequest: 'Side Quest', champions: 'Champions', pocket: 'Pocket' },
         en: { meta: 'Meta', decks: 'Deck analysis', turnier: 'Meta Call',
-              champions: 'Champions', pocket: 'Pocket' }
+              showdown: 'Showdown', sidequest: 'Side Quest', champions: 'Champions', pocket: 'Pocket' }
     };
 
     // Datenraum je Tab. Region, Format und Quelle sind strukturelle
@@ -220,24 +224,36 @@
         }).join('');
 
         if (bar) {
-            // Auf Mobil dieselben fuenf Ziele wie oben, Champions
-            // eingeschlossen. Vorher blieb es dem Pokeball-Menue
-            // vorbehalten, weil "Start" den Platz belegte — gemessen:
-            // null sichtbare Wege zu side-quest ausserhalb des Menues.
-            bar.innerHTML = GROUPS.map(function (g) {
-                return '<button type="button" class="ds-tabbar-btn" data-ds-group="' + g.id + '">' +
-                    '<span class="ds-tabbar-gl" aria-hidden="true">' + g.gl + '</span>' +
-                    esc(L[g.id]) + '</button>';
-            }).join('');
+            // Unten fuenf Plaetze (UI-181): die beiden anderen Spiele teilen
+            // sich "Side Quest" und klappen als kleines Menue darueber auf.
+            var knopf = function (id, gl, mehr) {
+                return '<button type="button" class="ds-tabbar-btn"' + mehr + '>' +
+                    '<span class="ds-tabbar-gl" aria-hidden="true">' + gl + '</span>' + esc(L[id]) + '</button>';
+            };
+            var andere = GROUPS.filter(function (g) { return g.alt; });
+            bar.innerHTML = GROUPS.filter(function (g) { return !g.alt; }).map(function (g) {
+                return knopf(g.id, g.gl, ' data-ds-group="' + g.id + '"');
+            }).join('') +
+                knopf('sidequest', '\u25C6', ' id="dsSideQuestBtn" aria-haspopup="true" aria-expanded="false" aria-controls="dsSideQuestMenue"') +
+                '<div id="dsSideQuestMenue" class="ds-tabbar-menue" hidden>' + andere.map(function (g) {
+                    return '<button type="button" class="ds-tabbar-menue-btn" data-ds-group="' + g.id + '">' +
+                        '<span aria-hidden="true">' + g.gl + '</span>' + esc(L[g.id]) + '</button>';
+                }).join('') + '</div>';
         }
 
         [host, bar].forEach(function (el) {
             if (!el) return;
+            // render() laeuft beim Sprachwechsel erneut — nur einmal horchen.
+            if (el._dsNavHoert) return;
+            el._dsNavHoert = true;
             el.addEventListener('click', function (e) {
+                if (e.target.closest('#dsSideQuestBtn')) { sideQuestMenue(); return; }
                 var btn = e.target.closest('[data-ds-group]');
                 if (!btn) return;
+                sideQuestMenue(false);
                 var g = GROUPS.filter(function (x) { return x.id === btn.dataset.dsGroup; })[0];
                 if (!g) return;
+                if (g.href) { window.location.href = g.href; return; }
                 if (typeof window.switchTabAndUpdateMenu === 'function') {
                     window.switchTabAndUpdateMenu(g.go);
                 } else if (typeof window.switchTab === 'function') {
@@ -247,12 +263,26 @@
         });
     }
 
+    // Kleines Menue ueber "Side Quest": ohne Angabe umschalten.
+    function sideQuestMenue(auf) {
+        var m = document.getElementById('dsSideQuestMenue');
+        var b = document.getElementById('dsSideQuestBtn');
+        if (!m || !b) return;
+        if (auf === undefined) auf = m.hidden;
+        m.hidden = !auf;
+        b.setAttribute('aria-expanded', String(!!auf));
+    }
+
     function syncActive(tabId) {
         var g = groupForTab(tabId);
         document.querySelectorAll('[data-ds-group]').forEach(function (b) {
             if (b.dataset.dsGroup === g) b.setAttribute('aria-current', 'page');
             else b.removeAttribute('aria-current');
         });
+        var sq = document.getElementById('dsSideQuestBtn');
+        if (!sq) return;
+        if (GROUPS.some(function (x) { return x.alt && x.id === g; })) sq.setAttribute('aria-current', 'page');
+        else sq.removeAttribute('aria-current');
     }
 
     /* ── Datenraum-Ausweis ─────────────────────────────────────────── */
@@ -458,6 +488,14 @@
             wrapped.__dsWrapped = true;
             window.switchTab = wrapped;
         }
+
+        // Side-Quest-Menue: Tipp daneben oder Escape schliesst.
+        document.addEventListener('click', function (e) {
+            if (!e.target.closest('#dsSideQuestBtn, #dsSideQuestMenue')) sideQuestMenue(false);
+        });
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') sideQuestMenue(false);
+        });
 
         // Profil-Untertabs entscheiden zwischen "Turnier" und "Karten".
         document.addEventListener('click', function (e) {

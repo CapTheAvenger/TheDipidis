@@ -78,6 +78,8 @@ ROTATION_SCHLUESSEL = (
 EINSTELLUNGEN = "config/scraper_settings.json"
 UPDATE_SETS = "backend/core/update_sets.py"
 VR_REPLIKA = "data/victory_road_replika_teams.json"
+VR_MAJOR = "data/victory_road_major_teams.json"
+VR_MAJOR_MINDEST = 32   # wie MINDEST_TEAMS in victory_road_major_scraper.py (geprueft)
 
 
 def sh(*a):
@@ -127,6 +129,16 @@ def laufregel(basis, f):
                             f"{va} -> {vn} leert die Datei ({liste})")
     except Exception:  # noqa: BLE001 — keine Erlaubnis ist die sichere Seite
         pass
+    if f == VR_MAJOR:
+        # SC-77 (26.12.2026): „letztes Major" ist ein anderes Turnier als vorige
+        # Woche und darf deshalb kleiner sein. Der Scraper liefert erst ab 32 Teams
+        # weniger als drei Wochenenden; darunter ist es ein Ausfall (15 am 25.12.).
+        try:
+            n = len((_json_aus(None, f) or {}).get("teams") or [])
+        except Exception:  # noqa: BLE001 — keine Erlaubnis ist die sichere Seite
+            n = 0
+        return (f"anderes Turnier mit {n} Teams (ab {VR_MAJOR_MINDEST} vollstaendig)"
+                if n >= VR_MAJOR_MINDEST else "")
     if f == VR_REPLIKA:
         try:
             a, n = _json_aus(basis, f), _json_aus(None, f)

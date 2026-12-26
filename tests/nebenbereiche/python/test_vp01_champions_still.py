@@ -145,3 +145,53 @@ def test_x_y_kennung_gilt_auch_im_anderen_format(pokedex):
            "singles": {"held_item": [{"name": "Raichunite X", "pct": 40.0}]}}
     assert pokedex._stein_anteil(rec, "Mega Raichu Y") == (None, None)
     assert pokedex._stein_anteil(rec, "Mega Raichu X") == (40.0, "Raichunite X")
+
+
+# ── SC-79 (26.12.2026): die Kaderquelle liefert nur noch einen Auszug ─
+
+def _stand(keys, n):
+    return {"_meta": {"base_count": n}, "smogonKeys": keys}
+
+
+def test_auszug_verliert_keinen_kader_und_nimmt_neue_auf(roster):
+    smogon = {n: {"baseStats": {"hp": 1}} for n in ("Alt", "Bleibt", "Neu", "AusTeams")}
+    kader, dazu = roster.kader_mit_bestand(["Neu", "Bleibt"], _stand(["Alt", "Bleibt", "Weg", "AusTeams"], 3), smogon)
+    assert kader == ["Neu", "Bleibt", "Alt"], "Weg hat keine Werte, AusTeams stammt nicht von pokebase"
+    assert dazu == ["Alt"]
+
+
+def test_lauf_mit_auszug_schreibt_statt_abzubrechen(roster, tmp_path, monkeypatch, capsys):
+    import io, json
+    namen = ["Art%02d" % i for i in range(60)]
+    smogon = {n: {"baseStats": {"hp": 1}} for n in namen}
+    (tmp_path / "s.json").write_text(json.dumps(smogon))
+    aus = tmp_path / "r.json"
+    aus.write_text(json.dumps(_stand(namen[:50], 50)))
+    for feld in ("TEAMS_PATH", "USAGE_PATH", "POKEDEX_PATH"):
+        monkeypatch.setattr(roster, feld, str(tmp_path / "leer.json"))
+    monkeypatch.setattr(roster, "SMOGON_PATH", str(tmp_path / "s.json"))
+    monkeypatch.setattr(roster, "OUT", str(aus))
+    monkeypatch.setattr(roster, "NEW_MEGAS", [])
+    monkeypatch.setattr(roster, "EXTRA_FORMEN", [])
+
+    def seite(slugs):
+        html = " ".join("/pokemon-champions/pokemon/" + s for s in slugs).encode()
+        monkeypatch.setattr(roster.urllib.request, "urlopen", lambda *a, **k: io.BytesIO(html))
+
+    seite(["art%02d" % i for i in range(45, 60)])
+    assert roster.main() == 0
+    d = json.loads(aus.read_text())
+    assert set(d["smogonKeys"]) == set(namen)
+    assert (d["_meta"]["base_gelesen"], d["_meta"]["base_uebernommen"]) == (15, 45)
+    assert "::notice::" in capsys.readouterr().out
+    # Eine Seite ganz ohne Pokemon ist ein Ausfall, kein Auszug.
+    vorher = aus.read_text()
+    seite([])
+    assert roster.main() == 1 and aus.read_text() == vorher
+
+
+def test_auch_ein_groesserer_auszug_ist_ein_auszug(roster):
+    stand = _stand(["A"] * 98, 98)
+    assert roster.ist_auszug(45, stand) and roster.ist_auszug(30, stand)
+    assert not roster.ist_auszug(98, stand) and not roster.ist_auszug(96, stand)
+    assert roster.ist_auszug(39, None) and not roster.ist_auszug(45, None)

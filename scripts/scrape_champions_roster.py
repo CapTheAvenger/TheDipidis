@@ -415,6 +415,40 @@ def kader_aus_slugs(slugs, smogon):
     return base
 
 
+# So viele Grundformen gibt die Liste mindestens her, wenn sie vollstaendig ist.
+MINDEST_KADER = 40
+
+
+def ist_auszug(gelesen, letzte):
+    """Hat die Seite nur einen Teil geliefert? Gemessen am letzten Kader, nicht an
+    einer festen Zahl: 45 von 98 sind genauso ein Auszug wie 30. Einzelne Abgaenge
+    (ein Pokemon weniger) bleiben Abgaenge."""
+    zuletzt = int((((letzte or {}).get("_meta") or {}).get("base_count")) or 0)
+    return gelesen < max(MINDEST_KADER, 0.9 * zuletzt)
+
+
+def kader_mit_bestand(base, letzte, smogon):
+    """Der Kader von heute, ergaenzt um den Kader des letzten vollstaendigen Laufs.
+
+    SC-79 (26.12.2026): pokebase.app liefert seit dem 23.12. nur noch die 30
+    meistgespielten Pokemon im HTML und laedt den Rest ueber /api nach — das
+    sperrt ihre robots.txt, also lesen wir es nicht. Der Lauf brach mit „only
+    30 base species parsed“ ab, und mit ihm blieben auch die Ergaenzungen aus
+    Teams, Nutzung und Mega-Steinen stehen, die mit pokebase nichts zu tun
+    haben. Ein Pokemon, das im Spiel ist, bleibt im Spiel: neu ist erlaubt,
+    verloren nicht.
+
+    `letzte` ist champions_roster_extra.json; die ersten `base_count`
+    Schluessel sind der pokebase-Kader von damals. Gibt (kader, uebernommen)
+    zurueck.
+    """
+    letzte = letzte or {}
+    n = int(((letzte.get("_meta") or {}).get("base_count")) or 0)
+    uebernommen = [k for k in (letzte.get("smogonKeys") or [])[:n]
+                   if k not in base and "baseStats" in (smogon.get(k) or {})]
+    return list(base) + uebernommen, uebernommen
+
+
 STEIN = re.compile(r"^(?P<stamm>.+?)\s*(?P<form>[XYZ])?$")
 
 
@@ -555,10 +589,15 @@ def main():
         return 1
 
     base = kader_aus_slugs(slugs, smogon)
-    if len(base) < 40:
-        print(f"ERROR: only {len(base)} base species parsed — refusing to overwrite",
-              file=sys.stderr)
-        return 1
+    gelesen, uebernommen = len(base), []
+    if ist_auszug(gelesen, _lade(OUT)):
+        base, uebernommen = kader_mit_bestand(base, _lade(OUT), smogon)
+        if not gelesen or len(base) < MINDEST_KADER:
+            print(f"ERROR: only {gelesen} base species parsed — refusing to overwrite",
+                  file=sys.stderr)
+            return 1
+        print(f"::notice::Champions-Kader: pokebase liefert nur {gelesen} Grundformen (Auszug); "
+              f"{len(uebernommen)} aus dem letzten vollstaendigen Stand behalten.")
 
     megas = [m for m in NEW_MEGAS if m in smogon]
     formen = [f for f in EXTRA_FORMEN if f in smogon]
@@ -671,6 +710,10 @@ def main():
                            "nicht auf einen Smogon-Schluessel abbildet, kommen zuletzt.",
             "sources": [POKEBASE, "official M-B Mega coverage", "Smogon (pokemon-showdown)"],
             "base_count": len(base),
+            # SC-79: wie viele davon heute gelesen wurden; der Rest steht aus
+            # dem letzten vollstaendigen Stand (siehe kader_mit_bestand).
+            "base_gelesen": gelesen,
+            "base_uebernommen": len(uebernommen),
             "aus_mega_count": len(aus_mega),
             "mega_count": len(megas),
             "form_count": len(formen),

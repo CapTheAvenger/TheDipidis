@@ -194,3 +194,14 @@ def test_der_waechter_kennt_jeden_erlaubten_eintrag_mit_grund():
     for f, grund in W.DARF_SCHRUMPFEN.items():
         assert f.startswith("data/") and len(grund) > 30, (f, grund)
         assert os.path.exists(os.path.join(WURZEL, f)), f"{f} gibt es nicht mehr — Eintrag streichen"
+
+
+def test_ein_kleineres_letztes_major_ist_kein_schwund(monkeypatch):
+    """SC-77: ab der Mindestzahl des Scrapers ist die Datei vollstaendig, darunter ein Ausfall."""
+    sys.path.insert(0, os.path.join(WURZEL, "scripts"))
+    import schrumpf_waechter as W
+    for n, erlaubt in ((32, True), (31, False), (0, False)):
+        monkeypatch.setattr(W, "_json_aus", lambda basis, f, n=n: {"teams": [{}] * n} if f == W.VR_MAJOR else {})
+        assert bool(W.laufregel("HEAD", W.VR_MAJOR)) is erlaubt, n
+    with open(os.path.join(WURZEL, "backend", "scrapers", "victory_road_major_scraper.py"), encoding="utf-8") as f:
+        assert f"\nMINDEST_TEAMS = {W.VR_MAJOR_MINDEST}\n" in f.read().replace("   #", "\n#").replace("  #", "\n#")

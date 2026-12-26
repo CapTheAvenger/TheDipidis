@@ -100,6 +100,44 @@ class TestLadderSaison:
         namen = [t["name"] for t in d["_meta"]["turniere"]]
         assert "Season M-6" not in namen
 
+    def _grosses_und_kleines(self, turnier_html, plaetze_klein):
+        from bs4 import BeautifulSoup
+        suppe = BeautifulSoup(turnier_html, "html.parser")
+        for i, tab in enumerate(suppe.find_all("table")):
+            for zeile in tab.find_all("tr")[plaetze_klein + 1:]:
+                zeile.decompose()
+            if i and vr.lies_platzierungen(str(suppe.find_all("table")[0])):
+                tab.decompose()
+        klein = str(suppe)
+        kal = _kalender([
+            ("12 Dec 2026", "Kleine Liga", "/klein/"),
+            ("5–6 Dec 2026", "Grosses Regional", "/gross/"),
+            ("1–2 Nov 2026", "Aelteres Regional", "/alt/"),
+            ("5–6 Sep 2026", "Fueller A", "/a/"),
+            ("1–2 Aug 2026", "Fueller B", "/b/"),
+        ])
+        return {vr.KALENDER_URL: kal, "/klein/": klein, "/gross/": turnier_html, "/alt/": turnier_html}
+
+    def test_sc77_ein_kleines_turnier_verdraengt_das_grosse_nicht(self, turnier_html, paste_json, monkeypatch):
+        monkeypatch.setattr(vr, "MINDEST_TEAMS", 15)   # die Probe-Seite traegt 12 Platzierungen
+        seiten = self._grosses_und_kleines(turnier_html, 10)
+        d = vr.baue(heute=date(2026, 12, 15), hole_html=lambda u: seiten[u],
+                    hole_paste_fn=lambda pid: paste_json)
+        assert {t["turnier"] for t in d["teams"]} == {"Kleine Liga", "Grosses Regional"}
+        assert len(d["teams"]) >= vr.MINDEST_TEAMS
+
+    def test_sc77_leerer_kalender_wird_noch_einmal_geholt(self, turnier_html, paste_json):
+        seiten = self._grosses_und_kleines(turnier_html, 10)
+        abrufe = []
+
+        def hole(u):
+            abrufe.append(u)
+            if u == vr.KALENDER_URL and abrufe.count(u) == 1:
+                return "<html><body>gerade nichts</body></html>"
+            return seiten[u]
+        d = vr.baue(heute=date(2026, 12, 15), hole_html=hole, hole_paste_fn=lambda pid: paste_json, pause=0)
+        assert d["teams"] and abrufe.count(vr.KALENDER_URL) == 2
+
 
 # ── 2. Bestand behalten statt rot ────────────────────────────────────
 

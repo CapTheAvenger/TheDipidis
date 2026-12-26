@@ -32,6 +32,7 @@ Aufruf:
 """
 import argparse
 import csv
+import glob
 import json
 import os
 import re
@@ -269,6 +270,34 @@ def schreibe_datei(pfad: str, zeilen: List[Dict]) -> None:
     atomic_write_file(pfad, tu)
 
 
+def namen_angleichen(zeilen: List[Dict], decknamen: Dict[str, str]) -> int:
+    """Geschriebene Turniere auf den heutigen Decknamen bringen (DA-95): sie werden
+    nie neu geholt und truegen sonst den Namen vom Tag des Abrufs."""
+    n = 0
+    for z in zeilen:
+        for slug, name in (('deck_slug', 'deck_archetype'), ('gegner_deck_slug', 'gegner_deck_archetype')):
+            ziel = decknamen.get(z.get(slug) or '')
+            if ziel and z.get(name) != ziel:
+                z[name] = ziel
+                n += 1
+    return n
+
+
+def alle_dateien_angleichen(ordner: str, decknamen) -> int:
+    """Jede Paarungsdatei auf den heutigen Decknamen bringen, auch die alter
+    Formate (DA-95): Labs benennt einen Slug fuer alle Turniere um."""
+    summe = 0
+    for pfad in sorted(glob.glob(os.path.join(ordner, 'major_paarungen_*.csv'))):
+        bestand = lade_datei(pfad)
+        umbenannt = namen_angleichen(bestand, decknamen)
+        if umbenannt:
+            schreibe_datei(pfad, bestand)
+            logger.info("%s: %d Decknamen auf den heutigen Stand gebracht",
+                        os.path.basename(pfad), umbenannt)
+            summe += umbenannt
+    return summe
+
+
 def main() -> int:
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--turnier', default='', help='nur diese Labs-Nummer (z. B. 0083), auch wenn schon da')
@@ -284,6 +313,7 @@ def main() -> int:
         print("::error::labs_paarungen: kein fertiges Major zu %r in player_continuity.csv"
               % (args.turnier or args.meta or 'juengstes Format'))
         return 1
+    alle_dateien_angleichen(DATA, decknamen)
     for tid, datum, meta in wahl:
         pfad = os.path.join(DATA, dateiname(meta))
         bestand = lade_datei(pfad)

@@ -49,12 +49,12 @@ DATA = os.path.join(ROOT, 'data')
 #  set_addition=True) once it lands in the labs CSV.
 TEST_EVENTS = [
     ('0062', '2026-04-25', 'Prague',       'TEF-POR', 'SVI-ASC', False),
-    ('0063', '2026-05-09', 'LA',           'TEF-POR', 'SVI-ASC', False),
+    ('0063', '2026-05-08', 'LA',           'TEF-POR', 'SVI-ASC', False),
     ('0064', '2026-05-16', 'Utrecht',      'TEF-POR', 'SVI-ASC', False),
     ('0065', '2026-05-16', 'Campinas',     'TEF-POR', 'SVI-ASC', False),
     ('0066', '2026-05-23', 'Melbourne',    'TEF-POR', 'SVI-ASC', False),
     # 0067 Lima omitted — Special Event, 485 players, noisy
-    ('0068', '2026-05-30', 'Indianapolis', 'TEF-POR', 'SVI-ASC', False),
+    ('0068', '2026-05-29', 'Indianapolis', 'TEF-POR', 'SVI-ASC', False),
     # Turin — first TEF-CRI major. Not in labs CSV yet (scraper hasn't
     # run), so backtests require --ground-truth docs/turin_final.json
     # to load actuals. TEF-POR → TEF-CRI is a set-addition rotation

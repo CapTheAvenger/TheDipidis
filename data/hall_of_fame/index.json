@@ -1,5 +1,5 @@
 {
- "erzeugt_am": "2026-12-25T07:27:44.036Z",
+ "erzeugt_am": "2026-12-26T12:14:41.279Z",
  "quelle": "tournament_decklists_per_player_* (quelle=papier)",
  "metas": [
   {
@@ -7,7 +7,7 @@
    "datei": "TEF-DLR.json",
    "turniere": 3,
    "von": "2026-11-20",
-   "bis": "2026-12-03",
+   "bis": "2026-12-04",
    "listen": 1489
   },
   {

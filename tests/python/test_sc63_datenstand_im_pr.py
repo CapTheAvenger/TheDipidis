@@ -38,6 +38,30 @@ def test_gegen_ein_echtes_repo(tmp_path):
     assert lauf().returncode == 0
 
 
+def test_wz71_umbenannt_mit_altem_stempel(tmp_path):
+    """SC-78: Datei umbenannt, der neue Name traegt den alten Stand -> rot."""
+    def git(*a):
+        subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", *a], cwd=tmp_path, check=True, capture_output=True)
+    (tmp_path / "data").mkdir()
+    alt, neu = sorted(p.gefuehrte_dateien())[:2]
+    stand = tmp_path / "data" / "data_stand.json"
+    stand.write_text(json.dumps({"dateien": {alt: "2020-01-01T00:00:00+00:00"}}))
+    (tmp_path / "data" / alt).write_text("inhalt der bleibt\n" * 20)
+    git("init", "-q", "-b", "main"); git("add", "-A"); git("commit", "-qm", "a")
+    git("checkout", "-qb", "zweig")
+    git("mv", "data/" + alt, "data/" + neu)
+    stand.write_text(json.dumps({"dateien": {neu: "2020-01-01T00:00:00+00:00"}}))
+    git("commit", "-qam", "b")
+
+    def lauf():
+        return subprocess.run([sys.executable, str(W / "scripts" / "pruefe_data_stand_pr.py"), "main"],
+                              cwd=tmp_path, capture_output=True, text=True)
+    r = lauf()
+    assert r.returncode == 1 and neu in r.stdout, r.stdout + r.stderr
+    stand.write_text(json.dumps({"dateien": {neu: "2999-01-01T00:00:00+00:00"}})); git("commit", "-qam", "c")
+    assert lauf().returncode == 0
+
+
 def test_steht_im_pr_ablauf_mit_ganzer_historie():
     import yaml
     y = yaml.safe_load((W / ".github/workflows/data-consistency.yml").read_text(encoding="utf-8"))

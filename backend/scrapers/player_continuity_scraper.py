@@ -78,18 +78,41 @@ def load_tournaments_index(data_dir: str) -> List[Dict]:
 def load_deck_archetype_map(data_dir: str) -> Dict[str, str]:
     """Map deck_slug → deck_name from labs_tournament_decks.csv so the
     output of this scraper carries the same canonical archetype labels
-    as the existing predictor consumes."""
+    as the existing predictor consumes.
+
+    DA-95 (26.12.2026): labs benennt Decks um. `festival-lead` hiess bis
+    05/2025 "Dipplin", seitdem "Festival Lead"; die Karte nahm den ERSTEN
+    Namen und schrieb 1.407 Zeilen unter dem alten. Es gilt der Name des
+    juengsten Turniers."""
     path = os.path.join(data_dir, "labs_tournament_decks.csv")
     out: Dict[str, str] = {}
+    stand: Dict[str, str] = {}
     if not os.path.exists(path):
         return out
     with open(path, encoding='utf-8-sig') as f:
         for r in csv.DictReader(f):
             slug = (r.get('deck_slug') or '').strip()
             name = (r.get('deck_name') or '').strip()
-            if slug and name and slug not in out:
+            datum = (r.get('tournament_date') or '').strip()
+            if slug and name and (slug not in out or datum > stand[slug]):
                 out[slug] = name
+                stand[slug] = datum
     return out
+
+
+def namen_angleichen(rows: List[Dict], archetype_map: Dict[str, str]) -> int:
+    """Bestandszeilen auf den heutigen Namen ihres Slugs bringen (DA-95).
+
+    Fertige Turniere werden nie neu geholt; ohne diesen Schritt behielten
+    sie den Namen, der am Tag des Abrufs galt. Gibt die Zahl der
+    umbenannten Zeilen zurueck."""
+    n = 0
+    for r in rows:
+        ziel = archetype_map.get((r.get('deck_slug') or '').strip())
+        if ziel and r.get('deck_archetype') != ziel:
+            r['deck_archetype'] = ziel
+            n += 1
+    return n
 
 
 def load_meta_map(data_dir: str) -> Dict[str, str]:
@@ -707,6 +730,13 @@ def main():
                     before - len(target), before, len(target))
 
     if not target:
+        if os.path.exists(out_path):
+            with open(out_path, encoding='utf-8-sig') as f:
+                bestand = list(csv.DictReader(f))
+            umbenannt = namen_angleichen(bestand, archetype_map)
+            if umbenannt:
+                write_output(bestand, out_path)
+                logger.info("%d Bestandszeilen auf den heutigen Decknamen gebracht", umbenannt)
         logger.info("Nothing to do — exit clean.")
         return 0
 
@@ -848,6 +878,9 @@ def main():
             time.sleep(args.delay)
 
     endstand = alle_zeilen()
+    umbenannt = namen_angleichen(endstand, archetype_map)
+    if umbenannt:
+        logger.info("%d Bestandszeilen auf den heutigen Decknamen gebracht", umbenannt)
     write_output(endstand, out_path)
     logger.info("Done — %d rows in %s across %d tournaments",
                 len(endstand), out_path,

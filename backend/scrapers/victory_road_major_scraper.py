@@ -98,6 +98,15 @@ MINDEST_TURNIERE_IM_KALENDER = 5
 MINDEST_PLAETZE_JE_TURNIER = 8
 # So viele Wochenenden zurueck wird gesucht, bis ein Turnier Teams hergibt.
 MAX_WOCHENENDEN = 3
+# SC-77 (26.12.2026): so viele Teams soll die Ansicht mindestens tragen. Das
+# juengste Wochenende war am 25.12. eine Premier Ball League mit 18 Spielern
+# (15 Teams) — sie haette das Regional von Las Vegas (50 Teams) verdraengt, und
+# der Schrumpf-Waechter hielt die Datei fest. Ein kleines Turnier kommt jetzt
+# ZUM letzten grossen dazu, statt es zu ersetzen.
+MINDEST_TEAMS = 32
+# Der Kalender kam am 22.12. einmal leer an und drei Tage spaeter wieder voll.
+KALENDER_VERSUCHE = 3
+KALENDER_PAUSE = 20.0
 
 
 # ── Kalender ─────────────────────────────────────────────────────────
@@ -467,9 +476,16 @@ def _ziehe_wochenende(majors, tiefe, hole_html, hole_paste_fn, turniere, teams) 
 
 
 def baue(tiefe: int = TIEFE_VORGABE, heute: Optional[date] = None,
-         hole_html=safe_fetch_html, hole_paste_fn=hole_paste) -> Dict:
-    kal_html = hole_html(KALENDER_URL)
-    eintraege = lies_kalender(kal_html)
+         hole_html=safe_fetch_html, hole_paste_fn=hole_paste,
+         pause: float = KALENDER_PAUSE) -> Dict:
+    eintraege = []
+    for versuch in range(KALENDER_VERSUCHE):
+        if versuch:
+            logger.warning("Kalender gab nur %d Zeilen her — Versuch %d.", len(eintraege), versuch + 1)
+            time.sleep(pause)
+        eintraege = lies_kalender(hole_html(KALENDER_URL))
+        if len(eintraege) >= MINDEST_TURNIERE_IM_KALENDER:
+            break
     if len(eintraege) < MINDEST_TURNIERE_IM_KALENDER:
         raise RuntimeError(
             "Der Kalender gibt nur %d Zeilen her (erwartet mindestens %d) — "
@@ -484,7 +500,8 @@ def baue(tiefe: int = TIEFE_VORGABE, heute: Optional[date] = None,
     # Gab das juengste Wochenende KEIN Team her (Seite noch leer, Turnier
     # ohne Teamlisten), geht es auf das davor — hoechstens so weit zurueck,
     # wie MAX_WOCHENENDEN sagt. Der Scraper heisst "letztes Major MIT
-    # Teams", nicht "letzter Kalendereintrag".
+    # Teams", nicht "letzter Kalendereintrag". Gab es nur wenige Teams her
+    # (MINDEST_TEAMS), kommt das davor dazu.
     bis = heute or date.today()
     for _versuch in range(MAX_WOCHENENDEN):
         if _versuch:
@@ -492,7 +509,7 @@ def baue(tiefe: int = TIEFE_VORGABE, heute: Optional[date] = None,
             if not majors:
                 break
         _ziehe_wochenende(majors, tiefe, hole_html, hole_paste_fn, turniere, teams)
-        if teams:
+        if len(teams) >= MINDEST_TEAMS:
             break
         bis = min(date.fromisoformat(m["ende"]) for m in majors) - timedelta(days=1)
 

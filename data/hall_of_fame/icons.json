@@ -38,6 +38,10 @@
   "arceus",
   "vulpix"
  ],
+ "Archaludon Dialga": [
+  "archaludon",
+  "dialga"
+ ],
  "Banette Gardevoir": [
   "banette",
   "gardevoir"
@@ -52,6 +56,10 @@
  "Charizard Box": [
   "charizard"
  ],
+ "Charizard Dragapult": [
+  "charizard",
+  "dragapult"
+ ],
  "Charizard Dusknoir": [
   "charizard",
   "dusknoir"
@@ -59,9 +67,23 @@
  "Charizard LZ Box": [
   "charizard"
  ],
+ "Charizard Noctowl": [
+  "charizard",
+  "noctowl"
+ ],
  "Charizard Pidgeot": [
   "charizard",
   "pidgeot"
+ ],
+ "Chien-Pao Noctowl": [
+  "chien-pao",
+  "noctowl"
+ ],
+ "Conkeldurr": [
+  "conkeldurr"
+ ],
+ "Copperajah": [
+  "copperajah"
  ],
  "Darkrai Dusknoir": [
   "darkrai",
@@ -75,6 +97,10 @@
   "dialga",
   "metang"
  ],
+ "Dragapult Charizard": [
+  "dragapult",
+  "charizard"
+ ],
  "Dragapult LZ Box": [
   "dragapult"
  ],
@@ -82,13 +108,24 @@
   "dragapult",
   "pidgeot"
  ],
+ "Entei": [
+  "entei"
+ ],
  "Entei Iron Valiant": [
   "entei",
   "iron-valiant"
  ],
+ "Espathra Froslass": [
+  "espathra",
+  "froslass"
+ ],
  "Espathra Xatu": [
   "espathra",
   "xatu"
+ ],
+ "Farigiraf Crustle": [
+  "farigiraf",
+  "crustle"
  ],
  "Fusion Mew": [
   "mew"
@@ -100,9 +137,25 @@
  "Gardevoir": [
   "gardevoir"
  ],
+ "Gardevoir Jellicent": [
+  "gardevoir",
+  "jellicent"
+ ],
  "Gardevoir Mewtwo": [
   "gardevoir",
   "mewtwo"
+ ],
+ "Gholdengo Dragapult": [
+  "gholdengo",
+  "dragapult"
+ ],
+ "Gholdengo Dudunsparce": [
+  "gholdengo",
+  "dudunsparce"
+ ],
+ "Gholdengo Joltik Box": [
+  "gholdengo",
+  "joltik"
  ],
  "Giratina LZ Box": [
   "giratina"
@@ -114,12 +167,27 @@
  "Goodra LZ Box": [
   "goodra"
  ],
+ "Greninja Lugia": [
+  "greninja",
+  "lugia"
+ ],
+ "Ho-Oh Armarouge": [
+  "armarouge"
+ ],
  "Inteleon Urshifu": [
   "inteleon",
   "urshifu"
  ],
+ "Iron Hands Magneton": [
+  "iron-hands",
+  "magneton"
+ ],
  "Iron Valiant Box": [
   "iron-valiant"
+ ],
+ "Kangaskhan Yanmega": [
+  "kangaskhan-mega",
+  "yanmega"
  ],
  "Klawf": [
   "klawf"
@@ -127,6 +195,10 @@
  "Klawf Cramorant": [
   "klawf",
   "cramorant"
+ ],
+ "Klawf Terapagos": [
+  "klawf",
+  "terapagos"
  ],
  "Lost Box Charizard": [
   "charizard"
@@ -137,9 +209,20 @@
   "lugia",
   "archeops"
  ],
+ "Magmortar": [
+  "magmortar"
+ ],
  "Mew Genesect": [
   "mew",
   "genesect"
+ ],
+ "Milotic Farigiraf": [
+  "milotic",
+  "farigiraf"
+ ],
+ "Miraidon Eelektrik": [
+  "miraidon",
+  "eelektrik"
  ],
  "Miraidon Flaaffy": [
   "miraidon",
@@ -175,6 +258,16 @@
  "Pidgeot Control": [
   "pidgeot"
  ],
+ "Pikachu Regis": [
+  "pikachu"
+ ],
+ "Poison Archaludon": [
+  "archaludon"
+ ],
+ "Raging Bolt Entei": [
+  "raging-bolt",
+  "entei"
+ ],
  "Raging Bolt LZ Box": [
   "raging-bolt"
  ],
@@ -202,9 +295,18 @@
  "Snorlax Stall": [
   "snorlax"
  ],
+ "Terapagos Sylveon": [
+  "terapagos",
+  "sylveon"
+ ],
  "Tinkaton": [
   "tinkaton"
  ],
+ "Toedscruel Ogerpon": [
+  "toedscruel",
+  "ogerpon"
+ ],
+ "United Wings": [],
  "Ursaluna Iron Valiant": [
   "ursaluna",
   "iron-valiant"

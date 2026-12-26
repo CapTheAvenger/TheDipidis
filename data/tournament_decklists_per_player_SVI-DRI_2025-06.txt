@@ -1,0 +1,675 @@
+#decklisten-kompakt 1
+S	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	card_name	card_identifier	set_code	set_number	count	type	is_ace_spec	quelle	spielerzahl	druck_quelle	scraped_at
+K	card_name	card_identifier	set_code	set_number	type	is_ace_spec	druck_quelle
+D	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	quelle	spielerzahl	scraped_at
+k	Ralts	SVI 84	SVI	84	Basic	No	seite
+k	Kirlia	SVI 85	SVI	85	Stage 1	No	seite
+k	Gardevoir ex	SVI 86	SVI	86	Stage 2	No	seite
+k	Munkidori	TWM 95	TWM	95	Basic	No	seite
+k	Scream Tail	PAR 86	PAR	86	Basic	No	seite
+k	Lillie's Clefairy ex	JTG 56	JTG	56	Basic	No	seite
+k	Mew ex	MEW 151	MEW	151	Basic	No	seite
+k	Fezandipiti ex	SFA 38	SFA	38	Basic	No	seite
+k	Professor's Research	JTG 155	JTG	155	Supporter	No	seite
+k	Iono	PAL 185	PAL	185	Supporter	No	seite
+k	Arven	OBF 186	OBF	186	Supporter	No	seite
+k	Boss's Orders	PAL 172	PAL	172	Supporter	No	seite
+k	Ultra Ball	SVI 196	SVI	196	Item	No	seite
+k	Earthen Vessel	PAR 163	PAR	163	Item	No	seite
+k	Nest Ball	SVI 181	SVI	181	Item	No	seite
+k	Rare Candy	SVI 191	SVI	191	Item	No	seite
+k	Night Stretcher	SFA 61	SFA	61	Item	No	seite
+k	Super Rod	PAL 188	PAL	188	Item	No	seite
+k	Counter Catcher	PAR 160	PAR	160	Item	No	seite
+k	Energy Switch	SVI 173	SVI	173	Item	No	seite
+k	Secret Box	TWM 163	TWM	163	Item	Yes	seite
+k	Technical Machine: Evolution	PAR 178	PAR	178	Tool	No	seite
+k	Technical Machine: Turbo Energize	PAR 179	PAR	179	Tool	No	seite
+k	Bravery Charm	PAL 173	PAL	173	Tool	No	seite
+k	Artazon	PAL 171	PAL	171	Stadium	No	seite
+k	Psychic Energy	SVE 5	SVE	5	Basic Energy	No	seite
+k	Darkness Energy	SVE 7	SVE	7	Basic Energy	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	1	Isaiah Bradner	Gardevoir	18497				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:4 4:1 5:1 6:1 7:1 8:4 9:4 10:2 11:1 12:4 13:3 14:2 15:2 16:2 17:1 18:1 19:1 20:1 21:2 22:1 23:1 24:2 25:7 26:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	26	Rahul Reddy	Gardevoir	18497				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:4 4:1 5:1 6:1 7:1 8:4 9:4 10:2 11:1 12:4 13:3 14:2 15:2 16:2 17:1 18:1 19:1 20:1 21:2 22:1 23:1 24:2 25:7 26:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	31	Henry Chao	Gardevoir	18497				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:4 4:1 5:1 6:1 7:1 8:4 9:4 10:2 11:1 12:4 13:3 14:2 15:2 16:2 17:1 18:1 19:1 20:1 21:2 22:1 23:1 24:2 25:7 26:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	41	Lucas Xing	Gardevoir	18497				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:4 4:1 5:1 6:1 7:1 8:4 9:4 10:2 11:1 12:4 13:3 14:2 15:2 16:2 17:1 18:1 19:1 20:1 21:2 22:1 23:1 24:2 25:7 26:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	173	Michael Davidson	Gardevoir	18497				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:4 4:1 5:1 6:1 7:1 8:4 9:4 10:2 11:1 12:4 13:3 14:2 15:2 16:2 17:1 18:1 19:1 20:1 21:2 22:1 23:1 24:2 25:7 26:4
+k	Shaymin	DRI 10	DRI	10	Basic	No	seite
+k	Drifloon	SVI 89	SVI	89	Basic	No	seite
+k	Budew	PRE 4	PRE	4	Basic	No	seite
+k	Buddy-Buddy Poffin	TEF 144	TEF	144	Item	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	2	Riley McKay	Gardevoir	18498				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 5:1 7:1 27:1 28:1 29:1 4:1 8:4 9:4 10:2 12:4 13:3 14:2 18:2 16:2 30:1 17:1 20:1 15:1 21:3 23:2 24:2 25:7 26:3
+k	Dreepy	TWM 128	TWM	128	Basic	No	seite
+k	Drakloak	TWM 129	TWM	129	Stage 1	No	seite
+k	Dragapult ex	TWM 130	TWM	130	Stage 2	No	seite
+k	Bloodmoon Ursaluna ex	TWM 141	TWM	141	Basic	No	seite
+k	Latias ex	SSP 76	SSP	76	Basic	No	seite
+k	Hawlucha	SVI 118	SVI	118	Basic	No	seite
+k	Maractus	JTG 8	JTG	8	Basic	No	seite
+k	Brock's Scouting	JTG 146	JTG	146	Supporter	No	seite
+k	Professor Turo's Scenario	PAR 171	PAR	171	Supporter	No	seite
+k	Jamming Tower	TWM 153	TWM	153	Stadium	No	seite
+k	Luminous Energy	PAL 191	PAL	191	Special Energy	No	seite
+k	Fire Energy	SVE 2	SVE	2	Basic Energy	No	seite
+k	Neo Upper Energy	TEF 162	TEF	162	Special Energy	Yes	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	3	Tord Reklev	Dragapult	18499				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 3:2 29:2 34:1 35:1 7:1 36:1 37:1 8:4 9:4 11:4 38:3 39:2 30:4 12:4 18:3 16:2 40:1 41:4 42:2 25:2 43:1
+k	Cleffa	OBF 80	OBF	80	Basic	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	4	Greg Minklei	Gardevoir	17678				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 5:1 7:1 4:1 28:1 29:1 44:1 8:4 9:4 14:4 12:4 16:4 13:3 15:3 18:2 20:1 23:3 24:2 25:7 26:3
+k	Toedscool	PAR 16	PAR	16	Basic	No	seite
+k	Toedscool	SCR 17	SCR	17	Basic	No	seite
+k	Toedscruel ex	OBF 22	OBF	22	Stage 1	No	seite
+k	Toedscruel	PAR 17	PAR	17	Stage 1	No	seite
+k	Teal Mask Ogerpon ex	TWM 25	TWM	25	Basic	No	seite
+k	Iron Leaves ex	TEF 25	TEF	25	Basic	No	seite
+k	Squawkabilly ex	PAL 169	PAL	169	Basic	No	seite
+k	Bug Catching Set	TWM 143	TWM	143	Item	No	seite
+k	Prime Catcher	TEF 157	TEF	157	Item	Yes	seite
+k	Area Zero Underdepths	SCR 131	SCR	131	Stadium	No	seite
+k	Grass Energy	SVE 1	SVE	1	Basic Energy	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	5	Ray Chen	Toedscruel Ogerpon	18500				papier		2026-12-26T14:16:38.458757+00:00	45:3 46:1 47:3 48:1 49:4 50:1 51:1 35:1 7:1 6:1 29:1 8:4 9:3 11:3 52:4 14:4 19:4 12:2 17:2 53:1 54:3 55:12
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	225	Sam Sullivan	Toedscruel Ogerpon	18500				papier		2026-12-26T14:16:38.458757+00:00	45:3 46:1 47:3 48:1 49:4 50:1 51:1 35:1 7:1 6:1 29:1 8:4 9:3 11:3 52:4 14:4 19:4 12:2 17:2 53:1 54:3 55:12
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	357	Elliot Gantner	Toedscruel Ogerpon	18500				papier		2026-12-26T14:16:38.458757+00:00	45:3 46:1 47:3 48:1 49:4 50:1 51:1 35:1 7:1 6:1 29:1 8:4 9:3 11:3 52:4 14:4 19:4 12:2 17:2 53:1 54:3 55:12
+k	Marnie's Impidimp	DRI 134	DRI	134	Basic	No	seite
+k	Marnie's Morgrem	DRI 135	DRI	135	Stage 1	No	seite
+k	Marnie's Grimmsnarl ex	DRI 136	DRI	136	Stage 2	No	seite
+k	Snorunt	TWM 51	TWM	51	Basic	No	seite
+k	Froslass	TWM 53	TWM	53	Stage 1	No	seite
+k	Energy Search	SVI 172	SVI	172	Item	No	seite
+k	Pokégear 3.0	SVI 186	SVI	186	Item	No	seite
+k	Technical Machine: Devolution	PAR 177	PAR	177	Tool	No	seite
+k	Rescue Board	TEF 159	TEF	159	Tool	No	seite
+k	Spikemuth Gym	DRI 169	DRI	169	Stadium	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	6	Piper Lepine	Grimmsnarl Froslass	18501				papier		2026-12-26T14:16:38.458757+00:00	56:3 57:2 58:2 3:3 59:2 60:2 29:1 27:1 10:4 9:4 8:3 11:2 30:2 14:2 15:2 18:2 16:2 17:1 61:1 12:1 62:1 20:1 21:2 63:1 64:1 65:3 24:1 26:8
+k	N's Zorua	JTG 97	JTG	97	Basic	No	seite
+k	N's Zoroark ex	JTG 98	JTG	98	Stage 1	No	seite
+k	N's Reshiram	JTG 116	JTG	116	Basic	No	seite
+k	N's Darumaka	JTG 26	JTG	26	Basic	No	seite
+k	N's Darmanitan	JTG 27	JTG	27	Stage 1	No	seite
+k	Cyrano	SSP 170	SSP	170	Supporter	No	seite
+k	Ciphermaniac's Codebreaking	TEF 145	TEF	145	Supporter	No	seite
+k	Black Belt's Training	JTG 143	JTG	143	Supporter	No	seite
+k	N's PP Up	JTG 153	JTG	153	Item	No	seite
+k	Pal Pad	SVI 182	SVI	182	Item	No	seite
+k	Rigid Band	MEW 165	MEW	165	Tool	No	seite
+k	Defiance Band	SVI 169	SVI	169	Tool	No	seite
+k	N's Castle	JTG 152	JTG	152	Stadium	No	seite
+k	Reversal Energy	PAL 192	PAL	192	Special Energy	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	7	Cameron Shenoy	N's Zoroark	18502				papier		2026-12-26T14:16:38.458757+00:00	66:4 67:4 68:2 3:2 69:1 70:1 34:1 7:1 44:1 71:4 9:3 11:2 39:2 72:2 73:1 30:4 74:3 18:2 16:2 19:1 75:1 20:1 76:2 77:1 63:1 24:2 78:2 26:6 79:1
+k	Duskull	PRE 35	PRE	35	Basic	No	seite
+k	Dusclops	PRE 36	PRE	36	Stage 1	No	seite
+k	Team Rocket's Watchtower	DRI 180	DRI	180	Stadium	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	8	Rosh Patel	Dragapult	18503				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 29:2 80:1 81:1 36:1 3:1 7:1 34:1 35:1 9:4 8:3 38:3 11:3 39:2 30:4 12:3 18:3 16:2 14:2 82:2 40:1 41:3 42:2 25:2 43:1
+k	Dusknoir	PRE 37	PRE	37	Stage 2	No	seite
+k	Jacq	SVI 175	SVI	175	Supporter	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	9	Bodhi Robinson	Dragapult Dusknoir	18504				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 80:2 81:2 83:1 29:2 27:1 3:1 36:1 35:1 34:1 7:1 8:4 9:4 11:3 84:2 12:4 30:4 16:3 18:3 14:2 41:3 25:2 42:2 43:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	19	Noah Sakadjian	Dragapult Dusknoir	18504				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 80:2 81:2 83:1 29:2 27:1 3:1 36:1 35:1 34:1 7:1 8:4 9:4 11:3 84:2 12:4 30:4 16:3 18:3 14:2 41:3 25:2 42:2 43:1
+k	Charmander	PAF 7	PAF	7	Basic	No	seite
+k	Charmeleon	MEW 5	MEW	5	Stage 1	No	seite
+k	Charizard ex	OBF 125	OBF	125	Stage 2	No	seite
+k	Unfair Stamp	TWM 165	TWM	165	Item	Yes	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	10	Ryan Antonucci	Dragapult Charizard	18505				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 86:1 87:2 7:1 29:1 3:1 36:1 10:4 9:4 11:3 8:2 30:4 12:4 15:2 18:2 88:1 17:1 16:1 14:1 21:1 64:1 40:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	12	Makani Tran	Dragapult Charizard	18505				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 86:1 87:2 7:1 29:1 3:1 36:1 10:4 9:4 11:3 8:2 30:4 12:4 15:2 18:2 88:1 17:1 16:1 14:1 21:1 64:1 40:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	22	Aarni Karjala	Dragapult Charizard	18505				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 86:1 87:2 7:1 29:1 3:1 36:1 10:4 9:4 11:3 8:2 30:4 12:4 15:2 18:2 88:1 17:1 16:1 14:1 21:1 64:1 40:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	33	Ben Clark	Dragapult Charizard	18505				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 86:1 87:2 7:1 29:1 3:1 36:1 10:4 9:4 11:3 8:2 30:4 12:4 15:2 18:2 88:1 17:1 16:1 14:1 21:1 64:1 40:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	88	Nicolas Darge	Dragapult Charizard	18505				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 86:1 87:2 7:1 29:1 3:1 36:1 10:4 9:4 11:3 8:2 30:4 12:4 15:2 18:2 88:1 17:1 16:1 14:1 21:1 64:1 40:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	100	Jackson Ford	Dragapult Charizard	18505				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 86:1 87:2 7:1 29:1 3:1 36:1 10:4 9:4 11:3 8:2 30:4 12:4 15:2 18:2 88:1 17:1 16:1 14:1 21:1 64:1 40:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	125	Rowan Stavenow	Dragapult Charizard	18505				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 86:1 87:2 7:1 29:1 3:1 36:1 10:4 9:4 11:3 8:2 30:4 12:4 15:2 18:2 88:1 17:1 16:1 14:1 21:1 64:1 40:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	170	Felipe Bastias	Dragapult Charizard	18505				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 86:1 87:2 7:1 29:1 3:1 36:1 10:4 9:4 11:3 8:2 30:4 12:4 15:2 18:2 88:1 17:1 16:1 14:1 21:1 64:1 40:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	196	Asher Johnson	Dragapult Charizard	18505				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 86:1 87:2 7:1 29:1 3:1 36:1 10:4 9:4 11:3 8:2 30:4 12:4 15:2 18:2 88:1 17:1 16:1 14:1 21:1 64:1 40:1 42:5 41:4
+k	Switch	SVI 194	SVI	194	Item	No	seite
+k	Luxurious Cape	PAR 166	PAR	166	Tool	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	11	Jon Eng	Dragapult Dusknoir	18506				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 80:2 81:2 83:1 29:2 34:1 36:1 7:1 3:1 9:4 8:4 11:2 84:1 10:1 16:4 12:4 30:4 18:3 89:1 14:1 90:1 64:1 41:3 25:2 42:1 43:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	21	Andrew Hedrick	Dragapult Dusknoir	18506				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 80:2 81:2 83:1 29:2 34:1 36:1 7:1 3:1 9:4 8:4 11:2 84:1 10:1 16:4 12:4 30:4 18:3 89:1 14:1 90:1 64:1 41:3 25:2 42:1 43:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	28	Abaan Ahmed	Dragapult Dusknoir	18506				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 80:2 81:2 83:1 29:2 34:1 36:1 7:1 3:1 9:4 8:4 11:2 84:1 10:1 16:4 12:4 30:4 18:3 89:1 14:1 90:1 64:1 41:3 25:2 42:1 43:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	32	Benny Billinger	Dragapult Dusknoir	18506				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 80:2 81:2 83:1 29:2 34:1 36:1 7:1 3:1 9:4 8:4 11:2 84:1 10:1 16:4 12:4 30:4 18:3 89:1 14:1 90:1 64:1 41:3 25:2 42:1 43:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	72	Evan Pavelski	Dragapult Dusknoir	18506				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 80:2 81:2 83:1 29:2 34:1 36:1 7:1 3:1 9:4 8:4 11:2 84:1 10:1 16:4 12:4 30:4 18:3 89:1 14:1 90:1 64:1 41:3 25:2 42:1 43:1
+k	Hoothoot	SCR 114	SCR	114	Basic	No	seite
+k	Noctowl	SCR 115	SCR	115	Stage 1	No	seite
+k	Eevee	SSP 143	SSP	143	Basic	No	seite
+k	Eevee	MEW 133	MEW	133	Basic	No	seite
+k	Flareon ex	PRE 14	PRE	14	Stage 1	No	seite
+k	Sylveon ex	SSP 86	SSP	86	Stage 1	No	seite
+k	Leafeon ex	PRE 6	PRE	6	Stage 1	No	seite
+k	Fan Rotom	SCR 118	SCR	118	Basic	No	seite
+k	Eevee ex	PRE 75	PRE	75	Basic	No	seite
+k	Terapagos ex	SCR 128	SCR	128	Basic	No	seite
+k	Crispin	SCR 133	SCR	133	Supporter	No	seite
+k	Briar	SCR 132	SCR	132	Supporter	No	seite
+k	Tera Orb	SSP 189	SSP	189	Item	No	seite
+k	Sparkling Crystal	SCR 142	SCR	142	Tool	Yes	seite
+k	Gravity Mountain	SSP 177	SSP	177	Stadium	No	seite
+k	Water Energy	SVE 3	SVE	3	Basic Energy	No	seite
+k	Lightning Energy	SVE 4	SVE	4	Basic Energy	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	13	Nathan Ginsburg	Flareon Noctowl	18507				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 93:1 94:1 95:2 96:1 97:1 98:2 99:1 6:1 7:1 35:1 5:1 100:1 101:3 9:2 11:2 39:1 71:1 102:1 14:4 12:3 30:2 16:2 17:1 103:1 89:1 18:1 104:1 54:2 105:1 42:2 106:2 107:2 25:2 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	85	Sanjay Sundararajan	Flareon Noctowl	18507				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 93:1 94:1 95:2 96:1 97:1 98:2 99:1 6:1 7:1 35:1 5:1 100:1 101:3 9:2 11:2 39:1 71:1 102:1 14:4 12:3 30:2 16:2 17:1 103:1 89:1 18:1 104:1 54:2 105:1 42:2 106:2 107:2 25:2 55:1
+k	Chi-Yu	PAR 29	PAR	29	Basic	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	14	Pedro Turra	Dragapult Charizard	18508				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 86:1 87:2 3:1 7:1 29:1 108:1 10:4 9:4 11:3 8:2 30:4 12:4 15:2 18:2 88:1 17:1 14:1 16:1 64:1 21:1 40:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	365	Charlie Kerr	Dragapult Charizard	18508				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 86:1 87:2 3:1 7:1 29:1 108:1 10:4 9:4 11:3 8:2 30:4 12:4 15:2 18:2 88:1 17:1 14:1 16:1 64:1 21:1 40:1 42:5 41:4
+k	Hoothoot	PRE 77	PRE	77	Basic	No	seite
+k	Raging Bolt ex	TEF 123	TEF	123	Basic	No	seite
+k	Raging Bolt	SCR 111	SCR	111	Basic	No	seite
+k	Ditto	MEW 132	MEW	132	Basic	No	seite
+k	Slither Wing	PAR 107	PAR	107	Basic	No	seite
+k	Professor Sada's Vitality	PAR 170	PAR	170	Supporter	No	seite
+k	Fighting Energy	SVE 6	SVE	6	Basic Energy	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	15	Yerco Valencia	Raging Bolt Ogerpon	18509				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 98:2 110:2 111:1 35:1 6:1 7:1 34:1 112:1 113:1 114:4 101:2 11:1 9:1 14:4 12:4 13:3 16:3 53:1 19:1 54:3 40:1 55:6 115:3 107:3
+k	Energy Retrieval	SVI 171	SVI	171	Item	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	16	Vincent Owen	Raging Bolt Ogerpon	18510				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 49:3 98:2 110:2 112:1 6:1 7:1 51:1 35:1 113:1 111:1 114:4 101:2 9:1 39:1 11:1 14:4 13:3 12:3 16:2 53:1 75:1 116:1 23:1 54:2 40:1 55:6 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	17	Stéphane Ivanoff	Dragapult Zoroark	18511				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 66:2 67:2 3:2 29:1 7:1 27:1 36:1 68:1 9:4 10:4 11:3 39:2 84:1 30:4 12:2 18:2 16:2 14:1 13:1 74:1 19:1 64:1 104:1 21:1 24:1 41:3 26:2 25:1 42:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	18	David Walerian Rzepka	Dragapult	18512				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 29:2 34:1 7:1 36:1 3:1 35:1 27:1 8:4 9:4 38:4 11:4 39:2 12:4 30:4 18:2 17:1 14:1 40:2 82:1 41:3 42:2 25:2 43:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	20	Justin Newdorf	Dragapult Dusknoir	18513				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 80:3 81:2 83:1 29:2 3:1 36:1 34:1 7:1 9:4 10:2 8:2 84:2 11:2 30:4 12:4 16:3 18:3 89:1 88:1 90:1 64:1 41:3 25:2 42:2
+k	Exp. Share	SVI 174	SVI	174	Tool	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	23	Dominic Viola	Dragapult Dusknoir	18514				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 80:2 81:2 83:1 29:2 36:1 7:1 3:1 34:1 9:4 10:2 8:2 11:2 84:2 30:4 12:4 18:3 17:1 16:1 89:1 88:1 64:1 117:1 90:1 24:1 41:4 42:2 25:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	24	Fabrizio Inga Silva	Raging Bolt Ogerpon	18515				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 49:3 110:2 98:2 111:1 35:1 7:1 113:1 6:1 50:1 112:1 114:4 101:2 9:1 11:1 12:4 14:4 13:3 16:3 19:1 53:1 54:3 40:1 55:6 115:3 107:3
+k	Koraidon	SSP 116	SSP	116	Basic	No	seite
+k	Judge	DRI 167	DRI	167	Supporter	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	25	Kiel Reid	Raging Bolt Ogerpon	18516				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 110:3 49:3 98:2 50:1 51:1 112:1 118:1 113:1 111:1 7:1 35:1 114:4 101:2 11:1 119:1 14:4 13:3 12:3 16:2 19:1 53:1 116:1 54:2 40:1 55:6 107:3 115:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	27	Ryuki Okada	Dragapult	18517				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 3:2 29:2 37:1 36:1 35:1 7:1 34:1 27:1 9:4 8:4 11:3 38:3 39:2 30:4 12:4 18:3 16:2 40:1 41:4 42:2 25:2 43:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	102	Keito Arai	Dragapult	18517				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 3:2 29:2 37:1 36:1 35:1 7:1 34:1 27:1 9:4 8:4 11:3 38:3 39:2 30:4 12:4 18:3 16:2 40:1 41:4 42:2 25:2 43:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	29	Maia Melban	Gardevoir	18518				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 5:1 6:1 7:1 27:1 28:1 4:1 8:4 9:4 10:2 12:4 13:3 14:2 16:2 15:2 18:2 17:1 30:1 20:1 21:2 23:2 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	38	Calvin Connor	Gardevoir	18518				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 5:1 6:1 7:1 27:1 28:1 4:1 8:4 9:4 10:2 12:4 13:3 14:2 16:2 15:2 18:2 17:1 30:1 20:1 21:2 23:2 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	190	Justin Lambert	Gardevoir	18518				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 5:1 6:1 7:1 27:1 28:1 4:1 8:4 9:4 10:2 12:4 13:3 14:2 16:2 15:2 18:2 17:1 30:1 20:1 21:2 23:2 24:2 25:7 26:3
+k	Snorunt	PAR 37	PAR	37	Basic	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	30	Tim Franklin	Grimmsnarl Froslass	18519				papier		2026-12-26T14:16:38.458757+00:00	56:3 57:2 58:2 3:3 120:2 60:2 7:1 29:1 27:1 8:4 9:4 10:3 11:3 16:3 14:3 15:2 18:2 20:1 17:1 30:1 12:1 21:2 64:1 63:1 65:3 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	84	Charlie Lockyer	Grimmsnarl Froslass	18519				papier		2026-12-26T14:16:38.458757+00:00	56:3 57:2 58:2 3:3 120:2 60:2 7:1 29:1 27:1 8:4 9:4 10:3 11:3 16:3 14:3 15:2 18:2 20:1 17:1 30:1 12:1 21:2 64:1 63:1 65:3 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	99	Ian Robb	Grimmsnarl Froslass	18519				papier		2026-12-26T14:16:38.458757+00:00	56:3 57:2 58:2 3:3 120:2 60:2 7:1 29:1 27:1 8:4 9:4 10:3 11:3 16:3 14:3 15:2 18:2 20:1 17:1 30:1 12:1 21:2 64:1 63:1 65:3 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	113	Michael Bio	Grimmsnarl Froslass	18519				papier		2026-12-26T14:16:38.458757+00:00	56:3 57:2 58:2 3:3 120:2 60:2 7:1 29:1 27:1 8:4 9:4 10:3 11:3 16:3 14:3 15:2 18:2 20:1 17:1 30:1 12:1 21:2 64:1 63:1 65:3 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	115	Aaron Friedman	Grimmsnarl Froslass	18519				papier		2026-12-26T14:16:38.458757+00:00	56:3 57:2 58:2 3:3 120:2 60:2 7:1 29:1 27:1 8:4 9:4 10:3 11:3 16:3 14:3 15:2 18:2 20:1 17:1 30:1 12:1 21:2 64:1 63:1 65:3 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	193	João Pedro Medeiros Zambrano	Grimmsnarl Froslass	18519				papier		2026-12-26T14:16:38.458757+00:00	56:3 57:2 58:2 3:3 120:2 60:2 7:1 29:1 27:1 8:4 9:4 10:3 11:3 16:3 14:3 15:2 18:2 20:1 17:1 30:1 12:1 21:2 64:1 63:1 65:3 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	321	Isaiah Cheville	Grimmsnarl Froslass	18519				papier		2026-12-26T14:16:38.458757+00:00	56:3 57:2 58:2 3:3 120:2 60:2 7:1 29:1 27:1 8:4 9:4 10:3 11:3 16:3 14:3 15:2 18:2 20:1 17:1 30:1 12:1 21:2 64:1 63:1 65:3 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	34	Sam Tran	Dragapult Dusknoir	18520				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 80:2 81:2 83:1 29:2 34:1 36:1 7:1 3:1 27:1 9:4 84:2 10:2 11:2 8:2 12:4 30:4 16:3 18:2 88:1 89:1 13:1 64:1 24:1 41:3 42:2 25:2
+k	Cornerstone Mask Ogerpon ex	TWM 112	TWM	112	Basic	No	seite
+k	Wellspring Mask Ogerpon ex	TWM 64	TWM	64	Basic	No	seite
+k	Iron Bundle	PAR 56	PAR	56	Basic	No	seite
+k	Penny	SVI 183	SVI	183	Supporter	No	seite
+k	Ogre's Mask	TWM 159	TWM	159	Item	No	seite
+k	Legacy Energy	TWM 167	TWM	167	Special Energy	Yes	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	35	Matthew Hubbard	Basic Box	18521				papier		2026-12-26T14:16:38.458757+00:00	49:3 121:2 122:2 5:2 7:1 35:1 51:1 6:1 123:1 34:1 11:3 8:3 9:3 124:1 19:4 14:4 13:3 12:3 16:2 103:2 125:2 23:2 55:8 41:3 126:1 25:1
+k	Pidgey	OBF 162	OBF	162	Basic	No	seite
+k	Pidgeot ex	OBF 164	OBF	164	Stage 2	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	36	Nathan Hargreaves	Flareon Noctowl	18522				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 93:1 94:1 95:2 96:1 97:1 98:2 127:1 128:1 7:1 35:1 5:1 99:1 100:1 101:2 11:2 9:2 71:1 102:1 39:1 14:4 12:3 30:2 18:2 17:1 89:1 15:1 103:1 16:1 104:1 54:2 42:2 106:2 107:2 25:2 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	37	Konsta Kallama	Gardevoir	18523				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:2 28:1 4:1 5:1 6:1 7:1 27:1 9:4 8:3 10:2 12:4 16:4 14:3 13:3 15:2 18:2 20:1 30:1 23:3 21:2 24:2 25:7 26:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	211	Juho Kallama	Gardevoir	18523				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:2 28:1 4:1 5:1 6:1 7:1 27:1 9:4 8:3 10:2 12:4 16:4 14:3 13:3 15:2 18:2 20:1 30:1 23:3 21:2 24:2 25:7 26:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	39	James Cox	Dragapult Dusknoir	18524				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 80:2 81:2 83:1 29:2 36:1 3:1 7:1 34:1 9:4 8:4 10:2 11:2 12:4 30:4 18:3 16:3 89:1 88:1 90:1 64:1 41:4 25:2 42:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	40	Owyn Kamerman	Raging Bolt Ogerpon	18525				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 110:3 49:3 98:2 111:1 113:1 7:1 6:1 35:1 112:1 50:1 51:1 114:4 101:2 11:2 119:1 14:4 12:4 13:3 16:2 116:1 53:1 54:2 40:1 55:5 115:3 107:3
+k	Klefki	SVI 96	SVI	96	Basic	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	42	Kaiwen Cabbabe	Gardevoir	18526				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 44:1 4:1 28:1 5:1 7:1 129:1 8:4 9:4 10:1 12:4 13:3 18:2 15:2 14:2 16:2 20:1 17:1 30:1 23:3 21:2 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	124	Brent Tonisson	Gardevoir	18526				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 44:1 4:1 28:1 5:1 7:1 129:1 8:4 9:4 10:1 12:4 13:3 18:2 15:2 14:2 16:2 20:1 17:1 30:1 23:3 21:2 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	43	Shinnosuke Sato	Grimmsnarl Froslass	18527				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 57:2 58:3 120:2 60:2 27:1 29:1 44:1 10:4 9:4 8:3 11:2 30:2 16:2 18:2 15:2 20:1 12:1 17:1 21:1 63:1 64:1 77:1 24:2 65:2 26:9
+k	Gimmighoul	SSP 97	SSP	97	Basic	No	seite
+k	Gholdengo ex	PAR 139	PAR	139	Stage 1	No	seite
+k	Superior Energy Retrieval	PAL 189	PAL	189	Item	No	seite
+k	Team Rocket's Venture Bomb	DRI 179	DRI	179	Item	No	seite
+k	Energy Search Pro	SSP 176	SSP	176	Item	Yes	seite
+k	Metal Energy	SVE 8	SVE	8	Basic Energy	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	44	Grant Shen	Gholdengo Dragapult	18528				papier		2026-12-26T14:16:38.458757+00:00	130:4 131:4 31:2 32:2 33:1 7:1 3:1 10:4 72:3 11:2 9:1 39:1 132:4 30:4 16:2 62:2 14:1 13:1 18:1 89:1 12:1 133:1 134:1 21:2 24:1 40:1 135:3 26:2 42:1 106:1 25:1 115:1 55:1 107:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	329	Frank Mintmire	Gholdengo Dragapult	18528				papier		2026-12-26T14:16:38.458757+00:00	130:4 131:4 31:2 32:2 33:1 7:1 3:1 10:4 72:3 11:2 9:1 39:1 132:4 30:4 16:2 62:2 14:1 13:1 18:1 89:1 12:1 133:1 134:1 21:2 24:1 40:1 135:3 26:2 42:1 106:1 25:1 115:1 55:1 107:1
+k	Kieran	TWM 154	TWM	154	Supporter	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	45	Benjamin Menzner	Flareon Noctowl	18529				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 94:1 93:1 96:2 95:2 97:1 98:2 5:1 7:1 99:1 6:1 100:1 35:1 101:3 9:2 11:2 136:1 102:1 39:1 71:1 14:4 12:3 16:2 30:1 103:1 17:1 89:1 18:1 104:1 54:2 25:2 107:2 106:2 42:2 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	46	Lance Bradshaw	Raging Bolt Ogerpon	18530				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 49:3 110:2 111:2 98:2 112:1 113:1 35:1 6:1 7:1 114:4 101:2 119:1 11:1 12:4 14:4 13:3 16:2 116:1 19:1 53:1 54:3 40:1 55:6 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	47	Josh Lamb	Dragapult Dusknoir	18531				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 80:2 81:2 83:1 29:2 7:1 34:1 36:1 3:1 27:1 9:4 8:2 10:2 11:2 84:2 38:2 30:4 18:3 12:3 16:2 14:1 89:1 88:1 64:1 40:1 41:3 25:2 42:2
+k	Pecharunt ex	SFA 39	SFA	39	Basic	No	seite
+k	Janine's Secret Art	PRE 112	PRE	112	Supporter	No	seite
+k	Picnic Basket	SVI 184	SVI	184	Item	No	seite
+k	Binding Mochi	PRE 95	PRE	95	Tool	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	48	Marco Cifuentes Meta	N's Zoroark	18532				papier		2026-12-26T14:16:38.458757+00:00	66:4 67:4 3:2 68:2 44:1 34:1 137:1 7:1 10:4 9:3 138:2 11:2 39:1 14:4 30:3 18:2 17:2 19:2 12:1 13:1 139:1 133:1 75:1 88:1 21:2 140:1 78:2 82:1 26:7
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	93	Vinícius Fernandez	N's Zoroark	18532				papier		2026-12-26T14:16:38.458757+00:00	66:4 67:4 3:2 68:2 44:1 34:1 137:1 7:1 10:4 9:3 138:2 11:2 39:1 14:4 30:3 18:2 17:2 19:2 12:1 13:1 139:1 133:1 75:1 88:1 21:2 140:1 78:2 82:1 26:7
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	49	Bradley Curcio	Raging Bolt Ogerpon	18533				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 110:2 98:2 111:1 50:1 7:1 34:1 6:1 35:1 113:1 112:1 114:4 101:2 119:2 11:1 14:4 13:3 12:3 16:2 18:1 116:1 53:1 54:2 40:1 55:6 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	50	Keaton Gill	Dragapult	18123				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 29:2 35:1 34:1 3:1 36:1 7:1 123:1 11:4 8:4 9:4 39:2 38:2 84:1 30:4 12:4 18:3 16:1 14:1 40:2 41:4 42:2 25:2 43:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	51	Jesse Spencer	Gardevoir	18534				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 4:1 28:1 5:1 27:1 7:1 6:1 8:4 9:4 10:2 12:4 13:3 18:2 14:2 16:2 15:1 30:1 20:1 17:1 23:3 21:2 24:2 25:7 26:3
+k	Tatsugiri	TWM 131	TWM	131	Basic	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	52	Isaiah Williams	Grimmsnarl Froslass	18535				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 58:2 59:1 120:1 60:2 57:2 37:2 29:1 141:1 9:4 10:4 8:3 11:1 18:4 16:2 30:2 20:1 14:1 17:1 13:1 12:1 15:1 64:1 23:1 63:1 21:1 24:2 65:1 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	53	Sky DelaCruz	Flareon Noctowl	18536				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 94:1 93:1 95:2 96:2 97:1 98:2 99:1 100:1 5:1 35:1 6:1 7:1 101:3 9:2 11:2 71:1 102:1 39:1 14:4 12:3 30:2 16:2 103:1 17:1 18:1 89:1 104:1 54:2 42:2 25:2 106:2 107:2 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	171	William Azevedo	Flareon Noctowl	18536				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 94:1 93:1 95:2 96:2 97:1 98:2 99:1 100:1 5:1 35:1 6:1 7:1 101:3 9:2 11:2 71:1 102:1 39:1 14:4 12:3 30:2 16:2 103:1 17:1 18:1 89:1 104:1 54:2 42:2 25:2 106:2 107:2 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	236	Pedro Pertusi	Flareon Noctowl	18536				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 94:1 93:1 95:2 96:2 97:1 98:2 99:1 100:1 5:1 35:1 6:1 7:1 101:3 9:2 11:2 71:1 102:1 39:1 14:4 12:3 30:2 16:2 103:1 17:1 18:1 89:1 104:1 54:2 42:2 25:2 106:2 107:2 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	54	Carter Malnaik	Raging Bolt Ogerpon	18537				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 49:3 110:2 98:2 6:1 35:1 111:1 113:1 112:1 7:1 50:1 114:4 101:2 119:1 39:1 11:1 12:4 14:4 13:3 16:2 116:1 53:1 75:1 23:1 54:2 40:1 55:5 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	146	Michael Meal	Raging Bolt Ogerpon	18537				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 49:3 110:2 98:2 6:1 35:1 111:1 113:1 112:1 7:1 50:1 114:4 101:2 119:1 39:1 11:1 12:4 14:4 13:3 16:2 116:1 53:1 75:1 23:1 54:2 40:1 55:5 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	203	Julian Gort-Barry	Raging Bolt Ogerpon	18537				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 49:3 110:2 98:2 6:1 35:1 111:1 113:1 112:1 7:1 50:1 114:4 101:2 119:1 39:1 11:1 12:4 14:4 13:3 16:2 116:1 53:1 75:1 23:1 54:2 40:1 55:5 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	334	Domenick Ritchie	Raging Bolt Ogerpon	18537				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 49:3 110:2 98:2 6:1 35:1 111:1 113:1 112:1 7:1 50:1 114:4 101:2 119:1 39:1 11:1 12:4 14:4 13:3 16:2 116:1 53:1 75:1 23:1 54:2 40:1 55:5 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	384	Ryan Miller	Raging Bolt Ogerpon	18537				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 49:3 110:2 98:2 6:1 35:1 111:1 113:1 112:1 7:1 50:1 114:4 101:2 119:1 39:1 11:1 12:4 14:4 13:3 16:2 116:1 53:1 75:1 23:1 54:2 40:1 55:5 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	55	Jack Moore	Gardevoir	18538				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 28:1 4:1 5:1 44:1 7:1 27:1 8:4 9:4 10:2 11:1 12:4 13:3 14:2 16:2 15:2 30:1 17:1 18:1 20:1 23:3 21:1 24:2 25:7 26:3
+k	Charcadet	SSP 32	SSP	32	Basic	No	seite
+k	Armarouge	SVI 41	SVI	41	Stage 1	No	seite
+k	Ethan's Ho-Oh ex	DRI 39	DRI	39	Basic	No	seite
+k	Iron Hands ex	PAR 70	PAR	70	Basic	No	seite
+k	Hearthflame Mask Ogerpon ex	TWM 40	TWM	40	Basic	No	seite
+k	Regigigas	PRE 86	PRE	86	Basic	No	seite
+k	Durant ex	SSP 4	SSP	4	Basic	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	56	Yehoshua Tate	Ho-Oh Armarouge	18539				papier		2026-12-26T14:16:38.458757+00:00	142:3 143:2 144:2 34:1 6:1 145:1 7:1 3:1 146:1 122:1 100:1 147:1 148:1 5:1 51:1 35:1 8:4 9:3 11:3 14:4 12:4 13:2 16:2 116:1 17:1 89:1 54:3 40:1 42:7 41:3 126:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	57	Takuto Itagaki	Grimmsnarl Froslass	18540				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 57:2 58:2 120:2 60:2 29:2 34:1 141:1 27:1 10:4 9:4 8:3 11:2 30:2 18:2 16:2 12:1 20:1 15:1 13:1 89:1 17:1 64:1 21:1 63:1 65:2 24:2 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	58	Arthur Trutzschler	Grimmsnarl Froslass	18541				papier		2026-12-26T14:16:38.458757+00:00	56:3 57:2 58:2 3:3 59:2 60:2 29:2 27:1 123:1 9:4 10:4 8:4 11:2 18:2 30:2 16:2 15:1 12:1 13:1 17:1 14:1 20:1 21:2 63:1 64:1 65:2 24:2 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	59	Le Bui	Gholdengo Dragapult	18542				papier		2026-12-26T14:16:38.458757+00:00	130:4 131:4 31:2 32:2 33:1 7:1 3:1 10:4 72:3 11:2 39:1 9:1 30:4 132:4 62:2 14:2 16:2 89:1 134:1 18:1 12:1 13:1 21:2 40:2 135:3 26:2 42:1 55:1 106:1 115:1 25:1 107:1
+k	Cynthia's Gible	DRI 102	DRI	102	Basic	No	seite
+k	Cynthia's Garchomp ex	DRI 104	DRI	104	Stage 2	No	seite
+k	Cynthia's Gabite	DRI 103	DRI	103	Stage 1	No	seite
+k	Cynthia's Roselia	DRI 7	DRI	7	Basic	No	seite
+k	Cynthia's Roserade	DRI 8	DRI	8	Stage 1	No	seite
+k	Cynthia's Spiritomb	DRI 129	DRI	129	Basic	No	seite
+k	Team Rocket's Petrel	DRI 176	DRI	176	Supporter	No	seite
+k	Cynthia's Power Weight	DRI 162	DRI	162	Tool	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	60	Fabien Pujol	Cynthia's Garchomp	18543				papier		2026-12-26T14:16:38.458757+00:00	149:4 150:3 151:4 152:2 153:2 3:2 154:1 29:1 10:4 9:3 11:3 101:2 155:2 30:3 16:2 13:1 18:1 17:1 20:1 156:4 21:2 82:2 24:1 115:4 26:3 41:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	61	Hermanni Hietalahti	Dragapult	18544				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 29:2 80:1 81:1 34:1 7:1 35:1 3:1 36:1 9:4 38:4 11:4 8:3 39:2 30:4 12:4 18:3 16:2 40:2 41:4 25:2 42:1 43:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	62	Gabriel Smart	Gardevoir	18545				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 4:1 5:1 28:1 7:1 6:1 27:1 9:4 8:4 10:2 12:4 13:3 14:2 18:2 16:2 15:1 30:1 20:1 17:1 23:2 21:2 63:1 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	132	Justin Tse	Gardevoir	18545				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 4:1 5:1 28:1 7:1 6:1 27:1 9:4 8:4 10:2 12:4 13:3 14:2 18:2 16:2 15:1 30:1 20:1 17:1 23:2 21:2 63:1 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	280	Tony Trang	Gardevoir	18545				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 4:1 5:1 28:1 7:1 6:1 27:1 9:4 8:4 10:2 12:4 13:3 14:2 18:2 16:2 15:1 30:1 20:1 17:1 23:2 21:2 63:1 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	63	Ethan Lin	Dragapult	18546				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 29:2 35:1 34:1 7:1 3:1 36:1 27:1 9:4 11:3 8:3 38:3 39:2 30:4 12:4 18:3 16:2 14:2 40:3 41:3 42:2 25:2 43:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	64	Haien Peng	Grimmsnarl Froslass	18547				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 57:2 58:2 59:2 60:2 29:2 27:1 10:4 9:4 8:3 11:2 18:2 15:2 16:2 30:2 17:1 61:1 12:1 20:1 19:1 64:1 77:1 21:1 63:1 24:2 65:2 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	65	Christian Moreno	Grimmsnarl Froslass	18548				papier		2026-12-26T14:16:38.458757+00:00	3:4 59:3 60:3 56:2 58:2 29:2 57:1 27:1 34:1 8:4 9:4 10:3 11:2 14:4 18:2 16:2 15:1 20:1 62:1 17:1 30:1 13:1 12:1 64:1 63:1 21:1 65:2 24:1 26:7
+k	Feebas	TWM 49	TWM	49	Basic	No	seite
+k	Feebas	SSP 41	SSP	41	Basic	No	seite
+k	Milotic ex	SSP 42	SSP	42	Stage 1	No	seite
+k	Girafarig	PAL 154	PAL	154	Basic	No	seite
+k	Farigiraf ex	TEF 108	TEF	108	Stage 1	No	seite
+k	Leftovers	MEW 163	MEW	163	Tool		seite
+k	Hero's Cape	TEF 152	TEF	152	Tool	Yes	seite
+k	Mist Energy	TEF 161	TEF	161	Special Energy	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	66	Nathan Bumbarger	Milotic Farigiraf	18549				papier		2026-12-26T14:16:38.458757+00:00	157:2 158:1 159:2 160:2 161:2 121:2 123:1 50:1 3:1 98:1 44:1 101:4 9:3 10:3 8:3 11:3 14:3 17:1 30:1 12:1 13:1 21:2 76:1 22:1 162:1 163:1 64:1 82:2 106:3 55:2 25:2 115:2 41:1 164:1 26:1
+k	Charmeleon	PAF 8	PAF	8	Stage 1	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	67	Ramon Morales Diaz	Dragapult Charizard	18550				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:3 33:2 85:3 86:1 165:1 87:2 44:1 27:1 3:1 108:1 7:1 9:4 10:4 11:2 30:4 12:3 14:2 61:1 16:1 17:1 15:1 53:1 18:1 21:2 64:1 82:2 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	68	Emmett Lorenzen	Dragapult Charizard	18551				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 86:1 87:2 108:1 3:1 7:1 29:1 9:4 10:4 11:3 8:2 30:4 12:3 18:2 15:2 14:1 16:1 17:1 88:1 21:1 64:1 40:1 82:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	69	Manuel Gonzalez	Gardevoir	18552				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 7:1 6:1 28:1 4:1 27:1 5:1 8:4 9:4 10:3 12:4 13:3 14:2 18:2 16:2 30:1 20:1 17:1 15:1 23:2 21:2 24:2 25:7 26:3
+k	Lucky Helmet	TWM 158	TWM	158	Tool	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	70	Teegan Hall	Grimmsnarl Froslass	18553				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 58:2 57:3 59:2 60:2 123:1 34:1 27:1 9:4 10:4 8:3 11:1 17:2 30:2 18:2 16:1 61:1 12:1 14:1 20:1 15:1 21:2 63:1 64:1 166:1 77:1 65:2 24:1 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	71	Mustafa Tobah	Dragapult	18554				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 29:2 3:2 7:1 35:1 34:1 36:1 27:1 8:4 9:4 11:4 84:2 38:2 39:1 12:4 30:4 18:3 16:2 14:1 40:1 41:4 25:2 42:1 43:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	105	Liam Halliburton	Dragapult	18554				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 29:2 3:2 7:1 35:1 34:1 36:1 27:1 8:4 9:4 11:4 84:2 38:2 39:1 12:4 30:4 18:3 16:2 14:1 40:1 41:4 25:2 42:1 43:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	224	Liam Hyatt	Dragapult	18554				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 29:2 3:2 7:1 35:1 34:1 36:1 27:1 8:4 9:4 11:4 84:2 38:2 39:1 12:4 30:4 18:3 16:2 14:1 40:1 41:4 25:2 42:1 43:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	73	Carlos Sepúlveda	Dragapult Charizard	18555				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 86:1 87:2 29:1 7:1 3:1 36:1 27:1 10:4 9:4 11:2 39:1 8:1 30:4 12:3 18:2 15:2 16:1 17:1 88:1 14:1 21:1 64:1 40:1 24:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	74	Josh Maline	Gholdengo	18556				papier		2026-12-26T14:16:38.458757+00:00	130:4 131:4 31:2 32:2 3:1 7:1 123:1 10:4 72:3 11:2 9:1 39:1 132:4 30:4 14:2 62:2 16:2 12:1 134:1 18:1 13:1 89:1 21:2 40:1 82:1 135:3 26:2 42:1 106:1 55:1 25:1 115:1 107:1
+k	Flutter Mane	TEF 78	TEF	78	Basic	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	75	Caleb Patton	Gardevoir	18557				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 4:1 28:1 167:1 27:1 44:1 5:1 7:1 8:4 9:4 10:2 12:4 13:3 18:2 16:2 14:2 30:1 17:1 15:1 20:1 23:2 21:2 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	76	Nick Dela Torre	Gholdengo Dragapult	18153				papier		2026-12-26T14:16:38.458757+00:00	130:4 131:4 31:2 32:2 33:1 7:1 3:1 10:4 72:3 11:2 39:1 9:1 30:4 132:4 62:2 14:2 16:2 13:2 89:1 134:1 18:1 12:1 21:2 40:1 135:3 26:2 42:1 55:1 106:1 115:1 25:1 107:1
+k	Glass Trumpet	SCR 135	SCR	135	Item	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	77	Ryan Krats	Flareon Noctowl	18558				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 93:1 94:1 95:2 96:1 97:1 98:2 99:1 35:1 6:1 7:1 100:1 5:1 101:3 9:2 11:2 71:1 102:1 39:1 14:4 12:3 30:2 16:1 168:1 18:1 103:1 89:1 17:1 104:1 54:2 40:1 25:2 42:2 106:2 107:2 55:1
+k	Pikachu ex	SSP 57	SSP	57	Basic	No	seite
+k	Joltik	SCR 50	SCR	50	Basic	No	seite
+k	Miraidon ex	SVI 81	SVI	81	Basic	No	seite
+k	Powerglass	SFA 63	SFA	63	Tool	No	seite
+k	Future Booster Energy Capsule	TEF 149	TEF	149	Tool	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	78	Ryan Tongue	Joltik Box	18559				papier		2026-12-26T14:16:38.458757+00:00	169:2 170:2 145:2 171:1 34:1 6:1 7:1 50:1 35:1 5:1 101:4 10:4 11:4 14:4 62:3 12:3 53:1 19:1 16:1 13:1 23:2 172:1 64:1 173:1 105:2 107:5 55:5 25:2 135:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	79	Aidan Khus	Gardevoir	18560				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 28:1 4:1 44:1 27:1 5:1 7:1 8:4 9:4 39:1 10:1 12:4 13:2 18:2 15:2 14:2 16:2 30:1 17:1 20:1 23:3 21:2 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	80	Hunter Hufstutler	Raging Bolt Ogerpon	18561				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 110:3 49:3 98:2 7:1 35:1 111:1 113:1 112:1 114:4 101:2 11:1 119:1 14:4 12:4 13:3 16:2 116:2 75:1 53:1 54:3 40:1 55:6 107:3 115:3
+k	Charcadet	SCR 29	SCR	29	Basic	No	seite
+k	Ceruledge ex	SSP 36	SSP	36	Stage 1	No	seite
+k	Varoom	SFA 43	SFA	43	Basic	No	seite
+k	Revavroom	SVI 142	SVI	142	Stage 1	No	seite
+k	Carmine	TWM 145	TWM	145	Supporter	No	seite
+k	Brilliant Blender	SSP 164	SSP	164	Item	Yes	seite
+k	Jet Energy	PAL 190	PAL	190	Special Energy	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	81	Cyrus McCane	Ceruledge	18562				papier		2026-12-26T14:16:38.458757+00:00	142:3 174:1 175:3 176:2 177:2 3:1 51:1 7:1 8:4 178:3 11:1 9:1 39:1 102:1 12:4 16:3 14:2 13:2 18:2 30:1 179:1 75:1 40:1 42:10 41:4 180:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	82	Tsz Chun Christopher Chan	Dragapult Charizard	18563				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 86:1 87:2 108:1 3:1 29:1 7:1 36:1 9:4 10:4 11:3 8:2 30:4 12:3 15:2 18:2 16:1 17:1 88:1 21:1 64:1 40:1 82:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	292	Brennan Browley	Dragapult Charizard	18563				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 86:1 87:2 108:1 3:1 29:1 7:1 36:1 9:4 10:4 11:3 8:2 30:4 12:3 15:2 18:2 16:1 17:1 88:1 21:1 64:1 40:1 82:1 42:5 41:4
+k	Flittle	PAR 80	PAR	80	Basic	No	seite
+k	Espathra ex	PAF 6	PAF	6	Stage 1	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	83	Allen Lin	Gardevoir	18564				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 181:1 182:1 28:1 6:1 27:1 5:1 4:1 7:1 10:4 9:4 8:3 12:4 13:3 16:2 30:1 20:1 17:1 15:1 14:1 18:1 23:2 21:2 24:2 25:7 26:3
+k	Galvantula	SFA 2	SFA	2	Stage 1	No	seite
+k	Magnemite	SSP 58	SSP	58	Basic	No	seite
+k	Magneton	SSP 59	SSP	59	Stage 1	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	86	Alexander Thorvaldson	Joltik Box	18565				papier		2026-12-26T14:16:38.458757+00:00	170:2 183:1 171:2 145:2 169:2 184:1 185:1 34:1 50:1 5:1 6:1 35:1 7:1 11:4 101:4 10:4 12:4 14:4 62:3 13:1 53:1 17:1 23:2 64:1 173:1 107:5 55:5 135:2 25:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	87	Tim Vince	Raging Bolt Ogerpon	18566				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 110:3 49:3 98:2 111:1 7:1 113:1 6:1 35:1 112:1 50:1 114:4 101:2 119:1 39:1 11:1 14:4 12:4 13:3 16:2 53:1 116:1 139:1 54:2 40:1 55:5 107:3 115:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	89	Kevin Krueger	Grimmsnarl Froslass	18567				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 58:2 59:2 60:2 57:2 27:1 29:1 123:1 8:4 9:4 10:4 11:2 15:2 16:2 14:2 18:2 61:1 17:1 30:1 12:1 20:1 21:2 63:1 64:1 65:2 24:1 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	90	Justin Brothers	Dragapult Charizard	18568				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 165:1 87:2 29:2 3:1 27:1 7:1 36:1 10:4 9:4 38:2 8:2 11:2 30:4 12:3 15:2 18:2 16:1 17:1 88:1 21:1 64:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	91	Jose Roberto Cabriales de Hoyos	Grimmsnarl Froslass	18569				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 58:2 57:3 120:2 60:2 27:1 29:1 9:4 10:4 8:3 11:2 18:2 30:2 16:2 14:1 12:1 61:1 17:1 15:1 20:1 21:2 63:1 166:1 77:1 64:1 65:2 24:1 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	351	Austin Brown	Grimmsnarl Froslass	18569				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 58:2 57:3 120:2 60:2 27:1 29:1 9:4 10:4 8:3 11:2 18:2 30:2 16:2 14:1 12:1 61:1 17:1 15:1 20:1 21:2 63:1 166:1 77:1 64:1 65:2 24:1 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	92	Russell Monteiro	Dragapult Dusknoir	18570				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 80:3 81:2 83:2 29:2 36:1 7:1 9:4 10:3 8:3 11:2 12:4 30:4 18:3 16:3 15:2 13:1 90:1 104:1 64:1 42:3 25:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	94	Aaron Curry	Grimmsnarl Froslass	18571				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 58:2 59:2 60:2 57:2 29:1 27:1 8:4 9:4 10:4 11:3 30:2 18:2 16:2 15:2 14:1 12:1 20:1 17:1 61:1 21:2 64:1 63:1 65:2 24:1 26:8
+k	Hoothoot	TEF 126	TEF	126	Basic	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	95	Jonathan Sharpling	Flareon Noctowl	18572				papier		2026-12-26T14:16:38.458757+00:00	186:4 92:4 94:1 93:1 95:2 97:1 96:1 98:2 99:1 7:1 5:1 35:1 100:1 6:1 101:3 11:2 9:2 102:1 71:1 39:1 14:4 12:3 30:2 16:2 89:1 168:1 103:1 17:1 18:1 104:1 54:2 42:2 25:2 107:2 106:2 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	96	Lily Morgan	Cynthia's Garchomp	18573				papier		2026-12-26T14:16:38.458757+00:00	149:4 150:3 151:4 152:3 153:3 154:1 3:1 10:4 9:4 11:4 30:4 88:1 16:1 17:1 89:1 14:1 18:1 13:1 156:4 21:2 82:3 115:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	97	Pearce Blend	Dragapult	18574				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 29:2 80:1 81:1 36:1 3:1 7:1 34:1 9:4 10:3 11:2 8:2 38:2 124:1 12:4 30:4 18:3 16:2 88:1 89:1 61:1 90:1 117:1 64:1 24:1 41:3 25:2 42:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	98	Connor Chapkis	Gardevoir	18575				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 7:1 6:1 5:1 28:1 4:1 27:1 9:4 8:3 10:2 11:1 12:4 13:3 16:2 18:2 14:2 30:1 17:1 62:1 15:1 20:1 21:2 23:2 24:2 25:7 26:3
+k	Gimmighoul	PAR 88	PAR	88	Basic	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	101	Grayson Jones	Gholdengo	18576				papier		2026-12-26T14:16:38.458757+00:00	130:3 187:1 131:4 31:2 32:2 3:1 7:1 10:4 72:3 11:2 9:1 39:1 132:4 30:4 18:2 62:2 16:2 134:1 14:1 12:1 139:1 89:1 13:1 21:2 82:1 40:1 135:3 26:2 42:1 107:1 55:1 106:1 25:1 115:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	111	Ethan Wilde	Gholdengo	18576				papier		2026-12-26T14:16:38.458757+00:00	130:3 187:1 131:4 31:2 32:2 3:1 7:1 10:4 72:3 11:2 9:1 39:1 132:4 30:4 18:2 62:2 16:2 134:1 14:1 12:1 139:1 89:1 13:1 21:2 82:1 40:1 135:3 26:2 42:1 107:1 55:1 106:1 25:1 115:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	103	Tianqi Zhang	Dragapult Charizard	18577				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 165:1 87:2 29:2 27:1 3:1 7:1 36:1 10:3 9:3 11:3 8:2 38:1 30:4 12:3 15:2 18:2 14:1 17:1 16:1 88:1 21:1 64:1 40:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	104	Teagan LeBlanc	Cynthia's Garchomp	18578				papier		2026-12-26T14:16:38.458757+00:00	149:4 150:3 151:4 152:3 153:3 154:1 10:4 8:4 9:3 11:2 38:1 30:4 18:2 13:1 89:1 17:1 16:1 15:1 88:1 156:4 21:2 82:2 115:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	106	Chris Franco	Raging Bolt Ogerpon	18579				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 49:3 110:2 98:2 112:1 111:1 113:1 7:1 34:1 6:1 35:1 50:1 114:4 101:2 11:1 9:1 12:4 14:4 13:3 16:2 116:1 18:1 53:1 54:3 40:1 55:5 107:3 115:3
+k	Vitality Band	SVI 197	SVI	197	Tool	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	107	George Cameron	Joltik Box	18580				papier		2026-12-26T14:16:38.458757+00:00	170:2 183:1 171:2 169:2 145:2 6:2 5:1 35:1 34:1 50:1 7:1 101:4 11:4 10:4 62:4 12:4 14:4 17:1 13:1 53:1 23:2 188:1 64:1 107:5 55:5 135:2 25:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	108	Luke Parkes	Raging Bolt Ogerpon	18581				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 110:2 98:2 35:1 113:1 6:1 112:1 7:1 34:1 111:1 50:1 114:4 101:2 11:1 9:1 119:1 14:4 12:4 13:3 16:2 18:1 116:1 53:1 54:2 40:1 55:5 107:3 115:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	248	Logan Forsythe	Raging Bolt Ogerpon	18581				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 110:2 98:2 35:1 113:1 6:1 112:1 7:1 34:1 111:1 50:1 114:4 101:2 11:1 9:1 119:1 14:4 12:4 13:3 16:2 18:1 116:1 53:1 54:2 40:1 55:5 107:3 115:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	288	Omar Mahmood	Raging Bolt Ogerpon	18581				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 110:2 98:2 35:1 113:1 6:1 112:1 7:1 34:1 111:1 50:1 114:4 101:2 11:1 9:1 119:1 14:4 12:4 13:3 16:2 18:1 116:1 53:1 54:2 40:1 55:5 107:3 115:3
+k	Flittle	SCR 68	SCR	68	Basic	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	109	Hampton Morton	Gardevoir	18582				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 189:1 182:1 5:1 4:1 28:1 6:1 7:1 9:4 10:2 8:2 11:1 12:4 13:3 30:2 16:2 15:2 17:1 20:1 18:1 14:1 23:3 21:2 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	110	Joseph Nguyen	Raging Bolt Ogerpon	18583				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 98:2 110:2 111:1 112:1 113:1 35:1 7:1 6:1 34:1 50:1 114:4 101:2 11:1 119:1 9:1 14:4 12:3 13:3 16:3 53:1 18:1 54:2 40:1 55:6 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	152	Matthew Nixon	Raging Bolt Ogerpon	18583				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 98:2 110:2 111:1 112:1 113:1 35:1 7:1 6:1 34:1 50:1 114:4 101:2 11:1 119:1 9:1 14:4 12:3 13:3 16:3 53:1 18:1 54:2 40:1 55:6 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	262	Hector Ibarra	Raging Bolt Ogerpon	18583				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 98:2 110:2 111:1 112:1 113:1 35:1 7:1 6:1 34:1 50:1 114:4 101:2 11:1 119:1 9:1 14:4 12:3 13:3 16:3 53:1 18:1 54:2 40:1 55:6 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	263	Steven Vuong	Raging Bolt Ogerpon	18583				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 98:2 110:2 111:1 112:1 113:1 35:1 7:1 6:1 34:1 50:1 114:4 101:2 11:1 119:1 9:1 14:4 12:3 13:3 16:3 53:1 18:1 54:2 40:1 55:6 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	279	Matthew Wright	Raging Bolt Ogerpon	18583				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 98:2 110:2 111:1 112:1 113:1 35:1 7:1 6:1 34:1 50:1 114:4 101:2 11:1 119:1 9:1 14:4 12:3 13:3 16:3 53:1 18:1 54:2 40:1 55:6 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	308	Collin Merli-Matthews	Raging Bolt Ogerpon	18583				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 98:2 110:2 111:1 112:1 113:1 35:1 7:1 6:1 34:1 50:1 114:4 101:2 11:1 119:1 9:1 14:4 12:3 13:3 16:3 53:1 18:1 54:2 40:1 55:6 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	339	Alex Meeks	Raging Bolt Ogerpon	18583				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 98:2 110:2 111:1 112:1 113:1 35:1 7:1 6:1 34:1 50:1 114:4 101:2 11:1 119:1 9:1 14:4 12:3 13:3 16:3 53:1 18:1 54:2 40:1 55:6 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	354	Ondřej Škubal	Raging Bolt Ogerpon	18583				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 98:2 110:2 111:1 112:1 113:1 35:1 7:1 6:1 34:1 50:1 114:4 101:2 11:1 119:1 9:1 14:4 12:3 13:3 16:3 53:1 18:1 54:2 40:1 55:6 115:3 107:3
+k	Pokémon League Headquarters	OBF 192	OBF	192	Stadium	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	112	Isaac Haas	Dragapult Charizard	18584				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 165:1 87:2 27:1 36:1 3:1 7:1 29:1 9:4 10:4 11:3 38:2 30:4 12:3 15:2 18:2 16:1 88:1 17:1 64:1 21:1 190:2 42:5 41:4
+k	Counter Gain	SSP 169	SSP	169	Tool	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	114	Hale Obernolte	N's Zoroark	18585				papier		2026-12-26T14:16:38.458757+00:00	66:4 67:3 91:2 92:2 100:2 68:1 34:1 98:1 7:1 35:1 3:1 71:4 11:4 136:2 9:2 102:1 39:1 72:1 30:4 16:3 74:2 14:2 20:1 18:1 13:1 19:1 168:1 191:1 77:1 54:2 26:6
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	116	Yoann Barszezak	Raging Bolt Ogerpon	18586				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 49:3 110:2 98:2 111:1 113:1 7:1 6:1 35:1 112:1 50:1 114:4 101:2 11:1 119:1 9:1 14:4 12:4 13:3 16:2 116:1 53:1 19:1 18:1 54:2 40:1 55:5 115:3 107:3
+k	Charcadet	PAR 26	PAR	26	Basic	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	117	Evan Smith	Ceruledge	18587				papier		2026-12-26T14:16:38.458757+00:00	142:3 192:1 175:3 176:2 177:1 7:1 51:1 3:1 8:3 178:3 102:1 39:1 11:1 9:1 12:4 14:3 13:3 16:3 75:1 18:1 30:1 20:1 40:2 42:10 180:4 41:3 26:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	118	Gabriel Englehart	Joltik Box	18588				papier		2026-12-26T14:16:38.458757+00:00	170:2 183:1 171:2 145:2 169:2 50:1 35:1 5:1 34:1 7:1 6:1 11:4 101:4 10:4 12:4 14:4 62:3 13:1 16:1 89:1 53:1 23:2 64:1 173:1 55:5 107:5 25:2 135:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	119	David Zheng	Dragapult Charizard	18589				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 165:1 87:2 29:1 108:1 44:1 3:1 36:1 7:1 9:4 10:3 11:2 38:2 84:2 30:4 12:3 18:2 15:2 16:1 17:1 88:1 89:1 64:1 21:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	120	Austin Bentheimer	Grimmsnarl Froslass	18590				papier		2026-12-26T14:16:38.458757+00:00	56:4 58:3 3:4 120:2 60:2 57:2 27:1 123:1 10:4 9:4 8:4 11:2 15:2 30:2 12:1 61:1 19:1 18:1 16:1 17:1 20:1 21:2 63:1 65:2 24:2 26:9
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	122	Azul Garcia Griego	Grimmsnarl Froslass	18590				papier		2026-12-26T14:16:38.458757+00:00	56:4 58:3 3:4 120:2 60:2 57:2 27:1 123:1 10:4 9:4 8:4 11:2 15:2 30:2 12:1 61:1 19:1 18:1 16:1 17:1 20:1 21:2 63:1 65:2 24:2 26:9
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	121	Matthew Ruiz	Raging Bolt Ogerpon	18591				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 49:3 98:2 111:2 110:2 35:1 113:1 6:1 7:1 112:1 114:4 101:2 11:1 9:1 12:4 14:4 13:3 16:3 53:1 19:1 54:3 40:1 55:6 107:3 115:3
+k	Volcanion ex	JTG 31	JTG	31	Basic	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	123	Alex Frezza	Flareon Noctowl	18592				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:3 93:1 94:1 95:2 97:1 98:2 99:1 122:1 35:1 193:1 5:1 6:1 100:1 7:1 11:2 101:2 9:2 73:1 71:1 102:1 136:1 14:4 12:4 30:2 89:1 61:1 16:1 18:1 103:1 104:1 54:3 40:1 42:2 106:2 107:2 55:1 25:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	126	George Illidge	Raging Bolt Ogerpon	18593				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 110:3 49:3 98:2 35:1 7:1 113:1 6:1 111:1 51:1 50:1 114:4 101:2 9:1 39:1 11:1 14:4 12:4 13:3 16:2 116:1 75:1 53:1 54:2 40:1 55:5 107:3 115:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	127	Elliot Miller	Grimmsnarl Froslass	18594				papier		2026-12-26T14:16:38.458757+00:00	56:3 58:2 3:3 120:2 60:2 57:2 44:1 141:1 37:1 10:4 9:4 8:3 11:2 18:2 16:2 12:2 30:2 15:2 14:1 13:1 20:1 17:1 21:2 77:1 63:1 64:1 65:2 24:1 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	128	Nigel Tan	Dragapult Charizard	18595				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 86:1 87:2 29:1 7:1 36:1 3:1 9:4 10:4 11:3 8:2 30:4 12:3 18:2 15:2 14:1 17:1 16:1 88:1 21:1 64:1 190:2 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	129	Andrew Mahone	Raging Bolt Ogerpon	18596				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 110:2 98:2 112:1 6:1 7:1 34:1 111:1 113:1 35:1 114:4 101:2 11:1 119:1 39:1 9:1 14:4 12:3 13:3 16:3 53:1 18:1 54:2 40:1 55:6 107:3 115:3
+k	Duraludon	SCR 106	SCR	106	Basic	No	seite
+k	Archaludon ex	SSP 130	SSP	130	Stage 1	No	seite
+k	Brute Bonnet	PAR 123	PAR	123	Basic	No	seite
+k	Pecharunt	SVP 149	SVP	149	Basic	No	seite
+k	Ancient Booster Energy Capsule	TEF 140	TEF	140	Tool	No	seite
+k	Perilous Jungle	TEF 156	TEF	156	Stadium	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	130	Oscar Sowell	Poison Archaludon	18597				papier		2026-12-26T14:16:38.458757+00:00	194:3 195:3 196:2 51:2 197:2 34:1 7:1 35:1 178:4 8:3 11:3 9:2 136:1 14:4 12:4 62:3 16:3 13:2 20:1 198:3 140:3 199:3 135:6
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	131	Sachit Soni	Dragapult Dusknoir	18598				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 80:2 81:2 83:1 29:2 27:1 36:1 35:1 3:1 7:1 34:1 9:4 8:4 38:2 11:2 39:1 12:4 30:4 16:4 18:3 14:1 41:3 25:2 42:1 43:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	133	Enzo Duval	Ceruledge	18599				papier		2026-12-26T14:16:38.458757+00:00	142:3 175:3 176:2 177:2 51:1 7:1 3:1 29:1 178:4 8:3 11:2 39:1 102:1 14:4 12:4 16:3 13:1 75:1 40:2 42:10 180:4 41:4 26:1 126:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	134	Christian Fontenot	Dragapult Charizard	18600				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 86:1 87:2 3:2 44:1 29:1 27:1 108:1 7:1 10:4 9:4 11:2 84:1 38:1 30:4 12:3 15:2 14:1 16:1 17:1 18:1 53:1 64:1 90:1 21:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	135	Daniel Zhou	Gholdengo	18601				papier		2026-12-26T14:16:38.458757+00:00	130:4 131:4 31:2 32:2 7:1 3:1 10:4 72:3 11:2 9:1 39:1 30:4 132:4 62:2 16:2 14:2 134:1 18:1 89:1 12:1 13:1 21:2 190:1 40:1 82:1 135:3 26:2 42:1 106:1 55:1 25:1 115:1 107:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	136	Keane Hauck	Grimmsnarl Froslass	18602				papier		2026-12-26T14:16:38.458757+00:00	56:3 58:3 3:3 59:2 60:2 57:2 141:1 29:1 27:1 37:1 10:4 9:4 8:3 11:2 16:2 18:2 15:2 30:2 20:1 61:1 17:1 12:1 21:1 63:1 77:1 64:1 65:2 24:2 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	137	Gino Meucci	Grimmsnarl Froslass	18603				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 58:2 57:3 59:2 60:2 37:1 27:1 29:1 9:4 10:4 8:3 11:2 18:2 16:2 30:2 17:1 20:1 14:1 15:1 61:1 12:1 21:2 64:1 63:1 77:1 65:2 24:1 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	138	Axel Alvarez	Gardevoir	18604				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:3 2:2 3:3 4:1 28:1 27:1 7:1 6:1 5:1 9:4 8:3 10:3 11:1 12:4 13:3 14:2 16:2 30:1 17:1 18:1 15:1 20:1 21:2 23:2 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	139	Sebastian Eaton	Dragapult Dusknoir	18605				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 29:2 80:1 81:1 83:1 3:1 7:1 34:1 10:4 9:4 11:3 8:2 38:1 30:4 12:4 16:2 18:2 88:1 61:1 89:1 64:1 23:1 117:1 90:1 24:1 82:1 41:3 25:2 42:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	140	Ethan Rible	Gholdengo	18606				papier		2026-12-26T14:16:38.458757+00:00	130:4 131:4 31:2 32:2 7:1 3:1 10:4 72:3 11:2 39:1 9:1 132:4 30:4 12:2 62:2 16:2 13:1 139:1 134:1 89:1 18:1 14:1 21:2 40:1 24:1 135:3 26:2 42:1 55:1 106:1 107:1 115:1 25:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	141	Nicholas Moffitt	Grimmsnarl Froslass	18607				papier		2026-12-26T14:16:38.458757+00:00	56:3 58:2 3:3 120:2 60:2 57:2 7:1 34:1 27:1 9:4 10:3 8:3 11:2 30:2 14:2 12:2 18:2 17:2 15:2 19:2 20:1 61:1 21:2 63:1 24:2 65:2 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	142	Brian Garcia	Flareon Noctowl	18608				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 93:1 94:1 95:2 96:1 97:1 98:2 35:1 7:1 5:1 122:1 34:1 6:1 99:1 101:3 11:2 9:2 136:1 38:1 102:1 14:4 12:3 18:2 30:2 16:1 103:1 17:1 89:1 61:1 104:1 54:2 40:1 106:2 107:2 25:2 42:2 55:1
+k	Colress's Tenacity	SFA 57	SFA	57	Supporter	No	seite
+k	Town Store	OBF 196	OBF	196	Stadium	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	143	Elvis Caccin	Milotic Farigiraf	18609				papier		2026-12-26T14:16:38.458757+00:00	158:3 159:2 160:3 161:2 121:2 3:2 98:1 10:4 11:4 101:4 9:3 8:1 200:1 62:4 14:3 17:1 13:1 12:1 30:1 21:2 163:1 22:1 24:1 201:1 106:3 25:3 26:2 115:2 164:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	144	Chenxi Jin	Joltik Box	18610				papier		2026-12-26T14:16:38.458757+00:00	170:2 183:1 171:2 169:2 145:2 34:1 50:1 35:1 7:1 6:1 10:4 101:4 11:4 14:4 12:4 62:3 53:1 89:1 139:1 16:1 13:1 23:2 64:1 173:1 105:1 107:6 55:5 135:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	145	Jose Lagunes Maitret	Dragapult Charizard	18611				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 165:1 87:2 36:1 29:1 3:1 7:1 9:4 10:4 11:3 8:2 30:4 12:4 15:2 18:2 88:1 14:1 16:1 17:1 64:1 21:1 40:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	324	Zach Laska	Dragapult Charizard	18611				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 165:1 87:2 36:1 29:1 3:1 7:1 9:4 10:4 11:3 8:2 30:4 12:4 15:2 18:2 88:1 14:1 16:1 17:1 64:1 21:1 40:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	147	Brandon Morris	Grimmsnarl Froslass	18612				papier		2026-12-26T14:16:38.458757+00:00	56:3 58:3 3:3 59:2 60:2 57:2 27:1 44:1 29:1 9:4 8:3 10:3 11:2 15:2 30:2 12:2 16:2 18:2 17:1 19:1 20:1 13:1 63:1 21:1 77:1 64:1 24:2 65:2 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	148	Christopher Hudson	Gholdengo Dragapult	18613				papier		2026-12-26T14:16:38.458757+00:00	130:4 131:4 31:2 32:2 33:1 3:1 7:1 123:1 10:4 72:3 11:2 9:1 39:1 132:4 30:4 16:2 62:2 13:1 12:1 134:1 18:1 89:1 14:1 21:2 82:1 40:1 135:3 26:2 25:1 42:1 106:1 55:1 115:1 107:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	149	Aidyn Moye	Dragapult Charizard	18614				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 86:1 87:2 29:1 3:1 36:1 7:1 9:4 10:4 11:3 8:2 30:4 12:3 15:2 18:2 14:1 17:1 16:1 88:1 64:1 21:1 82:1 40:1 42:5 41:4
+k	Hassel	TWM 151	TWM	151	Supporter	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	150	Bryan Okrey	Dragapult Charizard	18615				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 86:1 87:2 44:1 108:1 3:1 7:1 9:4 10:4 11:3 8:2 202:1 30:4 12:4 15:2 18:2 88:1 17:1 16:1 21:1 64:1 40:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	215	Connor Chiappetta	Dragapult Charizard	18615				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 86:1 87:2 44:1 108:1 3:1 7:1 9:4 10:4 11:3 8:2 202:1 30:4 12:4 15:2 18:2 88:1 17:1 16:1 21:1 64:1 40:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	151	Orel Avila-Navarrete	Gardevoir	18616				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:3 2:2 3:3 27:1 28:1 7:1 5:1 4:1 44:1 10:4 9:3 8:3 12:3 13:3 18:2 16:2 14:2 30:1 15:1 17:1 20:1 23:3 21:2 82:1 24:1 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	153	Luke Morsa	Dragapult Dusknoir	18617				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 80:2 81:2 83:1 29:2 7:1 36:1 27:1 3:1 9:4 10:4 11:2 8:2 30:4 12:3 16:2 18:2 61:1 15:1 64:1 104:1 21:1 23:1 24:2 41:3 25:2 42:2
+k	Pidgey	MEW 16	MEW	16	Basic	No	seite
+k	Pidgeotto	MEW 17	MEW	17	Stage 1	No	seite
+k	Calamitous Snowy Mountain	PAL 174	PAL	174	Stadium	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	154	Hunter Smith	Gholdengo	18618				papier		2026-12-26T14:16:38.458757+00:00	130:4 131:4 203:2 204:1 128:2 3:1 7:1 10:4 72:2 11:2 39:1 9:1 132:4 30:4 12:2 16:2 14:1 18:1 89:1 134:1 15:1 139:1 62:1 13:1 21:2 40:1 205:1 135:3 26:2 106:1 25:1 107:1 42:1 115:1 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	155	Brock Davis	Tera Box	18619				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 49:2 122:2 98:2 169:1 100:1 112:1 34:1 5:1 35:1 7:1 101:4 11:2 39:1 9:1 8:1 12:4 14:4 19:2 30:1 18:1 13:1 16:1 17:1 23:1 104:1 64:1 54:2 40:1 55:4 25:2 106:1 135:1 107:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	156	Carter Barsh	Grimmsnarl Froslass	18620				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 58:2 59:1 120:1 60:2 57:2 29:1 27:1 8:4 10:4 9:4 11:3 30:2 15:2 18:2 16:2 12:1 14:1 17:1 61:1 20:1 21:2 63:1 64:1 65:2 24:1 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	157	Jesus Avila	Raging Bolt Ogerpon	18621				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 110:3 98:2 111:1 113:1 112:1 51:1 50:1 6:1 35:1 7:1 114:4 101:2 119:1 11:1 14:4 12:4 13:3 16:2 116:1 53:1 75:1 54:2 40:1 55:5 107:3 115:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	158	Simon Feng	Gardevoir	18622				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:3 2:3 3:3 28:1 4:1 7:1 5:1 27:1 6:1 9:4 10:3 8:3 12:4 13:3 16:2 14:2 18:1 20:1 17:1 30:1 15:1 23:2 21:2 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	159	Michael Ramos	Gholdengo Dragapult	18623				papier		2026-12-26T14:16:38.458757+00:00	130:4 131:4 31:2 32:2 33:1 7:1 3:1 10:4 72:3 11:2 39:1 9:1 30:4 132:4 14:2 16:2 12:1 134:1 13:1 62:1 89:1 139:1 18:1 21:2 82:1 40:1 135:3 26:2 55:1 25:1 115:1 106:1 42:1 107:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	160	Robert Burley	Gardevoir	18624				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:3 2:2 3:3 4:1 7:1 5:1 27:1 28:1 9:4 8:3 10:3 13:3 12:3 14:3 18:2 16:2 20:1 30:1 17:1 15:1 21:3 23:2 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	161	Noah Brown	Gardevoir	18625				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 28:1 4:1 44:1 5:1 7:1 167:1 9:4 8:4 16:4 12:4 14:4 13:3 15:3 18:2 20:1 23:3 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	162	Kristopher Kemp	Gholdengo Dragapult	18626				papier		2026-12-26T14:16:38.458757+00:00	130:3 187:1 131:4 31:2 32:2 33:1 7:1 3:1 10:4 72:3 11:2 9:1 39:1 132:4 30:4 14:2 12:2 16:2 62:1 13:1 89:1 134:1 18:1 139:1 21:2 82:1 40:1 135:3 26:2 106:1 25:1 42:1 107:1 115:1
+k	Genesect	SFA 40	SFA	40	Basic	No	seite
+k	Mesagoza	SVI 178	SVI	178	Stadium	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	163	Solomon Shurge	Joltik Box	18627				papier		2026-12-26T14:16:38.458757+00:00	170:2 183:1 171:2 145:2 6:1 5:1 35:1 7:1 206:1 34:1 169:1 50:1 10:4 11:3 101:3 9:1 155:1 14:4 12:4 62:2 13:1 19:1 16:1 18:1 53:1 77:1 173:1 64:1 117:1 207:1 107:5 55:5 135:2 25:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	164	Neo Erlandsson	Dragapult Dusknoir	18628				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 80:2 81:2 83:1 29:2 34:1 7:1 3:1 27:1 36:1 9:4 8:3 10:2 84:2 11:2 30:4 12:4 18:3 16:3 88:1 14:1 89:1 64:1 41:3 42:2 25:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	165	DC Devos	Raging Bolt Ogerpon	18629				papier		2026-12-26T14:16:38.458757+00:00	110:3 49:3 109:2 92:2 6:2 98:2 111:1 7:1 51:1 35:1 113:1 112:1 50:1 114:4 101:2 11:2 119:1 14:4 12:4 13:3 16:2 132:1 53:1 54:2 40:1 55:6 107:3 115:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	178	Adewale Adeleke	Raging Bolt Ogerpon	18629				papier		2026-12-26T14:16:38.458757+00:00	110:3 49:3 109:2 92:2 6:2 98:2 111:1 7:1 51:1 35:1 113:1 112:1 50:1 114:4 101:2 11:2 119:1 14:4 12:4 13:3 16:2 132:1 53:1 54:2 40:1 55:6 107:3 115:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	166	Malachi Ryder	Gholdengo	18630				papier		2026-12-26T14:16:38.458757+00:00	130:4 131:4 203:2 204:2 128:2 7:1 3:1 10:4 72:3 11:2 39:1 9:1 30:4 132:4 12:2 16:2 14:1 13:1 62:1 134:1 89:1 18:1 21:2 76:1 40:1 135:3 26:2 115:1 107:1 55:1 42:1 25:1 106:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	306	Corey Robinson	Gholdengo	18630				papier		2026-12-26T14:16:38.458757+00:00	130:4 131:4 203:2 204:2 128:2 7:1 3:1 10:4 72:3 11:2 39:1 9:1 30:4 132:4 12:2 16:2 14:1 13:1 62:1 134:1 89:1 18:1 21:2 76:1 40:1 135:3 26:2 115:1 107:1 55:1 42:1 25:1 106:1
+k	Team Rocket's Mimikyu	DRI 87	DRI	87	Basic	No	seite
+k	Gravity Gemstone	SCR 137	SCR	137	Tool	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	167	Magnus Pedersen	Gardevoir	18631				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 4:1 7:1 5:1 28:1 208:1 27:1 44:1 9:4 8:4 10:1 12:4 13:3 18:2 16:2 15:2 14:2 20:1 30:1 17:1 23:2 209:1 21:1 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	168	Samantha Turner	Grimmsnarl Froslass	18632				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 58:2 120:2 60:2 57:2 29:1 27:1 123:1 10:4 9:4 8:4 11:2 18:2 16:2 14:2 15:2 30:1 12:1 17:1 20:1 13:1 21:2 63:1 64:1 65:2 24:1 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	169	Andrew Choi	Grimmsnarl Froslass	18633				papier		2026-12-26T14:16:38.458757+00:00	56:4 58:3 3:3 59:1 120:1 60:2 57:2 27:1 29:1 44:1 10:4 9:4 8:3 11:2 30:2 15:2 16:2 18:2 12:1 13:1 17:1 20:1 64:1 21:1 63:1 77:1 24:2 65:2 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	172	Mauricio Martinez	Dragapult Charizard	18634				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 86:1 87:2 36:1 3:1 108:1 29:1 7:1 10:4 9:4 11:3 8:1 30:4 12:3 18:2 15:2 89:1 16:1 17:1 88:1 14:1 64:1 21:1 40:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	174	Jack Wong	Grimmsnarl Froslass	18635				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 58:3 120:2 60:2 57:2 29:1 141:1 27:1 123:1 9:4 10:4 8:3 11:2 30:2 18:2 16:2 12:1 17:1 20:1 15:1 61:1 21:1 63:1 64:1 77:1 65:2 24:2 26:8
+k	Gholdengo	SSP 131	SSP	131	Stage 1	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	175	Evan Bryant	Gholdengo	18636				papier		2026-12-26T14:16:38.458757+00:00	130:4 131:4 210:1 3:1 7:1 10:4 72:4 11:2 39:1 30:4 132:4 62:3 16:2 14:2 12:2 18:2 89:1 13:1 134:1 139:1 21:2 40:1 190:1 135:3 26:2 115:1 25:1 107:1 42:1 106:1 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	176	Adam Hawkins	Flareon Noctowl	18637				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 94:1 93:1 95:2 97:1 96:1 98:2 35:1 99:1 7:1 5:1 100:1 6:1 101:3 9:2 11:2 102:1 39:1 71:1 14:4 12:3 30:2 16:2 89:1 18:1 17:1 103:1 104:1 54:3 106:2 107:2 42:2 25:2 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	177	Curtis Hart	Gholdengo	18638				papier		2026-12-26T14:16:38.458757+00:00	130:4 131:4 31:2 32:2 7:1 3:1 129:1 10:4 72:3 11:2 39:1 9:1 132:4 30:4 62:2 14:2 12:1 139:1 16:1 134:1 13:1 18:1 89:1 64:1 21:1 40:1 82:1 135:3 26:2 55:1 115:1 107:1 25:1 106:1 42:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	179	Nicholas Nguyen	Joltik Box	18639				papier		2026-12-26T14:16:38.458757+00:00	170:2 183:1 171:2 169:2 145:2 50:1 6:1 7:1 34:1 5:1 35:1 11:4 10:4 101:4 9:1 14:4 12:4 62:4 13:1 53:1 23:2 64:1 173:1 55:5 107:5 135:2 25:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	180	Evan Jensen	Gardevoir	18640				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 28:1 4:1 27:1 7:1 6:1 5:1 9:4 8:4 10:2 11:1 12:4 13:3 14:2 15:2 16:2 30:1 18:1 17:1 20:1 21:2 23:2 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	181	Simon Trottier-Lacasse	Raging Bolt Ogerpon	18641				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 49:3 98:2 110:2 112:1 6:1 50:1 34:1 35:1 111:1 7:1 113:1 114:4 101:2 11:1 119:1 14:4 12:3 13:3 16:3 53:1 18:1 19:1 54:2 40:1 55:6 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	182	Daekyung Ok	Raging Bolt Ogerpon	18642				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 110:2 98:2 112:1 118:1 111:1 34:1 7:1 35:1 6:1 114:4 101:2 11:1 9:1 14:4 12:4 13:3 16:3 19:1 18:1 53:1 54:2 40:1 55:6 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	183	Trenton Ross	Grimmsnarl Froslass	18643				papier		2026-12-26T14:16:38.458757+00:00	56:4 58:3 3:3 120:2 60:2 57:2 29:1 37:1 27:1 10:4 9:4 8:3 11:2 30:2 18:2 15:2 13:1 19:1 16:1 20:1 17:1 12:1 77:1 64:1 63:1 21:1 24:2 65:2 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	184	Ihana Mazezka	Gardevoir	18644				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 4:1 28:1 44:1 27:1 6:1 7:1 5:1 9:4 8:3 10:2 11:1 12:4 13:3 16:2 15:2 14:2 18:1 30:1 17:1 20:1 23:3 21:1 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	185	Diego Corona	Flareon Noctowl	18645				papier		2026-12-26T14:16:38.458757+00:00	91:3 109:1 92:4 93:1 94:1 95:2 97:1 96:1 98:2 7:1 5:1 100:1 35:1 6:1 99:1 101:3 9:2 11:2 102:1 136:1 71:1 12:3 14:3 30:2 18:1 168:1 16:1 103:1 75:1 89:1 17:1 104:1 54:3 42:2 25:2 106:2 107:2 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	186	Cristian Perez Nieves	Raging Bolt Ogerpon	18646				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 98:2 110:2 35:1 137:1 34:1 111:1 7:1 113:1 112:1 114:4 101:2 9:2 11:1 14:4 13:3 16:3 12:3 18:1 53:1 139:1 54:2 40:1 55:6 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	187	Joey Gaffney	Gardevoir	18647				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 44:1 4:1 28:1 7:1 27:1 5:1 8:4 9:4 10:2 12:4 13:3 18:2 14:2 15:2 16:2 30:1 20:1 17:1 23:2 63:1 21:1 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	188	Matthew Lu	Dragapult Dusknoir	18648				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 80:2 81:2 83:1 29:2 34:1 7:1 36:1 3:1 27:1 9:4 10:2 155:2 11:2 84:1 30:4 12:3 18:2 16:2 14:1 88:1 89:1 13:1 15:1 117:1 90:1 64:1 82:1 41:3 42:2 25:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	189	Ethan Yi	Grimmsnarl Froslass	18649				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 58:2 59:2 120:1 60:3 57:2 27:1 29:1 10:4 9:3 11:2 8:2 62:3 30:2 15:2 16:2 18:2 12:1 61:1 14:1 17:1 20:1 21:1 63:1 64:1 65:2 24:1 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	191	Nicolas Galaz	Gardevoir	18650				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 28:1 5:1 7:1 4:1 27:1 6:1 8:4 9:4 10:2 12:4 13:3 18:2 16:2 14:2 20:1 17:1 15:1 30:1 21:3 23:2 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	192	Martin Caballero	Grimmsnarl Froslass	18651				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 58:2 57:3 59:2 60:2 123:1 44:1 37:1 29:1 27:1 10:4 9:4 8:2 11:1 30:2 18:2 16:2 12:1 89:1 15:1 13:1 17:1 20:1 63:2 21:1 64:1 65:2 24:2 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	194	Jesus Alanis	Raging Bolt Ogerpon	18652				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 49:3 110:2 98:2 112:1 111:1 113:1 50:1 7:1 34:1 6:1 35:1 114:4 101:2 11:1 9:1 119:1 14:4 12:3 13:3 16:2 116:1 19:1 18:1 53:1 54:2 40:1 55:5 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	195	Armond Crockett	Raging Bolt Ogerpon	18653				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 49:3 111:2 98:2 110:2 6:1 7:1 112:1 35:1 113:1 50:1 114:4 101:2 11:1 9:1 14:4 12:3 16:3 13:3 89:1 139:1 53:1 54:2 40:1 55:6 107:3 115:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	197	Alexander Hamilton	Raging Bolt Ogerpon	18654				papier		2026-12-26T14:16:38.458757+00:00	186:3 92:3 49:3 110:3 98:2 6:1 111:1 50:1 7:1 112:1 113:1 35:1 51:1 34:1 114:4 101:2 11:1 9:1 12:4 14:4 13:3 16:2 116:1 53:1 54:2 40:1 55:5 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	198	Caleb Gedemer	Raging Bolt Ogerpon	18655				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 110:3 98:2 51:1 113:1 111:1 6:1 35:1 7:1 112:1 114:4 101:2 11:2 39:1 12:4 14:4 13:3 16:2 53:1 116:1 23:1 54:2 40:1 55:5 107:3 115:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	199	Toni Ibarra	Dragapult Dusknoir	18656				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 80:2 81:2 83:1 29:2 27:1 36:1 3:1 7:1 34:1 9:4 84:2 10:2 11:2 8:2 12:4 30:4 18:3 16:2 89:1 13:1 88:1 117:1 64:1 40:1 41:3 42:2 25:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	200	Joseph Chigbrow	Flareon Noctowl	18657				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 94:1 93:1 95:2 96:1 97:1 98:2 99:1 7:1 100:1 6:1 5:1 35:1 101:3 9:2 11:2 102:1 39:1 71:1 14:4 12:2 30:2 18:2 103:1 168:1 16:1 17:1 89:1 104:1 54:3 42:2 106:2 25:2 107:2 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	201	Takashi Yoneda	Grimmsnarl Froslass	18658				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 58:2 59:2 60:2 57:2 141:1 29:1 27:1 34:1 10:4 9:3 8:2 11:2 155:2 30:2 12:2 18:2 16:2 20:1 13:1 15:1 17:1 21:2 63:1 64:1 24:2 65:2 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	202	Aneil Saini	Cynthia's Garchomp	18659				papier		2026-12-26T14:16:38.458757+00:00	149:4 150:3 151:4 152:2 153:2 3:2 154:1 7:1 9:4 10:4 11:2 101:2 30:4 18:2 13:2 12:1 17:1 16:1 88:1 15:1 156:3 21:2 172:1 82:1 24:1 115:5 26:2 41:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	362	Mitch Watson	Cynthia's Garchomp	18659				papier		2026-12-26T14:16:38.458757+00:00	149:4 150:3 151:4 152:2 153:2 3:2 154:1 7:1 9:4 10:4 11:2 101:2 30:4 18:2 13:2 12:1 17:1 16:1 88:1 15:1 156:3 21:2 172:1 82:1 24:1 115:5 26:2 41:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	204	Daniel Magda	Cynthia's Garchomp	18660				papier		2026-12-26T14:16:38.458757+00:00	149:4 150:3 151:4 152:2 153:2 154:1 29:1 9:4 10:4 11:3 155:2 39:1 30:3 16:3 18:2 13:2 12:1 20:1 15:1 156:4 21:2 82:2 24:1 115:7
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	205	James Wesser	Toedscruel Ogerpon	18661				papier		2026-12-26T14:16:38.458757+00:00	45:3 46:1 47:3 48:1 49:4 6:1 7:1 35:1 50:1 29:1 27:1 51:1 8:4 9:3 11:2 52:4 14:4 19:4 12:2 17:2 53:1 54:3 55:12
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	206	Ryan Harris	Gardevoir	18662				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 44:1 5:1 7:1 27:1 28:1 4:1 8:4 9:4 10:2 12:4 14:2 13:2 18:2 15:2 16:2 30:1 17:1 20:1 23:3 21:2 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	207	Erick Emmanuel Villaseñor Chagoya	Dragapult	18663				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 29:2 36:1 27:1 34:1 3:1 206:1 7:1 9:4 10:3 38:2 11:2 84:2 30:4 18:3 12:3 16:2 14:1 89:1 88:1 13:1 64:1 23:1 117:1 24:1 40:1 41:4 25:2 42:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	208	Nicolai Stiborg	Dragapult Dusknoir	18664				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 80:3 81:3 83:2 29:2 7:1 36:1 51:1 27:1 9:4 8:4 84:1 11:1 30:4 18:3 12:3 17:2 14:2 89:1 64:1 40:2 25:3 42:2 41:1 43:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	209	Pablo Meza	Gardevoir	18665				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:3 2:2 3:3 28:1 4:1 5:1 7:1 27:1 44:1 9:4 8:4 10:2 12:4 13:3 14:2 16:2 18:2 15:1 20:1 17:1 30:1 23:2 21:2 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	210	Luke Twietmeyer	Gardevoir	18666				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:3 2:3 3:3 4:1 28:1 7:1 5:1 27:1 9:4 10:4 8:2 11:1 13:3 12:3 14:2 16:2 30:1 17:1 15:1 18:1 20:1 23:2 21:2 63:1 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	212	Lawerance Martinez	Dragapult Charizard	18116				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 86:1 87:2 29:2 3:1 36:1 7:1 9:4 10:3 8:2 38:2 11:2 30:4 12:3 15:2 18:2 14:1 17:1 16:1 88:1 21:1 64:1 24:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	213	Chris Brewer	Gholdengo	18667				papier		2026-12-26T14:16:38.458757+00:00	130:4 131:4 31:2 32:2 7:1 3:1 10:4 72:3 11:2 39:1 9:1 30:4 132:4 16:2 14:2 134:1 139:1 89:1 13:1 18:1 12:1 62:1 21:2 76:1 82:1 40:1 135:3 26:2 107:1 115:1 106:1 55:1 25:1 42:1
+k	Relicanth	TEF 84	TEF	84	Basic	No	seite
+k	Precious Trolley	SSP 185	SSP	185	Item	Yes	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	214	Ben Dobberstein	Archaludon Zoroark	18668				papier		2026-12-26T14:16:38.458757+00:00	194:4 195:3 66:4 67:4 7:1 29:1 211:1 10:4 9:3 39:2 73:2 11:2 62:4 13:4 12:3 18:2 16:2 30:1 75:1 212:1 21:2 64:1 40:1 82:1 135:6
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	216	Luke Smith	Flareon Noctowl	18669				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 94:1 93:1 96:2 95:2 97:1 98:2 99:1 35:1 7:1 5:1 122:1 101:3 11:2 9:2 102:1 136:1 84:1 14:4 12:4 17:1 16:1 18:1 30:1 89:1 13:1 103:1 104:1 54:2 40:1 107:2 106:2 25:2 42:2 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	217	Frank Luciano	Charizard Pidgeot	18670				papier		2026-12-26T14:16:38.458757+00:00	85:3 165:1 86:1 87:2 203:2 204:1 128:2 80:2 81:1 83:1 7:1 108:1 141:1 10:4 9:3 11:2 84:1 102:1 39:1 8:1 30:4 15:3 12:2 18:2 17:2 14:1 16:1 163:1 21:1 64:1 23:1 77:1 24:2 42:5 164:1
+k	Scyther	MEW 123	MEW	123	Basic	No	seite
+k	Scizor	OBF 141	OBF	141	Stage 1	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	218	Evan Cypher	Gholdengo	18671				papier		2026-12-26T14:16:38.458757+00:00	187:4 131:4 213:1 214:1 3:1 7:1 129:1 10:4 72:3 11:2 155:1 9:1 30:4 132:4 16:2 14:1 12:1 13:1 62:1 89:1 18:1 139:1 133:1 134:1 21:2 76:1 24:1 40:1 82:1 135:3 26:2 115:1 25:1 42:1 107:1 106:1 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	219	Timmy Tipton	Gardevoir	18672				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 28:1 4:1 7:1 5:1 6:1 27:1 8:4 9:4 10:2 12:4 13:3 18:2 14:2 15:2 16:2 20:1 30:1 17:1 23:3 21:1 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	220	Jac Carter	Raging Bolt Ogerpon	18673				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 110:2 98:2 111:1 50:1 112:1 113:1 35:1 6:1 7:1 34:1 114:4 101:2 11:1 119:1 9:1 14:4 16:3 13:3 12:3 18:1 53:1 116:1 54:2 40:1 55:5 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	316	James Friedrichsen	Raging Bolt Ogerpon	18673				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 110:2 98:2 111:1 50:1 112:1 113:1 35:1 6:1 7:1 34:1 114:4 101:2 11:1 119:1 9:1 14:4 16:3 13:3 12:3 18:1 53:1 116:1 54:2 40:1 55:5 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	221	Ken Duong	Dragapult Charizard	18674				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 86:1 87:2 36:1 7:1 29:1 3:1 108:1 10:4 9:4 38:2 11:2 84:1 30:4 12:3 15:2 18:2 88:1 17:1 16:1 77:1 21:1 64:1 40:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	222	Logan Clark	Gardevoir	18675				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 27:1 28:1 7:1 44:1 4:1 5:1 9:4 8:4 10:2 12:4 13:3 15:2 18:2 14:2 16:2 17:1 30:1 20:1 23:3 21:1 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	290	Chris Siakala	Gardevoir	18675				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 27:1 28:1 7:1 44:1 4:1 5:1 9:4 8:4 10:2 12:4 13:3 15:2 18:2 14:2 16:2 17:1 30:1 20:1 23:3 21:1 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	312	Ryan Gerhart	Gardevoir	18675				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 27:1 28:1 7:1 44:1 4:1 5:1 9:4 8:4 10:2 12:4 13:3 15:2 18:2 14:2 16:2 17:1 30:1 20:1 23:3 21:1 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	338	Jeremy Jackson	Gardevoir	18675				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 27:1 28:1 7:1 44:1 4:1 5:1 9:4 8:4 10:2 12:4 13:3 15:2 18:2 14:2 16:2 17:1 30:1 20:1 23:3 21:1 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	379	Ethan Deis	Gardevoir	18675				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 27:1 28:1 7:1 44:1 4:1 5:1 9:4 8:4 10:2 12:4 13:3 15:2 18:2 14:2 16:2 17:1 30:1 20:1 23:3 21:1 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	223	Noah Peltier	Grimmsnarl Froslass	18676				papier		2026-12-26T14:16:38.458757+00:00	3:4 59:3 60:3 56:3 58:2 57:2 29:1 27:1 10:4 9:3 8:2 11:2 62:3 30:2 18:2 16:2 15:2 20:1 12:1 14:1 61:1 17:1 21:1 63:1 64:1 65:2 24:1 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	243	Zach Cohen	Grimmsnarl Froslass	18676				papier		2026-12-26T14:16:38.458757+00:00	3:4 59:3 60:3 56:3 58:2 57:2 29:1 27:1 10:4 9:3 8:2 11:2 62:3 30:2 18:2 16:2 15:2 20:1 12:1 14:1 61:1 17:1 21:1 63:1 64:1 65:2 24:1 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	326	Josh Cohen	Grimmsnarl Froslass	18676				papier		2026-12-26T14:16:38.458757+00:00	3:4 59:3 60:3 56:3 58:2 57:2 29:1 27:1 10:4 9:3 8:2 11:2 62:3 30:2 18:2 16:2 15:2 20:1 12:1 14:1 61:1 17:1 21:1 63:1 64:1 65:2 24:1 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	226	Johnathan Heng	Tera Box	18677				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 93:1 94:1 97:1 95:1 96:1 122:2 98:2 112:1 6:1 7:1 5:1 121:1 34:1 35:1 100:1 101:4 11:3 9:1 39:1 14:4 12:3 30:1 89:1 17:1 16:1 103:1 104:1 54:2 40:1 42:2 107:2 106:2 25:2 55:1 115:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	227	Con Le	Gardevoir	18678				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:3 2:2 3:3 28:1 4:1 5:1 6:1 7:1 10:4 8:4 9:3 12:4 13:3 16:3 14:2 18:2 30:1 15:1 88:1 23:3 21:2 24:1 25:7 26:3
+k	Iron Crown ex	TEF 81	TEF	81	Basic	No	seite
+k	Iron Valiant ex	PAR 89	PAR	89	Basic	No	seite
+k	Miraidon	TEF 121	TEF	121	Basic	No	seite
+k	Surfer	SSP 187	SSP	187	Supporter	No	seite
+k	Techno Radar	PAR 180	PAR	180	Item	No	seite
+k	Pokémon Catcher	SVI 187	SVI	187	Item	No	seite
+k	Reboot Pod	TEF 158	TEF	158	Item	Yes	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	228	Troy Campbell	Future Box	18679				papier		2026-12-26T14:16:38.458757+00:00	215:3 216:3 50:2 217:2 123:1 6:1 7:1 10:4 9:4 8:2 218:2 89:4 219:4 220:2 14:2 221:1 16:1 13:1 173:4 117:2 105:2 25:6 55:4 180:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	229	Shun Takemasa	Dragapult Dusknoir	18680				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 80:2 81:2 83:1 29:2 3:1 36:1 34:1 27:1 7:1 9:4 10:2 84:2 8:2 11:2 12:4 30:4 18:3 16:3 89:1 88:1 90:1 64:1 41:3 42:2 25:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	230	Samuel Gay	Gardevoir	18681				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:3 2:2 3:3 28:1 27:1 6:1 5:1 4:1 7:1 9:4 10:4 8:3 12:4 13:3 18:2 16:2 14:1 30:1 20:1 15:1 17:1 23:2 21:2 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	231	Adam Knowles	Joltik Box	18682				papier		2026-12-26T14:16:38.458757+00:00	170:2 183:1 145:2 169:2 171:2 34:1 50:1 5:1 35:1 6:1 7:1 10:4 11:4 101:4 14:4 62:3 12:3 53:1 17:1 18:1 13:1 23:2 173:1 64:1 77:1 107:5 55:5 135:2 25:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	232	Rantaro Katayama	Raging Bolt Ogerpon	18683				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 49:3 98:2 111:2 110:2 35:1 51:1 7:1 112:1 118:1 114:4 101:2 119:1 11:1 39:1 14:4 12:4 16:3 13:3 19:1 53:1 54:2 40:1 55:6 107:3 115:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	233	Ellie Davis	Joltik Box	18684				papier		2026-12-26T14:16:38.458757+00:00	170:2 183:1 171:2 145:2 169:2 35:1 6:1 7:1 34:1 50:1 5:1 206:1 101:4 10:4 11:4 9:1 14:4 12:4 62:3 13:1 53:1 23:2 64:1 172:1 107:5 55:5 25:2 135:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	234	Stefan Tabaco	Gardevoir	18685				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 5:1 7:1 28:1 4:1 27:1 8:4 9:4 10:3 12:4 13:3 16:2 14:2 18:2 17:1 30:1 15:1 20:1 23:3 21:2 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	235	Cooper Kull	Joltik Box	18686				papier		2026-12-26T14:16:38.458757+00:00	170:2 183:1 171:2 145:2 169:2 7:1 6:1 35:1 34:1 50:1 101:4 11:4 10:3 155:2 14:4 12:4 62:4 53:1 16:1 13:1 23:2 173:1 64:1 105:1 107:5 55:5 135:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	237	Damian Luterek	Grimmsnarl Froslass	18687				papier		2026-12-26T14:16:38.458757+00:00	56:4 58:3 3:3 59:2 60:2 57:2 29:1 27:1 123:1 9:4 8:4 10:3 11:2 30:2 15:2 18:2 17:2 13:1 12:1 19:1 16:1 20:1 63:1 21:1 64:1 65:2 24:2 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	238	Harel Manhaim	Raging Bolt Ogerpon	18688				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 110:3 49:3 98:2 111:1 50:1 6:1 113:1 112:1 7:1 35:1 114:4 101:2 11:1 119:1 14:4 12:4 13:3 16:2 116:1 53:1 18:1 75:1 54:2 40:1 55:5 107:3 115:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	239	Griffin Norvell	Raging Bolt Ogerpon	18689				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 110:3 98:2 112:1 7:1 50:1 35:1 6:1 111:1 113:1 114:4 101:2 11:1 119:1 14:4 13:3 12:3 16:2 53:1 116:1 75:1 62:1 54:2 40:1 55:6 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	240	Nelson Cuevas	Raging Bolt Ogerpon	18690				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 110:2 98:2 111:2 112:1 7:1 6:1 35:1 50:1 113:1 114:4 101:2 9:1 11:1 14:4 12:4 13:3 16:3 53:1 19:1 54:2 40:1 55:6 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	241	Daniel Powell	Gardevoir	18691				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:3 2:2 3:2 28:1 4:1 27:1 6:1 5:1 7:1 8:4 9:4 10:3 12:4 13:3 14:2 16:2 18:2 30:1 17:1 15:1 20:1 21:2 23:2 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	242	Johnson Bailey	Dragapult Charizard	18692				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:3 33:2 85:2 165:1 86:1 87:2 36:1 3:1 7:1 27:1 29:1 10:4 9:3 11:3 38:1 8:1 84:1 30:4 15:2 12:2 88:1 16:1 18:1 17:1 14:1 63:1 21:1 64:1 190:1 82:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	244	Dante Ambrosetti	Toedscruel Ogerpon	18693				papier		2026-12-26T14:16:38.458757+00:00	45:4 47:3 48:1 49:4 29:1 6:1 35:1 100:1 50:1 7:1 8:4 9:3 11:2 52:4 14:4 19:4 12:2 17:2 53:1 54:4 55:12
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	245	Chandler Crain	Dragapult	18694				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 29:2 80:1 81:1 7:1 3:1 37:1 34:1 35:1 36:1 27:1 9:4 11:3 38:3 8:3 39:2 30:4 12:3 18:3 16:2 14:2 40:2 41:3 42:2 25:2 43:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	246	Nolan Randall	Dragapult Charizard	18695				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 165:1 87:2 36:1 206:1 3:1 7:1 29:1 9:4 10:4 8:2 11:2 30:4 12:3 18:2 15:2 14:1 88:1 17:1 16:1 64:1 21:1 77:1 24:1 40:1 42:5 41:2 25:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	247	Robby Weidman	Grimmsnarl Froslass	18696				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 58:2 57:3 120:1 59:1 60:2 27:1 29:1 123:1 10:4 9:4 8:3 11:2 30:2 18:2 16:2 13:1 12:1 17:1 15:1 20:1 21:2 63:1 64:1 65:3 24:2 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	249	Jose Luis Puente	Dragapult Charizard	18697				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 165:1 87:2 7:1 3:1 36:1 27:1 29:1 9:4 11:3 10:3 38:1 84:1 8:1 30:4 12:3 18:2 15:2 88:1 17:1 16:1 14:1 21:1 64:1 40:1 42:5 41:4
+k	Charcadet	PAL 39	PAL	39	Basic	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	250	Joey Gayda	Ceruledge	18698				papier		2026-12-26T14:16:38.458757+00:00	142:3 222:1 175:3 176:2 177:2 7:1 51:1 3:1 178:4 8:3 11:2 39:1 102:1 9:1 12:4 14:3 16:3 13:2 18:2 75:1 179:1 42:10 180:4 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	251	Mitchell Ransome	Raging Bolt Ogerpon	18699				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 98:2 110:2 111:1 113:1 7:1 35:1 51:1 112:1 6:1 34:1 114:4 101:2 11:1 119:1 39:1 14:4 12:3 13:3 16:2 116:1 53:1 75:1 18:1 54:2 40:1 55:5 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	252	Blake Wray	Grimmsnarl Froslass	18700				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 58:2 59:2 60:2 57:2 29:1 34:1 10:4 9:4 8:4 11:1 18:3 30:2 16:2 12:2 20:1 13:1 15:1 17:1 89:1 21:2 63:1 77:1 64:1 65:2 24:1 26:8
+k	Charmander	SVP 47	SVP	47	Basic	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	253	Arath Gomez	Dragapult Charizard	18701				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:1 223:1 165:1 87:2 7:1 108:1 3:1 27:1 29:1 44:1 10:4 9:3 8:2 11:2 30:4 12:3 15:2 18:2 88:1 14:1 17:1 16:1 64:1 21:1 77:1 24:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	254	Micah Cooper	Flareon Noctowl	18702				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 94:1 93:1 95:2 97:1 96:1 98:2 7:1 35:1 100:1 6:1 5:1 99:1 101:3 11:2 9:2 136:1 102:1 39:1 38:1 12:3 14:3 16:2 30:2 103:1 89:1 17:1 18:1 61:1 104:1 54:2 42:2 106:2 107:2 25:2 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	255	Kevin Kim	Raging Bolt Ogerpon	18703				papier		2026-12-26T14:16:38.458757+00:00	49:4 91:3 92:3 110:3 98:2 113:1 112:1 7:1 35:1 34:1 111:1 114:4 101:2 11:1 39:1 119:1 14:4 13:3 12:3 16:3 53:1 54:2 40:2 55:6 115:3 107:3
+k	Ethan's Cyndaquil	DRI 32	DRI	32	Basic	No	seite
+k	Ethan's Typhlosion	DRI 34	DRI	34	Stage 2	No	seite
+k	Ethan's Quilava	DRI 33	DRI	33	Stage 1	No	seite
+k	Victini	SSP 21	SSP	21	Basic	No	seite
+k	Ethan's Adventure	DRI 165	DRI	165	Supporter	No	seite
+k	Redeemable Ticket	JTG 156	JTG	156	Item	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	256	Christian D'Onofrio	Ethan's Typhlosion	18704				papier		2026-12-26T14:16:38.458757+00:00	224:4 225:3 226:4 203:2 204:2 128:2 227:2 27:1 7:1 10:4 228:4 9:2 8:2 11:2 12:3 30:3 17:2 15:1 61:1 18:1 229:1 14:1 20:1 21:2 77:1 105:2 24:1 42:5
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	257	Ramon Miranda	Dragapult Dusknoir	18705				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 80:2 81:2 83:1 29:1 34:1 36:1 3:1 27:1 7:1 9:4 10:3 11:2 84:1 8:1 30:4 12:3 15:2 16:2 18:2 14:1 89:1 21:1 64:1 104:1 23:1 24:2 41:3 42:2 25:2
+k	Torchic	DRI 40	DRI	40	Basic	No	seite
+k	Combusken	DRI 41	DRI	41	Stage 1	No	seite
+k	Blaziken ex	JTG 24	JTG	24	Stage 2	No	seite
+k	Blaziken	DRI 42	DRI	42	Stage 2	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	258	Vince Amurao	Blaziken Zoroark	18706				papier		2026-12-26T14:16:38.458757+00:00	230:4 231:2 232:3 233:1 3:3 66:2 67:2 7:1 27:1 68:1 10:4 9:3 11:2 39:1 8:1 12:3 18:2 16:2 30:2 13:2 15:2 20:1 14:1 21:2 63:1 77:1 82:2 24:1 26:4 42:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	259	Darren Bui	Raging Bolt Ogerpon	18707				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 49:3 110:2 98:2 7:1 113:1 111:1 6:1 35:1 50:1 34:1 112:1 114:4 101:2 9:1 11:1 119:1 14:4 12:3 13:3 16:3 53:1 18:1 54:2 40:1 55:6 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	361	Nicholas Gehlen	Raging Bolt Ogerpon	18707				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 49:3 110:2 98:2 7:1 113:1 111:1 6:1 35:1 50:1 34:1 112:1 114:4 101:2 9:1 11:1 119:1 14:4 12:3 13:3 16:3 53:1 18:1 54:2 40:1 55:6 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	260	Matthew A Brousseau	Flareon Noctowl	18708				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 94:1 93:1 95:2 96:1 97:1 98:2 100:1 35:1 6:1 99:1 7:1 5:1 101:3 9:2 11:2 71:1 102:1 14:4 12:3 89:2 30:2 18:1 168:1 16:1 17:1 103:1 104:1 54:2 105:1 106:2 107:2 42:2 25:2 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	261	Donny McCoy	Flareon Noctowl	18709				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 93:1 94:1 95:2 97:1 96:1 98:2 99:1 5:1 7:1 100:1 35:1 6:1 101:3 11:2 9:2 102:1 39:1 71:1 14:4 12:3 30:2 89:1 103:1 17:1 16:1 18:1 61:1 168:1 104:1 54:2 42:2 106:2 107:2 25:2 55:1
+k	Chansey	TWM 133	TWM	133	Basic	No	seite
+k	Blissey ex	TWM 134	TWM	134	Stage 1	No	seite
+k	Girafarig	TEF 66	TEF	66	Basic	No	seite
+k	Team Rocket's Murkrow	DRI 127	DRI	127	Basic	No	seite
+k	Roaring Moon ex	PAR 124	PAR	124	Basic	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	264	Michael Mahler	Blissey	18710				papier		2026-12-26T14:16:38.458757+00:00	234:4 235:3 3:4 236:1 161:1 237:1 121:1 238:1 10:4 11:3 9:2 8:2 101:1 62:3 16:2 14:2 12:2 13:1 89:1 18:1 212:1 117:2 76:2 22:2 64:1 21:1 201:2 26:5 115:2 25:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	265	Leon Thiemann	Gardevoir	18711				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 7:1 4:1 28:1 5:1 6:1 44:1 9:4 8:4 10:2 12:4 13:3 18:2 16:2 14:2 15:2 30:1 20:1 17:1 23:3 21:1 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	266	Aaron Davis	Raging Bolt Ogerpon	18712				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 110:2 98:2 35:1 6:1 111:1 50:1 7:1 112:1 34:1 113:1 114:4 101:2 119:1 9:1 11:1 14:4 12:3 13:3 16:3 18:1 53:1 19:1 54:2 40:1 55:5 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	267	Diego Cassiraga	Gardevoir	18713				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:3 2:2 3:2 5:1 7:1 44:1 4:1 28:1 27:1 10:4 8:4 9:3 12:4 13:3 18:2 16:2 14:1 17:1 30:1 15:1 20:1 23:3 21:2 24:2 25:7 26:3
+k	Dwebble	DRI 11	DRI	11	Basic	No	seite
+k	Crustle	DRI 12	DRI	12	Stage 1	No	seite
+k	Iron Thorns ex	TWM 77	TWM	77	Basic	No	seite
+k	Poké Vital A	SFA 62	SFA	62	Item	Yes	seite
+k	Super Potion	JTG 158	JTG	158	Item	No	seite
+k	Medical Energy	PAR 182	PAR	182	Special Energy	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	268	Baylor Shirrell	Iron Thorns Crustle	18714				papier		2026-12-26T14:16:38.458757+00:00	239:3 240:3 241:3 10:4 9:4 11:4 101:3 8:2 62:4 220:3 242:1 30:1 14:1 219:1 16:1 243:1 17:1 90:2 173:2 22:1 82:2 55:4 107:4 244:2 164:2 180:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	269	Adam Kalamat	Gardevoir	18715				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:3 2:3 3:3 4:1 28:1 44:1 7:1 5:1 8:4 9:4 10:2 12:4 13:3 14:2 16:2 18:2 30:1 17:1 15:1 20:1 23:2 21:2 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	270	Edmund Khoo	Raging Bolt Ogerpon	18716				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 110:2 98:2 51:1 6:1 34:1 7:1 111:1 112:1 50:1 113:1 35:1 114:3 101:3 9:1 11:1 14:4 13:3 12:3 16:2 116:1 53:1 18:1 23:1 54:2 40:1 55:5 107:3 115:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	271	Gabriel Dominguez	Raging Bolt Ogerpon	18717				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 110:2 98:2 111:1 50:1 35:1 7:1 34:1 6:1 112:1 113:1 114:4 11:1 119:1 39:1 101:1 13:3 12:3 14:3 16:2 19:1 18:1 116:1 53:1 139:1 54:2 40:1 55:6 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	272	Bulin Zheng	Flareon Noctowl	18718				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 94:1 93:1 95:2 96:2 97:1 98:2 99:1 100:1 5:1 35:1 6:1 7:1 101:3 11:2 9:1 102:1 39:1 71:1 136:1 14:4 12:3 30:2 103:1 17:1 16:1 89:1 18:1 104:1 54:2 40:1 42:2 106:2 107:2 25:2 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	273	Danny Thach	Gholdengo	18719				papier		2026-12-26T14:16:38.458757+00:00	130:4 131:4 31:2 32:2 7:1 3:1 10:4 72:3 11:2 39:1 9:1 132:4 30:4 16:2 62:2 14:2 12:1 13:1 18:1 89:1 134:1 139:1 21:2 40:1 82:1 135:3 26:2 55:1 42:1 106:1 107:1 25:1 115:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	336	Qifei Fu	Gholdengo	18719				papier		2026-12-26T14:16:38.458757+00:00	130:4 131:4 31:2 32:2 7:1 3:1 10:4 72:3 11:2 39:1 9:1 132:4 30:4 16:2 62:2 14:2 12:1 13:1 18:1 89:1 134:1 139:1 21:2 40:1 82:1 135:3 26:2 55:1 42:1 106:1 107:1 25:1 115:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	274	Adel Moussaoui	Raging Bolt Ogerpon	18720				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 110:2 98:2 50:1 7:1 113:1 6:1 111:1 35:1 112:1 34:1 114:4 101:2 9:1 11:1 12:4 14:4 13:3 16:3 53:1 54:3 40:1 55:6 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	275	Sylvester Chen	Raging Bolt Ogerpon	18721				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 49:3 110:2 98:2 112:1 51:1 7:1 111:1 50:1 6:1 113:1 35:1 114:4 101:2 9:1 11:1 14:4 12:4 13:3 16:2 116:1 53:1 23:1 54:2 40:1 55:6 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	276	Carlos Artze	Grimmsnarl Froslass	18722				papier		2026-12-26T14:16:38.458757+00:00	56:3 58:3 3:3 59:2 60:2 57:2 29:1 37:1 27:1 9:4 8:4 10:3 11:2 30:2 15:2 16:2 18:2 14:1 12:1 20:1 17:1 19:1 13:1 21:1 63:1 64:1 24:2 65:2 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	277	Nicholas Cucinelli	Flareon Noctowl	18723				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 93:1 94:1 95:2 96:1 97:1 98:2 35:1 6:1 7:1 5:1 100:1 99:1 101:3 11:2 9:2 71:1 102:1 39:1 14:4 12:3 30:2 18:1 103:1 17:1 89:1 16:1 168:1 104:1 54:3 42:2 107:2 106:2 25:2 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	278	Xavier Kerr	Dragapult	18210				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 29:2 206:1 3:1 36:1 7:1 34:1 9:4 10:3 11:3 8:2 38:2 30:4 12:4 18:3 16:2 89:1 61:1 88:1 64:1 90:1 117:1 23:1 24:2 41:3 25:2 42:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	281	Gabriel Kuchera	Dragapult Dusknoir	18724				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 80:3 81:3 83:2 29:2 7:1 27:1 36:1 51:1 9:4 8:4 84:1 11:1 30:4 18:3 12:3 17:2 14:2 89:1 64:1 40:2 41:2 25:2 42:2 43:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	282	Haoyang Zhu	Gardevoir	18725				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 5:1 7:1 28:1 4:1 44:1 8:4 9:4 10:2 12:4 13:3 15:2 14:2 18:2 16:2 20:1 30:1 17:1 23:3 63:1 21:1 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	283	John Brewer	Dragapult Charizard	18726				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 165:1 87:2 29:1 7:1 3:1 108:1 10:4 9:4 11:3 8:2 39:1 30:4 12:3 15:2 18:2 14:1 88:1 16:1 17:1 21:1 64:1 40:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	284	William Elias	Raging Bolt Ogerpon	18727				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 110:2 98:2 113:1 111:1 112:1 7:1 6:1 35:1 114:4 101:2 11:1 9:1 39:1 14:4 16:3 13:3 12:3 53:1 19:1 23:1 54:3 40:1 55:6 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	285	Cerys Jones	Dragapult Pidgeot	18728				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 127:2 204:1 128:2 34:1 3:1 37:1 29:1 36:1 7:1 27:1 10:4 9:4 11:2 8:1 101:1 39:1 30:4 12:3 15:1 61:1 16:1 17:1 75:1 18:1 20:1 21:2 64:1 24:1 25:3 42:2 41:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	286	Diego Barrera Moreno	Grimmsnarl Froslass	18729				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 58:3 59:2 60:2 57:2 27:1 29:1 9:4 10:4 8:3 11:2 30:2 18:2 16:2 15:2 17:1 12:1 13:1 20:1 19:1 21:2 63:1 77:1 65:2 24:2 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	287	Hunter North	Joltik Box	18730				papier		2026-12-26T14:16:38.458757+00:00	170:2 183:1 169:2 145:2 171:2 6:1 7:1 5:1 35:1 34:1 50:1 10:4 101:4 11:4 14:4 12:4 62:4 13:1 53:1 18:1 23:1 77:1 64:1 173:1 55:5 107:5 135:2 25:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	289	Charles Bolamperti	Dragapult Dusknoir	18731				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 80:2 81:2 83:1 29:2 7:1 36:1 34:1 3:1 9:4 11:2 10:2 8:2 84:2 12:4 30:4 18:3 16:3 89:1 13:1 88:1 90:1 64:1 24:1 41:3 42:2 25:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	291	Shengyuan Yang	Joltik Box	18732				papier		2026-12-26T14:16:38.458757+00:00	170:2 183:1 171:2 169:2 145:2 35:1 6:1 7:1 5:1 50:1 34:1 101:4 11:4 10:4 9:1 14:4 12:3 62:2 53:1 13:1 18:1 17:1 23:2 64:1 173:1 105:2 107:5 55:5 135:2 25:1
+k	Maximum Belt	TEF 154	TEF	154	Tool	Yes	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	293	Tony Vuong	Archaludon	18733				papier		2026-12-26T14:16:38.458757+00:00	194:4 195:4 80:2 81:2 83:1 211:1 7:1 123:1 51:1 8:4 9:3 11:2 39:1 73:1 10:1 12:4 16:4 14:4 13:3 62:2 15:1 18:1 75:1 245:1 82:2 135:8
+k	Team Rocket's Tarountula	DRI 19	DRI	19	Basic	No	seite
+k	Team Rocket's Spidops	DRI 20	DRI	20	Stage 1	No	seite
+k	Team Rocket's Mewtwo ex	DRI 81	DRI	81	Basic	No	seite
+k	Team Rocket's Articuno	DRI 51	DRI	51	Basic	No	seite
+k	Team Rocket's Ariana	DRI 171	DRI	171	Supporter	No	seite
+k	Team Rocket's Giovanni	DRI 174	DRI	174	Supporter	No	seite
+k	Team Rocket's Proton	DRI 177	DRI	177	Supporter	No	seite
+k	Team Rocket's Archer	DRI 170	DRI	170	Supporter	No	seite
+k	Team Rocket's Transceiver	DRI 178	DRI	178	Item	No	seite
+k	Team Rocket's Factory	DRI 173	DRI	173	Stadium	No	seite
+k	Team Rocket's Energy	DRI 182	DRI	182	Special Energy	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	294	Andres David Torres	Rocket's Mewtwo	18734				papier		2026-12-26T14:16:38.458757+00:00	246:4 247:4 248:3 249:1 208:1 250:4 251:4 252:3 155:2 253:1 9:1 254:4 12:4 13:2 16:2 62:2 20:1 30:1 19:1 21:1 23:1 255:4 256:4 55:4 25:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	295	Andrew Nisen	Gardevoir	18735				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 27:1 28:1 7:1 167:1 4:1 5:1 9:4 8:4 10:2 11:2 12:4 13:3 16:2 14:2 30:1 15:1 18:1 17:1 20:1 21:2 23:2 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	296	Alejandro Cervantes	Dragapult Froslass	18736				papier		2026-12-26T14:16:38.458757+00:00	31:3 32:3 33:2 3:3 59:2 60:2 29:2 27:1 37:1 10:4 9:4 101:2 8:2 30:4 18:4 16:3 12:2 88:1 64:2 63:1 24:3 26:3 42:2 25:2 41:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	297	Mike Fouchet	Gardevoir	18737				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:3 2:2 3:3 28:1 4:1 6:1 5:1 7:1 27:1 8:4 9:4 10:2 12:4 13:3 18:2 14:2 16:2 15:1 17:1 20:1 30:1 21:2 23:2 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	298	Eric Aubertin	Joltik Box	18738				papier		2026-12-26T14:16:38.458757+00:00	170:2 183:1 171:2 145:2 169:2 35:1 6:1 7:1 34:1 5:1 50:1 206:1 101:4 11:4 10:4 14:4 12:3 62:3 13:1 16:1 53:1 23:2 117:1 173:1 64:1 107:5 55:5 25:2 135:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	303	Jeremy Wang	Joltik Box	18738				papier		2026-12-26T14:16:38.458757+00:00	170:2 183:1 171:2 145:2 169:2 35:1 6:1 7:1 34:1 5:1 50:1 206:1 101:4 11:4 10:4 14:4 12:3 62:3 13:1 16:1 53:1 23:2 117:1 173:1 64:1 107:5 55:5 25:2 135:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	299	Joseph Harding	Dragapult Charizard	18739				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:3 33:2 85:2 165:1 86:1 87:2 7:1 36:1 44:1 27:1 3:1 108:1 9:4 10:3 11:2 39:1 38:1 30:4 12:3 15:2 14:1 53:1 18:1 16:1 17:1 21:2 64:1 82:2 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	300	Riyad Mechel	Raging Bolt Ogerpon	18740				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 110:3 98:2 112:1 35:1 7:1 6:1 111:1 113:1 50:1 114:4 101:2 39:1 11:1 119:1 14:4 12:3 13:3 16:2 116:1 53:1 75:1 54:2 40:1 55:6 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	301	Catherine Linsam	Dragapult Charizard	18741				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:3 165:1 86:1 87:2 3:1 7:1 108:1 44:1 10:4 9:4 11:2 12:4 30:4 18:2 15:1 17:1 16:1 14:1 88:1 21:2 64:1 40:2 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	302	Masaya Yokota	Gardevoir	18742				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 44:1 129:1 4:1 29:1 5:1 6:1 7:1 8:4 9:4 10:1 12:4 14:3 13:3 16:2 15:2 18:2 30:1 17:1 20:1 23:2 63:1 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	304	Asher Campbell	Joltik Box	18743				papier		2026-12-26T14:16:38.458757+00:00	170:2 183:1 145:2 171:2 169:2 50:1 5:1 34:1 6:1 35:1 7:1 10:4 101:4 11:4 9:1 14:4 12:3 62:3 17:1 13:1 53:1 23:2 188:1 117:1 64:1 107:5 55:5 25:2 135:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	305	Tobias Roberts	Dragapult Dusknoir	18744				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 80:3 81:3 83:2 29:2 36:1 7:1 8:4 9:4 84:2 30:4 12:3 14:3 18:3 16:3 62:2 89:1 42:3 25:3 41:1 43:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	307	Henry Simmons	Grimmsnarl Froslass	18745				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 58:2 59:2 60:2 57:2 123:1 27:1 29:1 10:4 8:4 9:3 11:1 30:2 18:2 16:2 15:2 12:1 17:1 13:1 20:1 21:2 63:2 64:1 77:1 65:2 24:2 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	309	Ethan Henderson	Gardevoir	18746				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:3 2:2 3:3 7:1 5:1 44:1 167:1 28:1 4:1 8:4 9:4 10:2 12:4 13:3 16:2 18:2 17:1 15:1 20:1 30:1 14:1 21:2 23:2 63:1 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	310	Joe Gonzales	Joltik Box	18747				papier		2026-12-26T14:16:38.458757+00:00	170:2 183:1 169:2 171:2 145:2 206:1 6:1 50:1 7:1 5:1 35:1 34:1 11:4 10:4 101:4 9:1 12:3 14:3 62:2 13:1 17:1 53:1 23:2 173:1 64:1 82:1 105:1 55:5 107:5 135:2 25:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	311	Jace Flinn	Raging Bolt Ogerpon	18748				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 110:3 98:2 7:1 6:1 111:1 112:1 35:1 113:1 34:1 50:1 114:4 101:2 11:2 9:1 14:4 13:3 12:3 16:2 53:1 116:1 54:2 40:1 55:6 107:3 115:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	313	Richard Shoemaker	Dragapult Charizard	18749				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 165:1 87:2 29:2 7:1 36:1 3:1 9:4 10:4 11:2 8:2 102:1 30:4 12:3 18:2 15:2 17:1 16:1 88:1 64:1 21:1 82:1 40:1 42:5 41:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	314	Thaynann Felix	Joltik Box	18750				papier		2026-12-26T14:16:38.458757+00:00	170:2 183:1 171:2 169:2 145:2 50:1 34:1 35:1 7:1 5:1 6:1 11:4 10:4 101:4 12:4 14:4 62:3 13:1 17:1 53:1 89:1 23:2 64:1 173:1 107:5 55:5 135:2 25:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	315	Taylor Whalen	Flareon Noctowl	18751				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 93:1 94:1 95:2 96:1 97:1 98:2 99:1 35:1 7:1 6:1 100:1 5:1 101:3 9:2 11:2 102:1 136:1 71:1 14:4 12:3 30:2 16:2 17:1 89:1 103:1 18:1 104:1 54:3 107:2 42:2 25:2 106:2 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	317	Brennon Conner	Dragapult Charizard	18752				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:3 86:1 165:1 87:2 7:1 44:1 27:1 108:1 3:1 9:4 10:4 11:2 30:4 12:3 16:2 14:2 15:1 18:1 53:1 21:2 64:1 82:2 42:6 41:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	318	Gian Carlo Diaz	Dragapult Dusknoir	18753				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 80:3 81:2 83:2 29:2 7:1 8:4 9:4 38:1 84:1 30:4 18:3 12:3 15:3 16:3 62:2 64:1 24:2 42:3 25:3 43:1 41:1
+k	Gouging Fire ex	TEF 38	TEF	38	Basic	No	seite
+k	Minior	PAR 99	PAR	99	Basic	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	319	Mauricio Patino	Ho-Oh Armarouge	18754				papier		2026-12-26T14:16:38.458757+00:00	142:3 143:3 144:2 121:1 122:1 145:1 5:1 148:1 257:1 7:1 51:1 6:1 35:1 258:1 123:1 8:4 178:3 11:3 9:1 14:4 12:3 16:3 13:2 75:1 117:2 54:3 42:7 41:3 126:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	320	Avery Yaroch	Flareon Noctowl	18755				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 94:1 93:1 95:2 96:2 97:1 98:2 99:1 35:1 100:1 6:1 5:1 7:1 101:3 9:2 11:2 102:1 39:1 38:1 14:4 30:2 12:2 18:2 17:1 89:1 103:1 168:1 16:1 104:1 54:2 106:2 42:2 25:2 107:2 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	322	Joseph Nawal	Flareon Noctowl	18756				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 94:1 93:1 95:2 97:1 96:1 98:2 7:1 6:1 5:1 35:1 100:1 99:1 101:3 11:2 9:2 136:1 39:1 71:1 102:1 14:4 12:3 16:2 89:1 17:1 18:1 103:1 30:1 104:1 54:2 105:1 42:2 106:2 107:2 25:2 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	323	Chandler Thomas	Joltik Box	18757				papier		2026-12-26T14:16:38.458757+00:00	170:2 183:1 145:2 171:2 169:2 6:1 7:1 35:1 34:1 50:1 206:1 10:4 11:4 101:4 14:4 12:4 62:3 16:1 53:1 13:1 23:2 64:1 117:1 105:2 107:5 55:5 135:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	325	James Thompson	Joltik Box	18758				papier		2026-12-26T14:16:38.458757+00:00	170:2 183:1 145:2 171:2 169:2 50:1 7:1 6:1 34:1 35:1 10:4 11:4 101:4 155:1 14:4 62:3 12:3 53:1 17:1 13:1 139:1 23:2 64:1 117:1 173:1 105:1 107:5 55:5 135:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	327	Johnathan Starr	Raging Bolt Ogerpon	18759				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 110:3 49:3 98:2 50:1 111:1 35:1 113:1 7:1 6:1 112:1 114:4 101:2 11:2 9:1 119:1 12:4 14:4 13:3 16:2 116:1 53:1 54:2 40:1 55:5 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	328	Joseph Gray	Gardevoir	18760				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:2 2:2 3:3 4:1 29:1 7:1 6:1 27:1 5:1 28:1 10:4 8:3 9:3 39:1 13:3 12:3 14:2 16:2 30:1 15:1 17:1 20:1 18:1 21:2 23:2 63:1 24:2 25:7 26:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	330	Sam Rindal	Flareon Noctowl	18761				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 94:1 93:1 95:2 96:1 97:1 98:2 99:1 35:1 7:1 6:1 5:1 100:1 101:3 11:2 9:2 102:1 39:1 71:1 14:4 12:3 30:2 18:2 103:1 168:1 89:1 17:1 16:1 104:1 54:2 42:2 106:2 25:2 107:2 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	331	Julio Santos De Leon	Dragapult Dusknoir	18762				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 80:2 81:2 83:1 29:2 27:1 34:1 3:1 7:1 36:1 9:4 11:2 10:2 84:1 8:1 30:4 12:3 18:2 16:2 15:1 89:1 14:1 23:1 64:1 21:1 24:1 82:1 41:3 25:2 42:2 43:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	332	Nicholas Pursley	Dragapult Charizard	18763				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 85:2 86:1 87:2 3:1 7:1 29:1 108:1 36:1 10:4 9:4 11:3 8:2 30:4 12:3 15:2 18:2 88:1 17:1 16:1 14:1 64:1 21:1 40:1 42:5 41:4
+k	Sacred Ash	DRI 168	DRI	168	Item	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	333	Zachary Zavelsky	Rocket's Spidops	18764				papier		2026-12-26T14:16:38.458757+00:00	246:4 247:4 208:2 249:2 237:1 248:1 252:4 250:4 251:4 253:1 155:1 254:4 12:4 13:3 16:2 18:1 20:1 139:1 259:1 19:1 14:1 77:1 255:3 55:5 256:4
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	335	Dillon Quick	Dragapult Dusknoir	18765				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 80:3 81:3 83:2 29:2 27:1 36:1 7:1 9:4 84:2 8:2 10:2 11:1 30:4 12:3 18:3 16:3 15:2 13:1 14:1 64:1 25:3 42:2 41:1 43:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	337	Nicholas Butler	Flareon Noctowl	18766				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 93:1 94:1 95:2 97:1 96:1 99:2 98:2 5:1 35:1 7:1 100:1 6:1 101:3 9:2 11:2 39:1 71:1 102:1 14:4 12:3 16:2 30:2 17:1 89:1 103:1 18:1 104:1 54:2 42:2 25:2 107:2 106:2 55:1
+k	Applin	TWM 17	TWM	17	Basic	No	seite
+k	Dipplin	TWM 18	TWM	18	Stage 1	No	seite
+k	Hydrapple	DRI 18	DRI	18	Stage 2	No	seite
+k	Grookey	TWM 14	TWM	14	Basic	No	seite
+k	Thwackey	TWM 15	TWM	15	Stage 1	No	seite
+k	Rellor	TEF 23	TEF	23	Basic	No	seite
+k	Rabsca	TEF 24	TEF	24	Stage 1	No	seite
+k	Lana's Aid	TWM 155	TWM	155	Supporter	No	seite
+k	Letter of Encouragement	OBF 189	OBF	189	Item		seite
+k	Max Rod	PRE 116	PRE	116	Item	Yes	seite
+k	Festival Grounds	TWM 149	TWM	149	Stadium	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	340	Jared Grimes	Festival Lead	18767				papier		2026-12-26T14:16:38.458757+00:00	260:4 261:4 262:2 263:3 264:3 265:1 266:1 10:4 9:2 11:2 267:1 202:1 136:1 30:4 52:3 12:2 268:1 13:1 16:1 18:1 17:1 132:1 269:1 21:2 188:1 270:3 55:9
+k	Galvantula ex	SCR 51	SCR	51	Stage 1	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	341	Mason Lovato	Joltik Box	18768				papier		2026-12-26T14:16:38.458757+00:00	170:2 183:1 271:1 145:2 171:2 169:2 123:1 6:1 35:1 50:1 7:1 5:1 34:1 10:4 101:4 11:3 9:1 14:4 12:3 13:1 53:1 17:1 62:1 23:1 64:1 188:1 173:1 82:2 107:5 55:5 25:2 135:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	342	Victor Aung	Grimmsnarl Froslass	18769				papier		2026-12-26T14:16:38.458757+00:00	3:4 120:3 60:3 56:2 58:2 57:2 29:2 34:1 27:1 9:4 8:4 10:3 11:2 16:3 14:3 18:2 20:1 12:1 62:1 30:1 61:1 15:1 63:1 21:1 64:1 65:2 24:1 26:7
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	343	Kenneth Bishop	Dragapult	18770				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:3 29:2 7:1 3:1 37:1 36:1 34:1 27:1 9:4 11:3 10:3 38:2 8:1 30:4 12:3 14:2 16:2 18:2 88:1 89:1 61:1 23:1 117:1 64:1 24:2 41:3 42:2 25:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	344	Cordell Chigbrow	Roaring Moon	18334				papier		2026-12-26T14:16:38.458757+00:00	238:2 51:2 196:2 197:2 7:1 137:1 118:1 35:1 6:1 34:1 114:4 178:4 9:1 11:1 12:4 14:4 19:3 220:3 16:2 13:2 75:1 17:1 20:1 62:1 198:4 199:3 26:7
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	345	Bryan Ward	Grimmsnarl Froslass	18771				papier		2026-12-26T14:16:38.458757+00:00	56:4 58:3 3:3 59:2 60:2 57:2 27:1 37:1 29:1 10:4 9:4 8:3 11:2 30:2 18:2 16:2 15:2 13:1 20:1 17:1 12:1 21:1 63:1 64:1 77:1 65:2 24:2 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	346	Akira Kurasaki	Grimmsnarl Froslass	18772				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 58:2 120:2 60:2 57:2 27:1 34:1 29:1 44:1 9:4 10:4 8:3 11:2 16:3 30:2 15:2 18:2 12:1 17:1 20:1 63:1 21:1 64:1 77:1 65:2 24:2 26:8
+k	Protective Goggles	MEW 164	MEW	164	Tool		seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	347	Tony Mendoza	Joltik Box	18773				papier		2026-12-26T14:16:38.458757+00:00	170:2 183:1 145:2 169:2 171:2 50:1 6:1 7:1 34:1 206:1 35:1 5:1 101:4 11:4 10:4 14:4 12:3 62:2 17:1 53:1 89:1 13:1 117:1 64:1 172:1 272:1 23:1 107:5 55:5 135:2 25:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	348	Brian Ha	Gholdengo	18774				papier		2026-12-26T14:16:38.458757+00:00	130:4 131:4 31:2 32:2 3:1 7:1 10:4 72:3 11:2 9:1 39:1 30:4 132:4 62:2 12:2 16:2 14:1 18:1 89:1 139:1 134:1 13:1 21:2 40:1 82:1 135:3 26:2 115:1 106:1 42:1 107:1 55:1 25:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	349	Christopher Garcia	Joltik Box	18775				papier		2026-12-26T14:16:38.458757+00:00	170:2 183:1 145:2 171:2 169:2 37:1 50:1 7:1 35:1 6:1 34:1 5:1 10:4 11:4 101:4 9:1 14:4 12:3 62:2 13:1 17:1 53:1 23:2 173:1 64:1 105:1 107:5 55:5 25:2 135:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	350	Sean Clough	Flareon Noctowl	18776				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 93:1 94:1 95:2 96:1 97:1 98:2 99:1 7:1 6:1 35:1 5:1 100:1 101:3 9:2 11:2 39:1 102:1 136:1 38:1 14:4 12:3 30:2 17:1 16:1 18:1 89:1 103:1 104:1 54:2 40:1 42:2 106:2 107:2 25:2 55:1
+k	Team Rocket's Wobbuffet	DRI 82	DRI	82	Basic	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	352	Noel Nevarez	Rocket's Mewtwo	18777				papier		2026-12-26T14:16:38.458757+00:00	246:4 247:3 248:3 249:1 208:1 5:1 7:1 273:1 250:4 251:4 252:3 253:1 12:4 254:4 13:3 14:2 19:2 62:2 16:2 53:1 23:2 255:3 256:4 55:3 25:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	353	Tyler McCutchan	Grimmsnarl Froslass	18778				papier		2026-12-26T14:16:38.458757+00:00	56:4 58:3 3:3 120:2 60:2 57:2 29:1 27:1 10:4 9:4 8:2 11:2 14:2 30:2 15:2 18:2 16:2 12:1 61:1 17:1 20:1 21:2 63:1 166:1 65:2 82:1 24:1 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	355	Derek Hu	Grimmsnarl Froslass	18779				papier		2026-12-26T14:16:38.458757+00:00	3:4 120:3 60:3 56:2 58:2 29:2 57:1 34:1 27:1 8:4 9:4 10:3 11:2 14:4 16:3 18:2 20:1 61:1 30:1 62:1 15:1 12:1 64:1 63:1 21:1 65:2 24:1 26:7
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	356	Meili Swanson	Grimmsnarl Froslass	18780				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 58:2 59:2 60:2 57:2 29:2 27:1 10:4 9:4 8:4 11:2 18:2 16:2 30:2 12:1 20:1 17:1 15:1 13:1 21:2 63:1 77:1 64:1 65:2 24:2 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	358	Jaden Manso	Poison Archaludon	18781				papier		2026-12-26T14:16:38.458757+00:00	194:3 195:3 196:2 197:2 35:1 51:1 7:1 34:1 211:1 123:1 29:1 3:1 178:4 11:3 8:2 136:1 9:1 14:4 12:3 16:3 13:2 62:2 20:1 75:1 198:3 140:2 199:3 135:6 26:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	359	Sebastian Castillo	Raging Bolt Ogerpon	18782				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 110:2 98:2 35:1 50:1 7:1 112:1 6:1 111:1 34:1 113:1 114:4 11:2 101:2 9:1 119:1 14:4 16:3 12:3 13:2 116:1 53:1 54:2 40:1 55:6 107:3 115:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	360	John Perez	Raging Bolt Ogerpon	18783				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 110:3 49:3 98:2 112:1 35:1 7:1 34:1 113:1 6:1 50:1 111:1 114:4 101:2 11:2 14:4 12:4 13:3 16:2 19:1 116:1 53:1 54:2 40:1 55:5 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	363	Logan Jolicoeur	Ethan's Typhlosion	18784				papier		2026-12-26T14:16:38.458757+00:00	224:4 225:3 226:4 31:3 32:3 29:1 27:1 227:1 228:4 10:3 11:2 9:2 8:1 30:4 12:3 16:2 15:2 17:1 139:1 229:1 18:1 20:1 21:2 188:1 105:2 24:1 42:6
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	364	Randall Mcclelland	Raging Bolt Ogerpon	18785				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 110:2 98:2 35:1 34:1 7:1 50:1 112:1 111:1 6:1 113:1 114:4 101:2 11:1 9:1 119:1 14:4 12:4 13:3 16:2 19:1 116:1 53:1 54:2 40:1 55:5 107:3 115:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	366	D. Mark Courtney	Gholdengo	18786				papier		2026-12-26T14:16:38.458757+00:00	130:4 131:4 31:2 32:2 3:1 7:1 10:4 72:3 11:2 39:1 9:1 132:4 30:4 14:2 62:2 13:2 16:2 134:1 139:1 12:1 89:1 18:1 21:2 40:1 135:3 26:2 107:1 115:1 106:1 42:1 55:1 25:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	367	Dillon Johnson	Gholdengo Dragapult	18787				papier		2026-12-26T14:16:38.458757+00:00	130:3 187:1 131:4 31:2 32:2 33:1 7:1 3:1 10:4 72:2 11:2 9:1 39:1 30:4 132:4 16:2 62:2 14:2 134:1 13:1 18:1 89:1 12:1 21:2 40:2 135:3 26:2 25:2 115:1 42:1 106:1 107:1 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	368	Jeff Bernard	Flareon Noctowl	18788				papier		2026-12-26T14:16:38.458757+00:00	91:4 92:4 94:1 93:1 95:2 96:1 97:1 98:2 112:1 100:1 7:1 6:1 99:1 122:1 5:1 35:1 101:3 9:2 11:2 102:1 71:1 39:1 14:4 30:2 12:2 89:1 17:1 103:1 18:1 16:1 168:1 104:1 54:2 106:2 107:2 42:2 25:2 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	369	Bryce Mills	Gholdengo Dragapult	18789				papier		2026-12-26T14:16:38.458757+00:00	130:4 131:4 31:2 32:2 33:1 7:1 3:1 10:4 11:2 72:2 9:1 39:1 101:1 30:4 132:4 16:2 14:2 62:2 18:1 89:1 13:1 134:1 12:1 21:2 40:1 135:3 25:2 26:2 42:1 55:1 106:1 115:1 107:1
+k	Toedscool	SVI 25	SVI	25	Basic	No	seite
+k	Toedscool	PAR 15	PAR	15	Basic	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	370	Michael Natto	Toedscruel Ogerpon	18790				papier		2026-12-26T14:16:38.458757+00:00	274:2 275:2 47:3 48:1 49:4 7:1 6:1 29:1 50:1 51:1 35:1 8:4 9:3 11:2 52:4 14:4 19:4 12:2 17:2 53:1 54:4 55:12
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	371	Richard Cleveland	Grimmsnarl Froslass	18791				papier		2026-12-26T14:16:38.458757+00:00	56:3 58:3 3:3 59:2 60:2 57:2 37:1 29:1 27:1 10:4 9:4 8:3 11:1 18:3 30:2 15:2 16:2 20:1 13:1 19:1 12:1 17:1 21:2 64:1 63:1 24:2 65:2 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	372	Connor Lefevre	Grimmsnarl Froslass	18792				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 58:3 59:2 60:2 57:2 37:1 29:1 10:4 9:3 8:3 11:1 18:2 15:2 19:2 30:2 20:1 12:1 13:1 133:1 16:1 17:1 63:2 21:1 64:1 23:1 24:2 65:2 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	373	Jared Powell	Joltik Box	18793				papier		2026-12-26T14:16:38.458757+00:00	170:2 183:1 145:2 169:2 171:2 35:1 6:1 7:1 34:1 206:1 5:1 10:4 101:4 11:4 12:4 62:4 14:4 89:1 13:1 53:1 23:2 77:1 64:1 107:5 55:5 25:2 135:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	374	Miguel Angel Lopez Bernal	Raging Bolt Ogerpon	18794				papier		2026-12-26T14:16:38.458757+00:00	91:2 186:1 92:3 110:3 49:3 98:2 112:1 35:1 111:1 7:1 6:1 34:1 113:1 50:1 114:4 11:2 101:1 119:1 14:4 12:4 13:3 16:2 19:1 53:1 116:1 54:2 40:1 55:5 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	375	Evan Tsoi	Joltik Box	18795				papier		2026-12-26T14:16:38.458757+00:00	170:2 183:1 171:2 145:2 169:2 6:1 35:1 5:1 7:1 50:1 34:1 206:1 10:4 101:4 11:4 14:4 12:4 62:3 17:1 13:1 53:1 23:2 173:1 64:1 107:5 55:5 25:2 135:2
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	376	Yizhi Ren	Grimmsnarl Froslass	18796				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 58:2 57:3 59:2 60:2 29:1 27:1 10:4 9:4 8:3 11:2 30:2 18:2 16:2 14:1 12:1 17:1 61:1 15:1 20:1 21:2 63:1 64:1 77:1 166:1 65:2 24:1 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	377	Garrett Dukes	Flareon Noctowl	18797				papier		2026-12-26T14:16:38.458757+00:00	91:3 109:1 92:4 93:1 94:1 96:2 95:2 97:1 98:2 99:1 7:1 6:1 5:1 35:1 100:1 101:3 11:2 102:1 39:1 9:1 71:1 14:4 12:2 30:2 16:2 88:1 89:1 168:1 19:1 18:1 103:1 54:2 106:3 42:2 25:2 107:2 55:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	378	Seth McKee	Raging Bolt Ogerpon	18798				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 49:3 110:2 98:2 111:1 35:1 113:1 112:1 7:1 6:1 34:1 50:1 114:4 101:2 119:1 11:1 9:1 14:4 13:3 12:3 16:2 53:1 116:1 18:1 54:2 40:1 55:6 107:3 115:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	380	Rolando Flores Estrada	Raging Bolt Ogerpon	18799				papier		2026-12-26T14:16:38.458757+00:00	91:3 92:3 49:3 110:2 98:2 112:1 113:1 34:1 6:1 111:1 7:1 50:1 35:1 114:4 101:2 9:1 11:1 12:4 14:4 13:3 16:2 53:1 116:1 18:1 23:1 54:2 40:1 55:5 107:3 115:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	381	Colby Rose	Grimmsnarl Froslass	18800				papier		2026-12-26T14:16:38.458757+00:00	3:4 56:3 58:3 59:2 60:2 57:2 29:1 37:1 44:1 9:4 10:4 8:2 11:2 30:3 18:2 15:2 12:2 16:1 17:1 13:1 19:1 20:1 21:1 63:1 64:1 65:2 24:2 26:8
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	382	Aiden Tripi	Raging Bolt Ogerpon	18801				papier		2026-12-26T14:16:38.458757+00:00	91:2 109:1 92:3 49:3 110:2 98:2 112:1 113:1 7:1 51:1 100:1 35:1 114:4 39:1 9:1 102:1 101:1 11:1 119:1 14:4 12:3 13:3 16:2 116:2 168:1 75:1 53:1 54:2 40:1 55:5 115:3 107:3
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	383	Victor de Velasco	Toedscruel Ogerpon	18802				papier		2026-12-26T14:16:38.458757+00:00	45:4 47:3 48:1 49:4 7:1 51:1 6:1 50:1 35:1 29:1 8:4 9:3 11:2 52:4 14:4 19:4 17:2 12:2 53:1 54:4 40:1 55:11
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	385	Simon Belanyi	Gholdengo	18803				papier		2026-12-26T14:16:38.458757+00:00	130:4 131:4 31:3 32:3 3:1 7:1 10:4 72:3 9:1 11:1 39:1 30:4 132:4 62:2 18:2 14:2 139:2 134:1 13:1 12:1 16:1 21:2 40:1 135:3 26:2 55:1 107:1 42:1 106:1 25:1 115:1
+k	Practice Studio	PAL 186	PAL	186	Stadium	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	386	Brandyn Holland	Iron Thorns Crustle	18804				papier		2026-12-26T14:16:38.458757+00:00	241:4 239:3 240:3 10:4 11:4 101:3 9:3 200:2 8:1 136:1 62:4 14:2 30:1 242:1 16:1 13:1 90:2 173:2 21:1 22:1 276:2 201:1 55:4 107:4 164:2 244:2 79:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	387	Anthony Giler	Dragapult Dusknoir	18805				papier		2026-12-26T14:16:38.458757+00:00	31:4 32:4 33:2 80:3 81:2 83:1 29:2 27:1 36:1 7:1 34:1 9:4 8:3 10:2 84:2 11:2 12:4 30:4 16:3 18:2 13:1 89:1 88:1 64:1 40:2 25:2 42:2 41:2
+k	Rocky Helmet	SVI 193	SVI	193	Tool	No	seite
+k	Levincia	JTG 150	JTG	150	Stadium	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	388	Claudio Avendano	Gholdengo	18806				papier		2026-12-26T14:16:38.458757+00:00	130:4 131:4 210:1 67:2 66:1 27:1 7:1 3:1 10:4 72:3 11:2 39:1 30:4 132:4 12:2 14:2 16:2 13:1 18:1 134:1 89:1 21:2 277:1 64:1 40:1 278:1 135:3 107:2 42:1 106:1 26:1 55:1 25:1 115:1
+k	Umbreon ex	PRE 60	PRE	60	Stage 1	No	seite
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	389	Ryan Ferry	Flareon Noctowl	18807				papier		2026-12-26T14:16:38.458757+00:00	91:3 109:1 92:4 94:1 93:1 95:2 96:1 97:1 279:1 98:2 99:1 100:1 5:1 35:1 6:1 7:1 101:3 11:2 9:2 71:1 102:1 39:1 14:4 12:3 30:2 16:2 103:1 89:1 18:1 17:1 104:1 54:2 42:2 106:2 107:2 55:1 26:1 25:1
+d	0034	463	NAIC 2025, New Orleans – Limitless	2025-06-13	SVI-DRI	390	Yijian Fan	Gardevoir	18808				papier		2026-12-26T14:16:38.458757+00:00	0:3 1:3 2:2 3:3 28:1 4:1 44:1 27:1 5:1 7:1 8:4 10:3 9:3 12:4 13:3 16:2 15:2 14:2 18:2 30:1 17:1 20:1 23:2 21:1 24:2 25:7 26:3
+E	11323

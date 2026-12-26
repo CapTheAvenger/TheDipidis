@@ -1,0 +1,337 @@
+#decklisten-kompakt 1
+S	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	card_name	card_identifier	set_code	set_number	count	type	is_ace_spec	quelle	spielerzahl	druck_quelle	scraped_at
+K	card_name	card_identifier	set_code	set_number	type	is_ace_spec	druck_quelle
+D	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	quelle	spielerzahl	scraped_at
+k	Munkidori	TWM 95	TWM	95	Basic	No	seite
+k	Ralts	SVI 84	SVI	84	Basic	No	seite
+k	Kirlia	SVI 85	SVI	85	Stage 1	No	seite
+k	Gardevoir ex	SVI 86	SVI	86	Stage 2	No	seite
+k	Scream Tail	PAR 86	PAR	86	Basic	No	seite
+k	Fezandipiti ex	SFA 38	SFA	38	Basic	No	seite
+k	Flutter Mane	TEF 78	TEF	78	Basic	No	seite
+k	Lillie's Clefairy ex	JTG 56	JTG	56	Basic	No	seite
+k	Mew ex	MEW 151	MEW	151	Basic	No	seite
+k	Professor's Research	JTG 155	JTG	155	Supporter	No	seite
+k	Iono	PAL 185	PAL	185	Supporter	No	seite
+k	Arven	OBF 186	OBF	186	Supporter	No	seite
+k	Ultra Ball	SVI 196	SVI	196	Item	No	seite
+k	Earthen Vessel	PAR 163	PAR	163	Item	No	seite
+k	Rare Candy	SVI 191	SVI	191	Item	No	seite
+k	Counter Catcher	PAR 160	PAR	160	Item	No	seite
+k	Night Stretcher	SFA 61	SFA	61	Item	No	seite
+k	Nest Ball	SVI 181	SVI	181	Item	No	seite
+k	Super Rod	PAL 188	PAL	188	Item	No	seite
+k	Secret Box	TWM 163	TWM	163	Item	Yes	seite
+k	Technical Machine: Evolution	PAR 178	PAR	178	Tool	No	seite
+k	Technical Machine: Devolution	PAR 177	PAR	177	Tool	No	seite
+k	Bravery Charm	PAL 173	PAL	173	Tool	No	seite
+k	Artazon	PAL 171	PAL	171	Stadium	No	seite
+k	Psychic Energy	SVE 5	SVE	5	Basic Energy	No	seite
+k	Darkness Energy	SVE 7	SVE	7	Basic Energy	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	1	Riley McKay	Gardevoir	18916				papier		2026-12-26T15:19:30.021575+00:00	0:4 1:3 2:2 3:2 4:1 5:1 6:1 7:1 8:1 9:4 10:4 11:2 12:4 13:3 14:2 15:2 16:2 17:2 18:1 19:1 20:2 21:1 22:1 23:2 24:7 25:4
+k	Dreepy	TWM 128	TWM	128	Basic	No	seite
+k	Drakloak	TWM 129	TWM	129	Stage 1	No	seite
+k	Dragapult ex	TWM 130	TWM	130	Stage 2	No	seite
+k	Duskull	PRE 35	PRE	35	Basic	No	seite
+k	Dusclops	PRE 36	PRE	36	Stage 1	No	seite
+k	Dusknoir	PRE 37	PRE	37	Stage 2	No	seite
+k	Budew	PRE 4	PRE	4	Basic	No	seite
+k	Latias ex	SSP 76	SSP	76	Basic	No	seite
+k	Hawlucha	SVI 118	SVI	118	Basic	No	seite
+k	Bloodmoon Ursaluna ex	TWM 141	TWM	141	Basic	No	seite
+k	Boss's Orders	PAL 172	PAL	172	Supporter	No	seite
+k	Hilda	WHT 84	WHT	84	Supporter	No	seite
+k	Buddy-Buddy Poffin	TEF 144	TEF	144	Item	No	seite
+k	Jamming Tower	TWM 153	TWM	153	Stadium	No	seite
+k	Luminous Energy	PAL 191	PAL	191	Special Energy	No	seite
+k	Fire Energy	SVE 2	SVE	2	Basic Energy	No	seite
+k	Neo Upper Energy	TEF 162	TEF	162	Special Energy	Yes	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	2	Justin Newdorf	Dragapult Dusknoir	18917				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:3 29:2 30:2 31:1 32:2 33:1 34:1 5:1 35:1 0:1 9:4 10:4 36:2 37:2 38:4 16:4 12:4 15:3 17:1 39:2 40:3 24:2 41:1 42:1
+k	Hoothoot	SCR 114	SCR	114	Basic	No	seite
+k	Noctowl	SCR 115	SCR	115	Stage 1	No	seite
+k	Raging Bolt ex	TEF 123	TEF	123	Basic	No	seite
+k	Teal Mask Ogerpon ex	TWM 25	TWM	25	Basic	No	seite
+k	Fan Rotom	SCR 118	SCR	118	Basic	No	seite
+k	Raging Bolt	SCR 111	SCR	111	Basic	No	seite
+k	Koraidon	SSP 116	SSP	116	Basic	No	seite
+k	Ditto	MEW 132	MEW	132	Basic	No	seite
+k	Chien-Pao	SSP 56	SSP	56	Basic	No	seite
+k	Squawkabilly ex	PAL 169	PAL	169	Basic	No	seite
+k	Professor Sada's Vitality	PAR 170	PAR	170	Supporter	No	seite
+k	Crispin	SCR 133	SCR	133	Supporter	No	seite
+k	Professor Turo's Scenario	PAR 171	PAR	171	Supporter	No	seite
+k	Energy Retrieval	SVI 171	SVI	171	Item	No	seite
+k	Energy Switch	SVI 173	SVI	173	Item	No	seite
+k	Prime Catcher	TEF 157	TEF	157	Item	Yes	seite
+k	Area Zero Underdepths	SCR 131	SCR	131	Stadium	No	seite
+k	Grass Energy	SVE 1	SVE	1	Basic Energy	No	seite
+k	Lightning Energy	SVE 4	SVE	4	Basic Energy	No	seite
+k	Fighting Energy	SVE 6	SVE	6	Basic Energy	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	3	Shizuki Nakagawa	Raging Bolt Ogerpon	18918				papier		2026-12-26T15:19:30.021575+00:00	43:3 44:3 45:3 46:3 47:2 48:1 49:1 50:1 51:1 33:1 52:1 5:1 53:4 36:2 54:1 10:1 55:1 17:4 12:4 13:3 16:2 56:1 57:1 58:1 59:3 60:5 61:3 62:3
+k	Charmander	PAF 7	PAF	7	Basic	No	seite
+k	Charmeleon	MEW 5	MEW	5	Stage 1	No	seite
+k	Charizard ex	OBF 125	OBF	125	Stage 2	No	seite
+k	Pidgey	OBF 162	OBF	162	Basic	No	seite
+k	Pidgeotto	MEW 17	MEW	17	Stage 1	No	seite
+k	Pidgeot ex	OBF 164	OBF	164	Stage 2	No	seite
+k	Cleffa	OBF 80	OBF	80	Basic	No	seite
+k	Chi-Yu	PAR 29	PAR	29	Basic	No	seite
+k	Jacq	SVI 175	SVI	175	Supporter	No	seite
+k	Briar	SCR 132	SCR	132	Supporter	No	seite
+k	Air Balloon	BLK 79	BLK	79	Tool	No	seite
+k	Maximum Belt	TEF 154	TEF	154	Tool	Yes	seite
+k	Mist Energy	TEF 161	TEF	161	Special Energy	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	4	Junya Tanaka	Charizard Pidgeot	18919				papier		2026-12-26T15:19:30.021575+00:00	63:4 64:2 65:3 66:2 67:1 68:2 29:2 30:1 31:1 69:1 70:1 5:1 11:4 10:3 36:3 71:1 72:1 38:4 12:3 14:3 15:2 18:2 17:1 20:1 73:1 74:1 23:2 41:6 75:1
+k	Charmeleon	PAF 8	PAF	8	Stage 1	No	seite
+k	Pidgey	MEW 16	MEW	16	Basic	No	seite
+k	Pal Pad	SVI 182	SVI	182	Item	No	seite
+k	Defiance Band	SVI 169	SVI	169	Tool	No	seite
+k	Mesagoza	SVI 178	SVI	178	Stadium	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	5	Öjvind Svinhufvud	Charizard Pidgeot	18920				papier		2026-12-26T15:19:30.021575+00:00	63:3 76:1 64:1 65:3 29:2 30:1 31:1 77:2 67:1 68:2 70:1 69:1 5:1 52:1 11:3 36:2 10:2 72:1 55:1 9:1 12:4 38:4 14:4 18:2 15:2 78:1 16:1 19:1 79:1 20:1 23:1 80:1 41:5 75:1
+k	N's Zorua	JTG 97	JTG	97	Basic	No	seite
+k	N's Zoroark ex	JTG 98	JTG	98	Stage 1	No	seite
+k	N's Reshiram	JTG 116	JTG	116	Basic	No	seite
+k	Wellspring Mask Ogerpon ex	TWM 64	TWM	64	Basic	No	seite
+k	Cornerstone Mask Ogerpon ex	TWM 112	TWM	112	Basic	No	seite
+k	Switch	SVI 194	SVI	194	Item	No	seite
+k	N's PP Up	JTG 153	JTG	153	Item	No	seite
+k	Technical Machine: Turbo Energize	PAR 179	PAR	179	Tool	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	6	Mateusz Łaszkiewicz	N's Zoroark	18921				papier		2026-12-26T15:19:30.021575+00:00	81:4 82:4 0:3 83:2 5:1 35:1 84:1 85:1 11:4 10:3 36:3 9:1 55:1 17:3 38:3 15:2 12:1 18:1 78:1 16:1 57:1 19:1 13:1 86:1 87:1 88:2 20:1 73:1 23:2 25:7 62:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	100	Bartosz Bialik	N's Zoroark	18921				papier		2026-12-26T15:19:30.021575+00:00	81:4 82:4 0:3 83:2 5:1 35:1 84:1 85:1 11:4 10:3 36:3 9:1 55:1 17:3 38:3 15:2 12:1 18:1 78:1 16:1 57:1 19:1 13:1 86:1 87:1 88:2 20:1 73:1 23:2 25:7 62:1
+k	Gimmighoul	SSP 97	SSP	97	Basic	No	seite
+k	Gimmighoul	PAR 87	PAR	87	Basic	No	seite
+k	Gholdengo ex	PAR 139	PAR	139	Stage 1	No	seite
+k	Gholdengo	SSP 131	SSP	131	Stage 1	No	seite
+k	Genesect ex	BLK 67	BLK	67	Basic	No	seite
+k	Togepi	OBF 83	OBF	83	Basic	No	seite
+k	Togekiss	SSP 72	SSP	72	Stage 2	No	seite
+k	Ciphermaniac's Codebreaking	TEF 145	TEF	145	Supporter	No	seite
+k	Superior Energy Retrieval	PAL 189	PAL	189	Item	No	seite
+k	Tool Scrapper	WHT 85	WHT	85	Item	No	seite
+k	Pokégear 3.0	SVI 186	SVI	186	Item	No	seite
+k	Energy Search Pro	SSP 176	SSP	176	Item	Yes	seite
+k	Levincia	JTG 150	JTG	150	Stadium	No	seite
+k	Metal Energy	SVE 8	SVE	8	Basic Energy	No	seite
+k	Water Energy	SVE 3	SVE	3	Basic Energy	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	7	Piper Lepine	Gholdengo	18922				papier		2026-12-26T15:19:30.021575+00:00	89:3 90:1 91:4 92:1 93:2 94:1 95:1 5:1 0:1 96:4 11:3 36:3 55:1 97:4 38:4 17:3 12:1 98:1 99:1 16:1 13:1 14:1 100:1 73:3 23:1 101:1 102:3 61:2 60:1 103:1 41:1 62:1 24:1 25:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	19	Julian Gort-Barry	Gholdengo	18922				papier		2026-12-26T15:19:30.021575+00:00	89:3 90:1 91:4 92:1 93:2 94:1 95:1 5:1 0:1 96:4 11:3 36:3 55:1 97:4 38:4 17:3 12:1 98:1 99:1 16:1 13:1 14:1 100:1 73:3 23:1 101:1 102:3 61:2 60:1 103:1 41:1 62:1 24:1 25:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	47	Bodhi Robinson	Gholdengo	18922				papier		2026-12-26T15:19:30.021575+00:00	89:3 90:1 91:4 92:1 93:2 94:1 95:1 5:1 0:1 96:4 11:3 36:3 55:1 97:4 38:4 17:3 12:1 98:1 99:1 16:1 13:1 14:1 100:1 73:3 23:1 101:1 102:3 61:2 60:1 103:1 41:1 62:1 24:1 25:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	105	Nathan Ginsburg	Gholdengo	18922				papier		2026-12-26T15:19:30.021575+00:00	89:3 90:1 91:4 92:1 93:2 94:1 95:1 5:1 0:1 96:4 11:3 36:3 55:1 97:4 38:4 17:3 12:1 98:1 99:1 16:1 13:1 14:1 100:1 73:3 23:1 101:1 102:3 61:2 60:1 103:1 41:1 62:1 24:1 25:1
+k	Toedscool	PAR 16	PAR	16	Basic	No	seite
+k	Toedscruel	PAR 17	PAR	17	Stage 1	No	seite
+k	Pecharunt ex	SFA 39	SFA	39	Basic	No	seite
+k	Janine's Secret Art	PRE 112	PRE	112	Supporter	No	seite
+k	Unfair Stamp	TWM 165	TWM	165	Item	Yes	seite
+k	Binding Mochi	PRE 95	PRE	95	Tool	No	seite
+k	N's Castle	JTG 152	JTG	152	Stadium	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	8	Marco Cifuentes Meta	N's Zoroark	18923				papier		2026-12-26T15:19:30.021575+00:00	81:4 82:4 104:2 105:1 0:2 83:2 69:1 35:1 106:1 5:1 11:4 107:2 36:2 55:2 10:2 38:4 17:3 15:2 18:2 57:2 12:1 13:1 78:1 108:1 20:2 109:1 110:2 25:7
+k	Iron Bundle	PAR 56	PAR	56	Basic	No	seite
+k	Picnic Basket	SVI 184	SVI	184	Item	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	9	Landen Kaetler	Gholdengo	18924				papier		2026-12-26T15:19:30.021575+00:00	89:3 90:1 91:4 92:1 93:2 5:1 0:1 111:1 36:4 11:4 96:2 55:2 97:4 38:4 17:3 16:2 12:1 13:1 98:1 112:1 100:1 73:3 101:2 102:3 61:2 25:1 41:1 24:1 60:1 62:1 103:1
+k	Brock's Scouting	JTG 146	JTG	146	Supporter	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	10	Daigo Yoshihara	Dragapult Dusknoir	18925				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:2 29:3 30:2 31:1 32:2 0:1 34:1 35:1 5:1 33:1 9:4 10:4 36:3 37:2 113:1 12:4 38:4 16:3 15:3 39:2 40:3 24:2 42:1 41:1
+k	Scyther	MEW 123	MEW	123	Basic	No	seite
+k	Scizor	OBF 141	OBF	141	Stage 1	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	11	Ryota Tanaka	Gholdengo	18926				papier		2026-12-26T15:19:30.021575+00:00	89:4 91:4 93:2 114:1 115:1 5:1 0:1 11:4 36:4 113:2 96:2 38:4 17:4 97:4 112:2 100:1 13:1 16:1 15:1 98:1 73:3 101:1 102:3 61:2 60:1 41:1 103:1 24:1 62:1 25:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	66	Shinnosuke Sato	Gholdengo	18926				papier		2026-12-26T15:19:30.021575+00:00	89:4 91:4 93:2 114:1 115:1 5:1 0:1 11:4 36:4 113:2 96:2 38:4 17:4 97:4 112:2 100:1 13:1 16:1 15:1 98:1 73:3 101:1 102:3 61:2 60:1 41:1 103:1 24:1 62:1 25:1
+k	Ethan's Pichu	DRI 71	DRI	71	Basic	No	seite
+k	Energy Search	SVI 172	SVI	172	Item	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	12	Matt Bacnis	Charizard Pidgeot	18927				papier		2026-12-26T15:19:30.021575+00:00	63:4 64:1 76:1 65:2 29:2 30:1 31:1 66:2 67:1 68:2 116:1 69:1 70:1 5:1 11:4 10:3 36:2 113:1 71:1 55:1 72:1 38:4 14:3 12:3 15:2 18:2 117:1 20:1 74:1 73:1 23:2 41:5 75:1
+k	Gimmighoul	PAR 88	PAR	88	Basic	No	seite
+k	Genesect	SFA 40	SFA	40	Basic	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	13	Esteban O’Compley	Gholdengo	18928				papier		2026-12-26T15:19:30.021575+00:00	118:2 89:1 90:1 91:4 93:2 114:1 115:1 119:1 0:1 5:1 11:4 36:4 55:2 10:1 96:1 97:4 38:4 17:4 16:2 15:1 100:1 98:1 13:1 73:3 101:1 102:3 61:2 62:1 24:1 60:1 25:1 103:1 41:1
+k	Drifloon	SVI 89	SVI	89	Basic	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	14	Calvin Connor	Gardevoir	18929				papier		2026-12-26T15:19:30.021575+00:00	0:4 1:3 2:2 3:2 7:1 8:1 5:1 4:1 120:1 10:4 9:4 11:2 12:4 13:3 17:2 14:2 16:2 15:2 19:1 18:1 20:2 22:2 23:2 24:7 25:4
+k	Elgyem	BLK 40	BLK	40	Basic	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	15	Benny Billinger	Dragapult Dusknoir	18930				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:2 29:2 30:2 31:1 32:2 35:1 5:1 34:1 0:1 121:1 33:1 9:4 10:4 36:2 37:2 16:4 12:4 38:4 15:3 17:1 39:2 40:3 24:2 41:1 42:1
+k	Joltik	SCR 50	SCR	50	Basic	No	seite
+k	Galvantula	SFA 2	SFA	2	Stage 1	No	seite
+k	Iron Hands ex	PAR 70	PAR	70	Basic	No	seite
+k	Pikachu ex	SSP 57	SSP	57	Basic	No	seite
+k	Miraidon ex	SVI 81	SVI	81	Basic	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	16	Aaron Arturo Aguirre Osuna	Gholdengo Joltik Box	18931				papier		2026-12-26T15:19:30.021575+00:00	89:2 118:1 90:1 91:3 122:2 123:1 124:2 125:1 93:1 5:1 33:1 126:1 36:4 11:4 113:4 55:1 17:4 97:3 13:3 38:2 112:1 58:1 73:2 22:1 101:2 60:4 61:4 102:3
+k	Ethan's Sudowoodo	DRI 93	DRI	93	Basic	No	seite
+k	Maractus	JTG 8	JTG	8	Basic	No	seite
+k	Penny	SVI 183	SVI	183	Supporter	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	17	Keito Arai	Dragapult	18932				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:3 0:2 32:2 33:1 35:1 127:1 34:1 5:1 85:1 128:1 10:4 9:4 36:3 113:2 37:1 55:1 129:1 38:4 12:4 15:3 16:1 78:1 18:1 40:4 24:2 42:1 41:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	76	Haru Nishikawa	Dragapult	18932				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:3 0:2 32:2 33:1 35:1 127:1 34:1 5:1 85:1 128:1 10:4 9:4 36:3 113:2 37:1 55:1 129:1 38:4 12:4 15:3 16:1 78:1 18:1 40:4 24:2 42:1 41:1
+k	Frillish	WHT 44	WHT	44	Basic	No	seite
+k	Jellicent ex	WHT 45	WHT	45	Stage 1	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	18	Kian Amini	Gardevoir Jellicent	18933				papier		2026-12-26T15:19:30.021575+00:00	1:3 2:2 3:2 0:3 130:2 131:1 4:1 8:1 7:1 5:1 10:4 9:4 11:2 12:4 13:3 16:2 14:2 17:2 15:2 18:1 19:1 20:2 22:1 21:1 23:2 24:7 25:3
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	73	Henry Chao	Gardevoir Jellicent	18933				papier		2026-12-26T15:19:30.021575+00:00	1:3 2:2 3:2 0:3 130:2 131:1 4:1 8:1 7:1 5:1 10:4 9:4 11:2 12:4 13:3 16:2 14:2 17:2 15:2 18:1 19:1 20:2 22:1 21:1 23:2 24:7 25:3
+k	Slither Wing	PAR 107	PAR	107	Basic	No	seite
+k	Terapagos ex	SCR 128	SCR	128	Basic	No	seite
+k	Judge	DRI 167	DRI	167	Supporter	No	seite
+k	Glass Trumpet	SCR 135	SCR	135	Item	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	20	Augusto Cesar Beringuer	Raging Bolt Ogerpon	18934				papier		2026-12-26T15:19:30.021575+00:00	43:3 44:3 46:3 45:2 47:2 48:1 132:1 50:1 5:1 8:1 33:1 133:1 53:4 54:2 36:1 134:1 72:1 12:4 17:4 13:2 16:2 58:1 15:1 57:1 56:1 135:1 59:2 39:1 60:5 62:3 61:3
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	21	Ciaran Farah	Gholdengo	18935				papier		2026-12-26T15:19:30.021575+00:00	89:3 90:1 91:4 92:1 93:2 5:1 0:1 11:4 36:4 96:3 55:2 38:4 97:4 17:3 16:2 12:1 15:1 98:1 13:1 100:1 73:3 101:2 102:3 61:2 24:1 103:1 62:1 25:1 60:1 41:1
+k	Hoothoot	PRE 77	PRE	77	Basic	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	22	Shoichi Saito	Raging Bolt Ogerpon	18936				papier		2026-12-26T15:19:30.021575+00:00	43:2 136:1 44:3 45:3 46:3 47:2 49:1 5:1 48:1 52:1 51:1 50:1 33:1 53:4 36:2 54:1 10:1 134:1 17:4 12:4 13:3 16:2 58:1 56:1 59:3 60:6 62:3 61:3
+k	Varoom	SFA 43	SFA	43	Basic	No	seite
+k	Revavroom	SVI 142	SVI	142	Stage 1	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	23	Gabriel Smart	Gholdengo	18937				papier		2026-12-26T15:19:30.021575+00:00	89:3 90:1 91:4 92:1 137:1 138:1 5:1 0:1 93:1 11:4 36:3 96:2 55:2 38:4 97:4 17:3 12:1 99:1 112:1 13:1 98:1 15:1 100:1 18:1 73:2 20:1 101:2 102:3 61:2 103:1 24:1 60:1 25:1 62:1 41:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	24	Lok Kan Hui	Raging Bolt Ogerpon	18938				papier		2026-12-26T15:19:30.021575+00:00	43:2 136:1 44:3 46:3 45:2 47:2 50:1 33:1 8:1 132:1 48:1 5:1 53:4 54:2 10:1 55:1 134:1 36:1 12:4 17:4 13:3 16:2 15:1 57:1 58:1 56:1 59:2 39:1 60:5 62:3 61:3
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	25	Preston Rutledge	Gardevoir	18939				papier		2026-12-26T15:19:30.021575+00:00	0:4 1:3 2:2 3:2 6:1 4:1 7:1 5:1 8:1 10:4 9:4 11:2 12:4 13:3 17:2 16:2 15:2 14:2 18:1 19:1 21:2 20:2 23:2 24:7 25:4
+k	Team Rocket's Watchtower	DRI 180	DRI	180	Stadium	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	26	Misaki Kumada	Gholdengo	18940				papier		2026-12-26T15:19:30.021575+00:00	89:3 90:1 91:4 93:2 114:1 115:1 5:1 0:1 11:4 36:4 96:2 55:2 38:4 17:4 97:4 16:1 112:1 98:1 15:1 13:1 100:1 73:3 101:1 139:1 102:3 25:2 61:1 60:1 41:1 62:1 103:1 24:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	27	Noah Sakadjian	Dragapult Dusknoir	18941				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:2 29:2 30:2 31:1 32:2 5:1 34:1 0:1 33:1 35:1 10:4 9:4 36:3 37:1 71:1 12:4 38:4 16:4 15:3 17:1 39:2 40:3 24:2 42:1 41:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	28	Taisei Ito	Dragapult Dusknoir	18942				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:3 29:3 30:2 31:1 32:2 34:1 0:1 5:1 35:1 33:1 9:4 10:4 36:3 113:2 37:1 38:4 12:4 15:3 16:2 14:1 39:1 40:3 24:2 41:1 42:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	29	Andres Lostaunau	Gholdengo	18943				papier		2026-12-26T15:19:30.021575+00:00	89:3 90:1 91:4 92:1 93:2 119:1 5:1 0:1 11:4 96:3 36:3 55:1 17:4 38:4 97:4 16:2 100:1 15:1 99:1 86:1 98:1 13:1 73:3 101:1 102:3 61:2 41:1 103:1 25:1 60:1 24:1 62:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	30	Trevore Read	Gholdengo	18944				papier		2026-12-26T15:19:30.021575+00:00	89:3 118:1 91:4 92:1 93:2 0:1 5:1 36:4 11:4 96:4 55:2 38:4 97:4 17:3 16:2 98:1 15:1 13:1 100:1 12:1 73:3 101:1 102:3 61:2 60:1 62:1 25:1 103:1 41:1 24:1
+k	Eevee	SSP 143	SSP	143	Basic	No	seite
+k	Leafeon ex	PRE 6	PRE	6	Stage 1	No	seite
+k	Tera Orb	SSP 189	SSP	189	Item	No	seite
+k	Sparkling Crystal	SCR 142	SCR	142	Tool	Yes	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	31	Alex Schemanske	Tera Box	18945				papier		2026-12-26T15:19:30.021575+00:00	43:3 136:1 44:4 47:2 84:2 140:1 141:1 50:1 133:1 33:1 5:1 7:1 111:1 46:1 35:1 125:1 8:1 54:4 36:2 10:1 9:1 55:1 17:4 12:3 57:2 13:1 16:1 18:1 142:1 143:1 73:1 59:2 39:1 60:4 24:2 103:1 61:1 102:1
+k	Charcadet	PAR 26	PAR	26	Basic	No	seite
+k	Armarouge	SVI 41	SVI	41	Stage 1	No	seite
+k	Ethan's Ho-Oh ex	DRI 39	DRI	39	Basic	No	seite
+k	Durant ex	SSP 4	SSP	4	Basic	No	seite
+k	Munkidori ex	SFA 37	SFA	37	Basic	No	seite
+k	Reshiram ex	WHT 20	WHT	20	Basic	No	seite
+k	Carmine	TWM 145	TWM	145	Supporter	No	seite
+k	Prism Energy	BLK 86	BLK	86	Special Energy	No	seite
+k	Legacy Energy	TWM 167	TWM	167	Special Energy	Yes	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	32	Nathan Spry	Ho-Oh Armarouge	18946				papier		2026-12-26T15:19:30.021575+00:00	144:3 145:2 146:2 111:1 5:1 8:1 33:1 52:1 84:1 133:1 70:1 147:1 7:1 148:1 106:1 149:1 124:1 150:4 9:4 10:2 36:1 16:4 12:4 17:4 18:1 78:1 59:3 41:7 151:3 152:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	33	Nerses Fatunz	Gholdengo	18947				papier		2026-12-26T15:19:30.021575+00:00	89:3 118:1 91:4 29:2 30:1 31:1 93:2 5:1 11:4 36:3 96:2 55:1 38:4 97:4 17:3 16:2 12:1 13:1 100:1 15:1 112:1 99:1 98:1 14:1 73:2 101:1 102:3 61:2 41:1 25:1 103:1 60:1 62:1 24:1
+k	Chansey	MEW 113	MEW	113	Basic	No	seite
+k	Zacian ex	SVP 198	SVP	198	Basic	No	seite
+k	Redeemable Ticket	JTG 156	JTG	156	Item	No	seite
+k	Academy at Night	SFA 54	SFA	54	Stadium	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	34	Caleb Rogerson	Gholdengo	18948				papier		2026-12-26T15:19:30.021575+00:00	89:3 90:1 91:4 93:2 153:2 5:1 0:1 154:1 11:3 96:3 36:3 55:2 38:4 97:4 17:3 16:1 99:1 13:1 15:1 98:1 155:1 100:1 73:3 101:1 156:1 102:3 61:2 25:1 24:1 41:1 103:1 60:1 62:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	72	Jon Eng	Gholdengo	18948				papier		2026-12-26T15:19:30.021575+00:00	89:3 90:1 91:4 93:2 153:2 5:1 0:1 154:1 11:3 96:3 36:3 55:2 38:4 97:4 17:3 16:1 99:1 13:1 15:1 98:1 155:1 100:1 73:3 101:1 156:1 102:3 61:2 25:1 24:1 41:1 103:1 60:1 62:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	35	David Walerian Rzepka	Dragapult	18949				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:3 32:2 29:1 30:1 35:1 5:1 34:1 0:1 33:1 9:4 10:4 36:4 113:3 55:2 12:4 38:4 15:3 16:2 39:2 40:3 41:2 24:2 42:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	36	Julio Santos De Leon	Dragapult Dusknoir	18950				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:2 29:2 30:2 31:1 32:2 35:1 0:1 5:1 34:1 33:1 85:1 10:4 9:4 37:2 36:2 113:1 38:4 12:4 16:4 15:3 17:1 14:1 40:3 24:2 42:1 41:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	37	William Azevedo	Gardevoir	18951				papier		2026-12-26T15:19:30.021575+00:00	1:3 2:2 3:2 0:3 130:1 4:1 120:1 7:1 8:1 5:1 10:4 11:4 9:3 36:1 12:4 13:3 14:2 16:2 18:1 15:1 17:1 38:1 19:1 20:2 22:2 23:2 24:7 25:3
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	78	Pedro Pertusi	Gardevoir	18951				papier		2026-12-26T15:19:30.021575+00:00	1:3 2:2 3:2 0:3 130:1 4:1 120:1 7:1 8:1 5:1 10:4 11:4 9:3 36:1 12:4 13:3 14:2 16:2 18:1 15:1 17:1 38:1 19:1 20:2 22:2 23:2 24:7 25:3
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	102	Leandro Fernandes	Gardevoir	18951				papier		2026-12-26T15:19:30.021575+00:00	1:3 2:2 3:2 0:3 130:1 4:1 120:1 7:1 8:1 5:1 10:4 11:4 9:3 36:1 12:4 13:3 14:2 16:2 18:1 15:1 17:1 38:1 19:1 20:2 22:2 23:2 24:7 25:3
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	38	Vianney Leroy	Gholdengo	18952				papier		2026-12-26T15:19:30.021575+00:00	89:3 90:1 91:4 92:1 93:2 119:1 5:1 0:1 11:4 96:3 36:3 55:2 38:4 97:4 17:3 13:1 18:1 100:1 112:1 98:1 15:1 12:1 99:1 73:3 101:1 102:3 61:2 41:1 25:1 60:1 24:1 62:1 103:1
+k	Team Rocket's Petrel	DRI 176	DRI	176	Supporter	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	39	Daniel Magda	Gholdengo	18953				papier		2026-12-26T15:19:30.021575+00:00	89:3 90:1 91:4 93:2 137:1 138:1 5:1 47:1 11:4 36:4 55:2 157:1 38:4 13:4 97:3 17:3 16:1 19:1 12:1 112:1 73:3 101:2 23:1 102:6 61:5
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	40	Chung Yin Kwan	Dragapult Charizard	18954				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:2 63:2 76:1 64:1 65:2 0:1 5:1 32:1 34:1 70:1 11:4 10:4 36:2 37:1 38:4 12:3 14:2 16:2 15:2 108:1 18:1 17:1 20:1 73:1 39:1 41:5 40:3 24:1
+k	Marnie's Impidimp	DRI 134	DRI	134	Basic	No	seite
+k	Marnie's Morgrem	DRI 135	DRI	135	Stage 1	No	seite
+k	Marnie's Grimmsnarl ex	DRI 136	DRI	136	Stage 2	No	seite
+k	Snorunt	TWM 51	TWM	51	Basic	No	seite
+k	Froslass	TWM 53	TWM	53	Stage 1	No	seite
+k	Shaymin	DRI 10	DRI	10	Basic	No	seite
+k	Spikemuth Gym	DRI 169	DRI	169	Stadium	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	41	Aaron Curry	Grimmsnarl Froslass	18955				papier		2026-12-26T15:19:30.021575+00:00	0:4 158:3 159:2 160:2 161:2 162:2 32:1 163:1 9:4 10:4 11:4 36:3 38:2 15:2 16:2 14:2 17:1 12:1 19:1 18:1 99:1 20:2 21:1 73:1 164:2 23:1 25:8
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	42	Vitor Lugon	Dragapult Dusknoir	18956				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:2 29:2 30:2 31:1 32:2 52:1 34:1 33:1 0:1 5:1 35:1 10:4 9:4 36:3 37:1 38:4 16:4 12:4 15:3 17:2 39:1 40:3 24:2 41:1 42:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	68	Victor Freitas	Dragapult Dusknoir	18956				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:2 29:2 30:2 31:1 32:2 52:1 34:1 33:1 0:1 5:1 35:1 10:4 9:4 36:3 37:1 38:4 16:4 12:4 15:3 17:2 39:1 40:3 24:2 41:1 42:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	93	João Pedro Medeiros Zambrano	Dragapult Dusknoir	18956				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:2 29:2 30:2 31:1 32:2 52:1 34:1 33:1 0:1 5:1 35:1 10:4 9:4 36:3 37:1 38:4 16:4 12:4 15:3 17:2 39:1 40:3 24:2 41:1 42:1
+k	Iron Leaves ex	TEF 25	TEF	25	Basic	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	43	Nico Alabas	Raging Bolt Ogerpon	18957				papier		2026-12-26T15:19:30.021575+00:00	43:2 136:1 44:3 46:3 45:2 47:2 48:1 33:1 5:1 8:1 165:1 32:1 35:1 132:1 50:1 53:4 54:1 134:1 36:1 55:1 17:4 12:3 13:3 16:3 57:1 15:1 58:1 59:2 39:1 60:5 62:3 61:3
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	44	Anselm Sim	Grimmsnarl Froslass	18958				papier		2026-12-26T15:19:30.021575+00:00	0:4 158:3 159:2 160:2 161:2 162:2 35:1 32:1 163:1 10:4 11:4 36:3 9:3 15:2 17:2 16:2 14:2 19:1 117:1 18:1 12:1 38:1 21:1 20:1 73:1 164:3 23:1 25:8
+k	Rigid Band	MEW 165	MEW	165	Tool	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	45	Maddox Corcoran	Gholdengo	18959				papier		2026-12-26T15:19:30.021575+00:00	89:3 90:1 91:4 93:2 114:1 115:1 0:1 5:1 11:4 36:3 55:2 96:2 10:1 97:4 38:4 17:3 100:1 15:1 98:1 12:1 16:1 112:1 13:1 73:3 166:1 23:1 102:3 25:2 41:1 61:1 60:1 103:1 24:1 62:1
+k	Toedscool	OBF 118	OBF	118	Basic	No	seite
+k	Luxurious Cape	PAR 166	PAR	166	Tool	No	seite
+k	Town Store	OBF 196	OBF	196	Stadium	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	46	Yoshiyuki Arai	Dragapult	18960				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:3 0:2 167:1 105:1 69:1 32:1 121:1 34:1 128:1 5:1 33:1 35:1 9:4 10:4 36:3 113:2 55:2 38:4 12:4 16:2 15:2 143:1 168:1 169:1 40:4 24:3
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	56	Hayato Suzuki	Dragapult	18960				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:3 0:2 167:1 105:1 69:1 32:1 121:1 34:1 128:1 5:1 33:1 35:1 9:4 10:4 36:3 113:2 55:2 38:4 12:4 16:2 15:2 143:1 168:1 169:1 40:4 24:3
+k	Moonlit Hill	PAF 81	PAF	81	Stadium	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	48	Yuya Tada	Gholdengo	18961				papier		2026-12-26T15:19:30.021575+00:00	89:3 90:1 91:4 93:2 114:1 115:1 0:1 5:1 11:4 36:4 96:2 55:2 38:4 17:4 97:4 15:1 16:1 13:1 98:1 112:1 99:1 100:1 73:3 170:1 102:4 61:1 60:1 41:1 62:1 25:1 24:1 103:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	49	Yerco Valencia	Raging Bolt Ogerpon	18962				papier		2026-12-26T15:19:30.021575+00:00	43:3 136:1 44:3 46:3 47:2 45:2 35:1 5:1 8:1 50:1 48:1 33:1 132:1 85:1 53:4 54:2 36:1 10:1 17:4 12:4 16:2 13:2 135:1 57:1 58:1 59:2 101:1 60:6 61:3 62:3
+k	Brave Bangle	WHT 80	WHT	80	Tool	No	seite
+k	Powerglass	SFA 63	SFA	63	Tool	No	seite
+k	Lively Stadium	SSP 180	SSP	180	Stadium	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	50	Chunhchih Chen	Joltik Box	18963				papier		2026-12-26T15:19:30.021575+00:00	122:2 123:1 124:2 125:2 165:1 35:1 33:1 8:1 111:1 126:1 5:1 7:1 11:4 54:4 36:4 12:4 17:4 99:3 13:1 16:1 58:1 22:2 73:1 171:1 172:1 173:1 61:5 60:5 102:2 24:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	51	Andre Bortoni Miranda	Raging Bolt Ogerpon	18964				papier		2026-12-26T15:19:30.021575+00:00	46:4 45:3 52:2 8:2 49:1 5:1 165:1 51:1 48:1 33:1 53:4 54:3 36:2 10:1 13:4 12:4 17:4 16:2 99:2 58:1 97:1 59:3 60:6 61:3 62:3
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	52	Thomas Launay	Gholdengo	18965				papier		2026-12-26T15:19:30.021575+00:00	89:3 90:1 91:4 92:1 93:2 119:1 5:1 0:1 11:4 36:4 96:3 55:2 97:4 38:4 17:3 15:1 18:1 13:1 100:1 98:1 112:1 12:1 73:3 101:1 102:3 61:2 25:1 103:1 41:1 60:1 24:1 62:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	53	Raito Chiku	Raging Bolt Ogerpon	18966				papier		2026-12-26T15:19:30.021575+00:00	43:3 44:3 46:3 45:2 47:2 48:1 49:1 50:1 165:1 52:1 5:1 33:1 51:1 53:4 36:2 134:1 54:1 12:4 17:4 13:3 16:3 57:1 58:1 59:3 60:6 61:3 62:3
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	54	Wichakorn Lohavichitranon	Gholdengo	18967				papier		2026-12-26T15:19:30.021575+00:00	89:3 90:1 91:4 92:1 93:2 114:1 115:1 5:1 0:1 11:4 36:3 96:2 55:2 10:1 38:4 97:4 17:3 13:1 15:1 16:1 98:1 99:1 100:1 12:1 73:2 139:2 102:3 25:2 61:1 103:1 41:1 60:1 24:1 62:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	55	Karin Nondetkul	Dragapult Dusknoir	18968				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:3 29:2 30:2 31:1 32:2 34:1 0:1 33:1 5:1 35:1 9:4 10:4 36:3 37:2 38:4 12:4 16:4 15:3 17:1 39:1 40:3 24:2 42:1 41:1
+k	Eevee	MEW 133	MEW	133	Basic	No	seite
+k	Flareon ex	PRE 14	PRE	14	Stage 1	No	seite
+k	Eevee ex	PRE 75	PRE	75	Basic	No	seite
+k	Chi-Yu	TWM 39	TWM	39	Basic	No	seite
+k	Cyrano	SSP 170	SSP	170	Supporter	No	seite
+k	Black Belt's Training	JTG 143	JTG	143	Supporter	No	seite
+k	Gravity Mountain	SSP 177	SSP	177	Stadium	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	57	Huichan Chun	Flareon Noctowl	18969				papier		2026-12-26T15:19:30.021575+00:00	43:4 44:4 174:1 140:1 175:2 141:1 47:2 176:1 84:1 133:1 8:1 5:1 177:1 54:3 36:2 10:1 178:1 72:1 55:1 179:1 17:4 12:3 38:2 15:2 16:2 142:1 18:1 86:1 73:1 143:1 59:2 180:1 41:3 103:2 61:2 60:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	58	Daniel Powell	Dragapult Dusknoir	18970				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:2 29:2 30:2 31:1 32:2 0:1 34:1 35:1 5:1 33:1 9:4 10:4 36:3 37:2 38:4 12:4 16:4 15:3 17:1 39:2 40:3 24:2 42:1 41:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	82	Cyrus McCane	Dragapult Dusknoir	18970				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:2 29:2 30:2 31:1 32:2 0:1 34:1 35:1 5:1 33:1 9:4 10:4 36:3 37:2 38:4 12:4 16:4 15:3 17:1 39:2 40:3 24:2 42:1 41:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	112	Christian Chase	Dragapult Dusknoir	18970				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:2 29:2 30:2 31:1 32:2 0:1 34:1 35:1 5:1 33:1 9:4 10:4 36:3 37:2 38:4 12:4 16:4 15:3 17:1 39:2 40:3 24:2 42:1 41:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	116	Simon Feng	Dragapult Dusknoir	18970				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:2 29:2 30:2 31:1 32:2 0:1 34:1 35:1 5:1 33:1 9:4 10:4 36:3 37:2 38:4 12:4 16:4 15:3 17:1 39:2 40:3 24:2 42:1 41:1
+k	Sylveon ex	SSP 86	SSP	86	Stage 1	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	59	Andrea Zorat	Flareon Noctowl	18971				papier		2026-12-26T15:19:30.021575+00:00	43:4 44:4 140:1 174:1 175:2 181:1 141:1 47:2 176:1 133:1 5:1 7:1 8:1 84:1 33:1 54:3 36:2 10:1 178:1 55:1 72:1 17:4 12:3 15:2 38:2 18:1 16:1 142:1 143:1 73:1 59:2 180:1 41:2 103:2 61:2 24:2 60:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	62	Dario Scarnò	Flareon Noctowl	18971				papier		2026-12-26T15:19:30.021575+00:00	43:4 44:4 140:1 174:1 175:2 181:1 141:1 47:2 176:1 133:1 5:1 7:1 8:1 84:1 33:1 54:3 36:2 10:1 178:1 55:1 72:1 17:4 12:3 15:2 38:2 18:1 16:1 142:1 143:1 73:1 59:2 180:1 41:2 103:2 61:2 24:2 60:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	60	Kazuki Sugimoto	Dragapult Charizard	18972				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:2 63:3 64:2 65:2 70:1 0:1 69:1 11:4 36:4 9:3 10:3 38:4 12:3 14:2 18:2 15:2 19:1 20:1 73:1 23:1 41:5 40:4
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	61	Jack Gregory-Campbell	Flareon Noctowl	18973				papier		2026-12-26T15:19:30.021575+00:00	43:4 44:4 140:1 174:1 175:2 141:1 181:1 47:2 176:1 33:1 5:1 7:1 8:1 133:1 84:1 54:3 36:2 10:2 72:1 178:1 55:1 17:4 12:3 38:2 16:2 15:1 18:1 86:1 142:1 143:1 59:2 41:2 61:2 103:2 24:2 60:1
+k	Chansey	TWM 133	TWM	133	Basic	No	seite
+k	Blissey ex	TWM 134	TWM	134	Stage 1	No	seite
+k	Precious Trolley	SSP 185	SSP	185	Item	Yes	seite
+k	Exp. Share	SVI 174	SVI	174	Tool	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	63	Fernando Cifuentes	Blissey	18974				papier		2026-12-26T15:19:30.021575+00:00	182:4 183:4 0:4 85:2 36:4 11:4 10:3 9:2 12:4 99:4 17:2 112:2 16:2 184:1 13:1 88:2 166:2 185:1 73:1 169:2 25:7 62:2
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	64	Samuel Scime	Gholdengo	18975				papier		2026-12-26T15:19:30.021575+00:00	89:2 90:1 118:1 91:4 92:1 93:2 0:1 5:1 36:4 11:4 55:2 96:2 10:1 97:4 38:4 17:3 98:1 12:1 16:1 13:1 100:1 15:1 99:1 73:3 101:1 170:1 102:3 61:2 24:1 41:1 60:1 103:1 25:1 62:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	65	Rafael Yuiti	Dragapult Dusknoir	18976				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:2 29:2 30:2 31:1 34:2 32:2 0:1 33:1 5:1 35:1 10:4 9:4 36:3 37:2 16:4 12:4 38:4 15:3 39:2 40:3 24:2 42:1 41:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	67	Yusuke Koara	Dragapult Dusknoir	18977				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:2 29:3 30:2 31:2 32:2 34:1 5:1 33:1 35:1 10:4 9:4 36:3 37:1 113:1 38:4 12:4 16:3 15:3 14:2 39:1 40:2 24:2 41:2 42:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	69	Shunki Aida	Dragapult Dusknoir	18978				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:3 29:2 30:2 31:1 32:2 34:1 0:1 5:1 33:1 35:1 9:4 10:4 36:3 113:2 37:1 12:4 38:4 16:3 15:3 14:1 39:1 40:3 24:2 42:1 41:1
+k	Lana's Aid	TWM 155	TWM	155	Supporter	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	70	Fabio Cozzolino	Gholdengo	18979				papier		2026-12-26T15:19:30.021575+00:00	89:4 91:4 93:2 114:1 115:1 119:1 5:1 11:4 36:3 55:2 96:2 186:1 38:4 17:4 97:4 100:1 98:1 112:1 16:1 15:1 13:1 73:3 166:1 101:1 102:3 61:2 62:1 25:1 24:1 103:1 60:1 41:1
+k	Harlequin	WHT 83	WHT	83	Supporter	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	71	Hermanni Hietalahti	Raging Bolt Ogerpon	18980				papier		2026-12-26T15:19:30.021575+00:00	43:2 136:1 44:3 46:3 47:2 45:2 48:1 133:1 5:1 8:1 51:1 50:1 33:1 53:4 54:2 36:1 55:1 187:1 72:1 17:4 12:4 13:2 16:2 56:1 57:1 15:1 58:1 59:3 60:5 61:3 62:3
+k	Letter of Encouragement	OBF 189	OBF	189	Item		seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	74	Jelle van Kampen	Gholdengo	18981				papier		2026-12-26T15:19:30.021575+00:00	89:3 90:1 91:4 92:1 93:2 137:1 138:1 47:1 5:1 36:4 11:3 157:2 55:2 38:4 17:3 97:3 13:3 12:1 188:1 112:1 19:1 18:1 73:3 101:2 102:6 61:5
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	75	Matěj Nesvadba	Charizard Dragapult	18982				papier		2026-12-26T15:19:30.021575+00:00	26:3 27:3 28:1 63:3 64:1 76:1 65:3 0:2 69:1 5:1 70:1 36:4 11:4 10:4 38:4 12:3 14:2 17:1 15:1 16:1 18:1 20:2 73:1 74:1 180:2 41:5 40:4
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	104	Miłosz Dyrlica	Charizard Dragapult	18982				papier		2026-12-26T15:19:30.021575+00:00	26:3 27:3 28:1 63:3 64:1 76:1 65:3 0:2 69:1 5:1 70:1 36:4 11:4 10:4 38:4 12:3 14:2 17:1 15:1 16:1 18:1 20:2 73:1 74:1 180:2 41:5 40:4
+k	Pokémon Catcher	SVI 187	SVI	187	Item	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	77	Sammy Allen	Raging Bolt Ogerpon	18983				papier		2026-12-26T15:19:30.021575+00:00	45:3 46:3 124:2 122:2 132:1 8:1 5:1 33:1 126:1 52:1 53:4 36:2 54:2 55:1 17:4 12:4 99:3 16:2 13:2 189:2 97:1 58:1 59:3 60:6 61:4 62:3
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	79	Kim Minsuk	Gardevoir	18984				papier		2026-12-26T15:19:30.021575+00:00	1:3 2:2 3:2 0:3 130:1 4:1 120:1 8:1 5:1 7:1 9:4 10:4 11:2 36:1 12:4 13:3 17:2 16:2 14:2 18:1 15:1 19:1 22:3 20:2 23:2 24:7 25:3
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	95	Daekyung Ok	Gardevoir	18984				papier		2026-12-26T15:19:30.021575+00:00	1:3 2:2 3:2 0:3 130:1 4:1 120:1 8:1 5:1 7:1 9:4 10:4 11:2 36:1 12:4 13:3 17:2 16:2 14:2 18:1 15:1 19:1 22:3 20:2 23:2 24:7 25:3
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	80	Jesse Spencer	Gardevoir	18985				papier		2026-12-26T15:19:30.021575+00:00	1:3 2:2 3:2 0:3 120:1 4:1 8:1 5:1 163:1 7:1 10:4 9:4 11:2 12:4 13:3 16:2 14:2 17:2 15:2 19:1 18:1 20:2 22:2 23:2 24:8 25:3
+k	Hoothoot	TEF 126	TEF	126	Basic	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	81	Zixuan Wang	Flareon Noctowl	18986				papier		2026-12-26T15:19:30.021575+00:00	190:3 43:1 44:4 174:1 140:1 175:2 181:1 141:1 47:2 176:1 133:1 7:1 33:1 84:1 5:1 54:3 36:2 10:1 72:1 55:1 37:1 178:1 17:4 12:3 16:2 38:2 18:1 15:1 142:1 86:1 143:1 59:2 180:1 41:2 103:2 61:2 24:2 60:1
+k	Enhanced Hammer	TWM 148	TWM	148	Item	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	83	Woraat Limpanyalert	Dragapult	18987				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:2 32:2 29:1 30:1 0:1 35:1 5:1 119:1 34:1 163:1 11:4 10:4 36:2 37:2 55:1 113:1 38:4 12:3 15:3 16:2 191:1 108:1 185:1 22:1 79:1 73:1 23:1 40:3 41:2 24:2
+k	Charcadet	SSP 32	SSP	32	Basic	No	seite
+k	Ceruledge ex	SSP 36	SSP	36	Stage 1	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	84	Grant Shen	Gholdengo	18988				papier		2026-12-26T15:19:30.021575+00:00	89:3 90:1 91:4 93:2 192:1 193:1 5:1 0:1 11:3 96:3 36:3 55:2 72:1 38:4 97:4 17:4 99:2 13:1 16:1 15:1 100:1 73:3 101:1 102:3 41:2 61:2 60:1 25:1 103:1 24:1 62:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	114	Abaan Ahmed	Gholdengo	18988				papier		2026-12-26T15:19:30.021575+00:00	89:3 90:1 91:4 93:2 192:1 193:1 5:1 0:1 11:3 96:3 36:3 55:2 72:1 38:4 97:4 17:4 99:2 13:1 16:1 15:1 100:1 73:3 101:1 102:3 41:2 61:2 60:1 25:1 103:1 24:1 62:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	85	Hitotsugu Kono	Raging Bolt Ogerpon	18989				papier		2026-12-26T15:19:30.021575+00:00	43:2 136:1 44:3 46:3 45:2 48:2 47:2 49:1 50:1 5:1 33:1 52:1 53:4 36:1 54:1 10:1 134:1 12:4 17:4 13:3 16:2 15:1 97:1 57:1 58:1 59:2 173:1 60:6 61:3 62:3
+k	Feebas	SSP 41	SSP	41	Basic	No	seite
+k	Milotic ex	SSP 42	SSP	42	Stage 1	No	seite
+k	Girafarig	PAL 154	PAL	154	Basic	No	seite
+k	Farigiraf ex	TEF 108	TEF	108	Stage 1	No	seite
+k	Tatsugiri	TWM 131	TWM	131	Basic	No	seite
+k	Hero's Cape	TEF 152	TEF	152	Tool	Yes	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	86	Ryunosuke Murata	Milotic Farigiraf	18990				papier		2026-12-26T15:19:30.021575+00:00	194:3 195:2 196:2 197:2 0:2 85:2 198:1 111:1 47:1 36:4 11:4 10:3 54:3 9:2 99:2 12:1 17:1 38:1 18:1 16:1 13:1 86:1 15:1 20:2 88:2 199:1 23:3 25:3 24:3 62:2 103:2
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	87	Steven Varesko	Gholdengo	18991				papier		2026-12-26T15:19:30.021575+00:00	89:3 90:1 91:4 92:1 93:2 0:1 5:1 11:4 36:3 96:3 55:2 38:4 97:4 17:3 16:2 15:1 100:1 98:1 13:1 99:1 112:1 12:1 73:2 101:2 102:3 61:2 41:1 103:1 25:1 60:1 24:1 62:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	88	Edmund Khoo	Flareon Noctowl	18992				papier		2026-12-26T15:19:30.021575+00:00	43:3 136:1 44:4 140:1 174:1 175:2 181:1 141:1 47:2 176:1 33:1 5:1 7:1 84:1 8:1 50:1 133:1 10:3 54:3 36:2 72:1 178:1 55:1 17:4 12:3 16:2 38:1 18:1 142:1 86:1 143:1 59:2 41:2 24:2 103:2 61:2 60:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	89	Harel Manhaim	Raging Bolt Ogerpon	18993				papier		2026-12-26T15:19:30.021575+00:00	43:2 136:1 44:3 46:3 45:2 47:2 165:1 35:1 33:1 5:1 52:1 8:1 48:1 50:1 53:4 54:2 10:1 36:1 12:4 17:4 13:3 16:2 15:1 57:1 56:1 58:1 59:2 39:1 60:5 61:3 62:3
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	90	Juyoung Hong	Dragapult Dusknoir	18994				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:2 29:2 30:2 31:1 32:2 33:1 5:1 34:1 35:1 0:1 9:4 10:4 36:3 37:2 12:4 38:4 16:3 15:3 17:2 39:2 40:3 24:2 42:1 41:1
+k	Snorunt	PAR 37	PAR	37	Basic	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	91	Jalen Jones	Grimmsnarl Froslass	18995				papier		2026-12-26T15:19:30.021575+00:00	0:4 158:3 159:2 160:2 161:1 200:1 162:2 32:1 111:1 198:1 35:1 11:4 10:4 9:3 36:2 16:2 17:2 15:2 14:2 19:1 117:1 18:1 38:1 12:1 20:2 21:1 73:1 164:2 23:1 25:8
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	92	Hui Yuan Huang	Gholdengo	18996				papier		2026-12-26T15:19:30.021575+00:00	89:3 118:1 91:4 114:1 115:1 93:1 0:1 119:1 5:1 11:4 36:4 96:2 10:1 55:1 97:4 38:4 17:3 16:2 100:1 15:1 98:1 13:1 73:3 20:1 139:1 23:1 102:3 25:2 41:1 61:1 60:1 103:1 24:1 62:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	94	Hin Long Yung	Raging Bolt Ogerpon	18997				papier		2026-12-26T15:19:30.021575+00:00	43:3 44:3 46:3 45:2 47:2 48:1 132:1 165:1 50:1 5:1 33:1 8:1 53:4 54:2 36:2 134:1 55:1 17:4 12:3 13:3 16:2 56:1 57:1 15:1 58:1 59:2 39:1 60:5 61:3 62:3
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	96	Su Chia-Hsing	Charizard Dragapult	18998				papier		2026-12-26T15:19:30.021575+00:00	63:3 64:2 65:2 26:3 27:3 28:1 77:1 67:1 68:1 70:1 69:1 0:1 5:1 11:4 10:3 36:2 113:2 37:1 38:4 12:3 14:2 15:1 58:1 191:1 16:1 18:1 20:2 168:1 23:1 41:6 40:3
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	97	Owen Rhoads	Joltik Box	18999				papier		2026-12-26T15:19:30.021575+00:00	122:2 123:1 126:2 124:2 8:2 125:2 33:1 5:1 111:1 35:1 7:1 165:1 11:4 54:4 36:4 12:4 99:4 17:4 13:1 58:1 172:1 73:1 22:1 61:5 60:5 24:2 102:2
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	98	Carter Malnaik	Raging Bolt Ogerpon	19000				papier		2026-12-26T15:19:30.021575+00:00	43:3 44:3 46:3 45:2 47:2 85:1 35:1 8:1 48:1 51:1 33:1 5:1 50:1 53:4 36:2 54:2 134:1 17:4 12:4 13:3 16:2 56:1 57:1 58:1 59:3 60:5 61:3 62:3
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	99	Vincent Owen	Gholdengo	19001				papier		2026-12-26T15:19:30.021575+00:00	89:3 90:1 91:4 92:1 29:2 30:1 31:1 93:2 5:1 0:1 36:3 96:3 11:3 55:2 38:4 97:4 17:3 100:1 13:1 16:1 15:1 14:1 12:1 73:3 101:1 102:4 61:2 25:1 62:1 103:1 60:1 24:1
+k	Jet Energy	PAL 190	PAL	190	Special Energy	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	101	Jeremy Gumila	Charizard Dusknoir	19002				papier		2026-12-26T15:19:30.021575+00:00	29:4 30:3 31:2 63:3 64:2 65:2 198:2 70:1 11:4 10:3 71:3 9:3 36:2 14:4 16:2 15:2 38:2 12:2 184:1 18:1 20:2 79:1 73:1 41:6 201:2
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	103	Yu Che Yang	Charizard Pidgeot	19003				papier		2026-12-26T15:19:30.021575+00:00	63:4 76:1 64:1 65:3 77:2 67:1 68:2 43:1 44:1 0:1 69:1 70:1 5:1 11:4 10:3 36:2 71:1 55:1 72:1 12:4 38:4 14:3 18:2 15:2 20:2 73:1 74:1 23:2 41:5 40:1 25:1
+k	Vitality Band	SVI 197	SVI	197	Tool	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	106	Sodai Masuda	Joltik Box	19004				papier		2026-12-26T15:19:30.021575+00:00	122:2 123:1 126:2 124:2 125:2 52:1 8:1 5:1 33:1 35:1 165:1 7:1 11:4 54:4 36:4 17:4 12:4 99:2 16:1 15:1 13:1 58:1 22:2 172:1 202:1 61:5 60:5 102:2 24:2
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	107	Chuan Hao	Gholdengo	19005				papier		2026-12-26T15:19:30.021575+00:00	89:3 118:1 91:4 93:2 114:1 115:1 85:1 0:1 32:1 5:1 36:4 11:4 96:2 10:1 55:1 97:4 38:4 17:3 100:1 112:1 86:1 13:1 16:1 73:3 101:1 139:1 102:3 61:2 62:1 24:1 60:1 25:1 103:1 41:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	108	Takuto Kyubun	Dragapult Dusknoir	19006				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:2 29:2 30:2 31:1 32:2 0:1 34:1 35:1 5:1 33:1 10:4 9:4 36:3 37:2 38:4 12:4 16:4 15:3 14:1 17:1 39:1 40:3 24:2 41:1 42:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	109	Eemeli Reijonen	Gholdengo	19007				papier		2026-12-26T15:19:30.021575+00:00	89:2 118:1 90:1 91:4 92:1 93:2 5:1 0:1 11:4 96:3 36:3 55:2 97:4 38:4 17:3 16:2 12:1 98:1 13:1 15:1 112:1 100:1 73:3 101:2 102:3 61:2 25:1 24:1 62:1 103:1 41:1 60:1
+k	Team Rocket's Venture Bomb	DRI 179	DRI	179	Item	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	110	Jason Wee Chee Siang	Gholdengo	19008				papier		2026-12-26T15:19:30.021575+00:00	89:4 91:4 92:1 93:2 119:1 5:1 0:1 11:4 36:4 55:2 96:1 38:4 97:4 17:3 100:1 15:1 112:1 98:1 13:1 16:1 203:1 12:1 73:3 101:2 102:4 61:2 41:1 103:1 60:1 24:1 25:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	111	Nico Gist	Gholdengo	19009				papier		2026-12-26T15:19:30.021575+00:00	89:4 91:4 92:1 93:2 0:1 5:1 32:1 11:4 36:3 96:3 55:2 38:4 97:4 17:3 16:2 12:1 13:1 98:1 112:1 15:1 100:1 73:3 101:1 102:3 61:2 41:1 62:1 60:1 103:1 24:1 25:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	113	Drew Stephenson	Gholdengo	19010				papier		2026-12-26T15:19:30.021575+00:00	89:3 90:1 91:4 93:2 137:1 138:1 5:1 47:1 36:4 11:4 55:2 157:1 38:4 13:4 97:3 17:3 18:1 112:1 19:1 12:1 73:3 101:2 23:1 102:6 61:5
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	115	James Kowalski	Raging Bolt Ogerpon	19011				papier		2026-12-26T15:19:30.021575+00:00	43:2 136:1 44:3 46:3 47:2 45:2 5:1 8:1 33:1 50:1 48:1 35:1 51:1 85:1 53:4 54:2 36:2 134:1 17:4 12:4 13:3 16:2 56:1 58:1 57:1 59:3 60:5 61:3 62:3
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	117	Konsta Kallama	Gardevoir	19012				papier		2026-12-26T15:19:30.021575+00:00	1:3 2:2 3:2 0:2 130:1 131:1 120:1 4:1 7:1 8:1 5:1 10:4 9:3 11:2 12:4 16:4 17:3 13:3 14:2 15:2 19:1 22:3 20:2 23:2 24:7 25:2
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	118	Pang Kai Hing	Charizard Pidgeot	19013				papier		2026-12-26T15:19:30.021575+00:00	63:3 64:1 76:1 65:2 77:1 66:1 67:2 68:2 0:1 69:1 70:1 5:1 11:4 10:3 36:2 72:1 37:1 113:1 55:1 38:4 12:4 15:2 18:2 14:2 112:1 78:1 20:2 73:1 74:1 23:2 41:5 40:1 25:1 75:1
+k	Future Booster Energy Capsule	TEF 149	TEF	149	Tool	No	seite
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	119	Ruben Alejandro Canul Mendoza	Joltik Box	19014				papier		2026-12-26T15:19:30.021575+00:00	122:2 123:1 126:2 124:2 125:2 5:1 165:1 33:1 35:1 119:1 8:1 7:1 36:4 11:4 54:4 10:1 17:4 12:3 99:2 13:1 18:1 58:1 22:2 73:1 204:1 180:1 60:5 61:5 24:2 102:2
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	120	So Koiwai	Raging Bolt Ogerpon	19015				papier		2026-12-26T15:19:30.021575+00:00	43:3 44:3 45:3 46:3 47:2 50:1 48:1 49:1 52:1 33:1 5:1 165:1 8:1 53:4 54:2 36:2 134:1 17:4 12:4 13:2 16:2 56:1 57:1 58:1 59:2 39:1 60:5 61:3 62:3
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	121	Lewis Beck	Dragapult Dusknoir	19016				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:2 29:2 30:2 31:1 32:2 33:1 35:1 0:1 34:1 5:1 163:1 10:4 9:4 36:3 37:1 113:1 38:4 12:4 16:3 15:2 17:1 86:1 39:2 40:3 24:2 41:1 42:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	122	Jan Hausmann	Gholdengo	19017				papier		2026-12-26T15:19:30.021575+00:00	89:3 118:1 91:4 93:2 114:1 115:1 0:1 5:1 111:1 119:1 11:4 36:4 96:2 55:2 17:4 38:4 97:4 16:2 100:1 13:1 15:1 73:3 170:1 102:4 41:1 60:1 103:1 24:1 62:1 61:1 25:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	123	Felix Treadwell	Gholdengo	19018				papier		2026-12-26T15:19:30.021575+00:00	89:3 118:1 91:4 92:1 93:2 5:1 0:1 36:4 11:4 96:2 55:2 10:1 97:4 38:4 17:3 16:2 13:1 100:1 98:1 99:1 112:1 15:1 73:2 166:1 101:1 102:3 61:2 25:1 41:1 60:1 24:1 62:1 103:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	124	Luke Parkes	Dragapult Dusknoir	19019				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:2 29:2 30:2 31:1 32:2 34:1 33:1 5:1 35:1 128:1 0:1 10:4 9:4 36:3 37:2 12:4 38:4 16:4 15:3 17:1 39:1 40:3 24:2 41:1 42:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	125	Takumi Uemura	Gholdengo	19020				papier		2026-12-26T15:19:30.021575+00:00	89:4 91:4 93:2 114:1 115:1 5:1 0:1 11:4 36:4 96:3 10:1 55:1 38:4 17:4 97:4 16:2 13:1 15:1 100:1 73:3 139:2 102:3 25:2 41:1 60:1 103:1 61:1 24:1 62:1
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	126	Shunsuke Ozawa	Dragapult Charizard	19021				papier		2026-12-26T15:19:30.021575+00:00	26:4 27:4 28:2 63:2 64:1 65:2 70:1 0:1 32:1 34:1 5:1 11:4 10:4 36:3 9:2 38:4 12:3 14:2 15:2 17:1 16:1 18:1 108:1 20:1 73:1 139:1 41:5 40:4
+d	0035	500	World Championships 2025 – Limitless	2025-08-15	SVI-BLK	127	Jianjian He	Grimmsnarl Froslass	19022				papier		2026-12-26T15:19:30.021575+00:00	0:4 158:3 159:2 160:2 161:2 162:2 163:1 111:1 35:1 32:1 10:4 11:4 9:3 36:2 38:2 15:2 16:2 14:2 19:1 12:1 18:1 13:1 20:2 73:1 21:1 23:2 164:2 25:8
+E	3765

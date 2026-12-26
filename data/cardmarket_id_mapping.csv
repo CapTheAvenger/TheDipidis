@@ -178,7 +178,7 @@
 30C,CC7,907945,live-verified,Lugia
 30C,CC8,907946,unique,Delcatty
 30C,CC9,907947,unique,Dark Tyranitar
-30C,G,909511,priced-by-all(4↔4),Mew
+30C,G,909510,manual-pin,Mew
 30C,R,909509,live-verified,Mew
 AOR,1,284182,unique,Oddish
 AOR,2,284183,unique,Gloom
@@ -12091,6 +12091,9 @@ POR,82,877499,unique,Pokémon Catcher
 POR,83,877500,unique,Potion
 POR,84,877501,live-verified,Rosa's Encouragement
 POR,85,877502,live-verified,Tarragon
+POR,86,877503,manual-pin,Growing Grass Energy
+POR,87,877504,manual-pin,Rocky Fighting Energy
+POR,88,877505,manual-pin,Telepathic Psychic Energy
 POR,89,877506,live-verified,Spewpa
 POR,90,877507,live-verified,Rowlet
 POR,91,877508,live-verified,Talonflame

@@ -788,23 +788,23 @@
     };
     function LT(k) { return (LISTEN_TXT[aktSprache] || LISTEN_TXT.de)[k]; }
     var AKT_TXT = {
-        de: { online: 'Online', anteil14: 'Meta-Anteil (14 Tage)', seit: 'Win % seit ', k7a: 'Letzte 7 Tage: Anteil',
-            k7w: 'Letzte 7 Tage: Win %', listen: 'Listen', in: ' in ', turniereN: ' Turnieren', majorReg: 'Major · Regionals ',
-            anteil: 'Meta-Anteil', von: ' von ', win: 'Win %', d2: 'Day 2 · Top 8 · Top 1', turniere: 'Turniere',
+        de: { online: 'Online', anteil14: 'Meta-Anteil (14 Tage)', seit: 'Win Rate seit ', k7a: 'Letzte 7 Tage: Anteil',
+            k7w: 'Letzte 7 Tage: Win Rate', listen: 'Listen', in: ' in ', turniereN: ' Turnieren', majorReg: 'Major · Regionals ',
+            anteil: 'Meta-Anteil', von: ' von ', win: 'Win Rate', d2: 'Day 2 · Top 8 · Top 1', turniere: 'Turniere',
             keinMajor: 'Noch kein Regional mit diesem Deck in den Daten.', omAb: 'Online/Major weichen ab',
             autorAb: 'Autor weicht ab', gegner: 'Gegner', meta: 'Meta', major: 'Major', mittel: 'Mittel', autor: 'Autor',
             alle: 'Alle ', gegnerN: ' Gegner', besteOnline: 'Beste Online-Liste (7 Tage): ', platzVon: '. von ',
             titel: 'Aktuelle Daten', stand: ' · Stand ',
-            fein: ' · Win % nach Matchpunkten, unter %n Matches die Bilanz (W-L-T) · Mittel = Durchschnitt aus Online und Major',
+            fein: ' · Win Rate wie bei Limitless: Online Wins durch Matches, Major zählt ein Tie als Drittel; unter %n Matches die Bilanz (W-L-T) · Mittel = Durchschnitt aus Online und Major',
             haeufig: 'Die häufigsten Gegner' },
-        en: { online: 'Online', anteil14: 'Meta share (14 days)', seit: 'Win % since ', k7a: 'Last 7 days: share',
-            k7w: 'Last 7 days: Win %', listen: 'Lists', in: ' in ', turniereN: ' tournaments', majorReg: 'Major · Regionals ',
-            anteil: 'Meta share', von: ' of ', win: 'Win %', d2: 'Day 2 · Top 8 · Top 1', turniere: 'Tournaments',
+        en: { online: 'Online', anteil14: 'Meta share (14 days)', seit: 'Win rate since ', k7a: 'Last 7 days: share',
+            k7w: 'Last 7 days: win rate', listen: 'Lists', in: ' in ', turniereN: ' tournaments', majorReg: 'Major · Regionals ',
+            anteil: 'Meta share', von: ' of ', win: 'Win Rate', d2: 'Day 2 · Top 8 · Top 1', turniere: 'Tournaments',
             keinMajor: 'No Regional with this deck in the data yet.', omAb: 'Online/Major differ',
             autorAb: 'Author differs', gegner: 'Opponent', meta: 'Meta', major: 'Major', mittel: 'Avg', autor: 'Author',
             alle: 'All ', gegnerN: ' opponents', besteOnline: 'Best online list (7 days): ', platzVon: ' of ',
             titel: 'Current data', stand: ' · as of ',
-            fein: ' · Win % by match points, under %n matches the record (W-L-T) · Avg = mean of Online and Major',
+            fein: ' · Win rate like Limitless: online wins by matches, Major counts a tie as a third; under %n matches the record (W-L-T) · Avg = mean of Online and Major',
             haeufig: 'Most common opponents' }
     };
     function A(k) { return (AKT_TXT[aktSprache] || AKT_TXT.de)[k]; }
@@ -822,6 +822,8 @@
         return t
             .replace(/Win % nach Matchpunkten, aus ([\d.]+) (?:Partien|Matches), Bilanz ([\d–-]+) \((?:S–N–U|W–L–T)\)/,
                 'Win % by match points, from $1 matches, record $2 (W–L–T)')
+            .replace(/Win Rate \((Tie zählt ein Drittel|Ties zählen als Match)\), aus ([\d.]+) Matches, Bilanz ([\d–-]+) \(W–L–T\)/,
+                function (x, art, n, b) { return 'win rate (' + (art === 'Tie zählt ein Drittel' ? 'a tie counts as a third' : 'ties count as a match') + '), from ' + n + ' matches, record ' + b + ' (W–L–T)'; })
             .replace(/Bilanz ([\d–-]+) \((?:S–N–U|W–L–T)\) aus ([\d.]+) (?:Partien|Matches)\. Unter (\d+) (?:Partien|Matches) steht hier keine Quote — (?:eine einzelne Partie|ein einzelnes Match) verschiebt sie um ([\d.,]+) Punkte\./,
                 'Record $1 (W–L–T) from $2 matches. Under $3 matches there is no rate here — a single match moves it by $4 points.')
             .replace(/keine (?:Partien|Matches) in den Daten/, 'no matches in the data')
@@ -848,17 +850,18 @@
 
     function tausender(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); }
 
-    /* {txt, n, duenn, wert} aus [S, N, U] — Matchpunkte (3S+U)/(3n). */
-    function aktQuote(b) {
+    /* {txt, n, duenn, wert} aus [S, N, U], wie Limitless rechnet (DA-101): Major nach
+     * Matchpunkten (3S+U)/(3n), Online Wins durch Matches S/n. */
+    function aktQuote(b, major) {
         var s = +(b && b[0]) || 0, l = +(b && b[1]) || 0, t = +(b && b[2]) || 0, n = s + l + t;
         if (!n) return { txt: '—', n: 0, duenn: true, wert: null };
-        var w = (3 * s + t) / (3 * n) * 100;
+        var w = (major ? (3 * s + t) / (3 * n) : s / n) * 100;
         if (n < AKT_GRENZE) return { txt: s + '–' + l + '–' + t, n: n, duenn: true, wert: w };
         return { txt: aktProzent(w), n: n, duenn: false, wert: w };
     }
 
-    function aktZelle(b) {
-        var q = aktQuote(b);
+    function aktZelle(b, major) {
+        var q = aktQuote(b, major);
         var ton = q.duenn || q.wert === null ? 'grau' : (q.wert >= 55 ? 'gut' : (q.wert <= 45 ? 'schlecht' : 'mittel'));
         return '<span class="mcl-akt-q mcl-akt-' + ton + '">' + esc(q.txt) +
             (q.n ? ' <i>(' + tausender(q.n) + ')</i>' : '') + '</span>';
@@ -870,7 +873,7 @@
      * des Autors ist ein Wort, keine Zahl — sie geht nicht in den Mittelwert,
      * sondern wird gegen ihn gehalten (autorStufe/aktStufe). */
     function aktMittel(a, b) {
-        var w = [aktQuote(a), aktQuote(b)].filter(function (q) { return !q.duenn; })
+        var w = [aktQuote(a), aktQuote(b, true)].filter(function (q) { return !q.duenn; })
             .map(function (q) { return q.wert; });
         if (!w.length) return null;
         return w.reduce(function (x, y) { return x + y; }, 0) / w.length;
@@ -904,7 +907,7 @@
 
     /* Online und Major weichen ab: beide mit Quote, mindestens 10 Punkte auseinander. */
     function aktAbweichung(a, b) {
-        var x = aktQuote(a), y = aktQuote(b);
+        var x = aktQuote(a), y = aktQuote(b, true);
         return !x.duenn && !y.duenn && Math.abs(x.wert - y.wert) >= 10;
     }
 
@@ -957,7 +960,7 @@
             '</dl></div>';
         var vo = v ? '<div class="mcl-akt-k"><h4>' + A('majorReg') + esc(v.format) + '</h4><dl>' +
             '<dt>' + A('anteil') + '</dt><dd>' + esc(aktZahl(s.anteil)) + (aktSprache === 'en' ? '%' : ' %') + ' (' + tausender(s.decks) + A('von') + tausender(s.spieler) + ')</dd>' +
-            '<dt>' + A('win') + '</dt><dd>' + aktZelle(s.bilanz) + '</dd>' +
+            '<dt>' + A('win') + '</dt><dd>' + aktZelle(s.bilanz, true) + '</dd>' +
             '<dt>Day 2 · Top 8 · Top 1</dt><dd>' + s.day2 + ' · ' + s.top8 + ' · ' + s.sieg + '</dd>' +
             '<dt>' + A('turniere') + '</dt><dd>' + v.turniere.map(function (t) { return esc(t.name); }).join(', ') + '</dd>' +
             '</dl></div>' : '<div class="mcl-akt-k"><h4>Major</h4><p class="mcl-akt-fein">' + A('keinMajor') + '</p></div>';
@@ -969,7 +972,7 @@
             var abA = (!rahmen && at && m !== null && autorStufe(at) >= 0 && Math.abs(autorStufe(at) - aktStufe(m)) >= 2) ?
                 '<span class="mcl-akt-ab">' + A('autorAb') + '</span>' : '';
             return '<tr><td>' + esc(g.name) + ab + '</td><td class="z mcl-akt-meta">' + esc(aktZahl(g.anteil)) + (aktSprache === 'en' ? '%' : ' %') + '</td>' +
-                '<td class="z">' + aktZelle(g.online) + '</td><td class="z">' + aktZelle(g.vor_ort) + '</td>' +
+                '<td class="z">' + aktZelle(g.online) + '</td><td class="z">' + aktZelle(g.vor_ort, true) + '</td>' +
                 '<td class="z">' + aktMittelZelle(g.online, g.vor_ort) + '</td>' +
                 (rahmen ? '<td class="mcl-akt-autor" data-autor-spalte="1" data-autor-fuer="' + esc(g.slug) + '"' + stufe + '></td>' :
                     mitAutor ? '<td class="mcl-akt-autor">' + esc(at || '—') + abA + '</td>' : '') + '</tr>';
@@ -999,7 +1002,7 @@
         (a && a.gegner || []).forEach(function (g) {
             var m = aktMittel(g.online, g.vor_ort);
             aus[g.slug] = { name: g.name, stufe: m === null ? -1 : aktStufe(m),
-                html: 'Online ' + aktZelle(g.online) + ' · Major ' + aktZelle(g.vor_ort) +
+                html: 'Online ' + aktZelle(g.online) + ' · Major ' + aktZelle(g.vor_ort, true) +
                 ' · ' + A('mittel') + ' ' + aktMittelZelle(g.online, g.vor_ort) +
                 (aktAbweichung(g.online, g.vor_ort) ? '<span class="mcl-akt-ab">' + A('omAb') + '</span>' : '') };
         });

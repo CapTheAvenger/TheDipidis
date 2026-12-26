@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "erzeugt_am": "2026-12-26T03:44:27Z",
+  "erzeugt_am": "2026-12-26T19:19:19Z",
   "id": "mega-tohaido",
   "quelle": "data/ (Turnierdaten), erzeugt von scripts/masterclass_zahlen_nachziehen.py und scripts/masterclass_listen_nachziehen.py"
  },
@@ -1689,7 +1689,7 @@
   "listen_vor_ort": [
    {
     "bilanz": "11-3-0",
-    "datum": "03.12.2026",
+    "datum": "04.12.2026",
     "karten": [
      [
       3,
@@ -1997,7 +1997,7 @@
       129,
       36
      ],
-     "datum": "03.12.2026",
+     "datum": "04.12.2026",
      "day2": 7,
      "decks": 36,
      "name": "Las Vegas",

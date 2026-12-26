@@ -491,7 +491,7 @@ def test_die_drei_matchup_quoten_der_live_datei_stehen_wie_die_rohdaten():
             elif n < MINDEST_PARTIEN:
                 soll, soll_n = "%d\u2013%d\u2013%d" % (w, l, t), n
             else:
-                soll = ("%.1f" % _matchpunkte(w, l, t)).replace(".", ",") + " %"
+                soll = ("%.1f" % (_matchpunkte(w, l, t) if spalte == "majors" else 100 * w / n)).replace(".", ",") + " %"
                 soll_n = n
             z = mu["zellen"].get(slug, {}).get(spalte)
             if z is None:

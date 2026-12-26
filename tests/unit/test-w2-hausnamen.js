@@ -581,7 +581,7 @@ const VERTRAEGE = [
       muster: /class="mc-rec-history-line" title="\$\{esc\(_titelVerlauf\)\}" data-hinweis="\$\{esc\(_titelVerlauf\)\}"/ },
     { datei: 'js/app-meta-call.js',
       was: 'und dieser Hinweis kommt aus dem Konventionsmodul',
-      muster: /const _titelVerlauf = r\.d2WrPct != null\s*\n\s*\? t\('mc\.d2ConvTooltip'\) \+ '  ' \+ _wrKonventionsTitel\('mitUnentschieden'\)/ },
+      muster: /const _titelVerlauf = r\.d2WrPct != null\s*\n\s*\? t\('mc\.d2ConvTooltip'\) \+ '  ' \+ _wrKonventionsTitel\('matchpunkte'\)/ },
 
     { datei: 'js/app-meta-call.js',
       was: 'genau EIN geteiltes Bild kommt ohne Konventionslegende aus (das Feldbild '

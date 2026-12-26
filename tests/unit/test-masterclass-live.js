@@ -373,7 +373,8 @@ const AKT = JSON.parse(fs.readFileSync(path.join(WURZEL, 'tests', 'fixtures', 'm
 
 test('Matchpunkte, unter 20 Matches die Bilanz', () => {
     const { mc } = umgebung();
-    assert.strictEqual(mc._aktQuote([10, 5, 5]).txt, '58,3 %');
+    assert.strictEqual(mc._aktQuote([10, 5, 5], true).txt, '58,3 %', 'Major: Matchpunkte');
+    assert.strictEqual(mc._aktQuote([10, 5, 5]).txt, '50,0 %', 'Online: Wins durch Matches (DA-101)');
     assert.strictEqual(mc._aktQuote([10, 5, 4]).txt, '10–5–4');
     assert.strictEqual(mc._aktQuote([10, 5, 4]).duenn, true);
     assert.strictEqual(mc._aktQuote([0, 0, 0]).txt, '—');
@@ -386,7 +387,7 @@ test('der Block zeigt Online und vor Ort nebeneinander, mit der Einschaetzung de
     assert.ok(html.includes('Major · Regionals ' + AKT.vor_ort.format), 'keine Major-Karte');
     assert.ok(html.includes('AUTORWERT'), 'die Einschaetzung des Autors fehlt');
     const g = AKT.gegner[0];
-    assert.ok(html.includes(mc._aktQuote(g.online).txt) && html.includes(mc._aktQuote(g.vor_ort).txt), 'Zahlen des ersten Gegners fehlen');
+    assert.ok(html.includes(mc._aktQuote(g.online).txt) && html.includes(mc._aktQuote(g.vor_ort, true).txt), 'Zahlen des ersten Gegners fehlen');
     assert.ok(html.includes('Alle ' + AKT.gegner.length + ' Gegner'));
     const ohne = mc._aktuellBlockHtml(AKT, () => '');
     assert.ok(!ohne.includes('>Autor<'), 'Autor-Spalte ohne einen einzigen Wert');
@@ -727,4 +728,15 @@ test('CSS: der Body ist kein eigener Scrollbehaelter, sonst klebt der DE|EN-Kopf
     const css = fs.readFileSync(path.join(WURZEL, 'css', 'styles.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
     const body = css.match(/\n\s*body \{[^}]*font-family[^}]*\}/)[0];
     assert.match(body, /overflow-x:\s*hidden;\s*overflow-x:\s*clip;/);
+});
+
+/* DA-101: jede Quoten-Sprechblase der Live-Datei hat eine englische Fassung. */
+test('Sprechblasen der Live-Datei: in der englischen Fassung kein deutsches Wort', () => {
+    const q = require('fs').readFileSync(require('path').join(__dirname, '..', '..', 'js', 'ds-masterclass.js'), 'utf8');
+    const f = new Function('var aktSprache = "en";' + q.slice(q.indexOf('function liveEn('), q.indexOf('function aktProzent(')) + 'return liveEn;')();
+    for (const art of ['Tie zählt ein Drittel', 'Ties zählen als Match']) {
+        const e = f('53,8 % Win Rate (' + art + '), aus 1.234 Matches, Bilanz 17–17–0 (W–L–T)');
+        assert.ok(!/aus|Bilanz|zähl|Drittel/.test(e), e);
+        assert.ok(/53\.8%/.test(e) && /1,234/.test(e), e);
+    }
 });

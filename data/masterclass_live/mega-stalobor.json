@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "erzeugt_am": "2026-12-26T03:44:27Z",
+  "erzeugt_am": "2026-12-26T19:23:18Z",
   "id": "mega-stalobor",
   "quelle": "data/ (Turnierdaten), erzeugt von scripts/masterclass_zahlen_nachziehen.py und scripts/masterclass_listen_nachziehen.py"
  },
@@ -1833,7 +1833,7 @@
   "listen_vor_ort": [
    {
     "bilanz": "12-2-2",
-    "datum": "03.12.2026",
+    "datum": "04.12.2026",
     "karten": [
      [
       4,
@@ -2147,7 +2147,7 @@
       481,
       147
      ],
-     "datum": "03.12.2026",
+     "datum": "04.12.2026",
      "day2": 28,
      "decks": 147,
      "name": "Las Vegas",
@@ -2374,19 +2374,19 @@
    "alakazam-dudunsparce": {
     "davor": [
      "mcl-wrz",
-     "31,0 % Win % nach Matchpunkten, aus 171 Matches, Bilanz 53–118–0 (W–L–T)",
+     "31,0 % Win Rate (Ties zählen als Match), aus 171 Matches, Bilanz 53–118–0 (W–L–T)",
      "31,0 %",
      "<i>(171)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "34,0 % Win % nach Matchpunkten, aus 153 Matches, Bilanz 52–101–0 (W–L–T)",
+     "34,0 % Win Rate (Ties zählen als Match), aus 153 Matches, Bilanz 52–101–0 (W–L–T)",
      "34,0 %",
      "<i>(153)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "44,7 % Win % nach Matchpunkten, aus 135 Matches, Bilanz 50–54–31 (W–L–T)",
+     "44,7 % Win Rate (Tie zählt ein Drittel), aus 135 Matches, Bilanz 50–54–31 (W–L–T)",
      "44,7 %",
      "<i>(135)</i>"
     ]
@@ -2394,19 +2394,19 @@
    "alakazam-dusknoir": {
     "davor": [
      "mcl-wrz",
-     "39,3 % Win % nach Matchpunkten, aus 89 Matches, Bilanz 35–54–0 (W–L–T)",
+     "39,3 % Win Rate (Ties zählen als Match), aus 89 Matches, Bilanz 35–54–0 (W–L–T)",
      "39,3 %",
      "<i>(89)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "26,7 % Win % nach Matchpunkten, aus 30 Matches, Bilanz 8–22–0 (W–L–T)",
+     "26,7 % Win Rate (Ties zählen als Match), aus 30 Matches, Bilanz 8–22–0 (W–L–T)",
      "26,7 %",
      "<i>(30)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "30,8 % Win % nach Matchpunkten, aus 26 Matches, Bilanz 7–16–3 (W–L–T)",
+     "30,8 % Win Rate (Tie zählt ein Drittel), aus 26 Matches, Bilanz 7–16–3 (W–L–T)",
      "30,8 %",
      "<i>(26)</i>"
     ]
@@ -2486,19 +2486,19 @@
    "basic-box-m": {
     "davor": [
      "mcl-wrz",
-     "48,9 % Win % nach Matchpunkten, aus 182 Matches, Bilanz 89–93–0 (W–L–T)",
+     "48,9 % Win Rate (Ties zählen als Match), aus 182 Matches, Bilanz 89–93–0 (W–L–T)",
      "48,9 %",
      "<i>(182)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "47,2 % Win % nach Matchpunkten, aus 269 Matches, Bilanz 126–140–3 (W–L–T)",
-     "47,2 %",
+     "46,8 % Win Rate (Ties zählen als Match), aus 269 Matches, Bilanz 126–140–3 (W–L–T)",
+     "46,8 %",
      "<i>(269)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "55,2 % Win % nach Matchpunkten, aus 242 Matches, Bilanz 127–95–20 (W–L–T)",
+     "55,2 % Win Rate (Tie zählt ein Drittel), aus 242 Matches, Bilanz 127–95–20 (W–L–T)",
      "55,2 %",
      "<i>(242)</i>"
     ]
@@ -2506,13 +2506,13 @@
    "beedrill-ex-cri": {
     "davor": [
      "mcl-wrz",
-     "59,4 % Win % nach Matchpunkten, aus 32 Matches, Bilanz 19–13–0 (W–L–T)",
+     "59,4 % Win Rate (Ties zählen als Match), aus 32 Matches, Bilanz 19–13–0 (W–L–T)",
      "59,4 %",
      "<i>(32)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "61,8 % Win % nach Matchpunkten, aus 34 Matches, Bilanz 21–13–0 (W–L–T)",
+     "61,8 % Win Rate (Ties zählen als Match), aus 34 Matches, Bilanz 21–13–0 (W–L–T)",
      "61,8 %",
      "<i>(34)</i>"
     ],
@@ -2596,7 +2596,7 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "53,8 % Win % nach Matchpunkten, aus 26 Matches, Bilanz 14–12–0 (W–L–T)",
+     "53,8 % Win Rate (Ties zählen als Match), aus 26 Matches, Bilanz 14–12–0 (W–L–T)",
      "53,8 %",
      "<i>(26)</i>"
     ],
@@ -2618,19 +2618,19 @@
    "crustle-dri": {
     "davor": [
      "mcl-wrz",
-     "77,1 % Win % nach Matchpunkten, aus 67 Matches, Bilanz 51–14–2 (W–L–T)",
-     "77,1 %",
+     "76,1 % Win Rate (Ties zählen als Match), aus 67 Matches, Bilanz 51–14–2 (W–L–T)",
+     "76,1 %",
      "<i>(67)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "77,9 % Win % nach Matchpunkten, aus 116 Matches, Bilanz 90–25–1 (W–L–T)",
-     "77,9 %",
+     "77,6 % Win Rate (Ties zählen als Match), aus 116 Matches, Bilanz 90–25–1 (W–L–T)",
+     "77,6 %",
      "<i>(116)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "74,9 % Win % nach Matchpunkten, aus 121 Matches, Bilanz 87–23–11 (W–L–T)",
+     "74,9 % Win Rate (Tie zählt ein Drittel), aus 121 Matches, Bilanz 87–23–11 (W–L–T)",
      "74,9 %",
      "<i>(121)</i>"
     ]
@@ -2638,19 +2638,19 @@
    "cynthia-garchomp-ex": {
     "davor": [
      "mcl-wrz",
-     "35,1 % Win % nach Matchpunkten, aus 58 Matches, Bilanz 20–37–1 (W–L–T)",
-     "35,1 %",
+     "34,5 % Win Rate (Ties zählen als Match), aus 58 Matches, Bilanz 20–37–1 (W–L–T)",
+     "34,5 %",
      "<i>(58)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "36,3 % Win % nach Matchpunkten, aus 67 Matches, Bilanz 24–42–1 (W–L–T)",
-     "36,3 %",
+     "35,8 % Win Rate (Ties zählen als Match), aus 67 Matches, Bilanz 24–42–1 (W–L–T)",
+     "35,8 %",
      "<i>(67)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "37,6 % Win % nach Matchpunkten, aus 31 Matches, Bilanz 11–18–2 (W–L–T)",
+     "37,6 % Win Rate (Tie zählt ein Drittel), aus 31 Matches, Bilanz 11–18–2 (W–L–T)",
      "37,6 %",
      "<i>(31)</i>"
     ]
@@ -2672,19 +2672,19 @@
    "dhelmise-pbl": {
     "davor": [
      "mcl-wrz",
-     "54,8 % Win % nach Matchpunkten, aus 163 Matches, Bilanz 89–73–1 (W–L–T)",
-     "54,8 %",
+     "54,6 % Win Rate (Ties zählen als Match), aus 163 Matches, Bilanz 89–73–1 (W–L–T)",
+     "54,6 %",
      "<i>(163)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "61,8 % Win % nach Matchpunkten, aus 109 Matches, Bilanz 67–41–1 (W–L–T)",
-     "61,8 %",
+     "61,5 % Win Rate (Ties zählen als Match), aus 109 Matches, Bilanz 67–41–1 (W–L–T)",
+     "61,5 %",
      "<i>(109)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "56,4 % Win % nach Matchpunkten, aus 91 Matches, Bilanz 44–25–22 (W–L–T)",
+     "56,4 % Win Rate (Tie zählt ein Drittel), aus 91 Matches, Bilanz 44–25–22 (W–L–T)",
      "56,4 %",
      "<i>(91)</i>"
     ]
@@ -2734,19 +2734,19 @@
    "dragapult-blaziken": {
     "davor": [
      "mcl-wrz",
-     "30,8 % Win % nach Matchpunkten, aus 130 Matches, Bilanz 40–90–0 (W–L–T)",
+     "30,8 % Win Rate (Ties zählen als Match), aus 130 Matches, Bilanz 40–90–0 (W–L–T)",
      "30,8 %",
      "<i>(130)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "38,5 % Win % nach Matchpunkten, aus 97 Matches, Bilanz 37–59–1 (W–L–T)",
-     "38,5 %",
+     "38,1 % Win Rate (Ties zählen als Match), aus 97 Matches, Bilanz 37–59–1 (W–L–T)",
+     "38,1 %",
      "<i>(97)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "29,9 % Win % nach Matchpunkten, aus 97 Matches, Bilanz 24–58–15 (W–L–T)",
+     "29,9 % Win Rate (Tie zählt ein Drittel), aus 97 Matches, Bilanz 24–58–15 (W–L–T)",
      "29,9 %",
      "<i>(97)</i>"
     ]
@@ -2754,19 +2754,19 @@
    "dragapult-dudunsparce": {
     "davor": [
      "mcl-wrz",
-     "40,0 % Win % nach Matchpunkten, aus 35 Matches, Bilanz 14–21–0 (W–L–T)",
+     "40,0 % Win Rate (Ties zählen als Match), aus 35 Matches, Bilanz 14–21–0 (W–L–T)",
      "40,0 %",
      "<i>(35)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "49,1 % Win % nach Matchpunkten, aus 89 Matches, Bilanz 43–44–2 (W–L–T)",
-     "49,1 %",
+     "48,3 % Win Rate (Ties zählen als Match), aus 89 Matches, Bilanz 43–44–2 (W–L–T)",
+     "48,3 %",
      "<i>(89)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "51,1 % Win % nach Matchpunkten, aus 109 Matches, Bilanz 49–40–20 (W–L–T)",
+     "51,1 % Win Rate (Tie zählt ein Drittel), aus 109 Matches, Bilanz 49–40–20 (W–L–T)",
      "51,1 %",
      "<i>(109)</i>"
     ]
@@ -2774,19 +2774,19 @@
    "dragapult-dusknoir": {
     "davor": [
      "mcl-wrz",
-     "51,2 % Win % nach Matchpunkten, aus 127 Matches, Bilanz 65–62–0 (W–L–T)",
+     "51,2 % Win Rate (Ties zählen als Match), aus 127 Matches, Bilanz 65–62–0 (W–L–T)",
      "51,2 %",
      "<i>(127)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "50,0 % Win % nach Matchpunkten, aus 58 Matches, Bilanz 29–29–0 (W–L–T)",
+     "50,0 % Win Rate (Ties zählen als Match), aus 58 Matches, Bilanz 29–29–0 (W–L–T)",
      "50,0 %",
      "<i>(58)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "54,5 % Win % nach Matchpunkten, aus 71 Matches, Bilanz 35–25–11 (W–L–T)",
+     "54,5 % Win Rate (Tie zählt ein Drittel), aus 71 Matches, Bilanz 35–25–11 (W–L–T)",
      "54,5 %",
      "<i>(71)</i>"
     ]
@@ -2794,19 +2794,19 @@
    "dragapult-ex": {
     "davor": [
      "mcl-wrz",
-     "49,4 % Win % nach Matchpunkten, aus 464 Matches, Bilanz 228–233–3 (W–L–T)",
-     "49,4 %",
+     "49,1 % Win Rate (Ties zählen als Match), aus 464 Matches, Bilanz 228–233–3 (W–L–T)",
+     "49,1 %",
      "<i>(464)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "50,8 % Win % nach Matchpunkten, aus 408 Matches, Bilanz 206–198–4 (W–L–T)",
-     "50,8 %",
+     "50,5 % Win Rate (Ties zählen als Match), aus 408 Matches, Bilanz 206–198–4 (W–L–T)",
+     "50,5 %",
      "<i>(408)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "49,9 % Win % nach Matchpunkten, aus 579 Matches, Bilanz 256–224–99 (W–L–T)",
+     "49,9 % Win Rate (Tie zählt ein Drittel), aus 579 Matches, Bilanz 256–224–99 (W–L–T)",
      "49,9 %",
      "<i>(579)</i>"
     ]
@@ -2906,13 +2906,13 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "22,1 % Win % nach Matchpunkten, aus 86 Matches, Bilanz 18–65–3 (W–L–T)",
-     "22,1 %",
+     "20,9 % Win Rate (Ties zählen als Match), aus 86 Matches, Bilanz 18–65–3 (W–L–T)",
+     "20,9 %",
      "<i>(86)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "18,5 % Win % nach Matchpunkten, aus 27 Matches, Bilanz 4–20–3 (W–L–T)",
+     "18,5 % Win Rate (Tie zählt ein Drittel), aus 27 Matches, Bilanz 4–20–3 (W–L–T)",
      "18,5 %",
      "<i>(27)</i>"
     ]
@@ -2920,19 +2920,19 @@
    "festival-lead": {
     "davor": [
      "mcl-wrz",
-     "50,2 % Win % nach Matchpunkten, aus 71 Matches, Bilanz 35–34–2 (W–L–T)",
-     "50,2 %",
+     "49,3 % Win Rate (Ties zählen als Match), aus 71 Matches, Bilanz 35–34–2 (W–L–T)",
+     "49,3 %",
      "<i>(71)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "57,6 % Win % nach Matchpunkten, aus 96 Matches, Bilanz 55–40–1 (W–L–T)",
-     "57,6 %",
+     "57,3 % Win Rate (Ties zählen als Match), aus 96 Matches, Bilanz 55–40–1 (W–L–T)",
+     "57,3 %",
      "<i>(96)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "55,7 % Win % nach Matchpunkten, aus 61 Matches, Bilanz 30–19–12 (W–L–T)",
+     "55,7 % Win Rate (Tie zählt ein Drittel), aus 61 Matches, Bilanz 30–19–12 (W–L–T)",
      "55,7 %",
      "<i>(61)</i>"
     ]
@@ -3008,19 +3008,19 @@
    "greninja-ex": {
     "davor": [
      "mcl-wrz",
-     "50,7 % Win % nach Matchpunkten, aus 46 Matches, Bilanz 23–22–1 (W–L–T)",
-     "50,7 %",
+     "50,0 % Win Rate (Ties zählen als Match), aus 46 Matches, Bilanz 23–22–1 (W–L–T)",
+     "50,0 %",
      "<i>(46)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "50,5 % Win % nach Matchpunkten, aus 72 Matches, Bilanz 36–35–1 (W–L–T)",
-     "50,5 %",
+     "50,0 % Win Rate (Ties zählen als Match), aus 72 Matches, Bilanz 36–35–1 (W–L–T)",
+     "50,0 %",
      "<i>(72)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "51,7 % Win % nach Matchpunkten, aus 29 Matches, Bilanz 14–12–3 (W–L–T)",
+     "51,7 % Win Rate (Tie zählt ein Drittel), aus 29 Matches, Bilanz 14–12–3 (W–L–T)",
      "51,7 %",
      "<i>(29)</i>"
     ]
@@ -3042,13 +3042,13 @@
    "grimmsnarl-froslass": {
     "davor": [
      "mcl-wrz",
-     "58,0 % Win % nach Matchpunkten, aus 50 Matches, Bilanz 29–21–0 (W–L–T)",
+     "58,0 % Win Rate (Ties zählen als Match), aus 50 Matches, Bilanz 29–21–0 (W–L–T)",
      "58,0 %",
      "<i>(50)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "42,9 % Win % nach Matchpunkten, aus 28 Matches, Bilanz 12–16–0 (W–L–T)",
+     "42,9 % Win Rate (Ties zählen als Match), aus 28 Matches, Bilanz 12–16–0 (W–L–T)",
      "42,9 %",
      "<i>(28)</i>"
     ],
@@ -3082,7 +3082,7 @@
    "hops-trevenant": {
     "davor": [
      "mcl-wrz",
-     "38,9 % Win % nach Matchpunkten, aus 36 Matches, Bilanz 14–22–0 (W–L–T)",
+     "38,9 % Win Rate (Ties zählen als Match), aus 36 Matches, Bilanz 14–22–0 (W–L–T)",
      "38,9 %",
      "<i>(36)</i>"
     ],
@@ -3198,7 +3198,7 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "38,1 % Win % nach Matchpunkten, aus 21 Matches, Bilanz 8–13–0 (W–L–T)",
+     "38,1 % Win Rate (Ties zählen als Match), aus 21 Matches, Bilanz 8–13–0 (W–L–T)",
      "38,1 %",
      "<i>(21)</i>"
     ],
@@ -3226,19 +3226,19 @@
    "lopunny-dudunsparce": {
     "davor": [
      "mcl-wrz",
-     "59,0 % Win % nach Matchpunkten, aus 104 Matches, Bilanz 61–42–1 (W–L–T)",
-     "59,0 %",
+     "58,7 % Win Rate (Ties zählen als Match), aus 104 Matches, Bilanz 61–42–1 (W–L–T)",
+     "58,7 %",
      "<i>(104)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "57,1 % Win % nach Matchpunkten, aus 70 Matches, Bilanz 40–30–0 (W–L–T)",
+     "57,1 % Win Rate (Ties zählen als Match), aus 70 Matches, Bilanz 40–30–0 (W–L–T)",
      "57,1 %",
      "<i>(70)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "65,1 % Win % nach Matchpunkten, aus 43 Matches, Bilanz 27–13–3 (W–L–T)",
+     "65,1 % Win Rate (Tie zählt ein Drittel), aus 43 Matches, Bilanz 27–13–3 (W–L–T)",
      "65,1 %",
      "<i>(43)</i>"
     ]
@@ -3246,13 +3246,13 @@
    "lopunny-dusknoir": {
     "davor": [
      "mcl-wrz",
-     "59,6 % Win % nach Matchpunkten, aus 47 Matches, Bilanz 28–19–0 (W–L–T)",
+     "59,6 % Win Rate (Ties zählen als Match), aus 47 Matches, Bilanz 28–19–0 (W–L–T)",
      "59,6 %",
      "<i>(47)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "43,5 % Win % nach Matchpunkten, aus 23 Matches, Bilanz 10–13–0 (W–L–T)",
+     "43,5 % Win Rate (Ties zählen als Match), aus 23 Matches, Bilanz 10–13–0 (W–L–T)",
      "43,5 %",
      "<i>(23)</i>"
     ],
@@ -3266,19 +3266,19 @@
    "lucario-hariyama": {
     "davor": [
      "mcl-wrz",
-     "40,9 % Win % nach Matchpunkten, aus 93 Matches, Bilanz 38–55–0 (W–L–T)",
+     "40,9 % Win Rate (Ties zählen als Match), aus 93 Matches, Bilanz 38–55–0 (W–L–T)",
      "40,9 %",
      "<i>(93)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "32,0 % Win % nach Matchpunkten, aus 129 Matches, Bilanz 41–87–1 (W–L–T)",
-     "32,0 %",
+     "31,8 % Win Rate (Ties zählen als Match), aus 129 Matches, Bilanz 41–87–1 (W–L–T)",
+     "31,8 %",
      "<i>(129)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "23,6 % Win % nach Matchpunkten, aus 48 Matches, Bilanz 8–30–10 (W–L–T)",
+     "23,6 % Win Rate (Tie zählt ein Drittel), aus 48 Matches, Bilanz 8–30–10 (W–L–T)",
      "23,6 %",
      "<i>(48)</i>"
     ]
@@ -3320,7 +3320,7 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "20,0 % Win % nach Matchpunkten, aus 20 Matches, Bilanz 4–16–0 (W–L–T)",
+     "20,0 % Win Rate (Ties zählen als Match), aus 20 Matches, Bilanz 4–16–0 (W–L–T)",
      "20,0 %",
      "<i>(20)</i>"
     ],
@@ -3422,7 +3422,7 @@
    "mega-chandelure-ex": {
     "davor": [
      "mcl-wrz",
-     "28,6 % Win % nach Matchpunkten, aus 28 Matches, Bilanz 8–20–0 (W–L–T)",
+     "28,6 % Win Rate (Ties zählen als Match), aus 28 Matches, Bilanz 8–20–0 (W–L–T)",
      "28,6 %",
      "<i>(28)</i>"
     ],
@@ -3462,7 +3462,7 @@
    "mega-charizard-y-ex": {
     "jetzt": [
      "mcl-wrz",
-     "40,0 % Win % nach Matchpunkten, aus 20 Matches, Bilanz 8–12–0 (W–L–T)",
+     "40,0 % Win Rate (Ties zählen als Match), aus 20 Matches, Bilanz 8–12–0 (W–L–T)",
      "40,0 %",
      "<i>(20)</i>"
     ],
@@ -3518,19 +3518,19 @@
    "mega-excadrill-ex": {
     "davor": [
      "mcl-wrz",
-     "47,1 % Win % nach Matchpunkten, aus 136 Matches, Bilanz 64–72–0 (W–L–T)",
+     "47,1 % Win Rate (Ties zählen als Match), aus 136 Matches, Bilanz 64–72–0 (W–L–T)",
      "47,1 %",
      "<i>(136)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "48,2 % Win % nach Matchpunkten, aus 244 Matches, Bilanz 117–125–2 (W–L–T)",
-     "48,2 %",
+     "48,0 % Win Rate (Ties zählen als Match), aus 244 Matches, Bilanz 117–125–2 (W–L–T)",
+     "48,0 %",
      "<i>(244)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "48,1 % Win % nach Matchpunkten, aus 160 Matches, Bilanz 71–71–18 (W–L–T)",
+     "48,1 % Win Rate (Tie zählt ein Drittel), aus 160 Matches, Bilanz 71–71–18 (W–L–T)",
      "48,1 %",
      "<i>(160)</i>"
     ]
@@ -3606,7 +3606,7 @@
    "mega-golisopod-ex": {
     "jetzt": [
      "mcl-wrz",
-     "62,1 % Win % nach Matchpunkten, aus 29 Matches, Bilanz 18–11–0 (W–L–T)",
+     "62,1 % Win Rate (Ties zählen als Match), aus 29 Matches, Bilanz 18–11–0 (W–L–T)",
      "62,1 %",
      "<i>(29)</i>"
     ],
@@ -3620,19 +3620,19 @@
    "mega-greninja-ex": {
     "davor": [
      "mcl-wrz",
-     "50,0 % Win % nach Matchpunkten, aus 42 Matches, Bilanz 21–21–0 (W–L–T)",
+     "50,0 % Win Rate (Ties zählen als Match), aus 42 Matches, Bilanz 21–21–0 (W–L–T)",
      "50,0 %",
      "<i>(42)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "56,4 % Win % nach Matchpunkten, aus 52 Matches, Bilanz 29–22–1 (W–L–T)",
-     "56,4 %",
+     "55,8 % Win Rate (Ties zählen als Match), aus 52 Matches, Bilanz 29–22–1 (W–L–T)",
+     "55,8 %",
      "<i>(52)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "65,2 % Win % nach Matchpunkten, aus 23 Matches, Bilanz 14–6–3 (W–L–T)",
+     "65,2 % Win Rate (Tie zählt ein Drittel), aus 23 Matches, Bilanz 14–6–3 (W–L–T)",
      "65,2 %",
      "<i>(23)</i>"
     ]
@@ -3660,19 +3660,19 @@
    "mega-lucario-ex": {
     "davor": [
      "mcl-wrz",
-     "36,2 % Win % nach Matchpunkten, aus 58 Matches, Bilanz 21–37–0 (W–L–T)",
+     "36,2 % Win Rate (Ties zählen als Match), aus 58 Matches, Bilanz 21–37–0 (W–L–T)",
      "36,2 %",
      "<i>(58)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "31,5 % Win % nach Matchpunkten, aus 112 Matches, Bilanz 35–76–1 (W–L–T)",
-     "31,5 %",
+     "31,2 % Win Rate (Ties zählen als Match), aus 112 Matches, Bilanz 35–76–1 (W–L–T)",
+     "31,2 %",
      "<i>(112)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "26,7 % Win % nach Matchpunkten, aus 35 Matches, Bilanz 8–23–4 (W–L–T)",
+     "26,7 % Win Rate (Tie zählt ein Drittel), aus 35 Matches, Bilanz 8–23–4 (W–L–T)",
      "26,7 %",
      "<i>(35)</i>"
     ]
@@ -3696,13 +3696,13 @@
    "mega-rayquaza-ex": {
     "jetzt": [
      "mcl-wrz",
-     "46,2 % Win % nach Matchpunkten, aus 236 Matches, Bilanz 109–127–0 (W–L–T)",
+     "46,2 % Win Rate (Ties zählen als Match), aus 236 Matches, Bilanz 109–127–0 (W–L–T)",
      "46,2 %",
      "<i>(236)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "56,7 % Win % nach Matchpunkten, aus 107 Matches, Bilanz 59–43–5 (W–L–T)",
+     "56,7 % Win Rate (Tie zählt ein Drittel), aus 107 Matches, Bilanz 59–43–5 (W–L–T)",
      "56,7 %",
      "<i>(107)</i>"
     ]
@@ -3718,13 +3718,13 @@
    "mega-starmie-ex": {
     "davor": [
      "mcl-wrz",
-     "61,3 % Win % nach Matchpunkten, aus 31 Matches, Bilanz 19–12–0 (W–L–T)",
+     "61,3 % Win Rate (Ties zählen als Match), aus 31 Matches, Bilanz 19–12–0 (W–L–T)",
      "61,3 %",
      "<i>(31)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "48,3 % Win % nach Matchpunkten, aus 29 Matches, Bilanz 14–15–0 (W–L–T)",
+     "48,3 % Win Rate (Ties zählen als Match), aus 29 Matches, Bilanz 14–15–0 (W–L–T)",
      "48,3 %",
      "<i>(29)</i>"
     ],
@@ -3738,14 +3738,14 @@
    "mega-venusaur-ex": {
     "davor": [
      "mcl-wrz",
-     "47,6 % Win % nach Matchpunkten, aus 21 Matches, Bilanz 10–11–0 (W–L–T)",
+     "47,6 % Win Rate (Ties zählen als Match), aus 21 Matches, Bilanz 10–11–0 (W–L–T)",
      "47,6 %",
      "<i>(21)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "34,8 % Win % nach Matchpunkten, aus 113 Matches, Bilanz 39–73–1 (W–L–T)",
-     "34,8 %",
+     "34,5 % Win Rate (Ties zählen als Match), aus 113 Matches, Bilanz 39–73–1 (W–L–T)",
+     "34,5 %",
      "<i>(113)</i>"
     ],
     "majors": [
@@ -3778,7 +3778,7 @@
    "metagross-cri": {
     "jetzt": [
      "mcl-wrz",
-     "25,0 % Win % nach Matchpunkten, aus 20 Matches, Bilanz 5–15–0 (W–L–T)",
+     "25,0 % Win Rate (Ties zählen als Match), aus 20 Matches, Bilanz 5–15–0 (W–L–T)",
      "25,0 %",
      "<i>(20)</i>"
     ]
@@ -3786,8 +3786,8 @@
    "mew-ex-30c": {
     "davor": [
      "mcl-wrz",
-     "53,6 % Win % nach Matchpunkten, aus 23 Matches, Bilanz 12–10–1 (W–L–T)",
-     "53,6 %",
+     "52,2 % Win Rate (Ties zählen als Match), aus 23 Matches, Bilanz 12–10–1 (W–L–T)",
+     "52,2 %",
      "<i>(23)</i>"
     ],
     "jetzt": [
@@ -3826,19 +3826,19 @@
    "n-zoroark": {
     "davor": [
      "mcl-wrz",
-     "57,4 % Win % nach Matchpunkten, aus 201 Matches, Bilanz 115–85–1 (W–L–T)",
-     "57,4 %",
+     "57,2 % Win Rate (Ties zählen als Match), aus 201 Matches, Bilanz 115–85–1 (W–L–T)",
+     "57,2 %",
      "<i>(201)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "54,9 % Win % nach Matchpunkten, aus 238 Matches, Bilanz 130–106–2 (W–L–T)",
-     "54,9 %",
+     "54,6 % Win Rate (Ties zählen als Match), aus 238 Matches, Bilanz 130–106–2 (W–L–T)",
+     "54,6 %",
      "<i>(238)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "60,8 % Win % nach Matchpunkten, aus 205 Matches, Bilanz 118–67–20 (W–L–T)",
+     "60,8 % Win Rate (Tie zählt ein Drittel), aus 205 Matches, Bilanz 118–67–20 (W–L–T)",
      "60,8 %",
      "<i>(205)</i>"
     ]
@@ -3860,13 +3860,13 @@
    "ogerpon-meganium-arboliva": {
     "davor": [
      "mcl-wrz",
-     "45,2 % Win % nach Matchpunkten, aus 31 Matches, Bilanz 14–17–0 (W–L–T)",
+     "45,2 % Win Rate (Ties zählen als Match), aus 31 Matches, Bilanz 14–17–0 (W–L–T)",
      "45,2 %",
      "<i>(31)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "34,8 % Win % nach Matchpunkten, aus 23 Matches, Bilanz 8–15–0 (W–L–T)",
+     "34,8 % Win Rate (Ties zählen als Match), aus 23 Matches, Bilanz 8–15–0 (W–L–T)",
      "34,8 %",
      "<i>(23)</i>"
     ],
@@ -3880,19 +3880,19 @@
    "ogerpon-meganium-hydrapple": {
     "davor": [
      "mcl-wrz",
-     "41,4 % Win % nach Matchpunkten, aus 144 Matches, Bilanz 59–83–2 (W–L–T)",
-     "41,4 %",
+     "41,0 % Win Rate (Ties zählen als Match), aus 144 Matches, Bilanz 59–83–2 (W–L–T)",
+     "41,0 %",
      "<i>(144)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "35,2 % Win % nach Matchpunkten, aus 195 Matches, Bilanz 68–125–2 (W–L–T)",
-     "35,2 %",
+     "34,9 % Win Rate (Ties zählen als Match), aus 195 Matches, Bilanz 68–125–2 (W–L–T)",
+     "34,9 %",
      "<i>(195)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "34,4 % Win % nach Matchpunkten, aus 192 Matches, Bilanz 58–110–24 (W–L–T)",
+     "34,4 % Win Rate (Tie zählt ein Drittel), aus 192 Matches, Bilanz 58–110–24 (W–L–T)",
      "34,4 %",
      "<i>(192)</i>"
     ]
@@ -3920,7 +3920,7 @@
    "other": {
     "majors": [
      "mcl-wrz",
-     "71,4 % Win % nach Matchpunkten, aus 28 Matches, Bilanz 18–4–6 (W–L–T)",
+     "71,4 % Win Rate (Tie zählt ein Drittel), aus 28 Matches, Bilanz 18–4–6 (W–L–T)",
      "71,4 %",
      "<i>(28)</i>"
     ]
@@ -3958,14 +3958,14 @@
    "raging-bolt-ogerpon": {
     "davor": [
      "mcl-wrz",
-     "41,7 % Win % nach Matchpunkten, aus 24 Matches, Bilanz 10–14–0 (W–L–T)",
+     "41,7 % Win Rate (Ties zählen als Match), aus 24 Matches, Bilanz 10–14–0 (W–L–T)",
      "41,7 %",
      "<i>(24)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "54,8 % Win % nach Matchpunkten, aus 28 Matches, Bilanz 15–12–1 (W–L–T)",
-     "54,8 %",
+     "53,6 % Win Rate (Ties zählen als Match), aus 28 Matches, Bilanz 15–12–1 (W–L–T)",
+     "53,6 %",
      "<i>(28)</i>"
     ],
     "majors": [
@@ -4000,13 +4000,13 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "70,8 % Win % nach Matchpunkten, aus 24 Matches, Bilanz 17–7–0 (W–L–T)",
+     "70,8 % Win Rate (Ties zählen als Match), aus 24 Matches, Bilanz 17–7–0 (W–L–T)",
      "70,8 %",
      "<i>(24)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "81,0 % Win % nach Matchpunkten, aus 21 Matches, Bilanz 16–2–3 (W–L–T)",
+     "81,0 % Win Rate (Tie zählt ein Drittel), aus 21 Matches, Bilanz 16–2–3 (W–L–T)",
      "81,0 %",
      "<i>(21)</i>"
     ]
@@ -4042,19 +4042,19 @@
    "rockets-honchkrow": {
     "davor": [
      "mcl-wrz",
-     "31,0 % Win % nach Matchpunkten, aus 56 Matches, Bilanz 17–38–1 (W–L–T)",
-     "31,0 %",
+     "30,4 % Win Rate (Ties zählen als Match), aus 56 Matches, Bilanz 17–38–1 (W–L–T)",
+     "30,4 %",
      "<i>(56)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "36,0 % Win % nach Matchpunkten, aus 114 Matches, Bilanz 41–73–0 (W–L–T)",
+     "36,0 % Win Rate (Ties zählen als Match), aus 114 Matches, Bilanz 41–73–0 (W–L–T)",
      "36,0 %",
      "<i>(114)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "40,1 % Win % nach Matchpunkten, aus 64 Matches, Bilanz 22–31–11 (W–L–T)",
+     "40,1 % Win Rate (Tie zählt ein Drittel), aus 64 Matches, Bilanz 22–31–11 (W–L–T)",
      "40,1 %",
      "<i>(64)</i>"
     ]
@@ -4070,13 +4070,13 @@
    "seaking-pre": {
     "davor": [
      "mcl-wrz",
-     "42,4 % Win % nach Matchpunkten, aus 33 Matches, Bilanz 14–19–0 (W–L–T)",
+     "42,4 % Win Rate (Ties zählen als Match), aus 33 Matches, Bilanz 14–19–0 (W–L–T)",
      "42,4 %",
      "<i>(33)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "29,6 % Win % nach Matchpunkten, aus 27 Matches, Bilanz 8–19–0 (W–L–T)",
+     "29,6 % Win Rate (Ties zählen als Match), aus 27 Matches, Bilanz 8–19–0 (W–L–T)",
      "29,6 %",
      "<i>(27)</i>"
     ],
@@ -4090,19 +4090,19 @@
    "sharpedo-toxtricity": {
     "davor": [
      "mcl-wrz",
-     "57,9 % Win % nach Matchpunkten, aus 114 Matches, Bilanz 66–48–0 (W–L–T)",
+     "57,9 % Win Rate (Ties zählen als Match), aus 114 Matches, Bilanz 66–48–0 (W–L–T)",
      "57,9 %",
      "<i>(114)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "45,2 % Win % nach Matchpunkten, aus 45 Matches, Bilanz 20–24–1 (W–L–T)",
-     "45,2 %",
+     "44,4 % Win Rate (Ties zählen als Match), aus 45 Matches, Bilanz 20–24–1 (W–L–T)",
+     "44,4 %",
      "<i>(45)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "55,6 % Win % nach Matchpunkten, aus 57 Matches, Bilanz 30–22–5 (W–L–T)",
+     "55,6 % Win Rate (Tie zählt ein Drittel), aus 57 Matches, Bilanz 30–22–5 (W–L–T)",
      "55,6 %",
      "<i>(57)</i>"
     ]
@@ -4132,19 +4132,19 @@
    "slowking-scr": {
     "davor": [
      "mcl-wrz",
-     "44,0 % Win % nach Matchpunkten, aus 204 Matches, Bilanz 89–113–2 (W–L–T)",
-     "44,0 %",
+     "43,6 % Win Rate (Ties zählen als Match), aus 204 Matches, Bilanz 89–113–2 (W–L–T)",
+     "43,6 %",
      "<i>(204)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "45,5 % Win % nach Matchpunkten, aus 209 Matches, Bilanz 95–114–0 (W–L–T)",
+     "45,5 % Win Rate (Ties zählen als Match), aus 209 Matches, Bilanz 95–114–0 (W–L–T)",
      "45,5 %",
      "<i>(209)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "46,2 % Win % nach Matchpunkten, aus 197 Matches, Bilanz 80–84–33 (W–L–T)",
+     "46,2 % Win Rate (Tie zählt ein Drittel), aus 197 Matches, Bilanz 80–84–33 (W–L–T)",
      "46,2 %",
      "<i>(197)</i>"
     ]
@@ -4158,7 +4158,7 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "48,0 % Win % nach Matchpunkten, aus 25 Matches, Bilanz 12–13–0 (W–L–T)",
+     "48,0 % Win Rate (Ties zählen als Match), aus 25 Matches, Bilanz 12–13–0 (W–L–T)",
      "48,0 %",
      "<i>(25)</i>"
     ],
@@ -4172,7 +4172,7 @@
    "starmie-froslass": {
     "davor": [
      "mcl-wrz",
-     "65,2 % Win % nach Matchpunkten, aus 23 Matches, Bilanz 15–8–0 (W–L–T)",
+     "65,2 % Win Rate (Ties zählen als Match), aus 23 Matches, Bilanz 15–8–0 (W–L–T)",
      "65,2 %",
      "<i>(23)</i>"
     ],
@@ -4212,13 +4212,13 @@
    "talonflame-dusknoir": {
     "jetzt": [
      "mcl-wrz",
-     "44,5 % Win % nach Matchpunkten, aus 107 Matches, Bilanz 47–58–2 (W–L–T)",
-     "44,5 %",
+     "43,9 % Win Rate (Ties zählen als Match), aus 107 Matches, Bilanz 47–58–2 (W–L–T)",
+     "43,9 %",
      "<i>(107)</i>"
     ],
     "majors": [
      "mcl-wrz",
-     "49,4 % Win % nach Matchpunkten, aus 56 Matches, Bilanz 27–27–2 (W–L–T)",
+     "49,4 % Win Rate (Tie zählt ein Drittel), aus 56 Matches, Bilanz 27–27–2 (W–L–T)",
      "49,4 %",
      "<i>(56)</i>"
     ]
@@ -4256,13 +4256,13 @@
    "toucannon-pbl": {
     "davor": [
      "mcl-wrz",
-     "40,7 % Win % nach Matchpunkten, aus 27 Matches, Bilanz 11–16–0 (W–L–T)",
+     "40,7 % Win Rate (Ties zählen als Match), aus 27 Matches, Bilanz 11–16–0 (W–L–T)",
      "40,7 %",
      "<i>(27)</i>"
     ],
     "jetzt": [
      "mcl-wrz",
-     "38,5 % Win % nach Matchpunkten, aus 52 Matches, Bilanz 20–32–0 (W–L–T)",
+     "38,5 % Win Rate (Ties zählen als Match), aus 52 Matches, Bilanz 20–32–0 (W–L–T)",
      "38,5 %",
      "<i>(52)</i>"
     ],
@@ -4282,7 +4282,7 @@
     ],
     "jetzt": [
      "mcl-wrz",
-     "20,8 % Win % nach Matchpunkten, aus 24 Matches, Bilanz 5–19–0 (W–L–T)",
+     "20,8 % Win Rate (Ties zählen als Match), aus 24 Matches, Bilanz 5–19–0 (W–L–T)",
      "20,8 %",
      "<i>(24)</i>"
     ]

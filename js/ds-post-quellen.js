@@ -1891,13 +1891,13 @@ function metaCallScheiben(d, titel, standName) {
                Paarung (gerendert 25.09.2026: 01 stand vor 58 %, während
                66 % auf Platz 05 lag). */
             ohneRang: true,
-            listeKopf: 'win % (no ties)',
+            listeKopf: 'win chance (estimate)',
             listeKopfLinks: 'Opponent \u00b7 by share',
             kicker: kicker,
             titel: deck + ' vs the field',
             fuss: fuss,
             caption: deck + ' against the field at ' + (titel || 'this tournament')
-                + '. Win % excludes ties (W / (W + L)).',
+                + '. Win chance is our estimate: Majors and online blended, without ties.',
             tags: hashtags(['metacall', 'matchups', deck]),
             vorlagen: ['liste']
         };

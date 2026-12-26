@@ -7684,7 +7684,7 @@ window.MetaCall = (function () {
             const day2Players = parseInt(r.day2_players || '0', 10) || 0;
             if (day2Wr != null && day2Wr > 0 && day2Players >= 5) {
               if (!_labsDay2WrByDeck[k]) {
-                _labsDay2WrByDeck[k] = { sum: 0, n: 0, samples: [] };
+                _labsDay2WrByDeck[k] = { sum: 0, n: 0, sumMp: 0, samples: [] };
               }
               // Sample-size-weighted aggregation. The Hydrapple-at-
               // Indy reco post-mortem flagged this: Prague had 1 Day-2
@@ -7700,6 +7700,8 @@ window.MetaCall = (function () {
               const sampleWeight = w * day2Players;
               _labsDay2WrByDeck[k].sum += day2Wr * sampleWeight;
               _labsDay2WrByDeck[k].n += sampleWeight;
+              // DA-101: angezeigt wird die Major-Zahl nach Matchpunkten; der Multiplikator rechnet weiter mit day2Wr.
+              _labsDay2WrByDeck[k].sumMp += _labsDeckWrMp(r, 'day2_') * sampleWeight;
               _labsDay2WrByDeck[k].samples.push({
                 date:        _rowISO(r) || '',
                 d2wr:        day2Wr,
@@ -9987,7 +9989,7 @@ window.MetaCall = (function () {
         const wr = m.pWin || 0;
         const share = opp.finalShare || opp.onlineShare || 0;
         const contribution = wr * share;
-        out.push({ opponent: opp.name, wr, share, contribution });
+        out.push({ opponent: opp.name, wr, anzeige: _anzeigeQuote(m), share, contribution });
       });
       return out
         .filter(r => r.share >= 0.5)  // skip tiny share decks for a cleaner reason
@@ -10150,6 +10152,7 @@ window.MetaCall = (function () {
         blendedDay2Prob: blendedDay2,
         empConv,
         d2WrPct,
+        d2WrAnzeige: d2WrPct == null ? null : _labsDay2WrByDeck[k].sumMp / _labsDay2WrByDeck[k].n,
         d2WrMajors,
         d2WrMult,
         p46RecoMult,
@@ -11627,8 +11630,8 @@ window.MetaCall = (function () {
       ${th('enc', 'mc-mct-enc', L('Matchups (' + _settings.rounds + ' R.)', 'Encounters (' + _settings.rounds + ' r.)'),
         t('mc.headerAvgEncTooltip').replace('{n}', _settings.rounds))}
       ${th('wr', 'mc-mct-wrz', _mctWrKopf(L),
-        L('Dein Deck gegen dieses Deck (Ties zählen mit). Erscheint, sobald du mit ☆ ein Deck wählst. Zahl eintippen, um sie mit deinem Wissen zu überschreiben; Feld leeren gibt den gemessenen Wert zurück.',
-          'Your deck against this deck (ties count). Appears once you pick a deck with ☆. Type a number to override it with your own knowledge; clear the field to get the measured value back.'))}
+        L('Dein Deck gegen dieses Deck (Schätzung ohne Ties). Erscheint, sobald du mit ☆ ein Deck wählst. Zahl eintippen, um sie mit deinem Wissen zu überschreiben; Feld leeren gibt den gemessenen Wert zurück.',
+          'Your deck against this deck (estimate without ties). Appears once you pick a deck with ☆. Type a number to override it with your own knowledge; clear the field to get the measured value back.'))}
       ${th('day2', 'mc-mct-d2', L('Day-2 mit diesem Deck', 'Day 2 with this deck'),
         L('Chance auf ' + _settings.day2Points + ' Punkte in ' + _settings.rounds + ' Runden, wenn DU dieses Deck gegen genau dieses Meta spielst.',
           'Chance of ' + _settings.day2Points + ' points in ' + _settings.rounds + ' rounds if YOU play this deck against exactly this meta.'))}
@@ -12789,10 +12792,10 @@ window.MetaCall = (function () {
          Das Kuerzel bleibt (die Zeile ist eng), traegt jetzt aber
          Namen und Formel als Hinweis. */
       const _titelReason = _mcIstDeutsch()
-        ? 'Siegchance (Schätzung): Major und Online gemischt, Ties zählen als Match mit.'
-        : 'Win chance (estimate): major and online blended, ties count as a match.';
+        ? 'Siegchance (Schätzung): Major und Online gemischt, ohne Ties.'
+        : 'Win chance (estimate): major and online blended, without ties.';
       const matchupRows = (r.topMatchups || []).map(mu => {
-        const wrPctStr = (mu.wr * 100).toFixed(0);
+        const wrPctStr = mu.anzeige.toFixed(0);
         const shareStr = zahlKomma(mu.share);
         return `<li>
           <span class="mc-rec-reason-vs">${t('mc.reasonVs')} ${esc(mu.opponent)}</span>
@@ -12819,11 +12822,11 @@ window.MetaCall = (function () {
         ? `<div class="mc-rec-d2wr ${r.d2WrPct >= 52 ? 'mc-rec-d2wr-good'
               : r.d2WrPct >= 49 ? 'mc-rec-d2wr-mid'
               : 'mc-rec-d2wr-weak'}"
-             title="${esc(_wrVollname(t('mc.d2WrTooltip'), 'mitUnentschieden')
-                 + '  ' + _wrKonventionsTitel('mitUnentschieden'))}"
-             data-hinweis="${esc(_wrKonventionsTitel('mitUnentschieden'))}">
+             title="${esc(_wrVollname(t('mc.d2WrTooltip'), 'matchpunkte')
+                 + '  ' + _wrKonventionsTitel('matchpunkte'))}"
+             data-hinweis="${esc(_wrKonventionsTitel('matchpunkte'))}">
             <span class="mc-rec-d2wr-label">${esc(_wrKurzform(t('mc.d2WrLabel')))}:</span>
-            <span class="mc-rec-d2wr-value">${zahlKomma(r.d2WrPct)} %</span>
+            <span class="mc-rec-d2wr-value">${zahlKomma(r.d2WrAnzeige)} %</span>
             ${d2WrN ? `<span class="mc-rec-d2wr-n">${esc(
                 t('mc.d2WrSample').replace('{n}', String(d2WrN)))}</span>` : ''}
             <span class="mc-rec-d2wr-mult">×${r.d2WrMult.toFixed(2).replace('.', ',')}</span>
@@ -12909,13 +12912,13 @@ window.MetaCall = (function () {
         historyParts.push(`${t('mc.histD2Conv')} ${zahlKomma((r.empConv * 100))} %${_majors}${_d2ConvKurz()}`);
       }
       if (r.d2WrPct != null) {
-        historyParts.push(`${t('mc.histD2Wr')} ${zahlKomma(r.d2WrPct)} %`);
+        historyParts.push(`${t('mc.histD2Wr')} ${zahlKomma(r.d2WrAnzeige)} %`);
       }
       /* „D2-WR" ist dieselbe Zahl wie in der Zeile darueber und
          dieselbe Konvention: `_labsDeckWr(r, 'day2_')` rechnet
-         S/(S+N+U). Das Kuerzel bleibt, der Hinweis kommt dazu. */
+         S/(S+N+U) fuer den Multiplikator, angezeigt werden Matchpunkte (DA-101). Das Kuerzel bleibt, der Hinweis kommt dazu. */
       const _titelVerlauf = r.d2WrPct != null
-        ? t('mc.d2ConvTooltip') + '  ' + _wrKonventionsTitel('mitUnentschieden')
+        ? t('mc.d2ConvTooltip') + '  ' + _wrKonventionsTitel('matchpunkte')
         : t('mc.d2ConvTooltip');
       const historyLine = historyParts.length
         ? `<span class="mc-rec-history-line" title="${esc(_titelVerlauf)}" data-hinweis="${esc(_titelVerlauf)}">${esc(t('mc.histPrefix'))} ${esc(historyParts.join(' · '))}</span>`

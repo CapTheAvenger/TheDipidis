@@ -2784,6 +2784,8 @@
         function clearCurrentMetaDeckView() {
             const _tabLeer = document.getElementById('current-analysis');
             if (_tabLeer) _tabLeer.removeAttribute('data-cm-gewaehlt');
+            const _kg = document.getElementById('currentMetaKartenGruende');
+            if (_kg) { _kg.hidden = true; _kg.dataset.deck = ''; }
             ['currentMetaArchetypeCard', 'currentMetaStatsSection', 'currentMetaMatchupsSection', 'currentMetaDeckVisual', 'currentMetaDeckTableView', 'currentMetaTop256Section'].forEach(id => {
                 const el = document.getElementById(id);
                 if (el) el.classList.add('d-none');
@@ -4986,6 +4988,9 @@
             const allCards = (_var && _var.aktiv(archetype))
                 ? _var.variantenKarten(window.currentCurrentMetaDeckCards, _var.listenDerVariante(archetype))
                 : window.currentCurrentMetaDeckCards;
+            if (window.KartenGruende) {
+                window.KartenGruende.zeichnen(document.getElementById('currentMetaKartenGruende'), archetype, allCards);
+            }
             const filteredCards = applyShareFilterWithAceSpecBoost(allCards, filterValue);
             
             devLog(`Filter applied: ${filterValue}, showing ${filteredCards.length} of ${allCards.length} cards`);

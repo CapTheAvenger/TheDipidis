@@ -14,7 +14,7 @@ describe('FE-47 Rotations-Check je Deck', () => {
         assert.ok(block, 'Zaehler fehlt');
         assert.strictEqual(block[1], 'H');
         const code = block[0].replace(/\nfunction dsRotationsZeile$/, '')
-            + '\nreturn { dsMarkenIndexBauen, dsRotiertZaehlen };';
+            + '\nreturn { dsMarkenIndexBauen, dsRotiertZaehlen, dsRotierteKarten };';
         const f = new Function(code)();
         const ix = f.dsMarkenIndexBauen({ marks: { H: { TWM: '128-130', PAL: '1' }, I: { MEG: '131' }, G: { PAL: '185' } } });
         const deck = { 'Dreepy (TWM 128)': 4, 'Drakloak (TWM 129)': 4, 'Ultra Ball (MEG 131)': 4,
@@ -29,8 +29,43 @@ describe('FE-47 Rotations-Check je Deck', () => {
         const nurAlt = (set, nr) => (set === 'TWM' && nr === '129') ? ['TWM-129', 'PAL-185'] : [];
         assert.strictEqual(f.dsRotiertZaehlen(deck, ix, nurAlt), 8, 'Nachdruck mit aelterer Marke rettet nicht');
     });
+    const SRC = R('js/firebase-collection.js');
+    describe('FE-140: wer geht, wenn der Namensgeber geht', () => {
+        const quelle = SRC.slice(SRC.indexOf('function dsNamensgeber('), SRC.indexOf('window.', SRC.indexOf('function dsRotationsWarnung(')));
+        const g = new Function('window', quelle + '\nreturn dsNamensgeber;')({});
+        const pk = (...n) => n.map((x, i) => ({ name: x, anzahl: 4 - i % 3 }));
+        it('die Pokémon des Namens, ueber Woerter, in Reihenfolge', () => {
+            assert.deepStrictEqual(g({ archetype: 'Dragapult Dusknoir', name: 'Johnny pult' }, pk('Dusknoir', 'Dreepy', 'Dragapult ex')), ['Dragapult ex', 'Dusknoir']);
+            assert.deepStrictEqual(g({ archetype: 'Custom', name: 'Mega Excadrill - Frankfurt' }, pk('Drilbur', 'Mega Excadrill ex')), ['Mega Excadrill ex']);
+            assert.deepStrictEqual(g({ archetype: 'Ogerpon Meganium Hydrapple' }, pk('Meganium', 'Teal Mask Ogerpon ex', 'Hydrapple ex')), ['Teal Mask Ogerpon ex', 'Meganium', 'Hydrapple ex']);
+            assert.deepStrictEqual(g({ archetype: 'Zoroark Pecharunt' }, pk("N's Zorua", 'Pecharunt ex', "N's Zoroark ex")), ["N's Zoroark ex", 'Pecharunt ex']);
+            assert.deepStrictEqual(g({ archetype: 'Iron Thorns' }, pk('Iron Leaves ex', 'Iron Thorns ex')), ['Iron Thorns ex']);
+        });
+        it('Mega Kangaskhan ist nur Namensgeber, wenn sonst keins genannt ist; ohne Treffer wird nicht geraten', () => {
+            assert.deepStrictEqual(g({ archetype: 'Mega Kangaskhan Slowking' }, pk('Mega Kangaskhan ex', 'Slowking')), ['Slowking']);
+            assert.deepStrictEqual(g({ archetype: 'Mega Kangaskhan' }, pk('Mega Kangaskhan ex', 'Slowking')), ['Mega Kangaskhan ex']);
+            assert.deepStrictEqual(g({ archetype: 'Basic Box', name: 'Festival Lead' }, pk('Meowth ex', 'Dipplin')), []);
+        });
+        const zeile = (deck, geht, bleibt) => {
+            const cards = {}; let nr = 1; const raus = {};
+            geht.forEach(([n, a]) => { raus['AAA ' + nr] = 1; cards[`${n} (AAA ${nr++})`] = a; });
+            bleibt.forEach(([n, a]) => { cards[`${n} (BBB ${nr++})`] = a; });
+            const code = SRC.slice(SRC.indexOf('const DS_ROTIERT_MARKE'), SRC.indexOf('window.', SRC.indexOf('function dsRotationsWarnung(')))
+                .replace(/^function dsMarkeVon[\s\S]*?\n}\n/m, "function dsMarkeVon(i, set) { return set === 'AAA' ? 'H' : 'J'; }\n");
+            return new Function('_lookupCardBySetNumber', 'escapeHtml', 'getLang', 'fetch', 'window', code + "\n_dsMarkenIndex = {}; return dsRotationsZeile;")(
+                () => ({ type: 'Basic', image_url: 'b' }), (x) => String(x).replace(/</g, '&lt;'), () => 'de', () => Promise.reject(), { cardIndexBySetNumber: new Map([[1, 1]]) })(cards, { archetype: deck });
+        };
+        it('Zeile: Namensgeber geht = rot mit Namen; viele Karten gehen = Warnung ohne falsches „bleibt“; sonst „bleibt“', () => {
+            const a = zeile('Dragapult', [['Dragapult ex', 3], ['Dreepy', 4]], [['Budew', 1]]);
+            assert.ok(a.includes('Dragapult ex geht im April · 7 Karten') && a.includes('Hauptkarte fehlt'), a);
+            const b = zeile('Zoroark Pecharunt', [['Pecharunt ex', 2], ['Yveltal', 1]], [["N's Zoroark ex", 4]]);
+            assert.ok(b.includes("N's Zoroark ex bleibt im Format") && !b.includes('Hauptkarte fehlt'), b);
+            const c = zeile('Meganium', [['Tangela', 21]], [['Meganium', 3]]);
+            assert.ok(c.includes('21 Karten gehen im April') && c.includes('kaum noch spielbar') && !c.includes('bleibt im Format'), c);
+        });
+    });
     it('steht in der Deckzeile unter Archetyp und Kartenzahl', () => {
-        const i = src.indexOf('${dsRotationsZeile(deck.cards)}');
+        const i = src.indexOf('${dsRotationsZeile(deck.cards, deck)}');
         assert.ok(i > 0);
         assert.ok(src.lastIndexOf('deck-name-col', i) > src.lastIndexOf('deck-action-buttons', i));
     });

@@ -1476,6 +1476,14 @@ jobs:
             git checkout -- data/showdown_jp_karten.json 2>/dev/null
             echo "::warning::JP-Karten fuer Showdown nicht geholt (Code $rc) — es bleibt der Stand des letzten Laufs"
           fi
+          # FE-139 (26.12.2026): Vorbereitung aufs naechste Set fuer die Japan-Seite.
+          # Braucht die Bilder aus showdown_jp_karten.json, darum danach.
+          python3 scripts/build_jp_vorbereitung.py
+          rc=$?
+          if [ "$rc" -ne 0 ]; then
+            git checkout -- data/jp_vorbereitung.json 2>/dev/null
+            echo "::warning::Vorbereitung aufs naechste Set nicht erzeugt (Code $rc) — es bleibt der Stand des letzten Laufs"
+          fi
           # TS-01 (26.12.2026, Hausi 22.12.: ja): neue Sets und Promos fuer Showdown,
           # ohne den Simulator neu zu bauen. Quelle PokemonTCG/pokemon-tcg-data.
           timeout 300 python3 scripts/showdown_neue_karten.py

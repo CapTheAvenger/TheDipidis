@@ -126,3 +126,29 @@ describe('Japan-Vorlagen: Legendary-Stadien als Paar (UI-161, 06.11.2026)', () =
         assert.deepEqual(zuViel, []);
     });
 });
+
+describe('Japan-Vorlagen: Namen unserer Decks (Hausi 26.12.2026)', () => {
+    const zeile = (archetype, meta, card_name, n, type = 'Basic') => ({ archetype, meta, card_name, average_count_overall: String(n), type });
+    const prof = () => J.profile([
+        zeile('Slowking', 'Live', 'Slowking', 4), zeile('Slowking', 'Live', 'Mega Kangaskhan ex', 3), zeile('Slowking', 'Live', 'Helfer', 4, 'Supporter'),
+        zeile('Basic Box', 'Live', 'Mega Kangaskhan ex', 4), zeile('Basic Box', 'Live', 'Ogerpon ex', 3), zeile('Basic Box', 'Live', 'Talonflame ex', 2),
+        zeile('Lucario Hariyama', 'Live', 'Mega Lucario ex', 3), zeile('Lucario Hariyama', 'Live', 'Riolu', 4), zeile('Lucario Hariyama', 'Live', 'Hariyama', 1),
+        zeile('Fremd', 'Live', 'Slowking', 4),
+    ], new Set(['Slowking', 'Basic Box', 'Lucario Hariyama']));
+    const v = (archetyp, tier, ...karten) => ({ archetyp, tier, karten: karten.map(([anzahl, name]) => ({ anzahl, name })) });
+    it('nach Karten benannt, nicht nach dem Kangaskhan im Namen; vergebene Namen bleiben unterscheidbar', () => {
+        const liste = [
+            v('Mega Kangaskhan Slowking', 2, [4, 'Slowking'], [3, 'Mega Kangaskhan ex'], [2, 'Helfer']),
+            v('Mega Kangaskhan Ogerpon', 2, [4, 'Mega Kangaskhan ex'], [3, 'Ogerpon ex'], [1, 'Talonflame ex']),
+            v('Mega Kangaskhan Talonflame', 3, [4, 'Mega Kangaskhan ex'], [3, 'Ogerpon ex'], [2, 'Talonflame ex']),
+        ];
+        J.benenne(liste, prof());
+        assert.deepEqual(liste.map((x) => x.name), ['Slowking', 'Basic Box', 'Basic Box Talonflame']);
+    });
+    it('kein Name fuer ein unbekanntes Deck und keiner mit einem Pokémon, das nicht drin ist', () => {
+        const liste = [v('Mega Lucario Solrock', 3, [3, 'Mega Lucario ex'], [4, 'Riolu']), v('Neu Neuer', 1, [4, 'Neu'], [3, 'Neuer']), v('Halb', 2, [4, 'Slowking'], [4, 'Neu'], [4, 'Neuer'])];
+        J.benenne(liste, prof());
+        assert.deepEqual(liste.map((x) => x.name), [undefined, undefined, undefined]);
+        assert.match(fs.readFileSync(path.join(ROOT, 'scripts', 'showdown_vorlagen_jp.js'), 'utf8'), /\n    benenne\(vorlagen, profile\(/);
+    });
+});

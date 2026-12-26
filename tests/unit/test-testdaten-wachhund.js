@@ -157,6 +157,7 @@ function gleichheiten(datei) { return zeilenMit(datei, GLEICHHEIT); }
  * Eintrag laesst diesen Test fallen — genau das ist der Zweck.
  */
 const REGISTER = {
+    'test-fe138-karten-gruende.js': 'FE-138 (26.12.2026): liest die von Hand gepflegte data/karten_gruende.json nur auf FORM (jeder Eintrag traegt Grund, Grenze und Beleg in beiden Sprachen, keine Prozentzahl). Kein Wochenwert; das Verhalten laeuft auf gesetzten Karten.',
     'test-da100-wortreihenfolge-japan.js': 'DA-100 (26.12.2026): liest aus city_league_archetypes.csv und city_league_analysis.csv NUR die Namen und prueft eine Eigenschaft: kein Schreibweg der Kartendatei geht beim Aufloesen verloren. Welche Decks das sind, ist egal. Eine Ungleichung (mehr als 20 Namen) als Vorpruefung gegen ein leeres Bestehen; der Rest laeuft auf gesetzten Zeilen.',
     'test-release-2612-formate.js': 'DA-97/FE-137/DA-93 (26.12.2026): liest NUR das Verzeichnis der Decklisten-Auszuege und prueft die FORM (jeder Auszug nennt sein Format, und die Datei traegt es im Namen). Eine Ungleichung (mehr als ein Auszug) gegen ein leeres Bestehen. Alles Uebrige laeuft auf gesetzten Listen.',
     'test-release-2612-champions.js': 'DA-94/DA-96 (26.12.2026): GLEICHUNGEN zwischen Dateien, keine Wochenwerte: die laufende Regulation der Seite ist die der Teamdatei, und jede Form im Kader traegt die Typen ihres eigenen Pokedex-Eintrags. Eine Ungleichung (mindestens eine Regionalform geprueft) gegen ein leeres Bestehen, eine als Schnittwaechter auf Quelltext.',

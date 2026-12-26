@@ -448,6 +448,7 @@ describe('B5 — der Rueckfall unter die Mindestzahl ist nicht mehr stumm', () =
         const sb = { console };
         vm.createContext(sb);
         sb.archetype = 'Testdeck';
+        sb._format = null;
         sb.builder = { MIN_WEIGHTED_LISTS: 3 };
         sb.result = {
             dataQuality: { n_lists: 2, sufficient: false, warning: 'zu duenn' },

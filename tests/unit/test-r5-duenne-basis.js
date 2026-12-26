@@ -358,7 +358,7 @@ describe('B2 — die Aufteilung wird gezaehlt, nicht abgeschrieben', () => {
 
     it('der Aufrufer reicht die Messung wirklich durch', () => {
         const q = lies(BAUER);
-        assert.ok(/lage:\s*\(typeof builder\.bestandsLage === 'function'\)/.test(q),
+        assert.ok(/lage:\s*\(!_format && typeof builder\.bestandsLage === 'function'\)/.test(q),
             'duennerBestand traegt keine Messung mehr — dann steht im '
             + 'Warum?-Kasten wieder nichts ueber den Bestand');
         assert.ok(q.includes('builder.bestandsLage((_fw && _fw.in_person_legal_date) || null)'),

@@ -45,7 +45,7 @@
   "erfolg_schrumpf": 30,
   "mischung": 0.35,
   "letztes_major": {
-   "datum": "2026-12-03",
+   "datum": "2026-12-04",
    "turniere": [
     "Regional Championship Las Vegas"
    ],
@@ -157,7 +157,7 @@
      "mae": 0.7686
     },
     {
-     "datum": "2026-12-03",
+     "datum": "2026-12-04",
      "name": "Regional Championship Las Vegas",
      "mae": 0.8501
     }
@@ -1124,7 +1124,7 @@
    "verdichtung": 6.4656
   },
   {
-   "datum": "2026-12-03",
+   "datum": "2026-12-04",
    "name": "Regional Championship Las Vegas",
    "meta": "TEF-DLR",
    "art": "regional",

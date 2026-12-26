@@ -841,6 +841,38 @@ def _datum_mit_override(labs_tid: str, datum_aus_quelle: str) -> str:
     return korr
 
 
+def _labs_datum_hat_vorrang(deckzeilen: List[dict], turniere: List[dict],
+                            spanne: int = 3) -> Dict[str, Tuple[str, str]]:
+    """Der erste Turniertag kommt von der Labs-Seite, nicht aus den Karten.
+
+    DA-103 (26.12.2026): vier Majors standen in den Deckzeilen auf einem
+    anderen Tag als im Turnierverzeichnis — Orlando, Los Angeles,
+    Indianapolis, Las Vegas. Der Namensabgleich hatte das Datum von
+    limitlesstcg.com eingetragen (Las Vegas: Donnerstag, 03.12.), Labs
+    fuehrt wie der Veranstalter den ersten Turniertag (Freitag, 04.12.).
+
+    Angeglichen wird nur ein Abstand von hoechstens `spanne` Tagen: mehr
+    waere kein anderer Starttag, sondern ein verwechseltes Turnier, und das
+    bleibt stehen. Rueckgabe: {labs_id: (von, auf)}.
+    """
+    soll = {str(t.get('tournament_id') or '').strip():
+            _parse_iso(t.get('tournament_date') or '') for t in turniere}
+    bericht: Dict[str, Tuple[str, str]] = {}
+    for zeile in deckzeilen:
+        tid = str(zeile.get('tournament_id') or '').strip()
+        ziel = soll.get(tid)
+        ist = _parse_iso(zeile.get('tournament_date') or '')
+        if not ziel or not ist or ziel == ist or abs((ziel - ist).days) > spanne:
+            continue
+        neu = ziel.strftime('%Y-%m-%d')
+        bericht[tid] = (zeile['tournament_date'], neu)
+        zeile['tournament_date'] = neu
+    for tid, (von, auf) in sorted(bericht.items()):
+        logger.info("[labs-datum] %s: %s -> %s (erster Turniertag laut Labs)",
+                    tid, von, auf)
+    return bericht
+
+
 def _parse_date(raw: str) -> Optional[datetime]:
     """Parse date strings like 'April 4–5, 2026', 'April 4, 2026', 'Apr 4 2026'."""
     if not raw:
@@ -3170,6 +3202,7 @@ def main() -> None:
     # geben kann. Wer kuenftig eine dazubaut, kommt hier nicht vorbei.
     #
     # Festgehalten in tests/python/test_labs_datum_override.py.
+    _labs_datum_hat_vorrang(merged_deck_rows, tournaments_meta)
     _ueberschrieben = 0
     for _zeile in merged_deck_rows:
         _tid = str(_zeile.get('tournament_id') or '').strip()

@@ -3111,7 +3111,7 @@ const translations = {
     'cdb.nextAria':             'Next page',
 
     // ── Side Quest header (Befund F) ─────────────────────────
-    'sideQuest.subtitle':       'Pokémon Champions is a video game, not the card game. Top current doubles teams from op.gg / victoryroad — tap a replica code to copy it.',
+    'sideQuest.subtitle':       'Pokémon Champions is a video game, not the card game. Top current doubles teams — tap a replica code to copy it.',
     'sideQuest.lastUpdated':    'Last updated:',
     'sideQuest.loading':        'Loading…',
 
@@ -6233,7 +6233,7 @@ const translations = {
     'cdb.nextAria':             'Nächste Seite',
 
     // ── Side-Quest-Kopfbereich (Befund F) ────────────────────
-    'sideQuest.subtitle':       'Pokémon Champions ist ein Videospiel, nicht das Kartenspiel. Aktuelle Top-Teams für Doppelkämpfe von op.gg / victoryroad — tippe auf einen Replica-Code, um ihn zu kopieren.',
+    'sideQuest.subtitle':       'Pokémon Champions ist ein Videospiel, nicht das Kartenspiel. Aktuelle Top-Teams für Doppelkämpfe — tippe auf einen Replica-Code, um ihn zu kopieren.',
     'sideQuest.lastUpdated':    'Stand:',
     'sideQuest.loading':        'Wird geladen…',
 

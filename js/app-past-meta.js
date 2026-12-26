@@ -2806,7 +2806,12 @@
             return Array.from(byName.values());
         }
 
+        // Laufende Nummer der letzten Auswahl: die Auszuege sind bis 6 MB gross, und eine
+        // spaete Antwort darf die Liste der neuen Auswahl nicht ueberschreiben (DA-97).
+        let _pmListenAnfrage = 0;
+
         async function renderPastMetaMostSuccessfulList(archetype, formatKey, tournamentId) {
+            const anfrage = ++_pmListenAnfrage;
             const section = document.getElementById('pastMetaMostSuccessfulSection');
             const body    = document.getElementById('pastMetaMostSuccessfulBody');
             if (!section || !body) return;
@@ -2820,6 +2825,7 @@
                 return;
             }
 
+            window.pastMetaMostSuccessfulList = null;
             section.classList.remove('d-none');
             body.innerHTML = `<div class="past-meta-loading-state">${(typeof t === 'function' ? t('pm.mostSuccessfulLoading') : 'Loading…')}</div>`;
 
@@ -2833,11 +2839,13 @@
                 // DA-97: genau das gewaehlte Format laden, nicht den Bestand des laufenden
                 bestand = await builder.ladeFormat(formatKey);
             } catch (e) {
+                if (anfrage !== _pmListenAnfrage) return;
                 console.warn('[Past Meta · Most Successful] data load failed:', e);
                 body.innerHTML = `<p class="past-meta-section-hint past-meta-empty-state">${(typeof t === 'function' ? t('pm.mostSuccessfulLoadError') : 'Could not load per-decklist data.')}</p>`;
                 return;
             }
 
+            if (anfrage !== _pmListenAnfrage) return;
             let lists = (builder.listsForArchetypeMitBruecke(archetype, bestand) || []).slice();
             if (tournamentId && tournamentId !== 'all') {
                 // Der Filter fuehrt die Limitless-Nummer (587), die Listen die von labs (0083)

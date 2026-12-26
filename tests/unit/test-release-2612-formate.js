@@ -164,3 +164,43 @@ describe('DA-93: der Umzug alter intl:-Kennungen zaehlt dazu', () => {
         assert.ok(ctx.userCollection.has('intl:gibtsnicht'));
     });
 });
+
+describe('Abnahme 26.12.: späte Antwort und Enter ohne Eingabe', () => {
+    const feld = () => ({ innerHTML: '', hidden: false, dataset: {}, classList: { add() {}, remove() {} }, setAttribute() {},
+        querySelector() { return this.innerHTML ? { dataset: { name: 'Dragapult' } } : null; } });
+    it('eine späte Antwort überschreibt die neue Auswahl nicht', async () => {
+        const knoten = { pastMetaMostSuccessfulSection: feld(), pastMetaMostSuccessfulBody: feld() };
+        const warten = {};
+        const gezeigt = [];
+        const ctx = {
+            console, document: { getElementById: (id) => knoten[id] || null }, pastMetaEinFormat: () => true,
+            MostConsistencyBuilder: {
+                loadData() {}, ladeFormat: (f) => new Promise((r) => { warten[f] = () => r(f); }),
+                listsForArchetypeMitBruecke: (a, b) => { gezeigt.push(b); return []; },
+            },
+        };
+        ctx.window = ctx; vm.createContext(ctx);
+        vm.runInContext('let _pmListenAnfrage = 0;\n' + schneide(lies('app-past-meta.js'), 'renderPastMetaMostSuccessfulList') + '\nthis.F = renderPastMetaMostSuccessfulList;', ctx);
+        ctx.pastMetaMostSuccessfulList = { alt: true };
+        const erst = ctx.F('Dragapult', 'TEF-PBL', 'all');
+        assert.equal(ctx.pastMetaMostSuccessfulList, null, 'während des Ladens gilt die alte Liste nicht mehr');
+        const dann = ctx.F('Dragapult', 'TEF-CRI', 'all');
+        warten['TEF-CRI'](); await dann;
+        warten['TEF-PBL'](); await erst;
+        assert.deepEqual(gezeigt, ['TEF-CRI']);
+    });
+    it('Enter wählt nur aus, wenn getippt wurde', () => {
+        const knoten = { 'mc-my-deck-vorschlaege': feld(), 'mc-my-deck': feld() };
+        const gewaehlt = [];
+        const ctx = { document: { getElementById: (id) => knoten[id] }, esc: String, setTimeout() {},
+            _shareList: [{ name: 'Dragapult' }, { name: 'Mega Excadrill' }], _waehleMyDeckAus: (li) => gewaehlt.push(li.dataset.name) };
+        vm.createContext(ctx);
+        vm.runInContext(['_trefferListe', '_myDeckVorschlaege', '_versteckeMyDeckVorschlaege', '_zeigeMyDeckVorschlaege', '_myDeckTaste']
+            .map((n) => schneide(lies('app-meta-call.js'), n)).join('\n') + '\nthis.Z = _zeigeMyDeckVorschlaege; this.T = _myDeckTaste;', ctx);
+        const enter = { key: 'Enter', preventDefault() {} };
+        ctx.Z('Mega Excadrill', true); ctx.T(enter);
+        assert.deepEqual(gewaehlt, []);
+        ctx.Z('Drag'); ctx.T(enter);
+        assert.deepEqual(gewaehlt, ['Dragapult']);
+    });
+});

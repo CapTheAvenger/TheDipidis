@@ -146,7 +146,6 @@
             baseStatsLabel: 'Basiswerte:',
             metaFrom: (n, total) => `(${n} von ${total} Builds)`,
             metaIngame: 'In-Game-Nutzung · Doppelkämpfe',
-            attribution: 'Daten: Pokémon-Champions-Datensatz (CC BY 4.0) · Nutzungsdaten: championsbattledata.com (In-Game-Analyse) · Deutsche Namen: PokéAPI',
             // Detail overlay
             detailHint: 'Tipp auf ein Pokémon → alle In-Game-Infos',
             detailSearchPh: '🔎 Anderes Pokémon …',
@@ -243,7 +242,6 @@
             baseStatsLabel: 'Base stats:',
             metaFrom: (n, total) => `(${n} of ${total} builds)`,
             metaIngame: 'In-game usage · Doubles',
-            attribution: 'Data: Pokémon Champions dataset (CC BY 4.0) · Usage: championsbattledata.com (in-game analysis) · German names: PokéAPI',
             // Detail overlay
             detailHint: 'Tap a Pokémon → full in-game info',
             detailSearchPh: '🔎 Another Pokémon …',
@@ -1878,7 +1876,6 @@
                 ${herkunftHtml(e)}
                 ${teamErfolgKasten(e)}
                 ${detailUsageBlock(e, block)}
-                <p class="sqp-attr">${escapeHtml(l.attribution)}</p>
             </div>`;
     }
 
@@ -2005,7 +2002,6 @@
                 <p class="sqp-count">${escapeHtml(l.count(results.length))}</p>
                 ${_ansicht === 'raster' ? rasterHtml(results) : tableHtml(results)}
                 <p class="sqp-note">${legendHtml()}</p>
-                <p class="sqp-attr">${escapeHtml(l.attribution)}</p>
             </div>`;
         wireEvents(host);
     }

@@ -95,6 +95,14 @@
   window.__datenAbrufe = { anzahl: function () { return _abrufe.size; }, schluessel: _datenSchluessel };
 
   // ─── INDEX BUILDER ──────────────────────────────────────────────────────────
+  // DA-100: ein Deck steht unter mehreren Wortreihenfolgen in der Kartendatei
+  // ("Slowking Mega Kangaskhan" / "Mega Kangaskhan Slowking"). Der Index fasst sie
+  // zusammen wie _resolveArchetypeNames — sonst sieht der Aufloeser nur die eine Haelfte.
+  function _archetypSchluessel(name) {
+    return String(name || '').trim().toLowerCase().replace(/['\u2018\u2019\u201B`\u00B4\u02BC]/g, "'")
+      .split(/\s+/).filter(Boolean).sort().join(' ');
+  }
+
   function buildAnalysisIndexes(data) {
     if (!data || data.length < 1000) return;
 
@@ -102,7 +110,7 @@
 
     const idx = Object.create(null);
     for (const row of data) {
-      const arch = row.archetype;
+      const arch = _archetypSchluessel(row.archetype);
       if (!idx[arch]) idx[arch] = [];
       idx[arch].push(row);
     }
@@ -132,7 +140,7 @@
       get(target, prop) {
         // Für array-Iterationsmethoden: nutze den Archetype-Index
         if (ARRAY_METHODS.includes(prop)) {
-          const arch = window.currentCityLeagueArchetype;
+          const arch = _archetypSchluessel(window.currentCityLeagueArchetype);
           const idx  = window._analysisIndex;
 
           if (arch && idx && idx[arch] && target.length > 10000) {

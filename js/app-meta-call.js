@@ -16162,6 +16162,8 @@ window.MetaCall = (function () {
        dann alle Vorschlaege, nicht erst nach dem ersten geloeschten Buchstaben. */
     if (beimAntippen && _myDeckVorschlaege('').length
         && (_shareList || []).some(d => String(d.name).toLowerCase() === String(val || '').trim().toLowerCase())) val = '';
+    // Nur angetippt, nichts eingegeben: dann waehlt Enter auch nichts aus.
+    ul.dataset.nurAngetippt = beimAntippen ? '1' : '';
     const namen = _myDeckVorschlaege(val);
     const q = String(val || '').trim().toLowerCase();
     // Steht genau der gewaehlte Name im Feld, braucht es keine Liste.
@@ -16200,7 +16202,7 @@ window.MetaCall = (function () {
     if (ev.key === 'Escape') { _versteckeMyDeckVorschlaege(); return; }
     if (ev.key !== 'Enter') return;
     const ul = document.getElementById('mc-my-deck-vorschlaege');
-    const erster = ul && !ul.hidden ? ul.querySelector('.mc-deck-vorschlag') : null;
+    const erster = ul && !ul.hidden && !ul.dataset.nurAngetippt ? ul.querySelector('.mc-deck-vorschlag') : null;
     if (erster) { ev.preventDefault(); _waehleMyDeckAus(erster); }
   }
 

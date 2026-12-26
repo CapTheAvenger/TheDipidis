@@ -146,7 +146,6 @@
                     + min + ' Einsätzen nach der vorsichtigen Untergrenze, damit ein Glückstreffer mit wenigen Spielen nicht oben steht.';
             },
             erklBeliebtheit: 'Wie oft genau diese sechs Pokémon in Turnieren gespielt wurden.',
-            quelle: 'Quelle',
             kerneTitel: 'Stärkste Vierer-Kerne',
             kerneErkl: function (min) { return 'Vier Pokémon, die zusammen in mindestens ' + min + ' Turnierteams standen, egal mit welchen zwei weiteren.'; },
             kerneMitCode: 'Kerne, zu denen es einen Replika-Code gibt',
@@ -187,7 +186,6 @@
                     + min + ' entries by the cautious lower bound, so a lucky run with few games does not top the list.';
             },
             erklBeliebtheit: 'How often exactly these six Pokémon were played in tournaments.',
-            quelle: 'Source',
             kerneTitel: 'Strongest cores of four',
             kerneErkl: function (min) { return 'Four Pokémon that stood together in at least ' + min + ' tournament teams, whatever the other two.'; },
             kerneMitCode: 'Cores with a replica code',
@@ -446,9 +444,7 @@
         const sichtbar = Math.max(1, z.sichtbar || 30);
         const karten = treffer.slice(0, sichtbar).map(function (e) { return karteHtml(e, z.ansicht, h); }).join('');
         const rest = treffer.length - sichtbar;
-        const quelle = '<p class="sq-erfolg-quelle">' + h.esc(T.kopf(meta)) + ' ' + h.esc(T.quelle) + ': '
-            + '<a href="' + h.esc(meta.quelle_url || 'https://www.pikalytics.com/team-usage') + '" target="_blank" rel="noopener">'
-            + h.esc(meta.quelle || 'Pikalytics') + '</a></p>';
+        const quelle = '<p class="sq-erfolg-quelle">' + h.esc(T.kopf(meta)) + '</p>';
         const erkl = '<p class="sq-erfolg-hinweis">' + h.esc(z.ansicht === 'erfolg' ? T.erklErfolg(min) : T.erklBeliebtheit) + '</p>';
         const html = quelle + erkl
             + (treffer.length
@@ -501,9 +497,8 @@
         const k = artSchluessel((e.meta && e.meta.slug) || e.en);
         const w = (d.arten || {})[k];
         const gesamt = zahl(meta.teams_gesamt, h.lang);
-        const quelle = '<p class="sqp-attr">' + h.esc(T.quelle) + ': ' + h.esc(meta.quelle || 'Pikalytics')
-            + (meta.format_label ? ', „' + h.esc(meta.format_label) + '“' : '')
-            + ', ' + h.esc(datum(meta.quelle_stand || meta.erzeugt_am, h.lang)) + '</p>';
+        const quelle = '<p class="sqp-attr">' + (meta.format_label ? h.esc(meta.format_label) + ', ' : '')
+            + h.esc(datum(meta.quelle_stand || meta.erzeugt_am, h.lang)) + '</p>';
         const inhalt = w
             ? '<div class="sq-erfolg-pd-werte">'
                 + '<div><span class="sq-erfolg-pd-lbl">' + h.esc(T.pdQuote) + '</span><b>' + h.esc(prozent(w.siegquote, h.lang)) + '</b></div>'

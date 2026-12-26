@@ -1811,14 +1811,6 @@
     color: var(--ink-2);
     font-style: italic;
 }
-.sq-res-attr {
-    margin: 0.9rem 0 0 0;
-    padding-top: 0.6rem;
-    border-top: 1px solid #e0e0e0;
-    color: var(--ink-2);
-    font-size: 11px;
-    line-height: 1.4;
-}
 
 /* ── Side Quest · Champions — Pokédex table ─────────────────────── */
 .sqp-intro {
@@ -2474,7 +2466,6 @@
     background: var(--tint-warn); border: 1px solid var(--line-strong); border-radius: 10px; padding: 3px 8px;
 }
 .sqb-code.is-copied { color: var(--tint-ok-ink); border-color: var(--line-strong); background: var(--tint-ok); }
-.sqb-attr { font-size: 12px; color: var(--ink-3); margin-top: 14px; }
 @media (max-width: 480px) {
     .sqb-team-name { max-width: 110px; }
     .sqb-team-bar-meta { margin-left: 0; width: 100%; justify-content: space-between; }
@@ -3167,7 +3158,6 @@
 }
 .sqi-bar i { position: absolute; inset: 0 auto 0 0; background: #2e70c0; border-radius: 6px; }
 .sqi-status { font-size: 14px; color: var(--ink-3); padding: 0.8rem; }
-.sqi-quelle { font-size: 12px; color: var(--ink-3); margin: 0.7rem 0 0; }
 
 /* Typwaehler und Wirksamkeitsmarken im Detail */
 .sqp-gegentyp { display: flex; align-items: center; gap: 0.5rem; margin: 0.7rem 0 0.3rem; }
@@ -3319,8 +3309,6 @@
     line-height: 1.5;
     color: var(--ink-2);
 }
-.side-quest-quelle-link { margin: 0 0 0.3rem 0; font-size: var(--fs-xs); }
-.side-quest-quelle-link a { color: var(--ink-3); }
 
 /* Eine Karte ohne Replika-Code traegt KEINEN leeren Kopierknopf: der
    sah aus wie ein Code, der gleich kommt, und kopierte nichts. */
@@ -3370,7 +3358,6 @@
     margin: 0.25rem 0 0.6rem 0;
     max-width: 70ch;
 }
-.sq-erfolg-quelle a { color: inherit; }
 .sq-erfolg-liste {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));

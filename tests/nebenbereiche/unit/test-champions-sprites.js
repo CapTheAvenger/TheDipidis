@@ -745,15 +745,18 @@ describe('against the real Pokédex', () => {
         assert.deepEqual(ohne, [], 'ohne Grundform gibt es keinen Rueckfall');
     });
 
-    it('die Legende nennt die Quelle und erklärt den Rahmen — in beiden Sprachen', () => {
+    it('die Legende erklärt den Rahmen, die Quelle steht auf „Quellen & Methodik“ — in beiden Sprachen', () => {
         const treffer = [...SRC.matchAll(/legendSprite:/g)];
         assert.equal(treffer.length, 2, `${treffer.length} statt 2 Sprachfassungen`);
         // Wir spiegeln fremde Arbeit. Sie zu nennen ist das Mindeste,
         // und es macht fuer Leser nachvollziehbar, woher die Bilder
         // kommen.
         const zeilen = SRC.split('\n').filter((z) => z.includes('legendSprite:'));
+        // SC-73 (Hausi 25.12.2026): Quellzeilen bei Champions und Pocket weg,
+        // gesammelt genannt — aber genannt.
+        const quellen = fs.readFileSync(path.join(__dirname, '..', '..', '..', 'js', 'app-quellen.js'), 'utf8');
+        assert.equal((quellen.match(/Icons (und Statusregeln|and status rules): PokéWiki/g) || []).length, 2);
         for (const z of zeilen) {
-            assert.match(z, /PokeWiki/, `Quelle fehlt in: ${z.trim()}`);
             assert.match(z, /Champions/, `das Spiel fehlt in: ${z.trim()}`);
         }
         // Die alte Fassung behauptete, fuer neun Mega-Formen gebe es

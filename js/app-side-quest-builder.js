@@ -102,7 +102,7 @@
             abdInfoTitel: 'Wie viele Top-Pokémon trifft dein Team?',
             abdInfo: 'Gezählt wird, gegen wie viele der meistgespielten Pokémon mindestens eine deiner eingetragenen Attacken sehr effektiv trifft. Es zählen nur Typen und Attacken, nicht Schaden, Tempo, Fähigkeiten oder Mega-Formen.',
             abdInfoGegner: 'Verglichen wird mit:',
-            abdQuelle: (q, tag) => `Quelle: ${q}, Anteil an Turnierteams, Stand ${tag.split('-').reverse().join('.')}.`,
+            abdStand: (tag) => `Anteil an Turnierteams, Stand ${tag.split('-').reverse().join('.')}.`,
             freeTitle: 'Weitere Treffer',
             freeHint: 'Diese stehen auf keiner Partner-Liste deiner Auswahl — dort ist je Pokémon nur Platz für acht. Wählbar sind sie trotzdem.',
             freeNone: 'Kein Pokémon dieses Namens gefunden.',
@@ -110,7 +110,6 @@
             empty: 'Wähl ein Pokémon, um zu starten.',
             clear: 'Zurücksetzen',
             remove: 'Entfernen',
-            attribution: 'Basis: In-Game-Doppelkampf-Analyse (championsbattledata.com).',
             setzen: '✓ Team setzen',
             setzenHint: 'Übernimmt die Auswahl und baut aus der Nutzungsanalyse für jedes Pokémon einen Vorschlag: Fähigkeit, Item, Wesen, vier Attacken und Statuswertpunkte. Alles danach änderbar.',
             zurueckZurAuswahl: '← zurück zur Auswahl',
@@ -185,7 +184,7 @@
             abdInfoTitel: 'How many top Pokémon does your team hit?',
             abdInfo: 'Counts how many of the most-played Pokémon take super-effective damage from at least one of your moves. Only types and moves count, not damage, speed, abilities or Mega forms.',
             abdInfoGegner: 'Compared with:',
-            abdQuelle: (q, tag) => `Source: ${q}, share of tournament teams, as of ${tag}.`,
+            abdStand: (tag) => `Share of tournament teams, as of ${tag}.`,
             freeTitle: 'Other matches',
             freeHint: 'These are on none of your picks\' partner lists — each Pokémon only has eight slots there. You can still pick them.',
             freeNone: 'No Pokémon of that name found.',
@@ -193,7 +192,6 @@
             empty: 'Pick a Pokémon to start.',
             clear: 'Reset',
             remove: 'Remove',
-            attribution: 'Based on in-game doubles analysis (championsbattledata.com).',
             setzen: '✓ Set team',
             setzenHint: 'Takes your picks and builds a suggestion for each Pokémon from the usage analysis: ability, item, nature, four moves and stat points. Everything stays editable.',
             zurueckZurAuswahl: '← back to picking',
@@ -380,7 +378,7 @@
         if (AI) {
             const m = _erfolg._meta || {};
             AI.melde('sqb-abdeckung', { titel: l.abdInfoTitel, html: `<p>${escapeHtml(l.abdInfo)}</p><p>${escapeHtml(l.abdInfoGegner)} `
-                + `${escapeHtml(gegner.map(g => displayName(g.slug)).join(', '))}.</p><p>${escapeHtml(l.abdQuelle(m.quelle || '', m.abgerufen_am || ''))}</p>` });
+                + `${escapeHtml(gegner.map(g => displayName(g.slug)).join(', '))}.</p><p>${escapeHtml(l.abdStand(String(m.quelle_stand || m.abgerufen_am || '').slice(0, 10)))}</p>` });
             info = AI.knopfHtml('sqb-abdeckung', l.abdInfoTitel);
         }
         return `<div class="sqb-abd">
@@ -1002,7 +1000,6 @@
                 </div>
                 <textarea class="sqb-paste" readonly rows="10" spellcheck="false"></textarea>
             </div>
-            <p class="sqb-attr">${escapeHtml(l.attribution)}</p>
         </div>`;
     }
 
@@ -1208,7 +1205,6 @@
                     <button type="button" class="sqb-setzen">${escapeHtml(l.setzen)}</button>
                     <p class="sqb-hint">${escapeHtml(l.setzenHint)}</p>
                 </div>` : ''}
-                <p class="sqb-attr">${escapeHtml(l.attribution)}</p>
             </div>`;
         wire(host);
         gleichRechnen(host);

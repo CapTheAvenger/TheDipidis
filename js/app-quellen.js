@@ -96,8 +96,8 @@
                 {
                     id: 'quellen', auf: true,
                     h: 'Woher die Zahlen kommen',
-                    p: ['Jede Ansicht nennt ihre Quelle im Ausweis über der Tabelle. ' +
-                        'Hier stehen sie vollständig.'],
+                    p: ['Die TCG-Ansichten nennen ihre Quelle im Ausweis über der Tabelle, Champions und ' +
+                        'Pocket nur hier. Hier stehen alle vollständig.'],
                     src: [
                         ['🌐 Global · Online + Majors',
                          'Limitless Online (limitlesstcg.com) — gemeldete Online-Turniere und ' +
@@ -115,7 +115,9 @@
                         ['Pokémon Champions',
                          'Roster und Basiswerte: otterlyclueless/pokemon-champions-data ' +
                          '(CC BY 4.0). Nutzungsdaten aus dem Spiel: championsbattledata.com. ' +
-                         'Deutsche Namen: PokéAPI. Ergänzungen: Serebii, Smogon.'],
+                         'Deutsche Namen: PokéAPI. Ergänzungen: Serebii, Smogon, op.gg, pokebase.app. ' +
+                         'Icons und Statusregeln: PokéWiki, Statuswerte: Bisafans. Teams: VGCPastes, Victory Road und op.gg. ' +
+                         'Teamerfolg und Beliebtheit: Pikalytics Team-Usage. Einzelne Korrekturen zum Regelsatz: gamewith.ai.'],
                         /* UI-173 (Hausi 04.12.2026): diese Hinweise standen im
                            Pokémon-Detail und gehoeren hierher. */
                         ['Champions · Nutzungsdaten',
@@ -135,7 +137,7 @@
                          'in den letzten 14 Tagen, täglich abgeholt. Anteil und Quote je Deck (W / (W + L + T)) ' +
                          'sind gezählt; die Stufe S–C ist unsere Regel über diese beiden Zahlen, keine ' +
                          'Einschätzung von Limitless. Der Scan-Code stammt aus der gespielten Liste mit ' +
-                         'der besten Bilanz.'],
+                         'der besten Bilanz. Kartenkennungen und Set-Namen: flibustier/pokemon-tcg-pocket-database.'],
                         ['Masterclasses · aktuelle Daten',
                          'Die Zahlen im Block „Aktuelle Daten“ kommen aus unseren Turnierdaten (Online ' +
                          'und Majors), nachgezogen im Wochenlauf und im täglichen Limitless-Lauf. ' +
@@ -342,8 +344,8 @@
                 {
                     id: 'quellen', auf: true,
                     h: 'Where the numbers come from',
-                    p: ['Every view names its source in the badge above the table. ' +
-                        'Here they are in full.'],
+                    p: ['The TCG views name their source in the badge above the table, Champions and ' +
+                        'Pocket only here. Here they are all in full.'],
                     src: [
                         ['🌐 Global · Online + Majors',
                          'Limitless Online (limitlesstcg.com) — reported online tournaments ' +
@@ -360,7 +362,9 @@
                         ['Pokémon Champions',
                          'Roster and base stats: otterlyclueless/pokemon-champions-data ' +
                          '(CC BY 4.0). In-game usage: championsbattledata.com. German names: ' +
-                         'PokéAPI. Supplements: Serebii, Smogon.'],
+                         'PokéAPI. Supplements: Serebii, Smogon, op.gg, pokebase.app. ' +
+                         'Icons and status rules: PokéWiki, status values: Bisafans. Teams: VGCPastes, Victory Road and op.gg. ' +
+                         'Team success and popularity: Pikalytics Team-Usage. Single rule-set corrections: gamewith.ai.'],
                         ['Champions · usage data',
                          'championsbattledata.com, season "Current". The source gives no date ' +
                          'for its numbers — when we fetched them is shown in the Usage tab.'],
@@ -377,7 +381,8 @@
                          'play.limitlesstcg.com, Pokémon TCG Pocket standard tournaments with 16+ ' +
                          'players in the last 14 days, fetched daily. Share and rate per deck (W / (W + L + T)) ' +
                          'are counted; the tier S–C is our rule over those two numbers, not a Limitless ' +
-                         'rating. The scan code comes from the played list with the best record.'],
+                         'rating. The scan code comes from the played list with the best record. ' +
+                         'Card IDs and set names: flibustier/pokemon-tcg-pocket-database.'],
                         ['Masterclasses · current data',
                          'The figures in the "Current data" block come from our tournament data (online ' +
                          'and Majors), refreshed in the weekly run and the daily Limitless run. "Average" ' +

@@ -21,23 +21,6 @@
     color: var(--ink-2);
 }
 
-.sz-quelle {
-    margin: 0 0 10px;
-    font-size: 14px;
-    color: var(--ink-3);
-}
-/* Der Quellenlink ist der einzige Weg von hier zum Beleg — er muss
-   tippbar sein. Gemessen am 31.08.2026: als reiner Inline-Link war er
-   14 px hoch. Als inline-flex mit eigener Mindesthoehe bleibt er im
-   Satz stehen und ist trotzdem zu treffen. */
-.sz-quelle a {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
-    padding: 0 4px;
-    color: var(--ink-2);
-}
-.sz-stand { color: var(--ink-3); }
 
 .sz-geltung {
     margin: 0 0 var(--s-4);

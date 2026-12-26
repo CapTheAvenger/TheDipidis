@@ -184,3 +184,15 @@ test('langsames Speichern leert die Tauschliste nicht', async () => {
     assert.equal(s.ctx.userCollectionCounts.get(NS), 4);
     assert.equal(s.ctx.userTradelistCounts.get(NS), 2);
 });
+
+test('UI-180: gedruckt wird das festgelegte Artwork, sonst der Print der Liste', () => {
+    const karte = { id: 'ASC-196', name: 'Night Stretcher', set: 'ASC', number: '196', status: 'fehlt', drucke: [] };
+    const box = { karten: [karte], aktiv: { karten: [{ id: 'ASC-196', name: 'Night Stretcher', set: 'ASC', number: '196', n: 2, proxy: 2 }] } };
+    assert.deepEqual(L.aktivStand(box).zeilen[0].druck, { set: 'ASC', number: '196' });
+    karte.artwork = { id: 'SSP-251', set: 'SSP', number: '251' };
+    const z = L.aktivStand(box).zeilen[0];
+    assert.deepEqual(z.druck, { set: 'SSP', number: '251' });
+    assert.equal(z.karte.number, '196', 'die Liste selbst bleibt, wie sie ist');
+    assert.match(fs.readFileSync(path.join(__dirname, '..', '..', 'js', 'archetyp-box.js'), 'utf8'),
+        /addCardToProxy\(z\.karte\.name, z\.druck\.set, z\.druck\.number, z\.proxy, true\)/);
+});

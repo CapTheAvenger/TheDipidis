@@ -504,14 +504,13 @@ describe('Statuswert-Stufen: die Anzeige', () => {
         assert.match(html, />\+2</);
         assert.match(html, />-2</);
         // Der Vorbehalt und die Quellen reisen mit.
-        assert.ok(html.includes('Regeln von'));
+        assert.ok(!html.includes('Regeln von'), 'SC-73: Quellzeilen stehen nur auf „Quellen & Methodik“');
         /* BEFUND (Review 01.09.2026): die Spalte behauptete "Die Meldung
            im Kampf lautet" fuer JEDE Zeile. Die Meldung richtet sich aber
            nach der ANZAHL verschobener Stufen, nicht nach der erreichten
            Stufe — vom Grundwert aus dasselbe, sonst nicht. Der Hinweis
            dazu muss mitkommen, sonst behauptet die Tabelle zu viel. */
         assert.ok(html.includes('>M<'), 'der Bezug der Meldung fehlt');
-        assert.match(html, /pokewiki\.de/);
         // Und nichts Rohes.
         assert.ok(!/undefined|NaN|\[object/.test(html), html.slice(0, 300));
     });

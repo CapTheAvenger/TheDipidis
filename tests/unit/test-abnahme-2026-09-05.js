@@ -501,8 +501,12 @@ describe('Deckbau: die Datenbasis wird ehrlich beschriftet', () => {
     });
 
     it('das Formatfenster gilt auch auf City League', () => {
-        // Ohne minDate liefen dort 80 % Vorformat-Listen in den Bau.
-        assert.match(BAUER, /source === 'currentMeta' \|\| source === 'cityLeague'/);
+        // Ohne minDate liefen dort 80 % Vorformat-Listen in den Bau. Seit FE-137
+        // (26.12.2026) baut Japan gar nicht mehr aus unseren Einzellisten — die
+        // Absage steht VOR dem Laden; ausgefuehrt in test-release-2612-formate.js.
+        const absage = BAUER.indexOf("if (source === 'cityLeague') return { applied: false");
+        assert.ok(absage > 0 && absage < BAUER.indexOf('await builder.build(archetype'),
+            'City League baut wieder aus internationalen Listen');
     });
 });
 

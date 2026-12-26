@@ -766,12 +766,129 @@
     const formate = await _formatSchluessel();
     const auszuege = auszuegeWaehlen(verzeichnis, formate.aktuell, formate.vor);
     _geladeneAuszuege = auszuege.map((a) => a.datei);
+    _geladeneMetas = new Set(auszuege.map((a) => String(a.meta || '').toUpperCase()).filter(Boolean));
     if (!auszuege.length) {
       console.warn('[MostConsistencyBuilder] keine Auszuege im Verzeichnis — kein Bestand');
       return [];
     }
     const teile = await Promise.all(auszuege.map((a) => _ladeAuszug(a.datei)));
     return [].concat(...teile);
+  }
+
+  /** Zeilen der Auszuege -> Listen je Archetyp. Rein bis auf die Feldgroessen der Online-Turniere. */
+  function _gruppiere(rows) {
+    const byArchetype = new Map();
+    const byList      = new Map();
+    /* Online-Zeilen OHNE bekannte Feldgroesse werden gezaehlt und
+       weggelassen — nicht zum Notwert 0,5 mitgewogen.
+       Begruendung im Block bei den Online-Feldgroessen oben:
+       `_sizeWeight(0)` ist keine gemessene Zahl, und 0,5 stellt ein
+       Wochenturnier mit 39 Leuten neben ein Regional mit 2.143. Eine
+       weggelassene Liste ist nachweisbar weg; eine falsch gewichtete
+       faellt niemandem auf. Sobald der naechste Lauf die Spalte
+       `spielerzahl` fuellt, kommen sie von selbst zurueck. */
+    let _ohneFeld = 0;
+    const _ohneFeldTurniere = new Set();
+    const _ohneBilanz = new Set();
+    for (const r of rows) {
+      const arch = (r.deck_archetype || '').trim();
+      if (!arch) continue;
+      const tid  = (r.tournament_id || r.limitless_tournament_id || '').trim();
+      const ply  = (r.player_name || '').trim();
+      const place = parseInt(r.place || '999', 10) || 999;
+      if ((r.quelle || '').trim() === 'online') {
+        // Erst die Zahl aus der Zeile selbst, dann die aus
+        // data/online_api_tournaments.csv. Beide sind gemessen.
+        const ausZeile = parseInt(String(r.spielerzahl || '').trim(), 10);
+        const feld = (Number.isFinite(ausZeile) && ausZeile > 0)
+          ? ausZeile
+          : (_tournamentSizes.get(tid) || 0);
+        if (feld <= 0) {
+          _ohneFeld++;
+          _ohneFeldTurniere.add(tid);
+          continue;
+        }
+        if (!_tournamentSizes.has(tid)) _tournamentSizes.set(tid, feld);
+      }
+      const listKey = `${tid}|${ply}|${place}`;
+      if (!zaehltFuerKartenwahl(r)) { _ohneBilanz.add(listKey); continue; }
+      if (!byList.has(listKey)) {
+        const listObj = {
+          tournament_id:    tid,
+          limitless_id:     r.limitless_tournament_id || '',
+          tournament_name:  r.tournament_name || '',
+          tournament_date:  r.tournament_date || '',
+          meta:             r.meta || '',
+          place,
+          player_name:      ply,
+          deck_archetype:   arch,
+          deck_slug:        r.deck_slug || '',
+          // Woher die Liste stammt. Ohne dieses Feld koennte dq
+          // nicht sagen, ob "Tag 2" fuer den Satz darunter noch
+          // stimmt — Online-Turniere veroeffentlichen JEDE Liste.
+          quelle:           (r.quelle || '').trim(),
+          wins:             parseInt(r.wins  || '0', 10) || 0,
+          losses:           parseInt(r.losses || '0', 10) || 0,
+          ties:             parseInt(r.ties  || '0', 10) || 0,
+          cards:            [],
+        };
+        byList.set(listKey, listObj);
+        if (!byArchetype.has(arch)) byArchetype.set(arch, []);
+        byArchetype.get(arch).push(listObj);
+      }
+      const cnt = parseInt(r.count || '0', 10) || 0;
+      if (cnt <= 0) continue;
+      const cardName = r.card_name || '';
+      // CSV flag OR canonical ace_specs.json name match. The CSV
+      // column is empty for every current row; the name lookup is
+      // what actually populates is_ace_spec in practice. We keep
+      // the CSV check as a future-proof: if a later scraper run
+      // backfills the column, the flag wins immediately.
+      const csvFlag = (r.is_ace_spec || '').toLowerCase() === 'yes';
+      byList.get(listKey).cards.push({
+        name:          cardName,
+        set_code:      r.set_code  || '',
+        set_number:    r.set_number || '',
+        count:         cnt,
+        is_ace_spec:   csvFlag || _aceSpecByName(cardName),
+        type:          r.type || '',
+      });
+    }
+    return { byArchetype, byList, ohneFeld: _ohneFeld, ohneFeldTurniere: _ohneFeldTurniere, ohneBilanz: _ohneBilanz };
+  }
+
+  /* DA-97 (26.12.2026): Vergangene Formate lasen den Bestand des LAUFENDEN Formats —
+     „erfolgreichste Liste" fand dort nichts, und „Max Consistency" baute fuer ein altes
+     Format aus heutigen Listen. Ein altes Format wird jetzt auf Zuruf geladen (nur seine
+     Auszuege, je 0,3 bis 6 MB) und getrennt gehalten. Ein Format ohne Auszug liefert eine
+     leere Karte, nie die Listen eines anderen. */
+  const _formatBestaende = new Map();
+  let _geladeneMetas = new Set();
+  async function ladeFormat(metaKey) {
+    const key = String(metaKey || '').trim().toUpperCase();
+    await _loadAll();
+    if (!key) return new Map();
+    if (_geladeneMetas.has(key)) {
+      const nur = new Map();
+      for (const [a, l] of _byArchetype) {
+        const passend = l.filter((x) => String(x.meta || '').toUpperCase() === key);
+        if (passend.length) nur.set(a, passend);
+      }
+      return nur;
+    }
+    if (!_formatBestaende.has(key)) {
+      const lauf = (async () => {
+        const r = await fetch(VERZEICHNIS_URL + '?t=' + Date.now());
+        if (!r.ok) throw new Error('Verzeichnis der Auszuege: HTTP ' + r.status);
+        const v = await r.json();
+        const dateien = ((v && v.auszuege) || []).filter((a) => a && a.datei && String(a.meta || '').toUpperCase() === key);
+        const teile = await Promise.all(dateien.map((a) => _ladeAuszug(a.datei)));
+        return _gruppiere([].concat(...teile)).byArchetype;
+      })();
+      _formatBestaende.set(key, lauf);
+      lauf.catch(() => _formatBestaende.delete(key));   // naechster Aufruf versucht es wieder
+    }
+    return _formatBestaende.get(key);
   }
 
   async function _loadAll() {
@@ -789,82 +906,12 @@
       _archetypBruecke = (labsGroessen && labsGroessen.bruecke) || new Map();
       _aceSpecNames    = aceSpecs;
 
-      _byArchetype = new Map();
-      _byList      = new Map();
-      /* Online-Zeilen OHNE bekannte Feldgroesse werden gezaehlt und
-         weggelassen — nicht zum Notwert 0,5 mitgewogen.
-         Begruendung im Block bei den Online-Feldgroessen oben:
-         `_sizeWeight(0)` ist keine gemessene Zahl, und 0,5 stellt ein
-         Wochenturnier mit 39 Leuten neben ein Regional mit 2.143. Eine
-         weggelassene Liste ist nachweisbar weg; eine falsch gewichtete
-         faellt niemandem auf. Sobald der naechste Lauf die Spalte
-         `spielerzahl` fuellt, kommen sie von selbst zurueck. */
-      let _ohneFeld = 0;
-      const _ohneFeldTurniere = new Set();
-      const _ohneBilanz = new Set();
-      for (const r of rows) {
-        const arch = (r.deck_archetype || '').trim();
-        if (!arch) continue;
-        const tid  = (r.tournament_id || r.limitless_tournament_id || '').trim();
-        const ply  = (r.player_name || '').trim();
-        const place = parseInt(r.place || '999', 10) || 999;
-        if ((r.quelle || '').trim() === 'online') {
-          // Erst die Zahl aus der Zeile selbst, dann die aus
-          // data/online_api_tournaments.csv. Beide sind gemessen.
-          const ausZeile = parseInt(String(r.spielerzahl || '').trim(), 10);
-          const feld = (Number.isFinite(ausZeile) && ausZeile > 0)
-            ? ausZeile
-            : (_tournamentSizes.get(tid) || 0);
-          if (feld <= 0) {
-            _ohneFeld++;
-            _ohneFeldTurniere.add(tid);
-            continue;
-          }
-          if (!_tournamentSizes.has(tid)) _tournamentSizes.set(tid, feld);
-        }
-        const listKey = `${tid}|${ply}|${place}`;
-        if (!zaehltFuerKartenwahl(r)) { _ohneBilanz.add(listKey); continue; }
-        if (!_byList.has(listKey)) {
-          const listObj = {
-            tournament_id:    tid,
-            tournament_name:  r.tournament_name || '',
-            tournament_date:  r.tournament_date || '',
-            meta:             r.meta || '',
-            place,
-            player_name:      ply,
-            deck_archetype:   arch,
-            deck_slug:        r.deck_slug || '',
-            // Woher die Liste stammt. Ohne dieses Feld koennte dq
-            // nicht sagen, ob "Tag 2" fuer den Satz darunter noch
-            // stimmt — Online-Turniere veroeffentlichen JEDE Liste.
-            quelle:           (r.quelle || '').trim(),
-            wins:             parseInt(r.wins  || '0', 10) || 0,
-            losses:           parseInt(r.losses || '0', 10) || 0,
-            ties:             parseInt(r.ties  || '0', 10) || 0,
-            cards:            [],
-          };
-          _byList.set(listKey, listObj);
-          if (!_byArchetype.has(arch)) _byArchetype.set(arch, []);
-          _byArchetype.get(arch).push(listObj);
-        }
-        const cnt = parseInt(r.count || '0', 10) || 0;
-        if (cnt <= 0) continue;
-        const cardName = r.card_name || '';
-        // CSV flag OR canonical ace_specs.json name match. The CSV
-        // column is empty for every current row; the name lookup is
-        // what actually populates is_ace_spec in practice. We keep
-        // the CSV check as a future-proof: if a later scraper run
-        // backfills the column, the flag wins immediately.
-        const csvFlag = (r.is_ace_spec || '').toLowerCase() === 'yes';
-        _byList.get(listKey).cards.push({
-          name:          cardName,
-          set_code:      r.set_code  || '',
-          set_number:    r.set_number || '',
-          count:         cnt,
-          is_ace_spec:   csvFlag || _aceSpecByName(cardName),
-          type:          r.type || '',
-        });
-      }
+      const g = _gruppiere(rows);
+      _byArchetype = g.byArchetype;
+      _byList      = g.byList;
+      const _ohneFeld = g.ohneFeld;
+      const _ohneFeldTurniere = g.ohneFeldTurniere;
+      const _ohneBilanz = g.ohneBilanz;
       if (_ohneFeld > 0) {
         console.warn('[MostConsistencyBuilder] ' + _ohneFeld
           + ' Online-Zeile(n) aus ' + _ohneFeldTurniere.size
@@ -881,11 +928,14 @@
     return _loadPromise;
   }
 
+  const _alleArchetypen = () => _byArchetype;
+
   function isAvailable() {
     return _allRows !== null && _byArchetype !== null;
   }
 
-  function listsForArchetype(archetype) {
+  function listsForArchetype(archetype, bestand) {
+    const _byArchetype = bestand || _alleArchetypen();
     if (!_byArchetype) return [];
     const target = _norm(archetype);
     // Exact match first; fall through to normalized scan so curly /
@@ -934,9 +984,9 @@
     });
   }
 
-  function listsForArchetypeMitBruecke(archetype) {
-    const eigene = listsForArchetype(archetype);
-    const dazu = brueckenListen(_norm(archetype), _archetypBruecke, _archetypPiloten, listsForArchetype);
+  function listsForArchetypeMitBruecke(archetype, bestand) {
+    const eigene = listsForArchetype(archetype, bestand);
+    const dazu = brueckenListen(_norm(archetype), _archetypBruecke, _archetypPiloten, (von) => listsForArchetype(von, bestand));
     return dazu.length ? eigene.concat(dazu) : eigene;
   }
 
@@ -2018,6 +2068,8 @@
    * @param {string} archetype  The deck_archetype label (must match
    *   the per-decklist CSV's deck_archetype column).
    * @param {Object} opts
+   *   opts.format — Formatschluessel (z. B. 'TEF-PBL'): nur Listen dieses
+   *   Formats (DA-97); ohne ihn der Bestand des laufenden Formats.
    *   opts.minDate — ISO "YYYY-MM-DD": drop decklists dated before it
    *   (format gate: after a set rotation the CSV is 100% previous-format
    *   until the first current-format Major is scraped, and building from
@@ -2042,7 +2094,9 @@
        die Major-Listen der Limitless-Hauptseite heissen teils anders als
        bei labs ('Hydrapple' fuer Ogerpon Meganium Hydrapple in Regional
        Stuttgart). Regel siehe brueckenListen. */
-    let lists = listsForArchetypeMitBruecke(archetype);
+    // opts.format (DA-97): genau dieses Format, nie der Bestand des laufenden.
+    const bestand = opts.format ? await ladeFormat(opts.format) : undefined;
+    let lists = listsForArchetypeMitBruecke(archetype, bestand);
     if (!lists.length) {
       return {
         deck: [], trace: [{ phase: 0, decision: 'no_lists_for_archetype',
@@ -2462,6 +2516,7 @@
   global.MostConsistencyBuilder = {
     build,
     loadData:           _loadAll,
+    ladeFormat,
     auszuegeWaehlen,
     geladeneAuszuege:   () => _geladeneAuszuege.slice(),
     isAvailable,

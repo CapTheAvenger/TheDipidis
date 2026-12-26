@@ -377,7 +377,7 @@
              * von wem die ist … keine Details weiter.“ Alle Stuecke liegen
              * im Konto — ein Hinweis „Nur in deinem Konto“ an einzelnen
              * Kacheln verwirrte nur (Stalobor hatte ihn nicht). */
-            '<b>' + esc(g.titel) + '</b>' +
+            '<b data-ohne-namen>' + esc((lang() === 'en' && g.titelEn) ? g.titelEn : g.titel) + '</b>' +
             (g.autor ? '<span class="mcl-fein mcl-kachel-autor">' + esc(g.autor) + '</span>' : '') +
             (nurDe ? '<span class="mcl-nurde">' + esc(T('nurDe')) + '</span>' : '') +
             '</div></div>' +

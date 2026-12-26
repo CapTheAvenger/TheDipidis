@@ -140,13 +140,12 @@
             legendUsed: '= meistgenutzter Endwert',
             legendRange: '= mögliche Spanne (Lv. 50, IS fix 31, 0–32 SP, Wesen ±10 %)',
             legendTail: 'Die Spalte „Ges“ ist die Basiswertsumme. Tipp auf ein Pokémon → alle In-Game-Infos (Wesen, SP, Attacken, Item, Team) für Doppel und Einzel.',
-            legendSprite: 'Die Bilder sind die Icons aus Pokémon Champions (Quelle: PokeWiki). Ein gestrichelt umrandetes Bild zeigt ausnahmsweise die Grundform, wenn für eine Form kein eigenes Bild vorliegt.',
+            legendSprite: 'Die Bilder sind die Icons aus Pokémon Champions. Ein gestrichelt umrandetes Bild zeigt ausnahmsweise die Grundform, wenn für eine Form kein eigenes Bild vorliegt.',
             metaTitle: 'Meist genutzt:',
             metaStats: 'Endwerte Lv. 50:',
             baseStatsLabel: 'Basiswerte:',
             metaFrom: (n, total) => `(${n} von ${total} Builds)`,
             metaIngame: 'In-Game-Nutzung · Doppelkämpfe',
-            attribution: 'Daten: Pokémon-Champions-Datensatz (CC BY 4.0) · Nutzungsdaten: championsbattledata.com (In-Game-Analyse) · Deutsche Namen: PokéAPI',
             // Detail overlay
             detailHint: 'Tipp auf ein Pokémon → alle In-Game-Infos',
             detailSearchPh: '🔎 Anderes Pokémon …',
@@ -237,13 +236,12 @@
             legendUsed: '= most-used final value',
             legendRange: '= possible range (Lv. 50, IV fixed 31, 0–32 SP, nature ±10%)',
             legendTail: 'The “Tot” column is the base stat total. Tap a Pokémon → full in-game info (nature, SP, moves, item, team) for Doubles and Singles.',
-            legendSprite: 'The artwork is the in-game Pokémon Champions icon set (source: PokeWiki). A dashed border means the picture falls back to the base form because that form has no artwork of its own.',
+            legendSprite: 'The artwork is the in-game Pokémon Champions icon set. A dashed border means the picture falls back to the base form because that form has no artwork of its own.',
             metaTitle: 'Most used:',
             metaStats: 'Final stats Lv. 50:',
             baseStatsLabel: 'Base stats:',
             metaFrom: (n, total) => `(${n} of ${total} builds)`,
             metaIngame: 'In-game usage · Doubles',
-            attribution: 'Data: Pokémon Champions dataset (CC BY 4.0) · Usage: championsbattledata.com (in-game analysis) · German names: PokéAPI',
             // Detail overlay
             detailHint: 'Tap a Pokémon → full in-game info',
             detailSearchPh: '🔎 Another Pokémon …',
@@ -1878,7 +1876,6 @@
                 ${herkunftHtml(e)}
                 ${teamErfolgKasten(e)}
                 ${detailUsageBlock(e, block)}
-                <p class="sqp-attr">${escapeHtml(l.attribution)}</p>
             </div>`;
     }
 
@@ -2005,7 +2002,6 @@
                 <p class="sqp-count">${escapeHtml(l.count(results.length))}</p>
                 ${_ansicht === 'raster' ? rasterHtml(results) : tableHtml(results)}
                 <p class="sqp-note">${legendHtml()}</p>
-                <p class="sqp-attr">${escapeHtml(l.attribution)}</p>
             </div>`;
         wireEvents(host);
     }

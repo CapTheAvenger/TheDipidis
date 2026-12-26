@@ -8512,6 +8512,14 @@ details[open] > .tier-trending-summary::after {
         bottom: 16px;
     }
 
+    /* UI-180: ueber dem offenen Fenster der Archetyp-Boxen lag der Hinweis auf den
+       Fussknoepfen (Speichern, Abbrechen). Solange es offen ist, steht er oben. */
+    body:has(.abx-dialog:not(.d-none)) #toast-container {
+        bottom: auto;
+        top: calc(16px + env(safe-area-inset-top, 0px));
+        flex-direction: column;
+    }
+
     .toast {
         min-width: auto;
         max-width: none;

@@ -200,6 +200,7 @@ def bauen(karten: dict[str, list[dict]]) -> dict[str, dict[str, list]]:
     prizepack_dazu(je_set, unsere, idx, cm_je_zeile)
     serien_dazu(je_set, idx, cm_je_zeile, unsere=unsere)
     halloween_dazu(je_set, unsere, idx)
+    herkunft_dazu(je_set)
     return je_set
 
 
@@ -455,6 +456,25 @@ def halloween_dazu(je_set, unsere: dict[str, str], idx: dict, produkte=None) -> 
     return n
 
 
+# DA-91: Fassungen aus einem Fertigdeck, die TCGdex nur „normal“ nennt. Schluessel
+# ist (Set-Nummer, Variante); ohne passende Zeile passiert nichts. Beleg DRI 20:
+# Bulbapedia fuehrt die Karte ohne Folie nur im League Battle Deck „Team Rocket's
+# Mewtwo ex“; Cardmarket hat dafuer ein eigenes Produkt (871156), spaeter angelegt
+# als die Set-Karten. Die Produktseite selbst ist nicht gelesen (22.12.2026).
+HERKUNFT = {("DRI-20", "normal"): "League Battle Deck"}
+
+
+def herkunft_dazu(je_set) -> int:
+    n = 0
+    for (kid, sch), text in HERKUNFT.items():
+        setcode, nr = kid.rsplit("-", 1)
+        for zeile in je_set.get(setcode, {}).get(nr, []):
+            if zeile[0] == sch:
+                zeile[2:] = [{**(zeile[2] if len(zeile) > 2 else {}), "herkunft": text}]
+                n += 1
+    return n
+
+
 def schreiben(je_set: dict[str, dict[str, list]], quelle: str) -> None:
     if ZIEL.exists():
         for alt in ZIEL.glob("*.json"):
@@ -470,7 +490,7 @@ def schreiben(je_set: dict[str, dict[str, list]], quelle: str) -> None:
             "erzeugt_am": _dt.date.today().isoformat(),
             "preise": "data/price_guide_6.json (trend; Reverse ohne eigenes Produkt oder ohne trend: trend-holo)",
             "drucke": sum(len(v) for v in je_set.values()),
-            "schluessel": "typ[-muster][-stempel[-art]]; typ normal|holo|reverse; stempel-play-pokemon aus data/prizepack_official_images.json (Prize Packs: bildgeprueft oder Cardmarket-Produkt mit passendem Namen); ersetzt die passende TCGdex-Fassung *-stempel-player-rewards-program (Serie/Folie aus data/prizepack_folie.json), dritte Spalte {serie, folie}",
+            "schluessel": "typ[-muster][-stempel[-art]]; typ normal|holo|reverse; stempel-play-pokemon aus data/prizepack_official_images.json (Prize Packs: bildgeprueft oder Cardmarket-Produkt mit passendem Namen); ersetzt die passende TCGdex-Fassung *-stempel-player-rewards-program (Serie/Folie aus data/prizepack_folie.json), dritte Spalte {serie, folie, herkunft}",
         },
         "sets": {s: len(v) for s, v in sorted(je_set.items())},
     }

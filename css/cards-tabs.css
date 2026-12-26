@@ -891,8 +891,8 @@
     gap: 6px;
     min-width: 0;
 }
-.wunsch-name { font-size: 0.85em; font-weight: 700; line-height: 1.2; overflow-wrap: anywhere; }
-.wunsch-set { font-size: 0.75em; color: var(--ink-2); margin-top: -4px; }
+.wunsch-name { font-size: max(11px, 0.85em); font-weight: 700; line-height: 1.2; overflow-wrap: anywhere; }
+.wunsch-set { font-size: max(11px, 0.75em); color: var(--ink-2); margin-top: -4px; }
 .wunsch-preis { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
 .wunsch-trend {
     display: inline-block;
@@ -900,27 +900,27 @@
     background: linear-gradient(135deg, var(--solid-ok), #1b8044);
     color: #fff;
     border-radius: 999px;
-    font-size: 0.8em;
+    font-size: max(11px, 0.8em);
     font-weight: 700;
     text-decoration: none;
     font-variant-numeric: tabular-nums;
 }
 .wunsch-trend.ohne { background: transparent; color: var(--ink-3); padding: 0; }
-.wunsch-ab { font-size: 0.72em; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.wunsch-ab { font-size: max(11px, 0.72em); color: var(--ink-3); font-variant-numeric: tabular-nums; }
 .wunsch-major {
-    font-size: 0.72em;
+    font-size: max(11px, 0.72em);
     color: var(--ink-2);
     line-height: 1.3;
     font-variant-numeric: tabular-nums;
 }
 .wunsch-major b { color: var(--ink); }
-.wunsch-major-titel { font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.9em; }
+.wunsch-major-titel { font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; font-size: max(11px, 0.9em); }
 .wunsch-major-werte { white-space: nowrap; }
 .wunsch-major.leer { color: var(--ink-3); font-style: italic; }
 .wunsch-major.zu-viel { color: #b45309; }
 .wunsch-major.zu-viel b { color: #b45309; }
 .wunsch-ziel { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
-.wunsch-ziel-label, .wunsch-ziel-eur { font-size: 0.72em; font-weight: 600; color: var(--ink-2); }
+.wunsch-ziel-label, .wunsch-ziel-eur { font-size: max(11px, 0.72em); font-weight: 600; color: var(--ink-2); }
 .wunsch-info .wunsch-ziel-input {
     width: 64px;
     height: 26px;
@@ -928,7 +928,7 @@
     padding: 3px 6px;
     border: 1.5px solid var(--line);
     border-radius: 6px;
-    font-size: 0.8em;
+    font-size: max(11px, 0.8em);
     font-weight: 600;
     background: var(--surface-1);
     color: var(--ink);
@@ -946,6 +946,7 @@
 @container (max-width: 170px) {
     .wunsch-knopf-text { display: none; }
     .wunsch-knoepfe { grid-template-columns: 1fr 1.4fr 1fr; }
+    .wunsch-info .wunsch-knoepfe .wunsch-knopf { padding: 4px 3px; }
 }
 .wunsch-knoepfe .wunsch-knopf {
     margin: 0;
@@ -955,7 +956,7 @@
     border: 1px solid var(--line);
     background: transparent;
     color: var(--ink);
-    font-size: 0.72em;
+    font-size: max(11px, 0.72em);
     font-weight: 700;
     line-height: 1.1;
     cursor: pointer;

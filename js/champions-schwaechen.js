@@ -51,7 +51,15 @@
      */
     function baueKader(usage, dexEntries, moves, chart) {
         const byEn = {};
-        (dexEntries || []).forEach(e => { if (e && e.en && !byEn[e.en]) byEn[e.en] = e; });
+        // DA-96 (26.12.2026): die Nutzungsdatei nennt jede Form wie die Grundart
+        // („ninetales-alola" heisst dort „Ninetales"). Verbunden wird deshalb ueber den
+        // Schluessel der Form; Mega-Eintraege tragen den ihrer Grundform und zaehlen nicht.
+        const nachSlug = {};
+        (dexEntries || []).forEach(e => {
+            if (e && e.en && !byEn[e.en]) byEn[e.en] = e;
+            const s = e && e.form !== 'Mega' && e.meta && e.meta.slug;
+            if (s && !nachSlug[s]) nachSlug[s] = e;
+        });
 
         const verbreitung = {};
         Object.keys(usage || {}).forEach(s => {
@@ -68,7 +76,7 @@
         Object.keys(usage || {}).forEach(slug => {
             const u = usage[slug] || {};
             const b = u.doubles;
-            const e = byEn[u.name];
+            const e = nachSlug[slug] || byEn[u.name];
             if (!b || !e) { ohneDex.push(slug); return; }
             const sp = (b.stat_points && b.stat_points[0] && b.stat_points[0].points) || {};
             const attacken = ((b.move) || []).slice(0, MOVE_SLOTS)

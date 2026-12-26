@@ -52,13 +52,13 @@ describe('F03 (Pokédex) — Quelle und Stand stehen unter Quellen & Methodik', 
 
 // Den echten sourceNote-Text aus usage.js (de) ziehen.
 function realSourceNote() {
-  const m = USAGE.match(/sourceNote:\s*'([^']*championsbattledata[^']*)'/);
+  const m = USAGE.match(/sourceNote:\s*'([^']*unbekannt[^']*)'/);
   assert.ok(m, 'sourceNote (de) nicht gefunden');
   return m[1];
 }
 
 describe('F03 (Nutzung-Reiter) — render() traegt den Quellhinweis in der Kopfzeile', () => {
-  it('die gerenderte Kopfzeile enthaelt Quelle + Stand-unbekannt', () => {
+  it('die gerenderte Kopfzeile nennt den Stand, die Quelle steht auf „Quellen & Methodik“ (SC-73)', () => {
     const renderSrc = cutBalanced(USAGE, 'function render(');
     let captured = '';
     const host = { get hidden() { return false; }, set innerHTML(v) { captured = v; } };
@@ -89,8 +89,7 @@ describe('F03 (Nutzung-Reiter) — render() traegt den Quellhinweis in der Kopfz
     // eslint-disable-next-line no-new-func
     const fn = new Function(...names, renderSrc + '\nreturn render();');
     fn(...names.map(k => scope[k]));
-    assert.ok(captured.includes('championsbattledata.com'),
-      'Kopfzeile nennt die Quelle nicht: ' + captured.slice(0, 400));
+    assert.ok(!captured.includes('championsbattledata.com'), 'die Quellzeile ist wieder in der Ansicht');
     assert.match(captured, /Stand unbekannt/, 'Kopfzeile ohne Stand-unbekannt-Hinweis');
   });
 });

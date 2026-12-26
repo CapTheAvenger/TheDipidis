@@ -1650,9 +1650,9 @@ function updateCollectionUI(searchFilter = '', filterMode = '') {
               <button onclick="removeFromCollection('${safeCardIdJs}')" style="background: var(--solid-bad); color: white; border: none; width: 26px; height: 26px; border-radius: 50%; cursor: pointer; font-size: 16px; font-weight: bold; box-shadow: 0 2px 8px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center;" title="${getLang()==='de' ? 'Eine Kopie entfernen' : 'Remove copy'}">−</button>
             </div>
             <div style="padding: 8px; background: var(--surface-1);">
-              <div style="font-size: 0.85em; font-weight: 600; margin-bottom: 4px;">${safeNameHtml}</div>
-              <div style="font-size: 0.75em; color: var(--ink-2);">${safeSetHtml} ${safeNumberHtml}</div>
-              <div style="font-size: 0.8em; color: var(--tint-ok-ink); font-weight: 600; margin-top: 4px;">${priceDisplay}</div>
+              <div style="font-size: max(11px, 0.85em); font-weight: 600; margin-bottom: 4px;">${safeNameHtml}</div>
+              <div style="font-size: max(11px, 0.75em); color: var(--ink-2);">${safeSetHtml} ${safeNumberHtml}</div>
+              <div style="font-size: max(11px, 0.8em); color: var(--tint-ok-ink); font-weight: 600; margin-top: 4px;">${priceDisplay}</div>
             </div>
           </div>
         `);
@@ -1842,7 +1842,7 @@ function buildWishlistTargetPill(cmPriceRaw, userMaxRaw) {
   const titel = t('preis.zielPillTitel')
     .replace('{cm}', `${cm.toFixed(2).replace('.', ',')} €`)
     .replace('{max}', `${max.toFixed(2).replace('.', ',')} €`);
-  return `<div style="margin-top:4px;display:inline-flex;align-items:center;gap:4px;padding:2px 8px;background:linear-gradient(135deg,var(--solid-ok),#15803d);color:#fff;border-radius:999px;font-size:0.70em;font-weight:800;letter-spacing:0.02em;box-shadow:0 1px 4px rgba(22,163,74,0.35);" title="${escapeHtml(titel)}">${escapeHtml(t('preis.zielPill').replace('{cm}', `${cm.toFixed(2).replace('.', ',')} €`))}</div>`;
+  return `<div style="margin-top:4px;display:inline-flex;align-items:center;gap:4px;padding:2px 8px;background:linear-gradient(135deg,var(--solid-ok),#15803d);color:#fff;border-radius:999px;font-size: max(11px, 0.70em);font-weight:800;letter-spacing:0.02em;box-shadow:0 1px 4px rgba(22,163,74,0.35);" title="${escapeHtml(titel)}">${escapeHtml(t('preis.zielPill').replace('{cm}', `${cm.toFixed(2).replace('.', ',')} €`))}</div>`;
 }
 
 /*
@@ -1883,7 +1883,7 @@ function buildTradelistUnderpricedPill(cmPriceRaw, userMinRaw) {
     .replace('{cm}', `${cm.toFixed(2).replace('.', ',')} €`)
     .replace('{pct}', deltaPct.toFixed(0))
     .replace('{min}', `${min.toFixed(2).replace('.', ',')} €`);
-  return `<div style="margin-top:4px;display:inline-flex;align-items:center;gap:4px;padding:2px 8px;background:linear-gradient(135deg,#dc2626,#b91c1c);color:#fff;border-radius:999px;font-size:0.70em;font-weight:800;letter-spacing:0.02em;box-shadow:0 1px 4px rgba(220,38,38,0.35);" title="${escapeHtml(titel2)}">${escapeHtml(t('preis.checkPill'))}</div>`;
+  return `<div style="margin-top:4px;display:inline-flex;align-items:center;gap:4px;padding:2px 8px;background:linear-gradient(135deg,#dc2626,#b91c1c);color:#fff;border-radius:999px;font-size: max(11px, 0.70em);font-weight:800;letter-spacing:0.02em;box-shadow:0 1px 4px rgba(220,38,38,0.35);" title="${escapeHtml(titel2)}">${escapeHtml(t('preis.checkPill'))}</div>`;
 }
 // Expose for the cron-side reuse + bot tooling.
 window.buildWishlistTargetPill = buildWishlistTargetPill;
@@ -2824,7 +2824,7 @@ function updateDecksUI(offenHalten) {
         return `
           <div style="background: var(--surface-1); padding: 20px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); margin-bottom: 10px;">
             <h3 style="margin: 0 0 10px 0; color: var(--ink); font-size: 1.2em;">${safeDeckNameHtml}</h3>
-            <p style="color: #7f8c8d; margin: 5px 0; font-size: 0.9em;">
+            <p style="color: #7f8c8d; margin: 5px 0; font-size: max(11px, 0.9em);">
               <strong>Archetype:</strong> ${safeArchetypeHtml}
             </p>
             <p style="color: #34495e; margin: 10px 0; font-weight: 600;">
@@ -3278,18 +3278,18 @@ function updateDecksUI(offenHalten) {
       ? 'linear-gradient(135deg, #1B5E20 0%, #388E3C 50%, #43A047 100%)'
       : 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)';
     const activeBorder = isActive ? 'border: 2px solid #66BB6A;' : '';
-    const activeLabel = isActive ? `<span style="display:inline-block;background:#377e39;color:white;font-size:0.7em;padding:1px 8px;border-radius:10px;margin-left:8px;vertical-align:middle;font-weight:700;">${getLang()==='de' ? 'IRL GEBAUT' : 'IRL BUILT'}</span>` : '';
+    const activeLabel = isActive ? `<span style="display:inline-block;background:#377e39;color:white;font-size: max(11px, 0.7em);padding:1px 8px;border-radius:10px;margin-left:8px;vertical-align:middle;font-weight:700;">${getLang()==='de' ? 'IRL GEBAUT' : 'IRL BUILT'}</span>` : '';
     
     return `
       <div class="saved-deck-item" data-deck-name="${safeDeckNameHtml}" data-deck-archetype="${safeDeckArchetypeHtml}" data-deck-folder="${safeFolderHtml}" data-deck-active="${isActive}" style="background: var(--surface-1); border-radius: 10px; box-shadow: ${isActive ? '0 0 12px rgba(76,175,80,0.5), 0 2px 8px rgba(0,0,0,0.1)' : '0 2px 8px rgba(0,0,0,0.1)'}; overflow: hidden; margin-bottom: 10px; ${activeBorder}">
         <div class="deck-header-row" onclick="toggleDeckCollapse('${deckId}')" style="padding: clamp(8px, 2vw, 15px) clamp(10px, 3vw, 20px); cursor: pointer; display: flex; align-items: center; justify-content: space-between; background: ${activeGradient}; color: white; transition: opacity 0.2s;" onmouseover="this.style.opacity='0.9'" onmouseout="this.style.opacity='1'">
           <div class="deck-name-col" style="flex: 1; min-width: 0;">
             <h3 style="margin: 0 0 3px 0; font-size: 1.1em; font-weight: 600;">${safeDeckNameHtml}${activeLabel}</h3>
-            <div style="font-size: 0.85em; opacity: 0.9;">
+            <div style="font-size: max(11px, 0.85em); opacity: 0.9;">
               ${safeDeckArchetypeHtml} • ${totalCards} ${getLang()==='de' ? 'Karten' : 'Cards'} (${uniqueCards} ${getLang()==='de' ? 'verschiedene' : 'unique'})
             </div>
             ${dsRotationsZeile(deck.cards)}
-            <div style="font-size: 0.75em; opacity: 0.7; margin-top: 2px;">
+            <div style="font-size: max(11px, 0.75em); opacity: 0.7; margin-top: 2px;">
               ${deck.folder ? safeFolderHtml + ' • ' : ''}${safeCreatedHtml}
             </div>
           </div>
@@ -3351,13 +3351,13 @@ function updateDecksUI(offenHalten) {
             <div style="position: relative; flex: 1; min-width: 200px;">
               <input type="text" id="${deckId}-card-search" placeholder="${getLang()==='de' ? 'Karte suchen & hinzufügen...' : 'Search & add card...'}" 
                      oninput="myDeckShowAutocomplete(this, ${deckIndex})" 
-                     style="width: 100%; padding: 8px 12px; border: 2px solid var(--line); border-radius: 6px; font-size: 0.9em; box-sizing: border-box; outline: none; transition: border-color 0.2s;"
+                     style="width: 100%; padding: 8px 12px; border: 2px solid var(--line); border-radius: 6px; font-size: max(11px, 0.9em); box-sizing: border-box; outline: none; transition: border-color 0.2s;"
                      onfocus="this.style.borderColor='#667eea'" onblur="setTimeout(()=>{this.style.borderColor='var(--line)'; myDeckHideAutocomplete('${deckId}')}, 200)"
                      autocomplete="off">
               <div id="${deckId}-autocomplete" class="d-none" style="position: absolute; top: 100%; left: 0; right: 0; background: var(--surface-1); border: 1px solid var(--line); border-radius: 0 0 8px 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15); max-height: 300px; overflow-y: auto; z-index: 100;"></div>
             </div>
             <div style="display: flex; gap: 6px; align-items: center;">
-              <span style="font-size: 0.85em; color: var(--ink-2); font-weight: 600;">${totalCards}/60</span>
+              <span style="font-size: max(11px, 0.85em); color: var(--ink-2); font-weight: 600;">${totalCards}/60</span>
               <button onclick="openCompareSavedDeck(${deckIndex})" class="deck-action-btn deck-btn-compare" title="${getLang()==='de' ? 'Dieses Deck vergleichen' : 'Compare this deck'}">Compare</button>
             </div>
           </div>
@@ -3611,8 +3611,8 @@ function myDeckShowAutocomplete(inputEl, deckIndex) {
            onmouseover="this.style.background='var(--surface-2)'" onmouseout="this.style.background='var(--surface-1)'">
         ${imgUrl ? `<img src="${escapeHtml(imgUrl)}" style="width: 32px !important; height: 45px !important; min-width: 32px; object-fit: cover; border-radius: 3px; flex: 0 0 auto;" loading="lazy" onerror="this.style.display='none'">` : ''}
         <div style="flex: 1; min-width: 0;">
-          <div style="font-size: 0.85em; font-weight: 600; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${safeNameHtml}</div>
-          <div style="font-size: 0.7em; color: var(--ink-3);">${escapeHtml(card.set || '')} ${escapeHtml(card.number || '')} · ${escapeHtml(card.type || '')}</div>
+          <div style="font-size: max(11px, 0.85em); font-weight: 600; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${safeNameHtml}</div>
+          <div style="font-size: max(11px, 0.7em); color: var(--ink-3);">${escapeHtml(card.set || '')} ${escapeHtml(card.number || '')} · ${escapeHtml(card.type || '')}</div>
         </div>
       </div>
     `;
@@ -3835,17 +3835,17 @@ function compareActiveDecks() {
         <h2 style="margin:0;font-size:1.2em;color:var(--ink);">${isDE ? 'Gebaute Decks vergleichen' : 'Compare Built Decks'}</h2>
         <button onclick="this.closest('#compare-active-modal').remove()" style="background:none;border:none;color: var(--ink-3);font-size:24px;cursor:pointer;">✕</button>
       </div>
-      <p style="color: var(--ink-3);font-size:0.9em;margin:0 0 16px;">${isDE ? 'Wähle 2 deiner gebauten Decks zum Vergleichen:' : 'Choose 2 of your built decks to compare:'}</p>
+      <p style="color: var(--ink-3);font-size: max(11px, 0.9em);margin:0 0 16px;">${isDE ? 'Wähle 2 deiner gebauten Decks zum Vergleichen:' : 'Choose 2 of your built decks to compare:'}</p>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px;">
         <div>
-          <label style="display:block;font-size:0.85em;color: var(--ink-3);margin-bottom:4px;">Deck A</label>
-          <select id="compare-active-a" style="width:100%;padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--surface-2);color:var(--ink);font-size:0.95em;">
+          <label style="display:block;font-size: max(11px, 0.85em);color: var(--ink-3);margin-bottom:4px;">Deck A</label>
+          <select id="compare-active-a" style="width:100%;padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--surface-2);color:var(--ink);font-size: max(11px, 0.95em);">
             ${options}
           </select>
         </div>
         <div>
-          <label style="display:block;font-size:0.85em;color: var(--ink-3);margin-bottom:4px;">Deck B</label>
-          <select id="compare-active-b" style="width:100%;padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--surface-2);color:var(--ink);font-size:0.95em;">
+          <label style="display:block;font-size: max(11px, 0.85em);color: var(--ink-3);margin-bottom:4px;">Deck B</label>
+          <select id="compare-active-b" style="width:100%;padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--surface-2);color:var(--ink);font-size: max(11px, 0.95em);">
             ${options}
           </select>
         </div>
@@ -4356,14 +4356,14 @@ async function showDeckFolderSelectModal(options = {}) {
     modal.appendChild(titleEl);
 
     const msg = document.createElement('p');
-    msg.style.cssText = 'margin:0 0 14px;font-size:0.9em;color:#bbb;line-height:1.5';
+    msg.style.cssText = 'margin:0 0 14px;font-size: max(11px, 0.9em);color:#bbb;line-height:1.5';
     // Befund C (30.08.2026): der Ordner-Dialog sprach an vier Stellen
     // fest englisch, waehrend der Rest der Seite deutsch war.
     msg.textContent = t('folder.selectPrompt');
     modal.appendChild(msg);
 
     const select = document.createElement('select');
-    select.style.cssText = 'width:100%;padding:10px;border:1px solid #444;border-radius:8px;background:#16213e;color:#fff;font-size:0.95em;box-sizing:border-box';
+    select.style.cssText = 'width:100%;padding:10px;border:1px solid #444;border-radius:8px;background:#16213e;color:#fff;font-size: max(11px, 0.95em);box-sizing:border-box';
 
     if (includeNoFolder) {
       const noFolderOption = document.createElement('option');
@@ -4399,11 +4399,11 @@ async function showDeckFolderSelectModal(options = {}) {
 
     const cancelBtn = document.createElement('button');
     cancelBtn.textContent = t('folder.cancel');
-    cancelBtn.style.cssText = 'padding:8px 20px;border:1px solid #555;border-radius:8px;background:transparent;color:#aaa;cursor:pointer;font-size:0.9em';
+    cancelBtn.style.cssText = 'padding:8px 20px;border:1px solid #555;border-radius:8px;background:transparent;color:#aaa;cursor:pointer;font-size: max(11px, 0.9em)';
 
     const okBtn = document.createElement('button');
     okBtn.textContent = 'OK';
-    okBtn.style.cssText = 'padding:8px 20px;border:none;border-radius:8px;background:var(--solid-info);color:#fff;cursor:pointer;font-size:0.9em;font-weight:600';
+    okBtn.style.cssText = 'padding:8px 20px;border:none;border-radius:8px;background:var(--solid-info);color:#fff;cursor:pointer;font-size: max(11px, 0.9em);font-weight:600';
 
     function close(value) {
       overlay.remove();
@@ -4620,13 +4620,13 @@ function renderFolderNav() {
   nav.style.gap = '6px';
   nav.style.alignItems = 'center';
 
-  nav.innerHTML = `<button onclick="filterDecksByFolder('')" style="padding: 6px 14px; background: var(--solid-info); color: white; border: none; border-radius: 20px; cursor: pointer; font-weight: 600; font-size: 0.85em;">All</button>` +
+  nav.innerHTML = `<button onclick="filterDecksByFolder('')" style="padding: 6px 14px; background: var(--solid-info); color: white; border: none; border-radius: 20px; cursor: pointer; font-weight: 600; font-size: max(11px, 0.85em);">All</button>` +
     folders.map(f => {
       const safe = escapeHtml(f);
       const safeJs = escapeJsSingleQuoted(f);
       return `<span draggable="true" data-folder="${safe}" style="display:inline-flex;align-items:center;gap:0;background: var(--surface-2);border:1px solid var(--line);border-radius:20px;overflow:hidden;cursor:grab;transition:transform 0.15s,opacity 0.15s;">` +
-        `<button onclick="filterDecksByFolder('${safeJs}')" style="padding:6px 10px 6px 14px;background:transparent;color: var(--ink);border:none;cursor:pointer;font-weight:600;font-size:0.85em;">${safe}</button>` +
-        `<button onclick="event.stopPropagation();deleteDeckFolder('${safeJs}')" title="${getLang()==='de' ? 'Ordner löschen' : 'Delete folder'}" style="padding:4px 10px 4px 4px;background:transparent;color: var(--ink-3);border:none;cursor:pointer;font-size:0.9em;line-height:1;">&times;</button>` +
+        `<button onclick="filterDecksByFolder('${safeJs}')" style="padding:6px 10px 6px 14px;background:transparent;color: var(--ink);border:none;cursor:pointer;font-weight:600;font-size: max(11px, 0.85em);">${safe}</button>` +
+        `<button onclick="event.stopPropagation();deleteDeckFolder('${safeJs}')" title="${getLang()==='de' ? 'Ordner löschen' : 'Delete folder'}" style="padding:4px 10px 4px 4px;background:transparent;color: var(--ink-3);border:none;cursor:pointer;font-size: max(11px, 0.9em);line-height:1;">&times;</button>` +
         `</span>`;
     }).join('');
 
@@ -4840,7 +4840,7 @@ function renderFolderSummary(folder) {
       <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 15px; flex-wrap: wrap; gap: 10px;">
         <h3 style="margin: 0; font-size: 1.2em;">${isDE ? 'Ordner-Analyse' : 'Folder Analysis'}: ${escapeHtml(folder)}</h3>
         <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
-          <div style="font-size: 0.85em; opacity: 0.8;">
+          <div style="font-size: max(11px, 0.85em); opacity: 0.8;">
             ${totalDecks} ${isDE ? 'Deck-Versionen' : 'Deck Versions'} • ${coreTotal} ${isDE ? 'Core-Karten' : 'Core Cards'} • ${flexCards.length + techCards.length} ${isDE ? 'variable Slots' : 'Flex Slots'}
           </div>
           <button type="button" class="deck-action-btn deck-btn-proxy-all ordner-proxy-btn" data-ordner="${escapeHtmlAttr(folder)}" onclick="printFolderProxies(this.dataset.ordner)" title="${isDE ? 'Alle Karten des Ordners in den Proxy-Drucker, je Karte die höchste Anzahl einer Deck-Version' : 'All cards of this folder to the Proxy Printer, highest count of any one version per card'}">${isDE ? 'Proxy (max. je Karte)' : 'Proxy (max per card)'}</button>
@@ -4948,7 +4948,7 @@ function buildSummarySection(title, subtitle, cards, accentColor, category) {
     <div style="margin-bottom: 15px;">
       <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;">
         <span style="font-size:1em;font-weight:700;">${title}</span>
-        <span style="font-size:0.8em;opacity:0.7;">${subtitle}</span>
+        <span style="font-size: max(11px, 0.8em);opacity:0.7;">${subtitle}</span>
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
         ${cardItems}
@@ -5474,12 +5474,12 @@ function showDeckComparison(deckA, deckB, compareMode = 'functional', viewMode) 
       <div style="border:2px solid ${colour};border-radius:8px;padding:5px;text-align:center;background: var(--surface-1);position:relative;">
         ${img
           ? `<img src="${escapeHtmlAttr(img)}" alt="${nm}" loading="lazy" decoding="async" style="width:100%;aspect-ratio:2.5/3.5;object-fit:cover;border-radius:5px;">`
-          : `<div style="width:100%;aspect-ratio:2.5/3.5;background:var(--line);border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:0.66em;color: var(--ink-3);padding:4px;text-align:center;line-height:1.15;">${(c.set || c.number) ? `${escapeHtml(c.set || '')} ${escapeHtml(c.number || '')}` : nm}</div>`}
-        <div style="position:absolute;top:2px;right:2px;background:${colour};color:#fff;border-radius:999px;min-width:26px;padding:2px 7px;font-weight:800;font-size:0.95em;box-shadow:0 1px 3px rgba(0,0,0,.3);">${c.qty}</div>
-        ${c.byName ? `<div style="position:absolute;top:2px;left:2px;background:#fcf8e3;color:#8a6d3b;border-radius:4px;padding:0 4px;font-size:0.7em;font-weight:800;" title="${de ? 'Nur über den Namen zugeordnet — dieser Print fehlt in der Kartendatenbank, die Zuordnung ist nicht geprüft.' : 'Matched by name only — this print is missing from the card database, so the match is unverified.'}">⚠</div>` : ''}
-        <div style="font-weight:600;font-size:0.72em;margin-top:3px;line-height:1.2;" title="${nm}">${nm}</div>
-        ${c.reprintOnly ? `<div style="font-size:0.63em;color:#8a6d3b;">${de ? 'nur anderer Print' : 'same card, other print'}</div>` : ''}
-        ${detail ? `<div style="font-size:0.66em;color: var(--ink-3);">${detail}</div>` : ''}
+          : `<div style="width:100%;aspect-ratio:2.5/3.5;background:var(--line);border-radius:5px;display:flex;align-items:center;justify-content:center;font-size: max(11px, 0.66em);color: var(--ink-3);padding:4px;text-align:center;line-height:1.15;">${(c.set || c.number) ? `${escapeHtml(c.set || '')} ${escapeHtml(c.number || '')}` : nm}</div>`}
+        <div style="position:absolute;top:2px;right:2px;background:${colour};color:#fff;border-radius:999px;min-width:26px;padding:2px 7px;font-weight:800;font-size: max(11px, 0.95em);box-shadow:0 1px 3px rgba(0,0,0,.3);">${c.qty}</div>
+        ${c.byName ? `<div style="position:absolute;top:2px;left:2px;background:#fcf8e3;color:#8a6d3b;border-radius:4px;padding:0 4px;font-size: max(11px, 0.7em);font-weight:800;" title="${de ? 'Nur über den Namen zugeordnet — dieser Print fehlt in der Kartendatenbank, die Zuordnung ist nicht geprüft.' : 'Matched by name only — this print is missing from the card database, so the match is unverified.'}">⚠</div>` : ''}
+        <div style="font-weight:600;font-size: max(11px, 0.72em);margin-top:3px;line-height:1.2;" title="${nm}">${nm}</div>
+        ${c.reprintOnly ? `<div style="font-size: max(11px, 0.63em);color:#8a6d3b;">${de ? 'nur anderer Print' : 'same card, other print'}</div>` : ''}
+        ${detail ? `<div style="font-size: max(11px, 0.66em);color: var(--ink-3);">${detail}</div>` : ''}
       </div>`;
   }
 
@@ -5577,15 +5577,15 @@ function showDeckComparison(deckA, deckB, compareMode = 'functional', viewMode) 
         ? (de ? 'Jeder Print (Set + Nummer) steht als eigene Zeile — die Vergleichsart gilt hier nicht.' : 'Every print (set + number) is its own row — the compare mode does not apply here.')
         : (mode === 'functional' ? (de ? 'Artwork- und Set-Varianten derselben Karte werden zusammengefasst.' : 'Artwork and set variants of the same card are merged.') : (de ? 'Jeder Print (Set + Nummer) wird einzeln verglichen.' : 'Each print (set + number) is compared individually.'))}</div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-bottom:${view === 'changes' ? '6px' : '15px'};">
-        <div style="background:var(--solid-info);color:white;padding:10px;border-radius:8px;text-align:center;font-weight:700;">${safeNameA}<div style="font-size:0.72em;font-weight:600;opacity:.95;">${sizeA === 60 ? '60/60' : `⚠ ${sizeA}/60`}</div></div>
-        <div style="background:#764ba2;color:white;padding:10px;border-radius:8px;text-align:center;font-weight:700;">${safeNameB}<div style="font-size:0.72em;font-weight:600;opacity:.95;">${sizeB === 60 ? '60/60' : `⚠ ${sizeB}/60`}</div></div>
+        <div style="background:var(--solid-info);color:white;padding:10px;border-radius:8px;text-align:center;font-weight:700;">${safeNameA}<div style="font-size: max(11px, 0.72em);font-weight:600;opacity:.95;">${sizeA === 60 ? '60/60' : `⚠ ${sizeA}/60`}</div></div>
+        <div style="background:#764ba2;color:white;padding:10px;border-radius:8px;text-align:center;font-weight:700;">${safeNameB}<div style="font-size: max(11px, 0.72em);font-weight:600;opacity:.95;">${sizeB === 60 ? '60/60' : `⚠ ${sizeB}/60`}</div></div>
       </div>
       ${view === 'changes' ? `<div style="font-size:12px;color: var(--ink-2);margin-bottom:12px;text-align:center;">${de ? `So baust du <b>${safeNameA}</b> in <b>${safeNameB}</b> um:` : `How to turn <b>${safeNameA}</b> into <b>${safeNameB}</b>:`}</div>` : ''}
       ${view === 'side' ? sideHtml : view === 'changes' ? changesHtml : `
-      ${onlyA.length ? `<div style="margin-bottom:12px;"><h4 style="color:#667eea;margin:0 0 5px 0;">${de ? 'Nur in' : 'Only in'} ${safeNameA} (${onlyA.length})</h4><div style="font-size:0.9em;color: var(--ink-2);">${onlyA.join('<br>')}</div></div>` : ''}
-      ${onlyB.length ? `<div style="margin-bottom:12px;"><h4 style="color:#764ba2;margin:0 0 5px 0;">${de ? 'Nur in' : 'Only in'} ${safeNameB} (${onlyB.length})</h4><div style="font-size:0.9em;color: var(--ink-2);">${onlyB.join('<br>')}</div></div>` : ''}
-      ${different.length ? `<div style="margin-bottom:12px;"><h4 style="color:#e67e22;margin:0 0 5px 0;">${de ? 'Abweichende Anzahl' : 'Different counts'} (${different.length})</h4><div style="font-size:0.9em;color: var(--ink-2);">${different.join('<br>')}</div></div>` : ''}
-      <div style="margin-bottom:12px;"><h4 style="color:var(--tint-ok-ink);margin:0 0 5px 0;">${de ? 'Gleiche Karten' : 'Same cards'} (${same.length})</h4><div style="font-size:0.9em;color: var(--ink-2);">${same.length > 0 ? same.join('<br>') : (de ? 'Keine gemeinsamen Karten' : 'No cards in common')}</div></div>`}
+      ${onlyA.length ? `<div style="margin-bottom:12px;"><h4 style="color:#667eea;margin:0 0 5px 0;">${de ? 'Nur in' : 'Only in'} ${safeNameA} (${onlyA.length})</h4><div style="font-size: max(11px, 0.9em);color: var(--ink-2);">${onlyA.join('<br>')}</div></div>` : ''}
+      ${onlyB.length ? `<div style="margin-bottom:12px;"><h4 style="color:#764ba2;margin:0 0 5px 0;">${de ? 'Nur in' : 'Only in'} ${safeNameB} (${onlyB.length})</h4><div style="font-size: max(11px, 0.9em);color: var(--ink-2);">${onlyB.join('<br>')}</div></div>` : ''}
+      ${different.length ? `<div style="margin-bottom:12px;"><h4 style="color:#e67e22;margin:0 0 5px 0;">${de ? 'Abweichende Anzahl' : 'Different counts'} (${different.length})</h4><div style="font-size: max(11px, 0.9em);color: var(--ink-2);">${different.join('<br>')}</div></div>` : ''}
+      <div style="margin-bottom:12px;"><h4 style="color:var(--tint-ok-ink);margin:0 0 5px 0;">${de ? 'Gleiche Karten' : 'Same cards'} (${same.length})</h4><div style="font-size: max(11px, 0.9em);color: var(--ink-2);">${same.length > 0 ? same.join('<br>') : (de ? 'Keine gemeinsamen Karten' : 'No cards in common')}</div></div>`}
       ${totalProxyCopies > 0 ? `<div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--line);text-align:center;"><button onclick="addCompareNewCardsToProxy()" style="padding:10px 20px;border:none;border-radius:8px;background:#1e8449;color:white;font-size:13px;font-weight:700;cursor:pointer;transition:all 0.2s;" onmouseover="this.style.background='#166b3a';this.style.transform='translateY(-1px)';this.style.boxShadow='0 4px 12px rgba(231,76,60,0.35)'" onmouseout="this.style.background='#1e8449';this.style.transform='';this.style.boxShadow=''">${getLang()==='de' ? '➕ Alle neuen Karten zum Proxy Printer' : 'Add all new cards to Proxy Printer'} (${totalProxyCopies})</button></div>` : ''}
     </div>
   `;
@@ -6696,22 +6696,22 @@ function updateTradelistUI(searchFilter = '', setFilter = '') {
             <button onclick="removeFromTradelist('${safeCardIdJs}')" style="background: var(--solid-bad); color: white; border: none; width: 26px; height: 26px; border-radius: 50%; cursor: pointer; font-size: 16px; font-weight: bold; box-shadow: 0 2px 8px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center;" title="${getLang()==='de' ? 'Eine Kopie entfernen' : 'Remove copy'}">\u2212</button>
           </div>
           <div style="padding: 8px; background: var(--surface-1);">
-            <div style="font-size: 0.85em; font-weight: 600; margin-bottom: 4px;">${safeNameHtml}</div>
-            <div style="font-size: 0.75em; color: var(--ink-2);">${safeSetHtml} ${safeNumberHtml}${varianteText ? ' · <b class="tausch-variante">' + escapeHtml(varianteText) + '</b>' : ''}</div>
+            <div style="font-size: max(11px, 0.85em); font-weight: 600; margin-bottom: 4px;">${safeNameHtml}</div>
+            <div style="font-size: max(11px, 0.75em); color: var(--ink-2);">${safeSetHtml} ${safeNumberHtml}${varianteText ? ' · <b class="tausch-variante">' + escapeHtml(varianteText) + '</b>' : ''}</div>
             <div style="display: flex; align-items: center; gap: 4px; margin-top: 4px;">
-              <span style="font-size: 0.75em; color: ${ownedCount > 0 ? '#4CAF50' : '#999'}; font-weight: 600;">\u2713 ${ownedCount}/${maxLabel}</span>
+              <span style="font-size: max(11px, 0.75em); color: ${ownedCount > 0 ? '#4CAF50' : '#999'}; font-weight: 600;">\u2713 ${ownedCount}/${maxLabel}</span>
             </div>
             ${cmUrl
-              ? `<a href="${safeCmUrl}" target="_blank" rel="noopener noreferrer" style="display: inline-block; margin-top: 4px; padding: 3px 8px; background: linear-gradient(135deg, var(--solid-ok), #1b8044); color: white; border-radius: 6px; font-size: 0.78em; font-weight: 600; text-decoration: none; box-shadow: 0 1px 4px rgba(0,0,0,0.15);" title="${getLang() === 'de' ? 'Auf Cardmarket ansehen' : 'View on Cardmarket'}">${priceDisplay}</a>`
-              : `<div style="font-size: 0.8em; color: var(--ink-3); margin-top: 4px;">${priceDisplay}</div>`}
+              ? `<a href="${safeCmUrl}" target="_blank" rel="noopener noreferrer" style="display: inline-block; margin-top: 4px; padding: 3px 8px; background: linear-gradient(135deg, var(--solid-ok), #1b8044); color: white; border-radius: 6px; font-size: max(11px, 0.78em); font-weight: 600; text-decoration: none; box-shadow: 0 1px 4px rgba(0,0,0,0.15);" title="${getLang() === 'de' ? 'Auf Cardmarket ansehen' : 'View on Cardmarket'}">${priceDisplay}</a>`
+              : `<div style="font-size: max(11px, 0.8em); color: var(--ink-3); margin-top: 4px;">${priceDisplay}</div>`}
             <div style="display: flex; align-items: center; gap: 4px; margin-top: 4px;">
-              <span style="font-size: 0.72em; color: var(--tint-ok-ink); font-weight: 600;">ca</span>
+              <span style="font-size: max(11px, 0.72em); color: var(--tint-ok-ink); font-weight: 600;">ca</span>
               <input type="text" inputmode="decimal" value="${minPriceVal}" placeholder="\u2014"
                 aria-label="${(typeof getLang === 'function' && getLang() === 'en') ? `Minimum price for ${safeNameHtml}` : `Mindestpreis für ${safeNameHtml}`}"
-                style="width: 80px; min-width: 60px; padding: 4px 6px; border: 1.5px solid var(--line); border-radius: 5px; font-size: 0.85em; font-weight: 600; color: var(--tint-ok-ink); text-align: right; outline: none; box-sizing: border-box;"
+                style="width: 80px; min-width: 60px; padding: 4px 6px; border: 1.5px solid var(--line); border-radius: 5px; font-size: max(11px, 0.85em); font-weight: 600; color: var(--tint-ok-ink); text-align: right; outline: none; box-sizing: border-box;"
                 onfocus="this.style.borderColor='#16a085'; selectPriceInput(this)" onblur="this.style.borderColor='var(--line)'; saveTradelistMinPrice('${safeCardIdJs}', this.value)"
                 onkeydown="if(event.key==='Enter'){this.blur();}">
-              <span style="font-size: 0.72em; color: var(--tint-ok-ink); font-weight: 600;">\u20ac</span>
+              <span style="font-size: max(11px, 0.72em); color: var(--tint-ok-ink); font-weight: 600;">\u20ac</span>
             </div>
             ${buildTradelistUnderpricedPill(card.eur_price, minPriceRaw)}
           </div>

@@ -157,6 +157,9 @@ function gleichheiten(datei) { return zeilenMit(datei, GLEICHHEIT); }
  * Eintrag laesst diesen Test fallen — genau das ist der Zweck.
  */
 const REGISTER = {
+    'test-da100-wortreihenfolge-japan.js': 'DA-100 (26.12.2026): liest aus city_league_archetypes.csv und city_league_analysis.csv NUR die Namen und prueft eine Eigenschaft: kein Schreibweg der Kartendatei geht beim Aufloesen verloren. Welche Decks das sind, ist egal. Eine Ungleichung (mehr als 20 Namen) als Vorpruefung gegen ein leeres Bestehen; der Rest laeuft auf gesetzten Zeilen.',
+    'test-release-2612-formate.js': 'DA-97/FE-137/DA-93 (26.12.2026): liest NUR das Verzeichnis der Decklisten-Auszuege und prueft die FORM (jeder Auszug nennt sein Format, und die Datei traegt es im Namen). Eine Ungleichung (mehr als ein Auszug) gegen ein leeres Bestehen. Alles Uebrige laeuft auf gesetzten Listen.',
+    'test-release-2612-champions.js': 'DA-94/DA-96 (26.12.2026): GLEICHUNGEN zwischen Dateien, keine Wochenwerte: die laufende Regulation der Seite ist die der Teamdatei, und jede Form im Kader traegt die Typen ihres eigenen Pokedex-Eintrags. Eine Ungleichung (mindestens eine Regionalform geprueft) gegen ein leeres Bestehen, eine als Schnittwaechter auf Quelltext.',
     'test-fe125-hall-of-fame.js': 'FE-125 (19.12.2026): liest data/hall_of_fame/ nur auf FORM — jedes Meta im Index hat seine Datei, Turniere stehen absteigend nach Datum, Archetypen nach bester Platzierung, je Archetyp 1 bis 3 Listen (Regel der Seite: Top 3), die erste Liste traegt den besten Platz, eine Konsens-Liste hat hoechstens 60 Karten (Deckgrenze). Kein Name, kein Turnier und keine Zahl aus den Daten; das Verhalten laeuft auf gesetzten Zeilen. Ungleichungen: mindestens ein Meta (Vorpruefung gegen ein leeres Bestehen), 1..3 Listen und 1..60 Karten (Regeln, keine Wochenwerte).',
     'test-fe94-kartenvarianten.js': 'FE-94 (16.12.2026): liest data/kartenvarianten/ nur auf FORM — der Index nennt genau die vorhandenen Setdateien mit ihrer Zahl an Drucken, jede Zeile ist [Schluessel, Preis|null] mit bekanntem Typ. Kein Name, kein Preis und keine Anzahl aus der Quelle als feste Zahl; die Untergrenze gegen eine umgebaute Quelle steht im Erzeuger (scripts/build_kartenvarianten.py). Alle Verhaltensregeln laufen auf gesetzten Daten.',
     'test-fe93-reihe-sammlung-wunsch.js': 'FE-93 (16.12.2026): liest data/pokemon_vorstufen.json nur auf FORM — jede Vorstufe ist eine nicht leere Liste, keine Fossil-Kante, _meta.namen gleich der Zahl der Schluessel, die Datei ist nicht leer. Kein Name und keine Zahl aus der Quelle; die Untergrenze gegen eine umgebaute Quelle steht im Erzeuger (scripts/build_pokemon_vorstufen.py). Alle Verhaltensregeln laufen auf gesetzten Daten.',
@@ -710,7 +713,9 @@ const REGISTER = {
  * (aus der Datei gelesen, keine Handzahl).
  * +1 am 22.12.2026 (MC-02): test-mc02-empfehlung-mit-grundlage.js haelt die REGEL
  * ankerspieler >= MIN_ANZEIGE; die Schwelle steht im Erzeuger, kein Wochenwert. */
-const OBERGRENZE = 393 + 1 + 2 + 13 + 2 + 92 + 1 + 1 + 1 + 6 + 1 + 3 + 3 + 1;
+/* +5 am 26.12.2026 (Release): je eine Vorpruefung gegen ein leeres Bestehen und zwei
+ * Schnittwaechter auf Quelltext in den drei neuen Dateien (siehe REGISTER). Kein Wochenwert. */
+const OBERGRENZE = 393 + 1 + 2 + 13 + 2 + 92 + 1 + 1 + 1 + 6 + 1 + 3 + 3 + 1 + 5;
 
 /* Die zweite Sperrklinke, eingezogen am 22.09.2026: so viele
    Gleichheiten gegen eine zweistellige Zahl stehen heute in Dateien,

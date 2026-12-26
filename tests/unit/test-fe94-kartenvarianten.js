@@ -157,3 +157,14 @@ describe('FE-97: Sammlung in der Kartendatenbank ueber dasselbe Fenster', () => 
         assert.match(Q, /if \(art === 's'\) \{\s*const sk = x\.sk;/);
     });
 });
+
+describe('DA-91: eine Fassung aus einem Fertigdeck sagt, woher sie kommt', () => {
+    it('DRI 20 ohne Folie traegt „League Battle Deck“, die uebrigen Zeilen nicht', () => {
+        const dri = JSON.parse(fs.readFileSync(path.join(ORDNER, 'DRI.json'), 'utf8'));
+        const z = L.variantenZeilen(dri['20'], true, {}, true);
+        assert.equal(z.find((x) => x.key === 'normal').name, 'Normal · League Battle Deck');
+        assert.equal(z.filter((x) => /League Battle Deck/.test(x.name)).length, 1);
+        // der Schluessel, unter dem die Sammlung zaehlt, bleibt derselbe
+        assert.equal(z.find((x) => x.key === 'normal').schluessel, 'normal');
+    });
+});

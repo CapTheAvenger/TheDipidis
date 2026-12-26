@@ -60,7 +60,6 @@
             dmgPhysical: 'Physisch',
             dmgSpecial:  'Speziell',
             dmgStatus:   'Status',
-            attribution: 'Daten: Pokémon-Champions-Datensatz (CC BY 4.0) · Deutsche Texte: PokéAPI',
         },
         en: {
             stufeTitel: (stufe, pct) => `Stage ${stufe} \u2014 the stat then sits at ${pct} of its base. Click for the full table.`,
@@ -94,7 +93,6 @@
             dmgPhysical: 'Physical',
             dmgSpecial:  'Special',
             dmgStatus:   'Status',
-            attribution: 'Data: Pokémon Champions dataset (CC BY 4.0) · German text: PokéAPI',
         },
     };
     function t() { return LABELS[uiLang()]; }
@@ -556,7 +554,6 @@
                 ${renderChips()}
                 <p class="sq-res-count">${escapeHtml(l.count(results.length))}</p>
                 ${listHtml}
-                <p class="sq-res-attr">${escapeHtml(l.attribution)}</p>
             </div>`;
 
         wireEvents(host);

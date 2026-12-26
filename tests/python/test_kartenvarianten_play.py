@@ -270,3 +270,14 @@ def test_jede_prize_pack_fassung_hat_genau_eine_zeile_der_richtigen_art():
     assert n >= 600
     for k in ("ohne_zeile", "doppelt", "serie_fehlt", "ohne_art", "karte_fehlt"):
         assert not b[k], (k, b[k][:10])
+
+
+def test_herkunft_haengt_nur_an_der_genannten_fassung():
+    """DA-91: der Wochenlauf baut die Dateien neu und darf die Beschriftung nicht verlieren."""
+    je_set = {"DRI": {"20": [["holo", 0.07], ["normal", 3.65]], "21": [["normal", 0.03]]}}
+    assert B.herkunft_dazu(je_set) == 1
+    assert je_set["DRI"]["20"] == [["holo", 0.07], ["normal", 3.65, {"herkunft": "League Battle Deck"}]]
+    assert je_set["DRI"]["21"] == [["normal", 0.03]]
+    assert B.herkunft_dazu({}) == 0
+    quelle = (WURZEL / "scripts" / "build_kartenvarianten.py").read_text(encoding="utf-8")
+    assert "herkunft_dazu(je_set)" in quelle.split("def bauen(")[1].split("\ndef ")[0]

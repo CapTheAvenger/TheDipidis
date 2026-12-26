@@ -2806,7 +2806,11 @@
             return Array.from(byName.values());
         }
 
+        // Laufende Nummer der letzten Auswahl: die Auszuege sind bis 6 MB gross, und eine
+        // spaete Antwort darf die Liste der neuen Auswahl nicht ueberschreiben (DA-97).
         async function renderPastMetaMostSuccessfulList(archetype, formatKey, tournamentId) {
+            const laufend = renderPastMetaMostSuccessfulList;
+            const anfrage = laufend.anfrage = (laufend.anfrage || 0) + 1;
             const section = document.getElementById('pastMetaMostSuccessfulSection');
             const body    = document.getElementById('pastMetaMostSuccessfulBody');
             if (!section || !body) return;
@@ -2820,6 +2824,7 @@
                 return;
             }
 
+            window.pastMetaMostSuccessfulList = null;
             section.classList.remove('d-none');
             body.innerHTML = `<div class="past-meta-loading-state">${(typeof t === 'function' ? t('pm.mostSuccessfulLoading') : 'Loading…')}</div>`;
 
@@ -2828,20 +2833,22 @@
                 body.innerHTML = `<p class="past-meta-section-hint past-meta-empty-state">${(typeof t === 'function' ? t('pm.mostSuccessfulUnavailable') : 'Per-decklist data not loaded yet.')}</p>`;
                 return;
             }
+            let bestand;
             try {
-                await builder.loadData();
+                // DA-97: genau das gewaehlte Format laden, nicht den Bestand des laufenden
+                bestand = await builder.ladeFormat(formatKey);
             } catch (e) {
+                if (anfrage !== laufend.anfrage) return;
                 console.warn('[Past Meta · Most Successful] data load failed:', e);
                 body.innerHTML = `<p class="past-meta-section-hint past-meta-empty-state">${(typeof t === 'function' ? t('pm.mostSuccessfulLoadError') : 'Could not load per-decklist data.')}</p>`;
                 return;
             }
 
-            let lists = (builder.listsForArchetype(archetype) || []).slice();
-            if (formatKey && formatKey !== 'all') {
-                lists = lists.filter(l => (l.meta || '') === formatKey);
-            }
+            if (anfrage !== laufend.anfrage) return;
+            let lists = (builder.listsForArchetypeMitBruecke(archetype, bestand) || []).slice();
             if (tournamentId && tournamentId !== 'all') {
-                lists = lists.filter(l => String(l.tournament_id || '') === String(tournamentId));
+                // Der Filter fuehrt die Limitless-Nummer (587), die Listen die von labs (0083)
+                lists = lists.filter(l => [l.tournament_id, l.limitless_id].some(x => String(x || '') === String(tournamentId)));
             }
 
             if (lists.length === 0) {

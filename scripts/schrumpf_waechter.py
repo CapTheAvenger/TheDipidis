@@ -49,6 +49,9 @@ DARF_SCHRUMPFEN = {
     "data/datenluecken.json":
         "WZ-67: abgeleitetes Inventar aus scripts/datenluecken.py — Schwund heisst "
         "geschlossene Luecken; test_datenluecken.py haelt es gegen den Erzeuger",
+    "data/showdown_neue_karten.json":
+        "TS-01: nur die Drucke, die der Showdown-Build nicht kennt — kennt ein "
+        "neuer Build sie selbst, ist die Datei zu Recht fast leer",
 }
 
 

@@ -390,20 +390,21 @@ derselben Quelle, aus der schon die deutschen Namen kommen. Gelesen von
 
 ## `pokemon_go_liste.json` — welche Arten es in Pokemon GO gibt
 
-Geholt von `scripts/scrape_pokemon_go_liste.py` aus der vom Betreiber am
-09.09.2026 benannten Quelle (PokeWiki). Gelesen von
+Geholt von `scripts/scrape_pokemon_go_liste.py` aus drei Quellen (SC-73,
+26.12.2026): PokeWiki, pogoapi.net und LeekDuck. Eine Art steht drin, sobald
+eine der drei sie fuehrt; was einmal belegt war, bleibt. Gelesen von
 `js/app-side-quest-pokedex.js`.
 
-**Diese Datei kennt kein Nein.** Die Quelle markiert sich selbst als seit
-Anfang 2026 veraltet und fehlerhaft; der Warnkasten steht woertlich in
-`_meta.warnung` und wird in der Oberflaeche angezeigt. Daraus folgt fuer
-jeden Verbraucher:
+**Diese Datei kennt kein Nein.** Keine der Quellen ist fuer sich vollstaendig.
+`_meta.quellen`, `_meta.je_quelle` und `_meta.ausgefallen` sagen, wer heute was
+beigetragen hat (das fruehere Feld `_meta.warnung` ist entfallen). Fuer jeden
+Verbraucher gilt:
 
 | Fall | erlaubte Aussage |
 | --- | --- |
-| Art steht in `basis` bzw. `regional` | „war zum Stand der Quelle in GO verfuegbar" |
-| Art steht nicht drin | „steht nicht in dieser Liste" — **niemals** „gibt es in GO nicht" |
-| Mega-Form | die Liste fuehrt nur Grundformen, also gar keine Aussage |
+| Art steht in `basis` bzw. `regional` | „in Pokemon GO" |
+| Art steht nicht drin | „in keiner GO-Liste gefuehrt" — **niemals** „gibt es in GO nicht" |
+| Mega-Form | die Listen fuehren nur Grundformen, also gar keine Aussage |
 
 Gemessen am 09.09.2026: von 217 Roster-Eintraegen ohne Mega sind 195
 gelistet und 22 nicht — darunter Mimigma, Wolwerock und Durengard, die es in
@@ -660,3 +661,13 @@ fehlt (z. B. disqualifiziert); das Ergebnis gilt trotzdem.
 Ein Turnier steht ganz in der Datei oder gar nicht: vor dem Schreiben muss die
 Bilanz aus den Paarungen je Spieler zu den Standings passen (hoechstens 2 % der
 Spieler duerfen abweichen, z. B. nach einer Korrektur der Turnierleitung).
+
+## `showdown_neue_karten.json` — Drucke nach dem letzten Showdown-Build (TS-01, 26.12.2026)
+
+Der Kartenstamm von TCG Showdown steckt im Build (`showdown/assets/en-*.json`).
+Diese Datei ergaenzt ihn um die internationalen Drucke, die er noch nicht
+kennt. Erzeugt von `scripts/showdown_neue_karten.py` im Wochenlauf, gelesen vom
+Browser (`/showdown/`) und vom Spielserver (alle sechs Stunden). Format je Karte
+wie im Stamm; `manual: true` heisst: die Engine hat fuer genau diesen Text im
+Stamm keinen Beleg und entscheidet ueber ihr Textregister. Kennt ein neuer Build
+einen Druck selbst, faellt er hier von allein heraus.

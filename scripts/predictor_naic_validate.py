@@ -50,11 +50,11 @@ TURIN_TID = '0069'
 
 POR_EVENTS = [  # tid, name, ISO date — chronological, same-weekend events kept
     ('0062', 'Prague',       '2026-04-25'),
-    ('0063', 'Los Angeles',  '2026-05-09'),
+    ('0063', 'Los Angeles',  '2026-05-08'),
     ('0064', 'Utrecht',      '2026-05-16'),
     ('0065', 'Campinas',     '2026-05-16'),
     ('0066', 'Melbourne',    '2026-05-23'),
-    ('0068', 'Indianapolis', '2026-05-30'),
+    ('0068', 'Indianapolis', '2026-05-29'),
 ]
 # Adjacent pairs (collapse same-weekend events to the mean of their shares)
 POR_PAIRS = [

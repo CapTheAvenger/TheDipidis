@@ -157,6 +157,11 @@ def test_sc77_was_in_diesem_lauf_gelang_ist_nicht_ueberfaellig(tmp_path, monkeyp
     spec.loader.exec_module(m)
     monkeypatch.setattr(m, "DATEN", str(tmp_path))        # kein Herzschlag vorhanden
     job, anderer = "scrapers/labs_paarungen_scraper.py", "scrapers/scrape_pokemonproxies_urls.py"
-    (tmp_path / "rc_extra.txt").write_text("OK   %s\nFAIL %s (rc=1)\n" % (job, anderer))
-    stille = {j for j, _ in m.pruefe(ordner=str(tmp_path))[1]}
-    assert job not in stille and anderer in stille
+    # genau der Weg des Wochenlaufs: ohne Ordner, ueber RUNNER_TEMP
+    monkeypatch.setenv("RUNNER_TEMP", str(tmp_path))
+    for datei in ("rc_extra.txt", "rc_batch.txt"):
+        (tmp_path / datei).write_text("OK   %s\nFAIL %s (rc=1)\n" % (job, anderer))
+        stille = {j for j, _ in m.pruefe()[1]}
+        assert job not in stille and anderer in stille, datei
+        (tmp_path / datei).unlink()
+    assert job in {j for j, _ in m.pruefe()[1]}

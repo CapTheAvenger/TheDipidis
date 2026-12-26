@@ -55,3 +55,29 @@ def test_ausgeliefert_traegt_jeder_slug_den_namen_von_labs():
                     if ziel and r[name] != ziel:
                         falsch[(datei, r[slug], r[name], ziel)] = falsch.get((datei, r[slug], r[name], ziel), 0) + 1
     assert not falsch, falsch
+
+
+def test_der_paarungslauf_benennt_auch_alte_formate_um(tmp_path, monkeypatch):
+    """Labs benennt einen Slug fuer alle Turniere um, nicht nur fuer das laufende Format."""
+    for meta in ("TEF-ALT", "TEF-NEU"):
+        z = {k: "" for k in paar.FELDER}
+        z.update(tournament_id="1", deck_slug="fl", deck_archetype="Alt", gegner_deck_slug="fl", gegner_deck_archetype="Alt")
+        paar.schreibe_datei(str(tmp_path / paar.dateiname(meta)), [z])
+    monkeypatch.setattr(paar, "DATA", str(tmp_path))
+    monkeypatch.setattr(paar, "lade_decknamen", lambda: {"fl": "Neu"})
+    monkeypatch.setattr(paar, "lade_spielerzahl", dict)
+    monkeypatch.setattr(paar, "turniere", lambda *a: [("1", "2026-12-04", "TEF-NEU")])
+    monkeypatch.setattr(sys, "argv", ["labs_paarungen_scraper.py"])
+    assert paar.main() == 0
+    for meta in ("TEF-ALT", "TEF-NEU"):
+        (z,) = paar.lade_datei(str(tmp_path / paar.dateiname(meta)))
+        assert (z["deck_archetype"], z["gegner_deck_archetype"]) == ("Neu", "Neu"), meta
+
+
+def test_der_kontinuitaetslauf_benennt_den_bestand_um_auch_ohne_neues_turnier():
+    text = open(kont.__file__, encoding="utf-8").read()
+    ohne = "\n".join(z for z in text.split("\n") if not z.lstrip().startswith("#"))
+    fertig = ohne.index("Nothing to do")
+    assert ohne.rfind("namen_angleichen(bestand, archetype_map)", 0, fertig) > ohne.rfind("if not target:", 0, fertig)
+    ende = ohne.rindex("write_output(endstand, out_path)")
+    assert "namen_angleichen(endstand, archetype_map)" in ohne[ohne.index("endstand = alle_zeilen()"):ende]

@@ -188,3 +188,10 @@ def test_lauf_mit_auszug_schreibt_statt_abzubrechen(roster, tmp_path, monkeypatc
     vorher = aus.read_text()
     seite([])
     assert roster.main() == 1 and aus.read_text() == vorher
+
+
+def test_auch_ein_groesserer_auszug_ist_ein_auszug(roster):
+    stand = _stand(["A"] * 98, 98)
+    assert roster.ist_auszug(45, stand) and roster.ist_auszug(30, stand)
+    assert not roster.ist_auszug(98, stand) and not roster.ist_auszug(96, stand)
+    assert roster.ist_auszug(39, None) and not roster.ist_auszug(45, None)

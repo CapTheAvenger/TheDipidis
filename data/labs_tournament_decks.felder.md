@@ -115,26 +115,22 @@ tragende Signal.
 
 ### Konvention fuer `tournament_date`
 
-Mehrtaegige Turniere bekommen **einen** Tag. Welchen, haengt an der Quelle,
-aus der der Wert kommt — und das ist ueberpruefbar am Wochentag:
+Mehrtaegige Turniere bekommen **einen** Tag, und seit DA-103 (26.12.2026) ist
+das der **erste Turniertag laut Labs** (`data/labs_tournaments.json`). Vorher
+schrieb der Abgleich mit `tournament_cards_data_cards_<META>.csv` das Datum von
+limitlesstcg.com hinein; vier Majors (0060, 0063, 0068, 0083) standen deshalb in
+zwei Dateien an zwei Tagen.
 
-| Turnierart | eingetragener Tag | gemessen |
-|---|---|---|
-| Regionals und Special Events | **Samstag** = der Masters-Tag, Tag 2 von Fr–So | 60 von 61 |
-| International Championships und Worlds | **Freitag** = Tag 1 | 7 von 7 |
+| Turniere | eingetragener Tag |
+|---|---|
+| ab 0060 (alle in `labs_tournaments.json`) | erster Turniertag laut Labs |
+| davor | Tag aus der Cards-Quelle: Regionals meist der Samstag, ICs und Worlds der Freitag |
 
-Beispiele, an der Quelle geprueft (07.09.2026):
+Wer Zeitreihen ueber 0060 hinweg baut, rechnet bei US-Regionals (Fr–So) mit
+einem Tag Versatz. Beispiele:
 
-* 0068 Regional Indianapolis — Quelle: „May 29–31, 2026"; hier: **2026-05-30**
-  (Samstag). Das ist die Konvention, keine Abweichung.
-* 0070 IC New Orleans — Quelle: „June 12–14, 2026"; hier: **2026-06-12**
-  (Freitag).
-
-Warum der Unterschied: der Wert kommt vorrangig aus dem Abgleich mit
-`tournament_cards_data_cards_<META>.csv` (den Daten von limitlesstcg.com), und
-dort steht fuer US-Regionals der Masters-Tag, fuer ICs der erste Tag. Nur wo
-dieser Abgleich nichts findet, greift der Kopf der labs-Seite, aus dem
-`_parse_date()` die zweite Haelfte des Zeitraums abschneidet — also Tag 1.
+* 0068 Regional Indianapolis — Quelle: „May 29–31, 2026"; hier: **2026-05-29**.
+* 0083 Regional Las Vegas — Veranstalter: 4.–6. Dezember 2026; hier: **2026-12-04**.
 
 Ein Einzelfall: 0014 Regional Toronto steht auf **2024-12-12**, einem
 Donnerstag. So liefert es die Cards-Quelle („12th December 2024"); der Wert ist

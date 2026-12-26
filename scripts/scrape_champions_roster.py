@@ -419,6 +419,14 @@ def kader_aus_slugs(slugs, smogon):
 MINDEST_KADER = 40
 
 
+def ist_auszug(gelesen, letzte):
+    """Hat die Seite nur einen Teil geliefert? Gemessen am letzten Kader, nicht an
+    einer festen Zahl: 45 von 98 sind genauso ein Auszug wie 30. Einzelne Abgaenge
+    (ein Pokemon weniger) bleiben Abgaenge."""
+    zuletzt = int((((letzte or {}).get("_meta") or {}).get("base_count")) or 0)
+    return gelesen < max(MINDEST_KADER, 0.9 * zuletzt)
+
+
 def kader_mit_bestand(base, letzte, smogon):
     """Der Kader von heute, ergaenzt um den Kader des letzten vollstaendigen Laufs.
 
@@ -582,7 +590,7 @@ def main():
 
     base = kader_aus_slugs(slugs, smogon)
     gelesen, uebernommen = len(base), []
-    if gelesen < MINDEST_KADER:
+    if ist_auszug(gelesen, _lade(OUT)):
         base, uebernommen = kader_mit_bestand(base, _lade(OUT), smogon)
         if not gelesen or len(base) < MINDEST_KADER:
             print(f"ERROR: only {gelesen} base species parsed — refusing to overwrite",

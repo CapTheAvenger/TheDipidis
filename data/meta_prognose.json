@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "erzeugt_am": "2026-12-26T03:44:07Z",
+  "erzeugt_am": "2026-12-26T12:13:35Z",
   "fenster": "TEF-DLR",
   "vorlauf_tage": 14,
   "spitze": 5,
@@ -15,9 +15,9 @@
   "anker": 16,
   "verdichtung_median": 10.407,
   "verdichtung_min": 4.0212,
-  "verdichtung_max": 15.3927,
-  "r_mittel": 0.9443,
-  "mae_mittel": 0.4578,
+  "verdichtung_max": 15.6207,
+  "r_mittel": 0.9444,
+  "mae_mittel": 0.4573,
   "grundlage": [
    "Regional Championship Prague",
    "Regional Championship Los Angeles",
@@ -54,7 +54,7 @@
   "rueckblick": {
    "turniere": 21,
    "decks": 25,
-   "mae": 0.9358,
+   "mae": 0.9353,
    "je_turnier": [
     {
      "datum": "2026-04-25",
@@ -62,7 +62,7 @@
      "mae": 0.8938
     },
     {
-     "datum": "2026-05-09",
+     "datum": "2026-05-08",
      "name": "Regional Championship Los Angeles",
      "mae": 0.8573
     },
@@ -87,7 +87,7 @@
      "mae": 0.94
     },
     {
-     "datum": "2026-05-30",
+     "datum": "2026-05-29",
      "name": "Regional Championship Indianapolis",
      "mae": 1.088
     },
@@ -159,7 +159,7 @@
     {
      "datum": "2026-12-04",
      "name": "Regional Championship Las Vegas",
-     "mae": 0.8501
+     "mae": 0.8394
     }
    ]
   }
@@ -170,8 +170,8 @@
   "verdichtung_median": 11.4613,
   "verdichtung_min": 4.0212,
   "verdichtung_max": 23.8179,
-  "r_mittel": 0.9221,
-  "mae_mittel": 0.5724,
+  "r_mittel": 0.9222,
+  "mae_mittel": 0.5721,
   "grundlage": [
    "Regional Championship Prague",
    "Regional Championship Los Angeles",
@@ -789,7 +789,7 @@
    "grund": "nur 0 Online-Listen im Vorlauf (noetig: 300)"
   },
   {
-   "datum": "2026-04-04",
+   "datum": "2026-04-03",
    "name": "Regional Championship Orlando",
    "meta": "SVI-ASC",
    "art": "regional",
@@ -824,7 +824,7 @@
    "verdichtung": 11.0202
   },
   {
-   "datum": "2026-05-09",
+   "datum": "2026-05-08",
    "name": "Regional Championship Los Angeles",
    "meta": "TEF-POR",
    "art": "regional",
@@ -899,7 +899,7 @@
    "verdichtung": 4.0212
   },
   {
-   "datum": "2026-05-30",
+   "datum": "2026-05-29",
    "name": "Regional Championship Indianapolis",
    "meta": "TEF-POR",
    "art": "regional",
@@ -1130,13 +1130,13 @@
    "art": "regional",
    "spieler": 2857,
    "auswertbar": true,
-   "vorlauf_listen": 4907,
+   "vorlauf_listen": 5163,
    "archetypen": 93,
-   "r": 0.9199,
-   "mae": 0.4648,
-   "spitze_online": 31.1596,
+   "r": 0.9226,
+   "mae": 0.4574,
+   "spitze_online": 30.9316,
    "spitze_praesenz": 46.5523,
-   "verdichtung": 15.3927
+   "verdichtung": 15.6207
   }
  ],
  "prognose": [
@@ -2353,6 +2353,30 @@
    "bewegung": 0.0018
   },
   {
+   "archetyp_id": "ethan-magcargo",
+   "archetyp_name": "Ethan's Magcargo",
+   "online_anteil": 0.0,
+   "online_listen": 0,
+   "online_listen_gesamt": 7631,
+   "in_der_spitze": false,
+   "prognose": 0.012,
+   "prognose_von": 0.0069,
+   "prognose_bis": 0.0172,
+   "bewegung": 0.012
+  },
+  {
+   "archetyp_id": "ogerpon-ex",
+   "archetyp_name": "Ogerpon",
+   "online_anteil": 0.0,
+   "online_listen": 0,
+   "online_listen_gesamt": 7631,
+   "in_der_spitze": false,
+   "prognose": 0.012,
+   "prognose_von": 0.0069,
+   "prognose_bis": 0.0172,
+   "bewegung": 0.012
+  },
+  {
    "archetyp_id": "greninja-blaziken",
    "archetyp_name": "Greninja Blaziken",
    "online_anteil": 0.0,
@@ -2391,30 +2415,6 @@
   {
    "archetyp_id": "dragapult-toucannon",
    "archetyp_name": "Dragapult Toucannon",
-   "online_anteil": 0.0,
-   "online_listen": 0,
-   "online_listen_gesamt": 7631,
-   "in_der_spitze": false,
-   "prognose": 0.012,
-   "prognose_von": 0.0069,
-   "prognose_bis": 0.0172,
-   "bewegung": 0.012
-  },
-  {
-   "archetyp_id": "ethan-magcargo",
-   "archetyp_name": "Ethan's Magcargo",
-   "online_anteil": 0.0,
-   "online_listen": 0,
-   "online_listen_gesamt": 7631,
-   "in_der_spitze": false,
-   "prognose": 0.012,
-   "prognose_von": 0.0069,
-   "prognose_bis": 0.0172,
-   "bewegung": 0.012
-  },
-  {
-   "archetyp_id": "ogerpon-ex",
-   "archetyp_name": "Ogerpon",
    "online_anteil": 0.0,
    "online_listen": 0,
    "online_listen_gesamt": 7631,

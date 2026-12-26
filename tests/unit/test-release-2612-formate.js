@@ -180,7 +180,7 @@ describe('Abnahme 26.12.: späte Antwort und Enter ohne Eingabe', () => {
             },
         };
         ctx.window = ctx; vm.createContext(ctx);
-        vm.runInContext('let _pmListenAnfrage = 0;\n' + schneide(lies('app-past-meta.js'), 'renderPastMetaMostSuccessfulList') + '\nthis.F = renderPastMetaMostSuccessfulList;', ctx);
+        vm.runInContext(schneide(lies('app-past-meta.js'), 'renderPastMetaMostSuccessfulList') + '\nthis.F = renderPastMetaMostSuccessfulList;', ctx);
         ctx.pastMetaMostSuccessfulList = { alt: true };
         const erst = ctx.F('Dragapult', 'TEF-PBL', 'all');
         assert.equal(ctx.pastMetaMostSuccessfulList, null, 'während des Ladens gilt die alte Liste nicht mehr');

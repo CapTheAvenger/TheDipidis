@@ -498,7 +498,7 @@
         const w = (d.arten || {})[k];
         const gesamt = zahl(meta.teams_gesamt, h.lang);
         const quelle = '<p class="sqp-attr">' + (meta.format_label ? h.esc(meta.format_label) + ', ' : '')
-            + h.esc(datum(meta.quelle_stand || meta.erzeugt_am, h.lang)) + '</p>';
+            + (h.lang === 'de' ? 'Stand ' : 'as of ') + h.esc(datum(meta.quelle_stand || meta.erzeugt_am, h.lang)) + '</p>';
         const inhalt = w
             ? '<div class="sq-erfolg-pd-werte">'
                 + '<div><span class="sq-erfolg-pd-lbl">' + h.esc(T.pdQuote) + '</span><b>' + h.esc(prozent(w.siegquote, h.lang)) + '</b></div>'

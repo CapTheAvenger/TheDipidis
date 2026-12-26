@@ -102,7 +102,7 @@ describe('das Feld haengt an der eigenen Liste, nicht mehr am <datalist>', () =>
 
 describe('UI-180: Antippen eines Feldes, in dem schon ein Deck steht', () => {
   function zeige(val, beimAntippen) {
-    const feld = { setAttribute() {} }, liste = { hidden: true, innerHTML: '' };
+    const feld = { setAttribute() {} }, liste = { hidden: true, innerHTML: '', dataset: {} };
     const doc = { getElementById: (id) => (id === 'mc-my-deck' ? feld : liste) };
     new Function('document', '_shareList', 'esc', funktion('_trefferListe') + funktion('_myDeckVorschlaege')
       + funktion('_zeigeMyDeckVorschlaege') + '\nreturn _zeigeMyDeckVorschlaege;')(doc, FELD, (x) => x)(val, beimAntippen);

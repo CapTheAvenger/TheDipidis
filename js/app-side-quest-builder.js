@@ -378,7 +378,7 @@
         if (AI) {
             const m = _erfolg._meta || {};
             AI.melde('sqb-abdeckung', { titel: l.abdInfoTitel, html: `<p>${escapeHtml(l.abdInfo)}</p><p>${escapeHtml(l.abdInfoGegner)} `
-                + `${escapeHtml(gegner.map(g => displayName(g.slug)).join(', '))}.</p><p>${escapeHtml(l.abdStand(m.abgerufen_am || ''))}</p>` });
+                + `${escapeHtml(gegner.map(g => displayName(g.slug)).join(', '))}.</p><p>${escapeHtml(l.abdStand(String(m.quelle_stand || m.abgerufen_am || '').slice(0, 10)))}</p>` });
             info = AI.knopfHtml('sqb-abdeckung', l.abdInfoTitel);
         }
         return `<div class="sqb-abd">

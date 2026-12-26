@@ -78,3 +78,13 @@ def test_die_datei_hat_jeden_druck_einmal():
     d = json.loads(M.ZIEL.read_text(encoding="utf-8"))
     ids = [k["id"] for k in d["karten"]]
     assert len(ids) == len(set(ids)) == d["_meta"]["anzahl"]
+
+
+def test_der_wochenlauf_erzeugt_die_datei_ohne_zu_blockieren():
+    t = (ROOT / ".github" / "workflows" / "weekly-full-update.yml").read_text(encoding="utf-8")
+    t = "\n".join(z for z in t.split("\n") if not z.lstrip().startswith("#"))
+    i = t.find("python3 scripts/showdown_neue_karten.py")
+    assert i > 0
+    schritt = t[t.rfind("- name:", 0, i):t.find("- name:", i)]
+    assert "set +e" in schritt and schritt.rstrip().endswith("exit 0")
+    assert "git checkout -- data/showdown_neue_karten.json" in schritt[schritt.find("showdown_neue_karten.py"):]

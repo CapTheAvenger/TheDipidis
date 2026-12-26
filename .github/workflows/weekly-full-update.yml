@@ -884,7 +884,10 @@ jobs:
         working-directory: ${{ github.workspace }}
         run: |
           set +e
-          python3 backend/scrapers/backfill_labs_tournament_id.py --apply
+          # DA-98 (26.12.2026): ausdruecklich data/. Ohne den Schalter schrieb der
+          # Nachzug in backend/core/data, nachdem von dort schon zurueckkopiert war —
+          # die Uebersicht blieb seit 08.12. stehen, Las Vegas ohne Labs-Kennung.
+          python3 backend/scrapers/backfill_labs_tournament_id.py --apply --data-dir data
           rc=$?
           if [ "$rc" -ne 0 ]; then
               echo "::warning::backfill_labs_tournament_id exited with $rc"
@@ -1472,6 +1475,14 @@ jobs:
           if [ "$rc" -ne 0 ]; then
             git checkout -- data/showdown_jp_karten.json 2>/dev/null
             echo "::warning::JP-Karten fuer Showdown nicht geholt (Code $rc) — es bleibt der Stand des letzten Laufs"
+          fi
+          # TS-01 (26.12.2026, Hausi 22.12.: ja): neue Sets und Promos fuer Showdown,
+          # ohne den Simulator neu zu bauen. Quelle PokemonTCG/pokemon-tcg-data.
+          timeout 300 python3 scripts/showdown_neue_karten.py
+          rc=$?
+          if [ "$rc" -ne 0 ]; then
+            git checkout -- data/showdown_neue_karten.json 2>/dev/null
+            echo "::warning::Neue Karten fuer Showdown nicht erzeugt (Code $rc) — es bleibt der Stand des letzten Laufs"
           fi
           exit 0
 

@@ -31,6 +31,9 @@ def test_der_nachzug_blockiert_den_lauf_nicht():
     schritt = t[t.rfind('- name:', 0, i):t.find('- name:', i)]
     assert re.search(r'set \+e', schritt), 'ohne set +e stirbt die Shell am Fehlercode (SC-35)'
     assert 'exit 0' in schritt
+    # DA-98: hinter dem Rueckweg nach data/ zaehlt nur noch data/ — ohne den
+    # Schalter gewinnt backend/core/data, und die Uebersicht bleibt stehen.
+    assert re.search(r'backfill_labs_tournament_id\.py --apply --data-dir data\b', schritt)
 
 
 def test_die_uebersicht_hat_keine_aufloesbare_luecke_mehr():

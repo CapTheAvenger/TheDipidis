@@ -1,0 +1,536 @@
+#decklisten-kompakt 1
+S	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	card_name	card_identifier	set_code	set_number	count	type	is_ace_spec	quelle	spielerzahl	druck_quelle	scraped_at
+K	card_name	card_identifier	set_code	set_number	type	is_ace_spec	druck_quelle
+D	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	quelle	spielerzahl	scraped_at
+k	Dreepy	TWM 128	TWM	128	Basic	No	seite
+k	Drakloak	TWM 129	TWM	129	Stage 1	No	seite
+k	Dragapult ex	TWM 130	TWM	130	Stage 2	No	seite
+k	Dunsparce	JTG 120	JTG	120	Basic	No	seite
+k	Dudunsparce	TEF 129	TEF	129	Stage 1	No	seite
+k	Dudunsparce ex	JTG 121	JTG	121	Stage 1	No	seite
+k	Munkidori	TWM 95	TWM	95	Basic	No	seite
+k	Budew	ASC 16	ASC	16	Basic	No	seite
+k	Lillie's Determination	MEG 119	MEG	119	Supporter	No	seite
+k	Boss's Orders	MEG 114	MEG	114	Supporter	No	seite
+k	Crispin	SCR 133	SCR	133	Supporter	No	seite
+k	Brock's Scouting	JTG 146	JTG	146	Supporter	No	seite
+k	Acerola's Mischief	MEG 113	MEG	113	Supporter	No	seite
+k	Buddy-Buddy Poffin	TEF 144	TEF	144	Item	No	seite
+k	Poké Pad	POR 81	POR	81	Item	No	seite
+k	Ultra Ball	MEG 131	MEG	131	Item	No	seite
+k	Pokégear 3.0	SVI 186	SVI	186	Item	No	seite
+k	Night Stretcher	ASC 196	ASC	196	Item	No	seite
+k	Hero's Cape	TEF 152	TEF	152	Tool	Yes	seite
+k	Risky Ruins	MEG 127	MEG	127	Stadium	No	seite
+k	Psychic Energy	MEE 13	MEE	13	Basic Energy	No	seite
+k	Fire Energy	MEE 10	MEE	10	Basic Energy	No	seite
+k	Darkness Energy	MEE 15	MEE	15	Basic Energy	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	1	Mateusz Łaszkiewicz	Dragapult Dudunsparce	26243	14	1	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 3:2 4:2 5:1 6:2 7:1 8:4 9:3 10:3 11:2 12:1 13:4 14:4 15:4 16:2 17:2 18:1 19:2 20:4 21:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	26	Paolo Camus	Dragapult Dudunsparce	26243	9	2	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 3:2 4:2 5:1 6:2 7:1 8:4 9:3 10:3 11:2 12:1 13:4 14:4 15:4 16:2 17:2 18:1 19:2 20:4 21:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	29	Aleksander Rutowicz	Dragapult Dudunsparce	26243	9	2	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 3:2 4:2 5:1 6:2 7:1 8:4 9:3 10:3 11:2 12:1 13:4 14:4 15:4 16:2 17:2 18:1 19:2 20:4 21:3 22:2
+k	Dwebble	DRI 11	DRI	11	Basic	No	seite
+k	Crustle	DRI 12	DRI	12	Stage 1	No	seite
+k	Mega Kangaskhan ex	MEG 104	MEG	104	Basic	No	seite
+k	Cornerstone Mask Ogerpon ex	TWM 112	TWM	112	Basic	No	seite
+k	Team Rocket's Petrel	DRI 176	DRI	176	Supporter	No	seite
+k	Hilda	WHT 84	WHT	84	Supporter	No	seite
+k	Colress's Tenacity	SFA 57	SFA	57	Supporter	No	seite
+k	Xerosic's Machinations	SFA 64	SFA	64	Supporter	No	seite
+k	Pokémon Center Lady	MEG 123	MEG	123	Supporter	No	seite
+k	Jumbo Ice Cream	PFL 91	PFL	91	Item	No	seite
+k	Switch	MEG 130	MEG	130	Item	No	seite
+k	Super Potion	JTG 158	JTG	158	Item	No	seite
+k	Team Rocket's Factory	DRI 173	DRI	173	Stadium	No	seite
+k	Forest of Vitality	MEG 117	MEG	117	Stadium	No	seite
+k	Growing Grass Energy	POR 86	POR	86	Special Energy	No	seite
+k	Mist Energy	TEF 161	TEF	161	Special Energy	No	seite
+k	Spiky Energy	JTG 159	JTG	159	Special Energy	No	seite
+k	Rocky Fighting Energy	POR 87	POR	87	Special Energy	No	seite
+k	Grass Energy	MEE 9	MEE	9	Basic Energy	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	2	Elmar Tresp	Crustle	26244	13	3	1	papier		2026-12-26T18:23:15.095312+00:00	23:4 24:3 25:2 26:1 8:4 27:4 9:4 28:2 29:2 30:1 31:1 16:4 32:4 13:2 15:2 33:1 34:1 18:1 35:1 36:1 37:4 38:4 39:4 40:2 41:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	27	Jaden Berberich	Crustle	26244	9	2	2	papier		2026-12-26T18:23:15.095312+00:00	23:4 24:3 25:2 26:1 8:4 27:4 9:4 28:2 29:2 30:1 31:1 16:4 32:4 13:2 15:2 33:1 34:1 18:1 35:1 36:1 37:4 38:4 39:4 40:2 41:1
+k	Cynthia's Gible	DRI 102	DRI	102	Basic	No	seite
+k	Cynthia's Gabite	DRI 103	DRI	103	Stage 1	No	seite
+k	Cynthia's Garchomp ex	DRI 104	DRI	104	Stage 2	No	seite
+k	Cynthia's Roselia	DRI 7	DRI	7	Basic	No	seite
+k	Cynthia's Roserade	DRI 8	DRI	8	Stage 1	No	seite
+k	Cynthia's Spiritomb	DRI 129	DRI	129	Basic	No	seite
+k	Larry's Skill	PRE 115	PRE	115	Supporter	No	seite
+k	Fighting Gong	MEG 116	MEG	116	Item	No	seite
+k	Premium Power Pro	MEG 124	MEG	124	Item	No	seite
+k	Unfair Stamp	TWM 165	TWM	165	Item	Yes	seite
+k	Cynthia's Power Weight	DRI 162	DRI	162	Tool	No	seite
+k	Fighting Energy	MEE 14	MEE	14	Basic Energy	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	3	Neddy Kosek	Cynthia's Garchomp	26245	12	2	2	papier		2026-12-26T18:23:15.095312+00:00	42:4 43:4 44:3 45:4 46:3 47:1 8:4 9:4 48:2 27:1 13:4 14:4 49:3 16:2 50:2 33:1 51:1 52:4 53:5 40:4
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	134	Manuel Jorach	Cynthia's Garchomp	26245	8	5	0	papier		2026-12-26T18:23:15.095312+00:00	42:4 43:4 44:3 45:4 46:3 47:1 8:4 9:4 48:2 27:1 13:4 14:4 49:3 16:2 50:2 33:1 51:1 52:4 53:5 40:4
+k	Duskull	PRE 35	PRE	35	Basic	No	seite
+k	Dusclops	PRE 36	PRE	36	Stage 1	No	seite
+k	Dusknoir	PRE 37	PRE	37	Stage 2	No	seite
+k	Staryu	POR 20	POR	20	Basic	No	seite
+k	Mega Starmie ex	POR 21	POR	21	Stage 1	No	seite
+k	Meowth ex	POR 62	POR	62	Basic	No	seite
+k	Fezandipiti ex	ASC 142	ASC	142	Basic	No	seite
+k	Latias ex	SSP 76	SSP	76	Basic	No	seite
+k	Bloodmoon Ursaluna ex	TWM 141	TWM	141	Basic	No	seite
+k	Judge	POR 76	POR	76	Supporter	No	seite
+k	Wally's Compassion	MEG 132	MEG	132	Supporter	No	seite
+k	Water Energy	MEE 11	MEE	11	Basic Energy	No	seite
+k	Ignition Energy	WHT 86	WHT	86	Special Energy	No	seite
+k	Legacy Energy	TWM 167	TWM	167	Special Energy	Yes	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	4	João Pires	Starmie Dusknoir	26246	11	1	4	papier		2026-12-26T18:23:15.095312+00:00	54:4 55:3 56:2 57:3 58:2 6:2 7:1 59:1 60:1 61:1 62:1 8:4 28:3 9:2 63:1 64:1 13:4 15:4 14:3 16:3 17:2 19:3 65:3 22:3 66:2 67:1
+k	Chien-Pao	SSP 56	SSP	56	Basic	No	seite
+k	Rare Candy	MEG 125	MEG	125	Item	No	seite
+k	Area Zero Underdepths	SCR 131	SCR	131	Stadium	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	5	Tord Reklev	Dragapult	26247	12	2	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 6:2 59:2 7:1 60:1 62:1 61:1 68:1 8:4 9:4 10:2 11:2 13:4 14:4 15:4 69:3 17:2 51:1 70:2 21:3 20:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	132	Kieren Reynolds	Dragapult	26247	8	5	0	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 6:2 59:2 7:1 60:1 62:1 61:1 68:1 8:4 9:4 10:2 11:2 13:4 14:4 15:4 69:3 17:2 51:1 70:2 21:3 20:3 22:2
+k	Teal Mask Ogerpon ex	TWM 25	TWM	25	Basic	No	seite
+k	Raging Bolt ex	TEF 123	TEF	123	Basic	No	seite
+k	Wellspring Mask Ogerpon ex	TWM 64	TWM	64	Basic	No	seite
+k	Pecharunt ex	SFA 39	SFA	39	Basic	No	seite
+k	Passimian	SSP 111	SSP	111	Basic	No	seite
+k	Cyrano	SSP 170	SSP	170	Supporter	No	seite
+k	Ciphermaniac's Codebreaking	TEF 145	TEF	145	Supporter	No	seite
+k	Energy Switch	MEG 115	MEG	115	Item	No	seite
+k	Glass Trumpet	SCR 135	SCR	135	Item	No	seite
+k	Lightning Energy	MEE 12	MEE	12	Basic Energy	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	6	Maé Brusasco	Raging Bolt Ogerpon	26248	11	2	2	papier		2026-12-26T18:23:15.095312+00:00	71:4 59:3 72:2 25:2 61:2 73:1 60:1 74:1 75:1 68:1 10:4 76:2 9:2 8:1 77:1 30:1 15:4 78:4 17:2 79:2 51:1 70:4 41:9 53:2 80:2 65:1
+k	Counter Gain	SSP 169	SSP	169	Tool	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	7	Jack Moore	Crustle	26249	11	2	2	papier		2026-12-26T18:23:15.095312+00:00	23:4 24:3 25:2 8:4 27:4 9:4 28:2 29:2 30:1 16:4 32:4 13:2 15:2 34:2 14:1 33:1 18:1 81:1 35:2 37:4 38:4 39:4 41:2
+k	Torchic	DRI 40	DRI	40	Basic	No	seite
+k	Combusken	DRI 41	DRI	41	Stage 1	No	seite
+k	Blaziken ex	JTG 24	JTG	24	Stage 2	No	seite
+k	Shaymin	DRI 10	DRI	10	Basic	No	seite
+k	Lillie's Clefairy ex	JTG 56	JTG	56	Basic	No	seite
+k	Dawn	PFL 87	PFL	87	Supporter	No	seite
+k	Team Rocket's Watchtower	DRI 180	DRI	180	Stadium	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	8	Vincenzo Cipolla	Dragapult Blaziken	26250	10	1	4	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 82:2 83:1 84:2 6:2 7:2 85:1 86:1 60:1 59:1 8:4 9:3 87:2 10:2 13:4 15:4 14:3 69:2 17:2 51:1 19:1 88:1 21:3 20:3 22:2
+k	Maractus	JTG 8	JTG	8	Basic	No	seite
+k	Moltres	PFL 14	PFL	14	Basic	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	9	Vladimir Modzolewski	Dragapult	26251				papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 6:2 89:1 90:1 85:1 61:1 60:1 59:1 8:4 9:4 10:2 87:1 11:1 63:1 15:4 13:4 14:4 17:2 51:1 19:2 21:3 20:3 22:3
+k	Lacey	SCR 139	SCR	139	Supporter	No	seite
+k	Morty's Conviction	TEF 155	TEF	155	Supporter	No	seite
+k	Cook	TWM 147	TWM	147	Supporter	No	seite
+k	Eri	TEF 146	TEF	146	Supporter	No	seite
+k	Sacred Charm	PFL 93	PFL	93	Tool	No	seite
+k	Lumiose City	POR 77	POR	77	Stadium	No	seite
+k	Community Center	TWM 146	TWM	146	Stadium	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	10	Sander Wojcik	Crustle	26252	10	2	2	papier		2026-12-26T18:23:15.095312+00:00	25:4 23:3 24:3 26:1 8:4 9:4 27:3 91:1 92:1 29:1 93:1 31:1 30:1 94:1 32:4 16:3 14:2 13:2 15:1 33:1 95:1 18:1 96:1 97:1 37:4 38:4 39:3 40:2 41:1
+k	Chikorita	MEG 8	MEG	8	Basic	No	seite
+k	Bayleef	MEG 9	MEG	9	Stage 1	No	seite
+k	Meganium	MEG 10	MEG	10	Stage 2	No	seite
+k	Smoliv	DRI 21	DRI	21	Basic	No	seite
+k	Dolliv	DRI 22	DRI	22	Stage 1	No	seite
+k	Arboliva ex	DRI 23	DRI	23	Stage 2	No	seite
+k	Hoothoot	SCR 114	SCR	114	Basic	No	seite
+k	Noctowl	SCR 115	SCR	115	Stage 1	No	seite
+k	Briar	SCR 132	SCR	132	Supporter	No	seite
+k	Lana's Aid	TWM 155	TWM	155	Supporter	No	seite
+k	Bug Catching Set	TWM 143	TWM	143	Item	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	11	Margherita Caponeri	Ogerpon Meganium	26253	10	3	1	papier		2026-12-26T18:23:15.095312+00:00	71:4 98:2 99:2 100:2 101:2 102:2 103:2 104:1 105:1 7:1 60:1 59:1 8:4 87:2 9:2 106:1 107:1 15:4 108:4 14:3 51:1 17:1 78:1 36:4 41:11
+k	Marnie's Impidimp	DRI 134	DRI	134	Basic	No	seite
+k	Marnie's Morgrem	DRI 135	DRI	135	Stage 1	No	seite
+k	Marnie's Grimmsnarl ex	DRI 136	DRI	136	Stage 2	No	seite
+k	Snorunt	ASC 46	ASC	46	Basic	No	seite
+k	Froslass	TWM 53	TWM	53	Stage 1	No	seite
+k	Tatsugiri	TWM 131	TWM	131	Basic	No	seite
+k	Yveltal	MEG 88	MEG	88	Basic	No	seite
+k	Air Balloon	ASC 181	ASC	181	Tool	No	seite
+k	Spikemuth Gym	DRI 169	DRI	169	Stadium	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	12	Nicklas Rosu	Grimmsnarl Froslass	26254	10	3	1	papier		2026-12-26T18:23:15.095312+00:00	6:4 109:3 110:2 111:2 112:2 113:2 7:2 114:1 85:1 115:1 8:4 27:4 9:3 13:4 14:4 17:3 69:2 51:1 78:1 116:1 117:4 22:9
+k	Jamming Tower	TWM 153	TWM	153	Stadium	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	13	Carolyn Chuang	Dragapult Dusknoir	26255				papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 54:2 55:2 56:1 59:2 7:1 61:1 62:1 60:1 6:1 8:4 9:3 10:2 63:1 87:1 13:4 14:4 15:4 17:2 69:2 51:1 70:1 118:1 21:3 20:3 22:1
+k	Abra	MEG 54	MEG	54	Basic	No	seite
+k	Kadabra	MEG 55	MEG	55	Stage 1	No	seite
+k	Alakazam	MEG 56	MEG	56	Stage 2	No	seite
+k	Genesect	SFA 40	SFA	40	Basic	No	seite
+k	Psyduck	ASC 39	ASC	39	Basic	No	seite
+k	Enhanced Hammer	TWM 148	TWM	148	Item	No	seite
+k	Sacred Ash	DRI 168	DRI	168	Item	No	seite
+k	Handheld Fan	TWM 150	TWM	150	Tool	No	seite
+k	Lucky Helmet	TWM 158	TWM	158	Tool	No	seite
+k	Battle Cage	PFL 85	PFL	85	Stadium	No	seite
+k	Telepathic Psychic Energy	POR 88	POR	88	Special Energy	No	seite
+k	Enriching Energy	SSP 191	SSP	191	Special Energy	Yes	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	14	Brennan Kamerman	Alakazam Dudunsparce	26256	10	3	1	papier		2026-12-26T18:23:15.095312+00:00	119:4 120:4 121:3 3:3 4:3 122:1 123:1 60:1 85:1 87:4 28:4 9:3 107:1 13:4 14:4 69:3 124:2 17:1 125:1 126:2 127:1 128:3 129:4 20:1 130:1
+k	N's Zorua	JTG 97	JTG	97	Basic	No	seite
+k	N's Zoroark ex	JTG 98	JTG	98	Stage 1	No	seite
+k	N's Darumaka	JTG 26	JTG	26	Basic	No	seite
+k	N's Darmanitan	JTG 27	JTG	27	Stage 1	No	seite
+k	N's Zekrom	ASC 155	ASC	155	Basic	No	seite
+k	Buneary	PFL 83	PFL	83	Basic	No	seite
+k	Mega Lopunny ex	PFL 84	PFL	84	Stage 1	No	seite
+k	Black Belt's Training	JTG 143	JTG	143	Supporter	No	seite
+k	N's PP Up	JTG 153	JTG	153	Item	No	seite
+k	Scoop Up Cyclone	TWM 162	TWM	162	Item	Yes	seite
+k	Binding Mochi	PRE 95	PRE	95	Tool	No	seite
+k	N's Castle	JTG 152	JTG	152	Stadium	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	15	Piper Lepine	N's Zoroark	26257	10	3	0	papier		2026-12-26T18:23:15.095312+00:00	131:4 132:4 133:2 134:1 135:2 6:2 136:1 137:1 115:1 74:1 60:1 59:1 8:4 9:4 76:2 138:1 77:1 30:1 13:4 15:4 139:3 17:2 14:1 140:1 141:1 142:2 22:8
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	16	Alessandro Frenda	Dragapult Blaziken	26258	9	1	3	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 82:2 83:1 84:2 6:2 3:1 4:1 5:1 7:1 59:1 60:1 86:1 8:4 9:3 87:2 10:1 13:4 15:4 14:3 17:2 69:2 51:1 70:1 19:1 21:3 20:3 22:2
+k	Grookey	TWM 14	TWM	14	Basic	No	seite
+k	Thwackey	TWM 15	TWM	15	Stage 1	No	seite
+k	Applin	TWM 17	TWM	17	Basic	No	seite
+k	Applin	SCR 12	SCR	12	Basic	No	seite
+k	Dipplin	TWM 18	TWM	18	Stage 1	No	seite
+k	Goldeen	TWM 44	TWM	44	Basic	No	seite
+k	Seaking	PRE 21	PRE	21	Stage 1	No	seite
+k	Petilil	BLK 6	BLK	6	Basic	No	seite
+k	Lilligant	JTG 7	JTG	7	Stage 1	No	seite
+k	Rellor	TEF 23	TEF	23	Basic	No	seite
+k	Rabsca	TEF 24	TEF	24	Stage 1	No	seite
+k	Kieran	TWM 154	TWM	154	Supporter	No	seite
+k	Maximum Belt	TEF 154	TEF	154	Tool	Yes	seite
+k	Brave Bangle	WHT 80	WHT	80	Tool	No	seite
+k	Festival Grounds	TWM 149	TWM	149	Stadium	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	17	Matthew Rowberry	Festival Lead	26259	10	3	0	papier		2026-12-26T18:23:15.095312+00:00	143:4 144:4 145:3 146:1 147:3 148:2 149:1 150:1 151:1 152:1 153:1 85:1 8:4 154:2 9:2 87:2 107:1 63:1 14:4 13:4 108:3 17:1 33:1 155:1 156:1 116:1 157:4 41:5
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	54	Ethan Wilde	Festival Lead	26259	9	4	0	papier		2026-12-26T18:23:15.095312+00:00	143:4 144:4 145:3 146:1 147:3 148:2 149:1 150:1 151:1 152:1 153:1 85:1 8:4 154:2 9:2 87:2 107:1 63:1 14:4 13:4 108:3 17:1 33:1 155:1 156:1 116:1 157:4 41:5
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	18	Yoann Barszezak	Dragapult	26260	10	3	0	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 6:2 59:2 61:1 60:1 62:1 85:1 90:1 86:1 9:4 8:4 10:2 63:1 15:4 13:4 14:4 17:2 51:1 70:2 20:4 21:3 22:2
+k	Riolu	MEG 76	MEG	76	Basic	No	seite
+k	Mega Lucario ex	MEG 77	MEG	77	Stage 1	No	seite
+k	Solrock	MEG 75	MEG	75	Basic	No	seite
+k	Lunatone	MEG 74	MEG	74	Basic	No	seite
+k	Makuhita	MEG 72	MEG	72	Basic	No	seite
+k	Hariyama	MEG 73	MEG	73	Stage 1	No	seite
+k	Judge	DRI 167	DRI	167	Supporter	No	seite
+k	Poké Pad	ASC 198	ASC	198	Item	No	seite
+k	Gravity Mountain	SSP 177	SSP	177	Stadium	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	19	Karol Blesak	Lucario Hariyama	24442	10	3	0	papier		2026-12-26T18:23:15.095312+00:00	158:4 159:3 160:3 161:2 162:2 163:2 59:1 8:4 164:2 9:2 64:2 15:4 49:4 50:4 165:3 33:2 116:1 155:1 166:2 53:10 40:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	20	David Walerian Rzepka	Dragapult	26261	9	1	3	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 6:2 59:2 90:1 61:1 60:1 62:1 7:1 9:4 8:4 11:2 10:2 13:4 14:4 15:4 69:3 17:2 51:1 70:1 19:1 21:3 20:3 22:2
+k	Secret Box	TWM 163	TWM	163	Item	Yes	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	21	Julius Brunfeldt	Festival Lead	26262	9	2	2	papier		2026-12-26T18:23:15.095312+00:00	143:4 144:4 145:3 146:1 147:3 148:2 149:1 152:1 153:1 85:1 8:4 87:2 9:2 138:1 154:1 107:1 14:4 108:4 13:4 17:2 167:1 156:2 116:2 157:4 41:5
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	58	Aarni Karjala	Festival Lead	26262	9	4	0	papier		2026-12-26T18:23:15.095312+00:00	143:4 144:4 145:3 146:1 147:3 148:2 149:1 152:1 153:1 85:1 8:4 87:2 9:2 138:1 154:1 107:1 14:4 108:4 13:4 17:2 167:1 156:2 116:2 157:4 41:5
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	76	Aleksi Jäntti	Festival Lead	26262	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	143:4 144:4 145:3 146:1 147:3 148:2 149:1 152:1 153:1 85:1 8:4 87:2 9:2 138:1 154:1 107:1 14:4 108:4 13:4 17:2 167:1 156:2 116:2 157:4 41:5
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	22	Alexandru Rat	Dragapult Blaziken	26263	9	2	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 82:2 83:1 84:2 7:2 6:2 85:1 59:1 60:1 86:1 8:4 9:3 10:2 87:1 63:1 13:4 15:4 14:3 17:2 69:2 51:1 19:2 21:3 20:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	23	Konsta Kallama	Dragapult Blaziken	26264	9	2	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 82:2 83:1 84:2 6:2 7:1 60:1 59:1 8:4 9:3 10:2 63:1 27:1 13:4 14:4 15:4 69:2 17:2 18:1 19:2 21:3 20:3 22:3
+k	Roto-Stick	PRE 127	PRE	127	Item	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	24	Gabriel Smart	Crustle	26265	9	2	2	papier		2026-12-26T18:23:15.095312+00:00	23:4 24:3 6:2 26:1 8:4 9:4 10:3 92:2 28:2 27:2 30:1 16:4 32:4 13:2 15:2 17:2 14:1 168:1 18:1 38:4 22:3 41:3 40:2 39:2 53:1
+k	Dunsparce	TEF 128	TEF	128	Basic	No	seite
+k	Mega Froslass ex	ASC 47	ASC	47	Stage 1	No	seite
+k	Fan Rotom	SCR 118	SCR	118	Basic	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	25	Krzysztof Figas	Lopunny Dudunsparce	26266	9	2	2	papier		2026-12-26T18:23:15.095312+00:00	3:3 169:1 4:3 5:1 136:2 137:2 112:2 170:2 171:1 59:1 68:1 85:1 8:4 64:4 28:3 9:3 63:1 13:4 14:4 15:4 17:1 116:2 18:1 128:2 38:4 65:3
+k	Team Rocket's Murkrow	DRI 127	DRI	127	Basic	No	seite
+k	Team Rocket's Honchkrow	ASC 127	ASC	127	Stage 1	No	seite
+k	Team Rocket's Porygon	DRI 153	DRI	153	Basic	No	seite
+k	Team Rocket's Porygon2	DRI 154	DRI	154	Stage 1	No	seite
+k	Team Rocket's Articuno	DRI 51	DRI	51	Basic	No	seite
+k	Team Rocket's Ariana	DRI 171	DRI	171	Supporter	No	seite
+k	Team Rocket's Archer	DRI 170	DRI	170	Supporter	No	seite
+k	Team Rocket's Giovanni	DRI 174	DRI	174	Supporter	No	seite
+k	Team Rocket's Proton	DRI 177	DRI	177	Supporter	No	seite
+k	Team Rocket's Transceiver	DRI 178	DRI	178	Item	No	seite
+k	Miracle Headset	SSP 183	SSP	183	Item	Yes	seite
+k	Team Rocket's Energy	DRI 182	DRI	182	Special Energy	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	28	Joshua Vanoverschelde	Rocket's Honchkrow	26267	9	2	2	papier		2026-12-26T18:23:15.095312+00:00	172:4 173:3 174:2 175:1 176:2 177:4 178:4 179:4 180:4 27:4 14:4 181:4 168:4 17:3 15:1 182:1 35:3 183:4 66:4
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	30	Miłosz Dyrlica	Dragapult Dudunsparce	26268	9	2	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 3:2 4:2 5:1 6:2 85:1 7:1 59:1 60:1 86:1 8:4 9:3 10:3 13:4 14:4 15:3 17:3 51:1 19:3 21:3 22:3 20:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	31	Dario Scarnò	Dragapult Blaziken	26269	9	2	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 82:2 83:1 84:2 6:2 7:1 59:1 60:1 86:1 8:4 9:3 87:2 10:1 13:4 14:4 15:4 69:3 17:2 51:1 118:1 88:1 70:1 20:3 21:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	32	Lorenzo Zanchi	Starmie Froslass	26270	9	2	2	papier		2026-12-26T18:23:15.095312+00:00	112:3 113:2 170:2 57:3 58:2 6:3 59:1 8:4 28:4 10:2 9:2 64:2 48:1 13:4 14:4 15:4 17:2 16:2 116:1 19:3 65:4 22:3 66:1 67:1
+k	Rosa's Encouragement	POR 84	POR	84	Supporter	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	33	Demi Eaton	Dragapult	26271	9	2	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 6:2 59:2 60:1 86:1 61:1 90:1 85:1 8:4 9:4 10:2 63:1 27:1 184:1 13:4 14:4 15:4 17:2 51:1 118:1 19:1 21:3 20:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	34	Brando Longino	Dragapult	26272	9	3	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 6:2 136:1 137:1 7:1 86:1 61:1 60:1 89:1 90:1 59:1 8:4 9:3 10:2 184:1 30:1 13:4 14:4 15:4 17:2 51:1 88:1 70:1 19:1 20:3 21:3 22:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	35	Keito Arai	Dragapult Dudunsparce	26273	8	1	4	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 3:2 4:1 5:1 6:2 59:2 60:1 7:1 115:1 74:1 8:4 9:3 10:3 13:4 14:4 15:4 17:2 51:1 19:2 70:1 21:3 20:3 22:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	55	Ryuki Okada	Dragapult Dudunsparce	26273	9	4	0	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 3:2 4:1 5:1 6:2 59:2 60:1 7:1 115:1 74:1 8:4 9:3 10:3 13:4 14:4 15:4 17:2 51:1 19:2 70:1 21:3 20:3 22:3
+k	Rillaboom	TWM 16	TWM	16	Stage 2	No	seite
+k	Applin	TWM 126	TWM	126	Basic	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	36	Emanuele Conti	Festival Lead	26274	9	3	1	papier		2026-12-26T18:23:15.095312+00:00	143:4 144:4 185:1 146:3 186:1 147:3 148:2 149:1 152:1 153:1 85:1 8:4 9:2 107:1 154:1 11:1 138:1 13:4 14:4 108:3 167:1 125:1 17:1 116:2 156:2 157:4 36:1 41:5
+k	Wondrous Patch	PFL 94	PFL	94	Item	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	37	Jonathan Gorgos	Alakazam Dudunsparce	26275	9	3	1	papier		2026-12-26T18:23:15.095312+00:00	119:4 120:4 121:3 3:3 169:1 4:3 60:1 85:1 9:4 87:4 28:4 107:1 14:4 13:4 69:3 124:2 17:1 125:1 187:1 128:4 129:4 20:2 130:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	38	Simone Colnaghi	Festival Lead	26276	9	3	1	papier		2026-12-26T18:23:15.095312+00:00	146:4 147:4 143:4 144:3 185:1 148:1 149:1 152:1 153:1 123:1 85:1 122:1 8:4 9:3 154:2 138:1 107:1 14:4 108:4 13:4 17:1 125:1 156:2 116:2 157:4 41:3 67:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	39	Jianjun Liu	Crustle	26277	9	3	1	papier		2026-12-26T18:23:15.095312+00:00	25:4 23:3 24:3 26:1 9:3 29:3 28:3 8:3 27:3 31:1 30:1 32:4 16:4 15:4 13:2 33:1 34:1 18:1 97:1 157:1 37:4 39:4 38:4 40:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	40	Joe Windibank	Dragapult	26278	8	1	4	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 6:2 85:1 90:1 59:1 61:1 60:1 62:1 86:1 8:4 9:4 10:2 63:1 15:4 13:4 14:4 17:2 69:2 51:1 19:1 70:1 20:3 21:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	41	Cristian Sarnataro	Dragapult	26279	9	3	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 6:2 7:1 85:1 89:1 90:1 68:1 86:1 61:1 60:1 59:1 62:1 8:4 9:4 10:2 184:1 13:4 14:4 15:4 17:3 51:1 70:2 20:3 21:3 22:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	92	Kim Pobega	Dragapult	26279	7	2	4	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 6:2 7:1 85:1 89:1 90:1 68:1 86:1 61:1 60:1 59:1 62:1 8:4 9:4 10:2 184:1 13:4 14:4 15:4 17:3 51:1 70:2 20:3 21:3 22:3
+k	Iron Leaves ex	TEF 25	TEF	25	Basic	No	seite
+k	Tool Scrapper	ASC 212	ASC	212	Item	No	seite
+k	Prism Energy	ASC 216	ASC	216	Special Energy	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	42	Mees Brenninkmeijer	Basic Box	26280	9	3	1	papier		2026-12-26T18:23:15.095312+00:00	59:4 25:2 61:2 86:2 71:2 188:1 90:1 75:1 6:1 73:1 60:1 123:1 10:4 76:3 9:3 77:2 11:1 15:4 78:4 17:2 189:1 51:1 70:3 41:5 190:3 20:2 65:1 22:1 53:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	191	David Roodhof	Basic Box	26280	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	59:4 25:2 61:2 86:2 71:2 188:1 90:1 75:1 6:1 73:1 60:1 123:1 10:4 76:3 9:3 77:2 11:1 15:4 78:4 17:2 189:1 51:1 70:3 41:5 190:3 20:2 65:1 22:1 53:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	43	Alessandro Cremascoli	Festival Lead	26281	9	3	1	papier		2026-12-26T18:23:15.095312+00:00	143:4 144:3 185:1 145:4 147:4 152:1 153:1 148:1 149:1 123:1 85:1 122:1 8:4 9:3 154:2 107:2 138:1 13:4 14:4 108:4 17:1 156:2 116:2 157:4 41:3 67:1
+k	Buneary	MEG 107	MEG	107	Basic	No	seite
+k	Harlequin	WHT 83	WHT	83	Supporter	No	seite
+k	Lillie's Pearl	JTG 151	JTG	151	Tool	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	44	Alessio Di Pofi	Clefairy Ogerpon	26282	9	3	1	papier		2026-12-26T18:23:15.095312+00:00	71:3 86:3 191:2 137:1 25:2 61:2 59:2 68:1 60:1 188:1 9:3 8:3 10:3 192:2 76:1 78:4 15:4 17:2 51:1 193:3 70:3 41:7 129:3 20:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	45	Mikkel Lindheim	Dragapult Blaziken	26283	9	3	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 82:2 83:1 84:2 7:2 6:2 59:1 86:1 85:1 60:1 8:4 9:3 10:1 63:1 14:4 13:4 15:4 17:2 69:2 51:1 88:1 19:1 118:1 20:3 21:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	46	Henry Chao	Dragapult	26284	9	3	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 6:2 59:2 62:1 60:1 61:1 90:1 8:4 9:3 10:2 63:1 14:4 13:4 15:4 17:3 51:1 70:2 19:1 88:1 21:4 20:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	99	Ajay Sridhar	Dragapult	26284	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 6:2 59:2 62:1 60:1 61:1 90:1 8:4 9:3 10:2 63:1 14:4 13:4 15:4 17:3 51:1 70:2 19:1 88:1 21:4 20:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	47	Niklas Kwatsch	Dragapult	26285	9	3	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 6:2 112:1 113:1 59:1 90:1 60:1 61:1 62:1 74:1 115:1 8:4 9:3 10:2 184:1 63:1 11:1 13:4 15:4 14:3 17:2 51:1 118:1 70:1 21:3 22:3 20:2
+k	Team Rocket's Tarountula	DRI 19	DRI	19	Basic	No	seite
+k	Team Rocket's Spidops	DRI 20	DRI	20	Stage 1	No	seite
+k	Team Rocket's Mewtwo ex	DRI 81	DRI	81	Basic	No	seite
+k	Team Rocket's Mimikyu	DRI 87	DRI	87	Basic	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	48	Taylor Whalen	Rocket's Mewtwo	26286	9	3	1	papier		2026-12-26T18:23:15.095312+00:00	194:4 195:4 196:2 176:2 197:2 86:1 8:4 179:3 180:2 177:2 178:2 27:1 181:4 15:4 108:2 13:1 78:1 17:1 125:1 167:1 156:2 35:3 41:6 183:4 20:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	49	Samuele Roma	Crustle	26287	9	3	1	papier		2026-12-26T18:23:15.095312+00:00	23:4 24:3 6:2 123:1 26:1 9:4 8:4 10:3 92:3 28:2 27:2 32:4 16:4 13:2 17:2 15:2 14:1 18:1 39:4 38:4 22:3 41:3 53:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	156	Mattia Giuseppe Gambino	Crustle	26287	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	23:4 24:3 6:2 123:1 26:1 9:4 8:4 10:3 92:3 28:2 27:2 32:4 16:4 13:2 17:2 15:2 14:1 18:1 39:4 38:4 22:3 41:3 53:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	178	Riccardo Croce	Crustle	26287	6	3	4	papier		2026-12-26T18:23:15.095312+00:00	23:4 24:3 6:2 123:1 26:1 9:4 8:4 10:3 92:3 28:2 27:2 32:4 16:4 13:2 17:2 15:2 14:1 18:1 39:4 38:4 22:3 41:3 53:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	50	Filippo Colamorea	Festival Lead	26288	9	3	1	papier		2026-12-26T18:23:15.095312+00:00	143:4 144:3 185:1 145:4 147:4 148:1 149:1 152:1 153:1 85:1 122:1 123:1 8:4 9:2 154:2 107:2 138:1 28:1 13:4 14:4 108:4 17:1 156:2 116:2 157:4 41:3 67:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	51	Carmelo Spada	Dragapult Blaziken	26289	9	3	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 82:2 83:1 84:2 6:2 7:2 60:1 86:1 59:1 85:1 8:4 9:3 87:1 10:1 63:1 27:1 13:4 15:4 14:3 17:2 69:2 51:1 19:1 88:1 21:3 20:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	52	Ricki Madsen	Starmie Froslass	26290	9	3	1	papier		2026-12-26T18:23:15.095312+00:00	57:3 58:2 112:3 170:2 113:2 6:3 59:2 7:1 8:4 28:3 48:2 10:2 9:2 30:1 64:1 15:4 14:4 13:3 17:2 33:1 116:1 19:3 65:5 22:3 67:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	53	Arjun Khadse	Dragapult Dusknoir	26291	9	4	0	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 54:2 55:2 56:1 59:2 60:1 61:1 6:1 7:1 62:1 8:4 9:3 87:2 10:2 13:4 14:4 15:3 17:2 69:2 51:1 70:1 118:1 20:3 21:3 22:2
+k	Regigigas	PRE 86	PRE	86	Basic	No	seite
+k	Tera Orb	SSP 189	SSP	189	Item	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	56	Jonathan Lernpeiss	Ogerpon Meganium	26292	9	4	0	papier		2026-12-26T18:23:15.095312+00:00	71:4 98:2 99:2 100:2 104:2 105:2 7:1 198:1 60:1 59:1 8:4 9:2 106:1 107:1 63:1 87:1 108:4 78:3 15:3 14:3 33:1 51:1 17:1 199:1 36:3 41:12
+k	Okidogi	TWM 111	TWM	111	Basic	No	seite
+k	Binacle	POR 42	POR	42	Basic	No	seite
+k	Barbaracle	POR 43	POR	43	Stage 1	No	seite
+k	Bloodmoon Ursaluna	PRE 54	PRE	54	Basic	No	seite
+k	Tarragon	POR 85	POR	85	Supporter	No	seite
+k	Energy Retrieval	SVI 171	SVI	171	Item	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	57	Leon Wenteler	Okidogi Barbaracle	26293	9	4	0	papier		2026-12-26T18:23:15.095312+00:00	200:3 160:3 201:2 202:2 161:2 90:1 203:1 122:1 86:1 8:4 9:3 92:2 77:2 204:2 14:4 49:4 17:2 16:2 15:1 205:1 78:1 116:3 53:8 190:4 67:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	59	Vojtěch Kotlán	Raging Bolt Ogerpon	26294	9	4	0	papier		2026-12-26T18:23:15.095312+00:00	71:4 59:3 25:2 61:2 72:2 60:1 73:1 188:1 68:1 10:4 8:2 9:2 76:1 106:1 78:4 15:4 79:2 17:2 51:1 70:4 41:11 80:2 53:2 65:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	60	Koen Moors	Crustle	26295	8	2	3	papier		2026-12-26T18:23:15.095312+00:00	23:4 24:3 25:2 26:1 8:4 9:4 27:4 29:2 28:2 30:1 92:1 31:1 16:4 32:4 15:3 33:2 13:1 18:1 35:1 97:1 37:4 38:4 39:3 40:2 41:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	61	Magnus Pedersen	Alakazam Dudunsparce	26296	9	4	0	papier		2026-12-26T18:23:15.095312+00:00	119:4 120:4 121:3 3:3 4:3 122:1 85:1 60:1 28:4 87:4 9:3 107:1 13:4 14:4 69:4 124:2 17:1 125:1 126:2 127:1 128:3 129:4 20:1 130:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	62	Patryk Róg	Ogerpon Meganium	26297	9	4	0	papier		2026-12-26T18:23:15.095312+00:00	71:4 98:2 99:2 100:2 101:2 102:2 103:2 104:1 105:1 59:1 60:1 7:1 8:4 9:2 87:2 107:1 63:1 108:4 15:4 14:2 17:1 78:1 51:1 36:4 41:12
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	66	Tim Nowak	Ogerpon Meganium	26297	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	71:4 98:2 99:2 100:2 101:2 102:2 103:2 104:1 105:1 59:1 60:1 7:1 8:4 9:2 87:2 107:1 63:1 108:4 15:4 14:2 17:1 78:1 51:1 36:4 41:12
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	158	Grzegorz Bieńkowski	Ogerpon Meganium	26297	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	71:4 98:2 99:2 100:2 101:2 102:2 103:2 104:1 105:1 59:1 60:1 7:1 8:4 9:2 87:2 107:1 63:1 108:4 15:4 14:2 17:1 78:1 51:1 36:4 41:12
+k	Hop's Phantump	ASC 95	ASC	95	Basic	No	seite
+k	Hop's Trevenant	ASC 96	ASC	96	Stage 1	No	seite
+k	Hop's Snorlax	JTG 117	JTG	117	Basic	No	seite
+k	Hop's Cramorant	JTG 138	JTG	138	Basic	No	seite
+k	Hop's Zacian ex	JTG 111	JTG	111	Basic	No	seite
+k	Hassel	TWM 151	TWM	151	Supporter	No	seite
+k	Hop's Bag	JTG 147	JTG	147	Item	No	seite
+k	Hop's Choice Band	JTG 148	JTG	148	Tool	No	seite
+k	Postwick	JTG 154	JTG	154	Stadium	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	63	Simone Morandi	Hop's Trevenant	26298	8	2	3	papier		2026-12-26T18:23:15.095312+00:00	206:4 207:3 208:2 209:2 122:1 61:1 60:1 86:1 85:1 210:1 8:4 9:4 27:4 211:3 14:4 212:2 17:2 16:2 15:1 167:1 213:4 116:1 214:4 129:4 38:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	64	Riccardo Corino	Dragapult	26299	9	4	0	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 6:2 59:2 7:2 115:1 90:1 74:1 62:1 60:1 8:4 9:4 10:2 63:1 15:4 14:4 13:4 17:3 51:1 70:2 22:4 21:3 20:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	85	Leonardo Lattanzi	Dragapult	26299	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 6:2 59:2 7:2 115:1 90:1 74:1 62:1 60:1 8:4 9:4 10:2 63:1 15:4 14:4 13:4 17:3 51:1 70:2 22:4 21:3 20:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	65	Daniel Jantulík	Dragapult	26300	9	4	0	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 6:2 59:1 60:1 61:1 62:1 85:1 90:1 86:1 8:4 9:4 10:2 87:1 63:1 13:4 14:4 15:3 17:2 69:2 51:1 70:1 19:1 20:3 21:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	67	Saumit Kukkadapu	Dragapult Dusknoir	26301	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 54:2 55:2 56:1 59:2 7:2 6:1 60:1 8:4 9:3 10:2 184:1 63:1 87:1 15:4 14:4 13:4 69:2 17:2 51:1 70:1 118:1 21:3 20:3 22:1
+k	Terapagos ex	SCR 128	SCR	128	Basic	No	seite
+k	Iron Crown ex	TEF 81	TEF	81	Basic	No	seite
+k	Sparkling Crystal	SCR 142	SCR	142	Tool	Yes	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	68	Joshua Frink	Tera Box	26302	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	104:4 105:3 71:2 171:2 25:1 73:1 61:1 86:1 6:1 215:1 62:1 115:1 74:1 216:1 60:1 188:1 59:1 9:3 10:3 63:1 8:1 11:1 106:1 15:4 14:2 199:2 17:2 78:2 217:1 70:3 41:5 22:2 20:2 65:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	179	Carter Malnaik	Tera Box	26302	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	104:4 105:3 71:2 171:2 25:1 73:1 61:1 86:1 6:1 215:1 62:1 115:1 74:1 216:1 60:1 188:1 59:1 9:3 10:3 63:1 8:1 11:1 106:1 15:4 14:2 199:2 17:2 78:2 217:1 70:3 41:5 22:2 20:2 65:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	69	Louis Westmoreland	Alakazam Dudunsparce	26303	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	119:4 120:4 121:3 3:3 4:3 85:1 122:1 60:1 87:4 28:3 9:3 13:4 69:4 14:4 124:2 17:2 125:1 127:3 128:4 129:4 67:1 20:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	247	Oliver Beckwith	Alakazam Dudunsparce	26303	5	5	3	papier		2026-12-26T18:23:15.095312+00:00	119:4 120:4 121:3 3:3 4:3 85:1 122:1 60:1 87:4 28:3 9:3 13:4 69:4 14:4 124:2 17:2 125:1 127:3 128:4 129:4 67:1 20:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	70	Cristian Grosu	Dragapult	26304	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 6:2 59:2 62:1 60:1 61:1 90:1 8:4 9:3 10:2 63:1 184:1 14:4 13:4 15:4 17:3 69:2 51:1 70:1 19:1 20:3 21:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	71	Mateusz Mroczek	Rocket's Mewtwo	26305	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	194:4 195:4 196:2 197:2 176:2 86:1 180:3 8:3 177:3 179:3 178:2 27:1 15:4 181:4 108:3 17:2 78:1 155:1 156:1 35:3 41:7 183:4
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	72	Michele Berto	Rocket's Honchkrow	26306	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	172:4 173:4 174:2 175:2 176:2 178:4 27:4 180:4 179:4 177:4 181:4 14:3 17:2 168:2 15:1 16:1 182:1 35:4 183:4 66:4
+k	Ethan's Cyndaquil	DRI 32	DRI	32	Basic	No	seite
+k	Ethan's Quilava	DRI 33	DRI	33	Stage 1	No	seite
+k	Ethan's Typhlosion	DRI 34	DRI	34	Stage 2	No	seite
+k	Victini	SSP 21	SSP	21	Basic	No	seite
+k	Ethan's Adventure	DRI 165	DRI	165	Supporter	No	seite
+k	Redeemable Ticket	JTG 156	JTG	156	Item	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	73	Yasmin Kiss	Ethan's Typhlosion	26307	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	218:4 219:4 220:3 0:3 1:3 221:2 60:1 85:1 222:4 8:3 9:2 192:1 154:1 14:4 15:4 13:3 17:3 223:1 167:1 125:1 69:1 156:2 128:2 88:1 21:5
+k	Explorer's Guidance	TEF 147	TEF	147	Supporter	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	74	Simone Canziani	Crustle	26308	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	23:4 24:3 6:2 123:1 26:1 9:4 8:4 10:3 28:2 27:2 224:2 92:1 16:4 32:4 13:2 15:2 17:2 14:1 18:1 38:4 39:4 41:3 22:3 53:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	75	Tommaso Stoppini	Festival Lead	26309	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	143:4 144:4 185:1 145:4 147:3 148:2 149:1 152:1 153:1 85:1 8:4 9:2 138:1 154:1 107:1 63:1 13:4 14:4 108:3 33:1 17:1 167:1 125:1 156:2 116:1 157:4 36:1 41:5
+k	N's Reshiram	JTG 116	JTG	116	Basic	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	77	Adam Kalamat	N's Zoroark	26310	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	131:4 132:4 133:1 134:1 136:1 137:1 135:1 225:1 7:1 114:1 6:1 74:1 60:1 8:4 76:3 9:3 63:1 138:1 13:4 15:3 14:3 139:3 17:2 51:1 141:2 142:2 88:1 22:8
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	78	Eliot Duclos	Dragapult	26311	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 6:2 85:1 90:1 123:1 59:1 60:1 86:1 8:4 9:3 10:2 184:1 63:1 87:1 27:1 13:4 14:4 15:4 17:2 51:1 19:2 70:1 21:3 20:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	79	Kamil Colatosti	Dragapult	26312	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 6:2 7:2 59:2 60:1 90:1 115:1 74:1 86:1 85:1 8:4 9:4 10:2 63:1 13:4 15:4 14:4 17:2 51:1 70:1 19:1 20:3 22:3 21:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	80	Lucas Moch	Dragapult	26313	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 59:2 7:2 6:2 90:1 115:1 74:1 62:1 60:1 8:4 9:4 10:2 15:4 14:4 13:4 69:2 17:2 51:1 19:1 70:1 21:3 22:3 20:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	81	Daniel Rowe	Rocket's Mewtwo	26314	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	194:4 195:4 196:2 176:2 197:2 86:1 8:4 177:3 179:3 180:2 178:2 27:1 15:4 181:4 108:3 125:1 17:1 167:1 156:2 35:3 41:6 183:4 20:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	82	Emir Cökerim	Dragapult	26315	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 6:2 7:2 59:2 60:1 85:1 89:1 90:1 61:1 86:1 8:4 9:3 10:2 184:1 192:1 14:4 13:4 15:4 17:2 51:1 19:1 88:1 20:4 21:3 22:2
+k	Haban Berry	PRE 111	PRE	111	Tool	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	83	Bernhard Mandl	Okidogi Barbaracle	26316	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	200:3 160:3 201:2 202:2 161:2 90:1 6:1 85:1 203:1 8:4 9:3 92:2 204:2 77:1 49:4 14:4 17:2 16:1 205:1 116:2 226:1 128:3 53:9 190:4 67:1
+k	Janine's Secret Art	PRE 112	PRE	112	Supporter	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	84	Kacper Bal	N's Zoroark	26317	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	131:4 132:4 133:2 134:2 6:1 60:1 59:1 74:1 135:1 225:1 76:4 9:3 8:2 138:1 63:1 227:1 27:1 13:4 14:3 17:3 139:3 15:3 167:1 141:2 142:2 22:8
+k	Alakazam	TWM 82	TWM	82	Stage 2	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	86	Friedrich Illbruck	Alakazam Dudunsparce	26318	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	119:4 120:4 121:3 228:1 169:2 3:2 4:3 85:1 60:1 171:1 28:3 9:3 87:3 107:1 13:4 69:4 14:4 124:2 187:1 125:1 17:1 128:4 129:4 20:2 130:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	87	Maciej Chojnacki	Dragapult	26319	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 6:2 90:1 85:1 61:1 86:1 60:1 62:1 59:1 8:4 9:4 10:2 63:1 13:4 14:4 15:4 17:2 51:1 19:2 88:1 20:4 21:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	88	Daniel Otero Menduiña	Dragapult	26320	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 6:2 59:2 7:2 85:1 86:1 74:1 60:1 115:1 90:1 8:4 9:3 10:2 63:1 184:1 15:4 13:4 14:4 17:2 51:1 88:1 70:1 21:3 20:3 22:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	89	Francesco Pironti	Dragapult	26321	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 6:2 59:2 62:1 86:1 61:1 60:1 90:1 74:1 115:1 8:4 9:4 10:2 13:4 15:4 14:4 17:2 51:1 19:1 70:1 21:3 20:3 22:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	205	Lukas Striswald	Dragapult	26321	6	4	3	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 6:2 59:2 62:1 86:1 61:1 60:1 90:1 74:1 115:1 8:4 9:4 10:2 13:4 15:4 14:4 17:2 51:1 19:1 70:1 21:3 20:3 22:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	90	Ethan Pippard	Crustle	26322	8	3	2	papier		2026-12-26T18:23:15.095312+00:00	23:4 24:3 25:2 26:1 8:4 9:4 27:4 28:2 29:2 31:1 92:1 30:1 32:4 16:4 15:3 13:2 33:1 18:1 36:1 35:1 37:4 38:4 39:3 40:2 41:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	91	Denis Kienzler	Dragapult Dusknoir	26323	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 54:3 55:2 56:1 59:2 60:1 6:1 7:1 8:4 9:3 10:2 87:1 184:1 13:4 15:4 14:4 69:3 17:2 51:1 19:1 118:1 20:3 21:3 22:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	93	Florian Giesa	Lucario Hariyama	26324	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	158:3 159:3 160:3 162:2 163:2 161:2 59:1 8:4 9:2 63:2 27:1 64:1 15:4 50:4 14:4 49:4 17:2 33:1 116:2 155:1 88:1 166:1 53:10
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	94	Jan Hausmann	Raging Bolt Ogerpon	26325	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	71:4 59:3 72:2 25:2 61:2 73:1 75:1 60:1 68:1 74:1 10:4 9:2 8:2 77:1 30:1 76:1 15:4 78:4 79:2 17:2 51:1 70:4 41:9 80:2 53:2 65:1
+k	Riolu	PRE 50	PRE	50	Basic	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	95	Vincent Marcus Munk	Mega Lucario	26326	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	229:3 158:1 159:3 3:3 4:2 5:1 160:2 161:2 9:4 8:4 28:2 63:2 50:4 49:4 14:4 13:2 15:2 51:1 166:2 53:8 40:4
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	96	Daniel James	Dragapult	26327	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 112:2 170:1 113:1 7:2 6:2 59:2 61:1 68:1 60:1 73:1 86:1 85:1 8:4 10:2 9:2 87:1 12:1 15:4 13:4 14:3 17:2 51:1 70:2 20:3 22:2 21:2 65:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	97	Ilan Louboff	Dragapult Blaziken	26328	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 82:2 83:1 84:2 6:2 7:1 85:1 60:1 86:1 59:1 8:4 9:3 27:1 10:1 87:1 63:1 15:4 13:4 14:3 69:3 17:2 51:1 19:1 70:1 21:3 20:3 22:2
+k	Team Rocket's Sneasel	DRI 128	DRI	128	Basic	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	98	Finn Lasse Fries	Rocket's Mewtwo	26329	7	2	4	papier		2026-12-26T18:23:15.095312+00:00	194:4 195:4 197:2 196:2 176:2 86:1 230:1 180:4 177:4 179:3 178:2 27:1 181:4 15:4 17:2 108:2 78:1 167:1 156:2 35:3 41:7 183:4
+k	Energy Search	POR 72	POR	72	Item	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	100	Erik Schetters	Crustle	26330	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	23:4 24:3 26:1 8:4 27:4 9:4 29:3 28:2 30:1 16:4 32:4 15:3 14:2 181:2 13:1 231:1 33:1 18:1 35:1 97:1 38:4 37:4 39:3 40:1 53:1
+k	Duraludon	SCR 106	SCR	106	Basic	No	seite
+k	Archaludon ex	SSP 130	SSP	130	Stage 1	No	seite
+k	Mega Mawile ex	MEG 94	MEG	94	Basic	No	seite
+k	Relicanth	TEF 84	TEF	84	Basic	No	seite
+k	Carmine	TWM 145	TWM	145	Supporter	No	seite
+k	Metal Energy	MEE 16	MEE	16	Basic Energy	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	101	Adam Lásko	Archaludon	26331	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	232:4 233:3 6:2 60:1 59:1 234:1 122:1 235:1 9:4 8:4 236:3 138:1 30:1 27:1 17:4 15:4 14:4 231:3 16:2 116:2 18:1 88:1 237:9 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	102	Artur Herdt	Festival Lead	26332	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	143:4 144:4 185:1 145:3 146:1 147:4 148:1 149:1 152:1 153:1 85:1 8:4 9:2 154:2 87:2 107:1 13:4 14:4 108:4 17:2 33:1 156:1 116:1 155:1 157:4 41:5
+k	Pokémon Catcher	POR 82	POR	82	Item	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	103	Franck Mêlé	Raging Bolt Ogerpon	26333	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	71:4 72:3 25:3 59:3 61:2 60:1 188:1 86:1 10:4 9:2 77:1 76:1 15:4 78:3 108:3 79:2 238:2 205:1 17:1 51:1 70:3 41:7 53:3 80:3 20:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	104	Luke Burke	Dragapult Dusknoir	26334	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 6:2 54:1 55:1 56:1 61:1 60:1 86:1 59:1 8:4 9:3 10:2 27:1 63:1 13:4 15:4 14:4 17:2 69:2 51:1 70:1 19:1 21:3 20:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	105	Seán Breen	Dragapult	26335	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 59:2 6:2 61:1 62:1 60:1 90:1 8:4 9:3 11:2 10:2 15:4 13:4 14:4 17:2 69:2 51:1 70:2 88:1 21:3 20:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	106	Fabrizio Tallone	Rocket's Mewtwo	26336	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	194:4 195:4 197:2 196:2 176:2 86:1 8:3 177:3 180:3 179:3 178:2 27:1 181:4 15:4 108:3 17:1 125:1 78:1 156:1 155:1 35:3 41:6 183:4 20:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	107	Andrea Milesi	Dragapult Blaziken	26337	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 82:2 83:1 84:2 6:2 7:2 59:1 60:1 86:1 8:4 9:3 10:2 27:1 63:1 13:4 15:4 14:3 69:3 17:2 51:1 88:2 20:3 21:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	108	Niels Jürgensen	Festival Lead	26338	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	145:4 147:3 143:4 144:4 148:2 149:1 150:1 151:1 152:1 153:1 85:1 8:4 154:2 9:2 87:2 63:1 107:1 14:4 13:4 108:3 17:1 33:1 155:1 156:1 116:1 157:4 41:5
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	109	Francesco Bolognesi	N's Zoroark	26339	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	131:4 132:4 135:2 133:1 134:1 7:1 225:1 114:1 74:1 6:1 60:1 76:4 8:4 9:3 30:2 227:2 138:1 14:4 13:4 139:2 17:2 167:1 141:2 142:2 88:1 22:8
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	110	Emma Jaidhauser	Ogerpon Meganium	26340	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	71:4 98:2 99:2 100:2 101:2 102:2 103:2 104:1 105:1 60:1 59:1 7:1 8:4 87:3 9:2 107:1 29:1 108:4 15:4 14:2 51:1 17:1 36:4 41:12
+k	Chikorita	ASC 8	ASC	8	Basic	No	seite
+k	Hoothoot	TEF 126	TEF	126	Basic	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	111	Giacomo Pagliaro	Ogerpon Meganium	26341	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	71:4 101:2 102:2 103:2 239:2 99:2 100:2 240:1 105:1 7:1 59:1 60:1 8:4 87:2 9:2 107:1 63:1 15:4 108:4 14:3 51:1 78:1 36:4 41:12
+k	Mega Absol ex	MEG 86	MEG	86	Basic	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	112	Alp Ehliz	Basic Box	26342	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	86:2 71:2 59:2 61:2 25:2 6:2 73:1 26:1 60:1 62:1 188:1 241:1 68:1 10:4 9:3 76:3 8:1 77:1 30:1 15:4 78:4 17:2 51:1 70:3 41:5 22:4 20:3 65:1 53:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	113	Ross Davidson	Ogerpon Meganium	26343	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	71:4 101:2 102:2 103:2 98:2 99:2 100:2 104:1 105:1 7:1 60:1 59:1 8:4 87:3 9:2 107:1 63:1 108:4 15:3 14:2 78:1 17:1 51:1 36:4 41:12
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	114	Alberto Conti	Dragapult Dusknoir	26344	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 54:2 55:1 56:1 7:2 59:2 6:1 60:1 8:4 9:3 10:2 184:1 13:4 15:4 14:4 17:3 69:3 51:1 118:1 88:1 21:3 20:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	115	Elias Haremsa	Dragapult	26345	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 59:2 6:2 7:2 62:1 61:1 60:1 90:1 8:4 9:4 11:2 10:2 14:4 15:4 13:4 69:2 17:2 51:1 19:1 70:1 21:3 20:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	116	Toby Clark	N's Zoroark	26346	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	131:4 132:4 133:2 134:1 135:1 225:1 60:1 74:1 6:1 7:1 115:1 8:4 76:3 9:3 11:1 138:1 227:1 14:4 13:4 139:3 17:2 16:2 15:1 51:1 141:1 142:2 166:1 22:8
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	117	Michael Hessing	Dragapult	26347	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 6:2 7:2 59:2 60:1 61:1 90:1 85:1 86:1 8:4 9:3 10:2 11:1 184:1 13:4 15:4 14:4 17:2 51:1 19:2 88:1 20:3 21:3 22:2 190:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	118	Björn Reinsdorf	Grimmsnarl Froslass	26348	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	6:4 109:3 110:2 111:2 112:3 113:3 7:2 62:1 8:4 236:4 63:2 27:2 14:4 13:3 17:3 69:2 167:1 15:1 127:1 116:1 117:3 22:9
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	119	Martin Desombre	Dragapult Blaziken	26349	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 82:2 83:1 84:2 7:2 6:2 59:2 60:1 86:1 8:4 9:4 87:2 13:4 15:4 14:4 17:2 69:2 51:1 70:1 19:1 21:3 20:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	212	Tom Cleenewerck	Dragapult Blaziken	26349	6	4	3	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 82:2 83:1 84:2 7:2 6:2 59:2 60:1 86:1 8:4 9:4 87:2 13:4 15:4 14:4 17:2 69:2 51:1 70:1 19:1 21:3 20:3 22:2
+k	Surfer	SSP 187	SSP	187	Supporter	No	seite
+k	Neo Upper Energy	TEF 162	TEF	162	Special Energy	Yes	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	120	Hamid Azmani	Cynthia's Garchomp	26350	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	45:4 46:3 42:4 43:4 44:3 47:1 8:4 9:4 28:2 242:1 63:1 49:4 13:4 14:4 50:2 16:2 17:1 52:4 40:4 53:3 243:1
+k	Team Rocket's Kangaskhan ex	ASC 162	ASC	162	Basic	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	121	Benjamin Cheynubrata	Rocket's Mewtwo	26351	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	194:4 195:4 197:2 196:2 176:2 244:1 86:1 177:3 180:3 179:3 8:3 178:2 181:4 15:4 17:2 108:2 78:1 155:1 156:1 35:3 41:7 183:4 20:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	122	Silvio Fortunato	Rocket's Mewtwo	26352	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	194:4 195:4 176:2 196:2 197:2 86:1 179:3 177:3 180:3 8:3 178:2 27:1 181:4 15:4 108:3 17:2 78:1 155:1 156:1 35:3 41:6 183:4 20:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	123	Andrea Terranova	Rocket's Mewtwo	24436	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	194:4 195:4 196:2 176:2 197:2 86:1 8:4 177:3 180:3 179:3 178:2 27:1 15:4 181:4 165:2 17:2 108:1 78:1 155:1 35:3 41:5 183:4 20:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	124	Adam Polak	Dragapult Dusknoir	26353	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 54:2 55:1 56:1 59:2 7:2 61:1 6:1 60:1 85:1 8:4 9:3 10:2 63:1 13:4 15:4 14:4 17:2 69:2 51:1 118:2 20:3 21:3 22:2
+k	Bayleef	ASC 9	ASC	9	Stage 1	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	125	Andrei Profir	Ogerpon Meganium	26354	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	71:4 104:2 105:2 101:2 102:2 103:2 98:1 239:1 99:1 245:1 100:2 7:1 60:1 59:1 8:4 87:2 9:2 192:1 106:1 108:4 14:3 17:2 15:2 140:1 78:1 36:3 41:11
+k	N's Plan	BLK 83	BLK	83	Supporter	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	126	Łukasz Mazurkiewicz	Basic Box	26355	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	71:4 86:2 59:2 73:1 60:1 61:1 25:1 188:1 8:4 246:2 9:2 106:1 76:1 108:4 199:4 15:4 78:4 70:2 41:14 190:4 67:1
+k	Team Rocket's Wobbuffet	DRI 82	DRI	82	Basic	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	127	Rone Nielsen	Rocket's Mewtwo	26356	8	4	1	papier		2026-12-26T18:23:15.095312+00:00	194:4 195:4 176:2 196:2 247:1 197:1 60:1 86:1 8:4 179:4 177:2 178:2 180:2 27:1 15:4 181:4 17:2 33:1 14:1 78:1 167:1 156:1 35:3 41:6 183:4 20:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	128	Elias Graf	Crustle	26357	7	3	3	papier		2026-12-26T18:23:15.095312+00:00	23:4 24:3 25:2 26:1 8:4 9:4 27:4 29:2 28:2 30:1 92:1 31:1 16:4 32:4 15:3 13:2 33:1 18:1 35:1 97:1 38:4 37:4 39:3 40:2 41:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	140	Dariusz Ziółkowski	Crustle	26357	7	3	3	papier		2026-12-26T18:23:15.095312+00:00	23:4 24:3 25:2 26:1 8:4 9:4 27:4 29:2 28:2 30:1 92:1 31:1 16:4 32:4 15:3 13:2 33:1 18:1 35:1 97:1 38:4 37:4 39:3 40:2 41:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	129	Salvatore Camiolo	Alakazam Dudunsparce	26358	8	5	0	papier		2026-12-26T18:23:15.095312+00:00	119:4 120:4 121:3 228:1 3:3 4:3 85:1 171:1 122:1 123:1 60:1 9:3 87:3 28:3 13:4 14:4 124:3 69:3 17:2 125:1 116:2 128:3 129:4 130:1 20:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	130	Willi Schiebelbein	Lucario Hariyama	26359	8	5	0	papier		2026-12-26T18:23:15.095312+00:00	158:4 159:3 160:3 162:2 163:2 161:2 59:1 8:4 63:3 77:2 9:2 138:1 50:4 15:4 49:4 14:4 33:1 140:1 116:2 166:1 53:10
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	131	Kevin Kitzig	Cynthia's Garchomp	26360	8	5	0	papier		2026-12-26T18:23:15.095312+00:00	42:4 43:4 44:3 45:4 46:3 47:1 9:4 8:4 27:1 48:1 28:1 13:4 14:4 49:4 50:2 51:1 33:1 16:1 52:4 53:5 40:4
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	133	Niels Van Ravenzwaaij	Dragapult Blaziken	26361	7	3	3	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 82:2 83:1 84:2 7:2 6:2 86:1 60:1 59:1 85:1 8:4 9:3 63:1 87:1 10:1 13:4 15:4 14:4 69:2 17:2 51:1 19:1 88:1 20:3 21:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	135	Lisa Steinmüller	Dragapult	26362	7	3	3	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 6:2 7:2 74:1 86:1 90:1 115:1 59:1 61:1 60:1 9:4 8:4 10:2 63:1 15:4 14:4 13:4 17:3 51:1 19:1 70:1 21:3 22:3 20:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	136	Sebastian Lehmann	Raging Bolt Ogerpon	26363	7	3	3	papier		2026-12-26T18:23:15.095312+00:00	71:4 61:2 72:2 59:2 25:2 188:1 62:1 60:1 26:1 68:1 75:1 10:4 9:2 8:2 76:1 246:1 15:4 17:2 78:2 108:2 79:2 205:1 51:1 70:3 41:9 80:3 53:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	137	Mads Jensen	Cynthia's Garchomp	26364	8	5	0	papier		2026-12-26T18:23:15.095312+00:00	42:4 43:4 44:3 45:3 46:3 47:1 7:1 8:4 9:4 63:3 242:2 49:4 14:4 13:4 50:2 16:2 52:4 53:7 243:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	138	Nam Paul Nguyen	Lucario Hariyama	26365	7	3	3	papier		2026-12-26T18:23:15.095312+00:00	158:4 159:3 160:3 162:2 163:2 161:2 59:1 8:4 236:3 63:2 9:2 49:4 50:4 15:4 14:3 17:2 33:1 116:1 155:1 166:2 53:10
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	139	Dario Herrera	Dragapult Blaziken	26366	7	3	3	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 82:2 83:1 84:2 6:2 7:1 60:1 86:1 59:1 85:1 89:1 8:4 9:3 30:1 10:1 87:1 15:4 13:4 14:3 17:2 69:2 51:1 88:1 70:1 19:1 21:3 20:3 22:2
+k	Fennel	BLK 82	BLK	82	Supporter	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	141	Michail Fountoulis	Festival Lead	26367	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	143:4 144:4 185:1 146:4 147:3 148:1 149:1 152:1 153:1 85:1 8:4 9:2 154:2 192:1 107:1 138:1 248:1 13:4 108:4 14:4 51:1 17:1 116:2 156:2 157:4 41:5
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	142	Juri Pavlik	Raging Bolt Ogerpon	26368	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	71:4 25:3 59:3 72:3 61:2 60:1 188:1 68:1 75:1 10:4 8:2 9:2 76:2 77:1 106:1 15:4 78:2 17:2 79:1 205:1 51:1 70:3 41:9 53:3 80:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	143	Ryan Edney	Cynthia's Garchomp	26369	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	42:4 43:4 44:3 45:3 46:3 7:1 47:1 8:4 9:4 242:2 63:2 28:2 13:4 49:3 14:3 17:2 50:2 52:3 88:2 53:4 40:3 243:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	144	Tobias Niedziella	Cynthia's Garchomp	26370	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	42:4 43:4 44:3 45:4 46:4 47:1 7:1 9:4 8:3 63:2 28:2 242:1 14:4 13:3 49:3 69:2 50:2 167:1 17:1 52:3 88:1 53:4 40:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	145	Kieran Rowe	Ogerpon Meganium	26371	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	71:4 101:2 102:2 103:2 98:2 99:2 100:2 104:1 105:1 60:1 59:1 8:4 87:2 9:2 63:1 106:1 107:1 108:4 15:3 14:3 140:1 78:1 17:1 36:4 41:12
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	146	Aleksander Zieliński	Grimmsnarl Froslass	26372	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	109:4 110:2 111:3 6:4 112:2 113:2 115:1 7:1 27:4 8:4 9:3 48:2 14:4 69:3 13:3 17:2 51:1 78:1 116:1 117:4 22:9
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	147	Brandon Baughn	Lucario Hariyama	26373	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	158:4 159:3 160:3 162:2 163:2 161:2 59:1 8:4 9:2 63:2 64:1 15:4 50:4 49:4 14:4 33:2 116:1 155:1 166:2 53:10 40:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	148	Hiroshi Takeda	Crustle	26374	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	23:4 24:3 25:2 26:1 9:4 8:4 27:4 28:2 31:1 30:1 29:1 10:1 77:1 32:4 16:4 15:3 13:2 33:1 18:1 97:1 35:1 37:4 38:4 39:2 53:2 41:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	149	Lennart Timmers	Crustle	26375	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	23:4 24:3 25:3 26:1 8:4 27:4 9:4 28:2 29:1 30:1 92:1 93:1 16:4 32:4 13:2 33:1 15:1 14:1 18:1 81:1 35:1 97:1 38:4 37:4 39:3 40:2 41:1
+k	Chi-Yu	TWM 39	TWM	39	Basic	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	150	Eryk Wierzejski	Dragapult Blaziken	26376	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 82:2 83:1 84:2 6:2 7:2 86:1 249:1 85:1 59:1 60:1 8:4 9:3 63:1 10:1 27:1 13:4 15:4 14:3 17:2 69:2 51:1 70:1 88:1 20:3 21:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	151	Marcel Karls	Dragapult	26377	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 6:2 7:2 115:1 85:1 90:1 86:1 59:1 60:1 74:1 8:4 9:3 11:2 10:2 184:1 27:1 13:4 15:4 14:3 17:2 51:1 70:2 19:1 22:3 20:3 21:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	152	Tymoteusz Dziedzic	Dragapult	26378	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 6:2 85:1 60:1 59:1 90:1 61:1 86:1 8:4 9:3 10:2 27:1 63:1 184:1 30:1 15:4 14:4 13:4 17:2 51:1 88:1 19:1 20:4 21:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	153	Joel Pires	Dragapult Dusknoir	26379	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 54:2 55:2 56:1 7:2 59:2 6:1 60:1 8:4 9:3 10:2 184:1 87:1 13:4 14:4 15:4 69:2 17:2 51:1 118:1 19:1 21:3 20:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	154	Baran Güntekin	Cynthia's Garchomp	26380	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	42:4 43:4 44:3 45:4 46:3 47:1 8:4 9:4 28:4 48:1 49:4 14:4 13:4 17:2 50:2 52:4 40:4 53:3 243:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	155	Patrick Breen	Rocket's Mewtwo	26381	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	194:4 195:4 196:2 176:2 197:2 230:1 86:1 59:1 8:3 177:3 179:3 180:2 178:1 27:1 181:4 15:4 17:2 140:1 14:1 78:1 231:1 127:2 156:1 35:2 41:5 183:4 20:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	157	Merlin Bresinski	Dragapult Dudunsparce	26382	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 3:2 4:2 5:1 6:2 59:1 60:1 7:1 86:1 90:1 8:4 10:3 9:3 14:4 13:4 17:3 15:3 51:1 19:3 20:4 21:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	159	Emanuel Renato Stan	Festival Lead	26383	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	145:4 147:3 143:4 144:3 185:1 148:2 149:1 152:1 153:1 85:1 8:4 9:2 154:1 87:1 63:1 138:1 107:1 108:4 14:4 13:4 167:1 125:1 17:1 116:2 156:2 157:4 41:5
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	160	Jaakko Karjalainen	Crustle	26384	6	2	5	papier		2026-12-26T18:23:15.095312+00:00	23:4 24:4 25:2 26:2 8:4 9:4 27:4 29:2 28:2 16:4 32:4 14:2 238:2 15:1 13:1 18:1 96:1 35:1 38:4 37:4 39:2 66:2 40:2 41:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	161	Alexander Nazemi	N's Zoroark	26385	6	2	5	papier		2026-12-26T18:23:15.095312+00:00	131:4 132:4 6:2 135:2 133:1 134:1 7:1 225:1 60:1 74:1 114:1 8:4 9:4 76:2 30:2 227:2 138:1 13:4 14:3 17:2 139:2 167:1 15:1 141:2 142:2 88:1 22:8
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	162	Leonardo Rubbano	Okidogi Barbaracle	26386	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	160:3 200:3 201:2 202:2 161:2 90:1 203:1 6:1 122:1 8:4 92:3 9:3 204:2 49:4 14:4 17:2 205:1 16:1 116:3 128:3 53:8 190:4 67:1 22:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	163	Alex Stephenson	Cynthia's Garchomp	26387	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	42:4 43:4 44:3 45:4 46:3 47:1 235:1 8:4 9:4 28:2 27:1 13:4 14:4 49:4 50:2 16:1 51:1 52:4 53:5 40:4
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	164	Nicolai Stiborg	Dragapult	26388	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 59:2 6:2 62:1 60:1 85:1 86:1 90:1 61:1 7:1 89:1 8:4 9:3 10:2 184:1 63:1 13:4 14:4 15:4 17:2 51:1 70:2 21:3 22:3 20:3
+k	Marill	ASC 83	ASC	83	Basic	No	seite
+k	Azumarill	SSP 74	SSP	74	Stage 1	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	165	Stanislaus Dusek	Dragapult	26389	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 250:2 251:2 59:2 73:1 7:1 86:1 61:1 85:1 60:1 6:1 8:4 9:3 10:2 63:1 14:4 13:4 15:4 17:2 51:1 70:3 20:4 21:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	166	Sebastian Uziuk	Rocket's Honchkrow	26390	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	172:4 173:3 174:2 175:2 176:2 197:1 178:4 177:4 179:4 27:4 180:4 14:4 181:4 168:3 17:3 182:1 35:3 183:4 66:4
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	167	Antoni Miara	Dragapult Blaziken	26391	7	4	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 82:2 83:1 84:2 6:2 59:1 60:1 86:1 7:1 249:1 8:4 9:3 10:1 87:1 13:4 15:4 14:3 69:3 17:2 51:1 19:1 118:1 88:1 21:4 20:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	168	Paolo Cantile	Okidogi Barbaracle	26392	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	200:3 201:2 202:2 160:2 161:2 203:1 90:1 6:1 26:1 8:4 9:3 204:2 77:2 92:1 14:4 49:4 17:2 16:2 205:1 33:1 116:1 156:1 128:3 53:8 190:4 67:1 22:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	245	Gerardo Megaro	Okidogi Barbaracle	26392	5	5	3	papier		2026-12-26T18:23:15.095312+00:00	200:3 201:2 202:2 160:2 161:2 203:1 90:1 6:1 26:1 8:4 9:3 204:2 77:2 92:1 14:4 49:4 17:2 16:2 205:1 33:1 116:1 156:1 128:3 53:8 190:4 67:1 22:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	169	Ali Marcel Yildiz	Basic Box	26393	6	3	4	papier		2026-12-26T18:23:15.095312+00:00	71:4 25:2 59:2 215:1 60:1 73:1 86:1 61:1 68:1 8:3 9:2 246:2 77:1 106:1 78:4 108:4 15:4 199:3 17:2 51:1 70:2 41:13 190:4
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	170	Linda Dytrychová	Clefairy Ogerpon	26394	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	71:3 25:3 86:3 61:2 59:2 60:1 68:1 188:1 73:1 9:3 8:3 10:2 138:1 246:1 76:1 63:1 30:1 78:4 15:3 17:2 51:1 193:2 70:4 41:7 20:3 129:3 65:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	171	Stella Drahovska	Cynthia's Garchomp	26395	6	3	4	papier		2026-12-26T18:23:15.095312+00:00	45:4 46:4 42:4 43:4 44:3 47:1 235:1 9:4 8:4 27:1 48:1 28:1 13:4 14:4 49:4 16:1 51:1 50:1 52:4 36:1 53:4 40:4
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	172	Max Theeuwen	Mega Absol Box	26396	6	3	4	papier		2026-12-26T18:23:15.095312+00:00	241:2 6:2 25:2 71:2 59:2 73:1 60:1 115:1 86:1 62:1 61:1 68:1 74:1 90:1 9:3 10:3 76:2 30:1 63:1 8:1 11:1 77:1 78:4 15:4 17:2 51:1 70:3 22:5 41:4 20:2 65:1 21:1 190:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	173	Mustafa Tobah	Cynthia's Garchomp	26397	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	42:4 43:4 44:3 45:4 46:3 47:1 8:4 9:4 28:2 242:2 13:4 14:4 49:3 50:2 16:2 17:1 52:4 36:1 40:4 53:3 243:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	174	Francisco Ginés Cerdán Sánchez	Festival Lead	26398	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	146:4 147:4 143:4 144:4 185:1 148:1 149:1 123:1 85:1 7:1 8:4 154:2 9:2 138:1 107:1 108:4 14:4 13:4 17:2 33:1 156:2 116:1 155:1 157:4 41:5
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	175	Harvey Scheinman	N's Zoroark	26399	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	131:4 132:4 135:2 6:2 136:1 137:1 115:1 114:1 74:1 60:1 8:4 76:3 9:3 63:2 227:1 138:1 13:4 14:3 139:3 15:2 17:2 140:1 141:2 142:2 88:1 22:8
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	176	Edmund Mazur	Mega Absol Box	26400	6	3	4	papier		2026-12-26T18:23:15.095312+00:00	240:2 105:2 241:2 71:2 6:2 171:2 188:1 61:1 215:1 86:1 25:1 59:1 60:1 8:4 10:3 9:2 63:1 76:1 11:1 78:4 15:4 17:2 14:2 51:1 189:1 231:1 70:3 22:5 41:4 20:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	177	Keano Behaeghe	Cynthia's Garchomp	26401	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	42:4 43:4 44:3 45:4 46:3 47:1 8:4 9:4 28:2 27:1 14:4 13:4 49:4 50:2 33:1 51:1 16:1 52:4 53:5 40:4
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	180	Dimitrios Chaniotis	Rocket's Mewtwo	26402	6	3	4	papier		2026-12-26T18:23:15.095312+00:00	194:4 195:4 176:2 196:2 197:2 86:1 230:1 177:3 179:3 8:3 178:2 180:2 27:1 15:4 181:4 17:2 108:2 78:1 13:1 155:1 156:1 35:3 41:7 183:4
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	181	Quy Duc Dao	Dragapult	26403	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 6:2 86:1 60:1 61:1 59:1 8:4 9:3 10:2 87:1 11:1 27:1 13:4 14:4 15:4 17:3 69:1 51:1 19:1 118:1 88:1 20:4 21:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	182	Nicholas Moffitt	Dragapult Dusknoir	26404	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 54:2 55:1 56:1 59:1 60:1 61:1 7:1 62:1 6:1 8:4 9:3 10:2 87:2 63:1 15:4 14:4 13:4 17:3 69:2 51:1 19:2 20:3 21:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	183	Tapio Virtanen	Dragapult	26405	5	1	7	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 6:2 7:2 85:1 90:1 115:1 74:1 60:1 61:1 86:1 59:1 8:4 9:4 10:2 63:1 15:4 14:4 13:4 17:2 18:1 70:2 20:3 21:3 22:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	198	Eemeli Reijonen	Dragapult	26405	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 6:2 7:2 85:1 90:1 115:1 74:1 60:1 61:1 86:1 59:1 8:4 9:4 10:2 63:1 15:4 14:4 13:4 17:2 18:1 70:2 20:3 21:3 22:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	184	Bartosz Lasota	Dragapult	26406	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 6:2 59:1 61:1 60:1 90:1 85:1 62:1 8:4 9:3 10:2 63:1 184:1 11:1 13:4 14:4 15:4 17:2 51:1 19:2 88:1 21:3 20:3 22:2 190:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	185	András Lukáts	Dragapult	26407	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 59:2 6:2 61:1 74:1 115:1 86:1 90:1 60:1 8:4 9:3 10:2 63:1 13:4 14:4 15:4 17:2 51:1 70:2 88:1 22:3 20:3 21:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	186	Thomas Hirzinger	Lucario Hariyama	26408	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	158:3 159:3 160:3 162:2 163:2 161:2 122:1 59:1 8:4 9:2 63:1 27:1 138:1 64:1 49:4 50:4 14:3 15:3 17:2 33:1 167:1 116:2 88:1 166:1 53:9 40:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	187	Rene Ess	Rocket's Mewtwo	26409	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	194:4 195:4 197:2 176:2 230:1 196:1 86:1 178:3 180:3 179:3 8:3 177:2 181:4 15:4 108:3 17:3 51:1 78:1 156:2 35:3 41:6 183:4
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	188	Aaron Edwards	Dragapult Blaziken	26410	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 82:2 83:1 84:2 6:2 7:1 85:1 60:1 86:1 59:1 8:4 9:3 87:2 10:1 63:1 13:4 15:4 14:3 17:2 69:2 51:1 19:1 118:1 21:4 20:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	189	Anthony Blanchard	Rocket's Mewtwo	26411	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	194:4 195:4 196:2 197:2 176:2 86:1 177:3 180:3 179:3 8:3 178:2 27:1 181:4 15:4 108:2 17:2 78:1 156:1 155:1 35:3 41:7 183:4 20:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	190	Giancarlo Granata	Tera Box	26412	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	104:3 240:1 105:4 73:2 71:2 171:2 61:1 25:1 60:1 188:1 86:1 62:1 215:1 68:1 59:1 10:4 9:2 11:2 8:1 15:4 13:2 14:2 199:2 17:2 78:2 33:1 231:1 116:1 217:1 70:2 41:4 20:2 65:1 80:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	192	Daniele del Rosso	Cynthia's Garchomp	26413	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	42:4 43:4 44:3 45:4 46:4 47:1 235:1 8:4 9:4 28:3 63:2 14:4 13:4 49:3 50:2 52:4 40:4 53:4 243:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	193	Silas Schüler	Lucario Hariyama	26414	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	158:4 159:3 162:2 163:2 160:2 161:2 59:1 122:1 8:4 9:2 63:2 77:1 64:1 14:4 49:4 50:4 15:3 33:1 17:1 116:2 155:1 166:1 53:10 40:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	194	Pavel Valouch	Festival Lead	26415	6	3	4	papier		2026-12-26T18:23:15.095312+00:00	143:4 144:3 185:1 146:2 145:2 147:3 152:1 153:1 148:1 149:1 85:1 7:1 8:4 9:2 154:1 107:1 63:1 30:1 138:1 11:1 108:4 14:4 13:4 51:1 125:1 156:2 116:2 157:4 41:5
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	195	Viktor Andersson	Dragapult	26416	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 6:2 59:2 60:1 61:1 90:1 85:1 7:1 86:1 62:1 115:1 74:1 8:4 9:4 10:2 13:4 14:4 15:4 17:2 51:1 70:2 21:3 22:3 20:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	240	Olavi Kiuru	Dragapult	26416	5	4	4	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 6:2 59:2 60:1 61:1 90:1 85:1 7:1 86:1 62:1 115:1 74:1 8:4 9:4 10:2 13:4 14:4 15:4 17:2 51:1 70:2 21:3 22:3 20:3
+k	Blaziken	DRI 42	DRI	42	Stage 2	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	196	Timotej Grabušnik	Dragapult Blaziken	26417	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 82:2 83:1 84:2 252:1 6:2 7:2 85:1 86:1 59:1 60:1 8:4 9:3 87:1 63:1 10:1 13:4 14:4 15:3 69:2 17:2 51:1 19:1 88:1 21:3 20:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	197	Francesco Dettori	Festival Lead	26418	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	143:4 144:3 185:1 145:2 146:2 147:4 148:1 149:1 152:1 153:1 85:1 123:1 122:1 8:4 9:3 154:2 107:2 138:1 13:4 108:4 14:4 17:1 156:2 116:2 157:4 41:3 67:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	199	Ben Cook	Ogerpon Meganium	26419	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	71:4 101:2 102:2 103:2 98:2 99:2 100:2 59:2 60:1 7:1 8:4 9:2 87:2 106:1 107:1 63:1 15:4 108:4 14:2 78:1 17:1 51:1 36:4 41:12
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	200	Dominik Barz	Rocket's Mewtwo	26420	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	194:4 195:4 196:2 197:2 176:2 86:1 180:4 8:3 179:3 178:2 177:2 27:1 181:4 15:4 17:2 14:2 78:1 231:1 108:1 167:1 156:1 35:3 41:5 183:4 20:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	201	Filippos Lamprinos	Dragapult	26421	6	3	4	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 6:2 59:2 90:1 74:1 115:1 86:1 85:1 61:1 60:1 8:4 9:4 10:2 63:1 13:4 14:4 15:3 17:2 51:1 88:1 70:1 20:3 21:3 22:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	202	Paul Kniewasser	N's Zoroark	26422	7	5	1	papier		2026-12-26T18:23:15.095312+00:00	131:4 132:4 133:2 134:2 135:1 225:1 6:1 7:1 74:1 59:1 86:1 60:1 9:3 8:3 76:2 77:2 227:1 138:1 13:4 14:3 15:3 139:3 17:2 51:1 78:1 141:1 142:2 22:7 190:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	203	Paul Myers	Rocket's Mewtwo	26423	7	6	0	papier		2026-12-26T18:23:15.095312+00:00	194:4 195:4 176:2 196:2 197:2 86:1 179:3 177:3 180:3 8:3 178:2 27:1 181:4 15:4 14:2 17:2 108:1 78:1 156:2 155:1 35:2 41:5 183:4 20:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	204	Edwyn Mesman	Dragapult Dusknoir	26424	7	6	0	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 54:3 55:2 56:1 7:2 59:2 6:1 60:1 8:4 9:3 10:2 87:1 184:1 13:4 14:4 15:4 17:2 69:2 51:1 70:1 118:1 20:3 21:3 22:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	232	Bernard Kościk	Dragapult Dusknoir	26424	6	5	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 54:3 55:2 56:1 7:2 59:2 6:1 60:1 8:4 9:3 10:2 87:1 184:1 13:4 14:4 15:4 17:2 69:2 51:1 70:1 118:1 20:3 21:3 22:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	206	Tony Hübel	Rocket's Honchkrow	26425	6	4	3	papier		2026-12-26T18:23:15.095312+00:00	172:4 173:3 174:2 175:2 176:2 178:4 177:4 27:4 180:4 179:4 181:4 14:4 168:3 17:2 125:1 182:1 116:1 35:3 66:4 183:4
+k	Crushing Hammer	POR 71	POR	71	Item	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	207	Christopher Tong	Crustle	26426	6	4	3	papier		2026-12-26T18:23:15.095312+00:00	23:4 24:3 25:2 26:1 8:4 9:4 27:4 28:2 29:2 31:1 30:1 94:1 32:4 16:3 253:3 13:2 15:2 33:1 18:1 35:1 37:4 38:4 39:3 40:2 53:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	208	Shaon Sen	Dragapult	26427	6	4	3	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 59:2 6:2 86:1 61:1 62:1 90:1 60:1 115:1 74:1 8:4 9:4 10:2 13:4 15:4 14:4 17:2 51:1 19:2 21:3 20:3 22:3
+k	Pecharunt	SVP 149	SVP	149	Basic	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	209	Maximilian Just	Dragapult Blaziken	26428	6	4	3	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 82:2 83:1 84:2 6:2 85:1 7:1 60:1 254:1 86:1 59:1 8:4 9:3 87:2 10:1 63:1 14:4 13:4 15:3 69:2 17:2 51:1 118:1 70:1 20:3 21:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	210	Piotr Galor	Crustle	26429	6	4	3	papier		2026-12-26T18:23:15.095312+00:00	23:4 24:4 26:1 27:4 8:4 9:4 28:3 29:3 107:1 16:4 32:4 13:2 124:1 14:1 17:1 33:1 15:1 18:1 97:2 37:4 38:4 39:3 40:2 41:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	211	Michał Wróbel	Dragapult	26430	6	4	3	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 59:2 7:2 6:2 85:1 89:1 61:1 60:1 90:1 8:4 9:4 10:2 63:1 27:1 14:4 13:4 15:4 17:2 51:1 19:1 88:1 20:4 21:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	213	Clement Courbois	Rocket's Mewtwo	26431	6	5	2	papier		2026-12-26T18:23:15.095312+00:00	194:4 195:4 196:2 197:2 176:2 86:1 8:4 180:3 177:3 179:3 178:2 27:1 181:4 15:4 14:2 17:2 78:1 231:1 155:1 35:3 41:5 183:4 20:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	214	Justin Wies	Rocket's Mewtwo	26432	6	5	2	papier		2026-12-26T18:23:15.095312+00:00	194:4 195:4 196:2 176:2 197:2 86:1 8:4 177:3 180:3 179:2 178:2 27:1 181:4 15:4 14:2 17:2 108:1 78:1 156:1 155:1 35:3 41:5 183:4 20:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	215	Michal Grebenár	Dragapult Blaziken	26433	6	5	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 82:2 83:1 84:2 6:2 114:1 60:1 7:1 85:1 86:1 8:4 9:3 87:2 27:1 63:1 10:1 14:4 13:4 15:3 69:2 17:2 51:1 88:2 20:3 21:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	216	Roland Sekerija	Dragapult Blaziken	26434	6	5	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 82:2 83:1 84:2 6:2 86:1 60:1 254:1 59:1 7:1 85:1 8:4 9:3 87:2 10:1 14:4 13:4 15:4 69:2 17:2 51:1 19:1 88:1 20:3 21:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	217	Yoshifumi Seki	Ogerpon Meganium	26435	6	5	2	papier		2026-12-26T18:23:15.095312+00:00	71:4 101:2 102:2 103:2 239:2 99:2 100:2 59:2 7:1 60:1 8:4 87:2 9:2 27:1 63:1 107:1 108:4 15:4 14:2 51:1 78:1 36:4 41:13
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	218	Jessica Robinson	Cynthia's Garchomp	26436	6	5	2	papier		2026-12-26T18:23:15.095312+00:00	42:4 43:4 44:3 45:4 46:3 47:1 8:4 9:4 28:2 242:2 13:4 49:4 14:4 16:2 50:2 52:4 40:4 53:4 243:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	219	Jason Welke	Dragapult Dusknoir	26437	6	5	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 54:2 55:1 56:2 7:2 6:2 59:1 60:1 85:1 8:4 10:2 9:2 87:1 184:1 63:1 14:4 13:4 15:3 69:3 17:2 51:1 19:1 118:1 21:3 20:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	220	Nikolaj Busow	Ogerpon Meganium	26438	6	5	2	papier		2026-12-26T18:23:15.095312+00:00	71:4 104:3 105:3 239:1 98:1 245:1 100:2 171:1 60:1 8:4 9:2 87:1 106:1 107:1 11:1 14:4 108:4 13:2 78:2 205:1 51:1 69:1 15:1 199:1 17:1 70:2 36:1 41:12
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	221	Antonio De Feudis	Ogerpon Meganium	26439	6	5	2	papier		2026-12-26T18:23:15.095312+00:00	71:4 101:2 102:2 103:2 98:2 99:2 100:2 104:1 105:1 59:1 7:1 60:1 8:4 9:2 87:2 27:1 107:1 63:1 108:4 15:4 14:3 78:1 51:1 17:1 36:3 41:11
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	222	Cynthia Scholtus	Ogerpon Meganium	26440	6	5	2	papier		2026-12-26T18:23:15.095312+00:00	71:4 101:2 102:2 103:2 98:2 99:2 100:2 104:1 105:1 60:1 7:1 59:1 8:4 87:2 9:2 107:1 108:4 15:4 14:2 78:2 17:1 140:1 36:4 41:12
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	223	Matej Kermavner	Rocket's Mewtwo	26441	6	5	2	papier		2026-12-26T18:23:15.095312+00:00	194:4 195:4 197:2 176:2 196:2 86:1 179:3 180:3 177:3 8:3 178:2 27:1 181:4 15:4 108:2 167:1 78:1 125:1 17:1 156:2 35:3 41:6 183:4 20:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	224	Simone Cappeller	N's Zoroark	26442	6	5	2	papier		2026-12-26T18:23:15.095312+00:00	131:4 132:4 133:2 134:1 135:2 6:2 225:1 115:1 74:1 114:1 60:1 8:4 9:3 76:2 227:1 138:1 30:1 13:4 139:3 17:3 14:3 15:2 51:1 141:2 142:2 22:8
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	225	Viktor Fehér	Dragapult	26443	6	5	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 59:2 6:2 7:2 62:1 85:1 90:1 61:1 60:1 86:1 8:4 9:3 10:2 63:1 27:1 11:1 184:1 15:4 13:4 14:3 17:2 51:1 19:2 70:1 20:3 21:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	226	Oskar Kurek	Mega Lucario	26444	6	5	2	papier		2026-12-26T18:23:15.095312+00:00	229:4 159:3 3:3 4:2 5:1 161:2 160:2 59:1 8:4 9:3 63:2 64:2 154:1 77:1 30:1 50:4 49:3 13:3 15:3 14:2 17:1 18:1 166:2 53:9
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	227	Aziz Sabir Hadi	Rocket's Mewtwo	26445	6	5	2	papier		2026-12-26T18:23:15.095312+00:00	194:4 195:4 176:2 197:2 196:2 86:1 8:3 177:3 179:3 224:2 180:2 178:1 181:4 15:4 17:3 108:2 78:1 167:1 127:2 156:1 35:2 41:6 183:4 20:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	228	Tommaso Limongiello	Dragapult	26446	6	5	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 59:2 6:2 86:1 74:1 115:1 61:1 85:1 90:1 60:1 8:4 9:3 10:2 27:1 13:4 14:4 15:3 17:2 51:1 118:1 70:1 19:1 21:3 22:3 20:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	229	Péter Németh	Rocket's Mewtwo	26447	6	5	2	papier		2026-12-26T18:23:15.095312+00:00	194:4 195:4 176:2 196:2 197:2 244:1 86:1 247:1 178:3 180:3 179:3 177:3 8:3 181:4 15:3 108:2 17:2 78:1 155:1 156:1 35:3 41:5 183:4 20:2
+k	Rellor	DRI 24	DRI	24	Basic	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	230	Maximilian Mayr	Festival Lead	26448	6	5	2	papier		2026-12-26T18:23:15.095312+00:00	143:4 144:4 146:4 147:4 148:1 149:1 255:1 153:1 123:1 85:1 8:4 9:3 154:2 63:1 138:1 107:1 108:4 14:4 13:4 17:1 51:1 156:2 116:1 157:4 41:5
+k	Dipplin	SCR 13	SCR	13	Stage 1	No	seite
+k	Hydrapple ex	SCR 14	SCR	14	Stage 2	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	231	Julian Borrmann	Hydrapple	26449	6	5	2	papier		2026-12-26T18:23:15.095312+00:00	71:4 98:2 99:2 100:2 145:2 147:1 256:1 257:2 123:1 7:1 59:1 60:1 8:4 9:3 87:2 92:1 107:1 106:1 15:4 108:4 14:2 17:1 51:1 36:4 41:12
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	233	Jan Wandzel	Cynthia's Garchomp	26450	6	6	1	papier		2026-12-26T18:23:15.095312+00:00	42:4 43:4 44:3 45:4 46:3 47:1 7:1 8:4 9:3 63:2 242:2 28:2 13:4 49:3 14:3 50:2 17:2 15:1 16:1 52:3 53:4 40:3 243:1
+k	Froakie	TWM 56	TWM	56	Basic	No	seite
+k	Frogadier	TWM 57	TWM	57	Stage 1	No	seite
+k	Greninja ex	TWM 106	TWM	106	Stage 2	No	seite
+k	Grand Tree	SCR 136	SCR	136	Stadium	Yes	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	234	Lukas Diekmann	Greninja	26451	6	6	1	papier		2026-12-26T18:23:15.095312+00:00	258:3 259:2 260:2 112:2 170:1 54:2 55:2 56:2 59:2 60:1 61:1 7:1 8:4 9:2 29:2 28:2 154:1 15:4 13:4 14:3 69:3 17:2 261:1 166:1 65:7 66:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	235	Jasmin Kirchherr	Ogerpon Meganium	26452	6	6	1	papier		2026-12-26T18:23:15.095312+00:00	71:4 239:2 99:2 100:2 104:2 105:2 101:2 102:2 103:2 60:1 7:1 8:4 87:3 9:2 106:1 107:1 108:4 14:3 15:2 13:1 78:1 51:1 36:3 41:12
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	236	Tobias Riester	Dragapult Dusknoir	26453	6	6	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 54:2 55:1 56:1 7:1 6:1 60:1 61:1 62:1 59:1 8:4 9:3 87:2 10:2 63:1 15:4 14:4 13:4 17:3 69:2 51:1 19:2 20:4 21:3 22:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	237	Benjamin Stenzel	Dragapult Dusknoir	26454	6	6	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 54:2 55:1 56:1 7:2 85:1 6:1 86:1 60:1 59:1 8:4 9:2 63:2 10:2 184:1 15:4 13:4 14:4 17:2 69:2 51:1 118:1 88:1 21:3 20:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	238	Lillie Palmius	Dragapult	26455	6	6	1	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 6:2 60:1 61:1 85:1 62:1 90:1 115:1 59:1 8:4 9:4 10:2 87:1 154:1 13:4 15:4 14:3 17:3 51:1 88:2 20:3 21:3 22:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	239	Adam Kamiński	Lucario Hariyama	26456	6	6	1	papier		2026-12-26T18:23:15.095312+00:00	158:4 159:3 160:3 162:2 163:2 161:2 59:1 8:4 63:3 9:2 64:1 138:1 14:4 49:4 15:4 50:4 17:1 140:1 116:2 166:1 53:9 40:2
+k	Slowpoke	SCR 57	SCR	57	Basic	No	seite
+k	Slowking	SCR 58	SCR	58	Stage 1	No	seite
+k	Kyurem	SFA 47	SFA	47	Basic	No	seite
+k	Smoochum	SSP 75	SSP	75	Basic	No	seite
+k	Conkeldurr	TWM 105	TWM	105	Stage 2	No	seite
+k	Spectrier	ASC 98	ASC	98	Basic	No	seite
+k	Haxorus	BLK 70	BLK	70	Stage 2	No	seite
+k	Annihilape	SSP 100	SSP	100	Stage 2	No	seite
+k	Zoroark	WHT 62	WHT	62	Stage 1	No	seite
+k	Academy at Night	SFA 54	SFA	54	Stadium	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	241	Jakob Wagner	Slowking	26457	6	6	1	papier		2026-12-26T18:23:15.095312+00:00	262:4 263:3 61:2 264:2 265:1 59:1 85:1 266:1 60:1 267:1 268:1 269:1 86:1 270:1 8:4 29:2 28:2 77:1 9:1 242:1 17:4 14:4 15:3 187:3 51:1 271:4 20:5 129:4
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	242	Fayez Bakr	Okidogi Barbaracle	26458	6	6	1	papier		2026-12-26T18:23:15.095312+00:00	200:3 160:3 201:2 202:2 161:2 26:1 203:1 90:1 6:1 8:4 92:3 9:3 204:2 63:1 14:4 49:4 17:2 205:1 33:1 16:1 116:2 128:2 53:9 190:4 67:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	243	Chris Mastromarino	Festival Lead	26459	6	6	1	papier		2026-12-26T18:23:15.095312+00:00	143:4 144:4 146:4 147:4 148:1 149:1 152:1 153:1 85:1 8:4 154:2 9:2 107:1 138:1 11:1 108:4 13:4 14:4 125:1 17:1 33:1 51:1 156:2 116:1 157:4 41:5
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	244	Vanessa Butschle	Rocket's Mewtwo	26460	6	6	1	papier		2026-12-26T18:23:15.095312+00:00	194:4 195:4 197:2 196:2 176:2 86:1 180:4 177:3 179:3 8:3 178:2 27:1 181:4 15:4 17:2 108:2 78:1 155:1 156:1 35:3 41:7 183:4
+k	Mega Signal	MEG 121	MEG	121	Item	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	246	Dominique Mann	Starmie Froslass	26461	5	5	3	papier		2026-12-26T18:23:15.095312+00:00	112:4 113:3 170:1 57:3 58:2 6:3 60:1 114:1 85:1 59:1 8:4 28:3 10:2 9:2 64:1 13:4 14:3 16:3 17:2 15:2 272:1 116:2 19:2 22:3 65:3 66:2 67:1
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	248	Simone Torrente	Dragapult Blaziken	26462	5	5	3	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:2 82:2 83:1 84:2 7:2 6:2 59:1 86:1 85:1 60:1 8:4 9:3 10:2 87:1 63:1 13:4 15:4 14:4 69:2 51:1 17:1 19:1 88:1 21:3 20:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	249	Juan Camilo Osorio	Dragapult	26463	5	6	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 6:2 59:2 85:1 115:1 61:1 60:1 86:1 8:4 9:3 10:2 184:1 27:1 13:4 14:4 15:4 17:2 51:1 19:2 70:1 21:3 20:3 22:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	250	Quentin Maternat	Alakazam Dudunsparce	26464	5	6	2	papier		2026-12-26T18:23:15.095312+00:00	119:4 120:4 121:3 3:3 4:3 122:1 123:1 85:1 60:1 28:4 87:3 9:3 107:1 13:4 14:4 69:3 187:2 124:2 17:1 125:1 127:2 128:3 20:3 129:2 130:1
+k	Dedenne	SSP 87	SSP	87	Basic	No	seite
+k	Meddling Memo	SSP 181	SSP	181	Item	No	seite
+k	Gravity Gemstone	SCR 137	SCR	137	Tool	No	seite
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	251	Riccardo Ceccolini	N's Zoroark	26465	5	4	2	papier		2026-12-26T18:23:15.095312+00:00	131:4 132:4 6:2 114:1 60:1 135:1 90:1 225:1 273:1 8:4 9:4 76:2 30:2 13:4 253:4 17:3 14:2 139:2 140:1 274:1 116:2 275:1 88:2 96:1 22:7 21:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	252	Jake Haslam	Dragapult	26466	5	3	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 6:2 7:2 59:2 74:1 60:1 86:1 85:1 115:1 90:1 8:4 9:3 10:2 63:1 13:4 14:4 15:4 17:2 51:1 88:1 19:1 70:1 21:3 22:3 20:3
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	253	Anabel Funk	Dragapult	26467	5	6	2	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:4 2:3 7:2 6:2 59:2 90:1 68:1 62:1 60:1 61:1 8:4 9:3 10:2 11:2 13:4 14:4 15:4 69:2 17:2 51:1 70:1 19:1 21:3 20:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	254	Rasmus Mejldal	Dragapult Blaziken	26468	4	5	4	papier		2026-12-26T18:23:15.095312+00:00	0:4 1:3 2:2 82:3 83:2 84:2 252:1 6:2 85:1 59:1 86:1 7:1 60:1 8:4 9:3 87:1 10:1 13:4 15:4 14:3 69:2 17:2 51:1 19:1 88:1 21:4 20:3 22:2
+d	0062	539	Regional Prague – Limitless	2026-04-25	TEF-POR	255	Ivan Al Faisal	Cynthia's Garchomp	26469	5	7	1	papier		2026-12-26T18:23:15.095312+00:00	42:4 43:4 44:3 45:3 46:3 47:1 8:4 63:3 9:3 28:2 13:4 49:4 14:4 50:3 17:2 52:3 88:1 128:1 53:4 40:3 243:1
+E	6461

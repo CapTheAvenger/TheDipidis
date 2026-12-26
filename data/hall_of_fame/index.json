@@ -1,5 +1,5 @@
 {
- "erzeugt_am": "2026-12-26T16:21:52.201Z",
+ "erzeugt_am": "2026-12-26T19:18:45.419Z",
  "quelle": "tournament_decklists_per_player_* (quelle=papier)",
  "metas": [
   {
@@ -37,10 +37,26 @@
   {
    "meta": "TEF-POR",
    "datei": "TEF-POR.json",
-   "turniere": 2,
-   "von": "2026-05-16",
-   "bis": "2026-05-23",
-   "listen": 483
+   "turniere": 7,
+   "von": "2026-04-25",
+   "bis": "2026-05-29",
+   "listen": 1924
+  },
+  {
+   "meta": "SVI-ASC",
+   "datei": "SVI-ASC.json",
+   "turniere": 7,
+   "von": "2026-03-07",
+   "bis": "2026-04-04",
+   "listen": 1771
+  },
+  {
+   "meta": "SVI-PFL",
+   "datei": "SVI-PFL.json",
+   "turniere": 9,
+   "von": "2025-11-29",
+   "bis": "2026-02-28",
+   "listen": 3090
   },
   {
    "meta": "SVI-MEG",

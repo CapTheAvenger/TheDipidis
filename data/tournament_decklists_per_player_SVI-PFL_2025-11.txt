@@ -1,0 +1,739 @@
+#decklisten-kompakt 1
+S	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	card_name	card_identifier	set_code	set_number	count	type	is_ace_spec	quelle	spielerzahl	druck_quelle	scraped_at
+K	card_name	card_identifier	set_code	set_number	type	is_ace_spec	druck_quelle
+D	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	quelle	spielerzahl	scraped_at
+k	Charmander	PAF 7	PAF	7	Basic	No	seite
+k	Charmander	PFL 11	PFL	11	Basic	No	seite
+k	Charmeleon	PFL 12	PFL	12	Stage 1	No	seite
+k	Charizard ex	OBF 125	OBF	125	Stage 2	No	seite
+k	Hoothoot	SCR 114	SCR	114	Basic	No	seite
+k	Noctowl	SCR 115	SCR	115	Stage 1	No	seite
+k	Pidgey	MEW 16	MEW	16	Basic	No	seite
+k	Pidgey	OBF 162	OBF	162	Basic	No	seite
+k	Pidgeot ex	OBF 164	OBF	164	Stage 2	No	seite
+k	Duskull	PRE 35	PRE	35	Basic	No	seite
+k	Dusclops	PRE 36	PRE	36	Stage 1	No	seite
+k	Dusknoir	PRE 37	PRE	37	Stage 2	No	seite
+k	Terapagos ex	SCR 128	SCR	128	Basic	No	seite
+k	Fan Rotom	SCR 118	SCR	118	Basic	No	seite
+k	Fezandipiti ex	SFA 38	SFA	38	Basic	No	seite
+k	Klefki	SVI 96	SVI	96	Basic	No	seite
+k	Dawn	PFL 87	PFL	87	Supporter	No	seite
+k	Iono	PAL 185	PAL	185	Supporter	No	seite
+k	Boss's Orders	MEG 114	MEG	114	Supporter	No	seite
+k	Briar	SCR 132	SCR	132	Supporter	No	seite
+k	Buddy-Buddy Poffin	TEF 144	TEF	144	Item	No	seite
+k	Nest Ball	SVI 181	SVI	181	Item	No	seite
+k	Rare Candy	MEG 125	MEG	125	Item	No	seite
+k	Ultra Ball	MEG 131	MEG	131	Item	No	seite
+k	Super Rod	PAL 188	PAL	188	Item	No	seite
+k	Night Stretcher	SFA 61	SFA	61	Item	No	seite
+k	Prime Catcher	TEF 157	TEF	157	Item	Yes	seite
+k	Area Zero Underdepths	SCR 131	SCR	131	Stadium	No	seite
+k	Fire Energy	MEE 10	MEE	10	Basic Energy	No	seite
+k	Jet Energy	PAL 190	PAL	190	Special Energy	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	1	Nicolai Stiborg	Charizard Noctowl	22011				papier		2026-12-26T17:43:46.503755+00:00	0:2 1:1 2:1 3:2 4:3 5:3 6:1 7:1 8:2 9:2 10:1 11:1 12:2 13:2 14:1 15:1 16:4 17:2 18:2 19:1 20:4 21:4 22:4 23:1 24:1 25:1 26:1 27:2 28:5 29:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	103	Rone Nielsen	Charizard Noctowl	22011				papier		2026-12-26T17:43:46.503755+00:00	0:2 1:1 2:1 3:2 4:3 5:3 6:1 7:1 8:2 9:2 10:1 11:1 12:2 13:2 14:1 15:1 16:4 17:2 18:2 19:1 20:4 21:4 22:4 23:1 24:1 25:1 26:1 27:2 28:5 29:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	128	Jesper Eriksen	Charizard Noctowl	22011				papier		2026-12-26T17:43:46.503755+00:00	0:2 1:1 2:1 3:2 4:3 5:3 6:1 7:1 8:2 9:2 10:1 11:1 12:2 13:2 14:1 15:1 16:4 17:2 18:2 19:1 20:4 21:4 22:4 23:1 24:1 25:1 26:1 27:2 28:5 29:2
+k	Dreepy	TWM 128	TWM	128	Basic	No	seite
+k	Drakloak	TWM 129	TWM	129	Stage 1	No	seite
+k	Dragapult ex	TWM 130	TWM	130	Stage 2	No	seite
+k	Budew	PRE 4	PRE	4	Basic	No	seite
+k	Bloodmoon Ursaluna ex	TWM 141	TWM	141	Basic	No	seite
+k	Latias ex	SSP 76	SSP	76	Basic	No	seite
+k	Munkidori	TWM 95	TWM	95	Basic	No	seite
+k	Hawlucha	SVI 118	SVI	118	Basic	No	seite
+k	Lillie's Determination	MEG 119	MEG	119	Supporter	No	seite
+k	Hilda	WHT 84	WHT	84	Supporter	No	seite
+k	Professor Turo's Scenario	PAR 171	PAR	171	Supporter	No	seite
+k	Counter Catcher	PAR 160	PAR	160	Item	No	seite
+k	Jamming Tower	TWM 153	TWM	153	Stadium	No	seite
+k	Luminous Energy	PAL 191	PAL	191	Special Energy	No	seite
+k	Psychic Energy	MEE 13	MEE	13	Basic Energy	No	seite
+k	Neo Upper Energy	TEF 162	TEF	162	Special Energy	Yes	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	2	Aleksander Rutowicz	Dragapult Dusknoir	20664				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 34:1 14:1 35:1 36:1 37:1 38:4 17:4 18:3 39:2 40:1 20:4 23:4 41:3 25:2 21:1 42:2 43:3 44:2 28:1 45:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	8	Paolo Camus	Dragapult Dusknoir	20664				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 34:1 14:1 35:1 36:1 37:1 38:4 17:4 18:3 39:2 40:1 20:4 23:4 41:3 25:2 21:1 42:2 43:3 44:2 28:1 45:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	83	Julius Mo Krag	Dragapult Dusknoir	20664				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 34:1 14:1 35:1 36:1 37:1 38:4 17:4 18:3 39:2 40:1 20:4 23:4 41:3 25:2 21:1 42:2 43:3 44:2 28:1 45:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	87	Henry Brand	Dragapult Dusknoir	20664				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 34:1 14:1 35:1 36:1 37:1 38:4 17:4 18:3 39:2 40:1 20:4 23:4 41:3 25:2 21:1 42:2 43:3 44:2 28:1 45:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	249	Zakaria Erraji	Dragapult Dusknoir	20664				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 34:1 14:1 35:1 36:1 37:1 38:4 17:4 18:3 39:2 40:1 20:4 23:4 41:3 25:2 21:1 42:2 43:3 44:2 28:1 45:1
+k	Gimmighoul	SSP 97	SSP	97	Basic	No	seite
+k	Gholdengo ex	PAR 139	PAR	139	Stage 1	No	seite
+k	Solrock	MEG 75	MEG	75	Basic	No	seite
+k	Lunatone	MEG 74	MEG	74	Basic	No	seite
+k	Genesect ex	BLK 67	BLK	67	Basic	No	seite
+k	Arven	OBF 186	OBF	186	Supporter	No	seite
+k	Lana's Aid	TWM 155	TWM	155	Supporter	No	seite
+k	Superior Energy Retrieval	PAL 189	PAL	189	Item	No	seite
+k	Fighting Gong	MEG 116	MEG	116	Item	No	seite
+k	Earthen Vessel	PAR 163	PAR	163	Item	No	seite
+k	Premium Power Pro	MEG 124	MEG	124	Item	No	seite
+k	Air Balloon	BLK 79	BLK	79	Tool	No	seite
+k	Vitality Band	SVI 197	SVI	197	Tool	No	seite
+k	Artazon	PAL 171	PAL	171	Stadium	No	seite
+k	Fighting Energy	MEE 14	MEE	14	Basic Energy	No	seite
+k	Metal Energy	MEE 16	MEE	16	Basic Energy	No	seite
+k	Darkness Energy	MEE 15	MEE	15	Basic Energy	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	3	Uffe Axelsen	Gholdengo Lunatone	22012				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 50:1 14:1 36:1 51:4 18:3 40:2 52:1 53:4 21:4 54:4 55:3 24:1 20:1 56:1 26:1 57:2 58:1 59:2 60:7 61:3 62:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	181	Christian Fontenot	Gholdengo Lunatone	22012				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 50:1 14:1 36:1 51:4 18:3 40:2 52:1 53:4 21:4 54:4 55:3 24:1 20:1 56:1 26:1 57:2 58:1 59:2 60:7 61:3 62:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	194	Daniel Veres	Gholdengo Lunatone	22012				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 50:1 14:1 36:1 51:4 18:3 40:2 52:1 53:4 21:4 54:4 55:3 24:1 20:1 56:1 26:1 57:2 58:1 59:2 60:7 61:3 62:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	4	Christian D'Onofrio	Dragapult Dusknoir	22013				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:1 11:1 33:2 35:1 34:1 37:1 14:1 36:1 38:4 17:4 18:2 39:2 40:1 16:1 20:4 23:4 41:3 25:2 22:2 42:2 43:3 44:2 45:1 28:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	106	Stefano Da Silva Fontinha Coelho	Dragapult Dusknoir	22013				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:1 11:1 33:2 35:1 34:1 37:1 14:1 36:1 38:4 17:4 18:2 39:2 40:1 16:1 20:4 23:4 41:3 25:2 22:2 42:2 43:3 44:2 45:1 28:1
+k	Charmeleon	MEW 5	MEW	5	Stage 1	No	seite
+k	Pidgeotto	OBF 163	OBF	163	Stage 1	No	seite
+k	Chi-Yu	PAR 29	PAR	29	Basic	No	seite
+k	Tatsugiri	TWM 131	TWM	131	Basic	No	seite
+k	Secret Box	TWM 163	TWM	163	Item	Yes	seite
+k	Technical Machine: Evolution	PAR 178	PAR	178	Tool	No	seite
+k	Defiance Band	SVI 169	SVI	169	Tool	No	seite
+k	Mesagoza	SVI 178	SVI	178	Stadium	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	5	Öjvind Svinhufvud	Charizard Pidgeot	22014				papier		2026-12-26T17:43:46.503755+00:00	0:2 1:1 2:1 63:1 3:2 6:2 64:1 8:2 9:2 10:1 11:1 65:1 14:1 15:1 66:1 38:4 51:2 17:2 18:2 40:1 19:1 20:4 23:4 22:3 41:2 24:2 67:1 68:2 69:1 70:1 59:1 28:5 29:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	11	Hermanni Hietalahti	Charizard Pidgeot	22014				papier		2026-12-26T17:43:46.503755+00:00	0:2 1:1 2:1 63:1 3:2 6:2 64:1 8:2 9:2 10:1 11:1 65:1 14:1 15:1 66:1 38:4 51:2 17:2 18:2 40:1 19:1 20:4 23:4 22:3 41:2 24:2 67:1 68:2 69:1 70:1 59:1 28:5 29:2
+k	Gimmighoul	PAR 87	PAR	87	Basic	No	seite
+k	Mega Mawile ex	MEG 94	MEG	94	Basic	No	seite
+k	Picnic Basket	SVI 184	SVI	184	Item	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	6	Daniel Magda	Gholdengo Lunatone	22015				papier		2026-12-26T17:43:46.503755+00:00	46:3 71:1 47:4 48:2 49:2 50:1 14:1 72:1 51:4 18:4 40:2 53:4 21:4 20:3 55:3 54:3 67:1 25:1 73:1 57:2 58:1 59:1 60:7 61:4
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	15	Miloslav Posledni	Gholdengo Lunatone	22015				papier		2026-12-26T17:43:46.503755+00:00	46:3 71:1 47:4 48:2 49:2 50:1 14:1 72:1 51:4 18:4 40:2 53:4 21:4 20:3 55:3 54:3 67:1 25:1 73:1 57:2 58:1 59:1 60:7 61:4
+k	Levincia	JTG 150	JTG	150	Stadium	No	seite
+k	Lightning Energy	MEE 12	MEE	12	Basic Energy	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	7	Drew Stephenson	Gholdengo Lunatone	22016				papier		2026-12-26T17:43:46.503755+00:00	46:3 71:1 47:3 49:2 48:2 72:1 50:1 14:1 18:4 51:4 40:2 21:4 53:4 54:3 55:3 20:3 67:1 73:1 25:1 57:2 58:1 59:1 74:1 60:6 61:3 75:2
+k	Gimmighoul	PAR 88	PAR	88	Basic	No	seite
+k	Joltik	SCR 50	SCR	50	Basic	No	seite
+k	Galvantula	SFA 2	SFA	2	Stage 1	No	seite
+k	Galvantula ex	SCR 51	SCR	51	Stage 1	No	seite
+k	Iron Hands ex	PAR 70	PAR	70	Basic	No	seite
+k	Pikachu ex	SSP 57	SSP	57	Basic	No	seite
+k	Miraidon ex	SVI 81	SVI	81	Basic	No	seite
+k	Brock's Scouting	JTG 146	JTG	146	Supporter	No	seite
+k	Penny	SVI 183	SVI	183	Supporter	No	seite
+k	Team Rocket's Petrel	DRI 176	DRI	176	Supporter	No	seite
+k	Pokégear 3.0	SVI 186	SVI	186	Item	No	seite
+k	Precious Trolley	SSP 185	SSP	185	Item	Yes	seite
+k	Bravery Charm	PAL 173	PAL	173	Tool	No	seite
+k	Grass Energy	MEE 9	MEE	9	Basic Energy	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	9	Silas Schüler	Gholdengo Joltik Box	22017				papier		2026-12-26T17:43:46.503755+00:00	46:2 76:1 47:3 77:2 78:1 79:1 80:2 50:1 81:1 82:1 14:1 35:1 34:1 18:4 51:4 83:3 84:1 85:1 86:4 53:3 55:2 21:1 73:1 25:1 87:1 57:2 88:1 74:2 89:4 75:4 61:3
+k	Ralts	MEG 58	MEG	58	Basic	No	seite
+k	Kirlia	MEG 59	MEG	59	Stage 1	No	seite
+k	Gardevoir ex	SVI 86	SVI	86	Stage 2	No	seite
+k	Frillish	WHT 44	WHT	44	Basic	No	seite
+k	Jellicent ex	WHT 45	WHT	45	Stage 1	No	seite
+k	Mega Diancie ex	PFL 41	PFL	41	Basic	No	seite
+k	Lillie's Clefairy ex	JTG 56	JTG	56	Basic	No	seite
+k	Mew ex	MEW 151	MEW	151	Basic	No	seite
+k	Scream Tail	PAR 86	PAR	86	Basic	No	seite
+k	Mystery Garden	MEG 122	MEG	122	Stadium	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	10	Kim Pobega	Gardevoir Jellicent	22018				papier		2026-12-26T17:43:46.503755+00:00	36:3 90:2 91:1 92:2 93:2 94:2 95:1 35:1 14:1 96:1 97:1 98:1 17:4 38:4 40:1 23:4 22:3 55:3 21:2 41:2 25:2 24:1 67:1 88:2 59:2 99:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	154	Filippo Colamorea	Gardevoir Jellicent	22018				papier		2026-12-26T17:43:46.503755+00:00	36:3 90:2 91:1 92:2 93:2 94:2 95:1 35:1 14:1 96:1 97:1 98:1 17:4 38:4 40:1 23:4 22:3 55:3 21:2 41:2 25:2 24:1 67:1 88:2 59:2 99:1 44:7 62:3
+k	Technical Machine: Turbo Energize	PAR 179	PAR	179	Tool	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	12	Rune Heiremans	Gardevoir Jellicent	22019				papier		2026-12-26T17:43:46.503755+00:00	36:3 90:2 91:1 92:2 93:2 94:1 98:1 35:1 14:1 97:1 96:1 95:1 38:4 17:4 40:1 51:1 23:4 21:3 55:3 22:3 25:2 41:2 24:1 67:1 88:1 100:1 59:1 99:1 44:7 62:3
+k	Hop's Cramorant	JTG 138	JTG	138	Basic	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	13	Tamao Takeda	Gholdengo Lunatone	22020				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 50:1 101:1 14:1 51:4 18:4 40:2 52:1 54:4 53:4 55:3 21:3 20:2 24:1 26:1 73:1 57:2 58:1 59:1 60:8 61:3
+k	Buneary	PFL 83	PFL	83	Basic	No	seite
+k	Mega Lopunny ex	PFL 84	PFL	84	Stage 1	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	14	Owyn Kamerman	Gholdengo Lunatone	22021				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 102:1 103:1 14:1 50:1 101:1 51:4 18:3 40:2 53:4 21:4 54:3 55:3 20:1 73:1 24:1 26:1 57:2 68:1 59:2 60:8 61:3
+k	Technical Machine: Devolution	PAR 177	PAR	177	Tool	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	16	Shoichi Saito	Gardevoir Jellicent	22022				papier		2026-12-26T17:43:46.503755+00:00	36:3 93:2 94:2 90:2 91:1 92:2 96:1 98:1 97:1 14:1 95:1 35:1 38:4 17:4 51:1 40:1 23:4 55:3 21:3 22:3 25:2 41:1 67:1 24:1 104:1 88:1 59:1 99:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	132	Thomas Becker	Gardevoir Jellicent	22022				papier		2026-12-26T17:43:46.503755+00:00	36:3 93:2 94:2 90:2 91:1 92:2 96:1 98:1 97:1 14:1 95:1 35:1 38:4 17:4 51:1 40:1 23:4 55:3 21:3 22:3 25:2 41:1 67:1 24:1 104:1 88:1 59:1 99:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	218	Tarik Ermis	Gardevoir Jellicent	22022				papier		2026-12-26T17:43:46.503755+00:00	36:3 93:2 94:2 90:2 91:1 92:2 96:1 98:1 97:1 14:1 95:1 35:1 38:4 17:4 51:1 40:1 23:4 55:3 21:3 22:3 25:2 41:1 67:1 24:1 104:1 88:1 59:1 99:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	312	Clark Pacheco	Gardevoir Jellicent	22022				papier		2026-12-26T17:43:46.503755+00:00	36:3 93:2 94:2 90:2 91:1 92:2 96:1 98:1 97:1 14:1 95:1 35:1 38:4 17:4 51:1 40:1 23:4 55:3 21:3 22:3 25:2 41:1 67:1 24:1 104:1 88:1 59:1 99:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	363	Justus Giersch	Gardevoir Jellicent	22022				papier		2026-12-26T17:43:46.503755+00:00	36:3 93:2 94:2 90:2 91:1 92:2 96:1 98:1 97:1 14:1 95:1 35:1 38:4 17:4 51:1 40:1 23:4 55:3 21:3 22:3 25:2 41:1 67:1 24:1 104:1 88:1 59:1 99:1 44:7 62:3
+k	Riolu	MEG 76	MEG	76	Basic	No	seite
+k	Mega Lucario ex	MEG 77	MEG	77	Stage 1	No	seite
+k	Iron Bundle	PAR 56	PAR	56	Basic	No	seite
+k	Tool Scrapper	WHT 85	WHT	85	Item	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	17	Ömer Sahin	Gholdengo Lunatone	22023				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 49:2 48:2 105:1 106:1 50:1 107:1 14:1 18:4 51:4 40:2 52:1 53:4 54:3 55:3 87:1 73:1 20:1 56:1 23:1 25:1 108:1 57:2 58:1 59:1 60:8 61:3
+k	Torchic	DRI 40	DRI	40	Basic	No	seite
+k	Combusken	DRI 41	DRI	41	Stage 1	No	seite
+k	Blaziken ex	JTG 24	JTG	24	Stage 2	No	seite
+k	Blaziken	DRI 42	DRI	42	Stage 2	No	seite
+k	Pecharunt ex	SFA 39	SFA	39	Basic	No	seite
+k	Reversal Energy	PAL 192	PAL	192	Special Energy	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	18	Fabien Pujol	Dragapult Blaziken	22024				papier		2026-12-26T17:43:46.503755+00:00	30:3 31:3 32:2 109:3 110:2 111:2 112:1 36:2 113:1 14:1 33:1 17:4 51:4 18:3 38:2 23:3 20:2 22:2 41:1 67:1 25:1 24:1 55:1 68:2 69:1 59:2 62:3 114:2 28:2 43:1 44:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	197	Thomas Launay	Dragapult Blaziken	22024				papier		2026-12-26T17:43:46.503755+00:00	30:3 31:3 32:2 109:3 110:2 111:2 112:1 36:2 113:1 14:1 33:1 17:4 51:4 18:3 38:2 23:3 20:2 22:2 41:1 67:1 25:1 24:1 55:1 68:2 69:1 59:2 62:3 114:2 28:2 43:1 44:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	19	Konsta Kallama	Gardevoir Jellicent	22025				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 93:2 94:1 98:1 96:1 97:1 14:1 95:1 17:4 38:4 51:1 23:4 55:3 21:2 25:2 22:2 41:2 67:1 24:1 88:2 68:1 104:1 59:2 44:7 62:3
+k	Toedscool	PAR 16	PAR	16	Basic	No	seite
+k	Toedscruel	PAR 17	PAR	17	Stage 1	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	20	Felix Christen	Dragapult	22026				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 36:2 115:1 116:1 93:1 94:1 37:1 35:1 14:1 33:1 34:1 38:4 17:4 18:4 16:2 40:1 23:4 20:4 41:2 24:1 25:1 57:1 42:1 59:1 43:4 44:2 45:1 28:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	127	David Walerian Rzepka	Dragapult	22026				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 36:2 115:1 116:1 93:1 94:1 37:1 35:1 14:1 33:1 34:1 38:4 17:4 18:4 16:2 40:1 23:4 20:4 41:2 24:1 25:1 57:1 42:1 59:1 43:4 44:2 45:1 28:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	180	Jaden Berberich	Dragapult	22026				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 36:2 115:1 116:1 93:1 94:1 37:1 35:1 14:1 33:1 34:1 38:4 17:4 18:4 16:2 40:1 23:4 20:4 41:2 24:1 25:1 57:1 42:1 59:1 43:4 44:2 45:1 28:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	247	Nina Eisenblätter	Dragapult	22026				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 36:2 115:1 116:1 93:1 94:1 37:1 35:1 14:1 33:1 34:1 38:4 17:4 18:4 16:2 40:1 23:4 20:4 41:2 24:1 25:1 57:1 42:1 59:1 43:4 44:2 45:1 28:1
+k	Raging Bolt ex	TEF 123	TEF	123	Basic	No	seite
+k	Teal Mask Ogerpon ex	TWM 25	TWM	25	Basic	No	seite
+k	Koraidon	SSP 116	SSP	116	Basic	No	seite
+k	Slither Wing	PAR 107	PAR	107	Basic	No	seite
+k	Squawkabilly ex	PAL 169	PAL	169	Basic	No	seite
+k	Iron Leaves ex	TEF 25	TEF	25	Basic	No	seite
+k	Crispin	SCR 133	SCR	133	Supporter	No	seite
+k	Professor Sada's Vitality	PAR 170	PAR	170	Supporter	No	seite
+k	Pokémon Catcher	SVI 187	SVI	187	Item	No	seite
+k	Energy Retrieval	SVI 171	SVI	171	Item	No	seite
+k	Unfair Stamp	TWM 165	TWM	165	Item	Yes	seite
+k	Switch	MEG 130	MEG	130	Item	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	21	Enzo Duval	Raging Bolt Ogerpon	22027				papier		2026-12-26T17:43:46.503755+00:00	117:3 118:3 119:1 120:1 14:1 35:1 97:1 121:1 122:1 123:4 124:4 18:2 84:1 125:4 21:4 23:4 55:3 126:2 86:2 127:1 25:1 128:1 27:2 89:6 60:3 75:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	22	Daniel Powell	Gardevoir Jellicent	22028				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 93:2 94:1 98:1 97:1 96:1 14:1 38:4 17:4 51:2 40:1 23:4 55:3 21:2 25:2 22:2 67:1 24:1 41:1 68:1 104:1 88:1 57:1 59:2 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	23	Fabio Battistella	Gardevoir Jellicent	22029				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 93:2 94:1 98:1 95:1 96:1 97:1 14:1 17:4 38:4 51:2 40:1 23:4 55:3 21:2 22:2 25:2 24:1 41:1 67:1 68:1 104:1 88:1 59:1 99:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	24	Adam Kalamat	Dragapult Dusknoir	20683				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 36:1 35:1 14:1 34:1 37:1 17:4 38:4 18:3 39:2 40:1 20:4 23:4 41:3 25:3 42:2 43:3 44:2 28:1 45:1
+k	Hoothoot	PRE 77	PRE	77	Basic	No	seite
+k	Eevee	SSP 143	SSP	143	Basic	No	seite
+k	Flareon ex	PRE 14	PRE	14	Stage 1	No	seite
+k	Leafeon ex	PRE 6	PRE	6	Stage 1	No	seite
+k	Wellspring Mask Ogerpon ex	TWM 64	TWM	64	Basic	No	seite
+k	Eevee ex	PRE 75	PRE	75	Basic	No	seite
+k	Cyrano	SSP 170	SSP	170	Supporter	No	seite
+k	Black Belt's Training	JTG 143	JTG	143	Supporter	No	seite
+k	Energy Switch	MEG 115	MEG	115	Item	No	seite
+k	Glass Trumpet	SCR 135	SCR	135	Item	No	seite
+k	Sparkling Crystal	SCR 142	SCR	142	Tool	Yes	seite
+k	Gravity Mountain	SSP 177	SSP	177	Stadium	No	seite
+k	Water Energy	MEE 11	MEE	11	Basic Energy	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	25	Martin Leclercq	Flareon Noctowl	22030				papier		2026-12-26T17:43:46.503755+00:00	4:3 129:1 5:4 13:2 6:1 8:1 130:1 131:2 132:1 35:1 34:1 133:1 12:1 134:1 14:1 18:2 17:1 135:1 19:1 136:1 39:1 123:1 21:4 23:3 20:3 25:2 137:1 138:1 22:1 108:1 41:1 139:1 58:1 27:2 140:1 28:2 141:2 29:2 89:1 75:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	96	Emmanouil Vamvoukas	Flareon Noctowl	22030				papier		2026-12-26T17:43:46.503755+00:00	4:3 129:1 5:4 13:2 6:1 8:1 130:1 131:2 132:1 35:1 34:1 133:1 12:1 134:1 14:1 18:2 17:1 135:1 19:1 136:1 39:1 123:1 21:4 23:3 20:3 25:2 137:1 138:1 22:1 108:1 41:1 139:1 58:1 27:2 140:1 28:2 141:2 29:2 89:1 75:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	26	Kostas Tektonidis	Dragapult Dusknoir	22031				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:2 9:2 10:2 11:1 33:2 35:1 34:1 14:1 37:1 36:1 17:4 38:4 18:2 40:1 16:1 39:1 23:4 20:4 41:3 25:3 22:1 42:3 43:3 44:2 45:1 28:1
+k	Mega Kangaskhan ex	MEG 104	MEG	104	Basic	No	seite
+k	Bouffalant	SCR 119	SCR	119	Basic	No	seite
+k	Cornerstone Mask Ogerpon ex	TWM 112	TWM	112	Basic	No	seite
+k	Psyduck	ASC 39	ASC	39	Basic	No	seite
+k	Jumbo Ice Cream	PFL 91	PFL	91	Item	No	seite
+k	Lively Stadium	SSP 180	SSP	180	Stadium	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	27	Noah Mertes	Kangaskhan Bouffalant	22032				papier		2026-12-26T17:43:46.503755+00:00	142:3 143:3 36:2 144:2 34:1 145:1 51:4 123:3 18:3 17:2 84:2 86:4 146:4 21:2 25:2 55:1 137:1 87:1 88:2 100:2 57:1 147:2 62:4 60:3 44:3 29:2
+k	Pidgeotto	MEW 17	MEW	17	Stage 1	No	seite
+k	Ditto	MEW 132	MEW	132	Basic	No	seite
+k	Enriching Energy	SSP 191	SSP	191	Special Energy	Yes	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	28	Simon Maile	Lopunny Dusknoir	22033				papier		2026-12-26T17:43:46.503755+00:00	9:4 10:2 11:3 102:2 103:2 6:1 148:1 8:1 15:1 14:1 142:1 35:1 33:1 34:1 149:1 13:1 38:4 39:3 18:2 17:2 20:4 22:4 23:4 128:2 25:2 21:2 41:1 42:1 29:4 150:1
+k	Maximum Belt	TEF 154	TEF	154	Tool	Yes	seite
+k	Town Store	OBF 196	OBF	196	Stadium	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	29	Andrea Calciolari	Charizard Pidgeot	22034				papier		2026-12-26T17:43:46.503755+00:00	0:3 63:2 3:2 6:2 148:1 8:2 9:2 10:1 11:1 14:1 66:1 15:1 145:1 65:1 38:4 51:3 17:2 18:2 19:1 20:4 23:3 22:3 41:2 24:2 21:1 68:2 151:1 59:1 152:1 28:5 29:2
+k	Moltres	PFL 14	PFL	14	Basic	No	seite
+k	Team Rocket's Watchtower	DRI 180	DRI	180	Stadium	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	30	Leon Stakne	Dragapult Dusknoir	22035				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 37:1 153:1 34:1 35:1 14:1 17:4 38:4 18:3 40:1 39:1 16:1 20:4 23:4 41:3 25:2 42:2 154:1 43:3 28:2 44:1 45:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	31	Brent Tonisson	Gardevoir Jellicent	22036				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 93:2 94:1 97:1 96:1 14:1 98:1 95:1 38:4 17:4 51:1 40:1 23:4 55:3 22:2 21:2 25:2 41:2 67:1 24:1 88:2 68:1 59:2 44:7 62:3
+k	Tera Orb	SSP 189	SSP	189	Item	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	32	Victor Zhao	Charizard Noctowl	22037				papier		2026-12-26T17:43:46.503755+00:00	4:3 5:3 0:2 1:1 63:1 3:2 133:2 13:2 7:1 8:1 9:1 11:1 149:1 14:1 16:4 18:3 123:2 17:1 40:1 19:1 22:4 20:4 23:2 155:1 21:1 24:1 41:1 139:1 27:2 28:5 141:2 29:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	172	Jimmy Lambourion	Charizard Noctowl	22037				papier		2026-12-26T17:43:46.503755+00:00	4:3 5:3 0:2 1:1 63:1 3:2 133:2 13:2 7:1 8:1 9:1 11:1 149:1 14:1 16:4 18:3 123:2 17:1 40:1 19:1 22:4 20:4 23:2 155:1 21:1 24:1 41:1 139:1 27:2 28:5 141:2 29:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	33	Florian Devos	Dragapult Dusknoir	22038				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 35:1 37:1 34:1 14:1 38:4 17:4 18:2 39:2 16:1 20:4 23:4 41:3 21:2 25:2 22:1 42:2 44:2 28:2 43:2 45:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	34	Aarni Karjala	Dragapult Dusknoir	20694				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 35:1 37:1 14:1 34:1 36:1 17:4 38:4 18:3 39:2 20:4 23:4 41:3 25:3 21:1 42:2 43:3 44:2 28:1 45:1
+k	Cynthia's Gible	DRI 102	DRI	102	Basic	No	seite
+k	Cynthia's Gabite	DRI 103	DRI	103	Stage 1	No	seite
+k	Cynthia's Garchomp ex	DRI 104	DRI	104	Stage 2	No	seite
+k	Cynthia's Roselia	DRI 7	DRI	7	Basic	No	seite
+k	Cynthia's Roserade	DRI 8	DRI	8	Stage 1	No	seite
+k	Toedscool	SCR 17	SCR	17	Basic	No	seite
+k	Cynthia's Spiritomb	DRI 129	DRI	129	Basic	No	seite
+k	Cynthia's Power Weight	DRI 162	DRI	162	Tool	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	35	Jan Steinle	Cynthia's Garchomp	22039				papier		2026-12-26T17:43:46.503755+00:00	156:4 157:4 158:3 159:3 160:2 161:1 116:1 162:1 51:4 38:4 18:4 40:1 54:4 20:3 25:2 86:2 56:1 26:1 163:3 68:2 152:2 60:8
+k	Hero's Cape	TEF 152	TEF	152	Tool	Yes	seite
+k	Mist Energy	TEF 161	TEF	161	Special Energy	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	36	Lukas Maximilian Gries	Charizard Pidgeot	22040				papier		2026-12-26T17:43:46.503755+00:00	0:3 2:2 3:2 9:2 10:1 11:1 6:1 7:1 148:1 8:2 14:1 66:1 153:1 15:1 51:4 38:3 18:3 17:2 19:1 20:4 23:3 22:3 24:2 41:1 68:2 164:1 69:1 59:2 28:5 29:2 165:1
+k	Slakoth	PAL 160	PAL	160	Basic	No	seite
+k	Vigoroth	PAL 161	PAL	161	Stage 1	No	seite
+k	Slaking ex	SSP 147	SSP	147	Stage 2	No	seite
+k	Colress's Tenacity	SFA 57	SFA	57	Supporter	No	seite
+k	Sacred Ash	DRI 168	DRI	168	Item	No	seite
+k	Grand Tree	SCR 136	SCR	136	Stadium	Yes	seite
+k	Ignition Energy	WHT 86	WHT	86	Special Energy	No	seite
+k	Boomerang Energy	TWM 166	TWM	166	Special Energy	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	37	Bernardo Dias	Slaking	22041				papier		2026-12-26T17:43:46.503755+00:00	166:3 167:1 168:2 9:2 10:1 11:1 6:1 7:1 148:2 8:2 13:2 33:1 34:1 14:1 169:4 18:3 38:3 17:2 39:1 136:1 23:4 20:4 22:3 41:1 170:1 154:1 171:1 59:1 29:4 172:3 173:2
+k	Ciphermaniac's Codebreaking	TEF 145	TEF	145	Supporter	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	38	Tobias Niedziella	Lopunny Dusknoir	22042				papier		2026-12-26T17:43:46.503755+00:00	9:3 10:2 11:2 102:2 103:2 6:1 148:1 8:1 142:1 149:1 13:1 33:1 15:1 14:1 34:1 35:1 38:3 17:2 39:2 174:2 18:2 20:4 22:4 23:3 128:3 21:2 25:2 41:1 26:1 42:2 29:4 165:1
+k	Hoothoot	TEF 126	TEF	126	Basic	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	39	Cian Rushe	Flareon Noctowl	22043				papier		2026-12-26T17:43:46.503755+00:00	4:3 175:1 5:4 13:2 6:1 8:1 130:1 131:2 132:1 134:1 12:1 14:1 34:1 35:1 133:1 123:2 18:2 17:1 135:1 19:1 136:1 39:1 21:4 23:3 20:3 25:2 137:1 41:1 22:1 108:1 138:1 139:1 27:2 140:1 29:2 28:2 141:2 89:1 75:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	40	Aurelien Ritzler	Lopunny Dusknoir	22044				papier		2026-12-26T17:43:46.503755+00:00	9:4 10:2 11:3 102:2 103:2 33:2 7:1 8:1 14:1 15:1 35:1 34:1 142:1 38:3 17:3 39:3 18:1 23:4 22:4 20:4 21:3 41:2 128:2 25:2 69:1 42:1 29:4 150:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	41	Francisco Ginés Cerdán Sánchez	Gholdengo Lunatone	22045				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 14:1 50:1 101:1 51:4 18:3 40:2 52:1 53:4 54:4 55:3 21:3 108:1 20:1 24:1 26:1 56:1 73:1 57:2 58:1 59:1 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	42	Dominik Wiśniewski	Tera Box	22046				papier		2026-12-26T17:43:46.503755+00:00	4:4 5:4 133:2 13:2 35:1 72:1 96:1 107:1 12:1 122:1 149:1 14:1 97:1 81:1 118:1 123:4 18:2 40:1 38:1 21:4 23:4 25:2 137:2 108:1 20:1 55:1 57:1 139:1 27:2 89:4 61:3 141:1 44:1 75:1
+k	Shaymin	DRI 10	DRI	10	Basic	No	seite
+k	Gouging Fire ex	TEF 38	TEF	38	Basic	No	seite
+k	Energy Search	SVI 172	SVI	172	Item	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	43	Jesper Engelhart	Charizard Pidgeot	22047				papier		2026-12-26T17:43:46.503755+00:00	0:3 2:2 3:2 6:2 148:1 64:1 8:2 145:1 176:1 65:1 36:1 177:1 14:1 66:1 38:4 18:3 51:3 17:2 40:1 20:4 23:3 22:2 24:2 41:1 127:1 178:1 68:2 59:2 28:5 165:2 62:1 29:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	243	Agustin Coraggio	Charizard Pidgeot	22047				papier		2026-12-26T17:43:46.503755+00:00	0:3 2:2 3:2 6:2 148:1 64:1 8:2 145:1 176:1 65:1 36:1 177:1 14:1 66:1 38:4 18:3 51:3 17:2 40:1 20:4 23:3 22:2 24:2 41:1 127:1 178:1 68:2 59:2 28:5 165:2 62:1 29:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	44	Markus Schulze	Lopunny Dusknoir	22048				papier		2026-12-26T17:43:46.503755+00:00	9:4 10:2 11:3 102:2 103:2 15:2 7:1 8:1 142:1 35:1 34:1 14:1 33:1 38:4 17:3 39:3 18:2 20:4 22:4 21:3 23:3 25:2 128:2 41:1 42:2 29:4 150:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	45	Patrik Polak	Gholdengo Lunatone	22049				papier		2026-12-26T17:43:46.503755+00:00	46:3 71:1 47:4 49:2 48:2 50:1 14:1 18:4 51:4 40:2 54:4 21:4 53:4 55:3 20:2 67:1 25:1 73:1 57:2 74:2 59:1 60:6 61:3 75:2
+k	Drifloon	SVI 89	SVI	89	Basic	No	seite
+k	Professor's Research	JTG 155	JTG	155	Supporter	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	46	Raz Wolpe	Gardevoir	22050				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 179:1 98:1 93:1 97:1 95:1 96:1 14:1 17:4 38:3 51:2 180:1 40:1 23:4 55:3 21:2 22:2 25:2 41:1 24:1 67:1 88:2 68:1 99:1 59:1 44:8 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	171	Tal Vinizky	Gardevoir	22050				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 179:1 98:1 93:1 97:1 95:1 96:1 14:1 17:4 38:3 51:2 180:1 40:1 23:4 55:3 21:2 22:2 25:2 41:1 24:1 67:1 88:2 68:1 99:1 59:1 44:8 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	331	Tomer Weismann	Gardevoir	22050				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 179:1 98:1 93:1 97:1 95:1 96:1 14:1 17:4 38:3 51:2 180:1 40:1 23:4 55:3 21:2 22:2 25:2 41:1 24:1 67:1 88:2 68:1 99:1 59:1 44:8 62:3
+k	Erika's Invitation	MEW 160	MEW	160	Supporter	No	seite
+k	Pal Pad	SVI 182	SVI	182	Item	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	47	Ilan Louboff	Gholdengo Lunatone	22051				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 36:1 101:1 50:1 14:1 51:4 18:3 52:1 181:1 40:1 21:4 53:4 55:3 54:3 20:1 26:1 56:1 182:1 24:1 57:2 58:1 59:1 60:7 61:3 62:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	336	Christian Le	Gholdengo Lunatone	22051				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 36:1 101:1 50:1 14:1 51:4 18:3 52:1 181:1 40:1 21:4 53:4 55:3 54:3 20:1 26:1 56:1 182:1 24:1 57:2 58:1 59:1 60:7 61:3 62:1
+k	Marnie's Impidimp	DRI 134	DRI	134	Basic	No	seite
+k	Marnie's Morgrem	DRI 135	DRI	135	Stage 1	No	seite
+k	Marnie's Grimmsnarl ex	DRI 136	DRI	136	Stage 2	No	seite
+k	Toedscool	JTG 88	JTG	88	Basic	No	seite
+k	Yveltal	MEG 88	MEG	88	Basic	No	seite
+k	Binding Mochi	PRE 95	PRE	95	Tool	No	seite
+k	Spikemuth Gym	DRI 169	DRI	169	Stadium	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	48	Idan Polak‬‏	Marnie's Grimmsnarl	21399				papier		2026-12-26T17:43:46.503755+00:00	183:3 184:2 185:2 36:3 186:2 116:1 107:1 34:1 187:1 145:1 66:1 113:1 51:4 38:4 17:3 18:2 25:3 41:2 21:2 67:1 24:1 20:1 22:1 23:1 68:2 104:1 57:1 188:1 189:2 59:1 62:8
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	49	Kai Wainwright	Dragapult Dusknoir	20666				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 34:1 14:1 35:1 37:1 38:4 17:4 18:3 39:2 40:1 20:4 23:4 41:3 25:3 21:1 42:2 43:2 44:2 28:2 45:1
+k	Abra	MEG 54	MEG	54	Basic	No	seite
+k	Kadabra	MEG 55	MEG	55	Stage 1	No	seite
+k	Alakazam	MEG 56	MEG	56	Stage 2	No	seite
+k	Dunsparce	PAL 156	PAL	156	Basic	No	seite
+k	Dunsparce	TEF 128	TEF	128	Basic	No	seite
+k	Dudunsparce	TEF 129	TEF	129	Stage 1	No	seite
+k	Tulip	PAR 181	PAR	181	Supporter	No	seite
+k	Wondrous Patch	PFL 94	PFL	94	Item	No	seite
+k	Enhanced Hammer	TWM 148	TWM	148	Item	No	seite
+k	Battle Cage	PFL 85	PFL	85	Stadium	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	50	Oscar Rivas Perez	Alakazam Dudunsparce	22052				papier		2026-12-26T17:43:46.503755+00:00	190:4 191:3 192:4 193:3 194:1 195:4 13:2 176:1 14:1 39:4 16:4 18:3 38:2 196:1 20:4 22:3 21:2 25:2 197:2 198:2 199:3 44:3 150:1 29:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	51	Mahdi Eftekhari	Gardevoir Jellicent	22053				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:1 92:2 36:3 93:2 94:1 14:1 35:1 97:1 95:1 98:1 96:1 17:4 38:4 40:1 51:1 23:4 55:3 22:3 21:2 25:2 67:1 24:1 41:1 104:1 88:1 99:2 59:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	52	Benjamin Martinsen	Gholdengo Lunatone	22054				papier		2026-12-26T17:43:46.503755+00:00	46:3 76:1 47:4 49:2 48:2 101:1 50:1 14:1 51:4 18:3 40:2 52:1 53:4 54:4 21:4 55:3 73:1 26:1 20:1 56:1 57:2 58:1 59:2 60:8 61:3
+k	Mega Absol ex	MEG 86	MEG	86	Basic	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	53	Vincenzo Seva	Mega Absol Box	22055				papier		2026-12-26T17:43:46.503755+00:00	36:3 200:2 142:2 144:2 187:2 35:1 34:1 145:1 14:1 113:1 51:4 18:4 84:3 38:3 17:2 86:2 25:2 21:2 137:2 41:1 87:1 198:1 55:1 88:2 100:2 152:1 147:1 62:6 60:2 165:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	54	Yuhao Fu	Gardevoir Jellicent	22056				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 93:2 94:1 98:1 179:1 96:1 14:1 97:1 95:1 17:4 38:4 40:1 51:1 23:4 55:3 25:2 21:2 22:2 24:1 67:1 41:1 88:2 68:1 99:1 59:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	55	Oliver Friedrich	Gholdengo Lunatone	22057				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 101:1 50:1 14:1 18:4 51:4 40:2 53:4 21:4 55:3 54:3 20:2 73:1 24:1 67:1 57:2 74:2 59:1 60:6 61:3 75:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	299	Chris-Joel Drewski	Gholdengo Lunatone	22057				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 101:1 50:1 14:1 18:4 51:4 40:2 53:4 21:4 55:3 54:3 20:2 73:1 24:1 67:1 57:2 74:2 59:1 60:6 61:3 75:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	56	Tad Hansen	Gholdengo Lunatone	22058				papier		2026-12-26T17:43:46.503755+00:00	76:2 46:2 47:3 48:2 49:2 102:1 103:1 50:1 14:1 51:4 18:3 40:2 174:1 53:4 54:4 55:3 21:3 20:2 26:1 24:1 73:1 23:1 57:2 58:1 59:1 60:8 61:3
+k	Flutter Mane	TEF 78	TEF	78	Basic	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	57	Andrew Zheng	Gardevoir	22059				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 98:1 14:1 96:1 97:1 93:1 201:1 17:4 38:4 180:1 51:1 40:1 23:4 55:3 25:2 41:2 21:2 22:2 24:1 67:1 68:2 104:1 88:1 59:2 44:7 62:3
+k	Snorunt	PAR 37	PAR	37	Basic	No	seite
+k	Froslass	TWM 53	TWM	53	Stage 1	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	58	Charlie Pattinson	Grimmsnarl Froslass	22060				papier		2026-12-26T17:43:46.503755+00:00	183:3 184:2 185:2 36:3 202:2 203:2 107:1 34:1 187:1 176:1 66:1 38:4 51:4 17:3 18:1 41:2 25:2 21:2 20:2 23:1 22:1 137:1 178:1 24:1 67:1 68:2 104:1 57:1 189:2 59:1 62:8
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	59	Tomi Markkula	Charizard Pidgeot	22061				papier		2026-12-26T17:43:46.503755+00:00	0:3 63:2 3:2 7:2 64:1 8:2 9:2 10:1 11:1 14:1 66:1 15:1 65:1 38:4 51:2 18:2 17:2 19:1 40:1 20:4 23:4 22:3 41:2 24:2 67:1 68:2 69:1 70:1 59:1 28:5 29:2
+k	Eri	TEF 146	TEF	146	Supporter	No	seite
+k	Xerosic's Machinations	SFA 64	SFA	64	Supporter	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	60	Brando Longino	Mega Absol Box	22062				papier		2026-12-26T17:43:46.503755+00:00	36:3 200:2 142:2 187:2 145:1 34:1 113:1 35:1 14:1 51:4 18:4 84:3 17:2 38:2 204:1 205:1 41:2 25:2 21:2 55:2 86:2 137:1 198:1 87:1 100:2 88:2 104:1 147:2 62:7 165:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	61	Maxime Launay	Gardevoir	22063				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 179:1 98:1 97:1 96:1 14:1 95:1 17:4 38:3 180:2 51:1 23:4 55:3 22:3 21:2 25:2 41:1 24:1 67:1 88:3 68:1 59:2 44:8 62:3
+k	Ethan's Cyndaquil	DRI 32	DRI	32	Basic	No	seite
+k	Ethan's Quilava	DRI 33	DRI	33	Stage 1	No	seite
+k	Ethan's Typhlosion	DRI 34	DRI	34	Stage 2	No	seite
+k	Ethan's Adventure	DRI 165	DRI	165	Supporter	No	seite
+k	Blowtorch	PFL 86	PFL	86	Item	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	62	Roman Patzer-Meyer	Gholdengo Typhlosion	22064				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 206:3 207:3 208:2 14:1 50:1 209:4 51:4 18:2 17:1 40:1 53:4 23:2 55:2 86:2 20:1 41:1 25:1 210:1 24:1 128:1 87:1 57:1 68:1 28:7 61:4
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	63	Andrey Chaus	Gardevoir	22065				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:3 92:2 36:3 179:1 98:1 93:1 95:1 96:1 97:1 14:1 17:4 38:3 51:3 18:1 23:4 55:3 25:2 21:1 20:1 22:1 41:1 67:1 24:1 68:2 88:2 59:1 99:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	64	Aleksi Jäntti	Charizard Pidgeot	22066				papier		2026-12-26T17:43:46.503755+00:00	0:3 2:1 63:1 3:2 9:2 10:1 11:1 6:2 64:1 8:2 15:1 66:1 14:1 65:1 38:4 51:2 17:2 18:2 19:1 40:1 20:4 23:4 22:3 41:2 24:2 67:1 68:2 69:1 70:1 59:1 28:5 29:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	230	Viktor Andersson	Charizard Pidgeot	22066				papier		2026-12-26T17:43:46.503755+00:00	0:3 2:1 63:1 3:2 9:2 10:1 11:1 6:2 64:1 8:2 15:1 66:1 14:1 65:1 38:4 51:2 17:2 18:2 19:1 40:1 20:4 23:4 22:3 41:2 24:2 67:1 68:2 69:1 70:1 59:1 28:5 29:2
+k	Gholdengo	SSP 131	SSP	131	Stage 1	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	65	Alessio Cefola	Gholdengo Lunatone	22067				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:3 211:1 49:2 48:2 50:1 14:1 107:1 51:4 18:3 40:1 52:1 181:1 53:4 21:4 54:3 55:3 182:1 20:1 26:1 73:1 25:1 57:2 58:1 59:2 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	66	Manuel Frenda	Dragapult Dusknoir	21324				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 37:1 34:1 14:1 35:1 38:4 17:4 18:3 39:2 83:2 40:1 20:4 23:4 41:3 25:2 42:2 28:2 44:2 43:2 45:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	67	Emanuele Mazzoleni	Gholdengo Lunatone	22068				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:3 48:2 49:2 102:1 103:1 101:1 50:1 14:1 51:4 18:3 40:2 54:4 53:4 21:3 55:3 20:1 26:1 24:1 73:1 57:2 58:1 68:1 59:2 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	68	Hamid Azmani	Charizard Pidgeot	22069				papier		2026-12-26T17:43:46.503755+00:00	0:2 1:1 63:1 2:1 3:2 9:2 10:1 11:1 7:1 6:1 64:1 8:2 65:1 14:1 66:1 15:1 38:4 51:2 17:2 18:2 19:1 40:1 23:4 20:4 22:3 41:2 24:2 67:1 68:2 69:1 70:1 59:1 28:5 29:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	69	Connor Kilty	Gholdengo Lunatone	22070				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 50:1 72:1 14:1 101:1 51:4 18:4 40:2 53:4 54:3 21:3 55:3 20:2 67:1 56:1 73:1 24:1 57:2 58:1 59:1 60:7 61:4
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	70	Bo Zhao	Mega Absol Box	22071				papier		2026-12-26T17:43:46.503755+00:00	36:3 200:2 144:2 142:2 113:1 35:1 14:1 145:1 187:1 34:1 51:4 18:3 38:3 17:2 84:2 204:1 205:1 86:3 55:2 41:2 25:2 137:1 21:1 87:1 100:2 88:2 147:2 152:1 62:6 165:2 60:2
+k	Charmeleon	PAF 8	PAF	8	Stage 1	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	71	Hugo De Torres	Charizard Pidgeot	22072				papier		2026-12-26T17:43:46.503755+00:00	1:2 0:1 2:1 212:1 3:2 9:2 10:1 11:1 6:2 64:1 8:2 66:1 14:1 15:1 65:1 177:1 38:4 18:2 51:2 17:1 19:1 40:1 23:4 20:3 22:3 24:2 41:1 67:1 21:1 68:2 69:1 59:1 70:1 28:5 29:2 165:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	72	Julian Selimi	Gholdengo Lunatone	22073				papier		2026-12-26T17:43:46.503755+00:00	46:3 71:1 47:4 49:2 48:2 101:1 14:1 50:1 107:1 51:4 18:3 40:2 52:1 54:4 53:4 21:3 55:3 26:1 73:1 20:1 56:1 57:2 58:1 59:2 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	73	João Dionísio	Gholdengo Lunatone	21367				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 49:2 48:2 105:1 106:1 50:1 107:1 14:1 51:4 18:4 40:2 53:4 54:3 86:3 55:3 87:1 21:1 24:1 20:1 23:1 57:2 58:1 59:1 60:8 61:3
+k	Jacq	SVI 175	SVI	175	Supporter	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	74	Ali Dogan Aslan	Charizard Pidgeot	22074				papier		2026-12-26T17:43:46.503755+00:00	0:3 63:2 3:2 9:2 10:1 11:1 6:1 7:1 64:1 8:2 14:1 15:1 65:1 176:1 66:1 51:3 18:3 17:2 38:2 16:1 213:1 19:1 20:4 22:3 24:2 23:2 41:1 67:1 68:2 69:1 59:2 28:5 29:2 165:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	252	Vincent Fatunz	Charizard Pidgeot	22074				papier		2026-12-26T17:43:46.503755+00:00	0:3 63:2 3:2 9:2 10:1 11:1 6:1 7:1 64:1 8:2 14:1 15:1 65:1 176:1 66:1 51:3 18:3 17:2 38:2 16:1 213:1 19:1 20:4 22:3 24:2 23:2 41:1 67:1 68:2 69:1 59:2 28:5 29:2 165:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	75	Rudolf Schmidhofer	Charizard Pidgeot	22075				papier		2026-12-26T17:43:46.503755+00:00	0:3 2:1 212:1 3:2 9:2 10:1 11:1 7:1 6:1 148:1 8:2 15:1 66:1 14:1 65:1 51:3 38:3 17:2 18:2 19:1 40:1 20:4 22:3 41:2 23:2 24:2 25:1 210:1 68:2 151:1 152:1 59:1 28:5 29:2 165:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	76	Patrik Bartosovic	Gholdengo Lunatone	22076				papier		2026-12-26T17:43:46.503755+00:00	46:3 71:1 47:4 48:2 49:2 101:1 14:1 50:1 51:4 18:3 40:2 54:4 53:4 21:3 55:3 20:2 25:1 56:1 26:1 57:2 58:1 74:2 59:1 60:6 61:3 75:2
+k	Charcadet	SSP 32	SSP	32	Basic	No	seite
+k	Charcadet	PAR 26	PAR	26	Basic	No	seite
+k	Ceruledge ex	SSP 36	SSP	36	Stage 1	No	seite
+k	Drilbur	TEF 85	TEF	85	Basic	No	seite
+k	Carmine	TWM 145	TWM	145	Supporter	No	seite
+k	Legacy Energy	TWM 167	TWM	167	Special Energy	Yes	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	77	Eric Thomas	Ceruledge	22077				papier		2026-12-26T17:43:46.503755+00:00	214:2 215:2 216:3 49:2 48:2 14:1 121:1 217:1 18:3 218:3 19:1 40:1 180:1 23:4 21:4 55:2 54:2 25:2 182:1 24:1 210:1 60:10 28:7 29:2 219:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	78	Dylan Vargas	Dragapult Dusknoir	22078				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 35:1 34:1 37:1 14:1 38:4 17:4 18:3 39:2 16:2 40:1 20:4 23:4 25:3 41:3 42:2 43:2 44:2 28:1 45:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	79	Pedro Vicêncio	Charizard Pidgeot	22079				papier		2026-12-26T17:43:46.503755+00:00	0:3 2:1 212:1 3:2 9:2 10:1 11:1 7:1 6:1 148:1 8:2 15:1 66:1 14:1 65:1 38:4 51:3 18:3 17:2 19:1 20:4 23:4 22:3 24:2 41:1 68:2 151:1 59:2 28:5 29:2 165:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	80	Jakob Pott	Gholdengo Lunatone	22080				papier		2026-12-26T17:43:46.503755+00:00	46:3 76:1 47:4 48:2 49:2 50:1 14:1 107:1 51:4 18:3 40:2 52:1 53:4 54:3 55:3 20:3 21:3 26:1 24:1 73:1 57:2 58:1 59:2 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	81	Jeroen Vandorpe	Tera Box	22081				papier		2026-12-26T17:43:46.503755+00:00	4:3 129:1 5:4 133:2 13:2 118:1 81:1 14:1 142:1 122:1 35:1 96:1 12:1 34:1 97:1 149:1 123:3 18:2 38:1 40:1 17:1 21:4 23:4 137:2 20:1 25:1 55:1 24:1 139:1 58:1 27:2 42:1 89:5 75:2 61:1 141:1 44:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	82	Haruto Yasuda	Gholdengo Lunatone	22082				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:3 49:2 48:2 101:1 50:1 72:1 14:1 51:4 18:3 174:2 40:2 53:4 54:4 55:3 21:3 20:1 24:1 26:1 56:1 57:2 58:1 59:2 60:7 61:4
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	84	Michele Haertle	Gholdengo Lunatone	22083				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 101:1 14:1 50:1 51:4 18:3 40:2 52:1 54:4 53:4 21:4 55:3 20:1 56:1 73:1 26:1 57:2 58:1 59:2 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	85	Jan Hausmann	Dragapult Dusknoir	20722				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:2 9:2 10:2 11:1 33:2 14:1 35:1 34:1 36:1 37:1 17:4 38:4 18:3 213:1 39:1 40:1 20:4 23:4 41:3 25:3 21:1 42:2 43:3 44:2 28:1 45:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	86	Paulo Mimoso	Gholdengo Lunatone	22084				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 102:1 103:1 50:1 14:1 51:4 18:3 40:2 53:4 54:4 21:3 55:3 20:2 23:1 25:1 26:1 57:2 68:1 59:2 60:8 61:3
+k	Future Booster Energy Capsule	TEF 149	TEF	149	Tool	No	seite
+k	Powerglass	SFA 63	SFA	63	Tool	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	88	Samuele Rosate	Joltik Box	22085				papier		2026-12-26T17:43:46.503755+00:00	77:2 78:1 82:2 81:2 80:2 34:1 122:1 35:1 14:1 97:1 72:1 18:4 51:4 123:4 21:4 23:4 86:3 55:1 24:1 26:1 25:1 57:1 220:1 88:1 58:1 221:1 89:5 75:5 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	89	Yan Minh Pham Koslowski	Gardevoir Jellicent	22086				papier		2026-12-26T17:43:46.503755+00:00	36:3 90:2 91:1 92:2 93:2 94:1 98:1 14:1 96:1 35:1 97:1 95:1 38:4 17:4 51:1 40:1 23:4 21:3 22:3 55:3 41:2 25:2 24:1 67:1 104:1 88:1 59:1 99:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	120	Gabriel Smart	Gardevoir Jellicent	22086				papier		2026-12-26T17:43:46.503755+00:00	36:3 90:2 91:1 92:2 93:2 94:1 98:1 14:1 96:1 35:1 97:1 95:1 38:4 17:4 51:1 40:1 23:4 21:3 22:3 55:3 41:2 25:2 24:1 67:1 104:1 88:1 59:1 99:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	90	Francesco Paolo Marino	Dragapult Dusknoir	22087				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 37:1 34:1 14:1 35:1 38:4 17:4 18:3 39:2 40:1 83:1 20:4 23:4 25:3 41:3 42:2 44:2 28:2 43:2 45:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	311	Marco Fulgosi	Dragapult Dusknoir	22087				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 37:1 34:1 14:1 35:1 38:4 17:4 18:3 39:2 40:1 83:1 20:4 23:4 25:3 41:3 42:2 44:2 28:2 43:2 45:1
+k	Snorunt	TWM 51	TWM	51	Basic	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	91	Fabio Lembo	Grimmsnarl Froslass	22088				papier		2026-12-26T17:43:46.503755+00:00	36:4 183:3 184:2 185:2 222:2 203:2 187:1 34:1 33:1 176:1 17:4 51:4 38:3 18:2 25:3 20:2 41:2 21:1 24:1 67:1 23:1 22:1 68:2 57:1 104:1 189:2 59:1 62:9
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	92	Mateusz Łaszkiewicz	Gardevoir	22333				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 107:1 98:1 93:1 95:1 96:1 97:1 14:1 17:4 38:4 51:2 40:1 23:4 55:3 22:3 21:2 25:2 24:1 67:1 41:1 88:2 100:1 59:2 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	93	Jonathan Gorgos	Gholdengo Lunatone	22090				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:3 49:2 48:2 102:1 103:1 101:1 14:1 50:1 18:4 51:4 40:2 17:1 53:4 55:3 54:3 21:2 20:2 67:1 24:1 56:1 23:1 57:2 58:1 59:1 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	321	Rene Ess	Gholdengo Lunatone	22090				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:3 49:2 48:2 102:1 103:1 101:1 14:1 50:1 18:4 51:4 40:2 17:1 53:4 55:3 54:3 21:2 20:2 67:1 24:1 56:1 23:1 57:2 58:1 59:1 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	94	Antoine Boulay	Gholdengo Lunatone	22091				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:3 49:2 50:1 14:1 36:1 51:3 18:3 181:1 40:1 52:1 21:4 54:4 53:4 55:3 20:2 182:1 24:1 26:1 57:2 59:2 60:7 61:3 62:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	95	Bryan de Vries	Gardevoir	22092				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 98:1 179:1 96:1 97:1 14:1 93:1 95:1 17:4 38:4 51:2 40:1 18:1 23:4 55:3 22:2 25:2 21:1 20:1 24:1 41:1 67:1 88:2 68:1 59:1 99:1 44:7 62:3
+k	Victini	SSP 21	SSP	21	Basic	No	seite
+k	Kieran	TWM 154	TWM	154	Supporter	No	seite
+k	Redeemable Ticket	JTG 156	JTG	156	Item	No	seite
+k	Brave Bangle	WHT 80	WHT	80	Tool	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	97	Bolly Olufon	Ethan's Typhlosion	22093				papier		2026-12-26T17:43:46.503755+00:00	206:4 207:4 208:3 223:2 176:1 107:1 145:1 14:1 66:1 34:1 209:4 51:3 180:2 52:1 18:1 224:1 40:1 23:3 20:3 22:2 25:2 170:1 55:1 41:1 73:1 225:1 67:1 68:2 226:2 57:1 59:2 28:5
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	98	Eemeli Reijonen	Gardevoir Jellicent	22094				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:1 92:2 36:3 93:2 94:1 98:1 95:1 96:1 35:1 97:1 14:1 38:4 17:4 51:1 40:1 23:4 55:3 22:3 21:3 25:2 24:1 41:1 67:1 88:1 104:1 59:1 99:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	295	Raul Venturi	Gardevoir Jellicent	22094				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:1 92:2 36:3 93:2 94:1 98:1 95:1 96:1 35:1 97:1 14:1 38:4 17:4 51:1 40:1 23:4 55:3 22:3 21:3 25:2 24:1 41:1 67:1 88:1 104:1 59:1 99:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	99	Emanuele Giunta	Gholdengo Lunatone	22095				papier		2026-12-26T17:43:46.503755+00:00	46:3 71:1 47:4 49:2 48:2 102:1 103:1 50:1 14:1 51:4 18:3 40:2 17:1 53:4 55:3 21:3 54:3 20:1 23:1 24:1 73:1 26:1 57:2 58:1 59:2 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	100	Michael Hessing	Grimmsnarl Froslass	22096				papier		2026-12-26T17:43:46.503755+00:00	36:4 183:3 184:2 185:2 202:2 222:1 203:2 34:1 145:1 187:1 51:4 38:4 17:3 18:2 180:1 25:3 20:2 41:2 22:1 67:1 24:1 23:1 68:2 57:1 104:1 189:3 62:9
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	101	Kevin Gerritzen	Kangaskhan Bouffalant	22097				papier		2026-12-26T17:43:46.503755+00:00	143:3 36:3 142:3 144:2 176:1 34:1 145:1 51:4 18:4 17:2 84:2 123:2 86:3 146:3 25:2 21:2 55:1 137:1 128:1 87:1 88:2 100:2 57:1 147:2 62:5 165:2 44:2 60:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	102	Maximilian Müller	Mega Absol Box	21331				papier		2026-12-26T17:43:46.503755+00:00	36:3 187:2 144:2 200:2 142:2 35:1 34:1 145:1 14:1 113:1 51:4 18:4 38:3 84:3 17:2 21:2 55:2 25:2 41:2 86:2 87:1 137:1 88:2 100:2 147:2 62:6 165:2 60:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	147	Edwyn Mesman	Mega Absol Box	21331				papier		2026-12-26T17:43:46.503755+00:00	36:3 187:2 144:2 200:2 142:2 35:1 34:1 145:1 14:1 113:1 51:4 18:4 38:3 84:3 17:2 21:2 55:2 25:2 41:2 86:2 87:1 137:1 88:2 100:2 147:2 62:6 165:2 60:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	213	Lennart Timmers	Mega Absol Box	21331				papier		2026-12-26T17:43:46.503755+00:00	36:3 187:2 144:2 200:2 142:2 35:1 34:1 145:1 14:1 113:1 51:4 18:4 38:3 84:3 17:2 21:2 55:2 25:2 41:2 86:2 87:1 137:1 88:2 100:2 147:2 62:6 165:2 60:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	240	Dawid Andrzejewski	Mega Absol Box	21331				papier		2026-12-26T17:43:46.503755+00:00	36:3 187:2 144:2 200:2 142:2 35:1 34:1 145:1 14:1 113:1 51:4 18:4 38:3 84:3 17:2 21:2 55:2 25:2 41:2 86:2 87:1 137:1 88:2 100:2 147:2 62:6 165:2 60:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	280	Oliver Schmitz	Mega Absol Box	21331				papier		2026-12-26T17:43:46.503755+00:00	36:3 187:2 144:2 200:2 142:2 35:1 34:1 145:1 14:1 113:1 51:4 18:4 38:3 84:3 17:2 21:2 55:2 25:2 41:2 86:2 87:1 137:1 88:2 100:2 147:2 62:6 165:2 60:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	104	Franklin Snellink	Gholdengo Lunatone	22098				papier		2026-12-26T17:43:46.503755+00:00	46:3 71:1 47:4 48:2 49:2 102:1 103:1 14:1 107:1 50:1 51:4 18:4 40:2 174:2 53:4 54:3 55:3 56:1 20:1 21:1 87:1 73:1 24:1 57:2 58:1 59:1 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	105	Michael Reil	Gholdengo Lunatone	22099				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 49:2 48:2 102:1 103:1 107:1 14:1 50:1 51:4 18:4 40:2 53:4 54:3 55:3 86:3 87:1 24:1 21:1 20:1 23:1 57:2 58:1 59:1 60:8 61:3
+k	Riolu	SCR 81	SCR	81	Basic	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	107	Reuben Davidson	Gholdengo Lunatone	22100				papier		2026-12-26T17:43:46.503755+00:00	46:3 71:1 47:3 48:2 49:2 227:1 106:1 101:1 50:1 14:1 51:4 18:3 40:2 52:1 174:1 53:4 54:3 21:3 55:3 20:2 23:1 24:1 26:1 57:2 58:1 59:1 60:9 61:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	108	Giorgio Gatti	Gardevoir Jellicent	22101				papier		2026-12-26T17:43:46.503755+00:00	36:3 90:2 91:1 92:2 93:2 94:1 95:1 96:1 97:1 14:1 35:1 98:1 38:4 17:4 40:1 51:1 23:4 55:3 22:3 21:2 25:2 41:2 24:1 67:1 88:2 100:1 59:2 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	109	Manuel Jorach	Charizard Pidgeot	22102				papier		2026-12-26T17:43:46.503755+00:00	0:3 63:2 3:2 9:2 10:1 11:1 7:1 6:1 148:1 8:2 14:1 66:1 65:1 15:1 38:4 17:3 51:2 18:2 19:1 20:4 22:3 23:3 24:2 41:2 68:2 164:1 69:1 59:1 152:1 28:5 29:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	110	Maximilian Teubert	Gholdengo Typhlosion	22103				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:3 206:3 207:3 208:2 14:1 50:1 51:4 209:4 18:3 40:1 17:1 85:1 55:3 53:3 20:1 41:1 25:1 23:1 24:1 87:1 210:1 86:1 21:1 22:1 57:1 68:1 28:7 61:4
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	111	Maximilian Just	Grimmsnarl Froslass	22104				papier		2026-12-26T17:43:46.503755+00:00	36:4 183:3 184:2 185:2 222:2 202:1 203:2 176:1 187:1 34:1 51:4 17:4 38:3 18:2 25:2 41:2 20:2 67:1 22:1 178:1 137:1 21:1 23:1 24:1 68:2 57:1 104:1 189:2 59:1 62:8
+k	Froakie	OBF 56	OBF	56	Basic	No	seite
+k	Frogadier	TWM 57	TWM	57	Stage 1	No	seite
+k	Greninja ex	TWM 106	TWM	106	Stage 2	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	112	Christian Franz	Greninja	22105				papier		2026-12-26T17:43:46.503755+00:00	228:3 229:2 230:2 9:2 10:1 11:1 7:1 6:1 148:1 8:2 14:1 33:1 15:1 34:1 38:3 51:2 39:2 169:2 17:2 40:1 18:1 20:4 22:3 23:2 21:1 24:1 128:1 178:1 41:1 56:1 25:1 57:1 104:1 171:1 42:1 141:4 172:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	113	Mauro Wandoloh	Gholdengo Lunatone	22106				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 211:1 48:2 49:2 50:1 14:1 51:4 18:4 40:2 52:1 53:4 54:4 21:3 55:3 20:2 26:1 24:1 73:1 57:2 59:2 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	114	Sevim Aydogdu	Dragapult Charizard	22107				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:2 0:2 63:1 3:2 33:2 14:1 65:1 36:1 51:4 17:2 39:2 16:2 18:2 20:4 23:3 22:2 41:2 127:1 21:1 25:1 24:1 128:1 57:1 68:1 42:1 28:5 43:4
+k	Protective Goggles	MEW 164	MEW	164	Tool		seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	115	Jan Ulrich	Kangaskhan Bouffalant	22108				papier		2026-12-26T17:43:46.503755+00:00	36:3 143:3 142:3 144:2 176:1 145:1 51:4 18:3 123:3 17:2 84:1 204:1 86:3 146:3 21:2 87:1 137:1 55:1 25:1 24:1 128:1 88:2 100:2 57:1 231:1 147:2 62:5 165:2 44:2 60:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	116	Friedrich Illbruck	Gholdengo Lunatone	22109				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 49:2 48:2 101:1 14:1 50:1 51:4 18:4 40:2 21:4 53:4 54:3 55:3 20:2 67:1 24:1 56:1 57:2 58:1 59:1 74:1 60:6 61:3 75:2
+k	Charcadet	SSP 33	SSP	33	Basic	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	117	Giorgio Formicola	Ceruledge	22110				papier		2026-12-26T17:43:46.503755+00:00	214:2 215:1 232:1 216:3 48:2 49:2 121:1 14:1 217:1 218:4 18:3 180:1 40:1 23:4 21:4 54:2 55:2 24:1 25:1 182:1 199:2 60:11 28:6 29:2 219:1
+k	Buneary	MEG 107	MEG	107	Basic	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	118	Jelle van Kampen	Gholdengo Lunatone	22111				papier		2026-12-26T17:43:46.503755+00:00	46:3 71:1 47:3 48:2 49:2 233:1 103:1 14:1 50:1 101:1 51:4 18:3 40:2 17:1 174:1 21:4 53:4 55:3 20:2 54:2 23:1 25:1 26:1 57:2 74:2 60:6 61:3 75:2
+k	Mega Charizard X ex	PFL 13	PFL	13	Stage 2	No	seite
+k	Oricorio ex	PFL 18	PFL	18	Basic	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	119	Nico Alabas	Charizard Pidgeot	22112				papier		2026-12-26T17:43:46.503755+00:00	0:3 2:2 3:2 234:1 6:3 148:2 8:2 102:2 103:2 14:1 235:1 66:1 145:1 38:3 16:3 18:3 40:2 17:2 20:4 23:3 22:3 53:1 24:1 41:1 127:1 28:6 29:4
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	300	Tord Reklev	Charizard Pidgeot	22112				papier		2026-12-26T17:43:46.503755+00:00	0:3 2:2 3:2 234:1 6:3 148:2 8:2 102:2 103:2 14:1 235:1 66:1 145:1 38:3 16:3 18:3 40:2 17:2 20:4 23:3 22:3 53:1 24:1 41:1 127:1 28:6 29:4
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	121	Sergey Shish	Dragapult Dusknoir	20787				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 37:1 14:1 34:1 35:1 36:1 17:4 38:4 18:2 39:2 40:1 20:4 23:4 41:3 25:2 22:2 42:2 43:3 44:2 45:1 28:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	122	Riccardo Corino	Dragapult Dusknoir	22113				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 36:1 37:1 35:1 34:1 14:1 38:4 17:4 18:2 83:2 16:2 23:4 20:4 41:3 25:2 42:2 43:4 44:2 28:1 45:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	123	Steffen From	Lopunny Dusknoir	22114				papier		2026-12-26T17:43:46.503755+00:00	9:4 10:2 11:4 102:3 103:2 142:2 15:1 101:1 34:1 35:1 38:4 17:3 174:2 180:2 18:1 20:4 22:4 23:3 21:3 41:2 25:2 128:2 42:2 29:4 150:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	124	Tobias Walther	Gholdengo Lunatone	22115				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:3 49:2 48:2 14:1 50:1 101:1 51:4 18:3 40:2 181:1 52:1 21:4 53:4 54:4 55:3 24:1 56:1 20:1 73:1 26:1 57:2 58:1 59:1 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	125	Denis Kienzler	Dragapult Dusknoir	22116				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 14:1 35:1 34:1 37:1 38:4 17:4 18:3 39:2 83:1 20:4 23:4 41:3 25:2 22:2 21:1 42:2 43:2 44:2 28:1 45:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	126	Janus Wagner	Tera Box	22117				papier		2026-12-26T17:43:46.503755+00:00	4:4 5:4 13:2 133:2 149:1 81:1 12:1 14:1 34:1 35:1 96:1 97:1 122:1 107:1 118:1 123:4 18:2 19:1 40:1 38:1 21:4 23:4 137:2 55:1 25:1 24:1 128:1 41:1 108:1 139:1 27:2 89:4 44:2 141:1 75:1 61:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	129	Mees Brenninkmeijer	Gardevoir Jellicent	22118				papier		2026-12-26T17:43:46.503755+00:00	36:3 90:2 91:1 92:2 93:2 94:2 96:1 35:1 97:1 14:1 98:1 95:1 17:4 38:4 40:1 180:1 23:4 55:3 22:3 21:2 25:2 41:2 67:1 24:1 88:2 59:2 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	130	Andrea Drastic Morales	Tera Box	22119				papier		2026-12-26T17:43:46.503755+00:00	4:3 129:1 5:4 13:2 133:2 130:1 131:1 132:1 149:1 118:1 81:1 96:1 122:1 35:1 97:1 14:1 34:1 123:4 18:2 38:1 40:1 21:4 23:3 137:2 155:1 55:1 20:1 24:1 25:1 139:1 57:1 27:2 140:1 89:4 28:1 141:1 75:1 44:1 61:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	131	Vincenzo Cipolla	Dragapult Dusknoir	22120				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 35:1 34:1 37:1 36:1 14:1 38:4 17:4 18:3 39:2 16:1 40:1 23:4 20:4 41:3 25:2 42:2 43:3 44:2 45:1 28:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	201	Matteo Negro	Dragapult Dusknoir	22120				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 35:1 34:1 37:1 36:1 14:1 38:4 17:4 18:3 39:2 16:1 40:1 23:4 20:4 41:3 25:2 42:2 43:3 44:2 45:1 28:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	307	Luca Ahlers	Dragapult Dusknoir	22120				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 35:1 34:1 37:1 36:1 14:1 38:4 17:4 18:3 39:2 16:1 40:1 23:4 20:4 41:3 25:2 42:2 43:3 44:2 45:1 28:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	133	Steff Nys	Gardevoir Jellicent	22121				papier		2026-12-26T17:43:46.503755+00:00	36:3 93:2 94:1 90:2 91:1 92:2 95:1 97:1 14:1 98:1 96:1 179:1 38:4 17:4 40:1 51:1 23:4 55:3 22:3 21:3 25:2 41:1 24:1 67:1 88:2 104:1 59:1 99:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	134	Lennart Omerovic	Gholdengo Lunatone	22122				papier		2026-12-26T17:43:46.503755+00:00	76:2 46:2 47:3 48:2 49:2 101:1 50:1 14:1 72:1 51:4 18:4 40:2 174:1 21:4 53:4 55:3 20:2 54:2 73:1 26:1 25:1 57:2 58:1 74:2 60:6 61:3 75:2
+k	Raging Bolt	SCR 111	SCR	111	Basic	No	seite
+k	Judge	DRI 167	DRI	167	Supporter	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	135	Cristiano Longordo	Raging Bolt Ogerpon	22123				papier		2026-12-26T17:43:46.503755+00:00	4:2 175:1 5:3 118:3 236:2 13:2 117:2 120:1 35:1 97:1 149:1 14:1 121:1 122:1 124:4 123:2 40:1 237:1 18:1 21:4 55:3 23:3 25:2 126:2 26:1 27:2 199:1 89:5 75:3 60:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	136	Fabrizio Burgagni	Grimmsnarl Froslass	20511				papier		2026-12-26T17:43:46.503755+00:00	36:4 183:3 184:2 185:2 222:2 203:2 187:1 176:1 107:1 34:1 38:4 51:4 17:3 18:2 41:2 21:2 25:2 20:1 23:1 24:1 67:1 178:1 22:1 137:1 68:2 104:1 57:1 189:2 59:1 62:8
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	137	Andrin Linus Müller	Gholdengo Lunatone	22124				papier		2026-12-26T17:43:46.503755+00:00	46:3 71:1 47:4 49:2 48:2 102:1 103:1 50:1 14:1 51:4 18:3 40:2 52:1 204:1 53:4 21:4 55:3 54:3 20:1 73:1 26:1 57:2 68:1 74:2 60:6 61:3 75:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	138	Lenni Lassila	Tera Box	21394				papier		2026-12-26T17:43:46.503755+00:00	4:3 129:1 5:4 13:2 133:2 130:1 131:1 132:1 149:1 35:1 14:1 107:1 34:1 97:1 96:1 118:1 81:1 123:4 18:2 40:1 38:1 21:4 23:3 137:2 55:1 25:1 24:1 155:1 108:1 139:1 57:1 27:2 59:1 89:4 44:1 141:1 75:1 61:1 28:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	139	Elias Haremsa	Dragapult Dusknoir	22125				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 34:1 37:1 35:1 14:1 17:4 38:4 18:3 83:2 40:1 39:1 23:4 20:4 25:3 41:3 42:2 43:3 44:2 28:1 45:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	140	Joshua Bausch	Gardevoir Jellicent	22126				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:1 92:2 36:3 93:2 94:1 98:1 14:1 97:1 95:1 96:1 17:4 51:3 38:3 23:4 22:3 55:3 25:2 21:2 41:1 67:1 108:1 24:1 88:1 57:1 104:1 59:1 99:1 44:7 62:3
+k	Hoopa ex	PAR 98	PAR	98	Basic	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	141	Bjarne Mathea	Tera Box	22127				papier		2026-12-26T17:43:46.503755+00:00	4:3 129:1 5:4 13:2 133:2 149:1 14:1 81:1 122:1 118:1 97:1 96:1 34:1 200:1 107:1 35:1 238:1 123:4 18:2 40:1 38:1 23:4 21:4 137:2 55:1 25:1 24:1 57:1 139:1 27:2 89:4 62:3 44:1 141:1 61:1 75:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	142	Christoph Stein	Gholdengo Lunatone	21341				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 14:1 50:1 72:1 51:4 18:3 40:2 21:4 54:4 53:4 55:3 20:1 24:1 56:1 73:1 26:1 57:2 58:1 59:2 60:7 61:4
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	143	András Zubor	Grimmsnarl Froslass	22128				papier		2026-12-26T17:43:46.503755+00:00	183:3 184:2 185:2 36:3 202:2 203:2 33:1 187:1 113:1 66:1 51:4 17:4 38:4 18:2 41:2 25:2 22:2 21:2 137:1 178:1 67:1 20:1 68:2 104:1 57:1 189:3 59:1 62:8
+k	Dusk Ball	SSP 175	SSP	175	Item	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	144	Nikolaj Busow	Alakazam Dudunsparce	22129				papier		2026-12-26T17:43:46.503755+00:00	193:4 195:4 190:4 191:3 192:4 13:1 39:4 18:3 174:2 16:2 196:1 20:4 22:4 25:2 21:2 198:2 197:2 41:1 239:1 199:3 59:2 44:4 150:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	145	Nils Menzi	Charizard Pidgeot	22130				papier		2026-12-26T17:43:46.503755+00:00	0:3 212:1 2:1 3:2 6:2 64:1 148:1 8:2 176:1 36:1 66:1 65:1 145:1 14:1 38:4 51:3 18:3 17:2 40:1 20:4 22:3 23:3 24:2 178:1 41:1 127:1 68:2 59:2 28:5 165:2 29:1 62:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	146	Brennan Kamerman	Mega Absol Box	22131				papier		2026-12-26T17:43:46.503755+00:00	36:3 200:2 142:2 144:2 35:1 34:1 145:1 14:1 113:1 187:1 51:4 18:4 84:3 17:2 38:2 41:2 86:2 25:2 21:2 55:2 137:2 87:1 88:2 100:2 104:1 147:2 62:6 165:2 60:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	148	Tim Demba	Dragapult Charizard	22132				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:2 0:2 2:1 3:2 33:2 36:1 65:1 14:1 38:4 18:3 51:3 17:2 39:1 40:1 20:4 23:3 22:2 24:1 25:1 21:1 41:1 57:1 68:1 42:1 59:1 28:5 43:3 45:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	149	Malthe Bogø	Gardevoir Jellicent	21725				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 93:2 94:1 14:1 179:1 98:1 97:1 96:1 38:4 17:4 51:2 40:1 23:4 55:3 22:2 25:2 21:2 67:1 24:1 41:1 88:2 68:1 59:1 99:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	150	Cor Steging	Ceruledge	22133				papier		2026-12-26T17:43:46.503755+00:00	214:2 215:2 216:3 48:2 49:2 14:1 217:1 121:1 180:4 18:3 19:1 38:1 40:1 23:4 21:4 54:3 55:2 25:2 24:1 182:1 60:11 28:5 29:2 219:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	151	Denis Provázek	Dragapult Dusknoir	22134				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:3 10:2 11:1 33:2 37:1 14:1 35:1 34:1 17:4 38:4 39:2 18:2 16:1 40:1 20:4 23:4 41:3 22:2 25:2 42:2 43:2 44:2 45:1 28:1
+k	Dunsparce	JTG 120	JTG	120	Basic	No	seite
+k	Abra	MEW 63	MEW	63	Basic	No	seite
+k	Giacomo	PAL 182	PAL	182	Supporter	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	152	Jessy Moutamalle	Alakazam Dudunsparce	22135				papier		2026-12-26T17:43:46.503755+00:00	240:4 195:4 190:3 241:1 191:4 192:4 13:2 34:1 14:1 145:1 39:4 18:4 196:1 52:1 242:1 84:1 22:4 20:4 239:3 25:2 21:1 182:1 59:3 44:4 150:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	153	Ann-Kathrin Lenzen	Ceruledge	22136				papier		2026-12-26T17:43:46.503755+00:00	214:3 215:1 216:3 49:2 48:2 121:1 14:1 218:4 18:3 180:2 19:1 40:1 21:4 23:4 25:2 55:2 54:2 24:1 182:1 42:1 60:10 28:5 29:3 219:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	155	Reda Zekkari	Grimmsnarl Froslass	22137				papier		2026-12-26T17:43:46.503755+00:00	36:4 202:3 203:2 183:3 184:2 185:2 14:1 34:1 33:1 51:4 17:4 38:3 18:1 20:2 25:2 41:2 67:1 22:1 24:1 23:1 21:1 137:1 68:2 104:1 57:1 189:3 59:1 62:9
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	156	Jonas Oertel	Gardevoir Jellicent	22138				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 93:2 94:1 96:1 95:1 98:1 14:1 97:1 38:4 17:4 51:1 18:1 180:1 23:4 55:3 22:2 25:2 21:2 41:1 67:1 86:1 24:1 68:1 88:1 59:1 99:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	157	Riccardo Lamera	Charizard Pidgeot	22139				papier		2026-12-26T17:43:46.503755+00:00	0:3 1:1 212:1 2:1 63:1 3:3 6:1 7:1 64:1 8:2 113:1 14:1 65:1 153:1 66:1 177:1 38:4 18:3 51:2 17:2 19:1 20:4 23:3 22:3 24:2 41:1 67:1 68:2 57:1 59:1 42:1 70:1 28:6 165:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	158	Bartosz Borecki	Gholdengo Lunatone	22140				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 102:1 103:1 14:1 50:1 51:4 18:3 40:2 52:1 17:1 53:4 21:3 55:3 20:2 54:2 23:1 73:1 24:1 26:1 57:2 58:1 59:1 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	159	Melanie Van Der Elsen	Gholdengo Lunatone	22141				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 49:2 48:2 105:1 106:1 50:1 14:1 51:4 18:3 174:2 17:1 40:1 52:1 54:4 53:4 55:3 21:3 20:2 26:1 57:2 58:1 59:1 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	160	Stella Drahovska	Gardevoir	22142				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 179:1 14:1 97:1 95:1 98:1 96:1 17:4 38:3 51:2 180:1 40:1 23:4 22:3 55:3 41:2 25:2 21:2 67:1 24:1 88:2 68:1 99:1 59:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	161	Claudio Esposito	Gholdengo Lunatone	22143				papier		2026-12-26T17:43:46.503755+00:00	46:2 76:1 71:1 47:4 48:2 49:2 102:1 103:1 50:1 14:1 18:4 51:3 40:2 52:1 174:1 53:4 55:3 54:3 21:3 20:2 25:1 73:1 67:1 57:2 58:1 59:1 60:8 61:3
+k	Gimmighoul	MEG 67	MEG	67	Basic	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	162	Gergely Kis	Gholdengo Lunatone	22144				papier		2026-12-26T17:43:46.503755+00:00	46:3 243:1 47:4 48:2 49:2 102:1 103:1 14:1 50:1 51:4 18:3 40:2 53:4 55:3 54:3 21:3 20:2 25:1 26:1 23:1 57:2 58:1 74:2 60:7 61:3 75:2
+k	Abra	TWM 80	TWM	80	Basic	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	163	Salvatore Camiolo	Alakazam Dudunsparce	22145				papier		2026-12-26T17:43:46.503755+00:00	190:3 244:1 191:4 192:3 193:2 194:2 195:3 13:2 176:1 145:1 14:1 39:4 16:3 18:3 38:2 196:1 20:4 22:3 21:2 25:2 197:2 198:2 199:3 59:1 44:3 29:1 150:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	164	Dimitri Leon Stanojevic	Gholdengo Lunatone	22146				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 211:1 48:2 49:2 233:1 103:1 14:1 50:1 51:3 18:3 40:2 174:1 52:1 83:1 53:4 55:3 54:2 20:2 24:1 23:1 26:1 73:1 86:1 21:1 108:1 57:2 58:1 59:1 60:7 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	165	Deniz Oeltjen	Dragapult Dusknoir	21307				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 37:1 35:1 14:1 34:1 17:4 38:4 18:3 83:2 39:1 40:1 20:4 23:4 25:3 41:3 42:2 43:2 28:2 44:2 45:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	182	Alberto Conti	Dragapult Dusknoir	21307				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 37:1 35:1 14:1 34:1 17:4 38:4 18:3 83:2 39:1 40:1 20:4 23:4 25:3 41:3 42:2 43:2 28:2 44:2 45:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	380	Domenico Corniola	Dragapult Dusknoir	21307				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 37:1 35:1 14:1 34:1 17:4 38:4 18:3 83:2 39:1 40:1 20:4 23:4 25:3 41:3 42:2 43:2 28:2 44:2 45:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	166	Julius Brunfeldt	Gardevoir	20141				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 179:1 98:1 96:1 97:1 14:1 17:4 38:3 180:2 51:1 23:4 55:3 22:3 21:2 41:2 25:2 24:1 67:1 88:3 68:1 59:2 44:8 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	167	Alexander Stoppel	Gardevoir	22147				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 98:1 179:1 95:1 14:1 96:1 97:1 93:1 17:4 38:3 180:1 51:1 40:1 23:4 55:3 25:2 22:2 21:2 41:1 67:1 24:1 88:3 68:2 59:1 99:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	168	Anthony Blanchard	Gardevoir	22148				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 97:1 95:1 96:1 14:1 179:1 98:1 17:4 38:3 180:2 40:1 51:1 23:4 55:3 22:2 25:2 21:2 67:1 41:1 24:1 88:3 68:2 59:2 44:7 62:3
+k	Wally's Compassion	MEG 132	MEG	132	Supporter	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	169	Michael Beriguete Rinke	Lopunny Dusknoir	22149				papier		2026-12-26T17:43:46.503755+00:00	9:3 10:2 11:3 102:2 103:2 7:1 8:1 34:1 14:1 33:1 97:1 149:1 15:1 35:1 142:1 39:3 38:3 17:2 18:2 245:1 136:1 22:4 20:4 23:4 21:3 25:2 128:2 41:1 42:1 29:4 150:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	170	Peer-Ole Gronwald	Charizard Pidgeot	22150				papier		2026-12-26T17:43:46.503755+00:00	0:3 2:1 212:1 3:2 9:2 10:1 11:1 7:1 6:1 148:1 8:2 14:1 66:1 176:1 15:1 65:1 38:4 18:3 17:2 51:2 19:1 20:4 23:4 22:3 24:2 41:1 68:2 151:1 152:1 59:1 28:5 29:2 165:1
+k	Carvanha	PFL 60	PFL	60	Basic	No	seite
+k	Mega Sharpedo ex	PFL 61	PFL	61	Stage 1	No	seite
+k	Toxel	PFL 67	PFL	67	Basic	No	seite
+k	Toxtricity	PFL 68	PFL	68	Stage 1	No	seite
+k	Purrloin	WHT 55	WHT	55	Basic	No	seite
+k	Seviper	PFL 62	PFL	62	Basic	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	173	Mark Høstrup	Sharpedo Toxtricity	22151				papier		2026-12-26T17:43:46.503755+00:00	246:3 247:3 248:3 249:2 36:2 187:1 113:1 14:1 145:1 250:1 251:1 38:4 18:4 180:3 17:3 40:1 20:4 23:4 21:1 24:1 57:2 164:1 188:1 140:2 152:1 62:9
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	174	Jan Vincent Aalbers	Gardevoir Jellicent	22152				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:1 92:2 36:3 93:2 94:1 96:1 98:1 14:1 95:1 97:1 35:1 17:4 38:4 51:1 40:1 23:4 55:3 22:3 25:2 41:2 21:2 67:1 24:1 88:1 104:1 59:2 44:7 62:3
+k	Ancient Booster Energy Capsule	TEF 140	TEF	140	Tool	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	175	Sasha Bargi	Raging Bolt Ogerpon	22153				papier		2026-12-26T17:43:46.503755+00:00	117:3 118:3 236:2 121:1 97:1 14:1 35:1 124:3 123:3 18:2 237:1 51:1 85:1 84:1 21:4 55:3 23:2 25:2 137:2 86:2 73:1 126:1 26:1 182:1 252:1 27:2 89:6 60:4 75:4
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	176	Alexander Weber	Charizard Pidgeot	22154				papier		2026-12-26T17:43:46.503755+00:00	0:3 2:1 212:1 3:2 6:2 148:1 8:2 153:1 145:1 36:1 14:1 176:1 66:1 38:4 51:3 18:3 17:2 40:1 20:4 23:3 22:3 24:2 41:1 178:1 127:1 68:2 69:1 59:2 28:5 165:2 29:1 62:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	177	Jamie Hindley	Gardevoir Jellicent	22155				papier		2026-12-26T17:43:46.503755+00:00	36:3 90:2 91:1 92:2 93:2 94:1 98:1 97:1 96:1 14:1 95:1 35:1 17:4 38:4 51:1 40:1 23:4 55:3 22:3 21:2 25:2 41:2 24:1 67:1 88:1 100:1 59:2 99:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	178	Duy Tran	Ceruledge	22156				papier		2026-12-26T17:43:46.503755+00:00	232:2 214:2 216:3 49:2 48:2 121:1 14:1 217:1 218:3 180:3 18:3 40:2 23:4 21:3 54:3 55:2 25:2 24:1 182:1 60:10 28:6 29:2 219:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	179	Nicolas Bailly	Gholdengo Lunatone	22157				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 49:2 48:2 102:1 103:1 14:1 50:1 101:1 51:4 18:3 40:2 52:1 53:4 55:3 54:3 20:2 21:2 23:1 26:1 24:1 57:2 58:1 59:2 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	183	Szymon Ulfig	Gardevoir Jellicent	22158				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 93:2 94:1 97:1 14:1 98:1 96:1 95:1 17:4 38:3 180:1 51:1 40:1 23:4 55:3 21:2 22:2 25:2 41:2 24:1 67:1 88:1 68:1 104:1 59:2 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	184	Leonardo Andreoni	Gholdengo Lunatone	22159				papier		2026-12-26T17:43:46.503755+00:00	46:3 71:1 47:4 49:2 48:2 101:1 72:1 14:1 50:1 51:4 18:4 40:2 53:4 21:4 55:3 20:2 54:2 24:1 73:1 67:1 57:2 58:1 59:2 60:7 61:4
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	185	Vincent Jouare	Joltik Box	22160				papier		2026-12-26T17:43:46.503755+00:00	77:2 78:1 80:2 81:2 82:1 35:1 14:1 122:1 97:1 34:1 72:1 123:4 18:4 51:4 17:1 21:4 23:4 86:3 26:1 55:1 108:1 25:1 137:1 57:1 221:1 88:1 220:1 89:5 75:5 61:3
+k	Relicanth	TEF 84	TEF	84	Basic	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	186	Alessandro Vezzoni	Gardevoir Jellicent	22161				papier		2026-12-26T17:43:46.503755+00:00	36:3 93:2 94:2 90:2 91:1 92:2 96:1 35:1 14:1 97:1 253:1 95:1 98:1 17:4 38:4 51:1 40:1 23:4 55:3 22:3 25:2 21:2 24:1 41:1 67:1 197:1 88:1 59:2 44:7 62:3
+k	Dwebble	DRI 11	DRI	11	Basic	No	seite
+k	Crustle	DRI 12	DRI	12	Stage 1	No	seite
+k	Ethan's Sudowoodo	DRI 93	DRI	93	Basic	No	seite
+k	Shuckle	MEG 11	MEG	11	Basic	No	seite
+k	Luxurious Cape	PAR 166	PAR	166	Tool	No	seite
+k	Rock Chestplate	SVI 192	SVI	192	Tool	No	seite
+k	Therapeutic Energy	PAL 193	PAL	193	Special Energy	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	187	Quinty Van Malsen	Crustle	22162				papier		2026-12-26T17:43:46.503755+00:00	254:3 255:3 256:2 144:1 145:1 257:1 51:4 18:4 38:4 123:3 169:1 205:1 52:1 86:3 26:1 20:1 21:1 73:1 146:1 55:1 108:1 128:1 258:2 100:1 68:1 57:1 259:1 59:2 89:5 60:3 165:2 260:1 29:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	188	Baran Güntekin	Gholdengo Lunatone	22163				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 102:1 103:1 50:1 14:1 51:4 18:3 40:2 53:4 54:4 21:3 55:3 24:1 20:1 26:1 23:1 73:1 57:2 58:1 59:2 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	189	Louis Boisson	Gholdengo Lunatone	22164				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 49:2 48:2 14:1 36:1 50:1 51:4 18:3 40:1 174:1 52:1 181:1 54:4 53:4 21:4 55:3 20:2 26:1 182:1 57:2 58:1 59:1 60:7 61:3 62:1
+k	Energy Search Pro	SSP 176	SSP	176	Item	Yes	seite
+k	Rigid Band	MEW 165	MEW	165	Tool	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	190	Alexander Schlemmer	Gholdengo	22165				papier		2026-12-26T17:43:46.503755+00:00	46:2 76:1 71:1 47:4 244:2 191:2 192:2 50:1 14:1 51:3 174:2 40:2 18:2 205:1 53:4 20:4 21:2 23:1 55:1 41:1 22:1 24:1 198:1 261:1 57:2 262:1 74:2 61:3 44:2 75:2 28:1 141:1 89:1 60:1 62:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	191	Matěj Nesvadba	Charizard Pidgeot	22166				papier		2026-12-26T17:43:46.503755+00:00	0:3 2:2 3:2 9:2 10:1 11:1 6:1 7:1 148:1 8:2 177:1 65:1 66:1 15:1 14:1 38:4 51:3 18:2 17:2 40:1 19:1 20:4 23:3 22:3 24:2 41:2 127:1 68:2 59:2 28:5 29:2
+k	Ho-Oh	SSP 19	SSP	19	Basic	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	192	Jean Fernandes	Charizard Pidgeot	22167				papier		2026-12-26T17:43:46.503755+00:00	0:3 2:1 212:1 3:2 6:2 64:1 8:2 36:2 145:1 263:1 14:1 176:1 66:1 51:4 38:3 17:2 18:2 39:1 19:1 20:4 23:3 22:3 24:2 108:1 41:1 151:1 57:1 68:1 59:1 199:1 28:5 62:2 29:1 165:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	193	Ewan Price	Joltik Box	22168				papier		2026-12-26T17:43:46.503755+00:00	77:2 78:1 82:2 80:2 81:2 72:1 34:1 122:1 97:1 14:1 35:1 107:1 51:4 18:4 123:4 21:4 23:3 86:3 55:1 25:1 137:1 108:1 26:1 57:1 88:1 220:1 221:1 75:5 89:5 61:3
+k	Scyther	MEW 123	MEW	123	Basic	No	seite
+k	Scizor	OBF 141	OBF	141	Stage 1	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	195	Tim-Lucas Bartsch	Gholdengo	22169				papier		2026-12-26T17:43:46.503755+00:00	76:3 46:1 47:4 50:2 264:1 265:1 102:1 103:1 14:1 36:1 107:1 51:3 18:3 40:2 174:2 20:4 53:4 21:2 25:2 108:1 41:1 261:1 55:1 128:1 57:3 59:1 74:1 61:3 75:2 28:1 141:1 62:1 44:1 60:1 89:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	196	Quy Duc Dao	Gardevoir	22170				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 93:2 179:1 98:1 97:1 96:1 14:1 95:1 38:4 17:4 51:2 40:1 23:4 55:3 22:2 25:2 67:1 21:1 20:1 41:1 24:1 88:2 68:1 99:1 59:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	198	Niklas Rappel	Mega Absol Box	22171				papier		2026-12-26T17:43:46.503755+00:00	36:3 142:2 200:2 144:2 187:1 145:1 34:1 35:1 14:1 113:1 51:4 18:4 84:3 17:2 38:2 86:3 21:2 25:2 137:2 55:2 41:2 87:1 100:2 88:2 147:2 62:6 165:2 60:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	199	Seán Breen	Grimmsnarl Froslass	22172				papier		2026-12-26T17:43:46.503755+00:00	36:4 183:3 184:2 185:2 202:2 203:2 66:1 187:1 34:1 33:1 176:1 38:4 51:4 17:3 18:2 25:2 41:2 21:2 67:1 178:1 20:1 24:1 23:1 22:1 68:2 57:1 104:1 189:2 59:1 62:8
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	200	Ashwin van Gool	Gardevoir	22173				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 98:1 93:1 201:1 97:1 14:1 95:1 17:4 38:3 180:2 51:2 23:4 55:3 41:2 22:2 25:2 21:2 67:1 24:1 88:2 68:2 59:2 44:7 62:3
+k	Iron Defender	MEG 118	MEG	118	Item	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	202	Philipp Purschke	Gholdengo	22174				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 50:2 264:1 265:1 14:1 72:1 36:1 51:4 18:3 174:2 40:2 205:1 20:4 53:4 266:2 25:2 21:2 41:1 55:1 261:1 57:2 199:3 61:4 60:1 89:1 75:1 44:1 28:1 141:1 62:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	203	Jan Rodek	Tera Box	21770				papier		2026-12-26T17:43:46.503755+00:00	4:4 5:4 13:2 133:2 107:1 149:1 12:1 81:1 122:1 118:1 96:1 97:1 35:1 14:1 34:1 123:4 18:2 40:1 38:1 237:1 21:4 23:4 137:2 25:1 55:1 41:1 24:1 139:1 57:1 27:2 42:1 89:4 44:2 141:1 75:1 61:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	204	Paulo Weissheimer	Gholdengo Joltik Box	22175				papier		2026-12-26T17:43:46.503755+00:00	46:2 71:2 47:3 77:2 80:2 50:2 14:1 107:1 82:1 81:1 35:1 51:4 18:4 40:1 84:1 17:1 85:1 53:3 86:3 21:2 55:2 20:1 87:1 41:1 108:1 57:2 88:1 74:2 75:4 89:4 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	205	Mattia Lorusso	Dragapult Charizard	22176				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:2 0:2 63:1 3:2 65:1 33:1 37:1 36:1 14:1 38:4 17:3 51:3 18:3 23:4 20:4 41:2 22:2 24:1 25:1 127:1 68:1 57:1 42:1 28:5 43:4
+k	Great Ball	PAL 183	PAL	183	Item	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	206	Denis Großmann	Alakazam Dudunsparce	22177				papier		2026-12-26T17:43:46.503755+00:00	190:3 244:1 191:3 192:3 193:2 194:1 195:3 145:1 14:1 33:1 13:1 176:1 16:3 39:2 18:2 40:1 169:1 196:1 38:1 20:4 22:3 267:3 197:3 41:1 198:1 25:1 182:1 21:1 170:1 199:2 59:1 42:1 44:4 150:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	207	Tobias Riester	Gardevoir	21340				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 97:1 96:1 98:1 14:1 201:1 93:1 17:4 38:3 180:2 40:1 51:1 23:4 55:3 25:2 21:2 41:2 22:2 24:1 67:1 68:2 104:1 88:1 59:2 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	208	Enrique Simón Villafranca	Lopunny Dusknoir	22178				papier		2026-12-26T17:43:46.503755+00:00	9:4 10:2 11:3 102:3 103:3 142:2 35:1 34:1 14:1 149:1 15:1 33:1 38:4 39:3 17:2 18:2 20:4 23:4 22:4 21:2 128:2 25:2 41:1 42:2 29:4 150:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	209	Tobias Thesing	Gardevoir	22179				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 98:1 201:1 14:1 97:1 96:1 179:1 95:1 176:1 38:4 17:3 51:2 40:1 23:3 21:2 22:2 55:2 25:2 41:2 20:1 67:1 24:1 88:2 68:1 99:2 44:8 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	210	Sajjad Mannan	Dragapult Dusknoir	22180				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 153:1 37:1 14:1 34:1 17:4 38:3 51:3 18:1 40:1 20:4 23:4 41:2 25:2 22:1 55:1 139:1 68:1 69:1 57:1 59:1 152:1 43:2 44:2 28:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	211	Leeroy Bitbol	Mega Absol Box	22181				papier		2026-12-26T17:43:46.503755+00:00	36:3 200:2 142:2 144:2 35:1 34:1 145:1 14:1 113:1 187:1 51:4 84:3 18:3 38:3 17:2 205:1 21:2 55:2 86:2 25:2 41:2 87:1 198:1 137:1 88:2 100:2 147:2 62:6 60:2 165:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	212	Aleksander Domek	Raging Bolt Ogerpon	22182				papier		2026-12-26T17:43:46.503755+00:00	4:2 129:1 5:3 118:3 117:2 13:2 35:1 236:1 149:1 97:1 14:1 121:1 120:1 119:1 124:4 18:2 237:1 40:1 123:1 23:4 21:4 55:3 25:3 137:1 26:1 27:2 42:1 89:5 60:3 75:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	214	Juho Kallama	Gholdengo Lunatone	22183				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 233:1 103:1 50:1 14:1 51:4 18:3 174:1 40:1 53:4 55:3 54:3 21:3 20:2 26:1 23:1 128:1 24:1 73:1 57:2 58:1 59:1 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	215	Arthur Trutzschler	Gardevoir Jellicent	22184				papier		2026-12-26T17:43:46.503755+00:00	36:3 90:2 91:1 92:2 93:2 94:2 96:1 35:1 97:1 14:1 98:1 95:1 17:4 38:4 51:1 40:1 23:4 55:3 22:3 21:2 25:2 41:2 67:1 24:1 104:1 88:1 59:2 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	216	Benjamin Bladh	Charizard Pidgeot	22185				papier		2026-12-26T17:43:46.503755+00:00	0:3 2:2 3:2 6:2 148:1 8:2 102:1 103:1 66:1 145:1 36:1 14:1 13:1 65:1 38:4 18:3 51:2 19:1 17:1 40:1 39:1 20:4 23:4 22:2 24:2 41:1 68:2 151:1 152:1 59:1 28:5 29:2 165:1 62:1
+k	Cleffa	OBF 80	OBF	80	Basic	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	217	Abdelhak Kaddour	Charizard Dragapult	22186				papier		2026-12-26T17:43:46.503755+00:00	30:3 31:3 32:1 0:3 212:1 63:1 3:3 36:1 153:1 268:1 65:1 14:1 51:4 18:4 17:3 38:2 20:4 23:3 22:2 25:1 21:1 41:1 24:1 68:2 57:1 151:1 152:1 28:5 43:4
+k	Armarouge	SVI 41	SVI	41	Stage 1	No	seite
+k	Ethan's Ho-Oh ex	DRI 39	DRI	39	Basic	No	seite
+k	Reshiram ex	WHT 20	WHT	20	Basic	No	seite
+k	Roaring Moon ex	PAR 124	PAR	124	Basic	No	seite
+k	Durant ex	SSP 4	SSP	4	Basic	No	seite
+k	Prism Energy	BLK 86	BLK	86	Special Energy	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	219	Thomas Wojtysiak	Ho-Oh Armarouge	22187				papier		2026-12-26T17:43:46.503755+00:00	232:3 269:3 270:2 96:1 113:1 14:1 271:1 107:1 272:1 12:1 133:1 80:1 121:1 65:1 97:1 273:1 35:1 38:4 218:4 18:2 17:2 23:4 21:4 25:3 41:1 27:3 28:7 274:3 219:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	220	Tymoteusz Dziedzic	Dragapult Dusknoir	22188				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:2 9:2 10:2 11:1 33:2 115:1 116:1 37:1 36:1 35:1 14:1 34:1 17:4 38:4 18:3 39:2 40:1 20:4 23:4 41:3 25:2 42:2 43:3 44:2 28:1 45:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	221	Nico Sciavilla	Mega Absol Box	21752				papier		2026-12-26T17:43:46.503755+00:00	36:3 142:2 200:2 144:2 187:1 145:1 14:1 35:1 34:1 113:1 51:4 18:4 38:3 84:3 17:2 21:2 55:2 25:2 137:2 86:2 41:2 87:1 100:2 88:2 147:2 62:6 60:2 165:2
+k	Alakazam	TWM 82	TWM	82	Stage 2	No	seite
+k	Bill's Transfer	MEW 156	MEW	156	Supporter	No	seite
+k	Lucky Helmet	TWM 158	TWM	158	Tool	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	222	Alessandro Turiello	Alakazam Dudunsparce	22189				papier		2026-12-26T17:43:46.503755+00:00	193:4 195:3 190:3 244:1 191:4 192:3 275:1 176:1 38:4 276:3 39:3 18:2 196:1 20:4 197:3 267:3 22:2 239:2 41:1 170:1 25:1 198:1 277:1 199:2 59:1 44:4 150:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	223	Hans Peter Sacramento Paling	Gholdengo Lunatone	22190				papier		2026-12-26T17:43:46.503755+00:00	46:3 71:1 47:4 49:2 48:2 102:1 103:1 14:1 50:1 18:4 51:4 40:2 204:1 53:4 55:3 21:3 54:2 20:2 67:1 25:1 23:1 57:2 58:1 59:1 74:1 60:6 61:3 75:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	224	Artur Herdt	Gholdengo Lunatone	20981				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 50:1 14:1 51:4 18:3 40:2 52:1 53:4 21:4 54:4 55:3 24:1 20:1 56:1 73:1 26:1 57:2 58:1 59:2 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	225	Kamil Colatosti	Gardevoir Jellicent	22191				papier		2026-12-26T17:43:46.503755+00:00	36:3 90:2 91:1 92:2 93:2 94:1 98:1 96:1 14:1 35:1 97:1 95:1 38:4 17:4 40:1 51:1 23:4 21:3 55:3 22:3 25:2 41:2 67:1 24:1 88:1 100:1 59:2 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	226	Joël Jost	Gholdengo Lunatone	22192				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:3 48:2 49:2 14:1 50:1 101:1 51:4 18:3 40:2 52:1 53:4 21:4 54:4 55:3 108:1 73:1 56:1 24:1 26:1 20:1 57:2 58:1 59:1 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	227	Michal Truban	Ceruledge	22193				papier		2026-12-26T17:43:46.503755+00:00	214:2 215:2 216:3 48:2 49:2 14:1 121:1 218:4 18:3 180:1 40:1 19:1 23:4 21:3 25:3 55:3 54:2 182:1 210:1 199:1 60:9 28:7 29:2 219:1
+k	Eevee	MEW 133	MEW	133	Basic	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	228	Hae-Seung Yun	Flareon Noctowl	22194				papier		2026-12-26T17:43:46.503755+00:00	4:4 5:4 130:1 278:1 131:2 132:1 13:2 6:1 8:1 134:1 35:1 14:1 133:1 12:1 34:1 18:2 123:2 19:1 135:1 17:1 39:1 136:1 21:4 23:3 20:3 25:1 41:1 128:1 24:1 138:1 22:1 139:1 27:2 140:1 28:2 141:2 89:1 43:1 29:1 75:1
+k	Brute Bonnet	TWM 118	TWM	118	Basic	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	229	Bastien Lamotte	Sharpedo Toxtricity	22195				papier		2026-12-26T17:43:46.503755+00:00	248:3 249:3 246:2 247:2 36:2 279:1 145:1 113:1 187:1 66:1 14:1 38:4 51:3 17:2 18:2 20:4 21:3 23:2 24:2 41:2 55:1 25:1 182:1 188:2 57:1 164:1 68:1 152:2 59:1 62:7
+k	Ceruledge	PFL 20	PFL	20	Stage 1	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	231	Stef Jonge	Ceruledge	22196				papier		2026-12-26T17:43:46.503755+00:00	214:4 216:3 280:1 48:2 49:2 14:1 121:1 218:3 18:3 180:1 19:1 237:1 40:1 21:4 23:4 25:3 55:2 54:2 182:1 210:1 60:8 28:7 29:2 219:1 165:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	232	Alp Ehliz	Gardevoir	22197				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 98:1 179:1 14:1 97:1 95:1 96:1 17:4 38:4 51:2 40:1 23:4 55:3 25:2 41:2 21:2 22:2 67:1 24:1 88:2 68:2 99:1 59:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	233	Marco Walz-Göbel	Dragapult Dusknoir	22198				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 35:1 34:1 37:1 14:1 17:4 38:4 18:3 39:2 16:1 20:4 23:4 41:3 25:2 21:2 42:2 44:2 28:2 43:2 45:1
+k	Charcadet	SCR 29	SCR	29	Basic	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	234	Florian Grunewald	Ceruledge	22199				papier		2026-12-26T17:43:46.503755+00:00	214:2 281:1 232:1 216:3 48:2 49:2 121:1 14:1 217:1 218:4 18:3 17:1 40:1 19:1 180:1 23:4 21:3 55:2 54:2 25:2 182:1 24:1 42:1 60:11 28:5 29:2 219:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	235	Tanguy Resmond	Dragapult Dusknoir	22200				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 34:1 14:1 35:1 36:1 37:1 17:4 38:4 18:2 40:1 16:1 39:1 23:4 20:4 41:3 22:2 25:2 42:2 43:3 44:2 45:1 28:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	236	Jason Welke	Dragapult Dusknoir	22201				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 153:1 35:1 37:1 14:1 36:1 38:4 17:4 18:2 16:1 40:1 39:1 23:4 20:4 41:3 22:2 25:2 42:2 43:3 28:2 44:1 45:1
+k	Riolu	SVI 113	SVI	113	Basic	No	seite
+k	Letter of Encouragement	OBF 189	OBF	189	Item		seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	237	Marcel Kury	Gholdengo Lunatone	22202				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 49:2 48:2 282:1 106:1 14:1 50:1 51:4 174:2 18:2 40:1 21:4 53:4 20:3 54:3 55:2 25:2 283:1 26:1 57:2 59:2 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	238	Marcel Coucouvis	Dragapult Dusknoir	22203				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 34:1 37:1 14:1 35:1 36:1 17:4 38:4 18:2 39:2 40:1 83:1 16:1 20:4 23:4 41:3 25:2 42:2 43:3 44:2 28:1 45:1
+k	N's Zorua	JTG 97	JTG	97	Basic	No	seite
+k	N's Zoroark ex	JTG 98	JTG	98	Stage 1	No	seite
+k	Toedscool	OBF 118	OBF	118	Basic	No	seite
+k	N's Reshiram	JTG 116	JTG	116	Basic	No	seite
+k	Okidogi ex	SFA 36	SFA	36	Basic	No	seite
+k	N's PP Up	JTG 153	JTG	153	Item	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	239	Lorenzo Fulco	N's Zoroark	22204				papier		2026-12-26T17:43:46.503755+00:00	284:4 285:4 286:1 115:1 116:2 287:2 36:2 113:1 14:1 145:1 288:1 187:1 38:4 18:2 17:2 51:1 84:1 20:4 41:2 24:2 289:2 137:1 182:1 21:1 108:1 68:2 164:1 57:1 59:2 154:2 62:7
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	241	Lyder Iversen	Dragapult Dusknoir	22205				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 37:1 14:1 35:1 34:1 38:4 17:4 18:3 39:2 40:1 16:1 20:4 23:4 41:3 22:2 25:2 42:2 44:2 28:2 45:1 43:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	242	Matic Pirnat	Charizard Noctowl	22206				papier		2026-12-26T17:43:46.503755+00:00	4:3 5:3 0:2 1:1 2:1 3:2 7:1 6:1 8:2 13:2 133:2 65:1 149:1 12:1 14:1 18:3 16:3 17:1 224:1 123:1 19:1 20:4 21:3 22:3 24:2 23:1 41:1 139:1 27:2 199:1 28:5 141:2 29:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	244	Alessandro Arca	Gardevoir	22207				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 96:1 14:1 95:1 97:1 179:1 201:1 98:1 17:4 38:3 51:2 180:1 40:1 23:4 55:3 22:2 25:2 21:2 41:1 24:1 67:1 68:2 88:2 59:2 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	245	Bernd Stumpf	Alakazam Dudunsparce	22208				papier		2026-12-26T17:43:46.503755+00:00	194:4 195:4 190:4 191:3 192:3 13:2 14:1 176:1 39:4 16:3 18:3 196:2 169:1 20:4 22:3 197:2 198:2 25:2 128:1 41:1 199:4 44:5 150:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	246	Huy Thang Tran Van	Grimmsnarl Froslass	22209				papier		2026-12-26T17:43:46.503755+00:00	36:4 183:3 184:2 185:2 202:2 203:2 34:1 187:1 107:1 51:4 38:4 17:3 18:2 22:2 25:2 20:2 21:2 41:2 23:1 178:1 24:1 67:1 68:2 104:1 57:1 189:2 59:1 62:8
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	248	Theocharis Iakovidis	Gardevoir Jellicent	22210				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 93:2 94:1 14:1 96:1 97:1 95:1 98:1 179:1 17:4 38:3 51:2 40:1 23:4 55:3 21:2 22:2 25:2 67:1 24:1 41:1 88:2 68:1 59:1 99:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	250	Andrea Fuga	Gardevoir Jellicent	22211				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 93:2 94:1 98:1 14:1 95:1 97:1 96:1 17:4 38:4 51:1 40:1 23:4 55:3 25:2 22:2 21:2 24:1 67:1 41:1 88:1 104:1 68:1 57:1 59:2 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	251	Keano Behaeghe	Gholdengo Lunatone	22212				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 102:1 103:1 50:1 14:1 51:4 18:3 40:2 53:4 54:4 55:3 21:2 20:2 23:1 73:1 24:1 26:1 57:2 58:1 59:2 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	253	Stefan Bückert	Kangaskhan Bouffalant	22213				papier		2026-12-26T17:43:46.503755+00:00	36:3 142:3 143:3 144:2 145:1 34:1 51:4 18:4 123:3 17:2 84:2 86:3 21:2 146:2 87:1 55:1 25:1 137:1 128:1 100:2 88:2 57:1 231:1 147:2 62:5 44:2 60:2 165:2 29:1
+k	Charcadet	PFL 19	PFL	19	Basic	No	seite
+k	Firebreather	PFL 89	PFL	89	Supporter	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	254	Hugo Flokstra	Gholdengo	22214				papier		2026-12-26T17:43:46.503755+00:00	46:3 71:1 47:4 290:2 280:1 216:1 14:1 107:1 50:1 51:4 291:3 18:3 174:1 40:1 20:4 53:4 21:3 86:1 41:1 55:1 210:1 23:1 25:1 57:3 28:9 61:3 219:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	255	Amin Boyaala	Ceruledge	22215				papier		2026-12-26T17:43:46.503755+00:00	214:2 215:1 290:1 216:3 48:2 49:2 121:1 14:1 218:4 18:3 40:2 19:1 23:4 21:4 55:2 54:2 25:2 24:1 182:1 42:1 60:10 28:6 29:3 219:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	256	Bosco Mariño	Gholdengo Lunatone	22216				papier		2026-12-26T17:43:46.503755+00:00	76:2 46:2 47:3 49:2 48:2 102:1 103:1 50:1 14:1 51:4 18:3 40:1 52:1 54:4 53:4 21:3 55:3 20:2 73:1 24:1 23:1 67:1 57:2 58:1 74:2 60:6 61:3 75:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	257	Marc Badia	Charizard Pidgeot	22217				papier		2026-12-26T17:43:46.503755+00:00	0:3 2:2 3:2 9:2 10:1 11:1 7:1 6:1 64:1 8:2 15:1 66:1 14:1 153:1 38:4 18:3 51:3 17:2 19:1 20:4 23:3 22:3 24:2 41:1 25:1 68:2 151:1 59:2 28:5 29:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	258	Andrea Modenese	Gardevoir Jellicent	22218				papier		2026-12-26T17:43:46.503755+00:00	36:3 90:2 91:1 92:2 93:2 94:1 179:1 98:1 95:1 97:1 96:1 35:1 14:1 38:4 17:4 51:1 40:1 23:4 55:3 22:3 21:2 25:2 24:1 41:1 67:1 88:2 59:2 99:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	259	Fabian Krabbe	Gholdengo Lunatone	21492				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 14:1 50:1 101:1 51:4 18:3 40:2 52:1 54:4 21:4 53:4 55:3 24:1 26:1 73:1 20:1 56:1 57:2 58:1 59:1 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	260	Darius Bily	Gholdengo Lunatone	22219				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:3 48:2 49:2 233:1 103:1 50:1 14:1 51:4 18:3 40:2 54:4 21:3 55:3 53:3 56:1 24:1 26:1 73:1 20:1 57:2 58:1 74:2 59:1 60:7 61:3 75:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	261	Thomas Gulino	Dragapult Dusknoir	22220				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 35:1 14:1 34:1 37:1 17:4 38:4 18:3 40:1 39:1 16:1 23:4 20:4 41:3 25:2 21:2 42:2 43:2 28:2 44:2 45:1
+k	Calamitous Snowy Mountain	PAL 174	PAL	174	Stadium	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	262	James Cox	Mega Absol Box	22221				papier		2026-12-26T17:43:46.503755+00:00	36:3 200:2 142:2 187:2 144:1 35:1 34:1 145:1 14:1 113:1 51:4 18:4 84:3 38:2 17:2 86:3 21:2 55:2 25:2 41:2 137:2 87:1 88:2 100:2 292:2 62:6 165:2 60:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	263	Alberto Benvenga	Kangaskhan Bouffalant	22222				papier		2026-12-26T17:43:46.503755+00:00	142:3 143:3 36:3 144:2 176:1 145:1 93:1 51:4 18:4 17:2 123:2 84:1 86:4 137:2 146:2 25:1 55:1 24:1 128:1 21:1 87:1 100:2 88:2 57:1 147:2 62:5 165:3 44:2 60:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	264	Davide Berrino	Dragapult Charizard	22223				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:2 0:3 2:1 3:2 36:2 33:1 14:1 17:3 38:3 18:2 51:2 16:1 20:3 25:2 21:2 41:2 23:2 22:2 128:1 55:1 24:1 127:1 57:1 42:1 28:5 43:3 44:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	265	Aboudoulay Touré	Alakazam Dudunsparce	22224				papier		2026-12-26T17:43:46.503755+00:00	190:4 191:2 192:4 194:4 195:4 14:1 13:1 176:1 16:4 39:4 18:3 196:1 20:4 22:4 25:3 197:3 198:2 199:4 59:2 44:3 29:1 150:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	266	Christoph Wiederker	Gardevoir	22225				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 95:1 179:1 97:1 14:1 98:1 96:1 17:4 38:3 51:2 18:1 180:1 40:1 23:4 55:3 21:2 25:2 22:2 20:1 41:1 24:1 67:1 88:2 68:1 59:1 99:1 44:7 62:3
+k	Ralts	SVI 84	SVI	84	Basic	No	seite
+k	Kirlia	SVI 85	SVI	85	Stage 1	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	267	Bahadir Oncel	Gardevoir Jellicent	22226				papier		2026-12-26T17:43:46.503755+00:00	293:3 294:2 92:2 36:3 93:2 94:1 98:1 14:1 96:1 95:1 97:1 17:4 38:4 51:2 40:1 23:4 55:3 21:2 25:2 22:2 41:2 67:1 24:1 88:1 68:1 59:2 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	268	Tobias Gervin	Raging Bolt Ogerpon	22227				papier		2026-12-26T17:43:46.503755+00:00	4:2 175:1 5:3 117:3 118:3 13:2 35:1 149:1 14:1 236:1 120:1 107:1 124:4 18:2 123:2 40:1 237:1 21:4 23:3 55:3 25:2 137:1 26:1 53:1 128:1 27:2 42:1 89:5 75:3 60:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	269	Yurii Mogyliuk	Gardevoir	22228				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 96:1 97:1 14:1 98:1 107:1 95:1 179:1 17:4 38:2 51:2 180:2 23:4 55:4 22:2 25:2 21:2 41:1 24:1 67:1 88:2 68:1 59:2 44:8 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	270	Jonas Griebel	Ceruledge	22229				papier		2026-12-26T17:43:46.503755+00:00	214:3 215:1 216:3 49:2 48:2 14:1 107:1 217:1 121:1 18:3 180:3 218:2 19:1 40:1 23:4 21:3 54:2 55:2 25:2 24:1 182:1 42:1 60:10 28:6 29:2 219:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	271	Patryk Gabryś	Charizard Pidgeot	22230				papier		2026-12-26T17:43:46.503755+00:00	0:3 2:2 3:2 6:2 148:2 8:2 102:1 103:1 65:1 176:1 145:1 36:1 66:1 14:1 38:3 18:3 51:3 17:2 40:1 19:1 16:1 20:4 23:3 22:2 24:2 41:1 68:2 164:1 59:2 28:5 165:1 29:1 62:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	304	Damian Górski	Charizard Pidgeot	22230				papier		2026-12-26T17:43:46.503755+00:00	0:3 2:2 3:2 6:2 148:2 8:2 102:1 103:1 65:1 176:1 145:1 36:1 66:1 14:1 38:3 18:3 51:3 17:2 40:1 19:1 16:1 20:4 23:3 22:2 24:2 41:1 68:2 164:1 59:2 28:5 165:1 29:1 62:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	272	Alexander Lichtenwald	Dragapult Dusknoir	22231				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:2 9:2 10:2 11:1 33:2 37:1 34:1 14:1 35:1 36:1 38:4 17:4 18:2 39:2 40:1 20:4 23:4 41:3 25:2 21:1 198:1 42:3 43:3 44:2 45:1 28:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	273	Joe Bates	Dragapult Dusknoir	22232				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 37:1 35:1 14:1 34:1 17:4 38:4 39:2 18:2 40:1 23:4 20:4 41:3 22:2 25:2 21:1 42:2 43:3 44:2 28:1 45:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	274	Cynthia Scholtus	Gholdengo Lunatone	22233				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 49:2 48:2 233:1 103:1 14:1 50:1 51:4 18:3 40:2 21:4 54:4 53:4 55:3 24:1 20:1 26:1 73:1 23:1 57:2 58:1 59:1 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	275	Kieran Wainwright	Gardevoir	22234				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 95:1 97:1 14:1 201:1 98:1 96:1 17:4 38:3 51:2 180:2 23:4 22:3 55:3 25:2 21:2 41:1 24:1 67:1 88:2 100:1 68:1 59:2 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	276	Phillip Kalstrup	Mega Absol Box	22235				papier		2026-12-26T17:43:46.503755+00:00	36:3 254:2 255:1 200:2 142:2 35:1 113:1 14:1 145:1 34:1 187:1 51:4 84:3 18:3 38:2 17:2 25:2 41:2 21:2 55:2 86:2 87:1 137:1 146:1 88:2 100:2 258:1 147:1 152:1 62:6 165:2 89:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	277	Matteo Massetti	Dragapult Dusknoir	22236				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 36:1 37:1 35:1 14:1 34:1 17:4 18:3 38:3 39:2 16:1 40:1 23:3 20:3 41:3 25:2 22:2 21:1 42:2 43:3 44:2 45:1 28:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	278	Louis Hogenhout	Gholdengo Lunatone	22237				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 49:2 48:2 50:1 14:1 18:4 51:4 40:2 52:1 54:4 53:4 21:4 55:3 56:2 26:1 20:1 57:2 58:1 59:2 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	279	Patrick Landis	Charizard Pidgeot	22238				papier		2026-12-26T17:43:46.503755+00:00	0:3 63:1 212:1 3:2 9:2 10:1 11:1 7:1 6:1 64:1 8:2 14:1 65:1 66:1 15:1 38:4 51:2 17:2 18:2 19:1 20:4 23:3 22:3 24:2 41:2 67:1 25:1 68:2 69:1 59:1 70:1 28:5 29:2 165:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	281	Philipp Seitz	Charizard Pidgeot	22239				papier		2026-12-26T17:43:46.503755+00:00	0:3 2:2 3:2 6:2 148:1 8:2 9:2 10:1 11:1 177:1 15:1 153:1 14:1 66:1 51:4 38:3 17:2 18:2 19:1 20:4 22:3 23:3 41:2 24:2 68:2 151:1 59:2 28:5 29:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	282	Paweł Syryjczyk	Charizard Pidgeot	22240				papier		2026-12-26T17:43:46.503755+00:00	0:3 2:2 3:2 6:2 64:1 8:2 14:1 36:1 66:1 263:1 145:1 153:1 38:4 51:3 18:3 17:2 40:1 23:4 20:4 22:3 24:2 41:1 68:2 164:1 69:1 199:3 59:1 28:5 62:1 165:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	283	Alexandre Padilla Nascimento Filho	Gholdengo Lunatone	22241				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:3 48:2 49:2 102:1 103:1 101:1 14:1 50:1 51:4 18:3 40:2 54:4 53:4 21:3 55:3 20:1 26:1 24:1 108:1 57:2 68:1 58:1 59:2 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	284	Gioele Dell'Andrino	Charizard Pidgeot	22242				papier		2026-12-26T17:43:46.503755+00:00	0:3 212:1 2:1 3:2 6:2 64:1 148:1 8:2 14:1 177:1 65:1 66:1 36:1 176:1 145:1 38:4 51:3 18:3 17:2 40:1 20:4 23:3 24:2 22:2 41:1 178:1 127:1 68:2 59:2 28:5 165:2 62:1 29:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	285	Axl Di Cicco	Grimmsnarl Froslass	22243				papier		2026-12-26T17:43:46.503755+00:00	36:4 183:3 184:2 185:2 222:2 203:2 153:1 107:1 187:1 176:1 34:1 51:4 17:3 38:3 18:2 169:1 20:2 25:2 41:2 67:1 24:1 22:1 23:1 68:2 104:1 57:1 189:2 59:2 62:7 43:2
+k	Paldean Tauros	SSP 18	SSP	18	Basic	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	286	Rene Dzienus	Ceruledge	22244				papier		2026-12-26T17:43:46.503755+00:00	215:2 290:1 214:1 216:3 49:2 48:2 121:1 14:1 217:1 295:1 180:4 18:2 38:1 205:1 40:1 23:4 21:3 54:2 24:2 55:2 182:1 210:1 42:1 60:11 28:5 29:2 219:1 165:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	287	Lukáš Vícen	Dragapult Dusknoir	22245				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:2 9:2 10:2 11:1 33:2 115:1 116:1 176:1 36:1 14:1 37:1 17:4 38:4 18:2 180:1 39:1 20:4 23:4 41:3 25:3 198:1 57:1 42:1 59:1 43:3 44:2 45:1 28:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	288	Zhen Dong	Gholdengo Lunatone	22246				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 49:2 48:2 102:1 103:1 107:1 14:1 50:1 51:4 18:3 40:2 174:1 53:4 55:3 54:3 21:1 108:1 24:1 73:1 87:1 56:1 128:1 23:1 57:2 58:1 59:1 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	289	Michael Fröhlich	Raging Bolt Ogerpon	22247				papier		2026-12-26T17:43:46.503755+00:00	4:2 129:1 5:3 118:3 117:2 13:2 236:1 119:1 142:1 14:1 122:1 35:1 124:4 18:1 123:1 40:1 17:1 21:4 23:4 55:3 25:2 126:1 137:1 138:1 26:1 73:1 27:2 42:1 89:6 60:3 75:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	290	Sean Hibbert	Gholdengo Lunatone	22248				papier		2026-12-26T17:43:46.503755+00:00	46:3 71:1 47:4 49:2 48:2 102:1 103:1 14:1 50:1 51:4 18:3 40:2 52:1 53:4 54:3 55:3 20:2 21:2 26:1 73:1 24:1 108:1 57:2 58:1 59:1 74:1 60:6 61:3 75:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	291	Erica Buchanan	Gardevoir	22249				papier		2026-12-26T17:43:46.503755+00:00	36:3 293:2 91:2 92:2 95:1 96:1 14:1 98:1 97:1 201:1 179:1 17:4 180:3 51:3 40:1 23:4 55:3 21:2 25:2 41:2 22:2 67:1 24:1 88:2 68:1 100:1 59:2 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	292	Timo Klein	Gardevoir Jellicent	22250				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 93:2 94:1 95:1 98:1 14:1 97:1 96:1 17:4 38:4 51:2 23:4 55:3 21:2 22:2 25:2 24:1 41:1 67:1 88:1 68:1 104:1 99:2 59:1 44:7 62:3
+k	Genesect	SFA 40	SFA	40	Basic	No	seite
+k	Exp. Share	SVI 174	SVI	174	Tool	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	293	Alessandro Meyer	Mega Absol Box	22251				papier		2026-12-26T17:43:46.503755+00:00	36:3 200:2 142:2 187:2 35:1 34:1 14:1 296:1 145:1 113:1 51:4 18:3 84:3 17:2 38:2 204:1 205:1 86:3 21:2 41:2 25:2 55:1 137:1 198:1 87:1 88:2 100:2 297:1 147:2 62:7 165:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	294	Nico Wind	Dragapult Dusknoir	22252				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 37:1 14:1 35:1 34:1 38:4 17:4 18:2 39:2 83:2 40:1 23:4 20:4 41:3 25:3 42:2 43:3 44:2 45:1 28:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	296	Rodney Van Den Velden	Dragapult Dusknoir	22253				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 35:1 34:1 14:1 37:1 38:4 17:4 18:2 39:2 40:1 16:1 20:4 23:4 41:3 25:3 21:1 42:2 43:2 44:2 28:2 45:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	297	Nick Bohdan	Gholdengo Joltik Box	22254				papier		2026-12-26T17:43:46.503755+00:00	46:2 76:2 47:3 77:2 78:1 79:1 80:2 81:1 82:1 50:1 14:1 35:1 51:4 18:4 83:2 40:1 53:4 86:3 55:2 23:1 21:1 20:1 41:1 128:1 87:1 57:2 88:1 74:2 75:4 89:4 61:3
+k	Bouffalant	OBF 174	OBF	174	Basic	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	298	Mauro Montalbano	Kangaskhan Bouffalant	22255				papier		2026-12-26T17:43:46.503755+00:00	36:3 143:2 298:1 142:2 144:2 34:1 176:1 145:1 51:4 38:4 84:3 18:3 17:2 123:2 146:2 86:2 25:2 21:2 55:2 87:1 88:2 57:2 100:2 147:2 62:5 165:2 60:2 29:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	301	Tao Maccarone	Kangaskhan Bouffalant	22256				papier		2026-12-26T17:43:46.503755+00:00	142:4 143:3 36:3 200:1 144:1 35:1 18:4 51:4 123:3 84:2 204:2 17:1 86:4 146:3 21:2 25:1 137:1 24:1 55:1 87:1 100:2 88:2 57:1 147:2 62:5 44:3 60:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	302	Kévin Nephtys Semlali	Sharpedo Toxtricity	22257				papier		2026-12-26T17:43:46.503755+00:00	246:3 247:3 248:2 249:2 113:2 36:2 14:1 187:1 145:1 66:1 18:4 38:4 17:3 40:2 20:4 23:4 21:2 25:2 188:2 57:1 164:1 88:1 140:2 152:2 62:8
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	303	Stefano Bassis	Gardevoir Jellicent	22258				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 93:2 94:1 98:1 179:1 95:1 96:1 97:1 14:1 38:4 17:4 51:2 23:4 55:3 21:2 22:2 25:2 24:1 41:1 67:1 88:2 68:1 99:1 59:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	305	Philipp Zimmer	Mega Absol Box	22259				papier		2026-12-26T17:43:46.503755+00:00	36:3 200:2 142:2 14:1 113:1 35:1 34:1 145:1 187:1 51:4 18:3 84:3 38:2 204:2 17:2 86:4 25:2 137:2 55:2 21:2 41:2 198:1 87:1 100:2 88:2 147:2 62:7 165:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	306	Patrice Bliemeister	Cynthia's Garchomp	22260				papier		2026-12-26T17:43:46.503755+00:00	156:4 157:4 158:3 159:3 160:3 161:1 116:1 145:1 162:1 51:3 38:2 17:2 18:2 39:1 40:1 20:4 56:3 54:2 25:1 24:1 128:1 22:1 23:1 163:3 68:2 199:2 60:6 45:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	308	Emmet McGarrigle	Charizard Pidgeot	22261				papier		2026-12-26T17:43:46.503755+00:00	0:3 63:2 3:2 7:1 6:1 64:1 8:2 36:2 65:1 66:1 145:1 14:1 176:1 38:4 17:3 18:3 51:2 40:1 20:4 22:3 23:3 24:2 41:1 68:2 57:1 164:1 59:2 28:5 165:2 62:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	309	Liliana Imrichová	Charizard Pidgeot	22262				papier		2026-12-26T17:43:46.503755+00:00	0:3 2:2 3:2 7:2 64:1 8:2 9:2 10:1 11:1 66:1 14:1 15:1 177:1 153:1 38:4 17:2 51:2 18:2 19:1 20:4 22:3 23:3 24:2 41:2 67:1 68:2 69:1 70:2 28:5 29:2 165:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	310	Frank Schaumann	Gholdengo Lunatone	22263				papier		2026-12-26T17:43:46.503755+00:00	46:3 76:1 47:4 48:2 49:2 102:1 103:1 14:1 50:1 51:4 18:3 40:2 52:1 53:4 55:3 54:3 20:2 21:2 23:1 24:1 26:1 108:1 57:2 58:1 59:2 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	313	Ibai Montero	Gholdengo Lunatone	22264				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 102:1 103:1 14:1 50:1 101:1 51:4 18:3 40:2 174:1 54:4 53:4 55:3 21:2 73:1 26:1 23:1 20:1 24:1 57:2 58:1 59:1 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	314	Lorenzo Demichele	Gholdengo Lunatone	22265				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 102:1 103:1 14:1 50:1 101:1 51:4 18:4 40:2 85:1 53:4 55:3 54:3 23:1 20:1 21:1 24:1 87:1 108:1 73:1 57:2 58:1 199:1 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	315	Luna Dauvin	Alakazam Dudunsparce	22266				papier		2026-12-26T17:43:46.503755+00:00	190:4 191:4 192:3 193:4 195:4 176:1 145:1 13:1 16:4 39:4 18:3 196:1 20:4 197:3 198:2 25:2 22:2 267:1 41:1 170:1 21:1 199:3 59:1 44:4 150:1
+k	Larry's Skill	PRE 115	PRE	115	Supporter	No	seite
+k	Counter Gain	SSP 169	SSP	169	Tool	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	316	Davide Lanciotti	Froslass Munkidori	22267				papier		2026-12-26T17:43:46.503755+00:00	36:4 202:3 203:4 33:3 176:1 187:1 34:1 51:4 38:3 17:3 180:1 299:1 20:3 41:3 25:3 21:2 23:1 55:1 86:1 127:1 104:2 88:2 300:1 57:1 59:2 152:1 274:4 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	317	Lukas Boaventura Uhde	Ceruledge	22268				papier		2026-12-26T17:43:46.503755+00:00	214:2 215:2 216:3 48:2 49:2 14:1 121:1 217:1 180:4 18:3 40:1 19:1 38:1 21:4 23:4 54:2 55:2 24:1 25:1 210:1 182:1 60:11 28:6 29:2 219:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	318	Ye Wang Chen	Dragapult Dusknoir	22269				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 14:1 34:1 35:1 36:1 37:1 17:4 38:4 18:2 40:1 16:1 39:1 20:4 23:4 25:3 41:3 22:1 42:2 43:3 44:2 28:1 45:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	319	Michal Grebenár	Gardevoir	22270				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 95:1 179:1 98:1 97:1 14:1 96:1 107:1 17:4 38:3 180:2 40:1 51:1 23:4 55:3 22:2 25:2 20:1 24:1 67:1 68:2 88:2 99:2 59:1 44:8 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	320	Aaron Platz	Gardevoir Jellicent	22271				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:1 92:2 36:3 93:2 94:1 97:1 14:1 96:1 98:1 179:1 95:1 38:4 17:4 51:1 40:1 18:1 23:4 55:3 22:3 25:2 21:1 24:1 41:1 67:1 88:2 104:1 59:1 99:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	322	Juan Manuel Camacho Sánchez	Lopunny Dusknoir	22272				papier		2026-12-26T17:43:46.503755+00:00	9:4 10:2 11:4 102:3 103:3 142:2 33:1 35:1 15:1 149:1 39:4 174:3 18:2 23:4 21:4 128:4 22:4 20:4 25:2 42:2 29:4 150:1
+k	Bronzor	OBF 144	OBF	144	Basic	No	seite
+k	Bronzong	TEF 69	TEF	69	Stage 1	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	323	Matteo Quoiani	Gardevoir	22273				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 93:1 94:1 301:1 302:1 98:1 179:1 14:1 97:1 96:1 38:4 17:4 40:1 51:1 23:4 55:3 22:2 25:2 20:1 67:1 24:1 21:1 41:1 104:1 88:1 68:1 59:1 99:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	324	Manuel Zanardi	Gholdengo Lunatone	22274				papier		2026-12-26T17:43:46.503755+00:00	46:3 71:1 47:4 49:2 48:2 102:1 103:1 101:1 50:1 14:1 51:4 18:3 40:2 52:1 53:4 54:4 21:3 55:2 23:1 24:1 73:1 20:1 26:1 57:2 88:1 59:2 60:7 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	325	Patrik Holler	Dragapult Dusknoir	22275				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:1 11:1 33:2 37:1 35:1 14:1 34:1 38:4 17:4 18:2 39:2 40:1 16:1 83:1 20:4 23:4 41:3 25:3 22:2 42:2 43:2 44:2 45:1 28:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	326	Ivan Del Bianco	Dragapult Dusknoir	22276				papier		2026-12-26T17:43:46.503755+00:00	30:4 31:4 32:3 9:2 10:2 11:1 33:2 37:1 35:1 34:1 14:1 17:4 38:4 18:3 39:1 40:1 16:1 83:1 20:4 23:4 41:3 25:2 22:2 42:2 43:2 44:2 28:1 45:1
+k	Dhelmise	TEF 19	TEF	19	Basic	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	327	Jan Rheingans	Gholdengo Joltik Box	22277				papier		2026-12-26T17:43:46.503755+00:00	46:2 76:1 47:3 77:2 78:1 80:2 35:1 14:1 82:1 81:1 50:1 303:1 51:4 83:3 18:3 40:1 21:4 53:3 20:2 55:2 86:2 73:1 108:1 26:1 57:2 88:1 74:2 89:4 75:4 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	328	Nam Paul Nguyen	Mega Absol Box	22278				papier		2026-12-26T17:43:46.503755+00:00	36:3 200:2 142:2 187:2 145:1 35:1 14:1 34:1 113:1 51:4 18:4 84:3 17:2 38:2 205:1 204:1 86:3 41:2 25:2 21:2 55:2 87:1 198:1 137:1 88:2 100:2 147:2 62:7 165:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	329	Carlos Arroyo Martinez	Gardevoir	22279				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 96:1 98:1 97:1 93:1 14:1 95:1 179:1 107:1 17:4 38:3 180:2 40:1 23:4 55:3 21:2 25:2 41:2 22:2 67:1 24:1 20:1 88:2 99:2 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	330	Raphaël Paquis	Tera Box	20674				papier		2026-12-26T17:43:46.503755+00:00	4:4 5:4 13:2 133:2 35:1 34:1 118:1 149:1 14:1 97:1 81:1 113:1 200:1 142:1 238:1 96:1 18:3 123:3 17:1 38:1 40:1 21:4 23:4 137:2 24:1 25:1 55:1 58:1 139:1 27:2 89:3 62:3 75:1 141:1 61:1 44:1
+k	Pecharunt	SVP 149	SVP	149	Basic	No	seite
+k	Brute Bonnet	PAR 123	PAR	123	Basic	No	seite
+k	Flittle	SVI 100	SVI	100	Basic	No	seite
+k	Espathra ex	PAF 6	PAF	6	Stage 1	No	seite
+k	Sableye	PAL 136	PAL	136	Basic	No	seite
+k	Lisia's Appeal	SSP 179	SSP	179	Supporter	No	seite
+k	Perilous Jungle	TEF 156	TEF	156	Stadium	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	332	Lukas Dellenbach	Decklist	22280				papier		2026-12-26T17:43:46.503755+00:00	304:2 305:2 121:2 306:1 307:1 102:1 103:1 113:1 153:1 308:1 187:1 34:1 35:1 14:1 97:1 18:4 218:4 51:2 309:1 21:4 23:4 25:4 67:1 86:1 252:4 188:2 310:4 43:4 44:1 62:1 28:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	333	Sadik Demirov	Charizard Pidgeot	22281				papier		2026-12-26T17:43:46.503755+00:00	0:3 63:2 3:2 6:1 7:1 148:1 8:2 36:1 263:1 66:1 153:1 145:1 14:1 38:4 51:3 18:3 17:2 40:1 20:4 23:3 22:3 24:2 41:1 68:2 164:1 69:1 199:3 59:1 28:5 165:2 62:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	334	Jonas Schuler	Alakazam Dudunsparce	22282				papier		2026-12-26T17:43:46.503755+00:00	190:4 191:4 192:3 194:2 193:2 195:4 176:1 14:1 13:1 39:4 16:3 18:2 52:1 196:1 20:4 22:3 197:2 198:2 267:2 25:2 21:1 41:1 199:3 59:1 44:4 150:1 29:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	335	Dennis Henz	Gholdengo Lunatone	22283				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 102:1 103:1 50:1 14:1 51:4 18:3 40:2 52:1 53:4 55:3 54:3 21:3 20:1 24:1 26:1 73:1 56:1 23:1 57:2 58:1 59:1 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	337	Michael Henderix	Joltik Box	22284				papier		2026-12-26T17:43:46.503755+00:00	77:2 78:1 82:2 80:2 81:2 96:1 122:1 14:1 34:1 35:1 51:4 18:4 123:4 85:1 21:4 86:4 23:3 26:1 137:1 24:1 25:1 221:1 88:1 220:1 57:1 140:1 89:5 75:5 61:2 44:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	338	Ky N'guyen	Raging Bolt Ogerpon	22285				papier		2026-12-26T17:43:46.503755+00:00	118:4 4:2 5:2 117:2 13:2 14:1 119:1 121:1 236:1 97:1 35:1 124:4 18:2 123:1 21:4 55:3 25:3 23:3 126:2 182:1 26:1 137:1 88:2 27:3 89:6 75:3 60:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	339	Joshua Hoffmann	Mega Absol Box	22286				papier		2026-12-26T17:43:46.503755+00:00	36:3 142:2 200:2 14:1 145:1 34:1 113:1 35:1 93:1 187:1 18:4 51:4 84:3 38:3 17:2 204:1 205:1 41:2 21:2 55:2 25:2 86:2 87:1 137:1 100:2 88:2 147:2 62:6 165:2 44:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	340	Marcin Wilczek	Joltik Box	22287				papier		2026-12-26T17:43:46.503755+00:00	77:2 78:1 79:1 81:2 82:2 80:2 34:1 122:1 35:1 72:1 14:1 97:1 51:4 18:4 123:4 23:3 21:3 86:3 26:1 25:1 55:1 128:1 108:1 24:1 220:1 57:1 221:1 88:1 89:5 75:5 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	341	Núria Curto Benet	Gholdengo Lunatone	22288				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 49:2 48:2 101:1 72:1 50:1 14:1 51:4 18:3 40:2 54:4 53:4 21:3 55:3 26:1 73:1 56:1 24:1 20:1 57:2 58:1 59:2 60:7 61:4
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	342	Justin Wies	Gholdengo Lunatone	22289				papier		2026-12-26T17:43:46.503755+00:00	76:2 46:2 47:4 48:2 49:2 102:1 103:1 50:1 14:1 51:4 18:3 40:1 21:4 53:4 54:4 55:3 20:2 23:1 73:1 24:1 26:1 56:1 57:2 58:1 60:8 61:3
+k	Sandy Shocks ex	PAR 108	PAR	108	Basic	No	seite
+k	Chien-Pao	SSP 56	SSP	56	Basic	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	343	Perrine Boissieres	Raging Bolt Ogerpon	22290				papier		2026-12-26T17:43:46.503755+00:00	117:3 118:2 48:2 49:2 121:1 14:1 35:1 311:1 120:1 107:1 312:1 124:4 18:2 84:1 237:1 123:1 54:4 21:4 23:3 55:2 86:2 25:2 182:1 53:1 26:1 27:2 89:5 60:5 75:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	344	Enzo Dodu	Ceruledge	22291				papier		2026-12-26T17:43:46.503755+00:00	214:3 215:1 216:3 49:2 48:2 121:1 107:1 14:1 218:3 18:2 180:2 19:1 21:4 23:4 54:2 25:2 55:2 210:1 182:1 24:1 42:1 60:10 28:6 29:3 219:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	345	Manuel Graef	Lopunny Dusknoir	22292				papier		2026-12-26T17:43:46.503755+00:00	9:4 10:2 11:4 102:3 103:3 142:2 35:1 149:1 15:1 33:1 97:1 39:3 174:2 18:2 17:2 23:4 20:4 22:4 21:3 128:3 25:2 41:1 59:2 29:4 150:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	346	Kilian Barth	Grimmsnarl Froslass	22293				papier		2026-12-26T17:43:46.503755+00:00	36:4 183:3 184:2 185:2 222:2 203:2 187:1 145:1 113:1 51:4 17:4 38:4 18:3 41:2 25:2 21:2 67:1 22:1 24:1 20:1 23:1 137:1 68:2 57:1 104:1 189:2 62:9
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	347	Magnus Markussen	Charizard Pidgeot	22294				papier		2026-12-26T17:43:46.503755+00:00	0:3 2:2 3:2 6:1 7:1 64:1 8:2 263:1 153:1 14:1 66:1 36:1 38:4 18:3 51:3 16:2 17:2 20:4 23:3 22:2 24:2 21:1 41:1 68:2 57:1 164:1 69:1 152:2 28:5 43:1 62:1 29:1 165:1
+k	Timburr	BLK 47	BLK	47	Basic	No	seite
+k	Gurdurr	TWM 104	TWM	104	Stage 1	No	seite
+k	Conkeldurr	TWM 105	TWM	105	Stage 2	No	seite
+k	Boxed Order	TEF 143	TEF	143	Item	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	348	David Hennaut	Conkeldurr	22295				papier		2026-12-26T17:43:46.503755+00:00	313:4 314:2 315:3 305:3 304:2 35:1 14:1 33:1 51:4 38:3 17:2 18:2 84:1 22:4 25:3 21:3 56:2 20:2 23:2 128:2 41:1 67:1 316:1 252:4 188:3 310:2 59:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	349	Niels Jürgensen	Gholdengo Lunatone	22296				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 49:2 48:2 105:1 106:1 50:1 107:1 14:1 51:4 18:3 40:2 85:1 52:1 86:4 53:4 55:3 54:2 87:1 21:1 23:1 73:1 57:2 58:1 59:1 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	350	Jens Haushalter	Gholdengo Lunatone	22297				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 49:2 48:2 102:1 103:1 101:1 50:1 14:1 51:4 18:3 40:2 52:1 53:4 54:3 21:2 55:2 67:1 73:1 283:1 24:1 20:1 23:1 57:2 58:1 59:2 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	351	Nicholas Casciana	Alakazam Dudunsparce	22298				papier		2026-12-26T17:43:46.503755+00:00	190:4 191:3 192:3 193:4 195:4 13:2 176:1 14:1 145:1 18:3 16:3 39:3 196:2 169:1 20:4 22:3 239:2 25:2 197:2 198:2 41:1 21:1 199:3 44:4 150:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	352	Pardo Andrea	Charizard Pidgeot	22299				papier		2026-12-26T17:43:46.503755+00:00	0:3 2:2 3:2 6:2 148:1 64:1 8:2 102:2 103:2 14:1 66:1 145:1 38:4 18:4 16:3 17:2 40:2 20:4 22:4 23:4 24:2 41:1 127:1 28:5 29:4
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	353	Matthew Wong	Raging Bolt Ogerpon	22300				papier		2026-12-26T17:43:46.503755+00:00	4:2 129:1 5:3 118:3 117:3 13:2 236:1 149:1 120:1 14:1 35:1 122:1 121:1 124:4 123:2 40:1 237:1 18:1 17:1 21:4 23:3 55:3 25:2 137:1 126:1 26:1 27:2 42:1 89:5 60:3 75:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	354	Marcel Eher	Gholdengo Lunatone	22301				papier		2026-12-26T17:43:46.503755+00:00	243:4 47:4 49:2 48:2 14:1 72:1 50:1 51:4 18:3 40:2 52:1 54:4 53:4 55:3 21:3 20:2 26:1 56:1 57:2 58:1 88:1 59:2 60:7 61:4
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	355	Niccolo De Giorgi	Gardevoir	22302				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 93:2 98:1 179:1 96:1 95:1 14:1 97:1 35:1 38:4 17:4 40:1 51:1 23:4 55:3 22:3 21:2 25:2 41:1 67:1 24:1 88:2 59:1 99:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	356	Alexandre Dubourg	Grimmsnarl Froslass	22303				papier		2026-12-26T17:43:46.503755+00:00	36:4 183:3 184:2 185:2 202:2 203:2 187:1 176:1 113:1 14:1 51:4 38:4 17:3 18:2 21:2 25:2 41:2 23:1 24:1 67:1 20:1 137:1 22:1 68:2 104:1 57:1 189:2 59:1 62:9
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	357	Melina Wink	Raging Bolt Ogerpon	22304				papier		2026-12-26T17:43:46.503755+00:00	4:3 5:3 118:3 117:3 13:2 14:1 120:1 236:1 121:1 35:1 107:1 149:1 97:1 124:4 17:1 123:1 18:1 40:1 21:4 23:4 55:3 25:2 126:2 137:1 26:1 27:2 89:5 75:3 60:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	358	Luigi Petrozzi	Gholdengo Lunatone	22305				papier		2026-12-26T17:43:46.503755+00:00	46:2 76:1 71:1 47:4 49:2 48:2 102:1 103:1 14:1 50:1 51:4 18:3 40:2 52:1 55:4 53:4 21:3 54:2 20:2 24:1 26:1 73:1 23:1 57:2 58:1 59:1 60:7 61:4
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	359	Julian Will	Charizard Pidgeot	22306				papier		2026-12-26T17:43:46.503755+00:00	0:3 2:1 63:1 3:2 6:1 7:1 148:1 64:1 8:2 145:1 14:1 153:1 66:1 176:1 177:1 65:1 51:3 16:2 17:2 38:2 18:2 224:1 40:1 19:1 20:4 22:2 24:2 23:2 41:1 178:1 68:2 151:1 199:2 59:1 28:6 29:1 165:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	360	Max Maier	Gardevoir Jellicent	22307				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 93:2 94:1 97:1 96:1 14:1 98:1 95:1 38:4 17:4 51:2 40:1 23:3 55:3 21:2 22:2 25:2 24:1 67:1 41:1 88:2 68:1 104:1 59:1 99:1 44:7 62:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	361	Antonio Perri	Gholdengo Lunatone	22308				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 102:1 103:1 50:1 14:1 51:4 18:3 40:2 17:1 53:4 55:3 54:3 20:2 21:2 23:1 108:1 24:1 26:1 57:2 58:1 59:1 74:1 60:6 61:3 75:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	362	Othmane Ziyani	Gholdengo Lunatone	22309				papier		2026-12-26T17:43:46.503755+00:00	46:3 71:1 47:3 49:2 48:2 102:1 103:1 14:1 50:1 107:1 51:4 18:3 40:1 181:1 54:4 53:4 20:3 55:3 21:2 24:1 26:1 73:1 23:1 57:2 58:1 59:1 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	364	Leon Roumen	Raging Bolt Ogerpon	22310				papier		2026-12-26T17:43:46.503755+00:00	117:3 118:3 35:1 14:1 149:1 120:1 122:1 97:1 119:1 142:1 124:4 123:3 18:2 17:1 40:1 21:4 55:4 23:3 25:2 86:2 26:1 53:1 182:1 128:1 126:1 27:2 42:1 89:6 75:3 60:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	365	João Pires	Lopunny Dusknoir	22311				papier		2026-12-26T17:43:46.503755+00:00	9:4 10:2 11:3 233:3 103:2 107:1 15:1 149:1 33:1 142:1 34:1 14:1 35:1 38:4 39:3 17:2 18:2 224:1 23:4 20:4 22:4 21:2 128:2 25:2 41:1 42:2 29:4 150:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	366	Noé Tremaudant	Gholdengo Lunatone	22312				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 48:2 49:2 102:1 103:1 50:1 14:1 36:1 51:4 18:4 40:2 52:1 53:4 54:3 55:3 86:3 87:1 20:1 23:1 21:1 57:2 58:1 59:1 60:7 61:3 62:1
+k	Pineco	PAL 4	PAL	4	Basic	No	seite
+k	Forretress ex	PAL 5	PAL	5	Stage 1	No	seite
+k	Mega Heracross ex	PFL 4	PFL	4	Basic	No	seite
+k	Acerola's Mischief	MEG 113	MEG	113	Supporter	No	seite
+k	Technical Machine: Crisis Punch	PAF 90	PAF	90	Tool	No	seite
+k	Forest of Vitality	MEG 117	MEG	117	Stadium	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	367	Mathias Bøcker Jakobsen	Kangaskhan Forretress	22313				papier		2026-12-26T17:43:46.503755+00:00	142:4 317:1 318:2 149:1 319:1 174:4 320:4 17:4 18:3 51:2 41:4 86:4 23:3 21:3 146:2 108:1 128:1 67:1 155:1 321:2 69:1 100:1 322:2 89:7 165:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	368	Tygo Rouwenhorst	Gholdengo Lunatone	22314				papier		2026-12-26T17:43:46.503755+00:00	46:3 76:1 47:4 48:2 49:2 102:1 103:1 50:1 14:1 18:4 51:4 40:2 85:1 53:4 20:3 55:3 21:3 54:2 25:1 67:1 108:1 57:2 58:1 59:1 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	369	Shao Zhao	Gardevoir Jellicent	22315				papier		2026-12-26T17:43:46.503755+00:00	90:3 91:2 92:2 36:3 93:2 94:1 96:1 14:1 97:1 95:1 98:1 35:1 17:4 38:4 51:1 40:1 23:4 55:3 25:2 21:2 22:2 41:1 67:1 24:1 88:1 100:1 59:2 99:1 44:7 62:3
+k	Elgyem	BLK 40	BLK	40	Basic	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	370	Josue Chacon	Dragapult Blaziken	22316				papier		2026-12-26T17:43:46.503755+00:00	30:3 31:3 32:2 109:2 110:1 111:2 36:2 33:1 323:1 65:1 187:1 14:1 176:1 145:1 17:4 38:4 18:2 40:1 23:4 20:3 41:2 22:2 25:2 55:1 67:1 24:1 57:1 68:1 59:1 42:1 28:2 62:2 44:2 43:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	371	Rainer Mahl	Mega Absol Box	22317				papier		2026-12-26T17:43:46.503755+00:00	36:3 200:2 142:2 187:2 144:1 113:1 14:1 35:1 34:1 145:1 51:4 38:3 18:3 17:2 84:2 204:1 205:1 21:2 137:2 41:2 86:2 25:2 87:1 198:1 55:1 100:2 88:2 147:1 199:1 62:7 165:2 60:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	372	Deniz Beck	Gholdengo Lunatone	22318				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:3 48:2 49:2 101:1 50:1 72:1 14:1 51:4 18:3 40:2 52:1 181:1 54:4 53:4 55:3 21:3 20:1 26:1 73:1 24:1 57:2 58:1 59:2 60:7 61:4
+k	Bulbasaur	MEG 1	MEG	1	Basic	No	seite
+k	Ivysaur	MEG 2	MEG	2	Stage 1	No	seite
+k	Mega Venusaur ex	MEG 3	MEG	3	Stage 2	No	seite
+k	Chikorita	MEG 8	MEG	8	Basic	No	seite
+k	Bayleef	MEG 9	MEG	9	Stage 1	No	seite
+k	Meganium	MEG 10	MEG	10	Stage 2	No	seite
+k	Toedscruel ex	OBF 22	OBF	22	Stage 1	No	seite
+k	Wo-Chien ex	PAL 27	PAL	27	Basic	No	seite
+k	Bug Catching Set	TWM 143	TWM	143	Item	No	seite
+k	Max Rod	PRE 116	PRE	116	Item	Yes	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	373	Marvin Seitz	Mega Venusaur	22319				papier		2026-12-26T17:43:46.503755+00:00	118:4 324:3 325:2 326:2 327:2 328:2 329:2 115:1 116:1 330:1 331:1 14:1 38:3 18:2 17:2 16:2 85:1 40:1 332:3 25:2 21:2 55:2 23:2 333:1 322:3 27:1 89:11
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	374	Sebastian Rademacher	Lopunny Dusknoir	22320				papier		2026-12-26T17:43:46.503755+00:00	9:4 10:2 11:4 102:3 103:3 142:2 35:1 149:1 15:1 39:4 180:3 174:2 16:1 18:1 20:4 22:4 21:3 23:3 128:3 25:3 41:1 86:1 42:1 29:4 150:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	375	Daniel Otero Menduiña	Mega Absol Box	22321				papier		2026-12-26T17:43:46.503755+00:00	36:3 142:2 200:2 254:1 255:1 144:1 14:1 145:1 187:1 34:1 113:1 35:1 51:4 18:3 38:2 17:2 84:2 123:1 86:3 137:2 21:2 25:2 87:1 41:1 55:1 146:1 88:2 100:2 258:1 147:1 152:1 62:6 165:2 60:1 89:1
+k	N's Darumaka	JTG 26	JTG	26	Basic	No	seite
+k	N's Darmanitan	JTG 27	JTG	27	Stage 1	No	seite
+k	N's Castle	JTG 152	JTG	152	Stadium	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	376	Mario Guarino Mauriello	N's Zoroark	22322				papier		2026-12-26T17:43:46.503755+00:00	284:4 285:4 334:2 335:2 287:2 102:1 103:1 14:1 113:1 51:4 38:4 17:2 18:2 289:4 25:3 23:2 41:2 55:1 20:1 87:1 68:2 188:2 69:1 336:2 62:7 114:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	377	Elias Graf	Gholdengo Lunatone	22323				papier		2026-12-26T17:43:46.503755+00:00	46:3 76:1 47:3 48:2 49:2 102:1 103:1 14:1 50:1 51:4 18:3 40:2 52:1 53:4 21:4 55:3 54:3 23:1 24:1 20:1 56:1 26:1 57:2 58:1 59:2 60:8 61:3
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	378	Tim Haffmanns	Gholdengo Lunatone	22324				papier		2026-12-26T17:43:46.503755+00:00	46:4 47:4 50:2 49:2 48:2 14:1 51:4 18:4 40:2 174:1 21:4 53:4 20:2 55:2 54:2 23:1 24:1 26:1 57:2 58:1 74:2 60:7 61:3 75:2
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	379	Alexander Käppler	Charizard Pidgeot	22325				papier		2026-12-26T17:43:46.503755+00:00	0:3 63:1 2:1 3:2 6:1 7:1 64:1 8:2 65:1 14:1 176:1 66:1 36:1 145:1 177:1 33:1 38:4 18:3 17:2 51:2 40:1 19:1 16:1 20:4 23:3 22:3 24:2 41:1 68:2 151:1 59:2 28:5 165:1 62:1 29:1
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	381	Renaud Levain	Charizard Pidgeot	22326				papier		2026-12-26T17:43:46.503755+00:00	0:3 1:1 2:2 3:2 234:1 193:3 195:3 7:2 148:1 8:2 13:1 65:1 14:1 18:2 51:2 17:2 16:2 39:1 40:1 19:1 20:4 23:3 22:3 24:2 41:1 128:1 26:1 68:1 199:2 42:1 28:7
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	382	Nick Ilg	Grimmsnarl Froslass	22327				papier		2026-12-26T17:43:46.503755+00:00	183:3 184:2 185:2 36:3 222:2 203:2 113:1 34:1 66:1 187:1 176:1 17:4 51:4 38:3 18:2 21:2 25:2 41:2 178:1 137:1 20:1 23:1 22:1 24:1 67:1 68:2 104:1 57:1 189:2 59:1 62:8
+k	Team Rocket's Tarountula	DRI 19	DRI	19	Basic	No	seite
+k	Team Rocket's Spidops	DRI 20	DRI	20	Stage 1	No	seite
+k	Team Rocket's Mewtwo ex	DRI 81	DRI	81	Basic	No	seite
+k	Team Rocket's Wobbuffet	DRI 82	DRI	82	Basic	No	seite
+k	Team Rocket's Articuno	DRI 51	DRI	51	Basic	No	seite
+k	Team Rocket's Sneasel	DRI 128	DRI	128	Basic	No	seite
+k	Team Rocket's Mimikyu	DRI 87	DRI	87	Basic	No	seite
+k	Team Rocket's Ariana	DRI 171	DRI	171	Supporter	No	seite
+k	Team Rocket's Giovanni	DRI 174	DRI	174	Supporter	No	seite
+k	Team Rocket's Proton	DRI 177	DRI	177	Supporter	No	seite
+k	Team Rocket's Archer	DRI 170	DRI	170	Supporter	No	seite
+k	Team Rocket's Transceiver	DRI 178	DRI	178	Item	No	seite
+k	Team Rocket's Factory	DRI 173	DRI	173	Stadium	No	seite
+k	Team Rocket's Energy	DRI 182	DRI	182	Special Energy	No	seite
+d	0047	528	Regional Stuttgart – Limitless	2025-11-29	SVI-PFL	383	David Schoen	Rocket's Mewtwo	22328				papier		2026-12-26T17:43:46.503755+00:00	337:4 338:4 339:2 340:1 341:1 342:1 343:1 96:1 344:4 345:3 346:2 136:1 347:1 348:4 23:3 55:3 86:2 25:2 108:1 137:1 226:2 88:2 151:1 349:3 89:5 350:4 44:1
+E	10974

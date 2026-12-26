@@ -160,17 +160,11 @@ describe('W2 — die beiden Quellen rechnen verschieden, und zwar nachweislich',
             `S/(S+N) trifft ebenfalls alle ${e.zeilen} Zeilen`);
     });
 
-    it('und deshalb duerfen die beiden nicht gleich heissen', () => {
-        /* Der Name ist keine Geschmacksfrage: „Win %" ist in
-           js/win-rate-konvention.js fuer MATCHPUNKTE reserviert (so
-           nennt Limitless die Spalte). Traegt eine der beiden anderen
-           Konventionen denselben Namen, heissen wieder drei Groessen
-           gleich — genau der Zustand, gegen den das Modul geschrieben
-           wurde. */
-        assert.equal(WK.kurz('matchpunkte'), 'Win %');
-        assert.notEqual(WK.kurz('ohneUnentschieden'), WK.kurz('matchpunkte'));
-        assert.notEqual(WK.kurz('mitUnentschieden'), WK.kurz('matchpunkte'));
-        assert.notEqual(WK.kurz('mitUnentschieden'), WK.kurz('ohneUnentschieden'));
+    it('beide heissen Win Rate wie bei Limitless, die Schaetzung heisst anders (DA-101)', () => {
+        assert.equal(WK.kurz('matchpunkte'), 'Win Rate');
+        assert.equal(WK.kurz('mitUnentschieden'), 'Win Rate');
+        assert.notEqual(WK.kurz('ohneUnentschieden'), 'Win Rate');
+        assert.notEqual(WK.hol('matchpunkte').formel, WK.hol('mitUnentschieden').formel);
     });
 
     it('der Unentschieden-Anteil der beiden Felder ist wirklich verschieden', () => {

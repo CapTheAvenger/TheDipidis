@@ -117,9 +117,9 @@ describe('FE-6 — Major-Spalten in der Meta-Performance', () => {
     it('der Block ist gefunden', () => {
         assert.ok(start > 0 && ende > start && block.length < 3000, 'Block nicht gefunden');
     });
-    it('Anteil = Antritte / Antritte aller Decks, Quote = Win % des Auszugs', () => {
-        const f = majorVon({ A: { players: 30, games: 100, winPct: 55 }, B: { players: 90, games: 200, winPct: 48 } });
-        assert.deepEqual(f('A'), { anteil: 25, wr: 55 });
+    it('Anteil = Antritte / Antritte aller Decks, Quote = Matchpunkte wie Limitless Labs', () => {
+        const f = majorVon({ A: { players: 30, games: 100, winPct: 55, matchPointPct: 50 }, B: { players: 90, games: 200, winPct: 48 } });
+        assert.deepEqual(f('A'), { anteil: 25, wr: 50 });
         assert.equal(f('C'), null);
     });
     it('ohne Auszug des laufenden Formats bleibt jede Zelle leer', () => {

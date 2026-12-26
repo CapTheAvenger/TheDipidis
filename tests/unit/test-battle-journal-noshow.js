@@ -276,7 +276,7 @@ describe('No-Show: die Quote bleibt gespielten Partien vorbehalten', () => {
     /* DA-47/FE-61 (05.10.2026): tW zaehlt nur gespielte Siege, die Quote
        ist S/(S+N) aus bjQuote (ausgefuehrt in test-da47-journal-quote.js). */
     it('die Turnierzeile rechnet die Quote ohne den No-Show', () => {
-        assert.match(rein, /const tWinRate = bjQuoteText\(tW, tL\);/,
+        assert.match(rein, /const tWinRate = bjQuoteText\(tW, tL, tT\);/,
             'die Turnierzeile rechnet die Quote nicht mehr ueber bjQuote');
         assert.doesNotMatch(rein, /tW - tN|tTotal\)/,
             'der No-Show steht wieder in einem der beiden Brueche');
@@ -288,7 +288,7 @@ describe('No-Show: die Quote bleibt gespielten Partien vorbehalten', () => {
     });
 
     it('das Journal-Turnierbild rechnet die Quote ohne den No-Show', () => {
-        assert.match(rein, /const _bildQ = bjQuote\(wins - noShows, losses\);/,
+        assert.match(rein, /const _bildQ = bjQuote\(wins - noShows, losses, ties\);/,
             'das Bild trennt gespielte Partien nicht ab');
     });
 

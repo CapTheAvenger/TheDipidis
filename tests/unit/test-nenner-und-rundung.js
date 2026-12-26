@@ -618,9 +618,9 @@ describe('Glaettung wird benannt', () => {
         assert.match(TIER, /en: 'Online top-8 rate' \+ schnittKopf/);
         assert.doesNotMatch(TIER, /k: 'faktor'/);
     });
-    it('die Tier-Banner zeigen die geglaettete Win Rate', () => {
-        assert.match(TIER, /const zeigWR = \(sc && isFinite\(sc\.adjWR\)\) \? sc\.adjWR : winRate/);
-        assert.match(TIER, /roh \$\{winRate\.toFixed\(1\)\} % aus \$\{listenN\} Listen/);
+    it('die Tier-Banner zeigen die Zahl von Limitless und nennen den geglaetteten Wert im Hinweis', () => {
+        assert.match(TIER, /const zeigWR = Number\.isFinite\(deck\.winrateMitU\) \? deck\.winrateMitU : winRate;/);
+        assert.match(TIER, /zum Mittel gezogene Wert \$\{fmtPct\(sc\.adjWR\)\} \(\$\{listenN\} Listen\)/);
     });
 });
 

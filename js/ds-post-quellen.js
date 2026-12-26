@@ -529,6 +529,12 @@ REZEPTE['matchups-online'] = {
                     partien: ganzzahl(r.total_games, 'total_games')
                 });
             });
+            /* DA-101 (26.12.2026): gezeigt wird die Zahl von Limitless. Damit kein 3-0 als 100 % im
+               Bild steht, kommen nur Matchups ab 20 Matches hinein, und nur Decks mit mindestens dreien. */
+            Object.keys(nach).forEach(function (d) {
+                nach[d] = nach[d].filter(function (m) { return m.partien >= 20; });
+                if (nach[d].length < 3) delete nach[d];
+            });
             var namen = Object.keys(nach).sort(function (a, b) {
                 return nach[b].length - nach[a].length || a.localeCompare(b, 'de');
             });
@@ -561,13 +567,9 @@ REZEPTE['matchups-online'] = {
                      * Beide naheliegenden Einzeilen-Reparaturen liessen
                      * die Testsuite gruen. Deshalb steht unten eine
                      * Zusicherung, die 3-0 nicht als 100 % durchlaesst. */
-                    var w = window.DsGlaettung.ausEintrag({ record: m.bilanz });
-                    // DA-101: geordnet nach der geglaetteten, gezeigt die Zahl von Limitless; unter 20 Matches nicht ins Bild.
-                    return { gegner: m.gegner, ordnung: w, quote: window.DsGlaettung.wieLimitless(m.bilanz), partien: m.partien };
+                    return { gegner: m.gegner, quote: window.DsGlaettung.wieLimitless(m.bilanz), partien: m.partien };
                 });
-                var genug = reihe.filter(function (m) { return m.partien >= 20; });
-                if (genug.length >= 3) reihe = genug;
-                reihe.sort(function (x, y) { return y.ordnung - x.ordnung; });
+                reihe.sort(function (x, y) { return y.quote - x.quote; });
                 var acht = ohneGleichstand(reihe, function (m) {
                     return Math.round(m.quote) + '/' + Math.round(m.partien);
                 });
@@ -589,10 +591,10 @@ REZEPTE['matchups-online'] = {
                      * Gegner. Ohne diesen Satz haelt der Leser die acht
                      * fuer die besten ueberhaupt. */
                     fuss: 'wins / all matches · ' + acht.length + ' of ' + reihe.length +
-                        ' erfassten Gegnern',
+                        ' recorded opponents',
                     caption: "The best matchups for " + deck +
                         ' online, win rate like Limitless, with the match count per row. ' +
-                        'Erfasst sind die ' + reihe.length + ' häufigsten Gegner.',
+                        'Covers the ' + reihe.length + ' opponents with at least 20 matches.',
                     tags: hashtags(['matchups', 'deckguide', deck]
                         .concat(acht.slice(0, 4).map(function (r) { return r.gegner; }))),
                     vorlagen: ['liste']

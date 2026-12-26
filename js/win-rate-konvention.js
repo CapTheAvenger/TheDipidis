@@ -26,7 +26,7 @@
  * und werden von tests/unit/test-win-rate-konventionen-belegt.js gegen
  * die Dateien nachgerechnet; laufen sie auseinander, wird der Test rot):
  *
- *   MATCHPUNKTE      (3S + U) / (3 · Partien)      — angezeigt als "Win %"
+ *   MATCHPUNKTE      (3S + U) / (3 · Partien)      — angezeigt als „Win Rate“
  *       Was ueber die Platzierung entscheidet. Ein Unentschieden ist
  *       ein Punkt statt drei. So rechnen die Labs-Dateien: ueber alle
  *       4.713 Zeilen von data/labs_tournament_decks.csv weicht deren
@@ -136,10 +136,10 @@
                 toleranz: 0.0051,
                 treffer: 4713,
             },
-            langDe: 'Majors, gerechnet wie Limitless Labs: ein Win zaehlt 3 Punkte, '
+            langDe: 'Win Rate auf Majors, gerechnet wie Limitless Labs: ein Win zählt 3 Punkte, '
                   + 'ein Tie 1. Mit vielen Ties liegt eine ausgeglichene Bilanz '
                   + 'deshalb unter 50 %.',
-            langEn: 'In-person events, calculated like Limitless Labs: a win counts 3 '
+            langEn: 'Win rate at in-person events, calculated like Limitless Labs: a win counts 3 '
                   + 'points, a tie 1. With many ties an even record therefore sits '
                   + 'below 50 %.',
             rechne: function (s, n, u) {
@@ -220,7 +220,7 @@
             kurzEn: 'Win chance (estimate)',
             langDe: 'Anteil gewonnener an den entschiedenen Matches — Ties '
                   + 'bleiben ganz aussen vor. Als einzige der drei Konventionen '
-                  + 'haengt sie nicht davon ab, wie oft im Meta ein Tie '
+                  + 'hängt sie nicht davon ab, wie oft im Meta ein Tie '
                   + 'gespielt wird; nur sie darf zwischen zwei Quellen verrechnet '
                   + 'werden.',
             langEn: 'Share of decided matches won — ties are left out entirely. Alone '

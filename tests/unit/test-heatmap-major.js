@@ -284,8 +284,8 @@ describe('Die Zelle zeigt beide Zahlen mit ihrer Herkunft', () => {
            sagen, dass die Major-Zahl Matchpunkte rechnet — die einzige
            ehrliche Loesung, solange zwei Skalen nebeneinander standen.
 
-           Seit der Scraper die Bilanz je Paarung mitholt, rechnen beide
-           Zeilen S/(S+N) mit derselben Glaettung. Zwei Skalen gibt es nicht
+           Seit der Scraper die Bilanz je Paarung mitholt, sagt der Hinweis, wie gerechnet
+           wird (DA-101: Majors wie Limitless Labs, Win 3 Punkte, Tie 1). Zwei Skalen gibt es nicht
            mehr, also darf der Hinweis sie auch nicht mehr behaupten. Was
            bleibt, ist die schaerfere Zusage: die Zelle zeigt die Bilanz,
            aus der ihre Quote kommt. */
@@ -301,7 +301,7 @@ describe('Die Zelle zeigt beide Zahlen mit ihrer Herkunft', () => {
                 'der Hinweis zeigt die Bilanz nicht — sie ist der Beleg dafuer, '
                 + 'dass die Major-Zahl auf derselben Skala steht wie die '
                 + 'Online-Zahl darueber: ' + s2.slice(0, 80));
-            assert.ok(/entschiedene|decided/i.test(s2),
+            assert.ok(/wie Limitless Labs|like Limitless Labs/.test(s2),
                 'der Hinweis nennt die Zaehlweise nicht mehr — "Win Rate" ist '
                 + 'im Haus eine von drei Konventionen: ' + s2.slice(0, 80));
         }

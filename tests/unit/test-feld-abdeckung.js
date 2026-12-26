@@ -50,7 +50,7 @@ function rendere(feld, wrs, eigen = 'Testdeck') {
        dem vollen Namen der Konvention. Die drei Helfer kommen aus
        DERSELBEN Datei, nicht als Attrappe — sonst pruefte der Test einen
        anderen Text als die Seite zeigt. */
-    const helfer = ['cmaQuotenFormel', 'cmaQuotenName', 'cmaQuotenHinweis']
+    const helfer = ['cmaWr', 'cmaQuotenFormel', 'cmaQuotenName', 'cmaQuotenHinweis']
         .map(n => schneideFunktion(quelle, n)).join('\n');
 
     const knoten = () => ({

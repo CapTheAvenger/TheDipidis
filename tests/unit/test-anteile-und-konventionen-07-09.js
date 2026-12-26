@@ -20,7 +20,7 @@
  *   Quote wirklich traegt.
  *
  * BEFUND B2 — "Win %" IST RESERVIERT.
- *   js/win-rate-konvention.js haelt den Namen fuer die Matchpunkte frei
+ *   js/win-rate-konvention.js nennt jede gemessene Quote Win Rate, die Schaetzung nicht
  *   (Anordnung des Betreibers vom 05.09.2026). Der Test liest aus den
  *   Daten, WELCHE Konvention eine Stelle wirklich rechnet, schneidet aus
  *   dem erzeugten Text den Namen VOR dem Gleichheitszeichen heraus und
@@ -420,14 +420,15 @@ function behaupteterName(text) {
 
 describe('B2 — "Win %" nur dort, wo Matchpunkte gerechnet werden', () => {
 
-    it('js/win-rate-konvention.js haelt den Namen fuer die Matchpunkte frei', () => {
+    it('js/win-rate-konvention.js nennt jede gemessene Quote Win Rate, die Schaetzung nicht', () => {
         const WK = konventionen('de');
-        assert.equal(WK.kurz('matchpunkte'), 'Win %');
-        assert.notEqual(WK.kurz('mitUnentschieden'), 'Win %');
-        assert.notEqual(WK.kurz('ohneUnentschieden'), 'Win %');
+        // DA-101 (26.12.2026): „Win Rate“ ist die Zahl der Quelle; die Schaetzung heisst anders.
+        assert.equal(WK.kurz('matchpunkte'), 'Win Rate');
+        assert.equal(WK.kurz('mitUnentschieden'), 'Win Rate');
+        assert.notEqual(WK.kurz('ohneUnentschieden'), 'Win Rate');
     });
 
-    it('die Deck-Kachel: die Datei rechnet S/(S+N+U), die Kachel W/(W+L) — und der Text sagt das', () => {
+    it('die Deck-Kachel: die Datei rechnet S/(S+N+U), die Kachel auch — und der Text sagt das', () => {
         const WK = konventionen('de');
         /* WELCHE Konvention wirklich gerechnet wird, kommt aus den DATEN:
            Zeilen, bei denen genau EINE der drei die Spalte trifft. */
@@ -453,15 +454,11 @@ describe('B2 — "Win %" nur dort, wo Matchpunkte gerechnet werden', () => {
         const zeile = eindeutig[0];
         const text = vm.runInContext('_cmWinrateFussnote(z)',
             Object.assign(s.kontext, { z: zeile }));
-        /* DA-47 (05.10.2026): die Kachel zeigt nicht mehr die Dateispalte,
-           sondern S/(S+N) aus der Bilanz derselben Zeile (Entscheidung Hausi
-           „Rechnung angleichen"). Der Text nennt deshalb diese Konvention. */
-        assert.equal(behaupteterName(text), WK.kurz('ohneUnentschieden'),
+        /* DA-101 (26.12.2026): die Kachel zeigt die Zahl von Limitless, S/(S+N+U). */
+        assert.equal(behaupteterName(text), WK.kurz('mitUnentschieden'),
             'der Fussnotentext behauptet einen anderen Namen als die Konvention, '
             + 'die er wirklich rechnet — genau Befund B2.\nText: ' + text);
-        assert.notEqual(behaupteterName(text), WK.kurz('matchpunkte'),
-            'der reservierte Name steht wieder ueber einer anderen Formel');
-        assert.ok(text.includes(WK.KONVENTIONEN.ohneUnentschieden.formel),
+        assert.ok(text.includes(WK.KONVENTIONEN.mitUnentschieden.formel),
             'die Formel fehlt — dann ist der Kurzname allein wieder eine von dreien');
         /* Der Nenner steht weiter drin: er war der Grund fuer H6. */
         assert.ok(text.includes(String(zahl(zeile.wins) + zahl(zeile.losses) + zahl(zeile.ties))
@@ -469,7 +466,7 @@ describe('B2 — "Win %" nur dort, wo Matchpunkte gerechnet werden', () => {
             'der Nenner ist beim Umbenennen verloren gegangen');
     });
 
-    it('das Matchup-Detail: die Datei rechnet W/(W+L) — und der Text sagt das', () => {
+    it('das Matchup-Detail: die Datei rechnet W/(W+L), gezeigt wird die Bilanz wie bei Limitless', () => {
         const WK = konventionen('de');
         const bilanz = (r) => String(r.record || '').split(/\s*-\s*/).map(x => zahl(x));
         const eindeutig = MU.filter(r => {
@@ -500,6 +497,7 @@ describe('B2 — "Win %" nur dort, wo Matchpunkte gerechnet werden', () => {
         vm.runInContext(cmStueck('function cmaQuotenName(id)'), s.kontext);
         vm.runInContext(cmStueck('function cmaQuotenHinweis(id)'), s.kontext);
         vm.runInContext(cmStueck('function cmaMitQuote(text, id)'), s.kontext);
+        vm.runInContext(cmStueck('function cmaWr(zeile, gespiegelt)'), s.kontext);
         vm.runInContext(cmStueck('function selectCurrentMetaOpponent(optionEl, opponent)'), s.kontext);
         vm.runInContext('selectCurrentMetaOpponent(null, gegner)',
             Object.assign(s.kontext, { gegner: zeile.opponent_deck || zeile.opponent || 'X' }));
@@ -507,12 +505,11 @@ describe('B2 — "Win %" nur dort, wo Matchpunkte gerechnet werden', () => {
         const m = html.match(/class="cm-matchup-herkunft"[^>]*>([^<]*)</);
         assert.ok(m, 'die Herkunftszeile steht nicht mehr unter den drei Zahlen');
         const text = m[1].replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
-        assert.equal(behaupteterName(text), WK.kurz('ohneUnentschieden'),
+        assert.equal(behaupteterName(text), WK.kurz('mitUnentschieden'),
             'der Text behauptet einen anderen Namen als die Konvention, die er rechnet '
             + '— genau Befund B2.\nText: ' + text);
-        assert.notEqual(behaupteterName(text), WK.kurz('matchpunkte'),
-            'der reservierte Name steht wieder ueber W/(W+L)');
-        assert.ok(text.includes(WK.KONVENTIONEN.ohneUnentschieden.formel), 'die Formel fehlt');
+        assert.ok(text.includes(WK.KONVENTIONEN.mitUnentschieden.formel), 'die Formel fehlt');
+        // Die Zahl selbst rechnet test-gegnersuche-und-kennzahlen.js nach (120-135-3 = 46,51 %).
     });
 
     it('B3 — die Win-Rate-Kachel nennt ihre Konvention und die des Nachbarreiters', () => {
@@ -530,15 +527,12 @@ describe('B2 — "Win %" nur dort, wo Matchpunkte gerechnet werden', () => {
             siege: zahl(r.wins), niederlagen: zahl(r.losses), unentschieden: zahl(r.ties) };
         api.setData(decks, null);
         const html = api.tilesHtml(DECKS[0].deck_name, 'embed');
-        /* DA-34 (03.10.2026, Entscheidung Hausi): die Kachel rechnet jetzt
-           S/(S+N) auf beiden Seiten. */
-        assert.ok(html.includes(WK.kurz('ohneUnentschieden')),
+        /* DA-101 (26.12.2026): online S/(S+N+U), Majors Matchpunkte — wie Limitless. */
+        assert.ok(html.includes(WK.kurz('mitUnentschieden')),
             'die Kachel nennt die Konvention nicht, die sie wirklich rechnet');
-        assert.ok(html.includes(WK.KONVENTIONEN.ohneUnentschieden.formel),
+        assert.ok(html.includes(WK.KONVENTIONEN.mitUnentschieden.formel),
             'die Formel fehlt an der Kachel');
-        assert.ok(html.includes('win_pct'),
-            'die Kachel sagt nicht, dass der Past-Meta-Reiter aus derselben Datei '
-            + 'die Matchpunkte-Spalte zeigt — dann bleiben zwei Zahlen unerklaert');
+        assert.ok(!html.includes(WK.kurz('ohneUnentschieden')), 'die Schaetzung steht an der gemessenen Quote');
         assert.ok(html.includes(WK.kurz('matchpunkte')),
             'der Name der ANDEREN Konvention fehlt');
     });
@@ -566,8 +560,7 @@ describe('B2 — "Win %" nur dort, wo Matchpunkte gerechnet werden', () => {
             count: zahl(r.count), partien: zahl(r.wins) + zahl(r.losses) + zahl(r.ties) };
         api.setData(decks, null);
         const html = api.render(DECKS[0].deck_name, 'embed');
-        // DA-47 (05.10.2026): die Kachel rechnet S/(S+N), der Satz nennt das.
-        assert.ok(html.includes(WK.kurz('ohneUnentschieden')),
+        assert.ok(html.includes(WK.kurz('mitUnentschieden')),
             'der Zeitraum-Satz nennt die Konvention der Online-Quote nicht beim Namen');
         assert.ok(!/Share, Win % und Top-8-Conversion/.test(html),
             'die Karte behauptet wieder "Win %" ueber einer S/(S+N+U)-Quote');
@@ -661,6 +654,7 @@ describe('B6 — roher Schnitt neben geglaetteten Zellen, und es steht da', () =
 
     it('die Kachel rechnet roh — nachgerechnet an denselben Zeilen', (t) => {
         const s = cmSandkasten({ sprache: 'de' });
+        vm.runInContext(cmStueck('function cmaWr(zeile, gespiegelt)'), s.kontext);
         vm.runInContext(cmStueck('function _cmTop20Schnitt(deckStats, matchupData, cleanArch, matchKey)'),
             s.kontext);
         const stats = DECKS.map(r => ({ rank: r.rank, deck_name: r.deck_name }));
@@ -680,7 +674,8 @@ describe('B6 — roher Schnitt neben geglaetteten Zellen, und es steht da', () =
             const g = String(m.opponent || m.opponent_deck || '').toLowerCase();
             if (!top20.has(g)) continue;
             const n = parseInt(m.total_games, 10) || 0;
-            p += n; sieg += n * zahl(m.win_rate) / 100;
+            const b = String(m.record).split('-').map(x => parseInt(x, 10));
+            p += n; sieg += n * b[0] / (b[0] + b[1] + b[2]); // DA-101: S/(S+N+U)
         }
         assert.equal(erg.partien, p, 'der Nenner der Kachel ist nicht die Summe total_games');
         /* Die Kachel schreibt zwei Nachkommastellen (zahlLokal(_wr, 2)),
@@ -690,22 +685,7 @@ describe('B6 — roher Schnitt neben geglaetteten Zellen, und es steht da', () =
             'die Kachel zeigt nicht mehr den ROHEN partiengewichteten Schnitt');
     });
 
-    it('der Fussnotentext nennt den Unterschied zur geglaetteten Tabelle', () => {
-        const s = cmSandkasten({ sprache: 'de' });
-        vm.runInContext(cmStueck('function _cmMatchupFussnote(s)'), s.kontext);
-        const text = vm.runInContext('_cmMatchupFussnote({paarungen: 20, partien: 10361, spiegelPartien: 1032})',
-            s.kontext);
-        assert.match(text, /ROH/, 'der Text sagt nicht, dass dieser Schnitt roh ist');
-        assert.match(text, /GEGL/, 'der Text erwaehnt die geglaettete Tabelle nicht');
-        assert.match(text, /matchup-glaettung\.js/, 'der Text nennt das Modul nicht');
-        /* K kommt aus dem Modul, nicht aus einer Abschrift: steht es dort
-           auf 30, muss der Text 30 sagen. */
-        const K = vm.runInContext('window.DsGlaettung.K', s.kontext);
-        assert.ok(text.includes('K = ' + K),
-            `der Text nennt eine andere Prior-Staerke als js/matchup-glaettung.js (K = ${K})`);
-    });
-
-    it('und die Tabelle der Karte glaettet wirklich mit genau diesem K', () => {
+    it('die Glaettung (K) ordnet die Tabelle, gezeigt wird die Bilanz', () => {
         const s = cmSandkasten({ sprache: 'de' });
         const roh = vm.runInContext('window.DsGlaettung.quote(3, 0)', s.kontext);
         const k = vm.runInContext('window.DsGlaettung.K', s.kontext);
@@ -719,12 +699,16 @@ describe('B6 — roher Schnitt neben geglaetteten Zellen, und es steht da', () =
         vm.runInContext(GLAETT_SRC, sb);
         const api = sb._archetypeCardInternals;
         api.setData({ Testdeck: { share: 1, winRate: 50, count: 10, partien: 10 } }, null);
-        sb._matchupRegistry = { Testdeck: { Gegner: {
-            opponent_deck: 'Gegner', record: '3 - 0 - 0', total_games: 3,
+        sb._matchupRegistry = { Testdeck: { Duennes: {
+            opponent_deck: 'Duennes', record: '3 - 0 - 0', total_games: 3,
             win_rate_numeric: 100 } } };
+        /* DA-101: GEZEIGT wird die Zahl von Limitless (3-0 = 100 %), die Glaettung
+           bestimmt nur die Reihenfolge: ein 60-40 steht vor dem 3-0. */
+        sb._matchupRegistry.Testdeck.Solide = { opponent_deck: 'Solide', record: '80 - 20 - 0', total_games: 100, win_rate_numeric: 80 };
         const tabelle = api.matchupTableHtml('Testdeck', {});
-        assert.ok(!/>100,00 %</.test(tabelle) && !/>100,0 %</.test(tabelle),
-            'ein 3-0 steht in der Matchup-Tabelle wieder als 100 % da');
+        assert.match(tabelle, /100(,0+)? %/, 'die Bilanz 3-0 wird nicht mehr als 100 % gezeigt');
+        assert.ok(tabelle.indexOf('Solide') < tabelle.indexOf('Duennes'),
+            'das duenne 3-0 steht vor dem belegten 80-20 — die Reihenfolge ist nicht geglaettet');
     });
 });
 

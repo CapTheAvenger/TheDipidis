@@ -181,7 +181,7 @@ describe('Beide Spalten heissen WR, weil beide WR rechnen', () => {
         for (const z of leg) {
             assert.ok(/Major-WR/.test(z),
                 'die Legende loest "Major-WR" nicht auf');
-            assert.ok(/Major[- ][Mm]atches/.test(z),
+            assert.ok(/M = [Mm]atches/.test(z),
                 'die Legende loest die Partienspalte nicht auf');
         }
         const deL = leg.find(z => /Wins/.test(z));
@@ -211,14 +211,11 @@ describe('Beide Spalten heissen WR, weil beide WR rechnen', () => {
         assert.strictEqual(eintraege.length, 2, 'der Hinweis fehlt in einer Sprache');
         for (const s2 of eintraege) {
             assert.ok(!/Matchpunkte|match points/i.test(s2),
-                'der Kopf behauptet weiter Matchpunkte — die Spalte rechnet '
-                + 'seit dem 03.09.2026 W/(W+L)');
-            assert.ok(/entschiedene|decided/i.test(s2),
+                '„Matchpunkte“ ist unser Wort — der Kopf nennt Limitless Labs');
+            assert.ok(/3 (Punkte|points)/.test(s2),
                 'der Kopf sagt nicht, dass die Ties aussen vor bleiben — '
                 + 'das ist der ganze Unterschied zwischen zwei der drei '
                 + 'Hauskonventionen');
-            assert.ok(/links|left/i.test(s2),
-                'der Kopf stellt den Bezug zur Spalte links nicht mehr her');
         }
     });
 
@@ -230,9 +227,6 @@ describe('Beide Spalten heissen WR, weil beide WR rechnen', () => {
             assert.ok(/\{b\}/.test(s2),
                 'der Hinweis zeigt die Bilanz nicht mehr — sie ist der Beleg '
                 + 'dafuer, dass die Zahl daneben eine Win Rate ist');
-            assert.ok(/\{r\}/.test(s2),
-                'der Rohwert fehlt im Hinweis — geglaettet ohne roh ist eine '
-                + 'Zahl ohne Herkunft');
             assert.ok(!/2 (Punkte|points)/.test(s2),
                 'der Hinweis beziffert weiter einen systematischen Abstand — '
                 + 'den gab es, solange rechts Matchpunkte standen');

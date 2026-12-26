@@ -27,7 +27,6 @@ describe('UI-116: Mischsprache-Rest', () => {
   });
   it('Heatmap-Hinweis mit Dezimalkomma', () => {
     const t = ohne(fs.readFileSync(path.join(JS, 'app-current-meta.js'), 'utf8'));
-    assert.match(t, /winRateRoh\.toLocaleString\(/);
     assert.doesNotMatch(t, /winRateRoh\.toFixed\(1\)\} %/);
     const roh = 50.9;
     assert.equal(roh.toLocaleString('de-DE', { minimumFractionDigits: 1, maximumFractionDigits: 1 }), '50,9');

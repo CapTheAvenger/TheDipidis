@@ -147,26 +147,13 @@ function probenOnlineDecks() {
     })).filter(p => [p.wert, p.s, p.n, p.u].every(Number.isFinite) && (p.s + p.n + p.u) > 0);
 }
 
-/* DA-34 (03.10.2026): die Quoten-Kachel liest win_rate_numeric nicht mehr,
-   sie rechnet selbst aus wins/losses. Gemessen wird deshalb die Formel, die
-   im Quelltext der Kachel steht (`const _ohneU = ...`), ausgefuehrt auf den
-   Zeilen der Datei — nicht eine Annahme darueber. */
-function probenOnlineKachel() {
-    const q = lies('js', 'app-archetype-card.js');
-    const m = q.match(/const _ohneU = (\(x\) => [^;]+);/);
-    assert.ok(m, 'die Formel der Kachel (_ohneU) steht nicht mehr in js/app-archetype-card.js');
-    // eslint-disable-next-line no-new-func
-    const formel = Function('return ' + m[1])();
-    return csv('data/limitless_online_decks.csv', ';').map(r => {
-        const s = zahl(r.wins), n = zahl(r.losses), u = zahl(r.ties);
-        return { wert: formel({ siege: s, niederlagen: n }), s, n, u };
-    }).filter(p => [p.wert, p.s, p.n, p.u].every(Number.isFinite) && (p.s + p.n) > 0);
-}
-
+/* DA-101 (26.12.2026): gezeigt wird ueberall S/(S+N+U) wie bei Limitless. Gemessen wird die
+   Funktion, die die Anzeige benutzt, ausgefuehrt auf den Zeilen der Datei. */
 function probenMatchups() {
+    const { cmaWr } = baue('js/app-current-meta-analysis.js', ['function cmaWr('], { parseLocaleNumber: zahl });
     return csv('data/limitless_online_decks_matchups.csv', ';').map((r) => {
         const t = String(r.record || '').split('-').map(x => parseInt(x.trim(), 10));
-        return { wert: zahl(r.win_rate), s: t[0], n: t[1], u: Number.isFinite(t[2]) ? t[2] : 0 };
+        return { wert: cmaWr(r), s: t[0], n: t[1], u: Number.isFinite(t[2]) ? t[2] : 0 };
     }).filter(p => [p.wert, p.s, p.n].every(Number.isFinite) && (p.s + p.n) > 0);
 }
 
@@ -184,15 +171,6 @@ function probenComparison() {
     }).filter(p => p && [p.wert, p.s, p.n, p.u].every(Number.isFinite) && (p.s + p.n + p.u) > 0);
 }
 
-/* DA-47 (05.10.2026): die Tier-Liste zeigt nicht mehr new_winrate, sondern
-   S/(S+N) aus der Bilanz derselben Decks. Gemessen wird deshalb der Wert,
-   den app-tier-meta.js daraus rechnet (s / (s + n)), gegen die Bilanz. */
-function probenBilanzOnline() {
-    return csv('data/limitless_online_decks.csv', ';').map((b) => {
-        const s = zahl(b.wins), n = zahl(b.losses), u = zahl(b.ties);
-        return { wert: (s + n) > 0 ? s / (s + n) * 100 : NaN, s, n, u };
-    }).filter(p => [p.wert, p.s, p.n, p.u].every(Number.isFinite) && (p.s + p.n + p.u) > 0);
-}
 
 // ── die Hilfsfunktionen der Anzeigedateien, echt ausgefuehrt ─────────
 
@@ -240,8 +218,8 @@ const STELLEN = [
         anker: /'stats\.totalWinrate':\s*'([A-Za-z]+)'/,
         schluessel: 'stats.totalWinrate',
         // DA-47 (05.10.2026): die Kachel rechnet S/(S+N) aus der Bilanz.
-        proben: probenBilanzOnline,
-        quelle: 'data/limitless_online_decks.csv, S/(S+N) aus wins/losses (DA-47)',
+        proben: probenOnlineDecks,
+        quelle: 'data/limitless_online_decks.csv, Spalte win_rate_numeric',
     },
     {
         name: 'Deck-Analyse: Matchup-Feld (matchup.winRate)',
@@ -250,7 +228,7 @@ const STELLEN = [
         anker: /'matchup\.winRate':\s*'([A-Za-z]+)'/,
         schluessel: 'matchup.winRate',
         proben: probenMatchups,
-        quelle: 'data/limitless_online_decks_matchups.csv, Spalte win_rate',
+        quelle: 'data/limitless_online_decks_matchups.csv, Bilanz record durch cmaWr',
     },
     {
         name: 'Archetyp-Kachel: die Quoten-Kachel (arc.wrLabel)',
@@ -258,8 +236,8 @@ const STELLEN = [
         praefix: '',
         anker: /tileGeteilt\('wr',[\s\S]{0,80}?mitQuote\(L\('arc\.wrLabel', '\{quote\}'\), '([A-Za-z]+)'\)/,
         schluessel: 'arc.wrLabel',
-        proben: probenOnlineKachel,
-        quelle: 'data/limitless_online_decks.csv, wins/losses durch die Formel der Kachel (DA-34)',
+        proben: probenOnlineDecks,
+        quelle: 'data/limitless_online_decks.csv, Spalte win_rate_numeric',
     },
     {
         name: 'Archetyp-Kachel: Spaltenkopf „WR" der Paarungstabelle',
@@ -268,7 +246,7 @@ const STELLEN = [
         anker: /data-quote-konvention="([A-Za-z]+)">\$\{esc\(L\('arc\.colWinRate'/,
         schluessel: 'arc.muLegende',
         proben: probenMatchups,
-        quelle: 'data/limitless_online_decks_matchups.csv, Spalte win_rate',
+        quelle: 'data/limitless_online_decks_matchups.csv, Bilanz record durch cmaWr',
     },
     {
         name: 'Heatmap: Legende zu „WR" (heatmap.legendeWr)',
@@ -277,7 +255,7 @@ const STELLEN = [
         anker: /heatmapMitQuote\(t\('heatmap\.legendeWr'\), '([A-Za-z]+)'\)/,
         schluessel: 'heatmap.legendeWr',
         proben: probenMatchups,
-        quelle: 'data/limitless_online_decks_matchups.csv, Spalte win_rate',
+        quelle: 'data/limitless_online_decks_matchups.csv, Bilanz record durch cmaWr',
     },
     {
         name: 'Meta-Performance: Spaltenkopf der Quote',
@@ -285,8 +263,8 @@ const STELLEN = [
         praefix: 'tier',
         anker: /\{ k: 'wr',\s+de: tierQuotenName\('([A-Za-z]+)'\)/,
         schluessel: null,   // der Kopf ist reiner Laufzeitname, kein i18n-Wert
-        proben: probenBilanzOnline,
-        quelle: 'data/limitless_online_decks.csv, S/(S+N) aus wins/losses (DA-47)',
+        proben: probenOnlineDecks,
+        quelle: 'data/limitless_online_decks.csv, Spalte win_rate_numeric',
     },
     {
         name: 'Tier-Kachel: Plakette „… % WR" (tier.rogueThinTip)',
@@ -294,8 +272,8 @@ const STELLEN = [
         praefix: 'tier',
         anker: /const wrTitel = escapeHtml\(tierQuotenHinweis\('([A-Za-z]+)'\)/,
         schluessel: 'tier.rogueThinTip',
-        proben: probenBilanzOnline,
-        quelle: 'data/limitless_online_decks.csv, S/(S+N) aus wins/losses (DA-47)',
+        proben: probenOnlineDecks,
+        quelle: 'data/limitless_online_decks.csv, Spalte win_rate_numeric',
     },
 ];
 
@@ -311,7 +289,7 @@ describe('W1 — der angezeigte Name passt zur gerechneten Konvention', () => {
         assert.notEqual(mp.toFixed(4), mit.toFixed(4));
         assert.notEqual(mp.toFixed(4), ohne.toFixed(4));
         assert.notEqual(mit.toFixed(4), ohne.toFixed(4));
-        assert.notEqual(WK.kurz('matchpunkte'), WK.kurz('mitUnentschieden'));
+        assert.equal(WK.kurz('matchpunkte'), WK.kurz('mitUnentschieden'), 'beide sind die Zahl von Limitless und heissen Win Rate (DA-101)');
         assert.notEqual(WK.kurz('matchpunkte'), WK.kurz('ohneUnentschieden'));
         assert.notEqual(WK.kurz('mitUnentschieden'), WK.kurz('ohneUnentschieden'));
     });
@@ -349,17 +327,8 @@ describe('W1 — der angezeigte Name passt zur gerechneten Konvention', () => {
         });
     }
 
-    it('„Win %" bleibt den Matchpunkten vorbehalten', () => {
-        // Der Kern der Anordnung. Keine der geprueften Stellen rechnet
-        // Matchpunkte, also darf keine „Win %" tragen — und „Win %" muss
-        // umgekehrt genau dort stehen, wo Matchpunkte gerechnet werden.
-        assert.equal(WK.kurz('matchpunkte'), 'Win %');
-        for (const stelle of STELLEN) {
-            const gemessen = gemesseneKonvention(stelle.proben());
-            const h = helferAus(stelle.datei, stelle.praefix);
-            assert.notEqual(h.name(gemessen.id), 'Win %',
-                stelle.name + ' traegt „Win %", rechnet aber ' + gemessen.id);
-        }
+    it('„Win %" steht nirgends mehr', () => {
+        for (const id of Object.keys(WK.KONVENTIONEN)) assert.notEqual(WK.kurz(id), 'Win %');
     });
 
     it('kein {quote}-Schluessel wird ungefuellt ausgegeben', () => {
@@ -433,40 +402,39 @@ describe('W1 — der angezeigte Name passt zur gerechneten Konvention', () => {
         const KURZFORMEN = [
             {
                 name: 'Archetyp-Kachel, Spalte „WR"',
-                datei: 'js/app-archetype-card.js', praefix: '', konvention: 'ohneUnentschieden',
+                datei: 'js/app-archetype-card.js', praefix: '', konvention: 'mitUnentschieden',
                 // VP-19 (22.12.2026): hinter der Formel steht jetzt auch, dass die Zahl geglaettet ist.
-                markup: /<th title="\$\{esc\(quotenHinweis\('ohneUnentschieden'\)( \+ \(de \? ' · geglättet[^\n]*?\))?\)\}"[\s\S]{0,120}?arc\.colWinRate/,
+                markup: /<th title="\$\{esc\(quotenHinweis\('mitUnentschieden'\)( \+ \(de \? ' · Reihenfolge[^\n]*?\))?\)\}"[\s\S]{0,120}?arc\.colWinRate/,
             },
             {
                 name: 'Archetyp-Kachel, Spalte „Major-WR"',
-                datei: 'js/app-archetype-card.js', praefix: '', konvention: 'ohneUnentschieden',
-                markup: /<th title="\$\{esc\(quotenHinweis\('ohneUnentschieden'\) \+ '  ' \+ L\('arc\.colMajorTip'/,
+                datei: 'js/app-archetype-card.js', praefix: '', konvention: 'matchpunkte',
+                markup: /<th title="\$\{esc\(quotenHinweis\('matchpunkte'\)\)\}"/,
             },
             {
                 name: 'Heatmap, Kennzahl „WR" in der Zelle',
-                datei: 'js/app-current-meta.js', praefix: 'heatmap', konvention: 'ohneUnentschieden',
-                markup: /heatmap-zelle-kennzahl" title="\$\{escAttr\(heatmapQuotenHinweis\('ohneUnentschieden'\)\)\}/,
+                datei: 'js/app-current-meta.js', praefix: 'heatmap', konvention: 'mitUnentschieden',
+                markup: /heatmap-zelle-kennzahl" title="\$\{escAttr\(heatmapQuotenHinweis\('mitUnentschieden'\)\)\}/,
             },
             {
                 name: 'Tier-Kachel, Plakette „… % WR"',
-                datei: 'js/app-tier-meta.js', praefix: 'tier', konvention: 'ohneUnentschieden',
-                markup: /const wrTitel = escapeHtml\(tierQuotenHinweis\('ohneUnentschieden'\)/,
+                datei: 'js/app-tier-meta.js', praefix: 'tier', konvention: 'mitUnentschieden',
+                markup: /const wrTitel = escapeHtml\(tierQuotenHinweis\('mitUnentschieden'\)/,
             },
             {
                 name: 'Startseite, Heldenplakette „WR …"',
-                datei: 'js/app-tier-meta.js', praefix: 'tier', konvention: 'ohneUnentschieden',
-                // DA-47: mit Bilanz S/(S+N), ohne Bilanz die alte Zahl samt ihrem Namen.
-                markup: /const wrTitel = tierQuotenHinweis\(item\.mitBilanz \? 'ohneUnentschieden' : 'mitUnentschieden'\)/,
+                datei: 'js/app-tier-meta.js', praefix: 'tier', konvention: 'mitUnentschieden',
+                markup: /const wrTitel = tierQuotenHinweis\('mitUnentschieden'\) \+/,
             },
             {
                 name: 'Labs-Plakette „🏆 … WR"',
-                datei: 'js/app-tier-meta.js', praefix: 'tier', konvention: 'ohneUnentschieden',
-                markup: /const _labsTitle = tierQuotenHinweis\('ohneUnentschieden'\)/,
+                datei: 'js/app-tier-meta.js', praefix: 'tier', konvention: 'matchpunkte',
+                markup: /const _labsTitle = tierQuotenHinweis\('matchpunkte'\)/,
             },
             {
                 name: 'Deck-Analyse, Titel „Ø WR"',
-                datei: 'js/app-current-meta-analysis.js', praefix: 'cma', konvention: 'ohneUnentschieden',
-                markup: /titleEl\.setAttribute\('title', cmaQuotenHinweis\('ohneUnentschieden'\)\)/,
+                datei: 'js/app-current-meta-analysis.js', praefix: 'cma', konvention: 'mitUnentschieden',
+                markup: /titleEl\.setAttribute\('title', cmaQuotenHinweis\('mitUnentschieden'\)\)/,
             },
         ];
         for (const k of KURZFORMEN) {

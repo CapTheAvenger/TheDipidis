@@ -273,9 +273,9 @@
         function cmTierGrundlageZeile(g) {
             const de = (typeof getLang === 'function' ? getLang() : 'de') === 'de';
             /* DA-47 (05.10.2026): der Name der Quote kommt aus
-               js/win-rate-konvention.js — S/(S+N), die Zahl der Tier-Karte. */
+               js/win-rate-konvention.js — S/(S+N+U), die Zahl der Tier-Karte. */
             const _WK = (typeof window !== 'undefined' && window.WinRateKonvention) || null;
-            const wrN = _WK ? _WK.kurz('mitUnentschieden') : 'Win Rate';
+            const wrN = _WK ? _WK.kurz('mitUnentschieden') : 'W / (W + L + T)';
             const z = (x, st) => {
                 const n = Number(x);
                 if (!Number.isFinite(n)) return '?';

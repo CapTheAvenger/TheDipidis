@@ -151,9 +151,9 @@ describe('Glaettung — angeschlossen', () => {
         assert.match(KARTE, /win_rate_shrunk/, 'Archetyp-Karte zeigt noch den Rohwert');
     });
 
-    it('und behalten den Rohwert im Tooltip', () => {
-        assert.match(HEAT, /heatmap\.raw/, 'Heatmap-Tooltip ohne Rohwert');
-        assert.match(KARTE, /winRateRoh/, 'Karten-Tooltip ohne Rohwert');
+    it('und zeigen die Bilanz, geordnet nach der Glaettung', () => {
+        assert.match(HEAT, /cellData\.record/, 'die Heatmap rechnet nicht mehr aus der Bilanz');
+        assert.match(KARTE, /ordnung/, 'die Karte ordnet nicht mehr nach der Glaettung');
     });
 });
 

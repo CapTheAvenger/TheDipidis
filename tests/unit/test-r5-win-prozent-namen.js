@@ -99,14 +99,11 @@ function frozenUmgebung(sprache, texte) {
 
 describe('B1 — die Saetze neben der Spalte tragen denselben Namen wie die Spalte', () => {
 
-    it('das Modul haelt „Win %" fuer die Matchpunkte-Konvention reserviert', () => {
+    it('jede gemessene Quote heisst Win Rate, „Win %" gibt es nicht mehr', () => {
         const de = konventionen('de').WinRateKonvention;
-        assert.equal(de.kurz('matchpunkte'), 'Win %',
-            'der reservierte Name ist nicht mehr Win % — dann muss dieser Test '
-            + 'und jeder Text, der ihn meidet, nachgezogen werden');
-        assert.notEqual(de.kurz('mitUnentschieden'), 'Win %',
-            'zwei Konventionen tragen denselben Namen — genau der Fehler, gegen '
-            + 'den js/win-rate-konvention.js geschrieben wurde');
+        assert.equal(de.kurz('matchpunkte'), 'Win Rate');
+        assert.equal(de.kurz('mitUnentschieden'), 'Win Rate');
+        assert.notEqual(de.kurz('ohneUnentschieden'), 'Win Rate', 'die Schaetzung der Simulation heisst wie die gemessene Quote');
     });
 
     it('das Banner nennt nicht mehr „Win %", sondern die gerechnete Konvention', () => {
@@ -131,12 +128,7 @@ describe('B1 — die Saetze neben der Spalte tragen denselben Namen wie die Spal
         });
         const html = ctx.renderFrozenBanner();
         assert.ok(!/win\s?%/i.test(html), 'englischer Text nennt weiter win %:\n' + html);
-        // UI-16 (27.09.2026) gab S/(S+N+U) den Kurznamen „Win rate".
-        // DA-47 (05.10.2026, Entscheidung Hausi): „Win rate" ist jetzt
-        // S/(S+N); diese eingefrorene Tabelle rechnet S/(S+N+U) und traegt
-        // deshalb deren eigenen Namen.
-        assert.equal(K.kurz('mitUnentschieden'), 'Win share incl. ties');
-        assert.equal(K.kurz('ohneUnentschieden'), 'Win rate');
+        assert.equal(K.kurz('mitUnentschieden'), 'Win rate');
         assert.ok(html.includes(K.kurz('mitUnentschieden')),
             'der englische Kurzname fehlt:\n' + html);
     });
@@ -183,22 +175,11 @@ describe('B1 — die Saetze neben der Spalte tragen denselben Namen wie die Spal
 
 describe('B1 — der Konventionsname im Predictor-5.3-Tooltip kommt aus dem Modul', () => {
 
-    it('deutscher Tooltip nennt Formel UND Kurznamen aus js/win-rate-konvention.js', () => {
+    it('der Tooltip nennt die Formel, keinen eigenen Namen (DA-101)', () => {
         const quelle = lies(MC);
-        const stelle = quelle.indexOf("const konvNameRoh =");
-        assert.ok(stelle > 0, 'der Name wird nicht mehr aus dem Modul geholt');
-        const block = quelle.slice(stelle, stelle + 400);
-        assert.ok(block.includes("WinRateKonvention.kurz('ohneUnentschieden')"),
-            'der Kurzname kommt nicht aus kurz(ohneUnentschieden):\n' + block);
-        // Und er wird auch wirklich in beide Saetze eingesetzt.
-        assert.ok(quelle.includes("' + konv + ' (' + konvName + ')"),
-            'der deutsche Satz setzt den Modulnamen nicht ein');
-        assert.ok(quelle.includes("' + konv + ' convention (' + konvName + ')"),
-            'der englische Satz setzt den Modulnamen nicht ein');
-        assert.ok(!quelle.includes("(Win Rate ohne Ties). Nur diese"),
-            'der abgeschriebene Name steht noch im deutschen Satz');
-        assert.ok(!quelle.includes("(win share excluding ties). Only that"),
-            'der abgeschriebene Name steht noch im englischen Satz');
+        assert.match(quelle, /beide Seiten als ' \+ konv \+ ' gerechnet/);
+        assert.ok(!quelle.includes('(Win Rate ohne Ties). Nur diese'), 'der abgeschriebene Name steht noch im deutschen Satz');
+        assert.ok(!quelle.includes('(win share excluding ties). Only that'), 'der abgeschriebene Name steht noch im englischen Satz');
     });
 });
 
@@ -324,18 +305,6 @@ const POSITIVLISTE = [
        holt den Namen zur Laufzeit aus dem Konventionsmodul. Die
        Ausnahme deckte nichts mehr ab. */
     {
-        datei: 'js/app-meta-call.js',
-        beginnt: 'Win Rate ohne Ties',
-        grund: 'Rueckfall neben WinRateKonvention.kurz(ohneUnentschieden): greift '
-             + 'nur, wenn das Modul gar nicht geladen ist, und nennt dann genau '
-             + 'den Namen, den das Modul vergeben haette.',
-    },
-    {
-        datei: 'js/app-meta-call.js',
-        beginnt: 'Win share excluding ties',
-        grund: 'derselbe Rueckfall, englisch.',
-    },
-    {
         datei: 'js/app-past-meta.js',
         beginnt: 'Win %',
         grund: 'Rueckfall fuer t(pm.matchupColWinPct). Die Spalte ist an '
@@ -352,17 +321,6 @@ const POSITIVLISTE = [
              + '"Win %" ist genau deren reservierter Name.',
     },
 
-{
-        datei: 'js/app-meta-call.js',
-        beginnt: 'das ist NICHT die Größe',
-        grund: 'Abgrenzungssatz unter der Erwartungstabelle „Dein Deck gegen das '
-             + 'Meta". Er vergibt keinen Namen, sondern nimmt einen weg: die Quote '
-             + 'darueber rechnet W/(W+L), und der Satz sagt ausdruecklich, dass das '
-             + 'NICHT die Matchpunkte sind, die Limitless „Win %" nennt. Stand bis '
-             + 'zum 11.09.2026 in js/ds-ev-rechner.js (entfallen). '
-             + 'tests/unit/test-w3-ev-und-abschnitt.js laesst genau EINE solche '
-             + 'Fundstelle zu — eine zweite waere keine Abgrenzung mehr.',
-    },
 ];
 
 function erlaubt(datei, text) {

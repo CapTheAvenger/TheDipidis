@@ -198,18 +198,6 @@ const POSITIVLISTE = [
        nichts zeigt, ist eine stillschweigende Erlaubnis fuer den
        naechsten Fund — deshalb geloescht statt stehengelassen. */
     {
-        datei: 'js/app-meta-call.js',
-        beginnt: 'Win Rate ohne Ties',
-        grund: 'Rueckfall neben WinRateKonvention.kurz("ohneUnentschieden") im '
-             + 'Predictor-5.3-Hinweis: greift nur, wenn das Modul gar nicht geladen '
-             + 'ist, und nennt dann genau den Namen, den das Modul vergeben haette.',
-    },
-    {
-        datei: 'js/app-meta-call.js',
-        beginnt: 'Win share excluding ties',
-        grund: 'derselbe Rueckfall, englisch.',
-    },
-    {
         datei: 'js/app-past-meta.js',
         beginnt: 'Win %',
         grund: 'Rueckfall fuer t("pm.matchupColWinPct"). Die Spalte liest vs_win_pct '
@@ -227,18 +215,6 @@ const POSITIVLISTE = [
              + 'Matchpunkte, und „Win %" ist deren reservierter Name.',
     },
 
-{
-        datei: 'js/app-meta-call.js',
-        beginnt: 'das ist NICHT die Größe',
-        grund: 'Abgrenzungssatz unter der Erwartungstabelle „Dein Deck gegen das '
-             + 'Meta". Er vergibt keinen Hausnamen, sondern nimmt einen weg: die '
-             + 'Quote darueber rechnet W/(W+L) (WinRateKonvention ohneUnentschieden), '
-             + 'und der Satz grenzt sie ausdruecklich gegen die Matchpunkte ab, die '
-             + 'Limitless „Win %" nennt. Stand bis zum 11.09.2026 in '
-             + 'js/ds-ev-rechner.js, das mit dem Umzug der Rechnung in den Meta Call '
-             + 'entfallen ist. tests/unit/test-w3-ev-und-abschnitt.js laesst genau '
-             + 'EINE solche Fundstelle zu.',
-    },
 ];
 
 function erlaubt(datei, text) {
@@ -397,12 +373,6 @@ describe('W2 — das Kuerzel „WR" traegt seinen Hinweis', () => {
 const FENSTER = 600;
 
 const REGISTER = [
-    { datei: 'js/app-meta-call.js', schluessel: 'mc.reasonWr',
-      konvention: 'mitUnentschieden', marken: ['_wrKurzform'],
-      grund: '_topMatchupsVsField legt wr = m.pWin ab, den Share an allen Partien. '
-           + 'Dasselbe Kuerzel steht ein Panel weiter auf W/(W+L) — deshalb der '
-           + 'title an genau dieser Zeile.' },
-
     { datei: 'js/app-meta-call.js', schluessel: 'mc.d2WrLabel',
       konvention: 'mitUnentschieden', marken: ['_wrKurzform'],
       grund: 'r.d2WrPct kommt aus _labsDeckWr(r, "day2_") = S/(S+N+U).' },
@@ -417,27 +387,10 @@ const REGISTER = [
       grund: 'Die Verlaufszeile zeigt dieselbe Zahl wie mc.d2WrLabel. Das Kuerzel '
            + '„D2-WR" bleibt, der Hinweis haengt an der Zeile.' },
 
-    { datei: 'js/app-meta-call.js', schluessel: 'mc.recAvgWr',
-      konvention: 'mitUnentschieden', marken: ['_wrKurzform'],
-      grund: 'avgWR = expWin/Runden = Summe(Anteil · pWin), also der Anteil gewonnener '
-           + 'Partien an allen gespielten. Drei Fundstellen: Spaltenkopf, Kopf der '
-           + 'Empfehlungsspalte auf dem Bild, und die Legende im Bildfuss — auf dem '
-           + 'Bild gibt es keinen title, deshalb dort die Legende.' },
-
-    { datei: 'js/app-meta-call.js', schluessel: 'mc.day1WinRate',
-      konvention: 'mitUnentschieden', marken: ['_wrKurzform'],
-      grund: 'Dieselbe Groesse auf dem Day-2-Bild. Unter der Kachel steht dort eine '
-           + 'Matchup-Spalte mit W/(W+L) — die Legende im Fuss nennt beide.' },
-
     { datei: 'js/app-meta-call.js', schluessel: 'mc.tipReasonWr',
       konvention: 'mitUnentschieden', marken: ['_wrVollname'],
       grund: 'r.value ist lm.winPct = _labsDeckWr(r, "") = S/(S+N+U). Der Satz ist '
            + 'selbst der Hinweis, also der volle Name.' },
-
-    { datei: 'js/app-meta-call.js', schluessel: 'mc.intelTgWr',
-      konvention: 'mitUnentschieden', marken: ['_wrKurzform'],
-      grund: 'Die Kachel zeigt den handgesetzten Wert, den getMatchup als pWin '
-           + 'einsetzt. Die Kachel traegt den Hinweis ueber _intelStatTile.' },
 
     { datei: 'js/app-meta-call.js', schluessel: 'mc.frozenColWinPct',
       konvention: 'mitUnentschieden', marken: ['_frozenWrBegriff'],
@@ -589,7 +542,7 @@ describe('W2 — die Namen aus js/i18n.js kommen nicht ungeprueft an', () => {
             + 'steht:\n  ' + offen.join('\n  '));
     });
 
-    it('jede genannte Konvention gibt es wirklich, und „Win %" bleibt reserviert', () => {
+    it('jede genannte Konvention gibt es wirklich, und gemessene Quoten heissen Win Rate', () => {
         const src = lies('js/win-rate-konvention.js');
         const win = { getLang: () => 'de' };
         const WK = new Function('window', src + '\nreturn window.WinRateKonvention;')(win);
@@ -598,11 +551,10 @@ describe('W2 — die Namen aus js/i18n.js kommen nicht ungeprueft an', () => {
             assert.ok(WK.hol(e.konvention),
                 `${e.schluessel}: die Konvention „${e.konvention}" gibt es nicht`);
         }
-        // Kein Register-Eintrag darf eine Nicht-Matchpunkte-Zahl „Win %" nennen.
-        assert.equal(WK.kurz('matchpunkte'), 'Win %');
+        assert.equal(WK.kurz('matchpunkte'), 'Win Rate'); // DA-101
         for (const id of ['mitUnentschieden', 'ohneUnentschieden']) {
             assert.notEqual(WK.kurz(id), 'Win %',
-                `${id} traegt den fuer Matchpunkte reservierten Namen`);
+                `${id} traegt den alten Namen`);
         }
     });
 });
@@ -662,7 +614,7 @@ const VERTRAEGE = [
       muster: /\+ \(_konvName \? ' — ' \+ _konvName \+ '\.' : ''\);/ },
     { datei: 'js/app-deck-builder.js',
       was: 'und holt sie aus dem Modul, statt sie hinzuschreiben',
-      muster: /const _konvName = _wkLuecke \? _wkLuecke\.kurz\('ohneUnentschieden'\) : '';/ },
+      muster: /const _konvName = _wkLuecke \? _wkLuecke\.kurz\('mitUnentschieden'\) : '';/ },
     { datei: 'js/app-deck-builder.js',
       was: 'die Formel haengt als Hinweis am Absatz',
       muster: /if \(_konvHinweis\) p\.title = _konvHinweis;/ },

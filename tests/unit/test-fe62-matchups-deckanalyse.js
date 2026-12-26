@@ -72,7 +72,7 @@ describe('FE-62: Matchups in der Deck-Analyse', () => {
         assert.match(idx, /id="currentMetaMatchupTabelle"/);
     });
     it('VERFAELSCHUNG: ohne schlechteste-oben steht das beste Matchup vorn', () => {
-        const kaputt = CARD_SRC.replace('all.slice().sort((a, b) => a.winRate - b.winRate)', 'all');
+        const kaputt = CARD_SRC.replace('all.slice().sort((a, b) => a.ordnung - b.ordnung)', 'all');
         assert.notEqual(kaputt, CARD_SRC);
         const k = laden(kaputt).matchupTableHtml('Dragapult', { sortierbar: true, schlechtesteOben: true });
         assert.throws(() => assert.deepEqual(gegnerReihenfolge(k), ['Crustle', 'Slowking', 'Alakazam']));

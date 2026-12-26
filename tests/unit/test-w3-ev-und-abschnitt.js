@@ -163,32 +163,10 @@ test('der EV-Rechner nennt genau diese Konvention, in beiden Sprachen', () => {
         assert.ok(!EV.includes(`'${soll}'`) && !EV.includes(`"${soll}"`),
             `der Name "${soll}" steht abgeschrieben im EV-Block `
             + '- er muss aus WinRateKonvention.kurz() kommen');
-        /* "Win %" darf hier GENAU EINMAL vorkommen: in dem Satz, der
-           dem Leser sagt, dass die gezeigte Zahl das eben NICHT ist.
-           Das ist eine Abgrenzung, keine Beschriftung. Jede weitere
-           Fundstelle waere eine Beschriftung und ist verboten. */
-        /* Mit Umlaut: der Satz steht seit dem Umzug im Meta Call und
-           damit in einem angezeigten Text — „Groesse" waere dort eine
-           ASCII-Ersatzschreibung auf einer deutschen Seite. */
-        const ABGRENZUNG =
-            'das ist NICHT die Größe, die Limitless "Win %" nennt';
-        const rumpfEV = ohneKommentare(EV);
-        const winProzentStellen = (rumpfEV.match(/Win %/g) || []).length;
-        assert.strictEqual(winProzentStellen, 1,
-            `"${falsch}" steht ${winProzentStellen}-mal im EV-Block; `
-            + 'erlaubt ist allein der Abgrenzungssatz');
-        /* Der Satz ist im Quelltext ueber mehrere Zeilen mit ' + '
-           zusammengesetzt. Zum Vergleich werden die Nahtstellen und
-           danach JEDER Leerraum entfernt - sonst haengt das Ergebnis
-           an der Zeilenumbruchstelle. */
-        const ohneRaum = (x) => String(x).replace(/\s+/g, '');
-        const zusammen = ohneRaum(rumpfEV.replace(/'\s*\+\s*'/g, ''));
-        assert.ok(zusammen.includes(ohneRaum(ABGRENZUNG)),
-            'die eine erlaubte Fundstelle ist nicht der Abgrenzungssatz, '
-            + 'sondern etwas anderes - dann ist es eine Beschriftung');
+        assert.ok(!/Win %/.test(ohneKommentare(EV)), 'der alte Name „Win %“ steht im EV-Block');
         assert.ok(!ohneKommentare(EV).includes(auchFalsch),
             `"${auchFalsch}" ist die falsche Konvention fuer diese Stelle`);
-        assert.ok(soll.length > 0 && falsch === 'Win %');
+        assert.ok(soll.length > 0 && soll !== falsch);
     }
 });
 
@@ -196,8 +174,8 @@ test('der Abschnitt "Meta-Performance" fuellt den Namen erst beim Anzeigen', () 
     // Die Liste wird beim Laden einmal ausgewertet; kurz() haengt aber
     // an der Sprache. Ein dort schon eingesetzter Name bliebe beim
     // Sprachwechsel stehen - deshalb der Platzhalter.
-    // DA-47 (05.10.2026): die Spalte rechnet S/(S+N).
-    assert.ok(SEKTION.includes('{quote:ohneUnentschieden}'),
+    // DA-101 (26.12.2026): S/(S+N+U).
+    assert.ok(SEKTION.includes('{quote:mitUnentschieden}'),
         'der Platzhalter in der Abschnittsliste fehlt');
     assert.ok(/function fuelleQuoten/.test(SEKTION),
         'fuelleQuoten() fehlt - der Platzhalter wuerde roh angezeigt');
@@ -265,8 +243,8 @@ test('js/ds-share.js traegt keinen Hausnamen mehr', () => {
 });
 
 test('die Bildkarte beschriftet beide Konventionen aus dem Modul', () => {
-    // DA-47 (05.10.2026): S/(S+N) wie die Seite.
-    assert.ok(SHARE.includes("var SHARE_KONVENTION = 'ohneUnentschieden';"),
+    // DA-101: S/(S+N+U) wie die Seite.
+    assert.ok(SHARE.includes("var SHARE_KONVENTION = 'mitUnentschieden';"),
         'js/ds-share.js legt seine Konvention nicht mehr fest');
 
     /* Auf die AUFRUFSTELLEN pruefen, nicht auf die Definition der
@@ -285,8 +263,8 @@ test('die Bildkarte beschriftet beide Konventionen aus dem Modul', () => {
         `nur ${aufrufe} Aufrufe von quotenName() ausserhalb der Definition — `
         + 'mindestens vier Beschriftungen holen ihren Namen aus dem Modul '
         + '(Deck-Kachel, Spaltenkopf, Sortierhinweis, Rundenfuss)');
-    assert.ok(/quotenName\('ohneUnentschieden'\)/.test(ohneDefinition),
-        'der Kopf der Matchup-Spalte nennt nicht ohneUnentschieden — '
+    assert.ok(/quotenName\('mitUnentschieden'\)/.test(ohneDefinition),
+        'der Kopf der Matchup-Spalte nennt nicht mitUnentschieden — '
         + 'die Zahl kommt aber aus limitless_online_decks_matchups.csv');
     assert.ok(/quotenFormel\(\)/.test(ohneDefinition),
         'die Bilanzzeile zeigt die Formel nicht — auf einem Bild gibt es '

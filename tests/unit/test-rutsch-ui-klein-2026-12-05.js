@@ -24,14 +24,15 @@ describe('UI-136 — der Knopf heißt wie der Reiter', () => {
 
 describe('VP-05 — Journal-Auswertung zählt Unentschieden nicht in die Quote', () => {
     const src = code('js/battle-journal.js');
-    it('die Heatmap-Zelle nutzt bjQuote(w, l), nicht w / total', () => {
-        assert.match(src, /const wr = bjQuote\(cell\.w, cell\.l\);/);
+    it('die Heatmap-Zelle nutzt bjQuote(w, l, t), nicht w / total', () => {
+        assert.match(src, /const wr = bjQuote\(cell\.w, cell\.l, cell\.t\);/);
         assert.doesNotMatch(src, /cell\.w \/ cell\.total/);
     });
-    it('bjQuote: 2-0-2 ist 100 %, 0-0-2 hat keine Quote', () => {
-        const m = /function bjQuote\(siege, niederlagen\) \{[\s\S]*?\n    \}/.exec(src);
+    it('bjQuote: 2-0-2 ist 50 % (wie Limitless), 0-0-2 hat keine Quote', () => {
+        const m = /function bjQuote\(siege, niederlagen, unentschieden\) \{[\s\S]*?\n    \}/.exec(src);
         const f = vm.runInNewContext(m[0] + ';bjQuote');
-        assert.equal(f(2, 0), 100);
+        assert.equal(f(2, 0, 2), 50);
+        assert.equal(f(0, 0, 2), null);
         assert.equal(f(0, 0), null);
         assert.equal(f(1, 1), 50);
     });

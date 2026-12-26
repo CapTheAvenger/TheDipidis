@@ -171,10 +171,10 @@ describe('Die vierte Konvention steht nirgends mehr in einer Anzeige', () => {
         assert.ok(!/\['Win Rate',|\['Win rate',/.test(q),
             'der Glossareintrag traegt wieder den Hausnamen als Ueberschrift');
         const eintrag = q.slice(i, i + 700);
-        // DA-47 (05.10.2026): Win-Rate = S/(S+N) — der Eintrag sagt, dass
-        // Unentschieden NICHT mitzaehlen, und rechnet es vor.
-        assert.ok(/Ties zählen nicht mit|Ties are ' \+\s*'left out|Ties are left out/.test(eintrag),
-            'der Eintrag sagt nicht, dass Ties nicht mitzaehlen');
+        // DA-101 (26.12.2026): Win Rate = S/(S+N+U) — der Eintrag sagt, dass
+        // Ties als Match mitzaehlen, und rechnet es vor.
+        assert.ok(/Ties zählen als Match mit/.test(eintrag) && /ties count as a match/i.test(q),
+            'der Eintrag sagt nicht, dass Ties als Match mitzaehlen');
     });
 
     it('die Fun-Event-Spalte rechnet keine halben Wins', () => {

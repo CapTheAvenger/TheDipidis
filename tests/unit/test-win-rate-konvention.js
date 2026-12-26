@@ -222,21 +222,8 @@ describe('Jede Konvention kann sich benennen', () => {
         for (const id of ['matchpunkte', 'mitUnentschieden', 'ohneUnentschieden']) {
             assert.ok(de.kurz(id).length > 3, id);
             assert.ok(en.kurz(id).length > 3, id);
-            /* "Win %" ist in beiden Sprachen dasselbe Wort — und das ist kein
-               vergessener Uebersetzungsstring, sondern der Punkt: der Name ist
-               am 05.09.2026 woertlich von Limitless uebernommen worden, damit
-               niemand zwei Namen fuer dieselbe Spalte lernen muss. Die
-               Uebersetzung steckt im langen Hinweis, der unten geprueft wird.
-               Fuer die beiden anderen Konventionen gilt die Regel weiter. */
-            if (id !== 'matchpunkte') {
-                assert.notEqual(de.kurz(id), en.kurz(id), id + ' ist in beiden Sprachen gleich');
-            } else {
-                assert.equal(de.kurz(id), 'Win %', 'der Kurzname folgt nicht mehr Limitless');
-                assert.equal(en.kurz(id), 'Win %', 'der Kurzname folgt nicht mehr Limitless');
-                assert.notEqual(de.hinweis(id), en.hinweis(id),
-                    'der lange Hinweis ist unuebersetzt — dann ist der Name '
-                    + 'zwar von der Quelle, die Erklaerung aber nur einsprachig');
-            }
+            assert.notEqual(de.kurz(id), en.kurz(id), id + ' ist in beiden Sprachen gleich');
+            assert.notEqual(de.hinweis(id), en.hinweis(id), 'der lange Hinweis ist unuebersetzt');
             assert.ok(de.hinweis(id).includes(de.KONVENTIONEN[id].formel));
             assert.ok(en.hinweis(id).includes(en.KONVENTIONEN[id].formel));
             assert.ok(de.kurzHinweis(id).length < 70, 'zu lang für eine Kachel: ' + de.kurzHinweis(id));
@@ -268,7 +255,7 @@ describe('Die Anzeigen nennen ihre Konvention', () => {
     });
 
     it('die Matchup-Spalte heisst nicht mehr "Sieg %", sondern wie bei Limitless', () => {
-        /* 05.09.2026: aus "Matchpunkte %" wurde "Win %" — der Name, unter dem
+        /* 05.09.2026: aus "Matchpunkte %" wurde "Win %", am 26.12.2026 (DA-101) "Win Rate" — der Name, unter dem
            dieselbe Spalte bei Limitless steht. Die Rechnung dahinter ist
            unveraendert (3S+U)/3n; geaendert hat sich nur das Wort, und zwar
            in beiden Sprachen gleich. */
@@ -276,10 +263,10 @@ describe('Die Anzeigen nennen ihre Konvention', () => {
         assert.doesNotMatch(I18N, /'pm\.matchupColWinPct':\s+'Matchpunkte %'/);
         assert.doesNotMatch(I18N, /'pm\.matchupColWinPct':\s+'Match points %'/);
         assert.strictEqual(
-            [...I18N.matchAll(/'pm\.matchupColWinPct':\s+'Win %'/g)].length, 2,
-            'die Spalte heisst nicht in beiden Sprachen "Win %"');
+            [...I18N.matchAll(/'pm\.matchupColWinPct':\s+'Win [Rr]ate'/g)].length, 2,
+            'die Spalte heisst nicht in beiden Sprachen Win Rate');
         assert.strictEqual(
-            [...I18N.matchAll(/'pm\.perfStatWinPct':\s+'Win %/g)].length, 2,
+            [...I18N.matchAll(/'pm\.perfStatWinPct':\s+'Win [Rr]ate/g)].length, 2,
             'die kumulierte Statistik traegt noch den alten Namen');
         assert.match(lies('js/app-past-meta.js'), /wrTitel = wkMatch \? wkMatch\.hinweis\('matchpunkte'\)/);
     });
@@ -321,7 +308,7 @@ describe('Die Anzeigen nennen ihre Konvention', () => {
         /* 08.09.2026: der Hinweis am Spaltenkopf laeuft jetzt ueber
            quotenHinweis(), das VOLLEN NAMEN und Formel zusammensetzt —
            erst damit ist die Kurzform „WR" aufgeloest und kein Hausname. */
-        assert.match(CARD, /[Hh]inweis\('ohneUnentschieden'\)/);
+        assert.match(CARD, /[Hh]inweis\('mitUnentschieden'\)/);
     });
 
     it('die Tier-Karte nennt ihre', () => {
@@ -329,7 +316,7 @@ describe('Die Anzeigen nennen ihre Konvention', () => {
            dieselbe Konvention, aber mit dem vollen Namen davor. Die
            Plakette schreibt „… % WR", und ohne den Namen im Titel waere
            das Kuerzel eine zweite Bezeichnung. */
-        // DA-47 (05.10.2026): die Tier-Karte rechnet S/(S+N) aus der Bilanz.
-        assert.match(lies('js/app-tier-meta.js'), /tierQuotenHinweis\('ohneUnentschieden'\)/);
+        // DA-101 (26.12.2026): S/(S+N+U) wie Limitless.
+        assert.match(lies('js/app-tier-meta.js'), /tierQuotenHinweis\('mitUnentschieden'\)/);
     });
 });

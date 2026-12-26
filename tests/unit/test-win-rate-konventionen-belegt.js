@@ -429,21 +429,19 @@ describe('Die Anzeige nennt, nach welcher Formel gerechnet ist', () => {
         assert.ok(ende > anfang, 'der Banner-Hinweis hat kein Ende mehr');
         const stueck = MC.slice(anfang, ende + 25);
         // DA-47 (05.10.2026): S/(S+N) heisst jetzt „Win-Rate" / „win rate".
-        for (const [sprache, muster] of [['de', /\(Win Rate\)/],
-                                         ['en', /win rate/i]]) {
+        for (const sprache of ['de', 'en']) {
             const win = { getLang: () => sprache };
             new Function('window', lies('js', 'win-rate-konvention.js'))(win);
             const titel = new Function('window', '_mcIstDeutsch',
                 stueck + '\nreturn titel;')(win, () => sprache === 'de');
             assert.match(titel, /W \/ \(W \+ L\)/, sprache + ': keine Formel im Hinweis');
-            assert.match(titel, muster, sprache + ': die Konvention wird nicht benannt');
             assert.doesNotMatch(titel, /Win %/,
                 sprache + ': der Hinweis nennt die Groesse wieder "Win %" — das ist '
                 + 'der Name EINER der drei Konventionen und nicht die, die hier gilt');
         }
     });
 
-    it('alle drei Konventionen werden gebraucht — und keine heisst wie eine andere', () => {
+    it('alle drei Konventionen werden gebraucht — und die Schaetzung heisst nicht wie eine gemessene Quote', () => {
         /* Gebraucht: jede der drei wird von mindestens einer
            Anzeigedatei angefordert. Sonst waere sie totes Inventar. */
         const dateien = fs.readdirSync(path.join(WURZEL, 'js'))
@@ -458,19 +456,11 @@ describe('Die Anzeige nennt, nach welcher Formel gerechnet ist', () => {
             const M = ladeModul(sprache);
             const namen = ['matchpunkte', 'mitUnentschieden', 'ohneUnentschieden']
                 .map((id) => M.kurz(id));
-            assert.strictEqual(new Set(namen).size, 3,
-                `${sprache}: zwei Konventionen tragen denselben Kurznamen: ${namen.join(' | ')}`);
-            // "Win %" gehoert genau einer — der Anordnung vom 05.09.2026 nach
-            // der mit (3S+U)/3n. Die anderen beiden duerfen es nicht tragen.
-            assert.strictEqual(M.kurz('matchpunkte'), 'Win %');
-            assert.ok(!/Win %/.test(M.kurz('mitUnentschieden')), sprache);
-            assert.ok(!/Win %/.test(M.kurz('ohneUnentschieden')), sprache);
-            // DA-47 (05.10.2026, Entscheidung Hausi „Rechnung angleichen"):
-            // die eine Win-Rate der Seite ist S/(S+N) und traegt den kurzen
-            // Namen (UI-16). S/(S+N+U) steht nur noch, wo keine Bilanz da
-            // ist, und nennt ihren Unterschied im Namen.
-            assert.match(M.kurz('ohneUnentschieden'), /^(Win Rate|Win rate)$/);
-            assert.match(M.kurz('mitUnentschieden'), /inkl\. Ties|incl\. ties/);
+            // DA-101 (26.12.2026): gemessene Quoten heissen Win Rate wie bei Limitless,
+            // die Schaetzung der Simulation heisst anders. „Win %“ gibt es nicht mehr.
+            assert.match(namen[0], /^Win [Rr]ate$/);
+            assert.strictEqual(namen[1], namen[0]);
+            assert.match(namen[2], /Siegchance|Win chance/);
         }
     });
 });

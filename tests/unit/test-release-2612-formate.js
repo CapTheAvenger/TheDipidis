@@ -52,8 +52,11 @@ const wer = (l) => Array.from(l, (x) => x.player_name + '/' + x.meta).join(',');
 
 describe('DA-97: vergangene Formate aus den eigenen Listen', () => {
     it('ladeFormat holt den Auszug des alten Formats und nur den', async () => {
-        const { B } = await motor();
+        const { B, geholt } = await motor();
         assert.equal(wer(B.listsForArchetypeMitBruecke('Dragapult', await B.ladeFormat('TEF-PBL'))), 'Alt/TEF-PBL');
+        // DA-104: ein altes Format laedt den Bestand des laufenden nicht mit
+        assert.ok(geholt.includes('alt.txt') && !geholt.includes('neu.txt'), geholt.join(' '));
+        await B.loadData();
         // der Bestand des laufenden Formats bleibt dabei, wie er ist
         assert.equal(wer(B.listsForArchetypeMitBruecke('Dragapult')), 'Neu/TEF-DLR');
     });
@@ -162,6 +165,59 @@ describe('DA-93: der Umzug alter intl:-Kennungen zaehlt dazu', () => {
         assert.equal(wert['collectionCounts/intl:mr. mime'], 'WEG');
         assert.ok(!('collectionCounts/intl:gibtsnicht' in wert), 'Unaufloesbares bleibt stehen');
         assert.ok(ctx.userCollection.has('intl:gibtsnicht'));
+    });
+});
+
+describe('DA-104: Umzug, der auch ankommt', () => {
+    it('der Lader laesst alte intl:-Kennungen durch', () => {
+        const m = /const rawCollection = Array\.isArray\(data\.collection\) \? data\.collection\.filter\((v => [^\n]*?)\) : \[\];/.exec(lies('firebase-globals.js'));
+        assert.ok(m, 'der Filter des Laders ist umgebaut');
+        const f = new Function('return ' + m[1])();
+        assert.deepEqual(['Abra|MEG|54', 'intl:MEG-54', 'kaputt', 7].filter(f), ['Abra|MEG|54', 'intl:MEG-54']);
+    });
+    it('eine Karte ohne gespeicherten Zaehler zaehlt als eine, nicht als null', async () => {
+        const args = [];
+        class FieldPath { constructor(...t) { this.t = t; } }
+        const ctx = {
+            console: { log() {}, warn() {}, error() {} },
+            firebase: { firestore: { FieldPath, FieldValue: { delete: () => 'WEG', increment: (n) => n } } },
+            userCollection: new Set(['intl:MEG-54', 'Abra|MEG|54']), userCollectionCounts: new Map([['intl:MEG-54', 2], ['Abra|MEG|54', 1]]),
+            _sammlungOhneZaehler: new Set(['Abra|MEG|54']), allCardsDatabase: [{ name: 'Abra', set: 'MEG', number: '54' }],
+            db: { collection: () => ({ doc: () => ({ update: async (...a) => { args.push(...a); } }) }) },
+        };
+        ctx.window = ctx; vm.createContext(ctx);
+        vm.runInContext(schneide(lies('firebase-globals.js'), '_runIntlIdMigration') + '\n_runIntlIdMigration("u");', ctx);
+        await new Promise((r) => setTimeout(r, 5));
+        const i = args.findIndex((x) => x instanceof FieldPath && x.t[1] === 'Abra|MEG|54');
+        assert.equal(args[i + 1], 3, 'Firestore: 1 ohne Zaehler + 2 umgezogene');
+        assert.equal(ctx.userCollectionCounts.get('Abra|MEG|54'), 3);
+    });
+});
+
+describe('DA-104: erfolgreichste Liste in vergangenen Formaten', () => {
+    const el = () => ({ innerHTML: '', classList: { add() {}, remove() {} } });
+    const liste = (place, datum, name, deck) => ({ place, tournament_date: datum, player_name: name, deck_archetype: deck, wins: 5, losses: 1, ties: 0, cards: [] });
+    async function zeig(archetyp, format, bestand) {
+        const knoten = { pastMetaMostSuccessfulSection: el(), pastMetaMostSuccessfulBody: el() };
+        const ctx = { console, document: { getElementById: (id) => knoten[id] || null }, pastMetaEinFormat: () => true, t: (k) => k, zahlKomma: String,
+            _formatWindow: { oldest_legal_set: 'TEF', current_set: 'DLR' }, _pmConsolidateCards: () => [], _pmListWinRate: () => 0, _pmCleanTournamentName: String, sortCardsByType: (x) => x,
+            MostConsistencyBuilder: { loadData() {}, ladeFormat: async () => new Map(Object.entries(bestand)), listsForArchetypeMitBruecke: (a, b) => b.get(a) || [] } };
+        ctx.window = ctx; vm.createContext(ctx);
+        vm.runInContext(schneide(lies('app-past-meta.js'), 'renderPastMetaMostSuccessfulList') + '\nthis.F = renderPastMetaMostSuccessfulList;', ctx);
+        await ctx.F(archetyp, format, 'all').catch(() => {});
+        return { beste: ctx.pastMetaMostSuccessfulList, html: knoten.pastMetaMostSuccessfulBody.innerHTML };
+    }
+    const LISTEN = { 'Ancient Box': [liste(1, '2024-01-10', 'Sieger', 'Ancient Box'), liste(71, '2024-03-10', 'Letzter', 'Ancient Box')], 'Ancient Box Koraidon': [liste(3, '2024-02-10', 'Dritter', 'Ancient Box Koraidon')] };
+    it('abgeschlossenes Format: beste Platzierung ueber alle Turniere; laufendes: das juengste Turnier', async () => {
+        assert.equal((await zeig('Ancient Box', 'BRS-TEF', LISTEN)).beste.player_name, 'Sieger');
+        assert.equal((await zeig('Ancient Box', 'TEF-DLR', LISTEN)).beste.player_name, 'Letzter');
+    });
+    it('eine Familie zeigt die beste Liste ihrer Varianten', async () => {
+        assert.equal((await zeig(['Ancient Box Koraidon', 'Gibt es nicht'], 'BRS-TEF', LISTEN)).beste.player_name, 'Dritter');
+    });
+    it('ohne Listen sagt der Satz, ob das Format oder nur das Deck keine hat', async () => {
+        assert.match((await zeig('X', 'BRS-TEF', {})).html, /mostSuccessfulNoFormat/);
+        assert.match((await zeig('X', 'BRS-TEF', LISTEN)).html, /mostSuccessfulNoLists/);
     });
 });
 

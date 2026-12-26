@@ -320,6 +320,7 @@ function _runIntlIdMigration(userId) {
     }
 
     var correctId = (card.name || card.name_en || '') + '|' + (card.set || '') + '|' + (card.number || '');
+    var ohneZaehler = window._sammlungOhneZaehler;
     var qty = window.userCollectionCounts ? (window.userCollectionCounts.get(brokenId) || 1) : 1;
     // FE-91: die Sammlung hat keine Playset-Grenze mehr — beim Umziehen nichts kappen.
 
@@ -333,6 +334,8 @@ function _runIntlIdMigration(userId) {
     // Kennung schon in der Sammlung, ueberschrieb der Umzug ihren Bestand.
     if (window.userCollectionCounts) window.userCollectionCounts.set(correctId, (window.userCollectionCounts.get(correctId) || 0) + qty);
     dazu[correctId] = (dazu[correctId] || 0) + qty;
+    // DA-104: lag die Karte ohne Zaehler in der Sammlung, fehlt in Firestore die eine, die sie bedeutet.
+    if (ohneZaehler && ohneZaehler.has(correctId)) { dazu[correctId] += 1; ohneZaehler.delete(correctId); }
 
     // Umzug und Loeschen in EINEM Schreibvorgang: bricht er ab, ist nichts doppelt.
     felder.push(new firebase.firestore.FieldPath('collectionCounts', brokenId), firebase.firestore.FieldValue.delete());
@@ -481,7 +484,7 @@ async function loadUserData(userId) {
       }
 
       // Collection
-      const rawCollection = Array.isArray(data.collection) ? data.collection.filter(v => typeof v === 'string' && v.includes('|')) : [];
+      const rawCollection = Array.isArray(data.collection) ? data.collection.filter(v => typeof v === 'string' && (v.includes('|') || v.startsWith('intl:'))) : []; // DA-104: alte „intl:“-Kennungen muessen den Umzug erreichen
       const counts = flattenCountsObject(data.collectionCounts || {});
 
       // Recover counts stored as top-level dotted fields (legacy bug:
@@ -546,9 +549,12 @@ async function loadUserData(userId) {
         Object.entries(m).forEach(([k, v]) => { const n = parseInt(v, 10); if (n > 0) sauber[k] = n; });
         if (Object.keys(sauber).length) window.userCollectionVariantCounts.set(karte, sauber);
       });
+      // Karten ohne gespeicherten Zaehler zaehlen als eine; der Umzug unten muss das wissen (DA-104).
+      window._sammlungOhneZaehler = new Set();
       window.userCollection.forEach(cardId => {
         if (!window.userCollectionCounts.has(cardId)) {
           window.userCollectionCounts.set(cardId, 1);
+          window._sammlungOhneZaehler.add(cardId);
         }
       });
 

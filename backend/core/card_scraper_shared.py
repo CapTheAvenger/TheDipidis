@@ -77,6 +77,7 @@ class CardStats(TypedDict):
     deck_count: int
     max_count: int
     set_versions: DefaultDict[Tuple[str, str], int]
+    drucke: DefaultDict[Tuple[str, str], int]
 
 
 GroupKey = Union[str, Tuple[str, str], Tuple[str, str, str]]
@@ -1085,6 +1086,7 @@ def aggregate_card_data(all_decks: List[DeckEntry], card_db: CardDatabaseLookup,
             'deck_count': 0,
             'max_count': 0,
             'set_versions': defaultdict(int),
+            'drucke': defaultdict(int),
         }
 
     grouped_cards: DefaultDict[GroupKey, DefaultDict[str, CardStats]] = defaultdict(lambda: defaultdict(_new_stats))
@@ -1130,6 +1132,7 @@ def aggregate_card_data(all_decks: List[DeckEntry], card_db: CardDatabaseLookup,
         # nehmen. Nebenbei faellt `seen` weg: die Menge der Namen dieses
         # Decks ist jetzt ohnehin da.
         pro_deck: DefaultDict[str, int] = defaultdict(int)
+        im_deck_gesehen: Set[Tuple[str, str, str]] = set()
         for c in deck.get('cards', []):
             name = c.get('name', '')
             if not name:
@@ -1147,6 +1150,9 @@ def aggregate_card_data(all_decks: List[DeckEntry], card_db: CardDatabaseLookup,
             sn = str(c.get('set_number', '') or c.get('number', ''))
             if sc and sn:
                 grouped_cards[group_key][name]['set_versions'][(sc, sn)] += count
+                if (name, sc, sn) not in im_deck_gesehen:
+                    im_deck_gesehen.add((name, sc, sn))
+                    grouped_cards[group_key][name]['drucke'][(sc, sn)] += 1
 
         for name, im_deck in pro_deck.items():
             eintrag = grouped_cards[group_key][name]
@@ -1211,6 +1217,9 @@ def aggregate_card_data(all_decks: List[DeckEntry], card_db: CardDatabaseLookup,
                 row['date'] = tournament_date
                 row['period'] = period
                 row['total_decks_in_archetype_in_period'] = total_decks
+                # FE-141: Listen je (Set, Nummer). card_identifier nennt nur den haeufigsten Druck —
+                # zwei verschiedene Karten gleichen Namens waren danach nicht mehr zu trennen.
+                row['drucke'] = '|'.join(f'{s} {n}:{d}' for (s, n), d in sorted(stats['drucke'].items()))
 
             result.append(row)
     return result
@@ -1285,7 +1294,9 @@ def save_to_csv(data: List[RowDict], output_file: str, append_mode: bool = False
             reordered.append(ordered)
         data = reordered
 
-    fieldnames = list(data[0].keys())
+    # Der Bestand steht vorn und kennt eine neue Spalte noch nicht: Vereinigung aller Schluessel,
+    # sonst fiele sie beim Anhaengen still weg (extrasaction='ignore').
+    fieldnames = list(dict.fromkeys(k for r in data for k in r))
     def _write_csv(f):
         writer = csv.DictWriter(f, fieldnames=fieldnames, delimiter=';', extrasaction='ignore')
         writer.writeheader()

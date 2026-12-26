@@ -4697,7 +4697,7 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                     </section>`;
                 };
 
-                gridContainer.innerHTML = `<div class="meta-card-skeleton-wrap">
+                gridContainer.innerHTML = (typeof kartenFassungenPlatz === 'function' ? kartenFassungenPlatz('cityLeague', selectedArchetypeForTrend) : '') + `<div class="meta-card-skeleton-wrap">
                     ${sectionHtml(`<i class="ds-usage-dot" data-usage="main" aria-hidden="true"></i> ${
                         t('cl.skelMain') || 'Main Cards'} <span class="meta-card-skeleton-hint">${
                         t('cl.skelMainHint') || '(staples + #1 Ace Spec)'}</span>`, mainItems)}

@@ -1363,6 +1363,14 @@ jobs:
       - name: Kartenvarianten nachziehen
         run: python3 scripts/build_kartenvarianten.py
 
+      # FE-141: Anteile je Fassung (Riolu MEG 76 / PRE 50). Nicht blockierend.
+      - name: Karten-Fassungen zaehlen
+        run: |
+          python3 scripts/build_karten_fassungen.py || {
+            git checkout -- data/karten_fassungen.json 2>/dev/null || true
+            echo "::warning::Karten-Fassungen nicht erzeugt, Bestand bleibt."
+          }
+
       - name: Datenstaende fortschreiben
         run: python3 scripts/build_data_stand.py
 

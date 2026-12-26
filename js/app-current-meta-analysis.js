@@ -5567,7 +5567,7 @@
                 const _knopfLegende = `<p class="karten-knopf-legende">${(typeof getLang === 'function' && getLang() === 'en')
                     ? 'L = open on Limitless · P = add to proxies · ★ = change rarity · ♡ = wishlist'
                     : 'L = auf Limitless öffnen · P = zu den Proxys · ★ = Change Rarity · ♡ = Wunschliste'}</p>`;
-                gridContainer.innerHTML = _knopfLegende + `<div class="meta-card-skeleton-wrap">
+                gridContainer.innerHTML = _knopfLegende + (typeof kartenFassungenPlatz === 'function' ? kartenFassungenPlatz('currentMeta', selectedArchForSkeleton) : '') + `<div class="meta-card-skeleton-wrap">
                     ${sectionHtml(`<i class="ds-usage-dot" data-usage="main" aria-hidden="true"></i> ${
                         t('cl.skelMain') || 'Main Cards'} <span class="meta-card-skeleton-hint">${
                         t('cl.skelMainHint') || '(staples + #1 Ace Spec)'}</span>`, mainItems)}

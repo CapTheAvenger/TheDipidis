@@ -513,7 +513,7 @@ def baue(tiefe: int = TIEFE_VORGABE, heute: Optional[date] = None,
             break
         bis = min(date.fromisoformat(m["ende"]) for m in majors) - timedelta(days=1)
 
-    teams.sort(key=lambda t: (t["turnier"], t["platz"]))
+    teams.sort(key=reihenfolge(turniere))
     for i, t in enumerate(teams, 1):
         t["rank"] = i
 
@@ -533,6 +533,18 @@ def baue(tiefe: int = TIEFE_VORGABE, heute: Optional[date] = None,
         },
         "teams": teams,
     }
+
+
+def reihenfolge(turniere):
+    """Juengstes Turnier zuerst, am selben Wochenende das groessere, dann nach Platz.
+
+    SC-80 (26.12.2026): sortiert wurde nach dem NAMEN. Seit bis zu drei
+    Wochenenden zusammenkommen (SC-77), stand unter „Letztes Major“ oben ein
+    aelteres Turnier, wenn sein Name frueher im Alphabet lag.
+    """
+    rang = {t["name"]: i for i, t in enumerate(sorted(
+        turniere, key=lambda t: (t.get("ende") or "", t.get("platzierungen_gesamt") or 0), reverse=True))}
+    return lambda t: (rang.get(t["turnier"], len(rang)), t["turnier"], t["platz"])
 
 
 def behalte_bestand(ziel: str, grund: str, trocken: bool = False) -> int:

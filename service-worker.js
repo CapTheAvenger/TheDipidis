@@ -162,6 +162,7 @@ const SHELL_ASSETS = [
   './js/tcg-showdown-link.js',
   './js/card-capability-engine.js',
   './js/tech-ideen.js',
+  './js/karten-fassungen.js',
   './js/app-tech-lab.js',
   './js/app-anti-tech.js',
   './js/archetype-icons.js',

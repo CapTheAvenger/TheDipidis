@@ -3,7 +3,7 @@ import importlib.util
 import json
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[3]
+ROOT = Path(__file__).resolve().parents[2]
 spec = importlib.util.spec_from_file_location("showdown_neue_karten", ROOT / "scripts" / "showdown_neue_karten.py")
 M = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(M)
@@ -88,3 +88,12 @@ def test_der_wochenlauf_erzeugt_die_datei_ohne_zu_blockieren():
     schritt = t[t.rfind("- name:", 0, i):t.find("- name:", i)]
     assert "set +e" in schritt and schritt.rstrip().endswith("exit 0")
     assert "git checkout -- data/showdown_neue_karten.json" in schritt[schritt.find("showdown_neue_karten.py"):]
+
+
+def test_die_attacke_einer_trainerkarte_geht_nicht_verloren():
+    c = {"number": "9", "name": "Testkappe", "supertype": "Trainer", "subtypes": ["Pokémon Tool"], "rules": ["The Pokémon this card is attached to can use the attack on this card."],
+         "attacks": [{"name": "Delta Gift", "cost": ["Colorless"], "damage": "30", "text": "Draw a card."}]}
+    assert M.aus_ptcg(c, "ZZ9", {})["effect"].endswith("[*] Delta Gift 30: Draw a card.")
+    c["rules"] = ["[*] Delta Gift 30: Draw a card."]
+    assert M.aus_ptcg(c, "ZZ9", {})["effect"].count("Delta Gift") == 1
+    assert M.aus_ptcg({**c, "attacks": [], "rules": ["Heal 30."]}, "ZZ9", {})["effect"] == "Heal 30."

@@ -167,7 +167,13 @@ def aus_ptcg(c: dict, code: str, db: dict) -> dict:
     if st == "Trainer":
         art = "supporter" if "Supporter" in sub else "stadium" if "Stadium" in sub else \
               "tool" if "Pokémon Tool" in sub else "item"
-        return dict(basis, cardType="trainer", trainerType=art, effect=regeltext(c.get("rules")))
+        # Attacken auf Trainern (Kappen, Technical Machine) stehen in der Quelle neben dem Regeltext. Ohne sie
+        # fehlte die Attacke ganz (SC-80); ausgefuehrt wird sie von Hand, bis die Engine die Karte kennt.
+        attacken = [f"[{''.join(BUCHSTABE.get(k, '*') for k in a.get('cost') or [])}] {a['name']}"
+                    + (f" {a['damage']}" if a.get("damage") else "") + (f": {saeubern(a['text'])}" if a.get("text") else "")
+                    for a in c.get("attacks") or []]
+        regel = regeltext(c.get("rules"))
+        return dict(basis, cardType="trainer", trainerType=art, effect=" ".join([regel] + [a for a in attacken if a.split("] ")[1].split(":")[0] not in regel]).strip())
     # Energie
     basic = "Basic" in sub
     name = c["name"].replace("Basic ", "")

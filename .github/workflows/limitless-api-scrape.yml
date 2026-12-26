@@ -221,6 +221,16 @@ jobs:
       #
       # Der Stand gehoert dorthin, wo er entsteht — genau die Begruendung,
       # die schon im Wochenlauf ueber demselben Aufruf steht.
+      # FE-141: Anteile je Fassung (Riolu MEG 76 / PRE 50) aus denselben Listen.
+      # Nicht blockierend: faellt der Erzeuger aus, bleibt der Bestand von gestern.
+      - name: Karten-Fassungen zaehlen
+        if: ${{ success() && inputs.gegenprobe != true && inputs.trocken != true }}
+        run: |
+          python3 scripts/build_karten_fassungen.py || {
+            git checkout -- data/karten_fassungen.json 2>/dev/null || true
+            echo "::warning::Karten-Fassungen nicht erzeugt, Bestand bleibt."
+          }
+
       # Die Prognose sitzt auf den Daten, die der Schritt davor geholt hat.
       # Sie laeuft auch im Gegenprobe-Modus NICHT — dort wird nichts
       # geschrieben, und eine Prognose aus unveraenderten Daten waere nur
@@ -324,6 +334,7 @@ jobs:
           git add data/online_api_tournaments.csv \
                   data/online_api_archetypes.csv \
                   data/data_stand.json \
+                  data/karten_fassungen.json \
                   data/meta_prognose.json
           git add data/online_api_cards_*.csv data/online_api_matchups_*.csv 2>/dev/null || true
           # Die Live-Daten aus dem Schritt "Masterclass-Zahlen nachziehen"

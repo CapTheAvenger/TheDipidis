@@ -30,11 +30,13 @@ const DEX = JSON.parse(l('data/champions_pokedex.json'));
 const TEAMS = JSON.parse(l('data/champions_replica_teams.json'));
 
 describe('GO-Angabe: es gibt kein Nein', () => {
-    it('die Datei traegt die Warnung der Quelle mit sich', () => {
-        assert.ok(GO._meta && GO._meta.warnung, 'ohne Warnung im _meta kann die Oberflaeche sie nicht zeigen');
-        assert.match(GO._meta.warnung, /veraltet/i,
-            'die Warnung der Quelle nennt das Wort "veraltet" — genau darum geht es');
-        assert.match(GO._meta.lesart_kein_treffer, /kein Beleg/i,
+    it('die Datei nennt ihre drei Quellen und die Lesart der Verneinung', () => {
+        // SC-73 (26.12.2026): Vereinigung aus PokéWiki, pogoapi und LeekDuck.
+        assert.deepEqual(Object.keys(GO._meta.quellen).sort(), ['leekduck', 'pogoapi', 'pokewiki']);
+        const groesste = Math.max(...Object.values(GO._meta.je_quelle));
+        assert.ok(GO.basis.length >= groesste, 'die Vereinigung ist kleiner als eine ihrer Quellen');
+        assert.equal(GO._meta.grundformen, GO.basis.length);
+        assert.match(GO._meta.lesart_kein_treffer, /kein sicherer Beleg/i,
             'die Lesart eines fehlenden Treffers muss in der Datei stehen, nicht nur im Kopf eines Menschen');
     });
 
@@ -45,10 +47,10 @@ describe('GO-Angabe: es gibt kein Nein', () => {
         assert.ok(m, 'goStatus() nicht gefunden');
         assert.ok(!/'nein'|"nein"|is-nein/.test(m[0]),
             'goStatus() darf kein Nein kennen — die Quelle traegt keines');
-        // Und die Beschriftung sagt "steht nicht in dieser Liste", nicht "gibt es nicht".
-        assert.match(JS, /goUnklar: 'Steht nicht in dieser Liste'/,
+        // Und die Beschriftung sagt "in keiner Liste geführt", nicht "gibt es nicht".
+        assert.match(JS, /goUnklar: 'In keiner GO-Liste geführt'/,
             'die deutsche Beschriftung muss die Liste nennen, nicht die Wirklichkeit');
-        assert.match(JS, /goUnklarHint: 'Das ist kein Nein/,
+        assert.match(JS, /goUnklarHint: 'Keine unserer GO-Quellen führt die Art\. Ein sicheres Nein ist das nicht/,
             'der Hinweis muss ausdruecklich sagen, dass das kein Nein ist');
     });
 

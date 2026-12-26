@@ -231,6 +231,11 @@ CONSUMERS = {
         "purpose": ("Welche Arten es in Pokemon GO gibt — Gegenstueck zu "
                     "pokemon_go_shiny.json."),
     },
+    "showdown_neue_karten.json": {
+        "required": [],
+        "purpose": ("Drucke, die der Kartenstamm im Showdown-Build noch nicht "
+                    "kennt — Browser und Spielserver laden sie dazu (TS-01)."),
+    },
     "champions_resources.json": {
         "required": [],
         "purpose": "Quellenverweise des Champions-Bereichs.",

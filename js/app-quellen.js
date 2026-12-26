@@ -126,9 +126,9 @@
                          'und mit Rückenwind ×2. Wahlschal und Rückenwind zusammen fehlen bewusst — ' +
                          'die Rundung dafür ist für Champions nicht belegt.'],
                         ['Champions · Pokémon GO',
-                         'Artenliste: PokéWiki, „Liste der Pokémon in Pokémon GO“ — der Artikel ' +
-                         'ist dort selbst als veraltet markiert; „nicht in der Liste“ ist daher kein ' +
-                         'Beleg, dass es die Art in GO nicht gibt. Shinys: leekduck.com/shiny/pms.json, ' +
+                         'Verfügbarkeit: PokéWiki, pogoapi.net und LeekDuck zusammen, täglich abgeholt — ' +
+                         'eine Art gilt als „in GO“, sobald eine der drei sie führt. Führt sie keine, ist ' +
+                         'das kein Beleg, dass es sie in GO nicht gibt. Shinys: leekduck.com/shiny/pms.json, ' +
                          'Stand der letzten Abholung.'],
                         ['Pocket · Tier-Liste',
                          'play.limitlesstcg.com, Standardturniere für Pokémon TCG Pocket ab 16 Spielern ' +
@@ -369,9 +369,9 @@
                          'Tailwind ×2. Scarf and Tailwind combined is left out on purpose — ' +
                          'the rounding for that is not established for Champions.'],
                         ['Champions · Pokémon GO',
-                         'Species list: PokéWiki, "Liste der Pokémon in Pokémon GO" — the article ' +
-                         'is marked as outdated there; "not in the list" is therefore no proof ' +
-                         'that the species is missing from GO. Shinies: leekduck.com/shiny/pms.json, ' +
+                         'Availability: PokéWiki, pogoapi.net and LeekDuck combined, fetched daily — ' +
+                         'a species counts as "in GO" as soon as one of the three lists it. If none does, ' +
+                         'that is no proof that it is missing from GO. Shinies: leekduck.com/shiny/pms.json, ' +
                          'as of the last fetch.'],
                         ['Pocket · Tier list',
                          'play.limitlesstcg.com, Pokémon TCG Pocket standard tournaments with 16+ ' +

@@ -96,13 +96,16 @@ describe('die Herkunft steht unter Quellen & Methodik (UI-173, Hausi 04.12.2026)
         const Q = fs.readFileSync(path.join(WURZEL, 'js', 'app-quellen.js'), 'utf8');
         assert.ok(Q.includes(SHINY._meta.quelle.replace('https://', '')),
             'die Shiny-Quelle steht nicht in Quellen & Methodik');
-        assert.match(Q, /„nicht in der Liste“ ist daher kein ' \+\s*'Beleg/);
+        assert.match(Q, /das kein Beleg, dass es sie in GO nicht gibt/);
     });
 
-    it('der Satz „als veraltet markiert“ hält sich an die Daten', () => {
+    it('der Satz „PokéWiki, pogoapi.net und LeekDuck zusammen“ hält sich an die Daten', () => {
         const GO = JSON.parse(fs.readFileSync(path.join(WURZEL, 'data', 'pokemon_go_liste.json'), 'utf8'));
-        assert.ok(/veraltet/.test(GO._meta.warnung || ''),
-            'PokéWiki markiert die Liste nicht mehr als veraltet — den Satz in js/app-quellen.js anpassen');
+        const Q = fs.readFileSync(path.join(WURZEL, 'js', 'app-quellen.js'), 'utf8');
+        assert.match(Q, /PokéWiki, pogoapi\.net und LeekDuck zusammen/);
+        assert.match(Q, /PokéWiki, pogoapi\.net and LeekDuck combined/);
+        for (const [name, adresse] of [['pokewiki', 'pokewiki.de'], ['pogoapi', 'pogoapi.net'], ['leekduck', 'leekduck.com']])
+            assert.ok(String(GO._meta.quellen[name]).includes(adresse), name);
     });
 
     it('das Detail zeigt keine Quell- und Standzeile mehr', () => {

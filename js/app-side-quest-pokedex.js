@@ -106,11 +106,11 @@
             editionenLeer: 'Keine Editionsangabe in der Quelle.',
             editionenHint: 'Die Quelle sagt, in welchen Editionen die Art vorkommt — nicht, ob sie dort auch fangbar ist. Manche sind nur über Tausch oder Entwicklung zu bekommen.',
             goTitel: 'Pokémon GO',
-            goJa: 'In der GO-Liste geführt',
-            goUnklar: 'Steht nicht in dieser Liste',
-            goUnklarHint: 'Das ist kein Nein: die Liste ist von der Quelle selbst als veraltet markiert, alles ab 2026 fehlt dort.',
+            goJa: 'In Pokémon GO',
+            goUnklar: 'In keiner GO-Liste geführt',
+            goUnklarHint: 'Keine unserer GO-Quellen führt die Art. Ein sicheres Nein ist das nicht.',
             goMega: 'Mega-Entwicklung — die Liste führt nur Grundformen',
-            goMegaHint: 'Für Mega-Formen macht diese Quelle keine Aussage. Unten steht, ob die Grundform geführt ist.',
+            goMegaHint: 'Für Mega-Formen machen die GO-Listen keine Aussage. Unten steht, ob die Grundform geführt ist.',
             goGrundform: (n) => `Grundform ${n}:`,
             goDurchShiny: 'In GO — belegt durch das veröffentlichte Shiny',
             shinyTitel: 'Shiny in GO',
@@ -205,11 +205,11 @@
             editionenLeer: 'No game listed in the source.',
             editionenHint: 'The source says which games the species appears in — not whether it can be caught there. Some are trade- or evolution-only.',
             goTitel: 'Pokémon GO',
-            goJa: 'Listed in the GO list',
-            goUnklar: 'Not in this list',
-            goUnklarHint: 'That is not a no: the source marks its own list as outdated, and everything from 2026 on is missing.',
+            goJa: 'In Pokémon GO',
+            goUnklar: 'Not listed in any GO source',
+            goUnklarHint: 'None of our GO sources lists it. That is not a definite no.',
             goMega: 'Mega evolution — the list only covers base forms',
-            goMegaHint: 'This source says nothing about Mega forms. Below is whether the base form is listed.',
+            goMegaHint: 'The GO lists say nothing about Mega forms. Below is whether the base form is listed.',
             goGrundform: (n) => `Base form ${n}:`,
             goDurchShiny: 'In GO — proven by the released shiny',
             shinyTitel: 'Shiny in GO',
@@ -1036,7 +1036,7 @@
      * Beide Angaben tragen ihre Einschraenkung sichtbar mit sich. Bei den
      * Editionen: "kommt vor in", nicht "zu fangen in". Bei GO: es gibt
      * kein Nein, nur "gelistet" und "steht nicht in dieser Liste" — die
-     * Quelle ist selbst als veraltet markiert.
+     * Liste vereinigt drei Quellen, vollstaendig ist keine davon.
      */
     function herkunftHtml(e) {
         const l = t();

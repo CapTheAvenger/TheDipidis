@@ -1,0 +1,499 @@
+{
+ "_meta": {
+  "beschreibung": "Internationale Drucke, die der Kartenstamm im Showdown-Build noch nicht kennt. Erzeugt von scripts/showdown_neue_karten.py.",
+  "quelle": "PokemonTCG/pokemon-tcg-data (sets/en.json, cards/en) + data/all_cards_database.csv",
+  "anzahl": 16,
+  "luecken": [
+   "MEP 28 Celebratory Fanfare: kein Druck derselben Gruppe im Bestand",
+   "MEP 120 Celebratory Fanfare: kein Druck derselben Gruppe im Bestand",
+   "30C: 30 Drucke der Kartendatenbank ohne Kartendaten in der Quelle (Nr. CC1, CC10, CC11, CC12, CC13 …)",
+   "BLK: 1 Drucke der Kartendatenbank ohne Kartendaten in der Quelle (Nr. 80)"
+  ]
+ },
+ "karten": [
+  {
+   "id": "mep-victini-102",
+   "name": "Victini",
+   "setCode": "MEP",
+   "number": "102",
+   "regulationMark": "J",
+   "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEP/MEP_102_R_EN_LG.png",
+   "cardType": "pokemon",
+   "hp": 80,
+   "energyType": "fire",
+   "stage": 0,
+   "retreatCost": "*",
+   "attacks": [
+    {
+     "name": "Call for Family",
+     "cost": "*",
+     "damage": 0,
+     "effect": "Search your deck for up to 2 Basic Pokémon and put them onto your Bench. Then, shuffle your deck.",
+     "manual": true
+    },
+    {
+     "name": "V-Flame",
+     "cost": "R*",
+     "damage": 50
+    }
+   ],
+   "weakness": "water",
+   "reprintOf": "30c-victini-13",
+   "nameDe": "Victini"
+  },
+  {
+   "id": "mep-zeraora-103",
+   "name": "Zeraora",
+   "setCode": "MEP",
+   "number": "103",
+   "regulationMark": "J",
+   "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEP/MEP_103_R_EN_LG.png",
+   "cardType": "pokemon",
+   "hp": 110,
+   "energyType": "lightning",
+   "stage": 0,
+   "retreatCost": "*",
+   "attacks": [
+    {
+     "name": "Rapid Draw",
+     "cost": "*",
+     "damage": 20,
+     "effect": "Draw a card.",
+     "manual": true
+    },
+    {
+     "name": "Electrobullet",
+     "cost": "L*",
+     "damage": 50,
+     "effect": "This attack also does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
+     "manual": true
+    }
+   ],
+   "weakness": "fighting",
+   "reprintOf": "30c-zeraora-57",
+   "nameDe": "Zeraora"
+  },
+  {
+   "id": "mep-mewtwo-104",
+   "name": "Mewtwo",
+   "setCode": "MEP",
+   "number": "104",
+   "regulationMark": "J",
+   "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEP/MEP_104_R_EN_LG.png",
+   "cardType": "pokemon",
+   "hp": 130,
+   "energyType": "psychic",
+   "stage": 0,
+   "retreatCost": "**",
+   "attacks": [
+    {
+     "name": "Empower",
+     "cost": "P",
+     "damage": 0,
+     "effect": "Attach up to 2 Basic Energy cards from your discard pile to 1 of your Pokémon.",
+     "manual": true
+    },
+    {
+     "name": "Psydrive",
+     "cost": "PP*",
+     "damage": 120,
+     "effect": "Discard an Energy from this Pokémon.",
+     "manual": true
+    }
+   ],
+   "weakness": "darkness",
+   "resistance": "fighting",
+   "reprintOf": "30c-mewtwo-63",
+   "nameDe": "Mewtu"
+  },
+  {
+   "id": "mep-mew-105",
+   "name": "Mew",
+   "setCode": "MEP",
+   "number": "105",
+   "regulationMark": "J",
+   "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEP/MEP_105_R_EN_LG.png",
+   "cardType": "pokemon",
+   "hp": 60,
+   "energyType": "psychic",
+   "stage": 0,
+   "retreatCost": "*",
+   "attacks": [
+    {
+     "name": "Psychic",
+     "cost": "PP",
+     "damage": 10,
+     "damageText": "10+",
+     "effect": "This attack does 40 more damage for each Energy attached to your opponent's Active Pokémon.",
+     "manual": true
+    }
+   ],
+   "weakness": "darkness",
+   "resistance": "fighting",
+   "reprintOf": "30c-mew-65",
+   "nameDe": "Mew"
+  },
+  {
+   "id": "mep-ditto-106",
+   "name": "Ditto",
+   "setCode": "MEP",
+   "number": "106",
+   "regulationMark": "J",
+   "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEP/MEP_106_R_EN_LG.png",
+   "cardType": "pokemon",
+   "hp": 70,
+   "energyType": "colorless",
+   "stage": 0,
+   "retreatCost": "*",
+   "attacks": [
+    {
+     "name": "Surprisingly Transform",
+     "cost": "**",
+     "damage": 0,
+     "effect": "Flip a coin. If heads, search your deck for a Pokémon and switch it with this Pokémon. Any attached cards, damage counters, Special Conditions, turns in play, and any other effects remain on the new Pokémon. If you switched a Pokémon in this way, put this card into your deck. Then, shuffle your deck.",
+     "manual": true
+    }
+   ],
+   "weakness": "fighting",
+   "reprintOf": "30c-ditto-115",
+   "nameDe": "Ditto"
+  },
+  {
+   "id": "mep-pikachu-ex-107",
+   "name": "Pikachu ex",
+   "setCode": "MEP",
+   "number": "107",
+   "regulationMark": "J",
+   "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEP/MEP_107_R_EN_LG.png",
+   "cardType": "pokemon",
+   "hp": 190,
+   "energyType": "lightning",
+   "stage": 0,
+   "retreatCost": "*",
+   "attacks": [
+    {
+     "name": "Pika-Pika Parade",
+     "cost": "*",
+     "damage": 0,
+     "effect": "Search your deck for any number of Basic Pokémon and put them onto your Bench. Then, shuffle your deck.",
+     "manual": true
+    },
+    {
+     "name": "Thunderbolt",
+     "cost": "LL*",
+     "damage": 200,
+     "effect": "Discard all Energy from this Pokémon.",
+     "manual": true
+    }
+   ],
+   "weakness": "fighting",
+   "mechanic": "ex",
+   "rulesText": "When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
+   "reprintOf": "30c-pikachu-ex-149",
+   "nameDe": "Pikachu-ex"
+  },
+  {
+   "id": "mep-espeon-ex-108",
+   "name": "Espeon ex",
+   "setCode": "MEP",
+   "number": "108",
+   "regulationMark": "J",
+   "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEP/MEP_108_R_EN_LG.png",
+   "cardType": "pokemon",
+   "hp": 260,
+   "energyType": "psychic",
+   "stage": 1,
+   "retreatCost": "*",
+   "attacks": [
+    {
+     "name": "Solar Beatdown",
+     "cost": "P*",
+     "damage": 30,
+     "damageText": "30×",
+     "effect": "This attack does 30 damage for each of your Pokémon in play.",
+     "manual": true
+    }
+   ],
+   "evolvesFrom": "Eevee",
+   "weakness": "darkness",
+   "resistance": "fighting",
+   "mechanic": "ex",
+   "rulesText": "When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
+   "reprintOf": "30c-espeon-ex-70",
+   "nameDe": "Psiana-ex"
+  },
+  {
+   "id": "mep-pikachu-ex-109",
+   "name": "Pikachu ex",
+   "setCode": "MEP",
+   "number": "109",
+   "regulationMark": "J",
+   "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEP/MEP_109_R_EN_LG.png",
+   "cardType": "pokemon",
+   "hp": 190,
+   "energyType": "lightning",
+   "stage": 0,
+   "retreatCost": "*",
+   "attacks": [
+    {
+     "name": "Zip-Zap Frenzy",
+     "cost": "L",
+     "damage": 0,
+     "effect": "You may attach any number of Basic Energy cards from your hand to your Pokémon in any way you like.",
+     "manual": true
+    },
+    {
+     "name": "Thunder",
+     "cost": "LL*",
+     "damage": 200,
+     "effect": "This Pokémon also does 30 damage to itself.",
+     "manual": true
+    }
+   ],
+   "weakness": "fighting",
+   "mechanic": "ex",
+   "rulesText": "When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
+   "reprintOf": "30c-pikachu-ex-150",
+   "nameDe": "Pikachu-ex"
+  },
+  {
+   "id": "mep-umbreon-ex-110",
+   "name": "Umbreon ex",
+   "setCode": "MEP",
+   "number": "110",
+   "regulationMark": "J",
+   "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEP/MEP_110_R_EN_LG.png",
+   "cardType": "pokemon",
+   "hp": 270,
+   "energyType": "darkness",
+   "stage": 1,
+   "retreatCost": "**",
+   "attacks": [
+    {
+     "name": "Lunatic Claw",
+     "cost": "D*",
+     "damage": 100,
+     "damageText": "100+",
+     "effect": "If your opponent's Active Pokémon already has any damage counters on it, this attack does 140 more damage.",
+     "manual": true
+    }
+   ],
+   "evolvesFrom": "Eevee",
+   "weakness": "grass",
+   "mechanic": "ex",
+   "rulesText": "When your Pokémon ex is Knocked Out, your opponent takes 2 Prize cards.",
+   "reprintOf": "30c-umbreon-ex-92",
+   "nameDe": "Nachtara-ex"
+  },
+  {
+   "id": "mep-masquerain-111",
+   "name": "Masquerain",
+   "setCode": "MEP",
+   "number": "111",
+   "regulationMark": "J",
+   "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEP/MEP_111_R_EN_LG.png",
+   "cardType": "pokemon",
+   "hp": 110,
+   "energyType": "grass",
+   "stage": 1,
+   "retreatCost": "*",
+   "attacks": [
+    {
+     "name": "Frightening Pattern",
+     "cost": "*",
+     "damage": 30,
+     "effect": "During your opponent's next turn, the Defending Pokémon can't use attacks.",
+     "manual": true
+    },
+    {
+     "name": "Bug Out",
+     "cost": "G",
+     "damage": 50,
+     "damageText": "50×",
+     "effect": "Reveal the bottom 7 cards of your deck, and this attack does 50 damage for each Pokémon you find there that has the Bug Out attack. Then, shuffle any revealed Pokémon back into your deck. Discard the other cards.",
+     "manual": true
+    }
+   ],
+   "evolvesFrom": "Surskit",
+   "weakness": "fire",
+   "reprintOf": "dlr-masquerain-104",
+   "nameDe": "Maskeregen"
+  },
+  {
+   "id": "mep-magmortar-112",
+   "name": "Magmortar",
+   "setCode": "MEP",
+   "number": "112",
+   "regulationMark": "J",
+   "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEP/MEP_112_R_EN_LG.png",
+   "cardType": "pokemon",
+   "hp": 140,
+   "energyType": "fire",
+   "stage": 1,
+   "retreatCost": "***",
+   "attacks": [
+    {
+     "name": "Heat Crash",
+     "cost": "RR*",
+     "damage": 80
+    }
+   ],
+   "evolvesFrom": "Magmar",
+   "ability": {
+    "name": "Buddy Boost",
+    "effect": "Once during your turn, you may use this Ability. Attach a Basic Fire Energy card, a Basic Lightning Energy card, or 1 of each from your hand to your Electivire and Magmortar in any way you like.",
+    "manual": true
+   },
+   "weakness": "water",
+   "reprintOf": "dlr-magmortar-107",
+   "nameDe": "Magbrant"
+  },
+  {
+   "id": "mep-enamorus-113",
+   "name": "Enamorus",
+   "setCode": "MEP",
+   "number": "113",
+   "regulationMark": "J",
+   "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEP/MEP_113_R_EN_LG.png",
+   "cardType": "pokemon",
+   "hp": 120,
+   "energyType": "psychic",
+   "stage": 0,
+   "retreatCost": "*",
+   "attacks": [
+    {
+     "name": "Rising Heart",
+     "cost": "PP**",
+     "damage": 100,
+     "damageText": "100+",
+     "effect": "If your opponent's Active Pokémon is a Pokémon ex, this attack does 100 more damage.",
+     "manual": true
+    }
+   ],
+   "ability": {
+    "name": "Incarnate Solidarity",
+    "effect": "If you have Tornadus, Thundurus, Landorus, and Enamorus in play, ignore all Colorless Energy in the costs of attacks used by this Pokémon.",
+    "manual": true
+   },
+   "weakness": "metal",
+   "reprintOf": "dlr-enamorus-110",
+   "nameDe": "Cupidos"
+  },
+  {
+   "id": "mep-kommo-o-114",
+   "name": "Kommo-o",
+   "setCode": "MEP",
+   "number": "114",
+   "regulationMark": "J",
+   "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEP/MEP_114_R_EN_LG.png",
+   "cardType": "pokemon",
+   "hp": 160,
+   "energyType": "dragon",
+   "stage": 2,
+   "retreatCost": "**",
+   "attacks": [
+    {
+     "name": "Hammer In",
+     "cost": "LF*",
+     "damage": 170
+    }
+   ],
+   "evolvesFrom": "Hakamo-o",
+   "ability": {
+    "name": "Beat Scales",
+    "effect": "Once during your turn, you may use this Ability. Look at the top 6 cards of your deck and attach any number of Basic Energy cards you find there to your Dragon Pokémon in any way you like. Shuffle the other cards back into your deck.",
+    "manual": true
+   },
+   "reprintOf": "dlr-kommo-o-75",
+   "nameDe": "Grandiras"
+  },
+  {
+   "id": "mep-spritzee-115",
+   "name": "Spritzee",
+   "setCode": "MEP",
+   "number": "115",
+   "regulationMark": "J",
+   "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEP/MEP_115_R_EN_LG.png",
+   "nameDe": "Parfi",
+   "cardType": "pokemon",
+   "hp": 70,
+   "energyType": "psychic",
+   "stage": 0,
+   "retreatCost": "*",
+   "attacks": [
+    {
+     "name": "Sweet Scent",
+     "cost": "*",
+     "damage": 0,
+     "effect": "Heal 30 damage from 1 of your Pokémon.",
+     "manual": true
+    },
+    {
+     "name": "Ram",
+     "cost": "P",
+     "damage": 10
+    }
+   ],
+   "weakness": "metal",
+   "reprintOf": "por-spritzee-35"
+  },
+  {
+   "id": "mep-seel-116",
+   "name": "Seel",
+   "setCode": "MEP",
+   "number": "116",
+   "regulationMark": "J",
+   "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEP/MEP_116_R_EN_LG.png",
+   "nameDe": "Jurob",
+   "cardType": "pokemon",
+   "hp": 80,
+   "energyType": "water",
+   "stage": 0,
+   "retreatCost": "**",
+   "attacks": [
+    {
+     "name": "Rain Splash",
+     "cost": "W",
+     "damage": 10
+    },
+    {
+     "name": "Wave Splash",
+     "cost": "WW",
+     "damage": 30
+    }
+   ],
+   "weakness": "lightning",
+   "reprintOf": "por-seel-18"
+  },
+  {
+   "id": "mep-kyogre-117",
+   "name": "Kyogre",
+   "setCode": "MEP",
+   "number": "117",
+   "regulationMark": "J",
+   "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEP/MEP_117_R_EN_LG.png",
+   "cardType": "pokemon",
+   "hp": 150,
+   "energyType": "water",
+   "stage": 0,
+   "retreatCost": "***",
+   "attacks": [
+    {
+     "name": "Waterfall",
+     "cost": "W*",
+     "damage": 40
+    },
+    {
+     "name": "Brutal Whirlpool",
+     "cost": "WW*",
+     "damage": 100,
+     "effect": "If a Stadium that has \"Legendary\" in its name is in play, this attack also does 50 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
+     "manual": true
+    }
+   ],
+   "weakness": "lightning",
+   "reprintOf": "dlr-kyogre-26",
+   "nameDe": "Kyogre"
+  }
+ ]
+}

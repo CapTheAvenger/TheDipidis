@@ -148,6 +148,7 @@ function sandkasten(opt) {
            der Konvention zur Laufzeit aus js/win-rate-konvention.js. Die
            drei Helfer kommen aus DERSELBEN Datei — als Attrappe pruefte
            der Test einen Text, den die Seite so nie zeigt. */
+        ausschnitt('function cmaWr(zeile, gespiegelt)') + '\n' +
         ausschnitt('function cmaQuotenFormel(id)') + '\n' +
         ausschnitt('function cmaQuotenName(id)') + '\n' +
         ausschnitt('function cmaMitQuote(text, id)') + '\n' +
@@ -234,12 +235,13 @@ describe('A-F4.25 — die Gegnerliste kommt aus der Registry', () => {
         const erg = s.kontext.fuelleCurrentMetaGegnerauswahl('Mega Excadrill');
         assert.equal(erg.quelle, 'csv');
         assert.equal(erg.liste.map(m => m.opponent).join('|'), 'Dragapult|Toucannon');
-        // Die Zahl kommt unveraendert aus der Zeile; die ANZEIGEFORM
+        // DA-101: die Zahl kommt aus der Bilanz (120 von 258 = 46,51 %, wie Limitless),
+        // nicht aus der Spalte win_rate; die ANZEIGEFORM
         // baut seit Befund B3 _cmWinProzentText() aus win_rate_numeric —
         // beide Wege schreiben sie deshalb gleich (deutsch: Komma,
         // schmales Leerzeichen vor dem Prozentzeichen).
-        assert.equal(erg.liste[0].win_rate_numeric, 47.05);
-        assert.equal(erg.liste[0].win_rate, '47,05 %');
+        assert.equal(erg.liste[0].win_rate_numeric.toFixed(2), '46.51');
+        assert.equal(erg.liste[0].win_rate, '46,51 %');
         assert.equal(erg.liste[0].total_games, 258);
         assert.equal(erg.liste[0].record, '120 - 135 - 3');
     });
@@ -301,7 +303,7 @@ describe('A-F4.26 — nichts faellt still aus', () => {
         assert.ok(!sichtbar(det), 'vor der Auswahl darf noch nichts dastehen');
         s.kontext.selectCurrentMetaOpponent(null, 'Dragapult');
         assert.ok(sichtbar(det), 'nach der Auswahl bleibt das Detail unsichtbar');
-        assert.match(det.innerHTML, /47,05 %/, 'die Win % der Matchup fehlt');
+        assert.match(det.innerHTML, /46,51 %/, 'die Win Rate des Matchups fehlt');
         assert.match(det.innerHTML, /120 - 135 - 3/, 'die Bilanz fehlt');
         assert.match(det.innerHTML, /258/, 'die Partienzahl fehlt');
     });
@@ -322,7 +324,7 @@ describe('A-F4.26 — nichts faellt still aus', () => {
         s.kontext.selectCurrentMetaOpponent(null, 'Dragapult');
         const html = s.knoten.currentMetaMatchupDetails.innerHTML;
         assert.match(html, /limitless_online_decks_matchups\.csv/, 'Quelldatei fehlt');
-        assert.match(html, /Win %/, 'die Limitless-Bezeichnung "Win %" fehlt');
+        assert.match(html, /data-quote-konvention="mitUnentschieden"/, 'die Konvention fehlt');
         assert.match(html, /258 Matches/, 'der Nenner fehlt');
     });
 
@@ -440,7 +442,7 @@ describe('B2 — ein Ladefehler wird nicht als Befund über die Datei ausgegeben
     });
 });
 
-describe('B3 — die Win % einer Matchup hat EINE Schreibweise', () => {
+describe('B3 — die Win Rate eines Matchups hat EINE Schreibweise', () => {
 
     /* DER BEFUND. Registry-Weg: "68.73%" (Punkt, aus wrNum.toFixed(2)
        in js/app-meta-cards.js). CSV-Rueckfall: "68,73%" (Komma, aus der
@@ -462,7 +464,7 @@ describe('B3 — die Win % einer Matchup hat EINE Schreibweise', () => {
         assert.equal(b.quelle, 'csv');
         assert.equal(a.liste[0].win_rate, b.liste[0].win_rate,
             'derselbe Wert steht auf zwei Wegen verschieden da');
-        assert.equal(a.liste[0].win_rate, '68,73 %',
+        assert.equal(a.liste[0].win_rate, '67,50 %',
             'im deutschen Text steht ein Dezimalpunkt');
         assert.doesNotMatch(a.liste[0].win_rate, /\./,
             'der Punkt aus dem Registry-Weg ist zurück');
@@ -475,7 +477,7 @@ describe('B3 — die Win % einer Matchup hat EINE Schreibweise', () => {
                 win_rate: '68,73', record: '189 - 86 - 5', total_games: '280' }],
         });
         const erg = s.kontext.fuelleCurrentMetaGegnerauswahl('Dragapult');
-        assert.equal(erg.liste[0].win_rate, '68.73%');
+        assert.equal(erg.liste[0].win_rate, '67.50%');
     });
 
     it('ohne brauchbare Zahl wird nichts erfunden', () => {

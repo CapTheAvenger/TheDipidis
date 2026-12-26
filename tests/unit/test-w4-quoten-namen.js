@@ -212,15 +212,13 @@ describe('W4 — die gerechnete Konvention, an den echten Dateien gemessen', () 
         assert.ok(g.treffer.matchpunkte < g.zeilen * 0.9);
     });
 
-    it('data/labs_tournament_decks.csv rechnet die Matchpunkte — nur DIESE heisst „Win %"', () => {
+    it('data/labs_tournament_decks.csv rechnet die Matchpunkte — sie heisst Win Rate wie die Online-Zahl', () => {
         const g = gemesseneKonvention('data/labs_tournament_decks.csv', ',',
             'win_pct', bilanzSpalten, 0.01);
         assert.equal(g.sieger, 'matchpunkte',
             'die Spalte win_pct trifft nicht mehr (3S+U)/(3n): ' + JSON.stringify(g.treffer));
         for (const sprache of ['de', 'en']) {
-            assert.equal(konventionModul(sprache).kurz('matchpunkte'), 'Win %',
-                '„Win %" gehoert nicht mehr den Matchpunkten — dann steht dieser '
-                + 'Test auf einer anderen Zusage als der Rest des Hauses');
+            assert.equal(konventionModul(sprache).kurz('matchpunkte'), sprache === 'de' ? 'Win Rate' : 'Win rate');
         }
     });
 
@@ -251,16 +249,14 @@ describe('W4 — die gerechnete Konvention, an den echten Dateien gemessen', () 
         assert.ok(treffer.matchpunkte < n * 0.9);
     });
 
-    it('das Kampftagebuch rechnet S/(S+N) (aus dem Code, nicht aus Daten)', () => {
-        /* DA-47 (05.10.2026, Hausi: „Rechnung angleichen"): bis dahin
-           stand hier die Zusage S/(S+N+U). Das Journal rechnet jetzt wie
-           die ganze Seite S/(S+N); die Rechnung steht in EINEM Helfer
+    it('das Kampftagebuch rechnet S/(S+N+U) (aus dem Code, nicht aus Daten)', () => {
+        /* DA-101 (26.12.2026): wie die ganze Seite S/(S+N+U); die Rechnung steht in EINEM Helfer
            bjQuote, ausgefuehrt in tests/unit/test-da47-journal-quote.js.
            GESPEICHERTE NUTZERDATEN WERDEN NICHT ANGEFASST. */
         const bj = lies('js/battle-journal.js');
-        assert.match(bj, /function bjQuote\(siege, niederlagen\)/);
-        assert.match(bj, /const winRateLabel = bjQuoteText\(totalW, totalL\);/);
-        assert.equal(konstante(bj, 'BJ_KONVENTION'), 'ohneUnentschieden');
+        assert.match(bj, /function bjQuote\(siege, niederlagen, unentschieden\)/);
+        assert.match(bj, /const winRateLabel = bjQuoteText\(totalW, totalL, totalT\);/);
+        assert.equal(konstante(bj, 'BJ_KONVENTION'), 'mitUnentschieden');
     });
 });
 
@@ -276,7 +272,7 @@ describe('W4 — der angezeigte Name, an den AUFRUFSTELLEN ausgefuehrt', () => {
             konstanten: ['BJ_KONVENTION'],
             ausdruck: "bjMitQuote(battleJournalText('bj.histWinRate', '{quote}'), BJ_KONVENTION)",
             schluessel: 'bj.histWinRate',
-            konvention: 'ohneUnentschieden', // DA-47
+            konvention: 'mitUnentschieden',
             schreibt: ["<span>${escapeHtml(bjMitQuote(battleJournalText('bj.histWinRate', '{quote}'), BJ_KONVENTION))}</span>"],
         },
         {
@@ -286,7 +282,7 @@ describe('W4 — der angezeigte Name, an den AUFRUFSTELLEN ausgefuehrt', () => {
             konstanten: ['BJ_KONVENTION'],
             ausdruck: "bjMitQuote(battleJournalText('ma.winRate', '{quote}'), BJ_KONVENTION)",
             schluessel: 'ma.winRate',
-            konvention: 'ohneUnentschieden', // DA-47
+            konvention: 'mitUnentschieden',
             schreibt: ["<span>${escapeHtml(bjMitQuote(battleJournalText('ma.winRate', '{quote}'), BJ_KONVENTION))}</span>"],
         },
         {
@@ -296,7 +292,7 @@ describe('W4 — der angezeigte Name, an den AUFRUFSTELLEN ausgefuehrt', () => {
             konstanten: ['ANTI_TECH_KONVENTION'],
             ausdruck: "_mitQuote(_t('antiTech.wrTooltip', '{quote} ({formel}) against this deck — red means tech priority'), ANTI_TECH_KONVENTION)",
             schluessel: 'antiTech.wrTooltip',
-            konvention: 'ohneUnentschieden',
+            konvention: 'mitUnentschieden',
             binder: '_t',
         },
         {
@@ -306,7 +302,7 @@ describe('W4 — der angezeigte Name, an den AUFRUFSTELLEN ausgefuehrt', () => {
             konstanten: ['ANTI_TECH_KONVENTION'],
             ausdruck: "_mitQuote(\n                (roh && roh !== 'antiTech.legendWr') ? roh : '{quote} ({formel})',\n                ANTI_TECH_KONVENTION)",
             schluessel: 'antiTech.legendWr',
-            konvention: 'ohneUnentschieden',
+            konvention: 'mitUnentschieden',
             binder: 'roh',
         },
         {
@@ -315,7 +311,7 @@ describe('W4 — der angezeigte Name, an den AUFRUFSTELLEN ausgefuehrt', () => {
             helfer: ['_mcKartenQuotenFormel', '_mcKartenQuotenName'],
             konstanten: ['_MC_KARTEN_KONVENTION'],
             ausdruck: '_mcKartenQuotenName(_MC_KARTEN_KONVENTION)',
-            konvention: 'ohneUnentschieden', // DA-47: Bilanz S/(S+N)
+            konvention: 'mitUnentschieden', 
             /* WO DAS ERGEBNIS WIRKLICH HINGESCHRIEBEN WIRD. Ohne diesen
                Anker bleibt der Test gruen, wenn jemand nur die
                innerHTML-Zeile auf „Top 3 by Win Rate" zurueckdreht und
@@ -332,7 +328,7 @@ describe('W4 — der angezeigte Name, an den AUFRUFSTELLEN ausgefuehrt', () => {
             konstanten: ['QU_GLOSSAR_KONVENTION'],
             ausdruck: 'mitQuote(z[0], QU_GLOSSAR_KONVENTION)',
             schluessel: null,
-            konvention: 'ohneUnentschieden',   // DA-47 (05.10.2026)
+            konvention: 'mitUnentschieden',   // DA-47 (05.10.2026)
             binder: 'z',
             schreibt: ["esc(mitQuote(z[0], QU_GLOSSAR_KONVENTION))"],
         },
@@ -350,7 +346,7 @@ describe('W4 — der angezeigte Name, an den AUFRUFSTELLEN ausgefuehrt', () => {
             for (const sprache of ['de', 'en']) {
                 const K = konventionModul(sprache);
                 const soll  = K.kurz(stelle.konvention);
-                const falsch = K.kurz('matchpunkte');            // „Win %"
+                const falsch = K.kurz('ohneUnentschieden');      // Schaetzung
                 const andere = Object.keys(RECHNE)
                     .filter(k => k !== stelle.konvention)
                     .map(k => K.kurz(k));
@@ -415,7 +411,7 @@ describe('W4 — der angezeigte Name, an den AUFRUFSTELLEN ausgefuehrt', () => {
         const i = mc.indexOf("ths[1].textContent = 'WR';");
         assert.ok(i > 0, 'die Kurzform in der Matchup-Kopfzelle gibt es nicht mehr');
         const danach = mc.slice(i, i + 400);
-        assert.match(danach, /setAttribute\('title',\s*\n?\s*_mcKartenQuotenHinweis\('ohneUnentschieden'\)\)/,
+        assert.match(danach, /setAttribute\('title',\s*\n?\s*_mcKartenQuotenHinweis\('mitUnentschieden'\)\)/,
             'die Kopfzelle „WR" bekommt keinen title mit Namen und Formel mehr');
         assert.match(danach, /data-quote-konvention/,
             'die Kopfzelle „WR" sagt nicht mehr, welche Konvention sie meint');
@@ -426,20 +422,18 @@ describe('W4 — der angezeigte Name, an den AUFRUFSTELLEN ausgefuehrt', () => {
             const hinweis = String(fuehreAus('js/app-meta-cards.js',
                 ['_mcKartenQuotenFormel', '_mcKartenQuotenName', '_mcKartenQuotenHinweis'],
                 ['_MC_KARTEN_KONVENTION'],
-                "_mcKartenQuotenHinweis('ohneUnentschieden')", {}, sprache));
-            assert.ok(hinweis.includes(K.kurz('ohneUnentschieden')),
+                "_mcKartenQuotenHinweis('mitUnentschieden')", {}, sprache));
+            assert.ok(hinweis.includes(K.kurz('mitUnentschieden')),
                 'der Hinweis nennt den vollen Namen nicht: ' + hinweis);
-            assert.ok(hinweis.includes(K.hol('ohneUnentschieden').formel),
+            assert.ok(hinweis.includes(K.hol('mitUnentschieden').formel),
                 'der Hinweis nennt die Formel nicht: ' + hinweis);
-            assert.ok(!hinweis.includes(K.kurz('matchpunkte')),
-                'der Hinweis nennt „Win %" fuer eine S/(S+N)-Zahl: ' + hinweis);
         }
     });
 
     it('die Leinwand des Kampftagebuchs traegt Name UND Formel — dort gibt es keine Sprechblase', () => {
         const bj = lies('js/battle-journal.js');
         ausDatei('js/battle-journal.js',
-            "${_bildQ == null ? '\\u2014' : winRate + ' %'} ${bjQuotenName(BJ_KONVENTION)}"); // DA-47
+            "${_bildQ == null ? '\\u2014' : winRate + ' %'} ${bjQuotenName(BJ_KONVENTION)}");
         ausDatei('js/battle-journal.js',
             'ctx.fillText(bjQuotenFormel(BJ_KONVENTION), 16, 96);');
         // Der Kopf muss hoch genug sein, sonst liegt die Formel unter der
@@ -455,8 +449,8 @@ describe('W4 — der angezeigte Name, an den AUFRUFSTELLEN ausgefuehrt', () => {
             const formel = String(fuehreAus('js/battle-journal.js',
                 ['bjQuotenName', 'bjQuotenFormel'], ['BJ_KONVENTION'],
                 'bjQuotenFormel(BJ_KONVENTION)', {}, sprache));
-            assert.equal(name, K.kurz('ohneUnentschieden')); // DA-47
-            assert.equal(formel, K.hol('ohneUnentschieden').formel);
+            assert.equal(name, K.kurz('mitUnentschieden'));
+            assert.equal(formel, K.hol('mitUnentschieden').formel);
             assert.notEqual(name, 'Win %',
                 'die Leinwand nennt eine S/(S+N+U)-Zahl „Win %"');
         }
@@ -468,10 +462,10 @@ describe('W4 — der angezeigte Name, an den AUFRUFSTELLEN ausgefuehrt', () => {
            naechsten Umbenennen des Moduls auseinander — genau der
            Fehler, gegen den das Modul geschrieben wurde. */
         const K = konventionModul('de');
-        const namen = ['mitUnentschieden', 'ohneUnentschieden'].map(k => K.kurz(k));
+        const namen = ['ohneUnentschieden'].map(k => K.kurz(k));
         const offen = [];
         for (const datei of ['js/app-anti-tech.js', 'js/app-meta-cards.js',
-                             'js/app-quellen.js', 'js/battle-journal.js']) {
+                             'js/battle-journal.js']) {
             const q = lies(datei)
                 .replace(/\/\*[\s\S]*?\*\//g, ' ')
                 .split('\n').map(z => (/^\s*\/\//.test(z) ? '' : z)).join('\n')

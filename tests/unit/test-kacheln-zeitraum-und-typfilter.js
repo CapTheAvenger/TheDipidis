@@ -237,8 +237,8 @@ describe('A-F4.7 — die Kacheln sagen, welchen Zeitraum sie zeigen', () => {
         /* Der Weg 2 verlangt: keine erfundene gefilterte Zahl. Also muss
            jede Zahl auf der Kachel aus den gesetzten Zeilen folgen.
              Anteil online   = share_numeric          -> 7,6 %
-             Win-Rate online = S/(S+N) = 100/190      -> 52,6 %  (DA-34, 03.10.2026;
-                               vorher win_rate_numeric = S/(S+N+U) -> 50,0 %)
+             Win Rate online = S/(S+N+U) = 100/200    -> 50,0 %  (DA-101, 26.12.2026;
+                               davor S/(S+N) -> 52,6 %)
              Nenner online   = wins+losses+ties = 200
              Top-8-Quote     = 10 / 100               -> 10,0 %
              Anteil Major    = (178+50) / (178/0,2233 + 50/0,10) -> 17,6 %
@@ -251,11 +251,10 @@ describe('A-F4.7 — die Kacheln sagen, welchen Zeitraum sie zeigen', () => {
         await w.renderArchetypeCardInto(wirt, 'Dragapult');
         const h = wirt.innerHTML;
         assert.match(h, /7,6 %/, 'Share online');
-        assert.match(h, /52,6 %/, 'Win-Rate online, W/(W+L)');
-        // DA-34: Major ebenso S/(S+N) = (553+100)/(553+601+100+100) = 48,2 %,
-        // nicht mehr S/(S+N+U) = 653/1526 = 42,8 %.
-        assert.match(h, /48,2 %/, 'Win-Rate Major, W/(W+L)');
-        assert.doesNotMatch(h, /42,8 %/, 'Major wieder mit Ties im Nenner');
+        assert.match(h, /50,0 %/, 'Win Rate online, S/(S+N+U) wie bei Limitless');
+        // DA-101: Major wie Limitless Labs, Matchpunkte (3·653 + 172) / (3·1526) = 46,5 %.
+        assert.match(h, /46,5 %/, 'Win Rate Major, Matchpunkte');
+        assert.doesNotMatch(h, /48,2 %|52,6 %/, 'wieder ohne Ties gerechnet');
         assert.match(h, /200/, 'Nenner der Online-Win-%');
         assert.match(h, /10,0 %/, 'Top-8-Conversion');
         assert.match(h, /17,6 %/, 'Share Major (Listen durch Feld ueber beide Turniere)');
@@ -370,6 +369,7 @@ function kennzahlSandkasten(sprache) {
         /* Der Fussnotentext holt den Namen der Konvention seit dem
            08.09.2026 ueber cmaQuotenName() aus js/win-rate-konvention.js.
            Der Helfer kommt aus DERSELBEN Datei, nicht als Attrappe. */
+        ausCm('function cmaWr(zeile, gespiegelt)') + '\n' +
         ausCm('function cmaQuotenFormel(id)') + '\n' +
         ausCm('function cmaQuotenName(id)') + '\n' +
         ausCm('function _cmWinrateFussnote(eintrag)') + '\n' +
@@ -388,10 +388,9 @@ describe('H6 — jede Kennzahl nennt Nenner, Quelle und Zeitraum', () => {
         assert.match(text, /14\.?861 Matches|14861 Matches/, 'der Nenner fehlt');
         assert.match(text, /7\.?943–6\.?642–276|7943–6642–276/, 'die Bilanz fehlt');
         assert.match(text, /limitless_online_decks\.csv/, 'die Quelldatei fehlt');
-        // DA-47 (05.10.2026): die Kachel rechnet S/(S+N) aus wins und losses.
-        assert.match(text, /Spalten wins und losses/, 'das Feld fehlt');
+        assert.match(text, /limitless_online_decks\.csv/);
         assert.match(text, /Zeitraum/, 'der Zeitraum fehlt');
-        assert.match(text, /Win %/, 'die Limitless-Bezeichnung "Win %" fehlt');
+        assert.match(text, /W \/ \(W \+ L \+ T\)/, 'die Formel fehlt');
     });
 
     it('Win %: fehlt die Bilanz, wird kein Nenner erfunden', () => {

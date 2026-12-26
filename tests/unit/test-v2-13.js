@@ -39,7 +39,7 @@ describe('Heatmap: Farbe nach online oder Major', () => {
         assert.equal(f('major', 61.2, undefined), null);
     });
     it('die Zellfarbe haengt am gewaehlten Wert, nicht am Online-Wert', () => {
-        assert.match(META, /const fw = heatmapFarbWert\(farbQuelle, winRate, mjF\);/);
+        assert.match(META, /const fw = heatmapFarbWert\(farbQuelle, wrFarbe, mjF\);/);
         assert.match(META, /\} else if \(fw >= 55\.0\) \{/);
         assert.match(META, /\} else if \(fw <= 45\.0\) \{/);
         assert.ok(!/if \(winRate >= 55\.0\)/.test(META), 'die alte Bedingung am Online-Wert ist zurueck');

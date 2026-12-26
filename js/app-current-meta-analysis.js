@@ -82,10 +82,22 @@
          * einzige Weg, den Namen zur Laufzeit aus js/win-rate-konvention.js
          * zu holen, statt ihn ein zweites Mal hinzuschreiben. */
         const CMA_QUOTEN_SCHLUESSEL = {
-            // DA-47 (05.10.2026): S/(S+N) aus der Bilanz, wie Tier-Karte und Heatmap.
-            'stats.totalWinrate': 'ohneUnentschieden',
-            'matchup.winRate':    'ohneUnentschieden',
+            // DA-101 (26.12.2026): S/(S+N+U) aus der Bilanz, wie Limitless, Tier-Karte und Heatmap.
+            'stats.totalWinrate': 'mitUnentschieden',
+            'matchup.winRate':    'mitUnentschieden',
         };
+
+        /* Win Rate einer Zeile aus limitless_online_decks_matchups.csv, wie Limitless sie zeigt:
+           S/(S+N+U) aus der Bilanz. Die Spalte win_rate der Datei ist S/(S+N) und gehoert der
+           Simulation; sie traegt nur, wenn keine Bilanz dasteht. */
+        function cmaWr(zeile, gespiegelt) {
+            const m = /^\s*(\d+)\s*-\s*(\d+)\s*-\s*(\d+)\s*$/.exec(String((zeile && zeile.record) || ''));
+            const n = m ? (+m[1]) + (+m[2]) + (+m[3]) : 0;
+            if (n > 0) return (gespiegelt ? +m[2] : +m[1]) / n * 100;
+            const roh = zeile && (zeile.win_rate != null && zeile.win_rate !== '') ? zeile.win_rate : (zeile && zeile.win_rate_numeric);
+            const w = (typeof parseLocaleNumber === 'function') ? parseLocaleNumber(roh || '0', 0) : parseFloat(roh) || 0;
+            return gespiegelt ? 100 - w : w;
+        }
 
         /**
          * Setzt in allen [data-i18n]-Beschriftungen dieses Reiters den
@@ -2004,30 +2016,17 @@
                mit. Dass „Win %" hier NICHT gemeint ist, steht dabei —
                sonst sucht der Leser den Unterschied zwischen zwei
                Reitern und findet ihn nicht. */
+            /* DA-101 (26.12.2026): dieselbe Zahl wie bei Limitless, S/(S+N+U). */
             const WK = (typeof window !== 'undefined') ? window.WinRateKonvention : null;
-            /* KEIN ABGESCHRIEBENER NAME. Faellt das Modul aus, steht die
-               FORMEL da — sie ist kein vierter Name und nie falsch. */
-            /* DA-47 (05.10.2026, Entscheidung Hausi „Rechnung angleichen"):
-               die Kachel zeigt jetzt S/(S+N) aus der Bilanz derselben Zeile —
-               dieselbe Zahl wie Tier-Karte und Heatmap. */
-            const kurzName = cmaQuotenName('ohneUnentschieden');
-            const kurzFormel = (WK && WK.hol('ohneUnentschieden') && WK.hol('ohneUnentschieden').formel)
-                || 'W / (W + L)';
-            const winProzentName = (WK && WK.kurz('matchpunkte')) || 'Win %';
-            const winProzentFormel = (WK && WK.hol('matchpunkte') && WK.hol('matchpunkte').formel)
-                || '(3S + U) / (3 · Matches)';
+            const kurzName = cmaQuotenName('mitUnentschieden');
+            const kurzFormel = (WK && WK.hol('mitUnentschieden') && WK.hol('mitUnentschieden').formel)
+                || 'W / (W + L + T)';
             return de
-                ? `${kurzName} = ${kurzFormel}: Wins ÷ entschiedene Matches, Ties `
-                  + `zählen nicht mit. NICHT „${winProzentName}“ — `
-                  + `so heißt bei Limitless die Matchpunkte-Konvention ${winProzentFormel}, `
-                  + `und die wird hier nicht gerechnet. ${nenner} Quelle: data/limitless_online_decks.csv, `
-                  + `Spalten wins und losses. Zeitraum: Gesamtstand des letzten Scraper-Laufs — `
+                ? `${kurzName} = ${kurzFormel}, wie bei Limitless: Ties zählen als Match mit. `
+                  + `${nenner} Quelle: data/limitless_online_decks.csv. Zeitraum: Gesamtstand des letzten Scraper-Laufs — `
                   + `die Datei führt kein Turnierdatum, das Datenfenster „Daten ab“ wirkt hier nicht.`
-                : `${kurzName} = ${kurzFormel}: wins ÷ decided games, ties left out. `
-                  + `NOT “${winProzentName}” — that is the label Limitless `
-                  + `uses for the match-points convention ${winProzentFormel}, which is not what is `
-                  + `computed here. ${nenner} Source: data/limitless_online_decks.csv, `
-                  + `columns wins and losses. Period: cumulative for the latest scraper run — `
+                : `${kurzName} = ${kurzFormel}, like Limitless: ties count as a match. `
+                  + `${nenner} Source: data/limitless_online_decks.csv. Period: cumulative for the latest scraper run — `
                   + `the file carries no tournament date, so the “data from” window does not apply here.`;
         }
 
@@ -2082,23 +2081,11 @@
                Glättung oder von der Gewichtung kommt; geraten wurde es
                vorher. Die Glättung kommt aus js/matchup-glaettung.js,
                nicht aus einer zweiten Abschrift. */
-            const _G = (typeof window !== 'undefined') ? window.DsGlaettung : null;
-            let siegeGeglaettet = 0, summeZellen = 0, zellen = 0;
-            let kleinste = null, groesste = null;
             relevant.forEach(m => {
                 const games = parseInt(m.total_games) || 0;
-                const winRate = parseLocaleNumber(m.win_rate || '0', 0);
+                const winRate = cmaWr(m);
                 partien += games;
                 siege += (games * winRate / 100);
-                if (_G && typeof _G.ausEintrag === 'function') {
-                    const g = _G.ausEintrag({ record: m.record, total_games: m.total_games,
-                        win_rate_numeric: winRate });
-                    siegeGeglaettet += (games * g / 100);
-                    summeZellen += g;
-                    zellen++;
-                }
-                if (kleinste === null || games < kleinste) kleinste = games;
-                if (groesste === null || games > groesste) groesste = games;
                 /* Der Spiegel zaehlt mit — und das muss dastehen.
                    Gemessen am 07.09.2026 fuer Mega Excadrill:
                    1.032 der 10.361 Partien sind die Spiegelpaarung
@@ -2121,16 +2108,7 @@
                 paarungen: relevant.length,
                 partien: partien,
                 spiegelPartien: spiegelPartien,
-                /* Die drei Zahlen, aus denen die Fußnote ihre Ursachen
-                   auseinanderzieht. `zellenMittel` ist null, wenn die
-                   Glättung nicht geladen ist — dann sagt die Fußnote
-                   nichts über einen Vergleich, den sie nicht rechnen
-                   kann. */
                 wert: _wr,
-                geglaettetGewichtet: zellen ? (siegeGeglaettet / partien * 100) : null,
-                zellenMittel: zellen ? (summeZellen / zellen) : null,
-                kleinstePaarung: kleinste,
-                groesstePaarung: groesste,
             };
         }
 
@@ -2218,79 +2196,6 @@
 
                K kommt aus dem Modul, nicht aus einer Abschrift — steht
                es dort eines Tages auf 30, wandert die Zahl mit. */
-            const G = (typeof window !== 'undefined') ? window.DsGlaettung : null;
-            const kWert = (G && typeof G.K === 'number') ? G.K : null;
-            const zahl2 = (x) => (typeof zahlLokal === 'function')
-                ? zahlLokal(x, 2) : Number(x).toFixed(2);
-            /* Vorzeichen ausgeschrieben: "-0,13" und "+0,70" addieren
-               sich auf die genannte Gesamtabweichung, "0,13 und 0,70"
-               taeten es nicht. */
-            const pp = (x) => (x >= 0 ? '+' : '\u2212') + zahl2(Math.abs(x));
-            const zellenMittel = (s && typeof s.zellenMittel === 'number') ? s.zellenMittel : null;
-            const wert = (s && typeof s.wert === 'number') ? s.wert : null;
-            const gg = (s && typeof s.geglaettetGewichtet === 'number') ? s.geglaettetGewichtet : null;
-            let glaettungSatz;
-            if (kWert && zellenMittel !== null && wert !== null && gg !== null) {
-                /* Zwei Schritte auf einem Weg, in dieser Reihenfolge:
-                   erst glaetten (Gewichtung bleibt), dann die Gewichtung
-                   weglassen. Beide Beitraege addieren sich exakt auf die
-                   Gesamtabweichung. */
-                const dGlaettung = gg - wert;
-                const dGewichtung = zellenMittel - gg;
-                const gewichtungGroesser = Math.abs(dGewichtung) > Math.abs(dGlaettung);
-                const spannePaarungen = (s.kleinstePaarung != null && s.groesstePaarung != null)
-                    ? (de
-                        ? ` Die Matchups sind hier ${zahl(s.kleinstePaarung)} bis `
-                          + `${zahl(s.groesstePaarung)} Matches groß.`
-                        : ` Pairings here range from ${zahl(s.kleinstePaarung)} to `
-                          + `${zahl(s.groesstePaarung)} games.`)
-                    : '';
-                const ursache = de
-                    ? (gewichtungGroesser
-                        ? ` Der größere Teil kommt also von der GEWICHTUNG, nicht von der `
-                          + `Glättung: hier wiegt jedes Matchup nach seinen Matches, im `
-                          + `Zellenmittel zählt jede gleich.${spannePaarungen}`
-                        : ` Der größere Teil kommt hier von der GLÄTTUNG: bei so dünnen `
-                          + `Matchups zieht der Prior die Zellen sichtbar zur Mitte.`
-                          + `${spannePaarungen}`)
-                    : (gewichtungGroesser
-                        ? ` So the larger part comes from the WEIGHTING, not from the `
-                          + `smoothing: here every pairing counts by its games, in a cell `
-                          + `average every pairing counts the same.${spannePaarungen}`
-                        : ` The larger part here comes from the SMOOTHING: with pairings this `
-                          + `thin the prior visibly pulls the cells towards the middle.`
-                          + `${spannePaarungen}`);
-                glaettungSatz = (de
-                    ? ` Dieser Schnitt ist ROH (Spalte win_rate) und PARTIENGEWICHTET. Die `
-                      + `Matchup-Tabelle der Archetyp-Karte darüber zeigt dieselben Matchups `
-                      + `GEGLÄTTET (js/matchup-glaettung.js, Beta-Binomial mit K = ${zahl(kWert)}); `
-                      + `ein einfaches Mittel über jene Zellen ergibt ${zahl2(zellenMittel)} % `
-                      + `statt ${zahl2(wert)} %. Davon ${pp(dGlaettung)} Punkte durch die `
-                      + `Glättung und ${pp(dGewichtung)} Punkte dadurch, dass ein Zellenmittel `
-                      + `ungewichtet ist.`
-                    : ` This average is RAW (column win_rate) and GAME-WEIGHTED. The matchup `
-                      + `table of the archetype card above shows the same pairings SMOOTHED `
-                      + `(js/matchup-glaettung.js, beta-binomial with K = ${zahl(kWert)}); a plain `
-                      + `mean over those cells gives ${zahl2(zellenMittel)} % instead of `
-                      + `${zahl2(wert)} %. Of that, ${pp(dGlaettung)} points come from the `
-                      + `smoothing and ${pp(dGewichtung)} points from a cell mean being `
-                      + `unweighted.`) + ursache;
-            } else if (kWert) {
-                glaettungSatz = de
-                    ? ` Dieser Schnitt ist ROH (Spalte win_rate) und PARTIENGEWICHTET. Die `
-                      + `Matchup-Tabelle der Archetyp-Karte darüber zeigt dieselben Matchups `
-                      + `GEGLÄTTET (js/matchup-glaettung.js, Beta-Binomial mit K = ${zahl(kWert)}) `
-                      + `und ungewichtet nebeneinander; ein Mittel über jene Zellen ergibt `
-                      + `deshalb nicht diese Zahl.`
-                    : ` This average is RAW (column win_rate) and GAME-WEIGHTED. The matchup `
-                      + `table of the archetype card above shows the same pairings SMOOTHED `
-                      + `(js/matchup-glaettung.js, beta-binomial with K = ${zahl(kWert)}) and `
-                      + `unweighted, so averaging those cells does not reproduce this figure.`;
-            } else {
-                glaettungSatz = de
-                    ? ' Dieser Schnitt ist ROH (Spalte win_rate) und PARTIENGEWICHTET.'
-                    : ' This average is RAW (column win_rate) and GAME-WEIGHTED.';
-            }
             return (de
                 ? `Matchgewichteter Schnitt über ${zahl(paarungen)} Matchups gegen die Ränge 1–20. `
                   + `Nenner: ${zahl(partien)} Matches (Summe total_games dieser Matchups). `
@@ -2302,7 +2207,7 @@
                   + `Source: data/limitless_online_decks_matchups.csv (win_rate, total_games); `
                   + `ranks from data/limitless_online_decks.csv (column rank). `
                   + `Period: cumulative for the latest scraper run, not narrowed by date.`)
-                + glaettungSatz + spiegelSatz;
+                + spiegelSatz;
         }
 
         // Load deck data with format filtering
@@ -2705,11 +2610,12 @@
                    Datei fuehrt daneben `win_rate_numeric` ("54,05"),
                    genau fuer diesen Fall. Auf demselben Bildschirm
                    stand die Kachel darueber auf "54,0 %". */
-                // DA-47: S/(S+N) aus der Bilanz, wenn sie da ist.
+                // DA-101: S/(S+N+U) aus der Bilanz, wie Limitless.
                 const _s = deckStatEntry ? parseInt(deckStatEntry.wins, 10) : NaN;
                 const _n = deckStatEntry ? parseInt(deckStatEntry.losses, 10) : NaN;
                 if (Number.isFinite(_s) && Number.isFinite(_n) && (_s + _n) > 0) {
-                    const zahl = _s / (_s + _n) * 100;
+                    const _u = parseInt(deckStatEntry.ties, 10) || 0;
+                    const zahl = _s / (_s + _n + _u) * 100;
                     winrate = (typeof zahlLokal === 'function' ? zahlLokal(zahl, 2) : zahl.toFixed(2)) + ' %';
                 } else if (deckStatEntry && (deckStatEntry.win_rate_numeric || deckStatEntry.win_rate)) {
                     const roh = deckStatEntry.win_rate_numeric || deckStatEntry.win_rate;
@@ -2999,7 +2905,7 @@
             const enriched = deckMatchups
                 .map(r => ({
                     opponent: r.opponent || '',
-                    wr:       parseWr(r.win_rate),
+                    wr:       cmaWr(r),
                     record:   r.record || '',
                 }))
                 // Number.isFinite statt `> 0`: der Filter sollte fehlende Werte
@@ -3049,8 +2955,8 @@
                    der Schnitt laeuft ueber die Spalte win_rate der
                    Paarungsdatei, also S/(S+N). */
                 if (typeof titleEl.setAttribute === 'function') {
-                    titleEl.setAttribute('title', cmaQuotenHinweis('ohneUnentschieden'));
-                    titleEl.setAttribute('data-quote-konvention', 'ohneUnentschieden');
+                    titleEl.setAttribute('title', cmaQuotenHinweis('mitUnentschieden'));
+                    titleEl.setAttribute('data-quote-konvention', 'mitUnentschieden');
                 }
             }
 
@@ -3105,7 +3011,7 @@
                 const d = String(r.deck_name || '').trim().toLowerCase();
                 if (d !== target && d !== stripped) return;
                 const opp = String(r.opponent || '').trim();
-                const wr = parseWr(r.win_rate);
+                const wr = cmaWr(r);
                 if (opp && Number.isFinite(wr)) wrByOpp[opp.toLowerCase()] = { opponent: opp, wr };
             });
 
@@ -3187,7 +3093,7 @@
 
             summaryEl.innerHTML = `
                 <div class="mc-vs-summary-row">
-                    <span class="mc-vs-summary-label" title="${escapeHtml(cmaQuotenHinweis('ohneUnentschieden'))}" data-quote-konvention="ohneUnentschieden">${t('matchup.weightedWrLabel')}</span>
+                    <span class="mc-vs-summary-label" title="${escapeHtml(cmaQuotenHinweis('mitUnentschieden'))}" data-quote-konvention="mitUnentschieden">${t('matchup.weightedWrLabel')}</span>
                     <span class="mc-vs-pill ${wrClass}">${fmt(weightedWr)}%</span>
                     <span class="mc-vs-summary-verdict">${t(verdictKey)}</span>
                     <span class="mc-vs-summary-coverage" title="${escapeHtml(
@@ -3434,7 +3340,7 @@
             rows.forEach(r => {
                 const d = String(r.deck_name || '').trim().toLowerCase();
                 const o = String(r.opponent  || '').trim().toLowerCase();
-                const wr = parseWr(r.win_rate);
+                const wr = cmaWr(r);
                 const bil = _bilanzAus(r.record);
                 if (d === target || d === stripped) {
                     _eintragen(o, String(r.opponent || '').trim(), wr, bil, 'vor');
@@ -3442,7 +3348,7 @@
                     /* Gespiegelt: unsere Quote ist die Gegenquote, und in
                        der Bilanz tauschen Siege und Niederlagen die
                        Plaetze. Unentschieden bleiben Unentschieden. */
-                    _eintragen(d, String(r.deck_name || '').trim(), 100 - wr,
+                    _eintragen(d, String(r.deck_name || '').trim(), cmaWr(r, true),
                                bil ? { s: bil.n, n: bil.s, u: bil.u } : null, 'rueck');
                 }
             });
@@ -4530,8 +4436,8 @@
                         return {
                             opponent: gegner,
                             // B3: EINE Schreibweise, aus der Zahl gebildet.
-                            win_rate: _cmWinProzentText(e.win_rate_numeric, e.win_rate),
-                            win_rate_numeric: e.win_rate_numeric,
+                            win_rate: _cmWinProzentText(cmaWr(e), e.win_rate),
+                            win_rate_numeric: cmaWr(e),
                             record: e.record,
                             total_games: e.total_games,
                         };
@@ -4551,8 +4457,7 @@
                     const d = String(r.deck_name || '').trim().toLowerCase();
                     return d === ziel || d === zielOhneEx;
                 }).map(r => {
-                    const zahl = (typeof parseLocaleNumber === 'function')
-                        ? parseLocaleNumber(r.win_rate || '0', 0) : 0;
+                    const zahl = cmaWr(r);
                     return {
                         opponent: String(r.opponent || '').trim(),
                         win_rate: _cmWinProzentText(zahl, r.win_rate),
@@ -4925,20 +4830,17 @@
                 const _de = (typeof getLang === 'function') && getLang() === 'de';
                 const _spiele = parseInt(totalGames, 10);
                 const _WK = (typeof window !== 'undefined') ? window.WinRateKonvention : null;
-                const _kName = cmaQuotenName('ohneUnentschieden');
-                const _kFormel = (_WK && _WK.hol('ohneUnentschieden') && _WK.hol('ohneUnentschieden').formel)
-                    || 'W / (W + L)';
-                const _wpName = (_WK && _WK.kurz('matchpunkte')) || 'Win %';
-                const _wpFormel = (_WK && _WK.hol('matchpunkte') && _WK.hol('matchpunkte').formel)
-                    || '(3S + U) / (3 · Matches)';
+                const _kName = cmaQuotenName('mitUnentschieden');
+                const _kFormel = (_WK && _WK.hol('mitUnentschieden') && _WK.hol('mitUnentschieden').formel)
+                    || 'W / (W + L + T)';
                 const _herkunft = _de
-                    ? `${_kName} = ${_kFormel}: Wins ÷ entschiedene Matches, Ties bleiben ganz außen vor — so gerechnet von Limitless. NICHT „${_wpName}“: so heißt dort die Matchpunkte-Konvention ${_wpFormel}. Bilanz ${record} aus ${Number.isFinite(_spiele) ? _spiele : totalGames} Matches. Quelle: data/limitless_online_decks_matchups.csv (Spalten win_rate, record, total_games), Gesamtstand des letzten Scraper-Laufs — nicht nach Datum eingegrenzt.`
-                    : `${_kName} = ${_kFormel}: wins ÷ decided games, ties left out entirely — as reported by Limitless. NOT “${_wpName}”: that is the label for the match-points convention ${_wpFormel}. Record ${record} from ${Number.isFinite(_spiele) ? _spiele : totalGames} games. Source: data/limitless_online_decks_matchups.csv (columns win_rate, record, total_games), cumulative for the latest scraper run — not narrowed by date.`;
+                    ? `${_kName} = ${_kFormel}: Wins durch alle Matches, Ties zählen als Match mit — so gerechnet von Limitless. Bilanz ${record} aus ${Number.isFinite(_spiele) ? _spiele : totalGames} Matches. Quelle: data/limitless_online_decks_matchups.csv (Spalten record, total_games), Gesamtstand des letzten Scraper-Laufs — nicht nach Datum eingegrenzt.`
+                    : `${_kName} = ${_kFormel}: wins divided by all matches, ties count as a match — as reported by Limitless. Record ${record} from ${Number.isFinite(_spiele) ? _spiele : totalGames} games. Source: data/limitless_online_decks_matchups.csv (columns record, total_games), cumulative for the latest scraper run — not narrowed by date.`;
                 detailsEl.innerHTML = `
                     <h4 style="margin-top: 0; color: var(--ink);">${t('matchup.vsTitle').replace('{n}', escapeHtml(opponent))}</h4>
                     <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-top: 10px;">
                         <div>
-                            <strong style="color: var(--ink-2);" title="${escapeHtml(cmaQuotenHinweis('ohneUnentschieden'))}" data-quote-konvention="ohneUnentschieden">${escapeHtml(cmaMitQuote(t('matchup.winRate'), 'ohneUnentschieden'))}:</strong><br>
+                            <strong style="color: var(--ink-2);" title="${escapeHtml(cmaQuotenHinweis('mitUnentschieden'))}" data-quote-konvention="mitUnentschieden">${escapeHtml(cmaMitQuote(t('matchup.winRate'), 'mitUnentschieden'))}:</strong><br>
                             <span style="font-size: 1.5em; color: var(--dv-pos-ink);">${escapeHtml(winRate)}</span>
                         </div>
                         <div>

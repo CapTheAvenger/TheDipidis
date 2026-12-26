@@ -48,14 +48,15 @@ describe('DA-47: Journal-Quote S/(S+N)', () => {
         assert.equal(r.ties, 2);
         assert.equal(r.winRate, 75);
     });
-    it('die Konvention heisst ohneUnentschieden', () => {
-        assert.match(QUELLE, /const BJ_KONVENTION = 'ohneUnentschieden';/);
+    it('die Konvention heisst mitUnentschieden (DA-101)', () => {
+        assert.match(QUELLE, /const BJ_KONVENTION = 'mitUnentschieden';/);
     });
-    it('VERFAELSCHUNG: mit Unentschieden im Nenner faellt es auf', () => {
-        const kaputt = QUELLE.replace('return (s + n) > 0 ? Math.round((s / (s + n)) * 100) : null;',
-            'return (s + n) > 0 ? Math.round((s / (s + n + 2)) * 100) : null;');
+    it('VERFAELSCHUNG: ohne Unentschieden im Nenner faellt es auf', () => {
+        const kaputt = QUELLE.replace('(s / (s + n + u)) * 100',
+            '(s / (s + n)) * 100');
         assert.notEqual(kaputt, QUELLE);
-        assert.notEqual(quote(kaputt).q(6, 2), 75);
+        assert.equal(quote(QUELLE).q(6, 2, 2), 60);
+        assert.notEqual(quote(kaputt).q(6, 2, 2), 60);
     });
 });
 

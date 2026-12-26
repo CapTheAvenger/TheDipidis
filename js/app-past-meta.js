@@ -1599,8 +1599,7 @@
             // format filter is "all" (per-meta labs CSV is one-format-only).
             /* BEIDE AUFKLAPPUNGEN KENNEN NUR EINZELNE ARCHETYPEN.
                Die Turnierbilanz kommt je Archetyp aus den Labs-Dateien,
-               die beste Liste ist EINE Liste. Fuer eine Familie gibt es
-               beides nicht — der Familienkopf einzusetzen waere die
+               fuer eine Familie gibt es sie nicht — der Familienkopf einzusetzen waere die
                bequeme Luege: er ist nur eine der zehn Varianten. Also
                sagen die Abschnitte, warum sie leer sind, statt still zu
                verschwinden oder die Zahl einer Variante zu zeigen. */
@@ -1615,9 +1614,8 @@
                         + escapeHtml(t('pm.familieKeineBilanz').replace('{name}', familienName))
                         + '</p>';
                 }
-                const beste = document.getElementById('pastMetaMostSuccessfulSection');
-                if (beste) beste.classList.add('d-none');
-                window.pastMetaMostSuccessfulList = null;
+                // DA-104: die beste Liste gibt es auch fuer eine Familie — unter allen ihren Varianten.
+                renderPastMetaMostSuccessfulList(variantenNamen, formatFilter, tournamentFilter);
             } else {
             renderPastMetaPerformance(selectedArchetype, formatFilter, tournamentFilter);
 
@@ -2502,20 +2500,10 @@
             const wkDe = (typeof getLang === 'function' && getLang() === 'de');
             const wkKurz = WK ? WK.kurz('matchpunkte') : '';
             const wkFormel = (WK && WK.hol('matchpunkte')) ? WK.hol('matchpunkte').formel : '';
-            // DA-47 (05.10.2026): die Deck-Analyse rechnet S / (S + N).
-            const wkMit = WK ? WK.kurz('ohneUnentschieden') : '';
-            const wkFormelMit = (WK && WK.hol('ohneUnentschieden'))
-                ? WK.hol('ohneUnentschieden').formel : '';
             const winPctKonvSatz = WK
                 ? (wkDe
-                    ? `Konvention: ${wkKurz} (${wkFormel}) — die Spalte win_pct dieser `
-                      + `Major-Datei. Der Reiter „Deck-Analyse“ rechnet aus derselben `
-                      + `Datei ${wkMit} (${wkFormelMit}); deshalb steht dort für `
-                      + `dasselbe Deck eine andere Zahl.`
-                    : `Convention: ${wkKurz} (${wkFormel}) — the win_pct column of this `
-                      + `major file. The Deck Analysis tab computes ${wkMit} `
-                      + `(${wkFormelMit}) from the same file; that is why the same deck `
-                      + `reads differently there.`)
+                    ? `${wkKurz} wie bei Limitless Labs (${wkFormel}): ein Win zählt 3 Punkte, ein Tie 1.`
+                    : `${wkKurz} like Limitless Labs (${wkFormel}): a win counts 3 points, a tie 1.`)
                 : '';
             const winPctTitle = [winPctHinweis, winPctKonvSatz].filter(Boolean).join('  ');
             const day2Label = (typeof t === 'function' ? t('pm.perfStatDay2Conv') : 'Day-2 Conversion');
@@ -2845,14 +2833,16 @@
             }
 
             if (anfrage !== laufend.anfrage) return;
-            let lists = (builder.listsForArchetypeMitBruecke(archetype, bestand) || []).slice();
+            const namen = Array.isArray(archetype) ? archetype : [archetype];
+            const formatHatListen = !!(bestand && bestand.size);
+            let lists = Array.from(new Set(namen.flatMap((n) => builder.listsForArchetypeMitBruecke(n, bestand) || [])));
             if (tournamentId && tournamentId !== 'all') {
                 // Der Filter fuehrt die Limitless-Nummer (587), die Listen die von labs (0083)
                 lists = lists.filter(l => [l.tournament_id, l.limitless_id].some(x => String(x || '') === String(tournamentId)));
             }
 
             if (lists.length === 0) {
-                body.innerHTML = `<p class="past-meta-section-hint past-meta-empty-state">${(typeof t === 'function' ? t('pm.mostSuccessfulNoLists') : 'No per-decklist data for this archetype + filter.')}</p>`;
+                body.innerHTML = `<p class="past-meta-section-hint past-meta-empty-state">${(typeof t === 'function' ? t(formatHatListen ? 'pm.mostSuccessfulNoLists' : 'pm.mostSuccessfulNoFormat') : 'No per-decklist data for this archetype + filter.')}</p>`;
                 window.pastMetaMostSuccessfulList = null;
                 return;
             }
@@ -2868,7 +2858,11 @@
             //
             // tournament_date is ISO yyyy-mm-dd in the per-decklist
             // CSV, so a plain string compare gives correct ordering.
-            if (!tournamentId || tournamentId === 'all') {
+            // DA-104: das gilt nur fuer das laufende Format. In einem abgeschlossenen zaehlt die beste
+            // Platzierung ueber alle Turniere (Ancient Box, BRS-TEF: Platz 1 statt #71 vom letzten).
+            const fw = window._formatWindow;
+            const laeuftNoch = !fw || !fw.current_set || String(formatKey).toUpperCase() === `${fw.oldest_legal_set}-${fw.current_set}`.toUpperCase();
+            if (laeuftNoch && (!tournamentId || tournamentId === 'all')) {
                 const latestDate = lists.reduce((acc, l) => {
                     const d = (l.tournament_date || '');
                     return d > acc ? d : acc;
@@ -3023,7 +3017,7 @@
                 <div class="past-meta-best-header">
                     <div class="past-meta-best-headline">
                         <span class="past-meta-best-place">${_esc(placeStr)}</span>
-                        <span class="past-meta-best-name">${_esc(best.player_name)}</span>
+                        <span class="past-meta-best-name">${_esc(best.player_name)}${Array.isArray(archetype) && best.deck_archetype ? ` · ${_esc(best.deck_archetype)}` : ''}</span>
                         ${recordBlock}
                     </div>
                     <div class="past-meta-best-sub">${_esc(tournName)} · ${_esc(best.tournament_date)} · ${totalCards} ${_esc(cardsLbl)}</div>

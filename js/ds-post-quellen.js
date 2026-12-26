@@ -529,6 +529,12 @@ REZEPTE['matchups-online'] = {
                     partien: ganzzahl(r.total_games, 'total_games')
                 });
             });
+            /* DA-101 (26.12.2026): gezeigt wird die Zahl von Limitless. Damit kein 3-0 als 100 % im
+               Bild steht, kommen nur Matchups ab 20 Matches hinein, und nur Decks mit mindestens dreien. */
+            Object.keys(nach).forEach(function (d) {
+                nach[d] = nach[d].filter(function (m) { return m.partien >= 20; });
+                if (nach[d].length < 3) delete nach[d];
+            });
             var namen = Object.keys(nach).sort(function (a, b) {
                 return nach[b].length - nach[a].length || a.localeCompare(b, 'de');
             });
@@ -561,8 +567,7 @@ REZEPTE['matchups-online'] = {
                      * Beide naheliegenden Einzeilen-Reparaturen liessen
                      * die Testsuite gruen. Deshalb steht unten eine
                      * Zusicherung, die 3-0 nicht als 100 % durchlaesst. */
-                    var w = window.DsGlaettung.ausEintrag({ record: m.bilanz });
-                    return { gegner: m.gegner, quote: w, partien: m.partien };
+                    return { gegner: m.gegner, quote: window.DsGlaettung.wieLimitless(m.bilanz), partien: m.partien };
                 });
                 reihe.sort(function (x, y) { return y.quote - x.quote; });
                 var acht = ohneGleichstand(reihe, function (m) {
@@ -577,7 +582,7 @@ REZEPTE['matchups-online'] = {
                          * belastbare Nachkommastelle. */
                         return [m.gegner, Math.round(m.quote) + ' % · ' + Math.round(m.partien)];
                     })),
-                    listeKopf: 'smoothed · ' + acht.length + ' of ' + reihe.length,
+                    listeKopf: 'win rate · ' + acht.length + ' of ' + reihe.length,
                     listeKopfLinks: 'Opponent',
                     kicker: 'Matchups · ' + deck,
                     titel: 'What ' + deck + ' beats',
@@ -585,11 +590,11 @@ REZEPTE['matchups-online'] = {
                      * Die Datei fuehrt je Deck nur die haeufigsten
                      * Gegner. Ohne diesen Satz haelt der Leser die acht
                      * fuer die besten ueberhaupt. */
-                    fuss: 'smoothed k=20 · ' + acht.length + ' of ' + reihe.length +
-                        ' erfassten Gegnern',
+                    fuss: 'wins / all matches · ' + acht.length + ' of ' + reihe.length +
+                        ' recorded opponents',
                     caption: "The best matchups for " + deck +
-                        ' online — smoothed, with the match count per row. ' +
-                        'Erfasst sind die ' + reihe.length + ' häufigsten Gegner.',
+                        ' online, win rate like Limitless, with the match count per row. ' +
+                        'Covers the ' + reihe.length + ' opponents with at least 20 matches.',
                     tags: hashtags(['matchups', 'deckguide', deck]
                         .concat(acht.slice(0, 4).map(function (r) { return r.gegner; }))),
                     vorlagen: ['liste']
@@ -1469,10 +1474,7 @@ REZEPTE['heatmap'] = {
             liesCsv(a[1], ';').forEach(function (r) {
                 if (!r.deck_name || !r.opponent) return;
                 var G = window.DsGlaettung;
-                var quote = (G && typeof G.ausEintrag === 'function')
-                    ? G.ausEintrag({ record: r.record, win_rate: r.win_rate,
-                                     total_games: r.total_games })
-                    : zahlAus(r.win_rate);
+                var quote = (G && G.wieLimitless) ? G.wieLimitless(r.record) : null;   // DA-101
                 if (quote == null || !isFinite(quote)) return;
                 paare[r.deck_name + '\u0001' + r.opponent] = {
                     quote: quote, partien: zahlAus(r.total_games) || 0
@@ -1512,11 +1514,11 @@ REZEPTE['heatmap'] = {
                    fMono 22 sind das rund fuenfzig Zeichen. Der erste
                    Entwurf war 78 lang und stand als „… 56 of…" da.
                    Was wegfaellt, steht in der Bildunterschrift. */
-                fuss: oben.length + ' decks · k=20 · ' + gefuellt + '/' + moeglich
+                fuss: oben.length + ' decks · ' + gefuellt + '/' + moeglich
                     + ' measured · ' + stand,
                 caption: 'The matchup grid of the ' + oben.length
                     + ' most played decks online. Read it row by row: the row is your '
-                    + 'deck, the column is the opponent. Smoothed with k=20, '
+                    + 'deck, the column is the opponent. Win rate like Limitless, ties count as a match, '
                     + gefuellt + ' of ' + moeglich + ' pairings measured.',
                 tags: hashtags(['matchups', 'heatmap', 'metagame', 'tournamentprep']
                     .concat(oben.slice(0, 4))),
@@ -1593,10 +1595,7 @@ REZEPTE['deck-bilanz'] = {
             liesCsv(a[1], ';').forEach(function (r) {
                 if (!r.deck_name || !r.opponent) return;
                 var G = window.DsGlaettung;
-                var quote = (G && typeof G.ausEintrag === 'function')
-                    ? G.ausEintrag({ record: r.record, win_rate: r.win_rate,
-                                     total_games: r.total_games })
-                    : zahlAus(r.win_rate);
+                var quote = (G && G.wieLimitless) ? G.wieLimitless(r.record) : null;   // DA-101
                 if (quote == null || !isFinite(quote)) return;
                 (paare[r.deck_name] = paare[r.deck_name] || []).push({
                     gegner: r.opponent, quote: quote,
@@ -1653,7 +1652,7 @@ REZEPTE['deck-bilanz'] = {
                        fuenfzig Zeichen. Der Nenner steht in der ersten
                        Kachel („3.683 lists"), muss hier also nicht
                        noch einmal. */
-                    fuss: zeigen.length + ' of ' + alle.length + ' pairings · k=20'
+                    fuss: zeigen.length + ' of ' + alle.length + ' pairings'
                         + (stand ? ' · ' + stand : ''),
                     caption: name + ' against the field: ' + prozent(d.anteil, 2)
                         + ' share, ' + prozent(d.quote, 1) + ' win rate over '
@@ -1892,13 +1891,13 @@ function metaCallScheiben(d, titel, standName) {
                Paarung (gerendert 25.09.2026: 01 stand vor 58 %, während
                66 % auf Platz 05 lag). */
             ohneRang: true,
-            listeKopf: 'win % (no ties)',
+            listeKopf: 'win chance (estimate)',
             listeKopfLinks: 'Opponent \u00b7 by share',
             kicker: kicker,
             titel: deck + ' vs the field',
             fuss: fuss,
             caption: deck + ' against the field at ' + (titel || 'this tournament')
-                + '. Win % excludes ties (W / (W + L)).',
+                + '. Win chance is our estimate: Majors and online blended, without ties.',
             tags: hashtags(['metacall', 'matchups', deck]),
             vorlagen: ['liste']
         };

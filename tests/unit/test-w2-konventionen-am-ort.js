@@ -325,7 +325,7 @@ describe('W2 — der Geheimtipp-Satz nennt die Konvention seiner Zahl', () => {
         const satz = ctx._wrVollname(
             '{wr} % Win Rate bei {where} bei nur {share} Field-Share vor Ort', id);
         assert.ok(satz.includes(WK.kurz(id)), 'der Satz traegt den Namen nicht: ' + satz);
-        assert.ok(!/Win Rate(?!\s+inkl\.)/i.test(satz), 'der Hausname steht noch im Satz: ' + satz);
+        assert.ok(!/Siegchance/.test(satz), satz);
 
         // Und in englischer Oberflaeche der englische Name.
         const En = konventionen('en');

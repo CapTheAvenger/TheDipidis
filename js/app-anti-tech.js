@@ -91,7 +91,8 @@
      * Laufzeit aus dem Modul geholt, nie abgeschrieben; faellt das
      * Modul aus, steht die FORMEL da — die ist kein vierter Name und
      * nie falsch. */
-    const ANTI_TECH_KONVENTION = 'ohneUnentschieden';
+    // DA-101 (26.12.2026): gezeigt wie Limitless, S/(S+N+U) aus `record` (cmaWr).
+    const ANTI_TECH_KONVENTION = 'mitUnentschieden';
 
     function _quotenName(id) {
         const K = (typeof window !== 'undefined') ? window.WinRateKonvention : null;
@@ -353,7 +354,9 @@
             if (d !== userLower && d !== userStripped) continue;
             const opp = String(r.opponent || '').trim();
             if (!opp) continue;
-            const wr = parseLocaleNumber(r.win_rate || '0', 0);
+            const _m = /^\s*(\d+)\s*-\s*(\d+)\s*-\s*(\d+)\s*$/.exec(String(r.record || ''));
+            const _n = _m ? (+_m[1]) + (+_m[2]) + (+_m[3]) : 0;
+            const wr = _n > 0 ? +_m[1] / _n * 100 : parseLocaleNumber(r.win_rate || '0', 0);
             // Number.isFinite statt `> 0`: der Filter sollte fehlende Werte
             // ausschliessen, traf aber auch echte Nullen. 51 von 1491 Zeilen in
             // limitless_online_decks_matchups.csv haben win_rate = 0, verteilt

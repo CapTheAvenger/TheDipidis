@@ -1676,6 +1676,15 @@ window.MetaCall = (function () {
     return (s / entschieden) * 100;
   }
 
+  /** DA-101 (26.12.2026): die Zahl, die Limitless Labs zeigt, Matchpunkte (3S + U) / (3 · Matches).
+   *  Nur fuer die Anzeige; gerechnet wird weiter mit den beiden Quoten oben. */
+  function _labsDeckWrMp(r, praefix) {
+    var p = praefix || '';
+    var s = _labsGanz(r[p + 'wins']), n = _labsGanz(r[p + 'losses']), u = _labsGanz(r[p + 'ties']) || 0;
+    if (s == null || n == null || s + n + u <= 0) return null;
+    return (3 * s + u) / (3 * (s + n + u)) * 100;
+  }
+
   /** Partienzahl hinter _labsDeckWr — der Nenner, der mitgetragen wird. */
   function _labsDeckPartien(r, praefix) {
     var p = praefix || '';
@@ -2046,6 +2055,7 @@ window.MetaCall = (function () {
         name,
         players: agg.players,
         winPct,
+        winPctMp: games > 0 ? (3 * agg.wins + (agg.ties || 0)) / (3 * games) * 100 : 0,
         day2Conv,
         day1: agg.day1,
         day2: agg.day2,
@@ -7482,6 +7492,9 @@ window.MetaCall = (function () {
                 // ✓ a deck that won the event.
                 players:       parseInt(r.player_count || '0', 10) || 0,
                 winPct:        _labsDeckWr(r, ''),
+                winPctMp:      _labsDeckWrMp(r, ''),
+                day1WinPctMp:  _labsDeckWrMp(r, 'day1_'),
+                day2WinPctMp:  _labsDeckWrMp(r, 'day2_'),
                 winPctPartien: _labsDeckPartien(r, ''),
                 day1Share:     parseEU(r.day1_share_pct || '0'),
                 day1WinPct:    _labsDeckWr(r, 'day1_'),
@@ -7671,7 +7684,7 @@ window.MetaCall = (function () {
             const day2Players = parseInt(r.day2_players || '0', 10) || 0;
             if (day2Wr != null && day2Wr > 0 && day2Players >= 5) {
               if (!_labsDay2WrByDeck[k]) {
-                _labsDay2WrByDeck[k] = { sum: 0, n: 0, samples: [] };
+                _labsDay2WrByDeck[k] = { sum: 0, n: 0, sumMp: 0, samples: [] };
               }
               // Sample-size-weighted aggregation. The Hydrapple-at-
               // Indy reco post-mortem flagged this: Prague had 1 Day-2
@@ -7687,6 +7700,8 @@ window.MetaCall = (function () {
               const sampleWeight = w * day2Players;
               _labsDay2WrByDeck[k].sum += day2Wr * sampleWeight;
               _labsDay2WrByDeck[k].n += sampleWeight;
+              // DA-101: angezeigt wird die Major-Zahl nach Matchpunkten; der Multiplikator rechnet weiter mit day2Wr.
+              _labsDay2WrByDeck[k].sumMp += _labsDeckWrMp(r, 'day2_') * sampleWeight;
               _labsDay2WrByDeck[k].samples.push({
                 date:        _rowISO(r) || '',
                 d2wr:        day2Wr,
@@ -7709,6 +7724,9 @@ window.MetaCall = (function () {
               _lastMajorByDeck[k] = {
                 share:        share,
                 winPct:       _labsDeckWr(r, ''),
+                winPctMp:     _labsDeckWrMp(r, ''),
+                day1WinPctMp: _labsDeckWrMp(r, 'day1_'),
+                day2WinPctMp: _labsDeckWrMp(r, 'day2_'),
                 /* Dieselbe Bilanz in der Konvention, die Predictor 5.3
                    verrechnen darf — siehe _labsDeckWrOhneU. */
                 winPctOhneU:  _labsDeckWrOhneU(r, ''),
@@ -9971,7 +9989,7 @@ window.MetaCall = (function () {
         const wr = m.pWin || 0;
         const share = opp.finalShare || opp.onlineShare || 0;
         const contribution = wr * share;
-        out.push({ opponent: opp.name, wr, share, contribution });
+        out.push({ opponent: opp.name, wr, anzeige: _anzeigeQuote(m), share, contribution });
       });
       return out
         .filter(r => r.share >= 0.5)  // skip tiny share decks for a cleaner reason
@@ -10134,6 +10152,7 @@ window.MetaCall = (function () {
         blendedDay2Prob: blendedDay2,
         empConv,
         d2WrPct,
+        d2WrAnzeige: d2WrPct == null ? null : _labsDay2WrByDeck[k].sumMp / _labsDay2WrByDeck[k].n,
         d2WrMajors,
         d2WrMult,
         p46RecoMult,
@@ -10293,7 +10312,7 @@ window.MetaCall = (function () {
       // win rate from a 2-pilot showing is noise, not a tip reason.
       if (lm && lmWr >= 50 && (lm.players || 0) >= 3) {
         score += (lmWr - 50) * 1.5;
-        reasons.push({ kind: 'wr', value: lmWr, share: lm.share, players: lm.players });
+        reasons.push({ kind: 'wr', value: lm.winPctMp != null ? lm.winPctMp : lmWr, share: lm.share, players: lm.players });
       }
       if (e.day2Prob >= 0.20) {
         score += e.day2Prob * 30;
@@ -11268,7 +11287,7 @@ window.MetaCall = (function () {
      mit), wie die Deck-Kacheln (UI-16); die Farbe folgt dem Verhaeltnis
      Sieg zu Niederlage, damit 13 % Unentschieden kein Deck rot faerben. */
   function _mctWrKopf(L) {
-    // DA-47: die Spalte zeigt S / (S + N), wie jede Win-Rate der Seite.
+    // DA-101: gemischt aus Major und Online, ohne Ties — heisst Siegchance (Schaetzung), nicht Win Rate.
     const n = _mctQuotenName('ohneUnentschieden');
     return L('Deine ' + n, 'Your ' + n.charAt(0).toLowerCase() + n.slice(1));
   }
@@ -11611,8 +11630,8 @@ window.MetaCall = (function () {
       ${th('enc', 'mc-mct-enc', L('Matchups (' + _settings.rounds + ' R.)', 'Encounters (' + _settings.rounds + ' r.)'),
         t('mc.headerAvgEncTooltip').replace('{n}', _settings.rounds))}
       ${th('wr', 'mc-mct-wrz', _mctWrKopf(L),
-        L('Dein Deck gegen dieses Deck (Ties zählen mit). Erscheint, sobald du mit ☆ ein Deck wählst. Zahl eintippen, um sie mit deinem Wissen zu überschreiben; Feld leeren gibt den gemessenen Wert zurück.',
-          'Your deck against this deck (ties count). Appears once you pick a deck with ☆. Type a number to override it with your own knowledge; clear the field to get the measured value back.'))}
+        L('Dein Deck gegen dieses Deck (Schätzung ohne Ties). Erscheint, sobald du mit ☆ ein Deck wählst. Zahl eintippen, um sie mit deinem Wissen zu überschreiben; Feld leeren gibt den gemessenen Wert zurück.',
+          'Your deck against this deck (estimate without ties). Appears once you pick a deck with ☆. Type a number to override it with your own knowledge; clear the field to get the measured value back.'))}
       ${th('day2', 'mc-mct-d2', L('Day-2 mit diesem Deck', 'Day 2 with this deck'),
         L('Chance auf ' + _settings.day2Points + ' Punkte in ' + _settings.rounds + ' Runden, wenn DU dieses Deck gegen genau dieses Meta spielst.',
           'Chance of ' + _settings.day2Points + ' points in ' + _settings.rounds + ' rounds if YOU play this deck against exactly this meta.'))}
@@ -12258,14 +12277,10 @@ window.MetaCall = (function () {
      eine Beschriftung. Der englische Satz holt den Namen deshalb zur
      Laufzeit aus dem Modul. */
   function _evAbgrenzungDe() {
-    return ' Die gezeigte Quote führt die Ties nicht im Nenner; '
-         + 'das ist NICHT die Größe, die Limitless "Win %" nennt.';
+    return ' Diese Zahl ist eine Schätzung ohne Ties und steht so nicht bei Limitless.';
   }
   function _evAbgrenzungEn() {
-    const W = (typeof window !== 'undefined') ? window.WinRateKonvention : null;
-    const mp = (W && typeof W.kurz === 'function') ? W.kurz('matchpunkte') : 'match points';
-    return ' The rate shown does not carry ties in the denominator; this is NOT what '
-         + 'Limitless calls "' + mp + '".';
+    return ' This number is an estimate without ties; Limitless does not show it.';
   }
 
   /**
@@ -12776,9 +12791,11 @@ window.MetaCall = (function () {
          = pWin/(pWin+pLoss), also S/(S+N). Beide standen als „WR" da.
          Das Kuerzel bleibt (die Zeile ist eng), traegt jetzt aber
          Namen und Formel als Hinweis. */
-      const _titelReason = _wrKonventionsTitel('mitUnentschieden');
+      const _titelReason = _mcIstDeutsch()
+        ? 'Siegchance (Schätzung): Major und Online gemischt, ohne Ties.'
+        : 'Win chance (estimate): major and online blended, without ties.';
       const matchupRows = (r.topMatchups || []).map(mu => {
-        const wrPctStr = (mu.wr * 100).toFixed(0);
+        const wrPctStr = mu.anzeige.toFixed(0);
         const shareStr = zahlKomma(mu.share);
         return `<li>
           <span class="mc-rec-reason-vs">${t('mc.reasonVs')} ${esc(mu.opponent)}</span>
@@ -12805,11 +12822,11 @@ window.MetaCall = (function () {
         ? `<div class="mc-rec-d2wr ${r.d2WrPct >= 52 ? 'mc-rec-d2wr-good'
               : r.d2WrPct >= 49 ? 'mc-rec-d2wr-mid'
               : 'mc-rec-d2wr-weak'}"
-             title="${esc(_wrVollname(t('mc.d2WrTooltip'), 'mitUnentschieden')
-                 + '  ' + _wrKonventionsTitel('mitUnentschieden'))}"
-             data-hinweis="${esc(_wrKonventionsTitel('mitUnentschieden'))}">
+             title="${esc(_wrVollname(t('mc.d2WrTooltip'), 'matchpunkte')
+                 + '  ' + _wrKonventionsTitel('matchpunkte'))}"
+             data-hinweis="${esc(_wrKonventionsTitel('matchpunkte'))}">
             <span class="mc-rec-d2wr-label">${esc(_wrKurzform(t('mc.d2WrLabel')))}:</span>
-            <span class="mc-rec-d2wr-value">${zahlKomma(r.d2WrPct)} %</span>
+            <span class="mc-rec-d2wr-value">${zahlKomma(r.d2WrAnzeige)} %</span>
             ${d2WrN ? `<span class="mc-rec-d2wr-n">${esc(
                 t('mc.d2WrSample').replace('{n}', String(d2WrN)))}</span>` : ''}
             <span class="mc-rec-d2wr-mult">×${r.d2WrMult.toFixed(2).replace('.', ',')}</span>
@@ -12895,13 +12912,13 @@ window.MetaCall = (function () {
         historyParts.push(`${t('mc.histD2Conv')} ${zahlKomma((r.empConv * 100))} %${_majors}${_d2ConvKurz()}`);
       }
       if (r.d2WrPct != null) {
-        historyParts.push(`${t('mc.histD2Wr')} ${zahlKomma(r.d2WrPct)} %`);
+        historyParts.push(`${t('mc.histD2Wr')} ${zahlKomma(r.d2WrAnzeige)} %`);
       }
       /* „D2-WR" ist dieselbe Zahl wie in der Zeile darueber und
          dieselbe Konvention: `_labsDeckWr(r, 'day2_')` rechnet
-         S/(S+N+U). Das Kuerzel bleibt, der Hinweis kommt dazu. */
+         S/(S+N+U) fuer den Multiplikator, angezeigt werden Matchpunkte (DA-101). Das Kuerzel bleibt, der Hinweis kommt dazu. */
       const _titelVerlauf = r.d2WrPct != null
-        ? t('mc.d2ConvTooltip') + '  ' + _wrKonventionsTitel('mitUnentschieden')
+        ? t('mc.d2ConvTooltip') + '  ' + _wrKonventionsTitel('matchpunkte')
         : t('mc.d2ConvTooltip');
       const historyLine = historyParts.length
         ? `<span class="mc-rec-history-line" title="${esc(_titelVerlauf)}" data-hinweis="${esc(_titelVerlauf)}">${esc(t('mc.histPrefix'))} ${esc(historyParts.join(' · '))}</span>`
@@ -13213,7 +13230,7 @@ window.MetaCall = (function () {
       const icon = (typeof window.ArchetypeIcons !== 'undefined')
         ? window.ArchetypeIcons.getIconHtml(a.name, { size: 'sm', layout: 'inline' })
         : '';
-      const winStr   = zahlKomma(a.winPct);
+      const winStr   = zahlKomma(a.winPctMp != null ? a.winPctMp : a.winPct);
       const day2Str  = zahlKomma((a.day2Conv * 100));
       const scoreStr = zahlKomma(a.score);
       return `<tr class="mc-rec-row">
@@ -13616,27 +13633,9 @@ window.MetaCall = (function () {
       const konv = (typeof window !== 'undefined' && window.WinRateKonvention)
         ? window.WinRateKonvention.KONVENTIONEN.ohneUnentschieden.formel
         : 'W / (W + L)';
-      /* AUCH DER NAME KOMMT AUS DEM MODUL (07.09.2026, Nachpruefung).
-         Die Formel holte sich dieser Satz schon von dort, den Namen
-         dahinter hat er abgeschrieben: "(Siegquote ohne
-         Unentschieden)" stand als fester Text in beiden Sprachen. Genau
-         diese Kurznamen haben am 07.09.2026 gewechselt — eine Kopie
-         haette den Wechsel nicht mitgemacht und den Leser mit zwei
-         Namen fuer dieselbe Groesse zurueckgelassen. */
-      const konvNameRoh = (typeof window !== 'undefined' && window.WinRateKonvention)
-        ? window.WinRateKonvention.kurz('ohneUnentschieden')
-        : (_mcIstDeutsch() ? 'Win Rate ohne Ties' : 'Win share excluding ties');
-      /* Der Name steht mitten im Satz. Im Deutschen ist er ein
-         Substantiv und bleibt gross; im Englischen wird er klein
-         geschrieben, wie jedes andere Wort an dieser Stelle. Der Name
-         selbst kommt trotzdem aus dem Modul — nur seine Schreibung
-         folgt dem Satz. */
-      const konvName = _mcIstDeutsch()
-        ? konvNameRoh
-        : konvNameRoh.charAt(0).toLowerCase() + konvNameRoh.slice(1);
       const titel = _mcIstDeutsch()
-        ? 'Nennwerte des Matchup-Mixes. Fehlt für ein Deckpaar eine Quelle, werden die verbleibenden Gewichte auf 100 % hochgerechnet. Der Prediction-5.3-Wert ist die gemessene Differenz zwischen dem Abschneiden des Decks beim letzten Major und seinem Abschneiden in den Limitless-Online-Turnieren — beide Seiten in der Konvention ' + konv + ' (' + konvName + '). Nur diese Konvention ist zwischen den beiden Metas vergleichbar: vor Ort enden rund 11 % der Matches als Tie, online rund 1 %, und eine Quote, die Ties im Nenner führt, misst dann vor allem diesen Unterschied. Die Differenz wird nur auf Matchups ohne Major-Messung aufgeschlagen — wo die Major-Matchup schon in der Mischung steht, zählte sie sonst doppelt.'
-        : 'Nominal weights of the matchup mix. When a source is missing for a pair, the remaining weights are renormalised to 100 %. The Predictor 5.3 value is the measured gap between how the deck did at the last major and how it does in Limitless online tournaments — both sides in the ' + konv + ' convention (' + konvName + '). Only that convention is comparable across the two metas: about 11 % of matches on paper end in a tie versus about 1 % online, so any rate that keeps ties in the denominator would mostly measure that difference. The gap is only added to pairs without a major measurement \u2014 where the major pairing is already in the mix it would count twice.';
+        ? 'Nennwerte des Matchup-Mixes. Fehlt für ein Deckpaar eine Quelle, werden die verbleibenden Gewichte auf 100 % hochgerechnet. Der Prediction-5.3-Wert ist die gemessene Differenz zwischen dem Abschneiden des Decks beim letzten Major und seinem Abschneiden in den Limitless-Online-Turnieren — beide Seiten als ' + konv + ' gerechnet. Nur so ist die Quote zwischen den beiden Metas vergleichbar: vor Ort enden rund 11 % der Matches als Tie, online rund 1 %, und eine Quote, die Ties im Nenner führt, misst dann vor allem diesen Unterschied. Die Differenz wird nur auf Matchups ohne Major-Messung aufgeschlagen — wo die Major-Matchup schon in der Mischung steht, zählte sie sonst doppelt.'
+        : 'Nominal weights of the matchup mix. When a source is missing for a pair, the remaining weights are renormalised to 100 %. The Predictor 5.3 value is the measured gap between how the deck did at the last major and how it does in Limitless online tournaments — both sides calculated as ' + konv + '. Only that way is the rate comparable across the two metas: about 11 % of matches on paper end in a tie versus about 1 % online, so any rate that keeps ties in the denominator would mostly measure that difference. The gap is only added to pairs without a major measurement \u2014 where the major pairing is already in the mix it would count twice.';
       return ` <span class="mc-predictor-banner-gewichtung" title="${esc(titel)}">${esc(kern + schub)}</span>`;
     })();
 
@@ -13914,7 +13913,7 @@ window.MetaCall = (function () {
       if (hasDaySplit) {
         majorChipHtml = _intelMajorChip(where, lm);
       } else {
-        const wr = _wrChip(lm.winPct, lm.winPctPartien);
+        const wr = _wrChip(lm.winPctMp, lm.winPctPartien, 'matchpunkte');
         majorChipHtml = `<div class="mc-intel-major-chip mc-intel-major-chip-legacy" title="${esc(headerLabel)}">
           <span class="mc-intel-major-chip-place">${esc(where)}</span>
           <span class="mc-intel-major-chip-sep">·</span>
@@ -13935,7 +13934,7 @@ window.MetaCall = (function () {
            und `total` zaehlt Siege, Niederlagen UND Unentschieden.
        Die Kacheln sind zu schmal fuer den vollen Namen, tragen ihn
        aber jetzt als Hinweis. */
-    const _titelPersoenlich = _wrKonventionsTitel('mitUnentschieden');
+    const _titelPersoenlich = _wrKonventionsTitel('ohneUnentschieden');
     const tgVal = _findByNormalized(_winRateOverrides, deckName);
     if (tgVal !== undefined && tgVal !== '' && !isNaN(parseFloat(tgVal))) {
       personals.push(_intelStatTile(_wrKurzform(t('mc.intelTgWr')), `${fmt(parseFloat(tgVal), 0)} %`, '', 'mc-intel-tile-personal', _titelPersoenlich));
@@ -13945,10 +13944,10 @@ window.MetaCall = (function () {
       personals.push(_intelStatTile(
         t('mc.intelJournal'),
         `${jStats.wins}–${jStats.losses}–${jStats.ties}`,
-        jStats.winRate == null ? '\u2014' : `${jStats.winRate} %`,
+        // DA-101: gezeigt wie im Journal, S / (S + N + U).
+        jStats.winRate == null ? '\u2014' : `${Math.round(jStats.wins / jStats.total * 100)} %`,
         'mc-intel-tile-personal',
-        // DA-47: das Journal rechnet seit 05.10.2026 S / (S + N).
-        _wrKonventionsTitel('ohneUnentschieden')
+        _wrKonventionsTitel('mitUnentschieden')
       ));
     }
     const rawTgShare = _findByNormalized(_tgFieldShares, deckName) || 0;
@@ -14158,10 +14157,10 @@ window.MetaCall = (function () {
       const dateStr = _formatShortDate(ev.date);
       const where = ev.shortName || ev.tournamentName || '—';
       const day1Val = ev.day1Share > 0 ? `${fmt(ev.day1Share, 1)} %` : '—';
-      const day1Wr  = _wrChip(ev.day1WinPct, ev.day1Partien);
+      const day1Wr  = _wrChip(ev.day1WinPctMp, ev.day1Partien, 'matchpunkte');
       const day2Made = ev.day2Players > 0;
       const day2Val = day2Made ? `${fmt(ev.day2Share, 1)} %` : '—';
-      const day2Wr  = day2Made ? _wrChip(ev.day2WinPct, ev.day2Partien) : '';
+      const day2Wr  = day2Made ? _wrChip(ev.day2WinPctMp, ev.day2Partien, 'matchpunkte') : '';
       const conv = (ev.dayConv && ev.dayConv > 0)
         ? ev.dayConv
         : (ev.day1Players > 0 ? ev.day2Players / ev.day1Players : 0);
@@ -14187,9 +14186,9 @@ window.MetaCall = (function () {
       ? lm.dayConv
       : (lm.day1Players > 0 ? lm.day2Players / lm.day1Players : 0);
     const day1Val = lm.day1Share > 0 ? `${fmt(lm.day1Share, 1)} %` : '—';
-    const day1Wr  = _wrChip(lm.day1WinPct, lm.day1Partien);
+    const day1Wr  = _wrChip(lm.day1WinPctMp, lm.day1Partien, 'matchpunkte');
     const day2Val = made ? `${fmt(lm.day2Share, 1)} %` : '—';
-    const day2Wr  = made ? _wrChip(lm.day2WinPct, lm.day2Partien) : '';
+    const day2Wr  = made ? _wrChip(lm.day2WinPctMp, lm.day2Partien, 'matchpunkte') : '';
     const convVal = conv > 0 ? `${fmt(conv * 100, 1)} %` : '—';
     return `<div class="mc-intel-major-chip" title="${esc(t('mc.intelLastMajor'))}">
       <span class="mc-intel-major-chip-place">📍 ${esc(where)}</span>

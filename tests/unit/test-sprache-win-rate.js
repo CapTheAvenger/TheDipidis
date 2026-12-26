@@ -130,9 +130,9 @@ describe('Win Rate — ein Begriff, eine Schreibweise', () => {
            data/limitless_online_decks.csv. Geholt wird er zur Laufzeit. */
         assert.match(read('js/app-archetype-card.js'),
             /* DA-34 (03.10.2026, Entscheidung Hausi): die Kachel rechnet
-               S/(S+N) auf Online- und Major-Seite — der Name kommt weiter
-               aus der Konvention, die sie wirklich rechnet. */
-            /mitQuote\(L\('arc\.wrLabel', '\{quote\}'\), 'ohneUnentschieden'\)/,
+               S/(S+N); seit DA-101 (26.12.2026) die Zahl von Limitless — der
+               Name kommt weiter aus der Konvention, die sie wirklich rechnet. */
+            /mitQuote\(L\('arc\.wrLabel', '\{quote\}'\), 'mitUnentschieden'\)/,
             'die Quoten-Kachel holt ihren Namen nicht mehr aus '
             + 'js/win-rate-konvention.js');
         /* NACHTRAG 02.09.2026 — die Regel ist jetzt schaerfer, nicht loser.
@@ -161,8 +161,7 @@ describe('Win Rate — ein Begriff, eine Schreibweise', () => {
            dem Namen der Konvention fuellt. Ein fester Name stuende dort
            wieder fuer eine von dreien. */
         for (const [kuerzel, wort] of [['WR', '{quote}'], ['M', 'Matches'],
-                                        ['Major-WR', 'Majors'],
-                                        ['Major-Matches', 'die Matches dahinter']]) {
+                                        ['Major-WR', '3 Punkten je Win']]) {
             const zeilen = [...I18N.matchAll(/'arc\.muLegende':\s*'([^']*)'/g)]
                 .map(m => m[1]);
             assert.ok(zeilen.length >= 1, 'arc.muLegende fehlt in i18n.js');
@@ -179,12 +178,12 @@ describe('Win Rate — ein Begriff, eine Schreibweise', () => {
            data/limitless_online_decks_matchups.csv = S/(S+N)) und
            zusaetzlich die Formel — nicht mehr das Wort "Win Rate". */
         const SHARE = read('js/ds-share.js');
-        // DA-47 (05.10.2026): die Bilder rechnen wie die Seite S/(S+N).
-        assert.match(SHARE, /var SHARE_KONVENTION = 'ohneUnentschieden';/,
+        // DA-101 (26.12.2026): die Bilder rechnen wie die Seite S/(S+N+U).
+        assert.match(SHARE, /var SHARE_KONVENTION = 'mitUnentschieden';/,
             'js/ds-share.js legt seine Konvention nicht mehr fest');
         assert.match(SHARE, /quotenName\(\)/,
             'die Deck-Kachel im Bild holt ihren Namen nicht aus dem Modul');
-        assert.match(SHARE, /quotenName\('ohneUnentschieden'\)/,
+        assert.match(SHARE, /quotenName\('mitUnentschieden'\)/,
             'der Kopf der Matchup-Spalte im Bild holt seinen Namen nicht aus dem Modul');
         /* app-tier-meta.js zeigt dieselbe Zahl (new_winrate aus
            data/limitless_online_decks_comparison.csv, ebenfalls S/(S+N+U))

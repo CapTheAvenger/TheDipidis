@@ -38,6 +38,15 @@ const QUELLE = lies('js', 'app-current-meta-analysis.js');
 const I18N   = lies('js', 'i18n.js');
 const CSS    = lies('css', 'current-meta-matchups.css');
 
+/* Eine benannte Funktion per Klammerzaehlung ausschneiden. */
+function schneide(q, marke) {
+    const a = q.indexOf(marke); assert.ok(a >= 0, marke);
+    for (let i = q.indexOf('{', a), t = 0; i < q.length; i++) {
+        if (q[i] === '{') t++; else if (q[i] === '}' && --t === 0) return q.slice(a, i + 1) + '\n';
+    }
+    return '';
+}
+
 /* Die Faltung aus der Quelle herausschneiden und wirklich ausführen —
    nicht ihren Text prüfen. Ein Test, der nur nach Zeichenketten sucht,
    hätte den Vorzeichenfehler nicht gefunden, um den es hier geht. */
@@ -326,7 +335,7 @@ describe('Zwei Listen nebeneinander', () => {
         const stueck = QUELLE.slice(anfang, ende);
 
         const lies_ = new Function('rows', 'target', 'stripped', 'parseWr',
-            stueck + ' return wrByOpp;');
+            schneide(QUELLE, 'function cmaWr(') + stueck + ' return wrByOpp;');
         const parseWr = (x) => parseFloat(String(x).replace('%', '').replace(',', '.'));
 
         const rows = [
@@ -344,7 +353,7 @@ describe('Zwei Listen nebeneinander', () => {
         assert.ok(!w['deck c'] && !w['deck d'], 'ein fremdes Paar wurde eingelesen');
 
         assert.strictEqual(w['deck a'].wr, 60, 'die Vorwärtsquote wurde verändert');
-        assert.strictEqual(w['deck b'].wr, 19, 'die Rückwärtsquote wurde nicht gespiegelt (81 → 19)');
+        assert.strictEqual(w['deck b'].wr.toFixed(4), (19 / 105 * 100).toFixed(4), 'die Rückwärtsquote wurde nicht gespiegelt (81-19-5 → 19 von 105)');
 
         /* Die Bilanz muss mitgespiegelt werden: aus ihren Siegen werden
            unsere Niederlagen. Unentschieden bleiben Unentschieden —

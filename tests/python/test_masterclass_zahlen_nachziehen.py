@@ -76,7 +76,7 @@ def test_die_live_daten_stehen_in_der_commitliste_dieses_ablaufs():
 
 def test_er_erfindet_nichts():
     m = _modul()
-    kopf = "Online-Meta TEF\u201330C (laufendes Format): 53,8 % Win % nach Matchpunkten"
+    kopf = "Online-Meta TEF\u201330C (laufendes Format): 53,8 % Win Rate"
     # Keine Bilanz -> Gedankenstrich, KEIN geschaetzter Wert.
     klasse, titel, wert, nenner = m.soll_zelle([0, 0, 0], "mcl-wrz", kopf)
     assert wert == "\u2014" and nenner == ""
@@ -85,7 +85,9 @@ def test_er_erfindet_nichts():
     # Unter 20 Partien bleibt es eine Bilanz (DA-60, 05.12.2026).
     assert m.soll_zelle([5, 6, 0], "mcl-wrz", kopf)[2] == "5\u20136\u20130"
     assert m.soll_zelle([9, 9, 0], "mcl-wrz", kopf)[2] == "9\u20139\u20130"
-    # Ab 20 eine Quote, und zwar (3S+U)/(3n).
+    # Ab 20 eine Quote wie bei Limitless: online S/n, Majors (3S+U)/(3n) (DA-101).
+    assert m.soll_zelle([10, 5, 5], "mcl-wrz", kopf)[2] == "50,0 %"
+    assert m.soll_zelle([10, 5, 5], "mcl-wrz", kopf, major=True)[2] == "58,3 %"
     klasse, titel, wert, nenner = m.soll_zelle([17, 17, 0], "mcl-wrz", kopf)
     assert wert == "50,0 %", wert
     assert nenner == "<i>(34)</i>", nenner
@@ -178,7 +180,7 @@ def test_jede_zelle_der_json_ist_aus_den_rohdaten_gerechnet():
     for spalte, q in quellen.items():
         assert len(q) >= 20, f"Spalte {spalte}: nur {len(q)} Gegner in den Rohdaten"
         for slug, bilanz in q.items():
-            k, t, w, nn = m.soll_zelle(bilanz, "mcl-wrz", "X: ")
+            k, t, w, nn = m.soll_zelle(bilanz, "mcl-wrz", "X: ", major=spalte == "majors")
             assert d["zellen"][slug][spalte] == [k, t[3:], w, nn], (slug, spalte)
             n += 1
     assert n == sum(len(z) for z in d["zellen"].values()), "die JSON fuehrt Zellen ohne Rohdaten"

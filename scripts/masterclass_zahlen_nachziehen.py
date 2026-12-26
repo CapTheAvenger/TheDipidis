@@ -270,7 +270,7 @@ def _tausender(n):
     return f"{n:,}".replace(",", ".")
 
 
-def soll_zelle(bilanz, klasse_alt, titel_alt):
+def soll_zelle(bilanz, klasse_alt, titel_alt, major=False):
     """(Klasse, Titel, Wert, Nenner-HTML) fuer eine Bilanz. Erfindet nichts.
 
     Der ANFANG der Sprechblase bleibt stehen \u2014 er benennt die Spalte
@@ -296,8 +296,9 @@ def soll_zelle(bilanz, klasse_alt, titel_alt):
         return (grund + " mcl-wrz-duenn", titel, bilanztext, f"<i>({_tausender(n)})</i>")
     # Das Leerzeichen vor dem Prozentzeichen ist ein GEWOEHNLICHES \u2014
     # so steht es im Stueck.
-    quote = ("%.1f" % _matchpunkte(w, l, t)).replace(".", ",") + " %"
-    titel = (f"{kopf}{quote} Win % nach Matchpunkten, aus {_tausender(n)} Matches, "
+    # DA-101: wie Limitless — Majors nach Matchpunkten, online Wins durch Matches.
+    quote = ("%.1f" % (_matchpunkte(w, l, t) if major else 100 * w / n)).replace(".", ",") + " %"
+    titel = (f"{kopf}{quote} Win Rate ({'Tie zählt ein Drittel' if major else 'Ties zählen als Match'}), aus {_tausender(n)} Matches, "
              f"Bilanz {bilanztext} (W\u2013L\u2013T)")
     return (grund, titel, quote, f"<i>({_tausender(n)})</i>")
 
@@ -353,7 +354,7 @@ def live_daten():
     zellen = {}
     for spalte, q in quellen.items():
         for slug, bilanz in sorted(q.items()):
-            klasse, titel, wert, nenner = soll_zelle(bilanz, "mcl-wrz", "X: ")
+            klasse, titel, wert, nenner = soll_zelle(bilanz, "mcl-wrz", "X: ", major=spalte == "majors")
             zellen.setdefault(slug, {})[spalte] = [klasse, titel[3:], wert, nenner]
     klasse, titel, wert, nenner = soll_zelle([0, 0, 0], "mcl-wrz", "X: ")
     laufend = _fenster_aus_dateiname(ONLINE_JETZT)

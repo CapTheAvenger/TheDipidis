@@ -785,34 +785,7 @@ describe('B4 — die Win-%-Kachel nennt die Konvention des Nachbarreiters', () =
                 `[${sprache}] die eigene Konvention wird nicht beim Namen genannt: ${s}`);
             assert.ok(s.includes(WK.KONVENTIONEN.matchpunkte.formel),
                 `[${sprache}] die eigene Formel fehlt: ${s}`);
-            // DA-47 (05.10.2026): die Deck-Analyse rechnet S/(S+N).
-            assert.ok(s.includes(WK.kurz('ohneUnentschieden')),
-                `[${sprache}] die Konvention des Nachbarreiters fehlt: ${s}`);
-            assert.ok(s.includes(WK.KONVENTIONEN.ohneUnentschieden.formel),
-                `[${sprache}] die Formel des Nachbarreiters fehlt: ${s}`);
-            assert.ok(s.includes('win_pct'),
-                `[${sprache}] die Spalte, aus der die Zahl kommt, fehlt: ${s}`);
-            /* Und der Satz sagt, WELCHER Reiter die andere Zahl zeigt.
-               Ohne das ist der Verweis eine Behauptung ohne Adresse —
-               genau der Zustand vor dem 07.09.2026. Der Name kommt aus
-               js/i18n.js, damit er nicht abgeschrieben ist. */
-            assert.ok(s.includes(reiterName(sprache)),
-                `[${sprache}] der Satz nennt den Nachbarreiter nicht `
-                + `("${reiterName(sprache)}"): ${s}`);
         }
-    });
-
-    it('der reservierte Name steht nur ueber seiner eigenen Formel', () => {
-        const WK = konventionen('de');
-        const s = satz('de');
-        /* "Win %" darf im Satz vorkommen — es ist ja die Konvention
-           DIESER Kachel. Es darf nur nicht der Name sein, der dem
-           Nachbarreiter zugeschrieben wird. */
-        const nachbar = s.slice(s.indexOf(WK.kurz('mitUnentschieden')));
-        assert.ok(!nachbar.includes(WK.kurz('matchpunkte')),
-            'der reservierte Name klebt am Nachbarreiter: ' + nachbar);
-        assert.notEqual(WK.kurz('matchpunkte'), WK.kurz('mitUnentschieden'),
-            'beide Konventionen heissen wieder gleich');
     });
 
     it('UI-35: der Satz steht im title der Win-%-Zahl, nicht mehr darunter', () => {

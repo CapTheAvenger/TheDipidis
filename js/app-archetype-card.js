@@ -221,8 +221,9 @@
     function vorschauAuswahl(alle, wieViele) {
         if (!Array.isArray(alle) || alle.length <= wieViele) return alle || [];
         const n = (m) => (Number.isFinite(m.games) ? m.games : 0);
-        const gut = alle.filter(m => m.winRate >= 50).slice().sort((a, b) => n(b) - n(a));
-        const schlecht = alle.filter(m => m.winRate < 50).slice().sort((a, b) => n(b) - n(a));
+        const wert = m => (m.ordnung != null ? m.ordnung : m.winRate);
+        const gut = alle.filter(m => wert(m) >= 50).slice().sort((a, b) => n(b) - n(a));
+        const schlecht = alle.filter(m => wert(m) < 50).slice().sort((a, b) => n(b) - n(a));
         const haelfte = Math.floor(wieViele / 2);
         let ausGut = gut.slice(0, haelfte);
         let ausSchlecht = schlecht.slice(0, wieViele - haelfte);
@@ -232,7 +233,7 @@
             if (gut.length > ausGut.length) ausGut = gut.slice(0, ausGut.length + fehlt);
             else ausSchlecht = schlecht.slice(0, ausSchlecht.length + fehlt);
         }
-        return ausGut.concat(ausSchlecht).sort((a, b) => b.winRate - a.winRate);
+        return ausGut.concat(ausSchlecht).sort((a, b) => wert(b) - wert(a));
     }
 
     let _decks = null;          // deck_name -> { share, winRate, count }
@@ -538,10 +539,8 @@
                     // NICHT die Spalte `win_pct` der Datei: die fuehrt
                     // Matchpunkte (3S+U)/3n und ist eine andere Skala.
                     e.winRate = e.partien > 0 ? (e.siege / e.partien) * 100 : null;
-                    // DA-34 (03.10.2026, Entscheidung Hausi): wo Online und
-                    // Major nebeneinanderstehen, gilt S/(S+N).
-                    const _entschieden = e.partien - e.unentschieden;
-                    e.winRateOhneU = _entschieden > 0 ? (e.siege / _entschieden) * 100 : null;
+                    // DA-101 (26.12.2026): gezeigt wird die Zahl von Limitless Labs, Matchpunkte.
+                    e.winRateMp = e.partien > 0 ? (3 * e.siege + e.unentschieden) / (3 * e.partien) * 100 : null;
                     e.remisQuote = e.partien > 0 ? (e.unentschieden / e.partien) * 100 : null;
                     e.day2Quote = e.day1 > 0 ? (e.day2 / e.day1) * 100 : null;
                 }
@@ -636,13 +635,18 @@
             // winRateRoh bleibt fuer den Tooltip erhalten.
             const G = (typeof window !== 'undefined') ? window.DsGlaettung : null;
             const roh = Number(m.win_rate_numeric) || 0;
+            const _b = G ? G.bilanz(m.record) : { siege: 0, niederlagen: 0, unentschieden: 0 };
+            const _n = _b.siege + _b.niederlagen + _b.unentschieden;
+            const mitU = _n > 0 ? _b.siege / _n * 100 : roh;
             const geglaettet = Number.isFinite(Number(m.win_rate_shrunk))
                 ? Number(m.win_rate_shrunk)
                 : (G ? G.ausEintrag(m) : roh);
             return {
                 opponent: m.opponent_deck,
-                winRate: geglaettet,
-                winRateRoh: roh,
+                /* DA-101: gezeigt S/(S+N+U) wie bei Limitless; die geglaettete Quote
+                   ordnet und toent nur, sonst stuende ein 3-0 mit 100 % ganz oben. */
+                winRate: mitU,
+                ordnung: geglaettet,
                 wins: Number.isFinite(parts[0]) ? parts[0] : null,
                 losses: Number.isFinite(parts[1]) ? parts[1] : null,
                 // Die Unentschieden lagen im Register und wurden nirgends
@@ -677,7 +681,6 @@
                    und die Zelle zeigt einen Strich — die Partienzahl
                    steht trotzdem daneben. */
                 majorWr: null,
-                majorWrRoh: null,
                 majorBilanzDa: false,
                 majorSiege: null,
                 majorNiederlagen: null,
@@ -689,7 +692,6 @@
             const e = von ? (von[findKey(von, m.opponent)] || null) : null;
             if (e) {
                 m.majorWr = (e.wr == null) ? null : e.wr;
-                m.majorWrRoh = (e.wrRoh == null) ? null : e.wrRoh;
                 m.majorSiege = (e.siege == null) ? null : e.siege;
                 m.majorNiederlagen = (e.niederlagen == null) ? null : e.niederlagen;
                 m.majorUnentschieden = (e.unentschieden == null) ? null : e.unentschieden;
@@ -697,7 +699,7 @@
                 m.majorAnzahl = e.anzahl;
             }
             return m;
-        }).sort((a, b) => b.winRate - a.winRate);
+        }).sort((a, b) => b.ordnung - a.ordnung);
     }
 
     // ── rendering ───────────────────────────────────────────────────
@@ -1185,21 +1187,15 @@
         function _wrKonventionsSatz(deutsch) {
             var K = (typeof window !== 'undefined') ? window.WinRateKonvention : null;
             if (!K) return '';
-            var mit = K.kurz('ohneUnentschieden');
-            var mp = K.kurz('matchpunkte');
-            var fMit = K.hol('ohneUnentschieden') ? K.hol('ohneUnentschieden').formel : '';
+            var fMit = K.hol('mitUnentschieden') ? K.hol('mitUnentschieden').formel : '';
             var fMp = K.hol('matchpunkte') ? K.hol('matchpunkte').formel : '';
             /* Kein neuer i18n-Schlüssel: js/i18n.js gehört einem anderen
                Arbeitspaket. Zweisprachig inline über getLang(). */
             return deutsch
-                ? ' Konvention beider Spalten: ' + mit + ' (' + fMit + ') — NICHT „' + mp
-                  + '“ (' + fMp + '). Der Reiter „Past Meta“ zeigt aus derselben '
-                  + 'Major-Datei die Spalte win_pct, also ' + mp + '; deshalb steht dort '
-                  + 'für dasselbe Deck eine andere Zahl.'
-                : ' Convention of both columns: ' + mit + ' (' + fMit + ') — NOT \u201c' + mp
-                  + '\u201d (' + fMp + '). The Past Meta tab shows the win_pct column of the '
-                  + 'same major file, i.e. ' + mp + '; that is why the same deck reads '
-                  + 'differently there.';
+                ? ' Online ' + fMit + ', Major wie Limitless Labs ' + fMp
+                  + ' (Win 3 Punkte, Tie 1). Beide Zahlen sind deshalb nicht direkt vergleichbar.'
+                : ' Online ' + fMit + ', Major like Limitless Labs ' + fMp
+                  + ' (win 3 points, tie 1). The two numbers are not directly comparable.';
         }
 
         /* DA-34 (03.10.2026, Tiefenanalyse D-04/F-13; Entscheidung Hausi:
@@ -1208,9 +1204,9 @@
            Major 45,9 — bei 1,7 % gegen 16,2 % Unentschieden. Jedes Top-Deck
            wirkte auf Majors 6–8 Punkte schwaecher. Jetzt kuerzt die Quote
            die Unentschieden heraus; ihr Anteil steht im Hinweis. */
-        const _ohneU = (x) => (x && (x.siege + x.niederlagen) > 0) ? x.siege / (x.siege + x.niederlagen) * 100 : null;
-        const dWr = d ? _ohneU(d) : null;
-        const mWr = (m && m.winRateOhneU != null) ? m.winRateOhneU : null;
+        /* DA-101 (26.12.2026) ersetzt das: je Quelle die Zahl von Limitless. */
+        const dWr = (d && d.partien > 0) ? d.siege / d.partien * 100 : null;
+        const mWr = (m && m.winRateMp != null) ? m.winRateMp : null;
         const dRemis = (d && d.partien > 0) ? d.unentschieden / d.partien * 100 : null;
         const wrDelta = dWr != null ? dWr - 50 : null;
         // Gezeigt, sobald es entschiedene Partien gibt. Wie sicher sie ist, steht daneben.
@@ -1222,7 +1218,7 @@
         const wrKi = (m && m.partien > 0) ? 196 * Math.sqrt(0.25 / m.partien) : null;
         const wrDuenn = !!(m && m.partien > 0 && m.partien < MAJOR_DUENN_PARTIEN);
         const wr = (d && dWr != null)
-            ? tileGeteilt('wr', toneFor(wrDelta), mitQuote(L('arc.wrLabel', '{quote}'), 'ohneUnentschieden'),
+            ? tileGeteilt('wr', toneFor(wrDelta), mitQuote(L('arc.wrLabel', '{quote}'), 'mitUnentschieden'),
                 `${esc(fmt(dWr))} %`,
                 /* UI-17 (27.09.2026, Hausi): die Matchzahl steht NICHT mehr
                    auf der Kachel — „fuer Enduser ohne Erklaerung
@@ -1244,8 +1240,8 @@
                    Unentschieden. Ohne diesen Satz liest sich das als
                    Leistungseinbruch — und das waere falsch. */
                 L('arc.wrTip2', de
-                    ? 'Wins geteilt durch entschiedene Matches (ohne Ties), auf beiden Seiten gleich gerechnet — so sind Online und Major vergleichbar. Online aus {n} Matches, davon {uo} % Ties. {mj}'
-                    : 'Wins divided by decided matches (ties left out), same on both sides — so online and major compare. Online from {n} matches, {uo} % of them ties. {mj}')
+                    ? 'Online wie bei Limitless: Wins durch alle Matches, aus {n} Matches, davon {uo} % Ties. {mj}'
+                    : 'Online like Limitless: wins divided by all matches, from {n} matches, {uo} % of them ties. {mj}')
                     .replace('{n}', fmtGanz(d.partien))
                     .replace('{uo}', fmt(dRemis))
                     .replace('{mj}', (m && m.partien > 0)
@@ -1260,7 +1256,7 @@
                             : 'No in-person matches for this deck in this format yet.'))
                     + _wrKonventionsSatz(de),
                 arrow(wrDelta))
-            : tile('wr', 'tie', mitQuote(L('arc.wrLabel', '{quote}'), 'ohneUnentschieden'), '–',
+            : tile('wr', 'tie', mitQuote(L('arc.wrLabel', '{quote}'), 'mitUnentschieden'), '–',
                 esc(L('arc.noData', de ? 'keine Daten' : 'no data')));
 
         // The conversion file covers fewer decks than the deck list —
@@ -1340,7 +1336,7 @@
                    Hausnamen. */
                 mitQuote(L('arc.convMissingTip', de
                     ? 'Dieses Deck fehlt in der Top-Cut-Datei. Das heißt nicht, dass es nie konvertiert — die {quote} stammt aus einer anderen Quelle.'
-                    : 'This deck is absent from the top-cut file. That does not mean it never converts — the {quote} comes from a different source.'), 'ohneUnentschieden')); // DA-47: die Kachel darueber rechnet S/(S+N)
+                    : 'This deck is absent from the top-cut file. That does not mean it never converts — the {quote} comes from a different source.'), 'mitUnentschieden')); // DA-47: die Kachel darueber rechnet S/(S+N)
         /* DIE VIERTE KACHEL: DAY 2, UND SIE HAT KEINE ONLINE-SEITE.
            Die dritte traegt die Top-8-Quote der Online-Turniere, die
            vierte die Day-2-Quote vom Major. Das ist absichtlich KEIN
@@ -1516,10 +1512,10 @@
            falsch. Dass der Name im ANGEZEIGTEN Text auftaucht, ist eine
            Entscheidung des Betreibers vom 05.09.2026 und gehoert ihm,
            nicht dieser Datei. */
-        // DA-47: die Kachel rechnet S / (S + N) aus wins/losses derselben Datei.
-        const quoteName = (WK && WK.kurz('ohneUnentschieden'))
-            || ((WK && WK.hol('ohneUnentschieden') && WK.hol('ohneUnentschieden').formel)
-                || 'W / (W + L)');
+        // DA-101: die Kachel rechnet S / (S + N + U) wie Limitless.
+        const quoteName = (WK && WK.kurz('mitUnentschieden'))
+            || ((WK && WK.hol('mitUnentschieden') && WK.hol('mitUnentschieden').formel)
+                || 'W / (W + L + T)');
         const online = de
             ? `Share, ${quoteName} und Top-8-Conversion: data/limitless_online_decks.csv und `
               + 'data/online_tournament_top8_decks.csv — Gesamtstand des Online-Metas, '
@@ -1641,7 +1637,7 @@
                 inhalt: '–',
                 titel: mitQuote(L('arc.muMajorOhneBilanz', de
                     ? '{n} Matches vor Ort, aber ohne Bilanz in der Quelle — ohne Wins und Losses lässt sich keine {quote} ({formel}) bilden. Deshalb steht hier ein Strich statt einer geschätzten Zahl.'
-                    : '{n} in-person matches, but the source row carries no record — without wins and losses there is no {quote} ({formel}) to show. Hence the dash instead of an estimate.'), 'ohneUnentschieden')
+                    : '{n} in-person matches, but the source row carries no record — without wins and losses there is no {quote} ({formel}) to show. Hence the dash instead of an estimate.'), 'matchpunkte')
                     .replace('{n}', String(n)) + spiegelSatz,
             };
         }
@@ -1670,8 +1666,8 @@
                 art: 'nur-remis',
                 inhalt: '–',
                 titel: mitQuote(L('arc.muMajorNurRemis', de
-                    ? '{n} Matches vor Ort, alle Ties ({b}). Die {quote} ({formel}) zählt Wins gegen entschiedene Matches — entschieden ist hier keine. Ein Wert stünde für nichts.'
-                    : '{n} in-person matches, all drawn ({b}). The {quote} ({formel}) counts wins against decided matches — none here were decided. A number would stand for nothing.'), 'ohneUnentschieden')
+                    ? '{n} Matches vor Ort, alle Ties ({b}).'
+                    : '{n} in-person matches, all drawn ({b}).'), 'matchpunkte')
                     .replace('{n}', String(n)).replace('{b}', bilanz) + spiegelSatz,
             };
         }
@@ -1680,12 +1676,11 @@
             art: 'quote',
             inhalt: esc(fmt(m.majorWr)) + ' %',
             titel: L('arc.muMajorTip', de
-                ? '{w} aus {n} Matches vor Ort (Bilanz {b}). Dieselbe Rechnung wie die Spalte links: Wins ÷ entschiedene Matches, mit demselben Ausgleich für dünne Matchups. Roh {r} %.'
-                : '{w} from {n} in-person matches (record {b}). Same calculation as the column on the left: wins ÷ decided matches, with the same allowance for thin pairings. Raw {r} %.')
+                ? '{w} aus {n} Matches vor Ort (Bilanz {b}), gerechnet wie Limitless Labs: ein Win zählt 3 Punkte, ein Tie 1.'
+                : '{w} from {n} in-person matches (record {b}), calculated like Limitless Labs: a win counts 3 points, a tie 1.')
                 .replace('{w}', fmt(m.majorWr) + ' %')
                 .replace('{n}', String(n))
-                .replace('{b}', bilanz)
-                .replace('{r}', fmt(m.majorWrRoh)) + spiegelSatz,
+                .replace('{b}', bilanz) + spiegelSatz,
         };
     }
 
@@ -1722,14 +1717,14 @@
         const de = isDe();
         return hatMajor
             ? mitQuote(L('arc.muLegende', de
-                ? 'WR = {quote} ({formel}), geglättet: wenige Matches rücken zur Mitte · M = Matches · W/L/T = Wins / Losses / Ties · Major-WR = dieselbe Rechnung auf Majors, Major-Matches die Matches dahinter'
-                : 'WR = {quote} ({formel}), smoothed: few matches move toward the middle · M = matches · W/L/T = wins / losses / ties · Major-WR = the same calculation at in-person events, Major matches the matches behind it'), 'ohneUnentschieden')
+                ? 'WR = {quote} wie bei Limitless: online {formel}, Major-WR mit 3 Punkten je Win und 1 je Tie · M = Matches · W/L/T = Wins / Losses / Ties'
+                : 'WR = {quote} like Limitless: online {formel}, Major-WR with 3 points per win and 1 per tie · M = matches · W/L/T = wins / losses / ties'), 'mitUnentschieden')
             /* Ohne Praesenzdaten sagt EIN Satz, was zwei leere
                Spalten nicht gesagt haetten: dass es sie gibt und
                dass hier keine anfallen. */
             : mitQuote(L('arc.muLegendeOhneMajor', de
-                ? 'WR = {quote} ({formel}), geglättet: wenige Matches rücken zur Mitte · M = Matches · W/L/T = Wins / Losses / Ties. Majors sind hier nicht dabei — für dieses Deck liegen in diesem Format keine vor.'
-                : 'WR = {quote} ({formel}), smoothed: few matches move toward the middle · M = matches · W/L/T = wins / losses / ties. In-person events are not included — there are none for this deck in this format.'), 'ohneUnentschieden');
+                ? 'WR = {quote} wie bei Limitless ({formel}) · M = Matches · W/L/T = Wins / Losses / Ties. Majors sind hier nicht dabei — für dieses Deck liegen in diesem Format keine vor.'
+                : 'WR = {quote} like Limitless ({formel}) · M = matches · W/L/T = wins / losses / ties. In-person events are not included — there are none for this deck in this format.'), 'mitUnentschieden');
     }
 
     function legendeHtml(hatMajor, variante) {
@@ -1781,7 +1776,7 @@
            Paarungen, die schlechtesten oben — dort sucht man, wogegen das
            eigene Deck verliert. Die Tier-Karte bleibt beste-zuerst. */
         const rows = (opts && opts.schlechtesteOben)
-            ? all.slice().sort((a, b) => a.winRate - b.winRate)
+            ? all.slice().sort((a, b) => a.ordnung - b.ordnung)
             : ((preview && all.length > preview) ? vorschauAuswahl(all, preview) : all);
         /* ── Eine Spalte ohne Zahlen ist keine Spalte ────────────────
          *
@@ -1809,17 +1804,16 @@
            Deck. Die Frage gilt dem DECK, also `all`. */
         const hatMajor = all.some(m => m.majorWr != null || m.majorAnzahl != null);
         const body = rows.map(m => {
-            const shade = shadeFor(m.winRate - 50, m.thin);
-            const bar = barFor(m.winRate - 50);
+            const shade = shadeFor(m.ordnung - 50, m.thin);
+            const bar = barFor(m.ordnung - 50);
             return `<tr>
                     <td class="arc-mu-opp">${esc(m.opponent)}</td>
                     <td class="arc-mu-wr ${shade} ${bar.cls}" style="--arc-bar:${
                         fmt(bar.pct, 1).replace(',', '.')}%" title="${esc(
-                        (de ? 'Geglättet aus ' : 'Smoothed from ')
+                        (de ? 'Bilanz ' : 'Record ')
                         + (m.wins == null ? '?' : m.wins) + '–' + (m.losses == null ? '?' : m.losses)
                         + '–' + (m.ties == null ? '?' : m.ties)
-                        + (de ? ' (roh ' : ' (raw ') + fmt(m.winRateRoh) + ' %'
-                        + (de ? '; Ties zählen nicht mit)' : '; ties are left out)'))
+                        + (de ? ', Ties zählen als Match mit' : ', ties count as a match'))
                     }">${esc(fmt(m.winRate))} %</td>
                     <td class="arc-mu-n${m.thin ? ' arc-mu-n-low' : ''}">${m.games}</td>
                     <td class="arc-mu-w">${m.wins == null ? '–' : m.wins}</td>
@@ -1886,8 +1880,8 @@
                              solange der Hinweis den vollen Namen UND die
                              Formel nennt. quotenHinweis() setzt beides
                              zusammen; ohne ihn waere „WR" ein Hausname. -->
-                        <th title="${esc(quotenHinweis('ohneUnentschieden') + (de ? ' · geglättet: wenige Matches rücken zur Mitte' : ' · smoothed: few matches move toward the middle'))}"
-                            data-quote-konvention="ohneUnentschieden">${esc(L('arc.colWinRate', 'WR'))}</th>
+                        <th title="${esc(quotenHinweis('mitUnentschieden') + (de ? ' · Reihenfolge: wenige Matches rücken zur Mitte' : ' · order: few matches move toward the middle'))}"
+                            data-quote-konvention="mitUnentschieden">${esc(L('arc.colWinRate', 'WR'))}</th>
                         <th title="${esc(L('arc.colGames', de ? 'gespielte Matches' : 'matches played'))}">${
                             esc(L('arc.colGamesKurz', 'M'))}</th>
                         <th title="${esc(de ? 'gewonnene Matches' : 'matches won')}">W</th>
@@ -1900,8 +1894,8 @@
                              Bruch mitten in einer dreispaltigen Bilanz. Die
                              Szene sagt ohnehin Tie. -->
                         <th title="${esc(mitQuote(de
-                            ? 'Ties — sie zählen in der {quote} ({formel}) dieser Tabelle nicht mit'
-                            : 'ties — they do not count in this table\'s {quote} ({formel})', 'ohneUnentschieden'))}">T</th>
+                            ? 'Ties — sie zählen in der {quote} ({formel}) als Match mit'
+                            : 'ties — they count as a match in the {quote} ({formel})', 'mitUnentschieden'))}">T</th>
                         <!-- DIE PRAESENZSPALTE HEISST JETZT AUCH WR, WEIL SIE
                              DASSELBE RECHNET. Bis zum 03.09.2026 hiess sie
                              "Major-P": sie zeigte die Matchpunktquote
@@ -1924,10 +1918,8 @@
                              "Major-Matches" statt "Major-M": ausgeschrieben,
                              wo Platz ist. WR bleibt abgekuerzt, weil es in
                              der Szene der stehende Begriff ist. -->
-                        ${!hatMajor ? '' : `                        <th title="${esc(quotenHinweis('ohneUnentschieden') + '  ' + L('arc.colMajorTip', de
-                            ? 'Majors: Wins ÷ entschiedene Matches (Ties bleiben außen vor) — dieselbe Rechnung und dieselbe Glättung wie die WR-Spalte links, nur auf den Majors statt online.'
-                            : 'In-person events: wins ÷ decided matches (ties left out) — the same calculation and the same smoothing as the WR column on the left, just measured at in-person events instead of online.'))}"
-                            data-quote-konvention="ohneUnentschieden">${
+                        ${!hatMajor ? '' : `                        <th title="${esc(quotenHinweis('matchpunkte'))}"
+                            data-quote-konvention="matchpunkte">${
                             esc(L('arc.colMajor', 'Major-WR') + majorMuFremd())}</th>
                         <th title="${esc(L('arc.colMajorN', de
                             ? 'Matches vor Ort dieses Matchups'
@@ -2262,10 +2254,8 @@
             name,
             share:   d ? d.share : NaN,
             /* DA-47 (05.10.2026, Hausi: „Rechnung angleichen"): das Bild
-               zeigt dieselbe Zahl wie die Kachel, S / (S + N) aus wins und
-               losses derselben Zeile — nicht win_rate_numeric (S/(S+N+U)). */
-            winRate: (d && (d.siege + d.niederlagen) > 0)
-                ? (d.siege / (d.siege + d.niederlagen)) * 100 : NaN,
+               zeigt dieselbe Zahl wie die Kachel, seit DA-101 S/(S+N+U) wie Limitless. */
+            winRate: (d && d.partien > 0) ? (d.siege / d.partien) * 100 : NaN,
             count:   d ? d.count : NaN,
             /* Die Online-Partien. Die Kachel auf der Seite zeigt sie
                seit dem 02.09.2026 neben der Quote; das Bild trug sie
@@ -2292,7 +2282,7 @@
                online UND Major, das Bild daneben nur die drei alten Zahlen.
                Und das Bild ist die Fassung, die die Seite VERLAESST. */
             majorShare:    m ? m.share : NaN,
-            majorWinRate:  m && m.winRate != null ? m.winRate : NaN,
+            majorWinRate:  m && m.winRateMp != null ? m.winRateMp : NaN,
             majorPartien:  m ? m.partien : NaN,
             majorAntritte: m ? m.antritte : NaN,
             majorRemis:    m && m.remisQuote != null ? m.remisQuote : NaN,
@@ -2388,12 +2378,12 @@
             return {
                 opponent: gegner,
                 winRate: e.wr == null ? null : e.wr,
-                winRateRoh: e.wrRoh == null ? null : e.wrRoh,
+                ordnung: e.wrFarbe == null ? null : e.wrFarbe,
                 wins: e.siege, losses: e.niederlagen, ties: e.unentschieden,
                 games: e.anzahl,
                 thin: !(e.anzahl >= THIN_GAMES),
             };
-        }).sort((a, b) => (b.winRate == null ? -1 : b.winRate) - (a.winRate == null ? -1 : a.winRate));
+        }).sort((a, b) => (b.ordnung == null ? -1 : b.ordnung) - (a.ordnung == null ? -1 : a.ordnung));
     }
     window.getArchetypeMajorMatchups = function (name) {
         return load().then(() => majorMatchupsFor(name));

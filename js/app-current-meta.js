@@ -154,8 +154,11 @@
                 const wr = (hatBilanz && entschieden > 0 && G && typeof G.quote === 'function')
                     ? G.quote(siege, niederlagen)
                     : (hatBilanz && entschieden > 0 ? (siege / entschieden) * 100 : null);
-                const wrRoh = (hatBilanz && entschieden > 0)
-                    ? (siege / entschieden) * 100 : null;
+                /* DA-101 (26.12.2026): gezeigt wird die Zahl von Limitless Labs, Matchpunkte.
+                   `wrFarbe` (S/(S+N), geglaettet) traegt nur die Faerbung: bei 15 % Ties
+                   laege sonst jede ausgeglichene Paarung im Roten. */
+                const gesamt = hatBilanz ? siege + niederlagen + (unentschieden || 0) : 0;
+                const wrMp = gesamt > 0 ? (3 * siege + (unentschieden || 0)) / (3 * gesamt) * 100 : null;
                 if (!reg[a]) reg[a] = {};
                 /* DREI ZUSTAENDE, NICHT ZWEI (03.09.2026, live gefunden).
                    25 der 769 Paarungen stehen auf 0-0-1: eine einzige
@@ -167,7 +170,7 @@
                    unterscheidet die beiden Faelle, damit die
                    Oberflaeche sagen kann, welcher vorliegt. */
                 reg[a][b] = { anzahl, punkte, siege, niederlagen, unentschieden,
-                              wr, wrRoh, bilanzDa: hatBilanz };
+                              wr: wrMp, wrFarbe: wr, bilanzDa: hatBilanz };
             }
             return reg;
         }
@@ -300,9 +303,10 @@
         function heatmapFarbWert(quelle, onlineWr, mj) {
             if (quelle !== 'major') return Number.isFinite(onlineWr) ? onlineWr : null;
             const grenze = (typeof window.CONV_MIN_N === 'number') ? window.CONV_MIN_N : 20;
-            if (!mj || mj.wr == null || !Number.isFinite(Number(mj.wr))) return null;
+            const farbe = mj ? (mj.wrFarbe !== undefined ? mj.wrFarbe : mj.wr) : null;
+            if (farbe == null || !Number.isFinite(Number(farbe))) return null;
             if (!(mj.anzahl >= grenze)) return null;
-            return Number(mj.wr);
+            return Number(farbe);
         }
         window.setzeHeatmapFarbe = setzeHeatmapFarbe;
 
@@ -739,16 +743,19 @@
                             // js/matchup-glaettung.js haelt die Formel, der
                             // Rohwert steht weiter im Tooltip.
                             const _G = window.DsGlaettung;
-                            const winRateRoh = winRate;
+                            // DA-101: gezeigt S/(S+N+U) wie bei Limitless, gefaerbt nach der geglaetteten.
+                            const _alle = parsedWins + parsedLosses + parsedDraws;
+                            let wrFarbe = winRate;
                             if (_G) {
-                                winRate = Number.isFinite(Number(cellData.win_rate_shrunk))
+                                wrFarbe = Number.isFinite(Number(cellData.win_rate_shrunk))
                                     ? Number(cellData.win_rate_shrunk)
                                     : _G.quote(parsedWins, parsedLosses);
                             }
+                            if (_alle > 0) winRate = parsedWins / _alle * 100;
                             let bgColor, textColor;
                             const mjF = (majorLookup.get(normalizeName(rowDeck)) || new Map())
                                 .get(normalizedColDeckMap.get(colDeck));
-                            const fw = heatmapFarbWert(farbQuelle, winRate, mjF);
+                            const fw = heatmapFarbWert(farbQuelle, wrFarbe, mjF);
                             
                             // Blau <-> Rot mit grauem Nullpunkt, nicht Gruen <-> Rot.
                             //
@@ -790,7 +797,7 @@
                             // unbenannt). Gemessen am 21.08.2026 in 423 von 1546
                             // Zellen (27 %) ist W+L != total_games. Mit U aufgeführt
                             // summieren sich die genannten Zahlen sichtbar auf.
-                            const tooltip = `${parsedWins}W - ${parsedLosses}L - ${parsedDraws}U (${totalGames} ${t('heatmap.games')}) · ${t('heatmap.raw')} ${winRateRoh.toLocaleString((typeof getLang === 'function' && getLang() === 'en') ? 'en-US' : 'de-DE', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} %`;  // UI-116: Dezimalkomma
+                            const tooltip = `${parsedWins}W - ${parsedLosses}L - ${parsedDraws}U (${totalGames} ${t('heatmap.games')})`;
                             const safeRow = escapeHtmlAttr(escapeJsStr(rowDeck));
                             // Inline sample-size below the WR. Cells with n<10 get a
                             // muted "low" tag so users can see at a glance which numbers
@@ -864,7 +871,7 @@
                                 + `<span class="heatmap-zelle-quelle">${t('heatmap.onlineLabel')}</span>`
                                 + `<span class="heatmap-zelle-quelle">${t('heatmap.majorLabel')}</span>`
                                 + `<span class="heatmap-zelle-strich"></span>`
-                                + `<span class="heatmap-zelle-kennzahl" title="${escAttr(heatmapQuotenHinweis('ohneUnentschieden'))}" data-quote-konvention="ohneUnentschieden">${t('heatmap.wrLabel')}</span>`
+                                + `<span class="heatmap-zelle-kennzahl" title="${escAttr(heatmapQuotenHinweis('mitUnentschieden'))}" data-quote-konvention="mitUnentschieden">${t('heatmap.wrLabel')}</span>`
                                 + `<span class="heatmap-zelle-wr">${
                                     (typeof window.formatPercent === 'function')
                                         ? window.formatPercent(winRate) : winRate.toFixed(1) + ' %'}</span>`
@@ -988,14 +995,14 @@
                             if (typeof window === 'undefined' || !window.DsAbschnittInfo) return '';
                             window.DsAbschnittInfo.melde('heatmap', {
                                 titel: t('heatmap.title') || 'Matchups',
-                                html: '<p>' + heatmapMitQuote(t('heatmap.desc'), 'ohneUnentschieden') + '</p>'
+                                html: '<p>' + heatmapMitQuote(t('heatmap.desc'), 'mitUnentschieden') + '</p>'
                                     + '<dl class="heatmap-legende">'
                                     + '<dt>' + t('heatmap.wrLabel') + '</dt><dd>'
-                                    + heatmapMitQuote(t('heatmap.legendeWr'), 'ohneUnentschieden') + '</dd>'
+                                    + heatmapMitQuote(t('heatmap.legendeWr'), 'mitUnentschieden') + '</dd>'
                                     + '<dt>' + t('heatmap.gamesShort') + '</dt><dd>' + t('heatmap.legendeM') + '</dd>'
                                     + '<dt>' + t('heatmap.onlineLabel') + '</dt><dd>' + t('heatmap.legendeOnline') + '</dd>'
                                     + '<dt>' + t('heatmap.majorLabel') + '</dt><dd>'
-                                    + heatmapMitQuote(t('heatmap.legendeMajor'), 'ohneUnentschieden') + '</dd>'
+                                    + heatmapMitQuote(t('heatmap.legendeMajor'), 'matchpunkte') + '</dd>'
                                     + '<dt><i>' + t('heatmap.legendeKursivKurz') + '</i></dt><dd>'
                                     + t('heatmap.legendeKursiv') + '</dd>'
                                     + '</dl>'
@@ -1053,7 +1060,7 @@
                                     <span class="heatmap-key heatmap-key-fav"></span> ${t('heatmap.favorable')} (≥ 55 %),
                                     <span class="heatmap-key heatmap-key-even"></span> ${t('heatmap.even')} (45,1–54,9 %),${/* UI-86 (03.10.2026, Tiefenanalyse F-09): 45 stand in zwei Stufen; die Zelle rechnet <= 45 als schlecht. */ ''}
                                     <span class="heatmap-key heatmap-key-unfav"></span> ${t('heatmap.unfavorable')} (≤ 45 %)
-                                    <span class="heatmap-kuerzel"><b title="${escAttr(heatmapQuotenHinweis('ohneUnentschieden'))}" data-quote-konvention="ohneUnentschieden">${t('heatmap.wrLabel')}</b> ${heatmapMitQuote(t('heatmap.legendeWr'), 'ohneUnentschieden')} · <b>${t('heatmap.gamesShort')}</b> ${t('heatmap.legendeM')}</span>
+                                    <span class="heatmap-kuerzel"><b title="${escAttr(heatmapQuotenHinweis('mitUnentschieden'))}" data-quote-konvention="mitUnentschieden">${t('heatmap.wrLabel')}</b> ${heatmapMitQuote(t('heatmap.legendeWr'), 'mitUnentschieden')} · <b>${t('heatmap.gamesShort')}</b> ${t('heatmap.legendeM')}</span>
                                 </p>
                                 ${searchControlsHtml}
                                 <p class="heatmap-hint">

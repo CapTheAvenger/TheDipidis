@@ -259,102 +259,87 @@ function onUserSignedOut() {
 // ---------------------------------------------------------------------------
 
 // ── Deferred migration: fix broken "intl:" card IDs once card DB is ready ──
-function _runIntlIdMigration(userId) {
-  if (!window.userCollection) return;
-  var brokenIds = [];
-  window.userCollection.forEach(function(id) { if (id.startsWith('intl:')) brokenIds.push(id); });
-  if (brokenIds.length === 0) return;
+/* Welche Karte meint eine alte intl:-Kennung? null, wenn es mehr als eine sein kann. */
+function _intlKarte(brokenId) {
+  var db = window.allCardsDatabase, idx = window.cardIndexBySetNumber, teile = brokenId.substring(5).split('|');
+  function druck(set, nr) {
+    var S = String(set).toUpperCase(), n = String(nr);
+    return (idx instanceof Map && (idx.get(S + '-' + n) || idx.get(S + '-' + (n.replace(/^0+/, '') || '0'))))
+      || db.find(function(c) { return String(c.set || '').toUpperCase() === S && String(c.number) === n; }) || null;
+  }
+  // „intl:Dreepy|TWM|128“
+  if (teile.length === 3) return druck(teile[1], teile[2]);
+  // „intl:PRE-116“ oder eine Druckgruppe „intl:PAL-185|PAF-80“ (dieselbe Karte, der erste bekannte Druck)
+  for (var i = 0; i < teile.length; i++) {
+    var m = teile[i].match(/^([A-Z0-9]+)-([A-Z]*\d+[A-Z]*)$/i), k = m && druck(m[1], m[2]);
+    if (k) return k;
+  }
+  if (teile.length > 1) return null;
+  // „intl:max rod“: nur der Name. Bei Pokémon heissen verschiedene Karten gleich — dann wird nicht geraten.
+  var name = teile[0].toLowerCase().trim();
+  var treffer = db.filter(function(c) { return String(c.name || c.name_en || '').trim().toLowerCase() === name; });
+  if (treffer.length > 1 && treffer.some(function(c) { return /\b(basic|stage [12]|vmax|vstar|pok[eé]mon)\b/i.test(c.type || c.supertype || '') && !/energy/i.test(c.type || ''); })) return null;
+  return treffer[0] || null;
+}
 
+function _runIntlIdMigration(userId) {
+  if (!window.userCollection) return Promise.resolve();
   if (!Array.isArray(window.allCardsDatabase) || window.allCardsDatabase.length === 0) {
     console.warn('[Collection] intl: migration – allCardsDatabase not loaded, aborting');
-    return;
+    return Promise.resolve();
   }
-
-  console.log('[Collection] Migrating', brokenIds.length, 'broken intl: card IDs…');
-
-  // Build a name-lookup map (lowercase name → card) for "intl:cardname" entries
-  var nameMap = {};
-  window.allCardsDatabase.forEach(function(c) {
-    var n = String(c.name || c.name_en || '').trim().toLowerCase();
-    if (n && !nameMap[n]) nameMap[n] = c; // first match wins (usually latest set)
+  var ziel = {};
+  window.userCollection.forEach(function(id) {
+    if (!id.startsWith('intl:')) return;
+    var card = _intlKarte(id);
+    if (card) ziel[id] = (card.name || card.name_en || '') + '|' + (card.set || '') + '|' + (card.number || '');
+    else console.warn('[Collection] Cannot resolve:', id);
   });
+  var alte = Object.keys(ziel);
+  if (!alte.length) return Promise.resolve();
 
-  var idx = window.cardIndexBySetNumber; // Map for "intl:SET-NUM" entries
-  var felder = [];   // FieldPath, Wert, FieldPath, Wert … — Kennungen mit Punkt („Mr. Mime“) bleiben heil
-  var dazu = {};
-  var migratedCount = 0;
-
-  brokenIds.forEach(function(brokenId) {
-    var raw = brokenId.substring(5); // strip "intl:"
-    var card = null;
-
-    // Format A: "intl:SET-NUM" (e.g. intl:PRE-116)
-    var setNumMatch = raw.match(/^([A-Z0-9]+)-(\d+)$/i);
-    if (setNumMatch) {
-      var setCode = setNumMatch[1].toUpperCase();
-      var number = setNumMatch[2];
-      if (idx instanceof Map && idx.size > 0) {
-        card = idx.get(setCode + '-' + number)
-          || idx.get(setCode + '-' + (number.replace(/^0+/, '') || '0'));
-      }
-      if (!card) {
-        card = window.allCardsDatabase.find(function(c) {
-          return String(c.set || '').toUpperCase() === setCode && String(c.number) === number;
+  /* DA-104, Abnahme 26.12.2026: der Umzug laeuft als Transaktion auf dem SERVERSTAND. Vorher schrieb jedes
+     Geraet sein eigenes increment — zwei Tabs gleichzeitig machten aus drei Karten sechs. Umgezogen wird nur,
+     was dort noch unter der alten Kennung steht, und erst nach dem Zusammenfalten der Zaehler (Namen mit Punkt). */
+  var ref = window.db.collection('users').doc(userId);
+  var FP = firebase.firestore.FieldPath, WEG = firebase.firestore.FieldValue.delete();
+  return Promise.resolve(window._zaehlerGefaltet).then(function() {
+    return window.db.runTransaction(function(tx) {
+      return tx.get(ref).then(function(doc) {
+        var d = (doc.exists && doc.data()) || {};
+        var liste = new Set(Array.isArray(d.collection) ? d.collection : []), z = d.collectionCounts || {};
+        // Noch verschachtelt (Zusammenfalten fehlgeschlagen): der Bestand waere nicht lesbar — naechstes Laden.
+        if (Object.keys(z).some(function(k) { return z[k] && typeof z[k] === 'object'; })) return { neu: {}, fertig: {} };
+        var neu = {}, felder = [], fertig = {};
+        alte.forEach(function(alt) {
+          if (!liste.has(alt) && !(alt in z)) return;
+          var id = ziel[alt];
+          if (!(id in neu)) neu[id] = parseInt(z[id], 10) || (liste.has(id) ? 1 : 0);
+          neu[id] += parseInt(z[alt], 10) || 1;
+          liste.delete(alt); liste.add(id);
+          if (alt in z) felder.push(new FP('collectionCounts', alt), WEG);
+          fertig[alt] = id;
         });
-      }
-    }
-
-    // Format B: "intl:cardname" (e.g. intl:max rod)
-    if (!card) {
-      var nameLower = raw.toLowerCase().trim();
-      card = nameMap[nameLower];
-      // Also try with " ex" suffix variations
-      if (!card && !nameLower.endsWith(' ex')) {
-        card = nameMap[nameLower + ' ex'];
-      }
-    }
-
-    if (!card) {
-      console.warn('[Collection] Cannot resolve:', brokenId);
-      return;
-    }
-
-    var correctId = (card.name || card.name_en || '') + '|' + (card.set || '') + '|' + (card.number || '');
-    var qty = window.userCollectionCounts ? (window.userCollectionCounts.get(brokenId) || 1) : 1;
-    // FE-91: die Sammlung hat keine Playset-Grenze mehr — beim Umziehen nichts kappen.
-
-    console.log('[Collection] Migrating:', brokenId, '→', correctId);
-
-    // In-memory fix
-    window.userCollection.delete(brokenId);
-    if (window.userCollectionCounts) window.userCollectionCounts.delete(brokenId);
-    window.userCollection.add(correctId);
-    // DA-93 (26.12.2026): dazuzaehlen, nie setzen. Lag die Karte unter der richtigen
-    // Kennung schon in der Sammlung, ueberschrieb der Umzug ihren Bestand.
-    if (window.userCollectionCounts) window.userCollectionCounts.set(correctId, (window.userCollectionCounts.get(correctId) || 0) + qty);
-    dazu[correctId] = (dazu[correctId] || 0) + qty;
-
-    // Umzug und Loeschen in EINEM Schreibvorgang: bricht er ab, ist nichts doppelt.
-    felder.push(new firebase.firestore.FieldPath('collectionCounts', brokenId), firebase.firestore.FieldValue.delete());
-    migratedCount++;
-  });
-
-  if (migratedCount > 0) {
-    felder.push('collection', Array.from(window.userCollection));
-    Object.keys(dazu).forEach(function(id) {
-      felder.push(new firebase.firestore.FieldPath('collectionCounts', id), firebase.firestore.FieldValue.increment(dazu[id]));
+        if (!Object.keys(fertig).length) return { neu: {}, fertig: {} };
+        felder.push('collection', Array.from(liste));
+        Object.keys(neu).forEach(function(id) { felder.push(new FP('collectionCounts', id), neu[id]); });
+        tx.update.apply(tx, [ref].concat(felder));
+        return { neu: neu, fertig: fertig };
+      });
     });
-    var docRef = window.db.collection('users').doc(userId);
-    docRef.update.apply(docRef, felder).then(function() {
-      console.log('[Collection] Migrated', migratedCount, 'broken intl: IDs');
-      if (typeof updateCollectionUI === 'function') updateCollectionUI();
-    }).catch(function(err) {
-      console.warn('[Collection] intl: migration write failed:', err);
+  }).then(function(erg) {
+    // Erst was der Server angenommen hat, steht auch auf der Seite unter der neuen Kennung.
+    Object.keys(erg.fertig).forEach(function(alt) {
+      window.userCollection.delete(alt);
+      window.userCollection.add(erg.fertig[alt]);
+      if (window.userCollectionCounts) window.userCollectionCounts.delete(alt);
     });
-
-    // Immediately refresh UI with corrected in-memory data
+    Object.keys(erg.neu).forEach(function(id) { if (window.userCollectionCounts) window.userCollectionCounts.set(id, erg.neu[id]); });
+    console.log('[Collection] Migrated', Object.keys(erg.fertig).length, 'intl: IDs');
     if (typeof updateCollectionUI === 'function') updateCollectionUI();
-  }
+  }).catch(function(err) {
+    console.warn('[Collection] intl: migration write failed:', err);
+  });
 }
 
 function _scheduleIntlIdMigration(userId) {
@@ -481,7 +466,7 @@ async function loadUserData(userId) {
       }
 
       // Collection
-      const rawCollection = Array.isArray(data.collection) ? data.collection.filter(v => typeof v === 'string' && v.includes('|')) : [];
+      const rawCollection = Array.isArray(data.collection) ? data.collection.filter(v => typeof v === 'string' && (v.includes('|') || v.startsWith('intl:'))) : []; // DA-104: alte „intl:“-Kennungen muessen den Umzug erreichen
       const counts = flattenCountsObject(data.collectionCounts || {});
 
       // Recover counts stored as top-level dotted fields (legacy bug:
@@ -555,7 +540,6 @@ async function loadUserData(userId) {
       // ── Migrate broken "intl:SET-NUM|SET-NUM" card IDs to "Name|SET|NUMBER" ──
       // (Meta Binder + button used internal familyKey instead of proper cardId)
       // Must run AFTER card DB is loaded so we can resolve names.
-      _scheduleIntlIdMigration(userId);
 
       if (typeof updateCollectionUI === 'function') updateCollectionUI();
       // UI-165: Bestandspillen der schon gezeichneten Kartendatenbank nachziehen
@@ -615,7 +599,8 @@ async function loadUserData(userId) {
       // One-time collapse of nested count keys (card names containing a '.').
       // Runs after all three lists are read, so a failure cannot interrupt the
       // load; it only ever touches documents that actually carry nesting.
-      collapseNestedCounts('collectionCounts', data.collectionCounts);
+      window._zaehlerGefaltet = collapseNestedCounts('collectionCounts', data.collectionCounts);
+      _scheduleIntlIdMigration(userId);
       collapseNestedCounts('wishlistCounts', data.wishlistCounts);
       collapseNestedCounts('tradelistCounts', data.tradelistCounts);
 

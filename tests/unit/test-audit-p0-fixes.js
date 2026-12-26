@@ -240,7 +240,7 @@ pruefe('Journal: zeigt bei 0 Spielen "—" statt "0 %"', () => {
     // DA-47 (05.10.2026): die Quote kommt aus bjQuoteText, das ohne Sieg
     // und Niederlage einen Strich liefert (ausgefuehrt in
     // test-da47-journal-quote.js).
-    assert.ok(/const winRateLabel = bjQuoteText\(totalW, totalL\)/.test(bj)
+    assert.ok(/const winRateLabel = bjQuoteText\(totalW, totalL, totalT\)/.test(bj)
         && /return q == null \? '\\u2014'/.test(bj),
         '0/0 wird weiterhin als 0 % dargestellt');
 });

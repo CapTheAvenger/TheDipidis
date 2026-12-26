@@ -866,8 +866,11 @@
   let _geladeneMetas = new Set();
   async function ladeFormat(metaKey) {
     const key = String(metaKey || '').trim().toUpperCase();
-    await _loadAll();
-    if (!key) return new Map();
+    if (!key) { await _loadAll(); return new Map(); }
+    /* DA-104 (26.12.2026): ein altes Format laedt nur seine eigenen Auszuege. Feldgroessen und
+       ACE SPECs braucht es, die Listen des laufenden Formats (bis 6 MB) nicht. */
+    if (!_allRows && !_loadPromise && !_istLaufendes(key)) await _beiwerk();
+    else await _loadAll();
     if (_geladeneMetas.has(key)) {
       const nur = new Map();
       for (const [a, l] of _byArchetype) {
@@ -891,20 +894,32 @@
     return _formatBestaende.get(key);
   }
 
+  /** Das laufende Format laut data/format_window.json; ohne die Datei gilt jedes als laufend (dann wird wie bisher alles geladen). */
+  function _istLaufendes(key) {
+    const fw = (typeof window !== 'undefined') ? window._formatWindow : null;
+    if (!fw || !fw.oldest_legal_set || !fw.current_set) return true;
+    return key === String(fw.oldest_legal_set + '-' + fw.current_set).toUpperCase();
+  }
+  let _beiwerkLauf = null;
+  function _beiwerk() {
+    if (!_beiwerkLauf) {
+      _beiwerkLauf = Promise.all([_loadTournamentSizes(), _loadAceSpecNames()]).then(([labsGroessen, aceSpecs]) => {
+        _tournamentSizes = (labsGroessen && labsGroessen.sizes) || new Map();
+        _archetypPiloten = (labsGroessen && labsGroessen.piloten) || new Map();
+        _archetypBruecke = (labsGroessen && labsGroessen.bruecke) || new Map();
+        _aceSpecNames    = aceSpecs;
+      });
+      _beiwerkLauf.catch(() => { _beiwerkLauf = null; });
+    }
+    return _beiwerkLauf;
+  }
+
   async function _loadAll() {
     if (_allRows) return;
     if (_loadPromise) return _loadPromise;
     _loadPromise = (async () => {
-      const [rows, labsGroessen, aceSpecs] = await Promise.all([
-        _loadRows(),
-        _loadTournamentSizes(),
-        _loadAceSpecNames(),
-      ]);
+      const [rows] = await Promise.all([_loadRows(), _beiwerk()]);
       _allRows         = rows;
-      _tournamentSizes = (labsGroessen && labsGroessen.sizes) || new Map();
-      _archetypPiloten = (labsGroessen && labsGroessen.piloten) || new Map();
-      _archetypBruecke = (labsGroessen && labsGroessen.bruecke) || new Map();
-      _aceSpecNames    = aceSpecs;
 
       const g = _gruppiere(rows);
       _byArchetype = g.byArchetype;

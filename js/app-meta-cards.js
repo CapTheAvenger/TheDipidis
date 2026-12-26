@@ -32,11 +32,8 @@
  * (data/limitless_online_decks_comparison.html:143, ausserhalb dieser
  * Datei) und keine Beschriftung. Er bleibt so stehen, sonst findet die
  * Kachel ihren eigenen Absatz nicht mehr. */
-/* DA-47 (05.10.2026, Hausi: „Rechnung angleichen"): die Kachel rechnet
-   jetzt S / (S + N) aus wins/losses von data/limitless_online_decks.csv —
-   dieselbe Zahl wie Tier-Liste und Deck-Analyse. new_winrate der
-   Vergleichsdatei (S/(S+N+U)) wird nur noch fuer die Auswahl gelesen. */
-const _MC_KARTEN_KONVENTION = 'ohneUnentschieden';
+/* DA-101 (26.12.2026): S / (S + N + U) wie Limitless, Tier-Liste und Deck-Analyse. */
+const _MC_KARTEN_KONVENTION = 'mitUnentschieden';
 
 function _mcKartenQuotenFormel(id) {
     const K = (typeof window !== 'undefined') ? window.WinRateKonvention : null;
@@ -1739,9 +1736,9 @@ function _mcKartenQuotenHinweis(id) {
                             if (/^win\s*rate$/i.test(winRateText)) {
                                 ths[1].textContent = 'WR';
                                 ths[1].setAttribute('title',
-                                    _mcKartenQuotenHinweis('ohneUnentschieden'));
+                                    _mcKartenQuotenHinweis('mitUnentschieden'));
                                 ths[1].setAttribute('data-quote-konvention',
-                                    'ohneUnentschieden');
+                                    'mitUnentschieden');
                             }
                         }
                     }
@@ -1928,8 +1925,8 @@ function _mcKartenQuotenHinweis(id) {
                     const _rohe = await loadCSV('limitless_online_decks.csv');
                     (_rohe || []).forEach(r => {
                         const k = String(r.deck_name || '').trim();
-                        const sg = parseInt(r.wins, 10) || 0, nl = parseInt(r.losses, 10) || 0;
-                        if (k && (sg + nl) > 0) _bilanz[k] = (sg / (sg + nl)) * 100;
+                        const sg = parseInt(r.wins, 10) || 0, nl = parseInt(r.losses, 10) || 0, ue = parseInt(r.ties, 10) || 0;
+                        if (k && (sg + nl) > 0) _bilanz[k] = (sg / (sg + nl + ue)) * 100;
                     });
                 } catch (_e) { /* ohne Bilanz keine Quote — die Zeile bleibt leer */ }
                 const decksByWinRate = csvData

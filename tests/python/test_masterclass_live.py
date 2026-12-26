@@ -39,7 +39,7 @@ LISTEN = {"gruppe", "max_plaetze", "leer_hinweis", "mindest_spieler", "listen"}
 ZAHL = r"[\d.]+"
 SCHABLONEN = [
     # Sprechblasen der Zellen (soll_zelle)
-    re.compile(r"^\d+,\d % Win % nach Matchpunkten, aus " + ZAHL + r" Matches, Bilanz \d+–\d+–\d+ \(W–L–T\)$"),
+    re.compile(r"^\d+,\d % Win Rate \((?:Tie zählt ein Drittel|Ties zählen als Match)\), aus " + ZAHL + r" Matches, Bilanz \d+–\d+–\d+ \(W–L–T\)$"),
     re.compile(r"^Bilanz \d+–\d+–\d+ \(W–L–T\) aus " + ZAHL + r" Matches\. Unter \d+ Matches steht hier keine Quote — "
                r"ein einzelnes Match verschiebt sie um \d+\.\d Punkte\.$"),
     re.compile(r"^keine Matches in den Daten$"),

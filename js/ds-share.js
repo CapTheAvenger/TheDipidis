@@ -43,9 +43,8 @@
        EIN BILD HAT KEINE SPRECHBLASE. Was auf der Leinwand steht, ist
        alles, was der Leser bekommt — deshalb steht hier der ganze Name
        und nicht das Kuerzel, und die Fusszeile traegt die Formel. */
-    // DA-47 (05.10.2026, Hausi: „Rechnung angleichen"): die Bilder rechnen
-    // wie die Seite S / (S + N).
-    var SHARE_KONVENTION = 'ohneUnentschieden';
+    // DA-101 (26.12.2026): die Bilder zeigen dieselben Zahlen wie die Seite und Limitless.
+    var SHARE_KONVENTION = 'mitUnentschieden';
 
     function quotenName(konvention) {
         var K = window.WinRateKonvention;
@@ -854,7 +853,7 @@
             ctx.textAlign = 'right';
             label(ctx, L('Matches', 'Matches'), k.games, ty);
             label(ctx, L('Record', 'Record'), k.record, ty);
-            label(ctx, (variante === 'major' ? 'Major-' : '') + quotenKuerzel('ohneUnentschieden'),
+            label(ctx, (variante === 'major' ? 'Major-' : '') + quotenKuerzel('mitUnentschieden'),
                   k.wrX + k.wrW - 10, ty);
             ctx.textAlign = 'start';
             ctx.fillStyle = C.line;
@@ -907,7 +906,7 @@
                 /* Die Trennlinie sitzt, wo die Quote unter 50 faellt. */
                 cutAfter = -1;
                 for (var ci = 0; ci < mus.length; ci++) {
-                    if (mus[ci].winRate >= 50) cutAfter = ci;
+                    if ((mus[ci].ordnung != null ? mus[ci].ordnung : mus[ci].winRate) >= 50) cutAfter = ci;
                 }
             } else {
                 var head = Math.ceil((maxRows - 1) / 2);
@@ -1016,30 +1015,30 @@
                    sind nicht mehr die besten und schlechtesten, sondern
                    je Seite die meistgespielten — wer das nicht weiss,
                    haelt eine fehlende Paarung fuer einen Fehler. */
-                : L(quotenKuerzel('ohneUnentschieden') + ' = ' + quotenName('ohneUnentschieden')
-                      + ' (' + quotenFormel('ohneUnentschieden') + '). '
+                : L(quotenKuerzel('mitUnentschieden') + ' = ' + quotenName('mitUnentschieden')
+                      + ' (' + quotenFormel('mitUnentschieden') + '). '
                       + 'Gezeigt sind die meistgespielten Matchups über und unter 50 %, sortiert nach Quote.',
-                    quotenKuerzel('ohneUnentschieden') + ' = ' + quotenName('ohneUnentschieden')
-                      + ' (' + quotenFormel('ohneUnentschieden') + '). '
+                    quotenKuerzel('mitUnentschieden') + ' = ' + quotenName('mitUnentschieden')
+                      + ' (' + quotenFormel('mitUnentschieden') + '). '
                       + 'Showing the most-played pairings above and below 50 %, sorted by rate.');
             /* FE-5: die beiden neuen Fassungen sagen, was sie zeigen —
                und aus welchem Format die Major-Zahlen stammen, wenn es
                nicht das laufende ist (DA-13). */
             var muFmt = spec.majorMuFormat ? String(spec.majorMuFormat) : '';
             if (variante === 'major') {
-                note = L('Major-' + quotenKuerzel('ohneUnentschieden') + ' = ' + quotenName('ohneUnentschieden')
-                          + ' (' + quotenFormel('ohneUnentschieden') + ') auf Majors'
+                note = L('Major-' + quotenKuerzel('matchpunkte') + ' = ' + quotenName('matchpunkte')
+                          + ' (' + quotenFormel('matchpunkte') + ') auf Majors'
                           + (muFmt ? ' · aus ' + muFmt + ', dem letzten Format mit Major' : '') + '.',
-                         'Major ' + quotenKuerzel('ohneUnentschieden') + ' = ' + quotenName('ohneUnentschieden')
-                          + ' (' + quotenFormel('ohneUnentschieden') + ') at in-person events'
+                         'Major ' + quotenKuerzel('matchpunkte') + ' = ' + quotenName('matchpunkte')
+                          + ' (' + quotenFormel('matchpunkte') + ') at in-person events'
                           + (muFmt ? ' · from ' + muFmt + ', the last format with a major' : '') + '.');
             } else if (variante === 'kombiniert') {
                 note = L('Je Gegner links online, rechts Major' + (muFmt ? ' (' + muFmt + ')' : '')
-                          + ' · ' + quotenKuerzel('ohneUnentschieden') + ' = ' + quotenFormel('ohneUnentschieden')
-                          + ' · M = Matches.',
+                          + ' · ' + quotenKuerzel('mitUnentschieden') + ' = ' + quotenFormel('mitUnentschieden')
+                          + ', Major ' + quotenFormel('matchpunkte') + ' · M = Matches.',
                          'Per opponent: online left, major right' + (muFmt ? ' (' + muFmt + ')' : '')
-                          + ' · ' + quotenKuerzel('ohneUnentschieden') + ' = ' + quotenFormel('ohneUnentschieden')
-                          + ' · M = matches.');
+                          + ' · ' + quotenKuerzel('mitUnentschieden') + ' = ' + quotenFormel('mitUnentschieden')
+                          + ', major ' + quotenFormel('matchpunkte') + ' · M = matches.');
             }
             ctx.font = fSans(11, 400);
             ctx.fillStyle = C.ink3;
@@ -1521,9 +1520,8 @@
             // Zähler (w - n) und nicht im Nenner (gespielt). Er ist ein
             // Sieg der Turnierleitung, keine gespielte Partie — dieselbe
             // Regel wie nurGespielte() in js/battle-journal.js.
-            // DA-47: S / (S + N) — No-Show weder im Zaehler noch im
-            // Nenner, Unentschieden nur in der Bilanz.
-            winRate: ((w - n) + l) > 0 ? ((w - n) / ((w - n) + l)) * 100 : NaN,
+            // No-Show weder im Zaehler noch im Nenner.
+            winRate: ((w - n) + l) > 0 ? ((w - n) / ((w - n) + l + t)) * 100 : NaN,
             deck: asc[0].ownDeck || '',
             // Die eingefrorene Liste. Sie haengt am Turnier, gespeichert ist
             // sie an jedem Eintrag — also die Gruppe fragen, nicht asc[0]:

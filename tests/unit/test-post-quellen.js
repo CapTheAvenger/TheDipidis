@@ -602,50 +602,29 @@ test('jede Liste ist sortiert, wie ihr Spaltenkopf es behauptet', async () => {
     }
 });
 
-test('die Matchups sind wirklich geglaettet, nicht nur so beschriftet', async () => {
-    /* DER SCHWERSTE BEFUND DER ZWEITEN ABNAHME.
-     *
-     * Der erste Aufruf lautete ausEintrag({win_rate, total_games}) und
-     * griff zweimal daneben: die Funktion liest `record`, und sie gibt
-     * eine ZAHL zurueck, kein Objekt. Ergebnis: die Rohwerte standen im
-     * Bild, unter einer Fusszeile mit "geglaettet k=20". Blaziken
-     * Zoroark zeigte "Raging Bolt Ogerpon | 100 % · 3".
-     *
-     * Beide naheliegenden Einzeilen-Reparaturen liessen die damalige
-     * Suite gruen. Diese Zusicherung faellt bei beiden. */
+test('kein duennes Matchup als 100 % im Bild, und die Zahl ist die von Limitless', async () => {
+    /* Abnahme 04.09.2026: Blaziken Zoroark zeigte „Raging Bolt Ogerpon | 100 % · 3".
+     * DA-101 (26.12.2026): gezeigt wird S/(S+N+U) aus der Bilanz, dafuer kommen nur
+     * Matchups ab 20 Matches ins Bild. */
     const erg = await Q.lade('matchups-online');
-    const text = fs.readFileSync(D('data/limitless_online_decks_matchups.csv'), 'utf8');
-    const roh = Q.liesCsv(text, ';');
-
-    /* Es MUSS duenne Paarungen mit extremer Rohquote geben, sonst prueft
-     * dieser Test nichts. */
-    const duenn = roh.filter((r) => Q.zahlAus(r.total_games) <= 6 &&
-                                    Q.zahlAus(r.win_rate) >= 95);
-    assert.ok(duenn.length >= 5,
-        `nur ${duenn.length} duenne Paarungen ueber 95 % — dann prueft dieser ` +
-        'Test die Glaettung nicht mehr');
-
+    const roh = Q.liesCsv(fs.readFileSync(D('data/limitless_online_decks_matchups.csv'), 'utf8'), ';');
+    assert.ok(roh.some((r) => Q.zahlAus(r.total_games) < 20), 'keine duennen Matchups in der Datei — dann prueft das hier nichts');
     let geprueft = 0;
     for (const deck of erg.decks) {
-        zeilenVon(erg.proDeck(deck)).forEach((z) => {
+        const zeilen = zeilenVon(erg.proDeck(deck));
+        assert.ok(zeilen.length >= 2, `${deck}: nur ${zeilen.length} Zeile(n)`);
+        zeilen.forEach((z) => {
             const t = z.wert.split(' % · ');
             const quote = Q.zahlAus(t[0]), partien = Q.zahlAus(t[1]);
-            assert.ok(quote < 100,
-                `${deck} → ${z.name}: ${z.wert} — 100 % gehen nicht durch die ` +
-                'Glaettung, das ist ein Rohwert unter einer Glaettungs-Fussnote');
-            if (partien <= 6) {
-                /* Bei sechs Partien zieht k=20 hart zur Mitte: mehr als
-                 * 70 % ist danach nicht mehr moeglich. */
-                assert.ok(quote <= 70,
-                    `${deck} → ${z.name}: ${z.wert} auf ${partien} Partien — ` +
-                    'so hoch kommt nichts durch eine Glaettung mit k=20');
-                geprueft++;
-            }
+            assert.ok(partien >= 20, `${deck} → ${z.name}: ${z.wert} steht auf nur ${partien} Matches`);
+            const r = roh.find((x) => x.deck_name === deck && x.opponent === z.name);
+            if (!r) return;
+            const b = r.record.split('-').map((x) => parseInt(x, 10));
+            assert.equal(quote, Math.round(b[0] / (b[0] + b[1] + b[2]) * 100), `${deck} → ${z.name}`);
+            geprueft++;
         });
     }
-    assert.ok(geprueft >= 3,
-        `nur ${geprueft} duenne Zeilen erreichten eine Ausgabe — dann laeuft ` +
-        'diese Pruefung weitgehend leer');
+    assert.ok(geprueft >= 3, `nur ${geprueft} Zeilen nachgerechnet`);
 });
 
 test('ein Bild zeigt ein Turnier, nicht mehrere', async () => {

@@ -145,3 +145,18 @@ def test_der_wochenlauf_ruft_die_pruefung_auf():
         "die Online-Einzellisten laufen nicht mehr im Di/Fr-Lauf mit; "
         "ihr eigener Ablauf hat keinen Zeitplan, also aktualisiert sie "
         "dann niemand")
+
+
+def test_sc77_was_in_diesem_lauf_gelang_ist_nicht_ueberfaellig(tmp_path, monkeypatch):
+    """Die Pruefung laeuft vor dem Herzschlag: die Bilanz dieses Laufs zaehlt mit."""
+    import importlib.util
+    import os
+    pfad = os.path.join(os.path.dirname(__file__), "..", "..", "scripts", "pruefe_frische.py")
+    spec = importlib.util.spec_from_file_location("frische_sc77", pfad)
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    monkeypatch.setattr(m, "DATEN", str(tmp_path))        # kein Herzschlag vorhanden
+    job, anderer = "scrapers/labs_paarungen_scraper.py", "scrapers/scrape_pokemonproxies_urls.py"
+    (tmp_path / "rc_extra.txt").write_text("OK   %s\nFAIL %s (rc=1)\n" % (job, anderer))
+    stille = {j for j, _ in m.pruefe(ordner=str(tmp_path))[1]}
+    assert job not in stille and anderer in stille

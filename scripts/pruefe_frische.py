@@ -263,9 +263,31 @@ def nicht_ausgeliefert(jetzt=None):
     return heraus
 
 
-def pruefe(jetzt=None):
+def eben_gelungen(ordner=None):
+    """Erzeuger, die in DIESEM Lauf schon mit OK gebucht sind.
+
+    SC-77 (26.12.2026): die Pruefung steht vor dem Bilanzschritt, der den
+    Herzschlag schreibt (seit 29.09.2026, damit ihr eigenes Ergebnis mitgezaehlt
+    wird). Wochenlauf #218 meldete deshalb labs_paarungen und pokemonproxies als
+    ueberfaellig, die eine halbe Stunde vorher gelungen waren."""
+    ordner = ordner or os.environ.get("RUNNER_TEMP") or ""
+    namen = set()
+    for datei in ("rc_extra.txt", "rc_batch.txt"):
+        try:
+            with open(os.path.join(ordner, datei), encoding="utf-8") as fh:
+                for zeile in fh:
+                    teile = zeile.split()
+                    if len(teile) >= 2 and teile[0] == "OK":
+                        namen.add(teile[1])
+        except OSError:
+            continue
+    return namen
+
+
+def pruefe(jetzt=None, ordner=None):
     """Gibt (zeilen, stille) zurueck. `stille` sind die echten Befunde."""
     jetzt = jetzt or dt.datetime.now(dt.timezone.utc)
+    eben = eben_gelungen(ordner)
     herz = _lies(os.path.join(DATEN, "_job_heartbeats.json"))
     stand = _lies(os.path.join(DATEN, "data_stand.json"))
     dateien = stand.get("dateien") or {}
@@ -281,7 +303,7 @@ def pruefe(jetzt=None):
     for job, rhythmus in sorted(RHYTHMUS.items()):
         eintrag = herz.get(job)
         eintrag = eintrag if isinstance(eintrag, dict) else {}
-        erfolg = _alter_tage(eintrag.get("zuletzt_erfolgreich"), jetzt)
+        erfolg = 0.0 if job in eben else _alter_tage(eintrag.get("zuletzt_erfolgreich"), jetzt)
         frist = ERWARTET_TAGE[rhythmus]
         if erfolg is None:
             zustand = "STILL"

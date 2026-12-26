@@ -195,3 +195,29 @@ def test_auch_ein_groesserer_auszug_ist_ein_auszug(roster):
     assert roster.ist_auszug(45, stand) and roster.ist_auszug(30, stand)
     assert not roster.ist_auszug(98, stand) and not roster.ist_auszug(96, stand)
     assert roster.ist_auszug(39, None) and not roster.ist_auszug(45, None)
+
+
+def test_wenige_abgaenge_gelten_werden_aber_genannt(roster):
+    """SC-80: 96 von 98 ist kein Auszug — die zwei muessen trotzdem im Lauf stehen."""
+    namen = ["A%02d" % i for i in range(98)]
+    assert roster.abgaenge(namen[:96], _stand(namen + ["AusTeams"], 98)) == ["A96", "A97"]
+    assert roster.abgaenge(namen, _stand(namen, 98)) == [] and roster.abgaenge(namen, None) == []
+
+
+def test_main_misst_den_auszug_am_bestand(roster, tmp_path, monkeypatch, capsys):
+    """45 von 98 liegen ueber MINDEST_KADER: nur der Vergleich mit dem Bestand erkennt den Auszug."""
+    import io, json
+    namen = ["Art%02d" % i for i in range(98)]
+    (tmp_path / "s.json").write_text(json.dumps({n: {"baseStats": {"hp": 1}} for n in namen}))
+    aus = tmp_path / "r.json"
+    for feld in ("TEAMS_PATH", "USAGE_PATH", "POKEDEX_PATH"):
+        monkeypatch.setattr(roster, feld, str(tmp_path / "leer.json"))
+    monkeypatch.setattr(roster, "SMOGON_PATH", str(tmp_path / "s.json")); monkeypatch.setattr(roster, "OUT", str(aus))
+    monkeypatch.setattr(roster, "NEW_MEGAS", []); monkeypatch.setattr(roster, "EXTRA_FORMEN", [])
+    for n, wort in ((45, "Auszug"), (96, "nicht mehr: Art96, Art97")):
+        aus.write_text(json.dumps(_stand(namen, 98)))
+        html = " ".join("/pokemon-champions/pokemon/" + s.lower() for s in namen[:n]).encode()
+        monkeypatch.setattr(roster.urllib.request, "urlopen", lambda *a, h=html, **k: io.BytesIO(h))
+        assert roster.main() == 0
+        assert wort in capsys.readouterr().out
+        assert len(json.loads(aus.read_text())["smogonKeys"]) == (98 if n == 45 else 96)

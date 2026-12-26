@@ -1,0 +1,995 @@
+{
+"_meta": {
+"beschreibung": "Je Archetyp und Pokemon-Name die gespielten Fassungen: [Set, Nummer, Prozent der Listen]. Nur Namen mit mindestens zwei Fassungen.",
+"format": "TEF-DLR",
+"quelle": "online_api_cards und tournament_cards_data_cards dieses Formats",
+"mindestanteil": 5.0
+},
+"archetypen": {
+"alakazam dudunsparce": {
+"Abra": [
+[
+"MEG",
+"54",
+98.8
+],
+[
+"TWM",
+"80",
+33.6
+]
+],
+"Dunsparce": [
+[
+"JTG",
+"120",
+89.2
+],
+[
+"TEF",
+"128",
+19.4
+]
+]
+},
+"alakazam dusknoir": {
+"Abra": [
+[
+"MEG",
+"54",
+99.3
+],
+[
+"TWM",
+"80",
+82.0
+]
+]
+},
+"archaludon dudunsparce": {
+"Dunsparce": [
+[
+"JTG",
+"120",
+85.0
+],
+[
+"TEF",
+"128",
+35.0
+]
+]
+},
+"beedrill": {
+"Dunsparce": [
+[
+"TEF",
+"128",
+88.0
+],
+[
+"JTG",
+"120",
+51.9
+]
+]
+},
+"ceruledge": {
+"Charcadet": [
+[
+"SSP",
+"32",
+85.4
+],
+[
+"PFL",
+"19",
+40.6
+]
+]
+},
+"cinccino": {
+"Beldum": [
+[
+"CRI",
+"59",
+60.0
+],
+[
+"TEF",
+"113",
+41.5
+]
+]
+},
+"decidueye": {
+"Dunsparce": [
+[
+"JTG",
+"120",
+29.6
+],
+[
+"TEF",
+"128",
+18.5
+]
+],
+"Rowlet": [
+[
+"SFA",
+"3",
+66.7
+],
+[
+"POR",
+"10",
+33.3
+]
+],
+"Scatterbug": [
+[
+"SSP",
+"5",
+70.4
+],
+[
+"POR",
+"7",
+29.6
+]
+],
+"Spewpa": [
+[
+"POR",
+"8",
+88.9
+],
+[
+"SSP",
+"6",
+11.1
+]
+]
+},
+"dhelmise": {
+"Dunsparce": [
+[
+"JTG",
+"120",
+61.6
+],
+[
+"TEF",
+"128",
+14.7
+]
+]
+},
+"dragapult": {
+"Dunsparce": [
+[
+"TEF",
+"128",
+79.8
+],
+[
+"JTG",
+"120",
+7.4
+]
+]
+},
+"festival lead": {
+"Applin": [
+[
+"TWM",
+"126",
+70.7
+],
+[
+"TWM",
+"17",
+69.8
+],
+[
+"SCR",
+"12",
+24.7
+]
+]
+},
+"flareon noctowl": {
+"Eevee": [
+[
+"SSP",
+"143",
+100.0
+],
+[
+"SCR",
+"113",
+23.1
+],
+[
+"SFA",
+"50",
+23.1
+],
+[
+"30C",
+"116",
+7.7
+]
+]
+},
+"froslass dudunsparce": {
+"Dunsparce": [
+[
+"TEF",
+"128",
+72.0
+],
+[
+"JTG",
+"120",
+52.0
+]
+],
+"Litwick": [
+[
+"TWM",
+"36",
+20.0
+],
+[
+"PBL",
+"36",
+16.0
+]
+]
+},
+"froslass munkidori": {
+"Alakazam": [
+[
+"MEG",
+"56",
+6.7
+],
+[
+"TWM",
+"82",
+6.7
+]
+]
+},
+"gengar": {
+"Dunsparce": [
+[
+"JTG",
+"120",
+29.3
+],
+[
+"TEF",
+"128",
+14.6
+]
+],
+"Gastly": [
+[
+"POR",
+"48",
+70.7
+],
+[
+"TEF",
+"102",
+26.8
+],
+[
+"PFL",
+"54",
+7.3
+]
+],
+"Haunter": [
+[
+"PFL",
+"55",
+87.8
+],
+[
+"POR",
+"49",
+9.8
+]
+]
+},
+"greninja": {
+"Dunsparce": [
+[
+"TEF",
+"128",
+14.3
+],
+[
+"JTG",
+"120",
+6.6
+]
+],
+"Frogadier": [
+[
+"CRI",
+"21",
+98.9
+],
+[
+"TWM",
+"57",
+5.5
+]
+],
+"Greninja ex": [
+[
+"TWM",
+"106",
+99.2
+],
+[
+"30C",
+"21",
+33.1
+]
+]
+},
+"hydrapple": {
+"Applin": [
+[
+"TWM",
+"17",
+77.2
+],
+[
+"SCR",
+"12",
+27.7
+]
+],
+"Bayleef": [
+[
+"MEG",
+"9",
+92.1
+],
+[
+"ASC",
+"9",
+26.7
+]
+],
+"Chikorita": [
+[
+"ASC",
+"8",
+65.3
+],
+[
+"MEG",
+"8",
+43.6
+]
+]
+},
+"hydreigon": {
+"Dunsparce": [
+[
+"JTG",
+"120",
+11.9
+],
+[
+"TEF",
+"128",
+9.5
+]
+],
+"Zweilous": [
+[
+"SSP",
+"118",
+76.2
+],
+[
+"30C",
+"98",
+9.5
+]
+]
+},
+"kangaskhan bouffalant": {
+"Bouffalant": [
+[
+"SCR",
+"119",
+100.0
+],
+[
+"SSP",
+"151",
+87.1
+]
+]
+},
+"lopunny dudunsparce": {
+"Buneary": [
+[
+"PFL",
+"83",
+89.5
+],
+[
+"MEG",
+"107",
+10.8
+]
+],
+"Dunsparce": [
+[
+"TEF",
+"128",
+91.6
+],
+[
+"JTG",
+"120",
+82.8
+]
+]
+},
+"manectric eelektrik": {
+"Dunsparce": [
+[
+"JTG",
+"120",
+10.3
+],
+[
+"TEF",
+"128",
+7.2
+]
+],
+"Electrike": [
+[
+"MEG",
+"49",
+77.3
+],
+[
+"PBL",
+"23",
+42.3
+],
+[
+"DRI",
+"75",
+5.2
+]
+]
+},
+"mega camerupt": {
+"Dunsparce": [
+[
+"JTG",
+"120",
+21.3
+],
+[
+"TEF",
+"128",
+17.3
+]
+],
+"Numel": [
+[
+"ASC",
+"27",
+78.7
+],
+[
+"MEG",
+"21",
+54.7
+]
+]
+},
+"mega charizard x": {
+"Charmander": [
+[
+"PFL",
+"11",
+85.7
+],
+[
+"MEP",
+"38",
+16.3
+]
+],
+"Charmeleon": [
+[
+"PFL",
+"12",
+85.7
+],
+[
+"ASC",
+"21",
+16.3
+]
+]
+},
+"mega dragonite": {
+"Dunsparce": [
+[
+"TEF",
+"128",
+14.3
+],
+[
+"JTG",
+"120",
+8.6
+]
+],
+"Hakamo-o": [
+[
+"DLR",
+"74",
+14.3
+],
+[
+"30C",
+"111",
+8.6
+]
+]
+},
+"mega excadrill": {
+"Beldum": [
+[
+"TEF",
+"113",
+81.3
+],
+[
+"CRI",
+"59",
+22.1
+]
+]
+},
+"mega froslass": {
+"Lampent": [
+[
+"TWM",
+"37",
+22.2
+],
+[
+"PBL",
+"37",
+18.5
+],
+[
+"WHT",
+"17",
+11.1
+]
+]
+},
+"mega golisopod": {
+"Dunsparce": [
+[
+"JTG",
+"120",
+53.7
+],
+[
+"TEF",
+"128",
+41.2
+]
+]
+},
+"mega greninja": {
+"Dunsparce": [
+[
+"JTG",
+"120",
+10.1
+],
+[
+"TEF",
+"128",
+5.8
+]
+],
+"Greninja ex": [
+[
+"TWM",
+"106",
+93.5
+],
+[
+"30C",
+"21",
+42.4
+]
+]
+},
+"mega lucario": {
+"Dunsparce": [
+[
+"JTG",
+"120",
+46.7
+],
+[
+"TEF",
+"128",
+28.4
+]
+],
+"Riolu": [
+[
+"MEG",
+"76",
+77.4
+],
+[
+"PRE",
+"50",
+55.2
+]
+]
+},
+"mega malamar": {
+"Inkay": [
+[
+"DLR",
+"68",
+55.8
+],
+[
+"PBL",
+"51",
+49.5
+]
+]
+},
+"mega manectric": {
+"Electrike": [
+[
+"PBL",
+"23",
+90.6
+],
+[
+"MEG",
+"49",
+18.8
+]
+]
+},
+"mega starmie": {
+"Dunsparce": [
+[
+"JTG",
+"120",
+10.0
+],
+[
+"TEF",
+"128",
+9.2
+]
+]
+},
+"mega venusaur": {
+"Chikorita": [
+[
+"MEG",
+"8",
+12.9
+],
+[
+"ASC",
+"8",
+8.2
+]
+]
+},
+"metagross": {
+"Beldum": [
+[
+"TEF",
+"113",
+84.0
+],
+[
+"CRI",
+"59",
+14.0
+]
+]
+},
+"mew box": {
+"Golett": [
+[
+"DLR",
+"46",
+45.1
+],
+[
+"BLK",
+"42",
+11.3
+]
+]
+},
+"ogerpon meganium": {
+"Bayleef": [
+[
+"MEG",
+"9",
+89.7
+],
+[
+"ASC",
+"9",
+17.2
+]
+],
+"Chikorita": [
+[
+"ASC",
+"8",
+51.7
+],
+[
+"MEG",
+"8",
+48.3
+]
+],
+"Dolliv": [
+[
+"DLR",
+"16",
+13.8
+],
+[
+"DRI",
+"22",
+13.8
+]
+]
+},
+"ogerpon meganium arboliva": {
+"Bayleef": [
+[
+"MEG",
+"9",
+85.1
+],
+[
+"ASC",
+"9",
+14.9
+]
+],
+"Chikorita": [
+[
+"ASC",
+"8",
+54.5
+],
+[
+"MEG",
+"8",
+47.5
+]
+],
+"Dolliv": [
+[
+"DLR",
+"16",
+61.4
+],
+[
+"DRI",
+"22",
+39.6
+]
+],
+"Smoliv": [
+[
+"DLR",
+"15",
+61.4
+],
+[
+"DRI",
+"21",
+38.6
+]
+]
+},
+"ogerpon meganium hydrapple": {
+"Applin": [
+[
+"TWM",
+"17",
+81.4
+],
+[
+"SCR",
+"12",
+19.9
+]
+],
+"Bayleef": [
+[
+"MEG",
+"9",
+96.2
+],
+[
+"ASC",
+"9",
+15.2
+]
+],
+"Chikorita": [
+[
+"ASC",
+"8",
+68.1
+],
+[
+"MEG",
+"8",
+40.2
+]
+]
+},
+"palafin": {
+"Dunsparce": [
+[
+"TEF",
+"128",
+80.8
+],
+[
+"JTG",
+"120",
+15.4
+]
+]
+},
+"seaking festival lead": {
+"Applin": [
+[
+"TWM",
+"126",
+25.0
+],
+[
+"SCR",
+"12",
+10.0
+]
+],
+"Goldeen": [
+[
+"TWM",
+"44",
+100.0
+],
+[
+"PBL",
+"13",
+72.0
+]
+]
+},
+"slowking": {
+"Annihilape": [
+[
+"SSP",
+"100",
+49.7
+],
+[
+"PBL",
+"41",
+23.4
+]
+]
+},
+"starmie dusknoir": {
+"Dunsparce": [
+[
+"TEF",
+"128",
+57.9
+],
+[
+"JTG",
+"120",
+6.6
+]
+]
+},
+"starmie froslass": {
+"Dunsparce": [
+[
+"TEF",
+"128",
+34.8
+],
+[
+"JTG",
+"120",
+17.4
+]
+]
+},
+"stevens metagross": {
+"Deoxys": [
+[
+"CRI",
+"32",
+21.9
+],
+[
+"CRI",
+"33",
+21.9
+]
+]
+},
+"toxtricity": {
+"Scraggy": [
+[
+"WHT",
+"57",
+17.4
+],
+[
+"30C",
+"94",
+13.0
+]
+]
+},
+"yanmega": {
+"Dunsparce": [
+[
+"JTG",
+"120",
+52.2
+],
+[
+"TEF",
+"128",
+26.1
+]
+]
+}
+},
+"city_league": {}
+}

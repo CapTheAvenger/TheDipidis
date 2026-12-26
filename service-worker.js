@@ -1,12 +1,12 @@
 // Service Worker for Pokemon TCG Analysis PWA
-// v202612261929
+// v202612262005
 // Strategies:
 //   HTML / navigation → Network-first  (users always see latest version)
 //   JS / CSS          → Network-first  (always serve fresh; fall back to cache offline)
 //   Images            → Cache-first    (rarely change)
 //   Data files        → Network-first  (fresh scraper output; fall back to cache offline)
 
-const CACHE_NAME = 'tcg-analysis-v202612261929';
+const CACHE_NAME = 'tcg-analysis-v202612262005';
 
 // Static shell — cached on install.
 //
@@ -162,6 +162,7 @@ const SHELL_ASSETS = [
   './js/tcg-showdown-link.js',
   './js/card-capability-engine.js',
   './js/tech-ideen.js',
+  './js/karten-fassungen.js',
   './js/app-tech-lab.js',
   './js/app-anti-tech.js',
   './js/archetype-icons.js',

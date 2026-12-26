@@ -628,3 +628,12 @@
 .kg-name span, .kg-grenze { font-size: var(--fs-xs); color: var(--ink-2); }
 .kg-grund { margin: 2px 0; font-size: var(--fs-sm); line-height: 1.35; color: var(--ink); }
 .kg-grenze { line-height: 1.35; }
+
+/* FE-141: verschiedene Karten gleichen Namens, Aufklapper ueber den Karten (js/karten-fassungen.js) */
+.karten-fassungen { margin: 0 0 12px; padding: 0 12px; border: 1px solid var(--line); border-radius: 10px; font-size: 14px; }
+.karten-fassungen summary { cursor: pointer; padding: 12px 0; font-weight: 600; }
+.karten-fassungen p { margin: 0 0 8px; font-size: 13px; opacity: .8; }
+.karten-fassungen div { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; padding: 0 0 10px; }
+.karten-fassungen strong { flex: 0 0 100%; }
+.karten-fassungen button { min-height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+#currentMetaDeckGrid > .karten-fassungen, #cityLeagueDeckGrid > .karten-fassungen { grid-column: 1 / -1; }

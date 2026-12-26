@@ -427,6 +427,13 @@ def ist_auszug(gelesen, letzte):
     return gelesen < max(MINDEST_KADER, 0.9 * zuletzt)
 
 
+def abgaenge(base, letzte):
+    """Welche Grundformen des letzten Kaders fehlen heute? SC-80 (26.12.2026): bis zu
+    zehn Prozent Abgang gelten als echt und wurden still uebernommen."""
+    n = int((((letzte or {}).get("_meta") or {}).get("base_count")) or 0)
+    return sorted(set(((letzte or {}).get("smogonKeys") or [])[:n]) - set(base))
+
+
 def kader_mit_bestand(base, letzte, smogon):
     """Der Kader von heute, ergaenzt um den Kader des letzten vollstaendigen Laufs.
 
@@ -598,6 +605,10 @@ def main():
             return 1
         print(f"::notice::Champions-Kader: pokebase liefert nur {gelesen} Grundformen (Auszug); "
               f"{len(uebernommen)} aus dem letzten vollstaendigen Stand behalten.")
+    else:
+        weg = abgaenge(base, _lade(OUT))
+        if weg:
+            print(f"::notice::Champions-Kader: {len(weg)} Grundformen fuehrt pokebase nicht mehr: {', '.join(weg)}.")
 
     megas = [m for m in NEW_MEGAS if m in smogon]
     formen = [f for f in EXTRA_FORMEN if f in smogon]

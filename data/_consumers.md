@@ -671,3 +671,8 @@ Browser (`/showdown/`) und vom Spielserver (alle sechs Stunden). Format je Karte
 wie im Stamm; `manual: true` heisst: die Engine hat fuer genau diesen Text im
 Stamm keinen Beleg und entscheidet ueber ihr Textregister. Kennt ein neuer Build
 einen Druck selbst, faellt er hier von allein heraus.
+
+**karten_fassungen.json** (nur für die Seite, kein Vertrag): je Archetyp und Pokémon-Name die gespielten Fassungen als `[Set, Nummer, Prozent der Listen]`
+(FE-141, 26.12.2026). `archetypen` aus den laufenden Formatlisten, `city_league` aus der Spalte
+`drucke` von `city_league_analysis.csv` (angehängt 26.12.2026: `SET NR:Listen|…`). Nur Namen mit
+mindestens zwei verschiedenen Karten; Drucke derselben Karte sind zusammengezählt.

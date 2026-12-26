@@ -298,3 +298,12 @@ class TestMain:
             self, monkeypatch, tmp_path, paste_json):
         rc, _ = self._main(monkeypatch, tmp_path, "<html></html>", paste_json)
         assert rc == 1
+
+
+def test_juengstes_turnier_zuerst_nicht_das_erste_im_alphabet():
+    """SC-80: bis zu drei Wochenenden kommen zusammen (SC-77)."""
+    from backend.scrapers import victory_road_major_scraper as m
+    t = [{"name": "Aachen", "ende": "2026-12-01", "platzierungen_gesamt": 500}, {"name": "Zagreb", "ende": "2026-12-15", "platzierungen_gesamt": 40}, {"name": "Las Vegas", "ende": "2026-12-15", "platzierungen_gesamt": 900}]
+    teams = [{"turnier": n, "platz": p} for n in ("Aachen", "Zagreb", "Las Vegas") for p in (2, 1)]
+    teams.sort(key=m.reihenfolge(t))
+    assert [(x["turnier"], x["platz"]) for x in teams] == [("Las Vegas", 1), ("Las Vegas", 2), ("Zagreb", 1), ("Zagreb", 2), ("Aachen", 1), ("Aachen", 2)]

@@ -1715,7 +1715,6 @@
        einem Umbau haengen, der ihn gar nicht betrifft. */
     async function renderFremdquelle(host, status) {
         const labels = LABELS[uiLang()];
-        const q = quelleVon(_aktiveQuelle);
         const daten = await ladeQuelle(_aktiveQuelle);
         if (status) status.textContent = '';
 
@@ -1783,15 +1782,9 @@
             ? '<p class="side-quest-updated">' + escapeHtml(labels.lastUpdated) + ' '
               + escapeHtml(sqDatumLesbar(meta.erzeugt_am)) + '</p>'
             : '';
-        const quellLink = q.link
-            ? '<p class="side-quest-quelle-link"><a href="' + escapeHtml(q.link)
-              + '" target="_blank" rel="noopener">'
-              + escapeHtml(q.anbieter || q[uiLang() === 'de' ? 'de' : 'en'])
-              + '</a></p>'
-            : '';
 
         host.innerHTML = renderQuellenLeiste() + '<div class="side-quest-intro">'
-            + quellLink + stand + evHinweis + '</div>'
+            + stand + evHinweis + '</div>'
             + kopf + schalter + koerper;
 
         wireQuellenLeiste(host);

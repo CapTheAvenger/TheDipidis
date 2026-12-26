@@ -195,11 +195,14 @@ describe('Pocket-Reiter: die Farbentscheidung und die Leiste', () => {
 });
 
 describe('Pocket-Reiter: die Auflagen der Datei', () => {
-    it('die Quelle wird angeschrieben, mit Datum aus _meta.abgerufen', () => {
+    it('die Quelle steht auf „Quellen & Methodik“, das Datum aus _meta.abgerufen im Reiter', () => {
         // _meta.quelle_hinweis verlangt es woertlich: "Die Oberflaeche
         // muss das anschreiben."
         assert.match(JS, /Stufe nach unserer Regel/, 'die Quellenzeile fehlt');
-        assert.match(JS, /limitlesstcg\.com/, 'die Quelle ist nicht verlinkt');
+        // SC-73 (Hausi 25.12.2026): keine Quellzeile mehr im Reiter selbst
+        assert.doesNotMatch(JS, /href="' \+ esc\(m\.quelle_url\)/);
+        const quellen = require('node:fs').readFileSync(require('node:path').join(__dirname, '..', '..', '..', 'js', 'app-quellen.js'), 'utf8');
+        assert.equal((quellen.match(/play\.limitlesstcg\.com, (Standardturniere für )?Pokémon TCG Pocket/g) || []).length, 2, 'die Quelle steht nirgends');
         assert.match(JS, /_meta[\s\S]{0,80}abgerufen|m\.abgerufen/,
             'das Datum kommt nicht aus _meta.abgerufen');
         assert.doesNotMatch(JS, /data_stand\.json/,

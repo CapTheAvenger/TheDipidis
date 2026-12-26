@@ -73,8 +73,8 @@
             // champions_usage.json trägt kein Datumsfeld — 'Current' würde
             // Frische suggerieren, die nicht belegbar ist. Deshalb explizit
             // Quelle + 'Stand unbekannt' (Audit 2, F03).
-            sourceNote: 'Quelle: championsbattledata.com · Stand unbekannt',
-            sourceStand: (d) => `Quelle: championsbattledata.com · Stand ${d}`,
+            sourceNote: 'Stand unbekannt',
+            sourceStand: (d) => `Stand ${d}`,
             sourceAlt: (t) => `seit ${t} Tagen unverändert`,
             evs: ['KP', 'ANG', 'VER', 'SPA', 'SPV', 'INI'],
         },
@@ -93,8 +93,8 @@
             loading: 'Loading usage data …',
             noType: 'No Pokémon of that type.',
             noUsage: 'No usage data for this Pokémon in this format.',
-            sourceNote: 'Source: championsbattledata.com · date unknown',
-            sourceStand: (d) => `Source: championsbattledata.com · as of ${d}`,
+            sourceNote: 'date unknown',
+            sourceStand: (d) => `as of ${d}`,
             sourceAlt: (t) => `unchanged for ${t} days`,
             evs: ['HP', 'ATK', 'DEF', 'SPA', 'SPD', 'SPE'],
         },

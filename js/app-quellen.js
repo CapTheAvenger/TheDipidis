@@ -96,8 +96,8 @@
                 {
                     id: 'quellen', auf: true,
                     h: 'Woher die Zahlen kommen',
-                    p: ['Jede Ansicht nennt ihre Quelle im Ausweis über der Tabelle. ' +
-                        'Hier stehen sie vollständig.'],
+                    p: ['Die TCG-Ansichten nennen ihre Quelle im Ausweis über der Tabelle, Champions und ' +
+                        'Pocket nur hier. Hier stehen alle vollständig.'],
                     src: [
                         ['🌐 Global · Online + Majors',
                          'Limitless Online (limitlesstcg.com) — gemeldete Online-Turniere und ' +
@@ -115,7 +115,8 @@
                         ['Pokémon Champions',
                          'Roster und Basiswerte: otterlyclueless/pokemon-champions-data ' +
                          '(CC BY 4.0). Nutzungsdaten aus dem Spiel: championsbattledata.com. ' +
-                         'Deutsche Namen: PokéAPI. Ergänzungen: Serebii, Smogon.'],
+                         'Deutsche Namen: PokéAPI. Ergänzungen: Serebii, Smogon, op.gg, pokebase.app. ' +
+                         'Icons und Statusregeln: PokéWiki. Teams: VGCPastes und Victory Road.'],
                         /* UI-173 (Hausi 04.12.2026): diese Hinweise standen im
                            Pokémon-Detail und gehoeren hierher. */
                         ['Champions · Nutzungsdaten',
@@ -342,8 +343,8 @@
                 {
                     id: 'quellen', auf: true,
                     h: 'Where the numbers come from',
-                    p: ['Every view names its source in the badge above the table. ' +
-                        'Here they are in full.'],
+                    p: ['The TCG views name their source in the badge above the table, Champions and ' +
+                        'Pocket only here. Here they are all in full.'],
                     src: [
                         ['🌐 Global · Online + Majors',
                          'Limitless Online (limitlesstcg.com) — reported online tournaments ' +
@@ -360,7 +361,8 @@
                         ['Pokémon Champions',
                          'Roster and base stats: otterlyclueless/pokemon-champions-data ' +
                          '(CC BY 4.0). In-game usage: championsbattledata.com. German names: ' +
-                         'PokéAPI. Supplements: Serebii, Smogon.'],
+                         'PokéAPI. Supplements: Serebii, Smogon, op.gg, pokebase.app. ' +
+                         'Icons and status rules: PokéWiki. Teams: VGCPastes and Victory Road.'],
                         ['Champions · usage data',
                          'championsbattledata.com, season "Current". The source gives no date ' +
                          'for its numbers — when we fetched them is shown in the Usage tab.'],

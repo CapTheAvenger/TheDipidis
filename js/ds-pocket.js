@@ -291,9 +291,6 @@
                  esc(' · ' + w.kuerzel + ' = ' + (w.lang ? w.lang + ', ' : '') +
                      t('Wins ÷ alle Spiele (mit Ties)', 'wins ÷ all games (incl. ties)') + ' · ' +
                      t('Stufe nach unserer Regel', 'tier by our rule'));
-        if (m.quelle_url) {
-            s += ' · <a href="' + esc(m.quelle_url) + '" target="_blank" rel="noopener">limitlesstcg.com</a>';
-        }
         if (stand) s += ' · ' + esc(t('Stand ', 'as of ')) + esc(stand);
         s += '</p>';
         if ((m.stufenregel || []).length) {
@@ -716,7 +713,7 @@
                        lv.bilanz.join('-') + ', ' + lv.turnier +
                        (kurzDatum(lv.datum) ? ' (' + kurzDatum(lv.datum) + ')' : ''));
         }
-        teile.push('Limitless' + (stand ? ' · ' + t('Stand ', 'as of ') + stand : ''));
+        if (stand) teile.push(t('Stand ', 'as of ') + stand);
         zeigeVollbild(d, teile.join(' · '));
     }
 

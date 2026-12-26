@@ -3167,7 +3167,6 @@
 }
 .sqi-bar i { position: absolute; inset: 0 auto 0 0; background: #2e70c0; border-radius: 6px; }
 .sqi-status { font-size: 14px; color: var(--ink-3); padding: 0.8rem; }
-.sqi-quelle { font-size: 12px; color: var(--ink-3); margin: 0.7rem 0 0; }
 
 /* Typwaehler und Wirksamkeitsmarken im Detail */
 .sqp-gegentyp { display: flex; align-items: center; gap: 0.5rem; margin: 0.7rem 0 0.3rem; }
@@ -3319,8 +3318,6 @@
     line-height: 1.5;
     color: var(--ink-2);
 }
-.side-quest-quelle-link { margin: 0 0 0.3rem 0; font-size: var(--fs-xs); }
-.side-quest-quelle-link a { color: var(--ink-3); }
 
 /* Eine Karte ohne Replika-Code traegt KEINEN leeren Kopierknopf: der
    sah aus wie ein Code, der gleich kommt, und kopierte nichts. */

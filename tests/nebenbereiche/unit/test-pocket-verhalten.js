@@ -314,13 +314,12 @@ describe('Pocket-Reiter: das Vollbild', () => {
         assert.match(ov.innerHTML, /fill="#ffffff"/, 'der Grund ist nicht weiss');
     });
 
-    it('traegt Name, Stufe und Quelle IM Bild', () => {
+    it('traegt Name, Stufe und Datum IM Bild', () => {
         return gezeichnet(DATEN).then(u => {
             klick(u.knoten, 'data-pk-deck', '0');
             const h = u.knoten.pocketOverlay.innerHTML;
             const d = DATEN.decks[0];
             assert.ok(h.includes(d.name), 'der Deck-Name fehlt im Vollbild');
-            assert.match(h, /Limitless/, 'die Quelle fehlt im Vollbild');
             assert.ok(h.includes('WR* '), 'die Siegquote fehlt im Vollbild');
             assert.match(h, /Stand \d\d\.\d\d\.\d{4}/, 'das Datum fehlt im Vollbild');
         });

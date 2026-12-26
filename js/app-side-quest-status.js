@@ -78,7 +78,6 @@
         de: {
             titel: 'Statuszustände',
             lead: 'Was Paralyse, Schlaf, Verbrennung und die übrigen wirklich tun — mit den Zahlen dahinter. Ganz unten: was „steigt stark“ und „sinkt drastisch“ in Prozent bedeuten.',
-            quelleLabel: 'Regeln nach',
             geltung: 'Champions führt selbst keine Regelseite zu Statuszuständen. Die Zahlen stammen deshalb aus der Hauptreihe (Stand 9. Generation). Wo unsere Champions-Daten eine Zahl nennen, deckt sie sich damit: Irrlicht nennt 1/16 KP und halbierten physischen Angriff, Schlafpuder 1 bis 3 Runden.',
             wirkung: 'Wirkung',
             dauer: 'Dauer',
@@ -112,7 +111,6 @@
         en: {
             titel: 'Status conditions',
             lead: 'What paralysis, sleep, burn and the rest actually do — with the numbers behind them. At the bottom: what "rose sharply" and "fell severely" mean in percent.',
-            quelleLabel: 'Rules from',
             geltung: 'Champions carries no rules page on status conditions of its own. The numbers therefore come from the main series (Gen 9). Where our Champions data names a number it agrees: Will-O-Wisp says 1/16 HP and halved physical attack, Sleep Powder says 1 to 3 turns.',
             wirkung: 'Effect',
             dauer: 'Duration',
@@ -251,10 +249,6 @@
                  + (wort ? esc(wort) : '<span class="sz-stufe-leer">' + esc(c.grund) + '</span>')
                  + '</td></tr>';
         }).join('');
-        var quellen = (m.quellen || []).map(function (q) {
-            return '<a href="' + esc(q.url) + '" target="_blank" rel="noopener noreferrer">'
-                 + esc(q.name) + '</a>';
-        }).join(' · ');
         return '<section class="sz-stufen" aria-labelledby="szStufenTitel">'
              + '<h3 class="sz-stufen-titel" id="szStufenTitel">' + esc(c.stufenTitel) + '</h3>'
              + '<p class="sz-lead">' + esc(c.stufenLead) + '</p>'
@@ -267,7 +261,6 @@
              + '<p class="sz-stufen-hinweis">' + esc(c.stufenGilt) + ' ' + esc(c.stufenGrenze) + '</p>'
              + '<p class="sz-stufen-hinweis">' + esc(c.stufenMeldung) + '</p>'
              + '<p class="sz-stufen-hinweis">' + esc(c.stufenAusnahme) + '</p>'
-             + (quellen ? '<p class="sz-quelle">' + esc(c.quelleLabel) + ' ' + quellen + '</p>' : '')
              + '</section>';
     }
 
@@ -286,16 +279,10 @@
             return true;
         }
 
-        var q = (_daten._meta && _daten._meta.quelle) || {};
         var liste = (_daten.zustaende || []).map(zustandHtml);
 
         host.innerHTML =
             '<p class="sz-lead">' + esc(c.lead) + '</p>'
-          + '<p class="sz-quelle">' + esc(c.quelleLabel) + ' '
-          + '<a href="' + esc(q.url || '#') + '" target="_blank" rel="noopener noreferrer">'
-          + esc(q.name || 'PokéWiki') + '</a>'
-          + (q.gelesen_am ? ' <span class="sz-stand">(' + esc(q.gelesen_am) + ')</span>' : '')
-          + '</p>'
           + '<p class="sz-geltung">' + esc(c.geltung) + '</p>'
           + '<div class="sz-werkzeuge">'
           + '<button type="button" class="sz-alle" data-sz-alle="'

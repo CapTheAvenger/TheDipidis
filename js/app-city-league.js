@@ -5809,6 +5809,66 @@ function cityLeagueJpKartenHtml(erg, de) {
     return h + '</div>';
 }
 
+/* FE-139 (Hausi 23.12.2026): Vorbereitung auf das naechste Set. Zuerst, was
+   gespielt wird und was man dafuer schon kaufen kann; die ganze Liste der neuen
+   Karten (UI-154) steht dahinter. Gerechnet in scripts/build_jp_vorbereitung.py,
+   weil der Vergleich die 37 MB grossen Listen vor dem Set braucht. */
+function cityLeagueJpVorbereitungHtml(d, de, listeHtml) {
+    if (!d || !d.neu || !d.neu.length) return '';
+    var tx = function (a, b) { return de ? a : b; };
+    var zahl = function (x) { return Number(x).toLocaleString(de ? 'de-DE' : 'en-GB'); };
+    var komma = function (x) { var t = Number(x).toFixed(1); return de ? t.replace('.', ',') : t; };
+    var tag = String(d.englisch_ab || '').split('-');
+    var kachel = function (k, zeilen) {
+        return '<div class="jpv-karte"><div class="jpv-bild"><img src="' + escapeHtml(k.bild || '') + '" alt="'
+            + escapeHtml(k.name) + '" loading="lazy">'
+            + (k.geht ? '<span class="jpv-geht">' + escapeHtml(tx('geht im April', 'rotates in April')) + '</span>' : '') + '</div>'
+            + '<div class="jpv-name">' + escapeHtml(k.name) + '</div>'
+            + zeilen.map(function (z, i) { return '<div class="' + (i === zeilen.length - 1 ? 'jpv-klein' : 'jpv-wert') + '">' + escapeHtml(z) + '</div>'; }).join('')
+            + '</div>';
+    };
+    var h = '<h2 class="city-league-info-table-title">' + escapeHtml(tx('Vorbereitung auf das n\u00e4chste Set (', 'Preparing for the next set (') + d.set + ')') + '</h2>'
+        + '<p class="jpv-kopf">' + escapeHtml(tx(
+            d.karten_im_set + ' Karten im Set, ' + d.neu.length + ' davon stehen in den ' + zahl(d.listen) + ' Japan-Listen.',
+            d.karten_im_set + ' cards in the set, ' + d.neu.length + ' of them appear in the ' + zahl(d.listen) + ' Japanese lists.')
+            + (tag.length === 3 ? ' ' + tx('Auf Englisch ab ' + tag[2] + '.' + tag[1] + '.' + tag[0] + '.', 'In English from ' + tag[2] + '/' + tag[1] + '/' + tag[0] + '.') : '')) + '</p>'
+        + '<h3 class="jpv-titel">' + escapeHtml(tx('Neue Karten, die gespielt werden', 'New cards being played')) + '</h3><div class="jpv-grid">'
+        + d.neu.slice(0, 6).map(function (k) {
+            return kachel(k, [komma(k.anteil) + ' % ' + tx('der Listen', 'of lists'), '\u00d8 ' + komma(k.kopien) + ' ' + tx('Kopien', 'copies'), tx('meist ', 'mostly ') + k.deck]);
+        }).join('') + '</div>';
+    if ((d.passend || []).length) {
+        h += '<h3 class="jpv-titel">' + escapeHtml(tx('Schon erh\u00e4ltlich, geh\u00f6rt in die neuen Decks', 'Already out, belongs in the new decks')) + '</h3><div class="jpv-grid">'
+            + d.passend.map(function (k) { return kachel(k, [komma(k.vorher) + ' \u2192 ' + komma(k.anteil) + ' %', k.set + ' ' + k.nummer]); }).join('') + '</div>';
+    }
+    if ((d.bewegt || []).length) {
+        h += '<h3 class="jpv-titel">' + escapeHtml(tx('Das \u00e4ndert sich durch das Set', 'What the set changes')) + '</h3><ul class="jpv-liste">'
+            + d.bewegt.map(function (k) {
+                return '<li><span>' + escapeHtml(k.name) + (k.geht ? ' <small>' + escapeHtml(tx('geht im April', 'rotates in April')) + '</small>' : '') + '</span><b class="'
+                    + (k.anteil >= k.vorher ? 'jpv-hoch' : 'jpv-runter') + '">' + komma(k.vorher) + ' \u2192 ' + komma(k.anteil) + ' %</b></li>';
+            }).join('') + '</ul>';
+    }
+    if (d.listen_vorher) h += '<p class="jpv-fuss">' + escapeHtml(tx('Anteil an allen Japan-Listen vor ' + d.set + ' (' + zahl(d.listen_vorher) + ') und seit ' + d.set + ' (' + zahl(d.listen) + ').',
+        'Share of all Japanese lists before ' + d.set + ' (' + zahl(d.listen_vorher) + ') and since ' + d.set + ' (' + zahl(d.listen) + ').')) + '</p>';
+    return h + '<button type="button" class="btn-modern jpv-alle" aria-expanded="false" onclick="cityLeagueJpAlleZeigen(this)">'
+        + escapeHtml(tx('Alle ' + d.neu.length + ' neuen Karten zeigen', 'Show all ' + d.neu.length + ' new cards')) + '</button>'
+        + '<div class="jpv-rest" hidden>' + listeHtml + '</div>';
+}
+function cityLeagueJpAlleZeigen(knopf) {
+    var rest = knopf.nextElementSibling;
+    rest.hidden = false;
+    knopf.setAttribute('aria-expanded', 'true');
+    knopf.hidden = true;
+}
+window.cityLeagueJpAlleZeigen = cityLeagueJpAlleZeigen;
+/* Festlegung 25.12.2026: japanische Karten zeigen den englischen Print von
+   pokemonproxies; der Scan bleibt nur, wo keiner liegt (UI-182). */
+function cityLeagueJpEnglischeBilder(karten, d) {
+    var bild = {};
+    ((d && d.neu) || []).forEach(function (k) { bild[k.set + '|' + k.nummer] = k.bild; });
+    karten.forEach(function (k) { k.image_url = bild[k.set_code + '|' + k.set_number] || k.image_url; });
+    return karten;
+}
+
 async function cityLeagueJpKartenZeichnen() {
     var mount = document.getElementById('cityLeagueJpKarten');
     if (!mount) return;
@@ -5832,8 +5892,18 @@ async function cityLeagueJpKartenZeichnen() {
         if (!mount) return;
     }
     var erg = cityLeagueJpKartenBerechnen(zeilen);
+    var vorb = null;
+    try {
+        var vr = await fetch('data/jp_vorbereitung.json');
+        if (vr.ok) vorb = await vr.json();
+    } catch (e) { /* ohne die Datei steht die Liste allein da */ }
+    mount = document.getElementById('cityLeagueJpKarten');
+    if (!mount) return;
+    cityLeagueJpEnglischeBilder(erg.karten, vorb);
     window._cityLeagueJpListe = erg.karten;
-    mount.innerHTML = cityLeagueJpKartenHtml(erg, (typeof getLang !== 'function') || getLang() !== 'en');
+    var de = (typeof getLang !== 'function') || getLang() !== 'en';
+    var liste = cityLeagueJpKartenHtml(erg, de);
+    mount.innerHTML = cityLeagueJpVorbereitungHtml(vorb, de, liste) || liste;
 }
 
 async function cityLeagueJpListeKopieren() {

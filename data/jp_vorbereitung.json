@@ -1,0 +1,412 @@
+{
+ "_meta": {
+  "beschreibung": "Vorbereitung auf das naechste Set aus den Japan-Listen (FE-139). Erzeugt von scripts/build_jp_vorbereitung.py.",
+  "quelle": "data/city_league_analysis.csv, data/city_league_analysis_past.csv"
+ },
+ "set": "M7",
+ "karten_im_set": 78,
+ "englisch_ab": "2027-02-06",
+ "neu": [
+  {
+   "name": "Mega Lucario Z ex",
+   "set": "M7",
+   "nummer": "57",
+   "bild": "https://www.pokemonproxies.com/assets/7a-057-Mega_Lucario_Z_ex-9Llh4gNo.png",
+   "anteil": 10.3,
+   "kopien": 2.3,
+   "deck": "Metagross Mega Lucario-Z"
+  },
+  {
+   "name": "Korrina's Determination",
+   "set": "M7",
+   "nummer": "75",
+   "bild": "https://www.pokemonproxies.com/assets/7a-075-Korrina%27s_Seriousness-CnK9ngBB.png",
+   "anteil": 6.9,
+   "kopien": 1.0,
+   "deck": "Metagross Mega Lucario-Z"
+  },
+  {
+   "name": "Mega Absol Z ex",
+   "set": "M7",
+   "nummer": "30",
+   "bild": "https://www.pokemonproxies.com/assets/7a-030-Mega_Absol_Z_ex-BoHNRIoo.png",
+   "anteil": 2.8,
+   "kopien": 1.2,
+   "deck": "Mega Kangaskhan Ogerpon"
+  },
+  {
+   "name": "Revavroom",
+   "set": "M7",
+   "nummer": "61",
+   "bild": "https://www.pokemonproxies.com/assets/7a-061-Revavroom-Dkomhh2-.png",
+   "anteil": 2.0,
+   "kopien": 1.4,
+   "deck": "Metagross Mega Lucario-Z"
+  },
+  {
+   "name": "Fighting Arena",
+   "set": "M7",
+   "nummer": "78",
+   "bild": "https://www.pokemonproxies.com/assets/7a-078-Fight_Arena-Bj_BnIXn.png",
+   "anteil": 1.6,
+   "kopien": 1.1,
+   "deck": "Metagross Mega Lucario-Z"
+  },
+  {
+   "name": "Persian",
+   "set": "M7",
+   "nummer": "70",
+   "bild": "https://www.pokemonproxies.com/assets/7a-070-Persian-SQXEE-uK.png",
+   "anteil": 0.7,
+   "kopien": 4.0,
+   "deck": "Persian Meowth-Galar"
+  },
+  {
+   "name": "Riolu",
+   "set": "M7",
+   "nummer": "44",
+   "bild": "https://www.pokemonproxies.com/assets/7a-044-Riolu-BNlew_Ub.png",
+   "anteil": 0.4,
+   "kopien": 1.8,
+   "deck": "Metagross Mega Excadrill"
+  },
+  {
+   "name": "Varoom",
+   "set": "M7",
+   "nummer": "60",
+   "bild": "https://www.pokemonproxies.com/assets/7a-060-Varoom-BV534Coq.png",
+   "anteil": 0.2,
+   "kopien": 1.1,
+   "deck": "Metagross Mega Excadrill"
+  },
+  {
+   "name": "Bonding Sash",
+   "set": "M7",
+   "nummer": "74",
+   "bild": "https://www.pokemonproxies.com/assets/7a-074-Bonding_Sash-BxttWcWt.png",
+   "anteil": 0.1,
+   "kopien": 1.0,
+   "deck": "Mega Lucario Solrock"
+  },
+  {
+   "name": "Crasher Wake's Passion",
+   "set": "M7",
+   "nummer": "76",
+   "bild": "https://www.pokemonproxies.com/assets/7a-076-Crasher_Wake%27s_Fervor-Cepn93jo.png",
+   "anteil": 0.1,
+   "kopien": 1.2,
+   "deck": "Palafin Dudunsparce"
+  },
+  {
+   "name": "Meowth",
+   "set": "M7",
+   "nummer": "69",
+   "bild": "https://www.pokemonproxies.com/assets/7a-069-Meowth-D-N8vFkV.png",
+   "anteil": 0.1,
+   "kopien": 4.0,
+   "deck": "Persian Meowth-Galar"
+  },
+  {
+   "name": "Yanma",
+   "set": "M7",
+   "nummer": "4",
+   "bild": "https://www.pokemonproxies.com/assets/7a-004-Yanma-DnAe0DaZ.png",
+   "anteil": 0.1,
+   "kopien": 2.6,
+   "deck": "Sinistcha Ogerpon"
+  },
+  {
+   "name": "Gabite",
+   "set": "M7",
+   "nummer": "66",
+   "bild": "https://www.pokemonproxies.com/assets/7a-066-Gabite-CM6yOmtc.png",
+   "anteil": 0.0,
+   "kopien": 3.0,
+   "deck": "Mega Garchomp-Z Dragapult"
+  },
+  {
+   "name": "Gible",
+   "set": "M7",
+   "nummer": "65",
+   "bild": "https://www.pokemonproxies.com/assets/7a-065-Gible-BdiNWlos.png",
+   "anteil": 0.0,
+   "kopien": 4.0,
+   "deck": "Mega Garchomp-Z Dragapult"
+  },
+  {
+   "name": "Glimmet",
+   "set": "M7",
+   "nummer": "53",
+   "bild": "https://www.pokemonproxies.com/assets/7a-053-Glimmet-BUt89hYE.png",
+   "anteil": 0.0,
+   "kopien": 1.0,
+   "deck": "Grimmsnarl Munkidori"
+  },
+  {
+   "name": "Hawlucha",
+   "set": "M7",
+   "nummer": "46",
+   "bild": "https://www.pokemonproxies.com/assets/7a-046-Hawlucha-CP-Fa-d0.png",
+   "anteil": 0.0,
+   "kopien": 4.0,
+   "deck": "Machamp Hawlucha"
+  },
+  {
+   "name": "Inkay",
+   "set": "M7",
+   "nummer": "51",
+   "bild": "https://www.pokemonproxies.com/assets/7a-051-Inkay-ukerQNcw.png",
+   "anteil": 0.0,
+   "kopien": 1.0,
+   "deck": "Seaking Festival Lead"
+  },
+  {
+   "name": "Machamp",
+   "set": "M7",
+   "nummer": "39",
+   "bild": "https://www.pokemonproxies.com/assets/7a-039-Machamp-CePlTJPI.png",
+   "anteil": 0.0,
+   "kopien": 3.0,
+   "deck": "Machamp Hawlucha"
+  },
+  {
+   "name": "Machoke",
+   "set": "M7",
+   "nummer": "38",
+   "bild": "https://www.pokemonproxies.com/assets/7a-038-Machoke-DazFaa2H.png",
+   "anteil": 0.0,
+   "kopien": 3.0,
+   "deck": "Machamp Hawlucha"
+  },
+  {
+   "name": "Machop",
+   "set": "M7",
+   "nummer": "37",
+   "bild": "https://www.pokemonproxies.com/assets/7a-037-Machop-B730VIG8.png",
+   "anteil": 0.0,
+   "kopien": 3.0,
+   "deck": "Machamp Hawlucha"
+  },
+  {
+   "name": "Malamar",
+   "set": "M7",
+   "nummer": "52",
+   "bild": "https://www.pokemonproxies.com/assets/7a-052-Malamar-CpgoOELu.png",
+   "anteil": 0.0,
+   "kopien": 1.0,
+   "deck": "Seaking Festival Lead"
+  },
+  {
+   "name": "Mawile",
+   "set": "M7",
+   "nummer": "56",
+   "bild": "https://www.pokemonproxies.com/assets/7a-056-Mawile-BnghW783.png",
+   "anteil": 0.0,
+   "kopien": 1.0,
+   "deck": "Metagross Mega Lucario-Z"
+  },
+  {
+   "name": "Mega Garchomp Z ex",
+   "set": "M7",
+   "nummer": "67",
+   "bild": "https://www.pokemonproxies.com/assets/7a-067-Mega_Garchomp_Z_ex-CdJm3w-o.png",
+   "anteil": 0.0,
+   "kopien": 3.0,
+   "deck": "Mega Garchomp-Z Dragapult"
+  },
+  {
+   "name": "Mega Glimmora ex",
+   "set": "M7",
+   "nummer": "54",
+   "bild": "https://www.pokemonproxies.com/assets/7a-054-Mega_Glimmora_ex-D1LCjGuS.png",
+   "anteil": 0.0,
+   "kopien": 1.0,
+   "deck": "Grimmsnarl Munkidori"
+  },
+  {
+   "name": "Meloetta",
+   "set": "M7",
+   "nummer": "32",
+   "bild": "https://www.pokemonproxies.com/assets/7a-032-Meloetta-B6mvJTR5.png",
+   "anteil": 0.0,
+   "kopien": 1.0,
+   "deck": "Azumarill Pikachu"
+  },
+  {
+   "name": "Regigigas",
+   "set": "M7",
+   "nummer": "73",
+   "bild": "https://www.pokemonproxies.com/assets/7a-073-Regigigas-BV-khd3D.png",
+   "anteil": 0.0,
+   "kopien": 1.0,
+   "deck": "Mega Kangaskhan Talonflame"
+  },
+  {
+   "name": "Sigilyph ex",
+   "set": "M7",
+   "nummer": "31",
+   "bild": "https://www.pokemonproxies.com/assets/7a-031-Sigilyph_ex-DM70FEfW.png",
+   "anteil": 0.0,
+   "kopien": 1.0,
+   "deck": "Mega Venusaur Ogerpon"
+  },
+  {
+   "name": "Throh",
+   "set": "M7",
+   "nummer": "45",
+   "bild": "https://www.pokemonproxies.com/assets/7a-045-Throh-BL4EAVoa.png",
+   "anteil": 0.0,
+   "kopien": 3.0,
+   "deck": "Machamp Hawlucha"
+  },
+  {
+   "name": "Togedemaru ex",
+   "set": "M7",
+   "nummer": "59",
+   "bild": "https://www.pokemonproxies.com/assets/7a-059-Togedemaru_ex-CPAocXhb.png",
+   "anteil": 0.0,
+   "kopien": 1.0,
+   "deck": "Metagross Mega Lucario-Z"
+  },
+  {
+   "name": "Vibrava",
+   "set": "M7",
+   "nummer": "63",
+   "bild": "https://www.pokemonproxies.com/assets/7a-063-Vibrava-CJeZnI3Q.png",
+   "anteil": 0.0,
+   "kopien": 3.0,
+   "deck": "Mega Garchomp-Z Dragapult"
+  },
+  {
+   "name": "Yanmega",
+   "set": "M7",
+   "nummer": "5",
+   "bild": "https://www.pokemonproxies.com/assets/7a-005-Yanmega-Di49zD4p.png",
+   "anteil": 0.0,
+   "kopien": 1.0,
+   "deck": "Yanmega Arboliva"
+  }
+ ],
+ "listen": 4093,
+ "listen_vorher": 7869,
+ "passend": [
+  {
+   "name": "Team Rocket's Petrel",
+   "set": "DRI",
+   "nummer": "176",
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_176_R_EN_LG.png",
+   "anteil": 24.7,
+   "vorher": 16.8
+  },
+  {
+   "name": "Metagross",
+   "set": "CRI",
+   "nummer": "61",
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_061_R_EN_LG.png",
+   "anteil": 16.6,
+   "vorher": 9.0
+  },
+  {
+   "name": "Riolu",
+   "set": "PRE",
+   "nummer": "50",
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_050_R_EN_LG.png",
+   "anteil": 8.9,
+   "vorher": 1.9,
+   "geht": true
+  },
+  {
+   "name": "Metang",
+   "set": "TEF",
+   "nummer": "114",
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_114_R_EN_LG.png",
+   "anteil": 11.5,
+   "vorher": 4.5,
+   "geht": true
+  },
+  {
+   "name": "Genesect ex",
+   "set": "BLK",
+   "nummer": "67",
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/BLK/BLK_067_R_EN_LG.png",
+   "anteil": 11.8,
+   "vorher": 4.9
+  },
+  {
+   "name": "Wally's Compassion",
+   "set": "MEG",
+   "nummer": "132",
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_132_R_EN_LG.png",
+   "anteil": 12.6,
+   "vorher": 5.8
+  }
+ ],
+ "bewegt": [
+  {
+   "name": "Judge",
+   "set": "POR",
+   "nummer": "76",
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_076_R_EN_LG.png",
+   "anteil": 60.1,
+   "vorher": 49.9
+  },
+  {
+   "name": "Tool Scrapper",
+   "set": "ASC",
+   "nummer": "212",
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_212_R_EN_LG.png",
+   "anteil": 13.4,
+   "vorher": 3.6
+  },
+  {
+   "name": "Jamming Tower",
+   "set": "TWM",
+   "nummer": "153",
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_153_R_EN_LG.png",
+   "anteil": 22.0,
+   "vorher": 15.1,
+   "geht": true
+  },
+  {
+   "name": "Gravity Mountain",
+   "set": "SSP",
+   "nummer": "177",
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_177_R_EN_LG.png",
+   "anteil": 22.2,
+   "vorher": 15.6,
+   "geht": true
+  },
+  {
+   "name": "Lillie's Determination",
+   "set": "MEG",
+   "nummer": "119",
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_119_R_EN_LG.png",
+   "anteil": 78.5,
+   "vorher": 86.7
+  },
+  {
+   "name": "Rosa's Encouragement",
+   "set": "POR",
+   "nummer": "84",
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_084_R_EN_LG.png",
+   "anteil": 13.9,
+   "vorher": 22.6
+  },
+  {
+   "name": "Team Rocket's Watchtower",
+   "set": "DRI",
+   "nummer": "180",
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_180_R_EN_LG.png",
+   "anteil": 14.5,
+   "vorher": 26.7
+  },
+  {
+   "name": "Special Red Card",
+   "set": "CRI",
+   "nummer": "82",
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_082_R_EN_LG.png",
+   "anteil": 38.3,
+   "vorher": 51.3
+  }
+ ]
+}

@@ -14,7 +14,7 @@ describe('FE-47 Rotations-Check je Deck', () => {
         assert.ok(block, 'Zaehler fehlt');
         assert.strictEqual(block[1], 'H');
         const code = block[0].replace(/\nfunction dsRotationsZeile$/, '')
-            + '\nreturn { dsMarkenIndexBauen, dsRotiertZaehlen };';
+            + '\nreturn { dsMarkenIndexBauen, dsRotiertZaehlen, dsRotierteKarten, dsHauptkarte };';
         const f = new Function(code)();
         const ix = f.dsMarkenIndexBauen({ marks: { H: { TWM: '128-130', PAL: '1' }, I: { MEG: '131' }, G: { PAL: '185' } } });
         const deck = { 'Dreepy (TWM 128)': 4, 'Drakloak (TWM 129)': 4, 'Ultra Ball (MEG 131)': 4,
@@ -29,8 +29,16 @@ describe('FE-47 Rotations-Check je Deck', () => {
         const nurAlt = (set, nr) => (set === 'TWM' && nr === '129') ? ['TWM-129', 'PAL-185'] : [];
         assert.strictEqual(f.dsRotiertZaehlen(deck, ix, nurAlt), 8, 'Nachdruck mit aelterer Marke rettet nicht');
     });
+    it('FE-140: die Hauptkarte ist das Pokémon, nach dem das Deck heisst — ausgefuehrt', () => {
+        const f = new Function(block[0].replace(/\nfunction dsRotationsZeile$/, '') + '\nreturn dsHauptkarte;')();
+        assert.strictEqual(f({ archetype: 'Dragapult Dusknoir', name: 'Johnny pult' }, ['Dusknoir', 'Dreepy', 'Dragapult ex']), 'Dragapult ex');
+        assert.strictEqual(f({ archetype: 'Custom', name: 'Mega Excadrill - Frankfurt' }, ['Drilbur', 'Mega Excadrill ex']), 'Mega Excadrill ex');
+        assert.strictEqual(f({ archetype: "N\u2019s Zoroark" }, ["N's Zorua", "N's Zoroark ex"]), "N's Zoroark ex");
+        assert.strictEqual(f({ archetype: 'Lucario' }, ['Riolu', 'Mega Lucario ex']), 'Mega Lucario ex');
+        assert.strictEqual(f({ archetype: 'Basic Box', name: 'Test' }, ['Meowth ex', 'Latias ex']), null, 'ohne Treffer wird nicht geraten');
+    });
     it('steht in der Deckzeile unter Archetyp und Kartenzahl', () => {
-        const i = src.indexOf('${dsRotationsZeile(deck.cards)}');
+        const i = src.indexOf('${dsRotationsZeile(deck.cards, deck)}');
         assert.ok(i > 0);
         assert.ok(src.lastIndexOf('deck-name-col', i) > src.lastIndexOf('deck-action-buttons', i));
     });

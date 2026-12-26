@@ -2689,6 +2689,30 @@
         }
     }
 
+    // UI-179: das Datum eines Turniers nachtraeglich aendern. Gezeigt wird der
+    // erste Turniertag; verschoben wird jedes Match um dieselbe Zahl von Tagen,
+    // Uhrzeit und Reihenfolge bleiben, und Tag 2 bleibt der Tag nach Tag 1.
+    function bjTagVon(ms) {
+        const d = new Date(ms);
+        const z = (n) => String(n).padStart(2, '0');
+        return d.getFullYear() + '-' + z(d.getMonth() + 1) + '-' + z(d.getDate());
+    }
+    function bjErsterTag(entries) {
+        const zeiten = entries.map(e => Number(e.createdAtMs)).filter(ms => ms > 0);
+        return zeiten.length ? bjTagVon(Math.min(...zeiten)) : '';
+    }
+    function bjTageZwischen(von, nach) {
+        const t = (s) => { const [j, m, d] = String(s).split('-').map(Number); return Date.UTC(j, m - 1, d); };
+        const n = Math.round((t(nach) - t(von)) / 86400000);
+        return Number.isFinite(n) ? n : 0;
+    }
+    function bjVerschiebe(ms, tage) {
+        if (!(Number(ms) > 0) || !tage) return ms;
+        const d = new Date(Number(ms));
+        d.setDate(d.getDate() + tage);
+        return d.getTime();
+    }
+
     function openEditTournamentModal(tournamentName) {
         _editTournamentOrigName = tournamentName;
         const entries = journalHistoryCache.filter(e => e.tournamentName === tournamentName);
@@ -2700,6 +2724,8 @@
 
         populateMetaFormatSelects();
         document.getElementById('bjEditTournName').value = tournamentName || '';
+        const datumFeld = document.getElementById('bjEditTournDate');
+        if (datumFeld) datumFeld.value = bjErsterTag(entries);
         document.getElementById('bjEditTournMeta').value = firstEntry.meta || '';
         document.getElementById('bjEditTournType').value = firstEntry.tournamentType || '';
         document.querySelectorAll('#bjEditTournTypeGroup .bj-type-chip').forEach(c => {
@@ -2762,6 +2788,10 @@
         // Liste gilt. Das ist zugleich der "Liste aktualisieren"-Knopf,
         // ohne dass es einen zweiten Knopf braucht.
         const altGruppe = journalHistoryCache.filter(e => e.tournamentName === _editTournamentOrigName);
+        // Geschrieben wird das Datum nur, wenn das Feld geaendert wurde.
+        const alterTag = bjErsterTag(altGruppe);
+        const neuerTag = String(document.getElementById('bjEditTournDate')?.value || '').trim();
+        const tage = (alterTag && neuerTag) ? bjTageZwischen(alterTag, neuerTag) : 0;
         const alterSchnapp = bjFindeSchnappschuss(altGruppe);
         const gewaehlteId = String(document.getElementById('bjEditTournSnapshot')?.value || '').trim();
         let neuerSchnapp;                       // undefined = unveraendert lassen
@@ -2787,6 +2817,7 @@
                 e.tournamentType = newType;
                 e.placement = newPlacement;
                 if (newDeck) e.ownDeck = newDeck;
+                if (tage) e.createdAtMs = bjVerschiebe(e.createdAtMs, tage);
                 if (neuerSchnapp !== undefined) e.deckSnapshot = neuerSchnapp;
                 outboxChanged = true;
             }
@@ -2805,7 +2836,9 @@
                 if (!snap.empty) {
                     const batch = window.db.batch();
                     snap.forEach(doc => {
+                        const ms = tage ? Number((doc.data() || {}).createdAtMs) : 0;
                         batch.update(doc.ref, {
+                            ...(ms > 0 ? { createdAtMs: bjVerschiebe(ms, tage) } : {}),
                             tournamentName: newName,
                             meta: newMeta,
                             tournamentType: newType,
@@ -2831,6 +2864,7 @@
                 e.tournamentType = newType;
                 e.placement = newPlacement;
                 if (newDeck) e.ownDeck = newDeck;
+                if (tage) e.createdAtMs = bjVerschiebe(e.createdAtMs, tage);
                 if (neuerSchnapp !== undefined) e.deckSnapshot = neuerSchnapp;
             }
         });

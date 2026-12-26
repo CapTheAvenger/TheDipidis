@@ -4981,9 +4981,6 @@
             
             if (!filterSelect || !archetype || !window.currentCurrentMetaDeckCards) return;
             
-            if (window.KartenGruende) {
-                window.KartenGruende.zeichnen(document.getElementById('currentMetaKartenGruende'), archetype, window.currentCurrentMetaDeckCards);
-            }
             const filterValue = filterSelect.value;
             /* FE-77: unter einer Variante zaehlen nur deren Listen — Anteil
                und Ø kommen dann aus den Einzellisten (js/deck-variante.js). */
@@ -4991,6 +4988,9 @@
             const allCards = (_var && _var.aktiv(archetype))
                 ? _var.variantenKarten(window.currentCurrentMetaDeckCards, _var.listenDerVariante(archetype))
                 : window.currentCurrentMetaDeckCards;
+            if (window.KartenGruende) {
+                window.KartenGruende.zeichnen(document.getElementById('currentMetaKartenGruende'), archetype, allCards);
+            }
             const filteredCards = applyShareFilterWithAceSpecBoost(allCards, filterValue);
             
             devLog(`Filter applied: ${filterValue}, showing ${filteredCards.length} of ${allCards.length} cards`);

@@ -146,8 +146,9 @@ describe('Japan-Vorlagen: Namen unserer Decks (Hausi 26.12.2026)', () => {
         assert.deepEqual(liste.map((x) => x.name), ['Slowking', 'Basic Box', 'Basic Box Talonflame']);
     });
     it('kein Name fuer ein unbekanntes Deck und keiner mit einem Pokémon, das nicht drin ist', () => {
-        const liste = [v('Mega Lucario Solrock', 3, [3, 'Mega Lucario ex'], [4, 'Riolu']), v('Neu Neuer', 1, [4, 'Neu'], [3, 'Neuer'])];
+        const liste = [v('Mega Lucario Solrock', 3, [3, 'Mega Lucario ex'], [4, 'Riolu']), v('Neu Neuer', 1, [4, 'Neu'], [3, 'Neuer']), v('Halb', 2, [4, 'Slowking'], [4, 'Neu'], [4, 'Neuer'])];
         J.benenne(liste, prof());
-        assert.deepEqual(liste.map((x) => x.name), [undefined, undefined]);
+        assert.deepEqual(liste.map((x) => x.name), [undefined, undefined, undefined]);
+        assert.match(fs.readFileSync(path.join(ROOT, 'scripts', 'showdown_vorlagen_jp.js'), 'utf8'), /\n    benenne\(vorlagen, profile\(/);
     });
 });

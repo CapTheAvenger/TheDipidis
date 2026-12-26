@@ -2713,6 +2713,14 @@
         return d.getTime();
     }
 
+    /* Ein vertipptes Jahr („0026“) schriebe Zeitstempel vor 1970 und liesse sich danach nicht mehr
+       zurueckstellen. Erlaubt: 2016 bis Ende des naechsten Jahres. */
+    function bjTagErlaubt(tag, heute) {
+        const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(tag || ''));
+        const jahr = m ? Number(m[1]) : 0;
+        return jahr >= 2016 && jahr <= (heute || new Date()).getFullYear() + 1;
+    }
+
     function openEditTournamentModal(tournamentName) {
         _editTournamentOrigName = tournamentName;
         const entries = journalHistoryCache.filter(e => e.tournamentName === tournamentName);
@@ -2725,7 +2733,11 @@
         populateMetaFormatSelects();
         document.getElementById('bjEditTournName').value = tournamentName || '';
         const datumFeld = document.getElementById('bjEditTournDate');
-        if (datumFeld) datumFeld.value = bjErsterTag(entries);
+        if (datumFeld) {
+            datumFeld.min = '2016-01-01';
+            datumFeld.max = (new Date().getFullYear() + 1) + '-12-31';
+            datumFeld.value = bjErsterTag(entries);
+        }
         document.getElementById('bjEditTournMeta').value = firstEntry.meta || '';
         document.getElementById('bjEditTournType').value = firstEntry.tournamentType || '';
         document.querySelectorAll('#bjEditTournTypeGroup .bj-type-chip').forEach(c => {
@@ -2804,6 +2816,11 @@
 
         if (!newName) {
             showToast(battleJournalText('bj.editNameRequired', 'Tournament name is required.'), 'warning');
+            return;
+        }
+
+        if (tage && !bjTagErlaubt(neuerTag)) {
+            showToast(battleJournalText('bj.editDateInvalid', 'Please check the date.'), 'warning');
             return;
         }
 

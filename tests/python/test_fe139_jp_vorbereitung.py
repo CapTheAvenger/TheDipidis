@@ -55,3 +55,13 @@ def test_trainer_zaehlen_ueber_alle_drucke_und_duenne_listen_sagen_nichts():
     helfer = next(k for k in e["passend"] + e["bewegt"] if k["name"] == "Helfer")
     assert helfer["anteil"] == round(100 * 100 / 300, 1) and helfer["vorher"] == 10.0
     assert lauf([z("1", "Neu", 50, "Neuling ex", "MX", "1", "Basic", 40)]) is None
+
+
+def test_schwellen_kaum_gestiegen_ist_nicht_passend_und_ein_randfall_macht_kein_neues_deck():
+    # Partner steht vorher schon in 60 % der Listen: 60 -> 61 ist kein Grund, ihn zu empfehlen
+    vorher = VORHER + [z("0", "Alt", 400, "Dauer", "EEE", "1", "Item", 240)]
+    jetzt = JETZT + [z("1", "Neu", 100, "Dauer", "EEE", "1", "Item", 95), z("1", "Alt", 200, "Dauer", "EEE", "1", "Item", 88)]
+    assert "Dauer" not in [k["name"] for k in lauf(jetzt, vorher)["passend"]]
+    # „Alt“ spielt die neue Karte in 2 % der Listen: seine Karten gehoeren nicht zu den neuen Decks
+    rand = JETZT + [z("1", "Alt", 200, "Neuling ex", "MX", "1", "Basic", 4), z("1", "Alt", 200, "Altling", "FFF", "2", "Basic", 190)]
+    assert "Altling" not in [k["name"] for k in lauf(rand)["passend"]]

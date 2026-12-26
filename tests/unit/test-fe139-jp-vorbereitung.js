@@ -26,6 +26,13 @@ test('ohne neue Karten kein Block; Englisch bleibt englisch', () => {
     const h = F.cityLeagueJpVorbereitungHtml(D, false, '');
     assert.ok(h.includes('rotates in April') && !/Karten|Listen|geht/.test(h.replace(/<[^>]*>/g, ' ')));
 });
+test('der Block ist eingebaut und der Knopf oeffnet die volle Liste', () => {
+    assert.ok(/mount\.innerHTML = cityLeagueJpVorbereitungHtml\(vorb, de, liste\) \|\| liste;/.test(Q));
+    const oeffnen = new Function('window', block[0] + '\nreturn cityLeagueJpAlleZeigen;')({});
+    const rest = { hidden: true }, knopf = { nextElementSibling: rest, hidden: false, setAttribute() {} };
+    oeffnen(knopf);
+    assert.deepStrictEqual([rest.hidden, knopf.hidden], [false, true]);
+});
 test('UI-182: die volle Liste zeigt den englischen Print, der Scan bleibt nur ohne einen', () => {
     const k = F.cityLeagueJpEnglischeBilder([{ set_code: 'MX', set_number: '1', image_url: 'scan' }, { set_code: 'MX', set_number: '99', image_url: 'scan' }], D);
     assert.deepStrictEqual(k.map((x) => x.image_url), ['b1', 'scan']);

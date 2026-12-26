@@ -19,9 +19,11 @@ test('der Anteil kommt aus den geladenen Karten: Pokemon ueber den Druck, Traine
         { card_name: 'Tier', set_code: 'CCC', set_number: '3', type: 'Basic', percentage_in_archetype: '99' },
         { card_name: 'Helfer', set_code: 'ZZZ', set_number: '7', type: 'Supporter', percentage_in_archetype: '20' },
     ];
-    assert.strictEqual(KG.anteil({ set: 'AAA', nr: '1', name: 'Tier' }, karten, hilfe.drucke('AAA', '1')), 64.6);
-    assert.strictEqual(KG.anteil({ set: 'DDD', nr: '4', name: 'Tier' }, karten, []), null, 'gleicher Name, anderes Pokemon');
-    assert.strictEqual(KG.anteil({ set: 'DDD', nr: '4', name: 'Helfer' }, karten, []), 20);
+    assert.deepStrictEqual([
+        KG.anteil({ set: 'AAA', nr: '1', name: 'Tier' }, karten, hilfe.drucke('AAA', '1')),
+        KG.anteil({ set: 'DDD', nr: '4', name: 'Tier' }, karten, []),        // gleicher Name, anderes Pokemon
+        KG.anteil({ set: 'DDD', nr: '4', name: 'Helfer' }, karten, []),
+    ], [64.6, null, 20]);
 });
 
 test('eine Karte, die in keiner geladenen Liste steht, wird nicht begruendet; ohne Karte kein Block', () => {
@@ -50,5 +52,23 @@ test('jeder gepflegte Eintrag nennt Grund, Grenze und Beleg in beiden Sprachen â
 
 test('die Deck-Analyse zeichnet den Block', () => {
     assert.ok(lies('index.html').includes('id="currentMetaKartenGruende"'));
-    assert.ok(/KartenGruende\.zeichnen\(document\.getElementById\('currentMetaKartenGruende'\), archetype/.test(lies('js/app-current-meta-analysis.js')));
+    // allCards = dieselben Karten wie die Kacheln, auch unter einer Variante
+    assert.ok(/KartenGruende\.zeichnen\(document\.getElementById\('currentMetaKartenGruende'\), archetype, allCards\)/.test(lies('js/app-current-meta-analysis.js')));
+});
+
+test('zeichnen zeigt den Block, versteckt ihn ohne Eintrag und schreibt nicht in ein inzwischen anderes Deck', async () => {
+    const x = { set: 'DDD', nr: '4', name: 'Helfer', de: 'Grund', en: 'R', grenze_de: 'G', grenze_en: 'L' };
+    let frei; const bereit = new Promise(r => { frei = r; });
+    const c = vm.createContext({ window: {}, getLang: () => 'de', fetch: () => bereit.then(() => ({ ok: true, json: () => ({ decks: { A: [x] } }) })) });
+    vm.runInContext(lies('js/karten-gruende.js'), c);
+    const K = c.window.KartenGruende, karten = [
+        { card_name: 'Helfer', set_code: 'ZZZ', set_number: '7', type: 'Supporter', percentage_in_archetype: '20' },
+        { card_name: 'Helfer', set_code: 'YYY', set_number: '8', type: 'Supporter', percentage_in_archetype: '35' }];
+    const ziel = { dataset: {}, hidden: true, innerHTML: '' };
+    const alt = K.zeichnen(ziel, 'A', karten), neu = K.zeichnen(ziel, 'B', karten);
+    frei(); await alt; await neu;
+    assert.deepStrictEqual([ziel.hidden, ziel.innerHTML], [true, '']);
+    await K.zeichnen(ziel, 'A', karten);
+    assert.strictEqual(ziel.hidden, false);
+    assert.ok(ziel.innerHTML.includes('35 % der Listen'), 'der Anteil des haeufigsten Drucks');
 });

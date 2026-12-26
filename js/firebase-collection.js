@@ -2752,26 +2752,30 @@ function dsRotierteKarten(cards, index, drucke) {
   return raus;
 }
 /* FE-140 (Hausi 23.12.2026: „das wichtigste, der Main Attacker und Namensgeber des Decks,
-   fliegt mit Rotation raus. Das muss deutlicher hervorgehen“): das Pokémon, nach dem das
-   Deck heisst. Gesucht im Archetyp, dann im Decknamen; nur unter den Pokémon des Decks,
-   das am weitesten vorn genannte zuerst. Kein Treffer (Basic Box) = null, geraten wird nicht. */
-function dsHauptkarte(deck, pokemonNamen) {
-  const glatt = function (s) { return ' ' + String(s || '').toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/[^a-z0-9\u00e0-\u00ff']+/g, ' ').trim() + ' '; };
-  const texte = [deck && deck.archetype, deck && deck.name].map(glatt);
-  for (const text of texte) {
-    let best = null;
-    (pokemonNamen || []).forEach(function (name) {
-      const kern = glatt(name).replace(/ (ex|v|vmax|vstar) $/, ' ');
-      const formen = [kern, kern.replace(/^ mega /, ' ')];
-      formen.forEach(function (f) {
-        const i = f.trim() ? text.indexOf(f) : -1;
-        if (i === -1) return;
-        if (!best || i < best.i || (i === best.i && f.length > best.l)) best = { i: i, l: f.length, name: name };
-      });
+   fliegt mit Rotation raus. Das muss deutlicher hervorgehen“): die Pokémon, nach denen das
+   Deck heisst, in der Reihenfolge des Namens. Verglichen werden Woerter („Ogerpon“ meint
+   Teal Mask Ogerpon ex), erst im Archetyp, dann im Decknamen. Mega Kangaskhan zaehlt nur,
+   wenn sonst keins genannt ist: es steht als Helfer in vielen Decks (Kangaskhan Slowking).
+   Kein Treffer (Basic Box, Festival Lead) = leere Liste, geraten wird nicht. */
+function dsNamensgeber(deck, pokemon) {
+  const woerter = function (s) {
+    return String(s || '').toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/\b[a-z\u00e0-\u00ff]+'s\b/g, ' ')
+      .split(/[^a-z\u00e0-\u00ff]+/).filter(function (w) { return w.length > 2 && !/^(mega|mask|vmax|vstar|basic|box|deck|test)$/.test(w); });
+  };
+  const karten = (pokemon || []).map(function (k) { return { name: k.name, anzahl: k.anzahl, w: woerter(k.name) }; });
+  for (const text of [deck && deck.archetype, deck && deck.name]) {
+    const genannt = woerter(text), aus = [];
+    genannt.forEach(function (wort) {
+      const treffer = function (k) { return k.w.filter(function (w) { return genannt.includes(w); }).length; };
+      const beste = karten.filter(function (k) { return k.w.includes(wort); }).sort(function (x, y) {
+        return treffer(y) - treffer(x) || Number(/ ex$/.test(y.name)) - Number(/ ex$/.test(x.name)) || y.anzahl - x.anzahl;
+      })[0];
+      if (beste && !aus.includes(beste.name)) aus.push(beste.name);
     });
-    if (best) return best.name;
+    const ohneHelfer = aus.filter(function (n) { return n !== 'Mega Kangaskhan ex'; });
+    if (aus.length) return ohneHelfer.length ? ohneHelfer : aus;
   }
-  return null;
+  return [];
 }
 function dsRotationsZeile(cards, deck) {
   if (_dsMarkenIndex === undefined) {
@@ -2812,23 +2816,24 @@ function dsRotationsZeile(cards, deck) {
   const pokemon = [];
   Object.keys(cards).forEach(function (key) {
     const m = /^(.*?)\s*\(([A-Z0-9-]+)\s+([A-Za-z0-9-]+)\)\s*$/.exec(key);
-    if (m && cards[key] > 0 && istPokemon(m[2], m[3])) pokemon.push(m[1]);
+    if (m && cards[key] > 0 && istPokemon(m[2], m[3])) pokemon.push({ name: m[1], anzahl: cards[key] });
   });
-  const haupt = dsHauptkarte(deck, pokemon);
-  const hauptGeht = !!haupt && raus.some(function (k) { return k.name === haupt; });
-  const kaum = !haupt && n >= DS_KAUM_SPIELBAR;
-  if (hauptGeht || kaum) return dsRotationsWarnung(raus, n, hauptGeht ? haupt : '', istPokemon, de);
+  const geber = dsNamensgeber(deck, pokemon);
+  const weg = geber.filter(function (g) { return raus.some(function (k) { return k.name === g; }); });
+  const hauptGeht = geber.length > 0 && weg[0] === geber[0];
+  if (hauptGeht || n >= DS_KAUM_SPIELBAR) return dsRotationsWarnung(raus, n, hauptGeht ? weg : [], istPokemon, de);
+  const haupt = geber[0] || '';
   const txt = de ? `rotiert im April: ${n} ${n === 1 ? 'Karte' : 'Karten'} (Marke ${DS_ROTIERT_MARKE})`
                  : `rotates in April: ${n} ${n === 1 ? 'card' : 'cards'} (mark ${DS_ROTIERT_MARKE})`;
   const bleibt = haupt ? `<div class="deck-rotation-text">${escapeHtml(de ? haupt + ' bleibt im Format.' : haupt + ' stays in the format.')}</div>` : '';
   return `<div class="deck-rotation">${txt}</div>${bleibt}`;
 }
-/* Ab so vielen gehenden Karten ist ein Deck ohne erkennbare Hauptkarte zwar legal nachzubauen,
-   aber nicht mehr dasselbe (Hausi 23.12. zu Basic Box, Day 2 im Schnitt 24,1 von 60). */
+/* Ab so vielen gehenden Karten ist ein Deck kaum noch dasselbe, auch wenn sein Name bleibt
+   (Hausi 23.12. zu Basic Box, Day 2 im Schnitt 24,1 von 60). */
 const DS_KAUM_SPIELBAR = 20;
-function dsRotationsWarnung(raus, n, haupt, istPokemon, de) {
+function dsRotationsWarnung(raus, n, namen, istPokemon, de) {
   const sortiert = raus.slice().sort(function (a, b) {
-    return (Number(b.name === haupt) - Number(a.name === haupt))
+    return (Number(namen.includes(b.name)) - Number(namen.includes(a.name)))
       || (Number(istPokemon(b.set, b.nr)) - Number(istPokemon(a.set, a.nr))) || (b.anzahl - a.anzahl);
   });
   const bild = function (k) {
@@ -2836,10 +2841,11 @@ function dsRotationsWarnung(raus, n, haupt, istPokemon, de) {
     const titel = escapeHtml(k.anzahl + '\u00d7 ' + k.name + ' (' + k.set + ' ' + k.nr + ')');
     return `<span class="deck-raus-karte" title="${titel}"><img src="${escapeHtml(c.image_url || '')}" alt="${titel}" loading="lazy"><b>${k.anzahl}</b></span>`;
   };
-  const kopf = haupt ? (de ? `${haupt} geht im April \u00b7 ${n} Karten` : `${haupt} rotates in April \u00b7 ${n} cards`)
+  const wer = namen.length > 1 ? namen.slice(0, 2).join(de ? ' und ' : ' and ') : namen[0];
+  const kopf = wer ? (de ? `${wer} ${namen.length > 1 ? 'gehen' : 'geht'} im April \u00b7 ${n} Karten` : `${wer} ${namen.length > 1 ? 'rotate' : 'rotates'} in April \u00b7 ${n} cards`)
                      : (de ? `${n} Karten gehen im April` : `${n} cards rotate in April`);
-  const satz = haupt ? (de ? 'Die Hauptkarte fehlt danach, das Deck ist so nicht mehr spielbar.' : 'Its main card is gone after that, the deck no longer works like this.')
-                     : (de ? 'Das Deck bleibt dem Namen nach legal, ist so aber kaum noch spielbar.' : 'The deck stays legal by name but barely works like this.');
+  const satz = wer ? (de ? 'Die Hauptkarte fehlt danach, das Deck ist so nicht mehr spielbar.' : 'Its main card is gone after that, the deck no longer works like this.')
+                     : (de ? 'So viele Karten fehlen danach, dass das Deck so kaum noch spielbar ist.' : 'With that many cards gone the deck barely works like this.');
   const rest = sortiert.slice(4);
   return `<div class="deck-rotation deck-rotation--weg">${escapeHtml(kopf)}</div>
     <div class="deck-rotation-text">${escapeHtml(satz)}</div>
@@ -2847,7 +2853,7 @@ function dsRotationsWarnung(raus, n, haupt, istPokemon, de) {
     + (rest.length ? `<button type="button" class="deck-raus-alle" onclick="event.stopPropagation(); this.previousElementSibling.querySelector('.deck-raus-rest').hidden = false; this.remove();">${de ? `alle ${n} Karten zeigen` : `show all ${n} cards`}</button>` : '');
 }
 window.dsRotiertZaehlen = dsRotiertZaehlen;
-window.dsHauptkarte = dsHauptkarte;
+window.dsNamensgeber = dsNamensgeber;
 window.dsMarkenIndexBauen = dsMarkenIndexBauen;
 
 function updateDecksUI(offenHalten) {

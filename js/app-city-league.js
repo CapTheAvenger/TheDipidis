@@ -5841,7 +5841,7 @@ function cityLeagueJpVorbereitungHtml(d, de, listeHtml) {
             + d.passend.map(function (k) { return kachel(k, [komma(k.vorher) + ' \u2192 ' + komma(k.anteil) + ' %', k.set + ' ' + k.nummer]); }).join('') + '</div>';
     }
     if ((d.bewegt || []).length) {
-        h += '<h3 class="jpv-titel">' + escapeHtml(tx('Das \u00e4ndert sich durch das Set', 'What the set changes')) + '</h3><ul class="jpv-liste">'
+        h += '<h3 class="jpv-titel">' + escapeHtml(tx('Das hat sich seitdem ver\u00e4ndert', 'What has changed since')) + '</h3><ul class="jpv-liste">'
             + d.bewegt.map(function (k) {
                 return '<li><span>' + escapeHtml(k.name) + (k.geht ? ' <small>' + escapeHtml(tx('geht im April', 'rotates in April')) + '</small>' : '') + '</span><b class="'
                     + (k.anteil >= k.vorher ? 'jpv-hoch' : 'jpv-runter') + '">' + komma(k.vorher) + ' \u2192 ' + komma(k.anteil) + ' %</b></li>';

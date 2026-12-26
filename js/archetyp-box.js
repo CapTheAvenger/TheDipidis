@@ -1726,7 +1726,7 @@
                 }
                 if (!grund && (sch === 'normal' || sch === 'holo')) { grund = true; zeilen.push({ key: 'n', schluessel: sch, preis: preis, gesperrt: false }); }
                 else if (!rev && sch === 'reverse') { rev = true; zeilen.push({ key: 'r', schluessel: sch, preis: preis, gesperrt: false }); }
-                else zeilen.push({ key: sch, schluessel: sch, preis: preis, gesperrt: false });
+                else zeilen.push({ key: sch, schluessel: sch, preis: preis, gesperrt: false, herkunft: (meta && meta.herkunft) || null });
             });
             // FE-122 (Hausi 18.12.2026): ohne Grundfassung in den Daten (nur Cosmos, nur
             // Stempel, nur Gold …) ist „Normal“ keine verfuegbare Version. Die Zeile bleibt
@@ -1743,6 +1743,8 @@
                 : variantenName(z.folie ? z.folie + '-' + z.schluessel : z.schluessel, deutsch);
             // FE-107: aus welcher Prize-Pack-Serie der Druck stammt (wo bekannt)
             if (z.serie) z.name += ' · ' + (deutsch ? 'Serie ' : 'Series ') + z.serie;
+            // DA-91: Fassung aus einem Fertigdeck („Normal · League Battle Deck“)
+            if (z.herkunft) z.name += ' · ' + z.herkunft;
         });
         return zeilen;
     }

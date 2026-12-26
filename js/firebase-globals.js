@@ -280,8 +280,8 @@ function _runIntlIdMigration(userId) {
   });
 
   var idx = window.cardIndexBySetNumber; // Map for "intl:SET-NUM" entries
-  var migrateUpdates = {};
-  var migrateRemoveCounts = {};
+  var felder = [];   // FieldPath, Wert, FieldPath, Wert … — Kennungen mit Punkt („Mr. Mime“) bleiben heil
+  var dazu = {};
   var migratedCount = 0;
 
   brokenIds.forEach(function(brokenId) {
@@ -329,20 +329,23 @@ function _runIntlIdMigration(userId) {
     window.userCollection.delete(brokenId);
     if (window.userCollectionCounts) window.userCollectionCounts.delete(brokenId);
     window.userCollection.add(correctId);
-    if (window.userCollectionCounts) window.userCollectionCounts.set(correctId, qty);
+    // DA-93 (26.12.2026): dazuzaehlen, nie setzen. Lag die Karte unter der richtigen
+    // Kennung schon in der Sammlung, ueberschrieb der Umzug ihren Bestand.
+    if (window.userCollectionCounts) window.userCollectionCounts.set(correctId, (window.userCollectionCounts.get(correctId) || 0) + qty);
+    dazu[correctId] = (dazu[correctId] || 0) + qty;
 
-    // Firestore batch
-    migrateRemoveCounts['collectionCounts.' + brokenId] = firebase.firestore.FieldValue.delete();
-    migrateUpdates['collectionCounts.' + correctId] = qty;
+    // Umzug und Loeschen in EINEM Schreibvorgang: bricht er ab, ist nichts doppelt.
+    felder.push(new firebase.firestore.FieldPath('collectionCounts', brokenId), firebase.firestore.FieldValue.delete());
     migratedCount++;
   });
 
   if (migratedCount > 0) {
-    migrateUpdates.collection = Array.from(window.userCollection);
+    felder.push('collection', Array.from(window.userCollection));
+    Object.keys(dazu).forEach(function(id) {
+      felder.push(new firebase.firestore.FieldPath('collectionCounts', id), firebase.firestore.FieldValue.increment(dazu[id]));
+    });
     var docRef = window.db.collection('users').doc(userId);
-    docRef.update(migrateUpdates).then(function() {
-      return docRef.update(migrateRemoveCounts);
-    }).then(function() {
+    docRef.update.apply(docRef, felder).then(function() {
       console.log('[Collection] Migrated', migratedCount, 'broken intl: IDs');
       if (typeof updateCollectionUI === 'function') updateCollectionUI();
     }).catch(function(err) {

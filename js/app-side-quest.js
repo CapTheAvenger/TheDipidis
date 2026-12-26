@@ -744,7 +744,7 @@
         const metaBadge = team._imported
             ? `<span class="side-quest-reg-badge side-quest-import-badge">${escapeHtml(labels.importBadge)}</span>`
             : `${team.date_shared ? `<span class="side-quest-date">${escapeHtml(team.date_shared)}</span>` : ''}
-               <span class="side-quest-reg-badge${regOf(team) === CURRENT_REG ? ' is-current' : ''}" title="Regulation ${escapeHtml(regOf(team))}">${escapeHtml(regOf(team))}</span>`;
+               <span class="side-quest-reg-badge${regOf(team) === aktuelleReg() ? ' is-current' : ''}" title="Regulation ${escapeHtml(regOf(team))}">${escapeHtml(regOf(team))}</span>`;
         return `
             <article class="side-quest-team${stateClass}" data-replica-code="${escapeHtml(code)}" data-team-hash="${escapeHtml(hash)}">
                 <header class="side-quest-team-head">
@@ -1157,7 +1157,17 @@
         { id: 'M-B', start: Date.parse('2026-06-16') },
         { id: 'M-A', start: Date.parse('2026-04-08') },
     ];
-    const CURRENT_REG = 'M-B';
+    /* DA-94 (26.12.2026): die laufende Regulation steht in den Daten
+       (_meta.current_regulation der Teamliste). Fest verdrahtet stand hier bis
+       heute M-B, waehrend M-D lief: kein Block hiess „aktuell", und importierte
+       Teams wurden als M-B gespeichert. Ohne Angabe gilt die der juengsten Teams. */
+    function aktuelleReg() {
+        const m = (_data && _data._meta) || {};
+        if (m.current_regulation) return m.current_regulation;
+        if (Array.isArray(m.regulations) && m.regulations[0]) return m.regulations[0];
+        const mit = ((_data && _data.teams) || []).map(t => t.regulation).filter(Boolean).sort();
+        return mit.length ? mit[mit.length - 1] : REG_TIMELINE[0].id;
+    }
 
     function regOf(team) {
         if (team && team.regulation) return team.regulation;
@@ -1168,11 +1178,12 @@
         return REG_TIMELINE[REG_TIMELINE.length - 1].id;
     }
     function regOrder() {
-        return [CURRENT_REG].concat(REG_TIMELINE.map(r => r.id).filter(id => id !== CURRENT_REG));
+        const jetzt = aktuelleReg();
+        return [...new Set([jetzt].concat(((_data && _data._meta) || {}).regulations || [], REG_TIMELINE.map(r => r.id)))];
     }
     function regBlockLabel(id) {
         const labels = LABELS[uiLang()];
-        return id === CURRENT_REG ? `Regulation ${id} · ${labels.regCurrent}` : `Regulation ${id}`;
+        return id === aktuelleReg() ? `Regulation ${id} · ${labels.regCurrent}` : `Regulation ${id}`;
     }
 
     // ── "Teams with …" species filter ──────────────────────────────
@@ -1544,7 +1555,7 @@
             replica_code: id,            // synthetic — drives Play/find/marks
             team_name: (name || '').trim() || auto || 'Eigenes Team',
             tournament: '', trainer: '',
-            regulation: CURRENT_REG,
+            regulation: aktuelleReg(),
             date_shared: heuteOrt(),
             pokemon: mons,
             strategy: [],
@@ -2004,7 +2015,7 @@
         byReg.forEach((_, id) => { if (order.indexOf(id) === -1) order.push(id); });
         const blocksHtml = order.map(id => `
             <section class="side-quest-reg-block">
-                <h3 class="side-quest-reg-head${id === CURRENT_REG ? ' is-current' : ''}">
+                <h3 class="side-quest-reg-head${id === aktuelleReg() ? ' is-current' : ''}">
                     ${escapeHtml(regBlockLabel(id))}
                     <span class="side-quest-reg-count">${byReg.get(id).length}</span>
                 </h3>

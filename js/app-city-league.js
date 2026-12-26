@@ -125,11 +125,10 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
         //
         // _resolveArchetypeNames() takes the dropdown's targets + the set
         // of archetype names actually present in the cards data, and
-        // returns the matching real names. Falls through three tiers:
-        //   1. Exact match (current behaviour — preserves perf for the
-        //      ~70% of decks where names already align).
-        //   2. Lowercase + normalised apostrophes/whitespace.
-        //   3. Same as (2) but ALSO strips an optional leading "mega ".
+        // returns the matching real names. Falls through two tiers:
+        //   1. Same words after lowercase + normalised apostrophes/whitespace,
+        //      in ANY order — every spelling in the data is returned (DA-100).
+        //   2. Same as (1) but ALSO strips an optional leading "mega ".
         //
         // Returns the actual archetype names found in the data, so
         // downstream filters (`row.archetype === target`) keep working
@@ -168,27 +167,31 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
             const dataSet = (dataArchetypes instanceof Set)
                 ? dataArchetypes
                 : new Set(dataArchetypes || []);
-            const exact = targets.filter(t => dataSet.has(t));
-            if (exact.length === targets.length) return exact;
-
-            // Build lookup maps from the data side so we can resolve targets
-            // that don't exact-match. Each map: normalised → real name.
-            const normMap = new Map();
-            const noMegaMap = new Map();
+            // DA-100 (26.12.2026): die Kartendatei fuehrt 28 Decks unter zwei
+            // Wortreihenfolgen ("Slowking Mega Kangaskhan" 114 Listen, "Mega
+            // Kangaskhan Slowking" 38), die Auswahl kennt sie als EIN Deck mit
+            // 152. Ein exakter Treffer allein liess die zweite Haelfte weg,
+            // ohne dass etwas davon zu sehen war. Deshalb kommen je Ziel ALLE
+            // Namen zurueck, die dieselben Woerter tragen — wie in der Tabelle
+            // (archetypSchreibwegSchluessel, app-utils.js).
+            const woerter = (n) => n.split(' ').filter(Boolean).sort().join(' ');
+            const nachNorm = new Map();
+            const ohneMega = new Map();
+            const lege = (karte, k, name) => {
+                if (!karte.has(k)) karte.set(k, []);
+                karte.get(k).push(name);
+            };
             dataSet.forEach(real => {
-                const n = _normalizeArchetypeForMatch(real);
-                if (!normMap.has(n)) normMap.set(n, real);
-                const m = _normalizeArchetypeNoMega(real);
-                if (!noMegaMap.has(m)) noMegaMap.set(m, real);
+                lege(nachNorm, woerter(_normalizeArchetypeForMatch(real)), real);
+                lege(ohneMega, woerter(_normalizeArchetypeNoMega(real)), real);
             });
 
-            const resolved = new Set(exact);
+            const resolved = new Set();
             targets.forEach(t => {
-                if (resolved.has(t)) return;
-                const n = _normalizeArchetypeForMatch(t);
-                if (normMap.has(n))   { resolved.add(normMap.get(n)); return; }
-                const m = _normalizeArchetypeNoMega(t);
-                if (noMegaMap.has(m)) { resolved.add(noMegaMap.get(m)); return; }
+                const n = woerter(_normalizeArchetypeForMatch(t));
+                const m = woerter(_normalizeArchetypeNoMega(t));
+                const treffer = nachNorm.get(n) || ohneMega.get(m);
+                if (treffer) { treffer.forEach(real => resolved.add(real)); return; }
                 // Last-resort: the target as-is, even though it won't match
                 // (preserves the previous "0 results" behaviour without
                 // throwing — devLog surfaces the miss for diagnosis).
@@ -2216,7 +2219,12 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                 }
             });
             
-            const archetypeList = Array.from(archetypeMap.values());
+            // Zwei Schreibwege desselben Decks sind EIN Eintrag mit der Summe,
+            // wie in der Tabelle darueber (DA-100).
+            const archetypeList = (typeof window.legeSchreibwegeZusammen === 'function')
+                ? window.legeSchreibwegeZusammen(Array.from(archetypeMap.values()),
+                    d => d.deckCount, (ziel, quelle) => { ziel.deckCount += quelle.deckCount; }).zeilen
+                : Array.from(archetypeMap.values());
             devLog('Found archetypes:', archetypeList.length);
             
             // Sort by deck count descending to get top meta decks
@@ -2302,6 +2310,10 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
             if (pendingDeck) {
                 const matchingOption = Array.from(select.options).find(option =>
                     option.value && option.value.toLowerCase() === pendingDeck.toLowerCase()
+                ) || Array.from(select.options).find(option =>
+                    // Ein Link kann den anderen Schreibweg tragen (DA-100).
+                    option.value && typeof window.archetypSchreibwegSchluessel === 'function'
+                    && window.archetypSchreibwegSchluessel(option.value) === window.archetypSchreibwegSchluessel(pendingDeck)
                 );
                 if (matchingOption) {
                     select.value = matchingOption.value;
@@ -2748,12 +2760,12 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
 
         function getCityLeagueArchetypeStats(archetype) {
             const selection = parseArchetypeSelection(archetype);
-            const targetsLower = selection.targetArchetypes.map(v => v.toLowerCase());
-
-            const matches = getFilteredCityLeagueArchetypesData().filter(row => {
-                const rowArch = String(row.archetype || '').trim().toLowerCase();
-                return rowArch && targetsLower.includes(rowArch);
-            });
+            // Dieselbe Regel wie beim Laden der Karten (DA-100): "Metagross Mega
+            // Lucario-Z" (267) und "Mega Lucario-Z Metagross" (34) sind ein Deck.
+            const zeilen = getFilteredCityLeagueArchetypesData();
+            const namen = new Set(zeilen.map(row => String(row.archetype || '').trim()).filter(Boolean));
+            const ziele = new Set(_resolveArchetypeNames(selection.targetArchetypes, namen));
+            const matches = zeilen.filter(row => ziele.has(String(row.archetype || '').trim()));
 
             const decksCount = matches.length;
             // Dieselbe Sache noch einmal, und hier schlimmer: `row.placement

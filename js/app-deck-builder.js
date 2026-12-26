@@ -8575,6 +8575,20 @@ if (typeof window.addEventListener === 'function') {
             if (!builder || typeof builder.build !== 'function') {
                 return { applied: false, reason: 'builder-not-loaded' };
             }
+            /* FE-137 (26.12.2026): die Einzellisten sind internationale Listen (Majors,
+               Online). In Japan wird nur EIN Spiel je Runde gespielt und ein anderes Set;
+               „Max Consistency" baute dort trotzdem aus unseren Listen. Aus Japan gibt es
+               keine Einzellisten, nur die Kartenanteile der City Leagues — aus denen bauen
+               die Stufen darunter. */
+            if (source === 'cityLeague') return { applied: false, reason: 'japan-ohne-einzellisten' };
+            /* DA-97: ein vergangenes Format baut aus SEINEN Listen. „Multi-Format" hat kein
+               einzelnes Format und nimmt die Kartenanteile der Auswahl. */
+            let _format = null;
+            if (source === 'pastMeta') {
+                const _wahl = document.getElementById('pastMetaFormatFilter');
+                _format = _wahl && _wahl.value && _wahl.value !== 'all' ? _wahl.value : null;
+                if (!_format) return { applied: false, reason: 'mehrere-formate' };
+            }
 
             // Format gate for the per-decklist CSV: after a set rotation
             // that file is 100% previous-format until the first current-
@@ -8600,14 +8614,10 @@ if (typeof window.addEventListener === 'function') {
                      aus TEF-CRI = 81 %
                  Dragapult, Current Meta         : 22 Listen, 0 Vorformat
 
-               City League zeigt das laufende Format — dort gilt
-               dasselbe Tor wie im Current Meta. Vergangenes Meta zeigt
-               absichtlich ein altes Format; dort waere die Grenze des
-               HEUTIGEN Fensters falsch, also bleibt sie aus — dafuer
-               nennt der Warum?-Kasten jetzt die Herkunft der Listen
-               (Turnierzahl, juengstes Datum), damit die Mischung
-               sichtbar ist statt stillzuschweigen. */
-            const _fw = (source === 'currentMeta' || source === 'cityLeague')
+               City League: seit FE-137 kein Bau aus Einzellisten mehr
+               (oben). Vergangenes Meta: seit DA-97 nur die Listen des
+               gewaehlten Formats, deshalb ohne die Grenze des heutigen. */
+            const _fw = (source === 'currentMeta')
                 ? await _loadFormatWindowForBuilder() : null;
             let result;
             try {
@@ -8617,6 +8627,7 @@ if (typeof window.addEventListener === 'function') {
                 result = await builder.build(archetype, {
                     minDate: (_fw && _fw.in_person_legal_date) || null,
                     variante: _var,
+                    format: _format,
                 });
             } catch (err) {
                 return { applied: false, reason: 'build-threw: ' + (err && err.message) };
@@ -8680,7 +8691,7 @@ if (typeof window.addEventListener === 'function') {
                         /* Zur Laufzeit gezaehlt statt im Text verdrahtet
                            (B2). Kann das Modul es nicht, bleibt das Feld
                            null und der Satz faellt weg. */
-                        lage: (typeof builder.bestandsLage === 'function')
+                        lage: (!_format && typeof builder.bestandsLage === 'function')
                             ? builder.bestandsLage((_fw && _fw.in_person_legal_date) || null)
                             : null,
                     },

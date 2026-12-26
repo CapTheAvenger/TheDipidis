@@ -2828,20 +2828,20 @@
                 body.innerHTML = `<p class="past-meta-section-hint past-meta-empty-state">${(typeof t === 'function' ? t('pm.mostSuccessfulUnavailable') : 'Per-decklist data not loaded yet.')}</p>`;
                 return;
             }
+            let bestand;
             try {
-                await builder.loadData();
+                // DA-97: genau das gewaehlte Format laden, nicht den Bestand des laufenden
+                bestand = await builder.ladeFormat(formatKey);
             } catch (e) {
                 console.warn('[Past Meta · Most Successful] data load failed:', e);
                 body.innerHTML = `<p class="past-meta-section-hint past-meta-empty-state">${(typeof t === 'function' ? t('pm.mostSuccessfulLoadError') : 'Could not load per-decklist data.')}</p>`;
                 return;
             }
 
-            let lists = (builder.listsForArchetype(archetype) || []).slice();
-            if (formatKey && formatKey !== 'all') {
-                lists = lists.filter(l => (l.meta || '') === formatKey);
-            }
+            let lists = (builder.listsForArchetypeMitBruecke(archetype, bestand) || []).slice();
             if (tournamentId && tournamentId !== 'all') {
-                lists = lists.filter(l => String(l.tournament_id || '') === String(tournamentId));
+                // Der Filter fuehrt die Limitless-Nummer (587), die Listen die von labs (0083)
+                lists = lists.filter(l => [l.tournament_id, l.limitless_id].some(x => String(x || '') === String(tournamentId)));
             }
 
             if (lists.length === 0) {

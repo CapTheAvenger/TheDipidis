@@ -22,6 +22,9 @@
  *   Karten     (Set, Nummer) wie in der Quelle. Drucke ohne internationalen
  *              Druck holt scripts/showdown_jp_karten.py (inoffizielle
  *              Uebersetzung) — nie ueber den Namen.
+ *   Name       Limitless benennt die Japan-Decks nicht, die Namen dort sind zwei
+ *              Pokemon aus der Liste („Mega Kangaskhan Ogerpon“). Gezeigt wird das
+ *              aehnlichste Deck unseres Metas (Feld name, siehe benenne).
  *   Fehlt eine Liste, steht der Archetyp in _meta.ohne_liste — mit Grund.
  *
  * Aufruf: node scripts/showdown_vorlagen_jp.js [--pruefen]
@@ -163,12 +166,67 @@ function besteListen(analyse, archetypen, helfer) {
     return beste;
 }
 
+/** Karten je internationalem Deck: { Deck: [ {Karte: Ø Anzahl} je Quelle ] }, nur die Decks aus `erlaubt`. */
+function profile(zeilen, erlaubt) {
+    const raus = new Map(), pokemon = new Set();
+    for (const r of zeilen) {
+        if (/^(basic|stage|mega|vstar|vmax)/i.test(r.type || '') && !/energy/i.test(r.card_name + r.type)) pokemon.add(r.card_name);
+        if (!erlaubt.has(r.archetype)) continue;
+        if (!raus.has(r.archetype)) raus.set(r.archetype, new Map());
+        const q = raus.get(r.archetype);
+        if (!q.has(r.meta)) q.set(r.meta, {});
+        const p = q.get(r.meta);
+        p[r.card_name] = (p[r.card_name] || 0) + zahl(r.average_count_overall);
+    }
+    return { decks: raus, pokemon };
+}
+
+/** Uebereinstimmung 0–1: gemeinsame Karten durch alle Karten, Pokemon zaehlen vierfach. */
+function aehnlich(karten, profil, pokemon) {
+    const l = {};
+    for (const k of karten) l[k.name] = (l[k.name] || 0) + k.anzahl;
+    let gemeinsam = 0, alle = 0;
+    for (const n of new Set([...Object.keys(l), ...Object.keys(profil)])) {
+        const g = pokemon.has(n) || / ex$/.test(n) ? 1 : 0.25;
+        gemeinsam += g * Math.min(l[n] || 0, profil[n] || 0);
+        alle += g * Math.max(l[n] || 0, profil[n] || 0);
+    }
+    return alle ? gemeinsam / alle : 0;
+}
+
+const MIN_AEHNLICH = 0.6;
+const wortliste = (s) => String(s).toLowerCase().replace(/['’]s\b/g, '').split(/[\s-]+/).filter((w) => w && w !== 'mega');
+
+/**
+ * Hausi 26.12.2026: „Kangama Slowking ist zum Beispiel Slowking und Kangama Ogerpon ist Basic Box“.
+ * Je Vorlage das aehnlichste internationale Deck ab MIN_AEHNLICH. Nennt dessen Name ein Pokemon, das im
+ * Japan-Deck gar nicht steckt (Hariyama), kommt das naechste an die Reihe. Ist der Name schon vergeben,
+ * bleibt das Deck unterscheidbar: der eigene Name, bei „Mega Kangaskhan X“ der neue Name plus X.
+ */
+function benenne(vorlagen, prof) {
+    const alleNamen = new Set([...prof.pokemon].flatMap(wortliste));
+    const vergeben = new Set(vorlagen.filter((v) => prof.decks.has(v.archetyp)).map((v) => v.archetyp));
+    const wahl = vorlagen.filter((v) => !prof.decks.has(v.archetyp)).map((v) => {
+        const drin = new Set(v.karten.flatMap((k) => wortliste(k.name)));
+        const beste = [...prof.decks].map(([name, quellen]) => ({ name, wert: Math.max(...[...quellen.values()].map((p) => aehnlich(v.karten, p, prof.pokemon))) }))
+            .filter((x) => x.wert >= MIN_AEHNLICH && wortliste(x.name).every((w) => !alleNamen.has(w) || drin.has(w)))
+            .sort((a, b) => b.wert - a.wert)[0];
+        return { v, beste };
+    }).filter((x) => x.beste).sort((a, b) => (a.v.tier - b.v.tier) || (b.beste.wert - a.beste.wert));
+    for (const { v, beste } of wahl) {
+        if (!vergeben.has(beste.name)) { vergeben.add(beste.name); v.name = beste.name; }
+        else if (/^mega kangaskhan /i.test(v.archetyp)) v.name = `${beste.name} ${v.archetyp.replace(/^mega kangaskhan /i, '')}`;
+        else continue;
+        v.name_aehnlich = Math.round(beste.wert * 100) / 100;
+    }
+}
+
 function erzeuge() {
     const helfer = schreibwegHelfer();
     const fw = JSON.parse(lies('format_window.json'));
     const tiers = tierEinteilung(V.csv(lies('city_league_archetypes_comparison.csv'), ';'), helfer);
     const beste = besteListen(V.csv(lies('city_league_analysis.csv'), ';'), V.csv(lies('city_league_archetypes.csv'), ';'), helfer);
-    const vorlagen = [], ohneListe = [];
+    const vorlagen = [], ohneListe = [], mitTyp = new Map();
     for (const t of tiers) {
         const schl = helfer.archetypSchreibwegSchluessel(t.archetyp);
         const m = beste.get(schl) || beste.ohneMega.get(ohneMega(schl)) || null;
@@ -176,10 +234,13 @@ function erzeuge() {
         vorlagen.push({
             archetyp: t.archetyp, tier: t.tier, quelle: 'city-league', turnier: 'City League (JP)', turnier_id: m.turnier,
             datum: m.datum, platz: m.platz, spieler: m.spieler, archetyp_liste: m.archetypRoh,
-            titel: V.titelkarte(t.archetyp, m.karten),
             karten: legendaryTeilen(m.karten.map(({ anzahl, name, set, nummer }) => ({ anzahl, name, set, nummer })), helfer),
         });
+        mitTyp.set(vorlagen[vorlagen.length - 1], m.karten);
     }
+    const unsere = new Set(JSON.parse(lies('showdown_vorlagen.json')).vorlagen.map((v) => v.archetyp));
+    benenne(vorlagen, profile(V.csv(lies('current_meta_card_data.csv'), ';'), unsere));
+    for (const v of vorlagen) v.titel = V.titelkarte(v.name || v.archetyp, mitTyp.get(v));
     return {
         _meta: {
             beschreibung: 'Deckvorlagen fuer TCG Showdown aus dem Japan-Meta: Tier 1–3 wie die Seite „City League“, je Archetyp die bestplatzierte (bei Gleichstand juengste) vollstaendige Einzelliste. Erzeugt von scripts/showdown_vorlagen_jp.js.',
@@ -206,4 +267,4 @@ if (require.main === module) {
     }
 }
 
-module.exports = { erzeuge, tierEinteilung, besteListen, isoDatum, schreibwegHelfer, ohneMega, legendaryTeilen };
+module.exports = { erzeuge, tierEinteilung, besteListen, isoDatum, schreibwegHelfer, ohneMega, legendaryTeilen, benenne, profile, aehnlich };

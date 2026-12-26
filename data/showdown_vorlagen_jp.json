@@ -17,11 +17,6 @@
    "platz": 1,
    "spieler": "vivid_rabbit",
    "archetyp_liste": "Dragapult Blaziken",
-   "titel": {
-    "name": "Dragapult ex",
-    "set": "TWM",
-    "nummer": "130"
-   },
    "karten": [
     {
      "anzahl": 4,
@@ -197,7 +192,12 @@
      "set": "MEE",
      "nummer": "15"
     }
-   ]
+   ],
+   "titel": {
+    "name": "Dragapult ex",
+    "set": "TWM",
+    "nummer": "130"
+   }
   },
   {
    "archetyp": "Metagross Mega Lucario-Z",
@@ -209,11 +209,6 @@
    "platz": 1,
    "spieler": "くれさん",
    "archetyp_liste": "Mega Lucario-Z Metagross",
-   "titel": {
-    "name": "Metagross",
-    "set": "CRI",
-    "nummer": "61"
-   },
    "karten": [
     {
      "anzahl": 4,
@@ -359,7 +354,12 @@
      "set": "MEE",
      "nummer": "16"
     }
-   ]
+   ],
+   "titel": {
+    "name": "Metagross",
+    "set": "CRI",
+    "nummer": "61"
+   }
   },
   {
    "archetyp": "Dragapult",
@@ -371,11 +371,6 @@
    "platz": 1,
    "spieler": "前世",
    "archetyp_liste": "Dragapult",
-   "titel": {
-    "name": "Dragapult ex",
-    "set": "TWM",
-    "nummer": "130"
-   },
    "karten": [
     {
      "anzahl": 4,
@@ -527,7 +522,12 @@
      "set": "MEE",
      "nummer": "15"
     }
-   ]
+   ],
+   "titel": {
+    "name": "Dragapult ex",
+    "set": "TWM",
+    "nummer": "130"
+   }
   },
   {
    "archetyp": "Garchomp Roserade",
@@ -539,11 +539,6 @@
    "platz": 1,
    "spieler": "伊藤ちゃん",
    "archetyp_liste": "Garchomp Roserade",
-   "titel": {
-    "name": "Cynthia's Garchomp ex",
-    "set": "DRI",
-    "nummer": "104"
-   },
    "karten": [
     {
      "anzahl": 4,
@@ -671,7 +666,14 @@
      "set": "POR",
      "nummer": "87"
     }
-   ]
+   ],
+   "name": "Cynthia's Garchomp",
+   "name_aehnlich": 0.8,
+   "titel": {
+    "name": "Cynthia's Garchomp ex",
+    "set": "DRI",
+    "nummer": "104"
+   }
   },
   {
    "archetyp": "Mega Kangaskhan Slowking",
@@ -683,11 +685,6 @@
    "platz": 1,
    "spieler": "セイ",
    "archetyp_liste": "Slowking Mega Kangaskhan",
-   "titel": {
-    "name": "Mega Kangaskhan ex",
-    "set": "MEG",
-    "nummer": "104"
-   },
    "karten": [
     {
      "anzahl": 4,
@@ -857,7 +854,14 @@
      "set": "TWM",
      "nummer": "166"
     }
-   ]
+   ],
+   "name": "Slowking",
+   "name_aehnlich": 0.81,
+   "titel": {
+    "name": "Slowking",
+    "set": "SCR",
+    "nummer": "58"
+   }
   },
   {
    "archetyp": "Mega Kangaskhan Ogerpon",
@@ -869,11 +873,6 @@
    "platz": 1,
    "spieler": "みやはらん",
    "archetyp_liste": "Ogerpon Mega Kangaskhan",
-   "titel": {
-    "name": "Mega Kangaskhan ex",
-    "set": "MEG",
-    "nummer": "104"
-   },
    "karten": [
     {
      "anzahl": 3,
@@ -1043,7 +1042,14 @@
      "set": "MEE",
      "nummer": "11"
     }
-   ]
+   ],
+   "name": "Basic Box",
+   "name_aehnlich": 0.67,
+   "titel": {
+    "name": "Mega Kangaskhan ex",
+    "set": "MEG",
+    "nummer": "104"
+   }
   },
   {
    "archetyp": "Dragapult Dudunsparce",
@@ -1055,11 +1061,6 @@
    "platz": 1,
    "spieler": "玲紋。",
    "archetyp_liste": "Dragapult Dudunsparce",
-   "titel": {
-    "name": "Dragapult ex",
-    "set": "TWM",
-    "nummer": "130"
-   },
    "karten": [
     {
      "anzahl": 4,
@@ -1211,7 +1212,12 @@
      "set": "MEE",
      "nummer": "15"
     }
-   ]
+   ],
+   "titel": {
+    "name": "Dragapult ex",
+    "set": "TWM",
+    "nummer": "130"
+   }
   },
   {
    "archetyp": "Metagross Mega Excadrill",
@@ -1223,11 +1229,6 @@
    "platz": 1,
    "spieler": "つっぱり",
    "archetyp_liste": "Metagross Mega Excadrill",
-   "titel": {
-    "name": "Mega Excadrill ex",
-    "set": "PBL",
-    "nummer": "65"
-   },
    "karten": [
     {
      "anzahl": 4,
@@ -1385,7 +1386,14 @@
      "set": "MEE",
      "nummer": "16"
     }
-   ]
+   ],
+   "name": "Mega Excadrill",
+   "name_aehnlich": 0.8,
+   "titel": {
+    "name": "Mega Excadrill ex",
+    "set": "PBL",
+    "nummer": "65"
+   }
   },
   {
    "archetyp": "Dragapult Dusknoir",
@@ -1397,11 +1405,6 @@
    "platz": 1,
    "spieler": "ハート",
    "archetyp_liste": "Dragapult Dusknoir",
-   "titel": {
-    "name": "Dragapult ex",
-    "set": "TWM",
-    "nummer": "130"
-   },
    "karten": [
     {
      "anzahl": 4,
@@ -1577,7 +1580,12 @@
      "set": "MEE",
      "nummer": "15"
     }
-   ]
+   ],
+   "titel": {
+    "name": "Dragapult ex",
+    "set": "TWM",
+    "nummer": "130"
+   }
   },
   {
    "archetyp": "Alakazam Dudunsparce",
@@ -1589,11 +1597,6 @@
    "platz": 1,
    "spieler": "ヘイチョー",
    "archetyp_liste": "Alakazam Dudunsparce",
-   "titel": {
-    "name": "Alakazam",
-    "set": "MEG",
-    "nummer": "56"
-   },
    "karten": [
     {
      "anzahl": 4,
@@ -1733,7 +1736,12 @@
      "set": "SSP",
      "nummer": "191"
     }
-   ]
+   ],
+   "titel": {
+    "name": "Alakazam",
+    "set": "MEG",
+    "nummer": "56"
+   }
   },
   {
    "archetyp": "Mega Kangaskhan Mega Rayquaza",
@@ -1745,11 +1753,6 @@
    "platz": 1,
    "spieler": "リョウ",
    "archetyp_liste": "Mega Kangaskhan Mega Rayquaza",
-   "titel": {
-    "name": "Mega Kangaskhan ex",
-    "set": "MEG",
-    "nummer": "104"
-   },
    "karten": [
     {
      "anzahl": 4,
@@ -1889,7 +1892,14 @@
      "set": "MEE",
      "nummer": "12"
     }
-   ]
+   ],
+   "name": "Mega Rayquaza",
+   "name_aehnlich": 0.84,
+   "titel": {
+    "name": "Mega Rayquaza ex",
+    "set": "DLR",
+    "nummer": "84"
+   }
   },
   {
    "archetyp": "Mega Lucario Dudunsparce",
@@ -1901,11 +1911,6 @@
    "platz": 1,
    "spieler": "たぬきーず",
    "archetyp_liste": "Mega Lucario Dudunsparce",
-   "titel": {
-    "name": "Mega Lucario ex",
-    "set": "MEG",
-    "nummer": "77"
-   },
    "karten": [
     {
      "anzahl": 4,
@@ -2045,7 +2050,14 @@
      "set": "POR",
      "nummer": "87"
     }
-   ]
+   ],
+   "name": "Mega Lucario",
+   "name_aehnlich": 0.8,
+   "titel": {
+    "name": "Mega Lucario ex",
+    "set": "MEG",
+    "nummer": "77"
+   }
   },
   {
    "archetyp": "Seaking Festival Lead",
@@ -2057,11 +2069,6 @@
    "platz": 1,
    "spieler": "ゆーにぃ",
    "archetyp_liste": "Seaking Festival Lead",
-   "titel": {
-    "name": "Seaking",
-    "set": "PRE",
-    "nummer": "21"
-   },
    "karten": [
     {
      "anzahl": 4,
@@ -2213,7 +2220,12 @@
      "set": "MEE",
      "nummer": "9"
     }
-   ]
+   ],
+   "titel": {
+    "name": "Seaking",
+    "set": "PRE",
+    "nummer": "21"
+   }
   },
   {
    "archetyp": "Festival Lead",
@@ -2225,11 +2237,6 @@
    "platz": 1,
    "spieler": "TEE",
    "archetyp_liste": "Festival Lead",
-   "titel": {
-    "name": "Grookey",
-    "set": "TWM",
-    "nummer": "14"
-   },
    "karten": [
     {
      "anzahl": 4,
@@ -2369,7 +2376,12 @@
      "set": "POR",
      "nummer": "86"
     }
-   ]
+   ],
+   "titel": {
+    "name": "Grookey",
+    "set": "TWM",
+    "nummer": "14"
+   }
   },
   {
    "archetyp": "Hydrapple Ogerpon",
@@ -2381,11 +2393,6 @@
    "platz": 1,
    "spieler": "フミ",
    "archetyp_liste": "Hydrapple Ogerpon",
-   "titel": {
-    "name": "Hydrapple ex",
-    "set": "SCR",
-    "nummer": "14"
-   },
    "karten": [
     {
      "anzahl": 4,
@@ -2531,7 +2538,14 @@
      "set": "MEE",
      "nummer": "9"
     }
-   ]
+   ],
+   "name": "Ogerpon Meganium Hydrapple",
+   "name_aehnlich": 0.89,
+   "titel": {
+    "name": "Teal Mask Ogerpon ex",
+    "set": "TWM",
+    "nummer": "25"
+   }
   },
   {
    "archetyp": "Zoroark Pecharunt",
@@ -2543,11 +2557,6 @@
    "platz": 1,
    "spieler": "けーき",
    "archetyp_liste": "Zoroark Pecharunt",
-   "titel": {
-    "name": "N's Zoroark ex",
-    "set": "JTG",
-    "nummer": "98"
-   },
    "karten": [
     {
      "anzahl": 4,
@@ -2711,7 +2720,14 @@
      "set": "MEE",
      "nummer": "15"
     }
-   ]
+   ],
+   "name": "N's Zoroark",
+   "name_aehnlich": 0.75,
+   "titel": {
+    "name": "N's Zoroark ex",
+    "set": "JTG",
+    "nummer": "98"
+   }
   },
   {
    "archetyp": "Mega Lucario Solrock",
@@ -2723,11 +2739,6 @@
    "platz": 1,
    "spieler": "寝耳に酒",
    "archetyp_liste": "Mega Lucario Solrock",
-   "titel": {
-    "name": "Mega Lucario ex",
-    "set": "MEG",
-    "nummer": "77"
-   },
    "karten": [
     {
      "anzahl": 4,
@@ -2849,7 +2860,12 @@
      "set": "MEE",
      "nummer": "14"
     }
-   ]
+   ],
+   "titel": {
+    "name": "Mega Lucario ex",
+    "set": "MEG",
+    "nummer": "77"
+   }
   },
   {
    "archetyp": "Lucario Hariyama",
@@ -2861,11 +2877,6 @@
    "platz": 1,
    "spieler": "ヤコビアン",
    "archetyp_liste": "Mega Lucario Hariyama",
-   "titel": {
-    "name": "Mega Lucario ex",
-    "set": "MEG",
-    "nummer": "77"
-   },
    "karten": [
     {
      "anzahl": 4,
@@ -2987,7 +2998,12 @@
      "set": "MEE",
      "nummer": "14"
     }
-   ]
+   ],
+   "titel": {
+    "name": "Mega Lucario ex",
+    "set": "MEG",
+    "nummer": "77"
+   }
   },
   {
    "archetyp": "Mega Kangaskhan Talonflame",
@@ -2999,11 +3015,6 @@
    "platz": 1,
    "spieler": "イエル",
    "archetyp_liste": "Mega Kangaskhan Talonflame",
-   "titel": {
-    "name": "Mega Kangaskhan ex",
-    "set": "MEG",
-    "nummer": "104"
-   },
    "karten": [
     {
      "anzahl": 4,
@@ -3179,7 +3190,14 @@
      "set": "MEE",
      "nummer": "11"
     }
-   ]
+   ],
+   "name": "Basic Box Talonflame",
+   "name_aehnlich": 0.74,
+   "titel": {
+    "name": "Talonflame ex",
+    "set": "DLR",
+    "nummer": "88"
+   }
   },
   {
    "archetyp": "Banette Dudunsparce",
@@ -3191,11 +3209,6 @@
    "platz": 1,
    "spieler": "ツヴァイ",
    "archetyp_liste": "Banette Dudunsparce",
-   "titel": {
-    "name": "Banette",
-    "set": "PBL",
-    "nummer": "34"
-   },
    "karten": [
     {
      "anzahl": 4,
@@ -3347,7 +3360,14 @@
      "set": "TWM",
      "nummer": "167"
     }
-   ]
+   ],
+   "name": "Dhelmise",
+   "name_aehnlich": 0.65,
+   "titel": {
+    "name": "Dhelmise",
+    "set": "PBL",
+    "nummer": "39"
+   }
   }
  ]
 }

@@ -1,0 +1,53 @@
+{
+ "_meta": {
+  "zweck": "FE-138: warum einzelne Karten in einem Deck stehen. Von Hand gepflegt, gezeigt in der Deck-Analyse.",
+  "regel": "Nur, was der Kartentext belegt. Siegquoten und Anteile stehen NICHT hier (sie altern); den Anteil liest die Seite aus den geladenen Listen. Neuer Eintrag: Set, Nummer, Grund, Grenze, Beleg.",
+  "stand": "2026-12-26",
+  "quelle": "Kartentexte (pokemon-tcg-data), Karten-Synergien im Projektwissen (claude/office/synergien.md)"
+ },
+ "decks": {
+  "Ogerpon Meganium Hydrapple": [
+   {"set": "SFA", "nr": "6", "name": "Tapu Bulu", "gegen": "Crustle", "de": "Kommt durch Crustle: kein Pokémon-ex, 220 Schaden.", "en": "Gets through Crustle: not a Pokémon ex, 220 damage.", "grenze_de": "Kein sicherer K.O., denn Crustle spielt Hero's Cape und Growing Grass Energy.", "grenze_en": "Not a sure KO, Crustle runs Hero's Cape and Growing Grass Energy.", "beleg": "SFA 6, DRI 12, POR 86, TEF 152"},
+   {"set": "PRE", "nr": "100", "name": "Briar", "de": "Eine Preiskarte mehr, wenn Teal Mask Ogerpon ex den K.O. setzt.", "en": "One more Prize card when Teal Mask Ogerpon ex takes the KO.", "grenze_de": "Nur bei genau 2 übrigen Preisen des Gegners und nur für Tera-Pokémon, nicht für Hydrapple ex.", "grenze_en": "Only with exactly 2 Prizes left for your opponent, and only for Tera Pokémon, not Hydrapple ex.", "beleg": "PRE 100, TWM 25, PRE 11"}
+  ],
+  "Dragapult": [
+   {"set": "JTG", "nr": "121", "name": "Dudunsparce ex", "gegen": "Crustle", "de": "Destructive Drill trifft auch Crustle: 150 Schaden, Effekte auf dem Ziel zählen nicht.", "en": "Destructive Drill hits Crustle too: 150 damage, effects on the target don't count.", "grenze_de": "Mit Growing Grass Energy oder Hero's Cape übersteht Crustle den Treffer.", "grenze_en": "Crustle survives the hit with Growing Grass Energy or Hero's Cape.", "beleg": "JTG 121, DRI 12, POR 86, TEF 152"},
+   {"set": "PFL", "nr": "14", "name": "Moltres", "gegen": "feuerschwache Pokémon-ex", "de": "Angreifer für einen Preis: 110 gegen Pokémon-ex, 220 bei Feuer-Schwäche. Das reicht für Teal Mask Ogerpon ex.", "en": "One-Prize attacker: 110 into a Pokémon ex, 220 into Fire weakness. Enough for Teal Mask Ogerpon ex.", "grenze_de": "Reicht nicht mehr, sobald das Ziel mehr als 220 HP hat, etwa mit Hero's Cape.", "grenze_en": "Falls short once the target has more than 220 HP, for example with Hero's Cape.", "beleg": "PFL 14, TWM 25"}
+  ],
+  "Dragapult Dudunsparce": [
+   {"set": "JTG", "nr": "121", "name": "Dudunsparce ex", "gegen": "Crustle", "de": "Destructive Drill trifft auch Crustle: 150 Schaden, Effekte auf dem Ziel zählen nicht.", "en": "Destructive Drill hits Crustle too: 150 damage, effects on the target don't count.", "grenze_de": "Mit Growing Grass Energy oder Hero's Cape übersteht Crustle den Treffer.", "grenze_en": "Crustle survives the hit with Growing Grass Energy or Hero's Cape.", "beleg": "JTG 121, DRI 12, POR 86, TEF 152"},
+   {"set": "PFL", "nr": "14", "name": "Moltres", "gegen": "feuerschwache Pokémon-ex", "de": "Angreifer für einen Preis: 220 gegen Pokémon-ex mit Feuer-Schwäche.", "en": "One-Prize attacker: 220 into a Pokémon ex with Fire weakness.", "grenze_de": "Ohne Schwäche nur 110, gegen Pokémon ohne ex nur 20.", "grenze_en": "Only 110 without weakness, only 20 into a Pokémon that isn't an ex.", "beleg": "PFL 14"}
+  ],
+  "Dragapult Dusknoir": [
+   {"set": "ASC", "nr": "210", "name": "Team Rocket's Watchtower", "gegen": "farblose Fähigkeiten", "de": "Schaltet die Fähigkeiten aller farblosen Pokémon ab, zum Beispiel Meowth ex und Dudunsparce.", "en": "Turns off the Abilities of all Colorless Pokémon, for example Meowth ex and Dudunsparce.", "grenze_de": "Gilt auch für die eigenen farblosen Pokémon. Patrat hilft dann nicht.", "grenze_en": "Hits your own Colorless Pokémon as well. Patrat does nothing then.", "beleg": "ASC 210"}
+  ],
+  "Slowking": [
+   {"set": "PRE", "nr": "104", "name": "Ciphermaniac's Codebreaking", "de": "Legt zwei Karten nach Wahl oben aufs Deck. Slowking kopiert dann genau die Attacke, die du willst.", "en": "Puts two cards of your choice on top of your deck, so Slowking copies exactly the attack you want.", "grenze_de": "Kostet den Supporter des Zuges.", "grenze_en": "Uses up your Supporter for the turn.", "beleg": "PRE 104, SCR 58"},
+   {"set": "SFA", "nr": "54", "name": "Academy at Night", "de": "Legt eine Handkarte oben aufs Deck, als Vorlage für Slowking.", "en": "Puts a card from your hand on top of your deck for Slowking to copy.", "grenze_de": "Der Gegner darf das Stadion ebenfalls nutzen.", "grenze_en": "Your opponent can use the Stadium too.", "beleg": "SFA 54, SCR 58"},
+   {"set": "SSP", "nr": "100", "name": "Annihilape", "de": "Slowking kopiert Destined Fight: Beide aktiven Pokémon gehen K.O., ein Preis gegen zwei oder drei.", "en": "Slowking copies Destined Fight: both Active Pokémon are Knocked Out, one Prize for two or three.", "grenze_de": "Mist Energy und Rocky Fighting Energy am Ziel verhindern den Effekt.", "grenze_en": "Mist Energy and Rocky Fighting Energy on the target prevent the effect.", "beleg": "SSP 100, SCR 58, TEF 161, POR 87"},
+   {"set": "TWM", "nr": "166", "name": "Boomerang Energy", "de": "Kommt zurück, wenn die kopierte Attacke die eigenen Energien ablegt.", "en": "Comes back when the copied attack discards your own Energy.", "grenze_de": "Nur wenn die eigene Attacke sie ablegt, nicht bei Karten des Gegners.", "grenze_en": "Only when your own attack discards it, not your opponent's cards.", "beleg": "TWM 166"}
+  ],
+  "N's Zoroark": [
+   {"set": "SSP", "nr": "177", "name": "Gravity Mountain", "gegen": "Phase-2-Pokémon", "de": "Minus 30 HP für jedes Phase-2-Pokémon: Dragapult ex hat dann 290 statt 320.", "en": "Minus 30 HP for every Stage 2 Pokémon: Dragapult ex drops from 320 to 290.", "grenze_de": "Bringt nichts gegen Basis- und Phase-1-Pokémon.", "grenze_en": "Does nothing against Basic and Stage 1 Pokémon.", "beleg": "SSP 177"},
+   {"set": "TWM", "nr": "163", "name": "Secret Box", "de": "Holt auf einmal ein Item, ein Tool, einen Supporter und ein Stadion.", "en": "Finds an Item, a Tool, a Supporter and a Stadium at once.", "grenze_de": "Du musst drei andere Handkarten ablegen.", "grenze_en": "You have to discard three other cards.", "beleg": "TWM 163"}
+  ],
+  "Mega Rayquaza": [
+   {"set": "TWM", "nr": "77", "name": "Iron Thorns ex", "gegen": "Fähigkeiten von Pokémon-ex", "de": "Solange es aktiv ist, hat kein Pokémon mit Regelbox eine Fähigkeit.", "en": "While it is Active, no Pokémon with a Rule Box has an Ability.", "grenze_de": "Trifft auch das eigene Mega Rayquaza ex. Zukunfts-Pokémon sind ausgenommen.", "grenze_en": "Also hits your own Mega Rayquaza ex. Future Pokémon are exempt.", "beleg": "TWM 77"},
+   {"set": "DLR", "nr": "94", "name": "Legendary Pyroduct", "gegen": "Fähigkeiten von Entwicklungen", "de": "Nimmt allen Entwicklungs-Pokémon die Fähigkeit.", "en": "Takes the Abilities away from all Evolution Pokémon.", "grenze_de": "Basis-Pokémon behalten ihre Fähigkeiten.", "grenze_en": "Basic Pokémon keep their Abilities.", "beleg": "DLR 94"}
+  ],
+  "Festival Lead": [
+   {"set": "PRE", "nr": "113", "name": "Kieran", "gegen": "Pokémon-ex", "de": "Plus 30 gegen ein aktives Pokémon-ex. Bei zwei Attacken im Zug zählt es zweimal.", "en": "Plus 30 into an Active Pokémon ex. With two attacks in a turn it counts twice.", "grenze_de": "Entweder der Schaden oder der Wechsel, nicht beides.", "grenze_en": "Either the damage or the switch, not both.", "beleg": "PRE 113"},
+   {"set": "TEF", "nr": "24", "name": "Rabsca", "gegen": "Bankschaden", "de": "Schützt die Bank vor Schaden und Effekten gegnerischer Attacken, auch vor den Marken von Phantom Dive.", "en": "Protects your Bench from damage and effects of your opponent's attacks, including the counters from Phantom Dive.", "grenze_de": "Hilft nicht gegen Fähigkeiten wie die von Dusknoir und Munkidori.", "grenze_en": "Doesn't stop Abilities like those of Dusknoir and Munkidori.", "beleg": "TEF 24"}
+  ],
+  "Alakazam Dudunsparce": [
+   {"set": "TEF", "nr": "161", "name": "Mist Energy", "gegen": "Attacken-Effekte", "de": "Schützt den Träger vor Effekten gegnerischer Attacken, auch vor den Marken von Phantom Dive.", "en": "Protects its holder from effects of your opponent's attacks, including the counters from Phantom Dive.", "grenze_de": "Schaden zählt nicht als Effekt und geht durch.", "grenze_en": "Damage is not an effect and still goes through.", "beleg": "TEF 161"}
+  ],
+  "Mega Venusaur": [
+   {"set": "PRE", "nr": "86", "name": "Regigigas", "gegen": "Tera-Pokémon", "de": "Jewel Breaker macht 330 gegen ein Tera-Pokémon, Dragapult ex mit 320 HP fällt. Die Energie schiebt Solar Transfer herüber.", "en": "Jewel Breaker does 330 into a Tera Pokémon, enough for Dragapult ex with 320 HP. Solar Transfer moves the Energy over.", "grenze_de": "Mit Hero's Cape überlebt Dragapult ex. Gegen alle anderen sind es nur 100.", "grenze_en": "Dragapult ex survives with Hero's Cape. Into anything else it is only 100.", "beleg": "PRE 86, MEG 3"},
+   {"set": "PRE", "nr": "128", "name": "Scoop Up Cyclone", "de": "Nimmt ein angeschlagenes Pokémon mit allen Karten auf die Hand, der Gegner bekommt keinen Preis.", "en": "Takes a damaged Pokémon and all its cards back to your hand, so your opponent gets no Prize.", "grenze_de": "Nur eine Kopie, denn es ist der ACE SPEC des Decks.", "grenze_en": "One copy only, it is the deck's ACE SPEC.", "beleg": "PRE 128"}
+  ],
+  "Crustle": [
+   {"set": "POR", "nr": "86", "name": "Growing Grass Energy", "de": "Plus 20 HP je angelegter Energie, Crustle wird schwerer K.O. zu setzen.", "en": "Plus 20 HP for each one attached, which makes Crustle harder to Knock Out.", "grenze_de": "Gilt nur für Pflanzen-Pokémon.", "grenze_en": "Only for Grass Pokémon.", "beleg": "POR 86, DRI 12"}
+  ]
+ }
+}

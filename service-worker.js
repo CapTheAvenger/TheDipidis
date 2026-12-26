@@ -186,6 +186,7 @@ const SHELL_ASSETS = [
   './js/app-side-quest-resources.js',
   './js/champions-info.js',
   './js/karten-korrelation.js',
+  './js/karten-gruende.js',
   './js/deck-variante.js',
   './js/champions-damage.js',
   './js/champions-schwaechen.js',

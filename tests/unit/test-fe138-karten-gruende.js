@@ -1,0 +1,54 @@
+/* FE-138 (Hausi 23.12.2026): „Warum diese Karten?“ in der Deck-Analyse.
+ * js/karten-gruende.js wird ausgefuehrt; die Pflegedatei wird auf Form geprueft. */
+const { test } = require('node:test');
+const assert = require('node:assert');
+const fs = require('fs');
+const path = require('path');
+const vm = require('vm');
+const lies = (p) => fs.readFileSync(path.join(__dirname, '../..', p), 'utf8');
+
+let sprache = 'de';
+const ctx = vm.createContext({ window: {}, console, getLang: () => sprache });
+vm.runInContext(lies('js/karten-gruende.js'), ctx);
+const KG = ctx.window.KartenGruende;
+const hilfe = { bild: (s, n) => `b/${s}/${n}.png`, drucke: (s, n) => (s === 'AAA' && n === '1' ? ['AAA-1', 'BBB-9'] : []) };
+
+test('der Anteil kommt aus den geladenen Karten: Pokemon ueber den Druck, Trainer ueber den Namen', () => {
+    const karten = [
+        { card_name: 'Tier', set_code: 'BBB', set_number: '009', type: 'Basic', percentage_in_archetype: '64,6' },
+        { card_name: 'Tier', set_code: 'CCC', set_number: '3', type: 'Basic', percentage_in_archetype: '99' },
+        { card_name: 'Helfer', set_code: 'ZZZ', set_number: '7', type: 'Supporter', percentage_in_archetype: '20' },
+    ];
+    assert.strictEqual(KG.anteil({ set: 'AAA', nr: '1', name: 'Tier' }, karten, hilfe.drucke('AAA', '1')), 64.6);
+    assert.strictEqual(KG.anteil({ set: 'DDD', nr: '4', name: 'Tier' }, karten, []), null, 'gleicher Name, anderes Pokemon');
+    assert.strictEqual(KG.anteil({ set: 'DDD', nr: '4', name: 'Helfer' }, karten, []), 20);
+});
+
+test('eine Karte, die in keiner geladenen Liste steht, wird nicht begruendet; ohne Karte kein Block', () => {
+    const e = [{ set: 'DDD', nr: '4', name: 'Helfer', de: 'Grund <b>', en: 'Reason', grenze_de: 'Grenze', grenze_en: 'Limit' }];
+    assert.strictEqual(KG.html(e, [], hilfe), '');
+    assert.strictEqual(KG.html(undefined, [], hilfe), '');
+    const k = [{ card_name: 'Helfer', set_code: 'ZZZ', set_number: '7', type: 'Supporter', percentage_in_archetype: '20' }];
+    const de = KG.html(e, k, hilfe);
+    assert.ok(de.includes('Warum diese Karten?') && de.includes('Grund &lt;b&gt;') && de.includes('20 % der Listen'));
+    sprache = 'en';
+    const en = KG.html(e, k, hilfe);
+    sprache = 'de';
+    assert.ok(en.includes('Why these cards?') && en.includes('Reason') && en.includes('Limit') && !en.includes('Grund'));
+});
+
+test('jeder gepflegte Eintrag nennt Grund, Grenze und Beleg in beiden Sprachen — und keine Prozentzahl', () => {
+    const d = JSON.parse(lies('data/karten_gruende.json')).decks;
+    const maengel = [];
+    Object.entries(d).forEach(([deck, liste]) => liste.forEach((x) => {
+        ['set', 'nr', 'name', 'de', 'en', 'grenze_de', 'grenze_en', 'beleg'].forEach((f) => { if (!x[f]) maengel.push(`${deck}/${x.name}: ${f} fehlt`); });
+        if (/\d\s?%/.test([x.de, x.en, x.grenze_de, x.grenze_en].join(' '))) maengel.push(`${deck}/${x.name}: Anteile gehoeren nicht in die Datei`);
+        if (!String(x.beleg).includes(`${x.set} ${x.nr}`)) maengel.push(`${deck}/${x.name}: der eigene Kartentext fehlt im Beleg`);
+    }));
+    assert.deepStrictEqual(maengel, []);
+});
+
+test('die Deck-Analyse zeichnet den Block', () => {
+    assert.ok(lies('index.html').includes('id="currentMetaKartenGruende"'));
+    assert.ok(/KartenGruende\.zeichnen\(document\.getElementById\('currentMetaKartenGruende'\), archetype/.test(lies('js/app-current-meta-analysis.js')));
+});

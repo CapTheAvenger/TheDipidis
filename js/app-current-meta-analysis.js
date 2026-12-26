@@ -2784,6 +2784,8 @@
         function clearCurrentMetaDeckView() {
             const _tabLeer = document.getElementById('current-analysis');
             if (_tabLeer) _tabLeer.removeAttribute('data-cm-gewaehlt');
+            const _kg = document.getElementById('currentMetaKartenGruende');
+            if (_kg) { _kg.hidden = true; _kg.dataset.deck = ''; }
             ['currentMetaArchetypeCard', 'currentMetaStatsSection', 'currentMetaMatchupsSection', 'currentMetaDeckVisual', 'currentMetaDeckTableView', 'currentMetaTop256Section'].forEach(id => {
                 const el = document.getElementById(id);
                 if (el) el.classList.add('d-none');
@@ -4979,6 +4981,9 @@
             
             if (!filterSelect || !archetype || !window.currentCurrentMetaDeckCards) return;
             
+            if (window.KartenGruende) {
+                window.KartenGruende.zeichnen(document.getElementById('currentMetaKartenGruende'), archetype, window.currentCurrentMetaDeckCards);
+            }
             const filterValue = filterSelect.value;
             /* FE-77: unter einer Variante zaehlen nur deren Listen — Anteil
                und Ø kommen dann aus den Einzellisten (js/deck-variante.js). */

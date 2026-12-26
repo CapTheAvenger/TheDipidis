@@ -956,7 +956,9 @@
             const alsProxy = nullBis(z.proxy) + (k && k.status === 'proxy' ? drin(k) : 0);
             const proxy = Math.min(n - original, alsProxy);
             aus.gesamt += n; aus.original += original; aus.proxy += proxy; aus.fehlt += n - original - proxy;
-            aus.zeilen.push({ karte: z, n: n, original: original, proxy: proxy, fehlt: n - original - proxy });
+            // UI-180: gedruckt wird das festgelegte Artwork (FE-64), sonst der Print der Liste
+            const art = k && k.artwork && k.artwork.set && k.artwork.number ? k.artwork : z;
+            aus.zeilen.push({ karte: z, druck: { set: art.set, number: art.number }, n: n, original: original, proxy: proxy, fehlt: n - original - proxy });
         });
         return aus;
     }
@@ -5524,7 +5526,7 @@
         if (!a || typeof addCardToProxy !== 'function') return;
         let n = 0;
         a.zeilen.forEach(function (z) {
-            if (z.proxy) { addCardToProxy(z.karte.name, z.karte.set, z.karte.number, z.proxy, true); n += z.proxy; }
+            if (z.proxy) { addCardToProxy(z.karte.name, z.druck.set, z.druck.number, z.proxy, true); n += z.proxy; }
         });
         toast(tx('abx.aktivGedruckt', { n: n }, '{n} Proxys liegen in der Druckliste.'), 'success');
     }

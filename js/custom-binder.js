@@ -1663,7 +1663,7 @@
             const kartenId = shared.buildCardId(card.name, card.set, card.number);
             const safeCardId = escapeHtml(kartenId);
             const ownedCount = card.ownedExact || 0;
-            const userWantsCard = window.userWishlist && window.userWishlist.has(kartenId);
+            const userWantsCard = !!window.wunschKennung(kartenId, card.cardId);
             const missingCount = Math.max(0, card.maxCount - ownedCount);
 
             // Print mode: no collection +/-/wishlist micro-badges (other
@@ -1673,7 +1673,7 @@
                     <div class="pos-abs card-action-row-wide card-database-top-actions">
                         <button type="button" data-card-id="${safeCardId}" onclick="addCollectionFromCardDbButton(this)" class="btn-green card-badge" title="${escapeHtml(t('akt.addCollection').replace('{n}', ownedCount))}" aria-label="${(typeof getLang === 'function' && getLang() === 'en') ? `Add ${safeName} to collection` : `${safeName} in die Sammlung`}">+</button>
                         <button type="button" data-card-id="${safeCardId}" onclick="removeCollectionFromCardDbButton(this)" class="btn-red card-badge" style="color: ${ownedCount > 0 ? '#fff' : '#999'}; background: ${ownedCount > 0 ? '#dc3545' : '#fff'};" title="${escapeHtml(t('akt.removeCollection').replace('{n}', ownedCount))}" aria-label="${(typeof getLang === 'function' && getLang() === 'en') ? `Remove ${safeName} from collection` : `${safeName} aus der Sammlung`}">-</button>
-                        <button type="button" data-card-id="${safeCardId}" data-missing="${String(missingCount)}" onclick="toggleWishlistMetaBinder(this)" class="btn-wishlist card-badge" style="color: #fff; background: ${userWantsCard ? '#E91E63' : '#F48FB1'}; border: 2px solid ${userWantsCard ? '#E91E63' : '#F48FB1'};" title="${userWantsCard ? 'Remove from wishlist' : 'Add missing (' + missingCount + ') to wishlist'}" aria-label="${userWantsCard ? 'Remove' : 'Add'} ${safeName} wishlist">${userWantsCard ? '&#9829;' : '&#9825;'}</button>
+                        <button type="button" data-card-id="${safeCardId}" data-alt-id="${escapeHtml(card.cardId || '')}" data-missing="${String(missingCount)}" onclick="toggleWishlistMetaBinder(this)" class="btn-wishlist card-badge" style="color: #fff; background: ${userWantsCard ? '#E91E63' : '#F48FB1'}; border: 2px solid ${userWantsCard ? '#E91E63' : '#F48FB1'};" title="${userWantsCard ? 'Remove from wishlist' : 'Add missing (' + missingCount + ') to wishlist'}" aria-label="${userWantsCard ? 'Remove' : 'Add'} ${safeName} wishlist">${userWantsCard ? '&#9829;' : '&#9825;'}</button>
                     </div>`;
             const infoBlock = isPrintMode ? `
                     <div class="meta-binder-card-info">

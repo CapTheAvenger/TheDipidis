@@ -2040,7 +2040,7 @@
                 : '';
             const safeCardId = escapeHtml(buildCardId(card.name, card.set, card.number));
             const ownedCount = card.ownedExact || 0;
-            const userWantsCard = window.userWishlist && window.userWishlist.has(buildCardId(card.name, card.set, card.number));
+            const userWantsCard = !!window.wunschKennung(buildCardId(card.name, card.set, card.number), card.cardId);
             const printCount = Array.isArray(card.familyRefs) ? card.familyRefs.length : 0;
             const safeSet = escapeHtml(String(card.set || ''));
             const safeNumber = escapeHtml(String(card.number || ''));
@@ -2056,7 +2056,7 @@
                     <div class="pos-abs card-action-row-wide card-database-top-actions">
                         <button type="button" data-card-id="${safeCardId}" onclick="addCollectionFromCardDbButton(this)" class="btn-green card-badge" title="${mbText('mb.addToCollection','Add to collection ({owned}/{max})').replace('{owned}', ownedCount).replace('{max}', 4)}" aria-label="${mbText('mb.ariaAddToCollection','Add {name} to collection').replace('{name}', safeName)}">+</button>
                         <button type="button" data-card-id="${safeCardId}" onclick="removeCollectionFromCardDbButton(this)" class="btn-red card-badge" style="color: ${ownedCount > 0 ? '#fff' : '#999'}; background: ${ownedCount > 0 ? '#dc3545' : '#fff'};" title="${mbText('mb.removeFromCollection','Remove from collection ({owned}/{max})').replace('{owned}', ownedCount).replace('{max}', 4)}" aria-label="${mbText('mb.ariaRemoveFromCollection','Remove {name} from collection').replace('{name}', safeName)}">-</button>
-                        <button type="button" data-card-id="${safeCardId}" data-missing="${String(Math.max(0, (card.maxCount || 0) - (card.ownedExact || 0)))}" onclick="toggleWishlistMetaBinder(this)" class="btn-wishlist card-badge" style="color: #fff; background: ${userWantsCard ? '#E91E63' : '#F48FB1'}; border: 2px solid ${userWantsCard ? '#E91E63' : '#F48FB1'};" title="${userWantsCard ? mbText('mb.removeFromWishlist','Remove from wishlist') : mbText('mb.addMissingToWishlist','Add missing ({n}) to wishlist').replace('{n}', Math.max(0, (card.maxCount || 0) - (card.ownedExact || 0)))}" aria-label="${mbText('mb.ariaWishlistOnOff','{action} {name} wishlist').replace('{action}', userWantsCard ? 'Remove' : 'Add').replace('{name}', safeName)}">${userWantsCard ? '&#9829;' : '&#9825;'}</button>
+                        <button type="button" data-card-id="${safeCardId}" data-alt-id="${escapeHtml(card.cardId || '')}" data-missing="${String(Math.max(0, (card.maxCount || 0) - (card.ownedExact || 0)))}" onclick="toggleWishlistMetaBinder(this)" class="btn-wishlist card-badge" style="color: #fff; background: ${userWantsCard ? '#E91E63' : '#F48FB1'}; border: 2px solid ${userWantsCard ? '#E91E63' : '#F48FB1'};" title="${userWantsCard ? mbText('mb.removeFromWishlist','Remove from wishlist') : mbText('mb.addMissingToWishlist','Add missing ({n}) to wishlist').replace('{n}', Math.max(0, (card.maxCount || 0) - (card.ownedExact || 0)))}" aria-label="${mbText('mb.ariaWishlistOnOff','{action} {name} wishlist').replace('{action}', userWantsCard ? 'Remove' : 'Add').replace('{name}', safeName)}">${userWantsCard ? '&#9829;' : '&#9825;'}</button>
                     </div>
                     <div class="meta-binder-card-info">
                         ${newBadge}

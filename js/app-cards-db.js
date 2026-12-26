@@ -4008,12 +4008,24 @@
             toggleWishlist(cardId);
         }
 
+        /* UI-179 (26.12.2026): bis VP-34 schrieb der Binder die Wunschliste unter
+           seinem Familienschluessel („intl:SSP-32|PRE-40"). Solche Herzen zaehlten
+           mit, liessen sich aber nicht mehr abwaehlen. Gibt die Kennung zurueck,
+           unter der die Karte wirklich auf der Liste steht — oder ''. */
+        function wunschKennung(cardId, altId) {
+            const liste = window.userWishlist;
+            if (!liste) return '';
+            return [cardId, altId].find(id => id && liste.has(id)) || '';
+        }
+        window.wunschKennung = wunschKennung;
+
         // Meta Binder wishlist toggle: adds missing qty on first click, removes on second
         function toggleWishlistMetaBinder(buttonEl) {
             const cardId = buttonEl?.getAttribute('data-card-id') || '';
             if (!cardId) return;
-            if (window.userWishlist && window.userWishlist.has(cardId)) {
-                removeFromWishlist(cardId);
+            const gewuenscht = wunschKennung(cardId, buttonEl.getAttribute('data-alt-id'));
+            if (gewuenscht) {
+                removeFromWishlist(gewuenscht);
             } else {
                 // Live-recalculate missing count from current collection state
                 let missingNow;

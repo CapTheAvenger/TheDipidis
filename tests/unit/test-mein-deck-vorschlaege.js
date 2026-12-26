@@ -99,3 +99,24 @@ describe('das Feld haengt an der eigenen Liste, nicht mehr am <datalist>', () =>
     assert.equal(liste.hidden, true);
   });
 });
+
+describe('UI-180: Antippen eines Feldes, in dem schon ein Deck steht', () => {
+  function zeige(val, beimAntippen) {
+    const feld = { setAttribute() {} }, liste = { hidden: true, innerHTML: '' };
+    const doc = { getElementById: (id) => (id === 'mc-my-deck' ? feld : liste) };
+    new Function('document', '_shareList', 'esc', funktion('_trefferListe') + funktion('_myDeckVorschlaege')
+      + funktion('_zeigeMyDeckVorschlaege') + '\nreturn _zeigeMyDeckVorschlaege;')(doc, FELD, (x) => x)(val, beimAntippen);
+    return liste.hidden ? 0 : (liste.innerHTML.match(/<li /g) || []).length;
+  }
+  it('zeigt sofort alle Vorschlaege, nicht erst nach einem Tastendruck', () => {
+    assert.equal(zeige('Dragapult', true), 5);
+    assert.equal(zeige('', true), 5);
+  });
+  it('beim Tippen bleibt es beim Filtern: der volle Name braucht keine Liste', () => {
+    assert.equal(zeige('Dragapult', false), 0);
+    assert.equal(zeige('exca', true), 3, 'ein halber Name filtert auch beim Antippen');
+  });
+  it('das Feld meldet das Antippen', () => {
+    assert.match(funktion('renderMyDeckPanel'), /onfocus="MetaCall\._zeigeMyDeckVorschlaege\(this\.value, true\)"/);
+  });
+});

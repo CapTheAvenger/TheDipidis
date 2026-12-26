@@ -11959,7 +11959,7 @@ window.MetaCall = (function () {
              spellcheck="false"
              aria-label="${esc(t('mc.panelMyDeck'))}"
              oninput="MetaCall._onMyDeckInput(this.value); MetaCall._zeigeMyDeckVorschlaege(this.value)"
-             onfocus="MetaCall._zeigeMyDeckVorschlaege(this.value)"
+             onfocus="MetaCall._zeigeMyDeckVorschlaege(this.value, true)"
              onblur="MetaCall._versteckeMyDeckVorschlaege()"
              onkeydown="MetaCall._myDeckTaste(event)"
              onchange="MetaCall._onMyDeckCommit(this)">
@@ -16154,10 +16154,14 @@ window.MetaCall = (function () {
     return _trefferListe(namen, val);
   }
 
-  function _zeigeMyDeckVorschlaege(val) {
+  function _zeigeMyDeckVorschlaege(val, beimAntippen) {
     const ul = document.getElementById('mc-my-deck-vorschlaege');
     const inp = document.getElementById('mc-my-deck');
     if (!ul || !inp) return;
+    /* UI-180: wer ein Feld antippt, in dem schon ein Deck steht, will wechseln —
+       dann alle Vorschlaege, nicht erst nach dem ersten geloeschten Buchstaben. */
+    if (beimAntippen && _myDeckVorschlaege('').length
+        && (_shareList || []).some(d => String(d.name).toLowerCase() === String(val || '').trim().toLowerCase())) val = '';
     const namen = _myDeckVorschlaege(val);
     const q = String(val || '').trim().toLowerCase();
     // Steht genau der gewaehlte Name im Feld, braucht es keine Liste.

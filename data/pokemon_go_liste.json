@@ -9,10 +9,11 @@
   "je_quelle": {
    "pokewiki": 903,
    "pogoapi": 937,
-   "leekduck": 906
+   "leekduck": 904,
+   "bestand": 948
   },
   "ausgefallen": {},
-  "stand": "2026-12-04",
+  "stand": "2026-12-27",
   "lesart_treffer": "mindestens eine Quelle fuehrt die Art in GO",
   "lesart_kein_treffer": "keine der Quellen fuehrt sie — kein sicherer Beleg, dass es sie in GO nicht gibt",
   "grundformen": 948,

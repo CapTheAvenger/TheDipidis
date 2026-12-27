@@ -125,7 +125,7 @@
    "PLS 130"
   ]
  },
- "champions_teams": 75,
+ "champions_teams": 69,
  "champions_ueber_grenze": 0,
  "empty_files": {
   "labs_tournament_decks__unsorted.csv": true
@@ -133,25 +133,26 @@
  "file_rows": {
   "all_cards_database.csv": 20797,
   "archetype_aliases.json": 69,
-  "cardmarket_card_images.csv": 1303,
-  "cardmarket_id_mapping.csv": 17754,
+  "cardmarket_card_images.csv": 1412,
+  "cardmarket_id_mapping.csv": 17757,
   "cardmarket_mapping_verified.csv": 6587,
   "champions_editionen.json": 28897,
   "champions_resources.json": 0,
   "champions_type_chart.json": 183,
-  "cm_expansions.csv": 797,
+  "cm_expansions.csv": 798,
   "japanese_cards_database.csv": 1192,
-  "online_api_archetypes.csv": 30461,
-  "online_api_cards_TEF-DLR.csv": 181977,
-  "online_api_matchups_TEF-DLR.csv": 56636,
-  "online_api_tournaments.csv": 689,
+  "online_api_archetypes.csv": 30570,
+  "online_api_cards_TEF-DLR.csv": 185701,
+  "online_api_matchups_TEF-DLR.csv": 58202,
+  "online_api_tournaments.csv": 691,
   "opgg_champions_moves.json": 5486,
-  "pokemon_go_liste.json": 981,
+  "pokemon_go_liste.json": 1041,
   "pokemon_go_shiny.json": 1011,
   "price_data.csv": 20797,
-  "prizepack_official_images.csv": 266
+  "prizepack_official_images.csv": 266,
+  "showdown_neue_karten.json": 498
  },
- "generated": "2026-12-26 09:34 UTC",
+ "generated": "2026-12-27 09:34 UTC",
  "jp_set_rows": {
   "HSP": 9,
   "M4": 83,
@@ -166,11 +167,11 @@
  },
  "kartentext_de_gefuellt": 14812,
  "price_integrity": {
-  "duplicate_idproducts": 59,
+  "duplicate_idproducts": 58,
   "match_methods": {
    "live-verified": 6126,
-   "manual-pin": 91,
-   "priced-by-all": 59,
+   "manual-pin": 95,
+   "priced-by-all": 58,
    "priced-by-date": 337,
    "unique": 11141
   },
@@ -730,9 +731,9 @@
    91.3
   ],
   "POR": [
-   121,
    124,
-   97.6
+   124,
+   100.0
   ],
   "PRC": [
    140,

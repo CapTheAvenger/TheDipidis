@@ -21,10 +21,12 @@ Run: python3 scripts/build_champions_resources.py
 """
 
 import csv
+import http.client
 import io
 import json
 import os
 import re
+import time
 import urllib.request
 from datetime import datetime, timezone
 
@@ -140,17 +142,37 @@ NAME_CORRECTIONS = {
 
 
 
-def fetch_json(url):
+# Nur Fehler, die von selbst vergehen, werden wiederholt. Ein 404 heisst
+# "die Datei gibt es nicht mehr" und muss sofort rot werden.
+VORUEBERGEHEND = {429, 500, 502, 503, 504}
+WARTEZEITEN = (5, 15, 45)
+
+
+def hole(url):
+    """Lade eine Quelle; ein voruebergehender Ausfall wird dreimal wiederholt.
+
+    Anlass 28.12.2026: raw.githubusercontent.com antwortete einmal mit
+    "503 Backend.max_conn reached", der ganze Usage-Lauf wurde rot.
+    """
     req = urllib.request.Request(url, headers={"User-Agent": "TheDipidisChampionsBot/1.0"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return json.loads(r.read().decode("utf-8"))
+    for pause in (*WARTEZEITEN, None):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read().decode("utf-8")
+        except (OSError, http.client.IncompleteRead) as fehler:
+            code = getattr(fehler, "code", None)
+            if pause is None or (code is not None and code not in VORUEBERGEHEND):
+                raise
+            print(f"  {url}: {fehler} — neuer Versuch in {pause} s", flush=True)
+            time.sleep(pause)
+
+
+def fetch_json(url):
+    return json.loads(hole(url))
 
 
 def fetch_csv(name):
-    req = urllib.request.Request(f"{CSV_BASE}/{name}.csv",
-                                 headers={"User-Agent": "TheDipidisChampionsBot/1.0"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return list(csv.DictReader(io.StringIO(r.read().decode("utf-8"))))
+    return list(csv.DictReader(io.StringIO(hole(f"{CSV_BASE}/{name}.csv"))))
 
 
 def clean(t):

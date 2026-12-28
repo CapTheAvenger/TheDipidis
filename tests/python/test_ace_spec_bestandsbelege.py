@@ -149,3 +149,42 @@ def test_die_strenge_form_entscheidet_mehr_als_die_zeilenweise():
     assert regel.entscheide(name, ace, mehrfach, typen) == "No", (
         f"'{name}' wurde im Bestand nachweislich mehrfach gespielt, wird "
         "aber nicht als 'No' entschieden")
+
+
+# ── SC-81 (28.12.2026): eine kaputte Belegdatei haelt den Scraper nicht an ──
+def _zwei_auszuege(tmp_path):
+    sys.path.insert(0, os.path.join(WURZEL, "scripts"))
+    import per_player_auszuege as ppa
+    kopf = ["tournament_id", "tournament_date", "meta", "player", "card_name", "type", "count"]
+    zeile = lambda name: dict(zip(kopf, ["1", "2026-10-02", "TEF-30C", "A", name, "Item", "4"]))
+    gut = tmp_path / ppa.dateiname("TEF-30C_2026-10")
+    schlecht = tmp_path / ppa.dateiname("TEF-30C_2026-11")
+    ppa.datei_schreiben(str(gut), kopf, [zeile("Ultra Ball")])
+    ppa.datei_schreiben(str(schlecht), kopf, [zeile("Poke Pad")])
+    return gut, schlecht
+
+
+@pytest.mark.parametrize("kaputt", ["abgeschnitten", "html", "bytes", "leer"])
+def test_beschaedigter_auszug_wird_genannt_und_uebersprungen(tmp_path, capsys, kaputt):
+    gut, schlecht = _zwei_auszuege(tmp_path)
+    inhalt = schlecht.read_text(encoding="utf-8")
+    schlecht.write_bytes({
+        "abgeschnitten": inhalt.rsplit("E\t", 1)[0].encode(),
+        "html": b"<html>",
+        "bytes": b"\xff\xfe" + inhalt.encode(),
+        "leer": b"",
+    }[kaputt])
+    mehrfach, typen = regel.sammle_belege([str(schlecht), str(gut)])
+    assert mehrfach == {"ultra ball"}, "die heile Datei zaehlt, die kaputte auch nicht halb"
+    assert "poke pad" not in typen
+    err = capsys.readouterr().err
+    assert "::warning::" in err and schlecht.name in err
+
+
+def test_kaputte_csv_wird_genauso_uebersprungen(tmp_path, capsys):
+    gut, _ = _zwei_auszuege(tmp_path)
+    csv_datei = tmp_path / "x.csv"
+    csv_datei.write_bytes(b"card_name,type,max_count\nA,Item,1\n\xe9\xff,Item,2\n")
+    mehrfach, _typen = regel.sammle_belege([str(csv_datei), str(gut)])
+    assert "ultra ball" in mehrfach
+    assert "x.csv" in capsys.readouterr().err

@@ -268,3 +268,33 @@ def test_gueltige_geaenderte_json_bleibt(repo):
     ziel.write_text('{"a": 2}', encoding="utf-8")
     assert _lauf(repo) == 0
     assert ziel.read_text(encoding="utf-8") == '{"a": 2}'
+
+
+# ── SC-81 (28.12.2026): „REVERTED“ nur, wenn danach etwas Lesbares daliegt ──
+def _kaputt_in_head(repo, name, inhalt):
+    (repo / "data" / name).write_bytes(inhalt)
+    _git("add", "-A", cwd=repo)
+    _git("commit", "-qm", "kaputt ausgeliefert", cwd=repo)
+    (repo / "data" / name).write_bytes(inhalt + b"x")
+
+
+@pytest.mark.parametrize("name,inhalt", [
+    ("limitless_online_decks_comparison.csv", b"a;b\n\xe9\xff\xfe;x\n"),
+    ("tournament_cards_data_cards_TEF-CRI.csv", b"a;b\n\xe9\xff\xfe;x\n"),
+    ("irgendwas.json", b"{halb"),
+])
+def test_kaputter_stand_in_head_heisst_nicht_reverted(repo, capsys, name, inhalt):
+    _kaputt_in_head(repo, name, inhalt)
+    rc = _lauf(repo, streng=False)
+    ausgabe = capsys.readouterr().out
+    assert "HEAD-AUCH-KAPUTT" in ausgabe
+    assert "::error::Data sanity: " + name + " ist auch in HEAD" in ausgabe
+    assert not [z for z in ausgabe.split("\n") if name in z and "REVERTED" in z]
+    assert rc == 0, "ein Abbruch verwuerfe die guten Daten desselben Laufs"
+
+
+def test_heiler_stand_in_head_heisst_weiter_reverted(repo, capsys):
+    (repo / "data" / "limitless_online_decks_comparison.csv").write_bytes(b"a;b\n\xe9\xff\xfe;x\n")
+    _lauf(repo, streng=False)
+    ausgabe = capsys.readouterr().out
+    assert "REVERTED" in ausgabe and "HEAD-AUCH-KAPUTT" not in ausgabe

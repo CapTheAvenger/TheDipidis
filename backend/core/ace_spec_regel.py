@@ -178,6 +178,13 @@ def _auszuege():
     return per_player_auszuege
 
 
+def _melde_kaputt(pfad, fehler):
+    """Eine unlesbare Belegdatei wird uebersprungen und genannt (SC-81)."""
+    print(f"::warning::ACE-SPEC-Belege: {os.path.basename(pfad)} ist nicht lesbar "
+          f"({fehler.__class__.__name__}: {str(fehler)[:120]}); uebersprungen, "
+          f"die Belege kommen aus den uebrigen Dateien", file=sys.stderr)
+
+
 def sammle_belege(dateien):
     """(mehrfach, typen) aus den angegebenen CSV-Dateien.
 
@@ -192,7 +199,14 @@ def sammle_belege(dateien):
     ppa = _auszuege()
     for pfad in dateien:
         if ppa.ist_kompakt(pfad):
-            for z in ppa.zeilen_aus_datei(pfad):
+            # SC-81: ein beschaedigter Auszug faellt aus wie eine kaputte CSV —
+            # benannt, nicht still, und GANZ (list): halbe Belege zaehlen nicht.
+            try:
+                zeilen = list(ppa.zeilen_aus_datei(pfad))
+            except (OSError, ValueError, KeyError, IndexError) as e:
+                _melde_kaputt(pfad, e)
+                continue
+            for z in zeilen:
                 name = (z.get('card_name') or '').strip().lower()
                 if not name:
                     continue
@@ -230,7 +244,8 @@ def sammle_belege(dateien):
                         m = _zahl(zeile[i_max])
                         if m is not None and m > 1:
                             mehrfach.add(name)
-        except OSError:
+        except (OSError, ValueError, _csv.Error) as e:
+            _melde_kaputt(pfad, e)
             continue
     return mehrfach, typen
 

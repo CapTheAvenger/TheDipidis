@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "quelle": "Bulbapedia: Play! Pokémon Prize Pack Series One bis Nine (TCG), Rohtext (action=raw), je Setlist-Eintrag Set und Nummer aus {{TCG ID}} bzw. dem Kartenlink, Spalte Promotion („Standard Set Foil“ = foil, „Standard Set“ = normal); Basis-Energien nicht erfasst; abgerufen 18.12.2026",
+  "quelle": "Bulbapedia: Play! Pokémon Prize Pack Series One bis Ten (TCG), Rohtext (action=raw), je Setlist-Eintrag Set und Nummer aus {{TCG ID}} bzw. dem Kartenlink, Spalte Promotion („Standard Set Foil“ = foil, „Standard Set“ = normal); Basis-Energien nicht erfasst; Serie 1–9 abgerufen 18.12.2026, Serie 10 am 28.12.2026",
   "zweck": "FE-113: je (Set, Nummer) die Prize-Pack-Serien und ob dort Folie oder normal — damit jede Play!-Stempel-Fassung im Sammlungsfenster ihre Serien nennt",
   "sets": {
    "SWSH Promo": "SP",
@@ -40,8 +40,21 @@
    "Mega Evolution": "MEG",
    "Phantasmal Flames": "PFL",
    "Ascended Heroes": "ASC",
-   "Perfect Order": "POR"
-  }
+   "Perfect Order": "POR",
+   "Chaos Rising": "CRI",
+   "Pitch Black": "PBL"
+  },
+  "hinweis_serie_10": "Bulbapedia führt Voltaic Lightning Energy (Pitch Black) mit der Kartennummer 083/084, verlinkt aber PBL 84; PBL 83 ist Shadowy Darkness Energy. Übernommen ist PBL 84."
+ },
+ "ASC-10": {
+  "10": [
+   "foil"
+  ]
+ },
+ "ASC-148": {
+  "10": [
+   "normal"
+  ]
  },
  "ASC-150": {
   "9": [
@@ -64,8 +77,17 @@
    "foil"
   ]
  },
+ "ASC-181": {
+  "10": [
+   "normal"
+  ]
+ },
  "ASC-183": {
   "9": [
+   "normal",
+   "foil"
+  ],
+  "10": [
    "normal",
    "foil"
   ]
@@ -83,6 +105,16 @@
  "ASC-39": {
   "9": [
    "normal",
+   "foil"
+  ]
+ },
+ "ASC-43": {
+  "10": [
+   "foil"
+  ]
+ },
+ "ASC-47": {
+  "10": [
    "foil"
   ]
  },
@@ -1029,6 +1061,133 @@
    "foil"
   ],
   "2": [
+   "foil"
+  ]
+ },
+ "CRI-13": {
+  "10": [
+   "normal"
+  ]
+ },
+ "CRI-20": {
+  "10": [
+   "normal",
+   "foil"
+  ]
+ },
+ "CRI-21": {
+  "10": [
+   "normal",
+   "foil"
+  ]
+ },
+ "CRI-22": {
+  "10": [
+   "foil"
+  ]
+ },
+ "CRI-3": {
+  "10": [
+   "foil"
+  ]
+ },
+ "CRI-31": {
+  "10": [
+   "foil"
+  ]
+ },
+ "CRI-32": {
+  "10": [
+   "foil"
+  ]
+ },
+ "CRI-33": {
+  "10": [
+   "foil"
+  ]
+ },
+ "CRI-34": {
+  "10": [
+   "foil"
+  ]
+ },
+ "CRI-35": {
+  "10": [
+   "foil"
+  ]
+ },
+ "CRI-39": {
+  "10": [
+   "normal"
+  ]
+ },
+ "CRI-41": {
+  "10": [
+   "foil"
+  ]
+ },
+ "CRI-42": {
+  "10": [
+   "normal"
+  ]
+ },
+ "CRI-51": {
+  "10": [
+   "normal"
+  ]
+ },
+ "CRI-64": {
+  "10": [
+   "foil"
+  ]
+ },
+ "CRI-68": {
+  "10": [
+   "normal"
+  ]
+ },
+ "CRI-75": {
+  "10": [
+   "foil"
+  ]
+ },
+ "CRI-78": {
+  "10": [
+   "normal",
+   "foil"
+  ]
+ },
+ "CRI-79": {
+  "10": [
+   "foil"
+  ]
+ },
+ "CRI-80": {
+  "10": [
+   "foil"
+  ]
+ },
+ "CRI-82": {
+  "10": [
+   "normal",
+   "foil"
+  ]
+ },
+ "CRI-84": {
+  "10": [
+   "normal",
+   "foil"
+  ]
+ },
+ "CRI-85": {
+  "10": [
+   "normal",
+   "foil"
+  ]
+ },
+ "CRI-86": {
+  "10": [
+   "normal",
    "foil"
   ]
  },
@@ -2089,6 +2248,9 @@
   "9": [
    "normal",
    "foil"
+  ],
+  "10": [
+   "normal"
   ]
  },
  "MEG-100": {
@@ -2142,6 +2304,10 @@
   "9": [
    "normal",
    "foil"
+  ],
+  "10": [
+   "normal",
+   "foil"
   ]
  },
  "MEG-121": {
@@ -2166,6 +2332,9 @@
   ],
   "9": [
    "foil"
+  ],
+  "10": [
+   "foil"
   ]
  },
  "MEG-127": {
@@ -2181,11 +2350,17 @@
  "MEG-129": {
   "8": [
    "normal"
+  ],
+  "10": [
+   "foil"
   ]
  },
  "MEG-131": {
   "9": [
    "normal",
+   "foil"
+  ],
+  "10": [
    "foil"
   ]
  },
@@ -2217,6 +2392,21 @@
  },
  "MEG-50": {
   "8": [
+   "foil"
+  ]
+ },
+ "MEG-54": {
+  "10": [
+   "normal"
+  ]
+ },
+ "MEG-55": {
+  "10": [
+   "normal"
+  ]
+ },
+ "MEG-56": {
+  "10": [
    "foil"
   ]
  },
@@ -2265,9 +2455,24 @@
    "foil"
   ]
  },
+ "MEG-8": {
+  "10": [
+   "normal"
+  ]
+ },
  "MEG-86": {
   "8": [
    "foil"
+  ]
+ },
+ "MEG-88": {
+  "10": [
+   "foil"
+  ]
+ },
+ "MEG-9": {
+  "10": [
+   "normal"
   ]
  },
  "MEG-94": {
@@ -2703,6 +2908,104 @@
    "normal"
   ]
  },
+ "PBL-27": {
+  "10": [
+   "foil"
+  ]
+ },
+ "PBL-28": {
+  "10": [
+   "normal"
+  ]
+ },
+ "PBL-33": {
+  "10": [
+   "normal"
+  ]
+ },
+ "PBL-34": {
+  "10": [
+   "normal"
+  ]
+ },
+ "PBL-35": {
+  "10": [
+   "normal"
+  ]
+ },
+ "PBL-36": {
+  "10": [
+   "foil"
+  ]
+ },
+ "PBL-37": {
+  "10": [
+   "foil"
+  ]
+ },
+ "PBL-38": {
+  "10": [
+   "foil"
+  ]
+ },
+ "PBL-39": {
+  "10": [
+   "normal"
+  ]
+ },
+ "PBL-48": {
+  "10": [
+   "foil"
+  ]
+ },
+ "PBL-5": {
+  "10": [
+   "normal"
+  ]
+ },
+ "PBL-55": {
+  "10": [
+   "foil"
+  ]
+ },
+ "PBL-59": {
+  "10": [
+   "foil"
+  ]
+ },
+ "PBL-6": {
+  "10": [
+   "normal"
+  ]
+ },
+ "PBL-75": {
+  "10": [
+   "foil"
+  ]
+ },
+ "PBL-78": {
+  "10": [
+   "normal"
+  ]
+ },
+ "PBL-80": {
+  "10": [
+   "normal",
+   "foil"
+  ]
+ },
+ "PBL-83": {
+  "10": [
+   "normal",
+   "foil"
+  ]
+ },
+ "PBL-84": {
+  "10": [
+   "normal",
+   "foil"
+  ]
+ },
  "PFL-11": {
   "9": [
    "normal",
@@ -2717,6 +3020,9 @@
  },
  "PFL-13": {
   "9": [
+   "foil"
+  ],
+  "10": [
    "foil"
   ]
  },
@@ -2734,10 +3040,18 @@
  "PFL-18": {
   "9": [
    "foil"
+  ],
+  "10": [
+   "foil"
   ]
  },
  "PFL-36": {
   "9": [
+   "foil"
+  ]
+ },
+ "PFL-41": {
+  "10": [
    "foil"
   ]
  },
@@ -2751,9 +3065,33 @@
    "foil"
   ]
  },
+ "PFL-62": {
+  "10": [
+   "normal"
+  ]
+ },
+ "PFL-67": {
+  "10": [
+   "normal"
+  ]
+ },
  "PFL-68": {
   "9": [
    "normal",
+   "foil"
+  ],
+  "10": [
+   "normal",
+   "foil"
+  ]
+ },
+ "PFL-83": {
+  "10": [
+   "normal"
+  ]
+ },
+ "PFL-84": {
+  "10": [
    "foil"
   ]
  },
@@ -2771,6 +3109,10 @@
   "9": [
    "normal",
    "foil"
+  ],
+  "10": [
+   "normal",
+   "foil"
   ]
  },
  "PFL-89": {
@@ -2783,6 +3125,14 @@
   "9": [
    "normal",
    "foil"
+  ],
+  "10": [
+   "foil"
+  ]
+ },
+ "PFL-91": {
+  "10": [
+   "normal"
   ]
  },
  "PFL-92": {
@@ -2809,6 +3159,9 @@
  "POR-12": {
   "9": [
    "foil"
+  ],
+  "10": [
+   "foil"
   ]
  },
  "POR-19": {
@@ -2818,6 +3171,9 @@
  },
  "POR-21": {
   "9": [
+   "foil"
+  ],
+  "10": [
    "foil"
   ]
  },
@@ -2844,6 +3200,9 @@
  "POR-53": {
   "9": [
    "foil"
+  ],
+  "10": [
+   "foil"
   ]
  },
  "POR-55": {
@@ -2854,6 +3213,9 @@
  "POR-62": {
   "9": [
    "foil"
+  ],
+  "10": [
+   "foil"
   ]
  },
  "POR-70": {
@@ -2861,8 +3223,17 @@
    "foil"
   ]
  },
+ "POR-76": {
+  "10": [
+   "normal"
+  ]
+ },
  "POR-81": {
   "9": [
+   "foil"
+  ],
+  "10": [
+   "normal",
    "foil"
   ]
  },

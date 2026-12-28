@@ -35,9 +35,10 @@ describe('FE-94: Zeilen je Print', () => {
         assert.deepEqual(z.map((x) => x.key), ['n', 'r']);
         assert.ok(!z.some((x) => x.ohneMuster));
     });
-    it('ohne Daten bleibt Normal/Reverse, Reverse nach der Seltenheit gesperrt', () => {
+    it('ohne Daten bleibt Normal/Reverse, keine Reverse-Zeile, wenn es keinen gibt (DA-105)', () => {
         assert.deepEqual(L.variantenZeilen(null, true, {}, true).map((x) => [x.key, x.gesperrt]), [['n', false], ['r', false]]);
-        assert.deepEqual(L.variantenZeilen(null, false, {}, true).map((x) => [x.key, x.gesperrt]), [['n', false], ['r', true]]);
+        assert.deepEqual(L.variantenZeilen(null, false, {}, true).map((x) => x.key), ['n']);
+        assert.deepEqual(L.variantenZeilen(null, false, { r: 1 }, true).map((x) => x.key), ['n', 'r'], 'Bestand bleibt sichtbar');
     });
     it('Namen fuer Stempel und Play! Pokémon', () => {
         assert.equal(L.variantenName('stempel-play-pokemon', true), 'Play! Pokémon Stempel');

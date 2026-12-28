@@ -281,8 +281,8 @@ window.requireSignIn = requireSignIn;
 
 /* FE-91 (16.12.2026, Hausi): die Sammlung zaehlt, was zu Hause liegt —
    „wenn ich 50 Kopien von der Karte zu Hause habe, dann soll ich eintragen,
-   dass ich 50 habe“. Die alte Grenze 4 (Playset) gilt nur noch fuer Decks,
-   Wunsch- und Tauschliste. 999 faengt Tippfehler ab. */
+   dass ich 50 habe“. Die alte Grenze 4 (Playset) gilt nur noch fuer Decks
+   und Wunschliste, seit 28.12.2026 (FE-142) nicht mehr fuer die Tauschliste. 999 faengt Tippfehler ab. */
 const SAMMLUNG_MAX = 999;
 
 async function addToCollection(cardId) {
@@ -6492,7 +6492,7 @@ window.toggleWishlistBadge  = toggleWishlistBadge;
 async function addToTradelistWithCount(cardId, count) {
   const user = auth.currentUser;
   if (!requireSignIn()) return;
-  const qty = Math.max(1, Math.min(count, 4));
+  const qty = Math.max(1, Math.min(count, SAMMLUNG_MAX));
   try {
     // ONE call, not two. Split into two updates this was non-atomic: a
     // rejection on the second left the card in `tradelist` with no count,
@@ -6522,7 +6522,9 @@ async function addToTradelist(cardId) {
   const user = auth.currentUser;
   if (!requireSignIn()) return;
   const currentCount = window.userTradelistCounts ? (window.userTradelistCounts.get(cardId) || 0) : 0;
-  if (currentCount >= 4) { showNotification(fcText('notif.maxCopies', 'Maximum 4 copies per card'), 'info'); return; }
+  // FE-142 (Hausi 28.12.2026, Wailord SIT 38: 6 im Besitz, nur 4 tauschbar): getauscht
+  // wird, was man hat - die 4er-Grenze gilt fuers Deck, nicht fuer die Tauschliste.
+  if (currentCount >= SAMMLUNG_MAX) return;
   const newCount = currentCount + 1;
   try {
     // Single atomic write — see addToTradelistWithCount.

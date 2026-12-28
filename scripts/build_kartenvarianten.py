@@ -46,6 +46,7 @@ PRIZEPACK = WURZEL / "data" / "prizepack_official_images.json"
 TRICK_OR_TRADE = WURZEL / "data" / "trick_or_trade.json"
 PRIZEPACK_FOLIE = WURZEL / "data" / "prizepack_folie.json"
 CM_EINZEL = WURZEL / "data" / "products_singles_6.json"
+ZUSATZ = WURZEL / "data" / "kartenvarianten_zusatz.json"
 PRIZEPACK_SERIEN = WURZEL / "data" / "prizepack_serien.json"
 CM_ERWEITERUNGEN = WURZEL / "data" / "cm_expansions.csv"
 REVERSE_SELTENHEIT = {"common", "uncommon", "rare", "rare holo"}
@@ -97,7 +98,11 @@ def zu_json(literal: str):
 
 
 def nummer(n: str) -> str:
-    return (re.sub(r"^0+(?=\w)", "", str(n).strip()) or "0").upper()
+    # „TG03“/„GG06“/„SV001“ (TCGdex) = „TG3“/„GG6“/„SV1“ (unsere Datenbank);
+    # „SWSH250“ steht bei uns als SP 250.
+    n = re.sub(r"^SWSH(?=\d)", "", str(n).strip().upper())
+    n = re.sub(r"^([A-Z]*)0+(?=\w)", r"\1", n)
+    return n or "0"
 
 
 def variantenschluessel(v: dict) -> str | None:
@@ -120,6 +125,20 @@ def variantenschluessel(v: dict) -> str | None:
     return "-".join(re.sub(r"[^a-z0-9]+", "-", t).strip("-") for t in teile if t)
 
 
+# 28.12.2026 (Hausi: Reverse bei CRZ GG39, BRS TG3, CRZ GG6, „die es nicht gibt“):
+# TCGdex fuehrt Trainer Gallery, Galarian Gallery, Shiny Vault und Classic Collection
+# als eigene Sets mit dem Kuerzel „CRZ:GG“. Bei uns stehen sie im Hauptset (CRZ-GG39);
+# mit dem Doppelpunkt fand keine Karte ihre Daten, und das Kartenfenster riet
+# Normal + Reverse. Die SWSH-Promos haben gar kein Kuerzel.
+SETNAME_CODE = {"SWSH Black Star Promos": "SP"}
+
+
+def set_kuerzel(code, setname: str) -> str | None:
+    if not code:
+        return SETNAME_CODE.get(setname)
+    return str(code).split(":")[0].upper()
+
+
 def tcgdex_lesen(daten: Path) -> dict[str, list[dict]]:
     """(SET-NR) -> Variantenliste, nur Karten MIT Liste."""
     karten: dict[str, list[dict]] = {}
@@ -131,6 +150,7 @@ def tcgdex_lesen(daten: Path) -> dict[str, list[dict]]:
                 code = (zu_json(ab).get("official") if ab else None)
             except ValueError:
                 code = None
+            code = set_kuerzel(code, setdatei.stem)
             ordner = serie / setdatei.stem
             if not code or not ordner.is_dir():
                 continue
@@ -189,6 +209,10 @@ def bauen(karten: dict[str, list[dict]]) -> dict[str, dict[str, list]]:
             s = variantenschluessel(v)
             if not s or s in gesehen:
                 continue
+            # Unterserien (TG, GG, SV, CC) gibt es nur als Folie. TCGdex nennt bei
+            # BRS TG24 und TG26 trotzdem einen Reverse, ohne Preis (28.12.2026).
+            if s == "reverse" and re.search(r"-(TG|GG|SV|CC)\d+$", kid):
+                continue
             gesehen.add(s)
             zeilen.append([s, preis_fuer(v, grund_cm, idx)])
             cm = (v.get("thirdParty") or {}).get("cardmarket")
@@ -201,7 +225,47 @@ def bauen(karten: dict[str, list[dict]]) -> dict[str, dict[str, list]]:
     serien_dazu(je_set, idx, cm_je_zeile, unsere=unsere)
     halloween_dazu(je_set, unsere, idx)
     herkunft_dazu(je_set)
+    zusatz_dazu(je_set, unsere, idx, cm_je_zeile)
     return je_set
+
+
+def zusatz_dazu(je_set, unsere: dict[str, str], idx: dict, cm_je_zeile: dict, zusatz=None, produkte=None) -> int:
+    """Belegte Fassungen, die TCGdex nicht fuehrt (data/kartenvarianten_zusatz.json).
+
+    Anlass 28.12.2026: PAL 60 gibt es auch ohne Folie (Build & Battle Box), BRS 41
+    dreimal mit Play!-Stempel. Fuehrt TCGdex die Fassung inzwischen selbst,
+    passiert nichts. Preis der Nicht-Holo-Fassung nur, wenn Cardmarket im selben Set
+    GENAU EIN weiteres, keiner Fassung zugeordnetes Produkt derselben Karte hat.
+    """
+    if zusatz is None:
+        zusatz = json.loads(ZUSATZ.read_text(encoding="utf-8")).get("karten", {}) if ZUSATZ.exists() else {}
+    if produkte is None:
+        roh = json.loads(CM_EINZEL.read_text(encoding="utf-8")) if CM_EINZEL.exists() else []
+        produkte = roh.get("products", roh) if isinstance(roh, dict) else roh
+    nach_id = {p.get("idProduct"): p for p in produkte}
+    je_karte: dict[tuple, list] = {}
+    for p in produkte:
+        je_karte.setdefault((p.get("idExpansion"), p.get("idMetacard")), []).append(p.get("idProduct"))
+    vergeben = {cm for z in cm_je_zeile.values() for cm in z.values()}
+    n = 0
+    for kid, dazu in zusatz.items():
+        setcode, nr = kid.rsplit("-", 1)
+        zeilen = je_set.get(setcode, {}).get(nr)
+        if kid not in unsere or not zeilen:
+            continue
+        for eintrag in dazu:
+            schluessel, meta = eintrag[0], eintrag[1]
+            if any(z[0] == schluessel for z in zeilen):
+                continue
+            preis = None
+            grund = nach_id.get(cm_je_zeile.get(kid, {}).get("holo"))
+            if schluessel == "normal" and grund and grund.get("idMetacard"):
+                frei = [x for x in je_karte[(grund["idExpansion"], grund["idMetacard"])] if x not in vergeben]
+                w = (idx.get(frei[0]) or {}).get("trend") if len(frei) == 1 else None
+                preis = round(float(w), 2) if isinstance(w, (int, float)) and w > 0 else None
+            zeilen.append([schluessel, preis, meta] if meta else [schluessel, preis])
+            n += 1
+    return n
 
 
 def prizepack_dazu(je_set, unsere: dict[str, str], idx: dict, cm_je_zeile: dict | None = None) -> int:

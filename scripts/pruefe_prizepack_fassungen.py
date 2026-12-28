@@ -24,6 +24,9 @@ def art_der_zeile(z):
 
 def pruefen():
     serien = json.loads((WURZEL / "data" / "prizepack_serien.json").read_text(encoding="utf-8"))
+    # Von Hand belegte dritte Fassungen (BRS 41 Holo neben Holo Cosmos, 28.12.2026)
+    # stehen in kartenvarianten_zusatz.json und zaehlen hier nicht als Doppelung.
+    zusatz = json.loads((WURZEL / "data" / "kartenvarianten_zusatz.json").read_text(encoding="utf-8"))["karten"]
     befunde = {"ohne_zeile": [], "doppelt": [], "serie_fehlt": [], "ohne_art": [], "karte_fehlt": []}
     cache = {}
     n = 0
@@ -39,6 +42,8 @@ def pruefen():
             befunde["karte_fehlt"].append(kid)
             continue
         n += 1
+        eigene = {e[0] for e in zusatz.get(kid, [])}
+        zeilen = [z for z in zeilen if z[0] not in eigene]
         for z in zeilen:
             if art_der_zeile(z) is None:
                 befunde["ohne_art"].append(kid)

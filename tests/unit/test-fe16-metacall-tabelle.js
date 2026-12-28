@@ -228,7 +228,7 @@ describe('FE-16 — die Meta-Call-Tabelle rechnet jede Zeile', () => {
         assert.match(html, /mc-mct-familie[^>]*>alle Alpha 45\.0 %</);
         // Kleine Decks der Familie stehen unter „Sonstige“: der Hinweis darf nicht behaupten, jedes stehe einzeln da
         assert.match(html, /mc-mct-familie" title="\d+ Decks mit Alpha zusammen, auch die kleinen, die unter „Sonstige“ stehen"/);
-        assert.match(fs.readFileSync(path.join(__dirname, '../../js/app-meta-call.js'), 'utf8'), /const FAMILIE_AB_PUNKTEN = 1;/, 'die Tests hier rechnen mit der Schwelle aus dem Quelltext');
+        assert.match(require('node:fs').readFileSync(require('node:path').join(__dirname, '../../js/app-meta-call.js'), 'utf8'), /const FAMILIE_AB_PUNKTEN = 1;/, 'die Tests hier rechnen mit der Schwelle aus dem Quelltext');
         assert.ok(!tabelle().html.includes('mc-mct-familie'), 'ohne Varianten keine Zeile');
     });
 

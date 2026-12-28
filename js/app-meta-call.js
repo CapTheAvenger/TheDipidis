@@ -11452,15 +11452,15 @@ window.MetaCall = (function () {
     const glieder = (sortiert || []).filter(d => d.name !== '_junk' && _familyKeyForDeck(d.name) === key);
     if (glieder.length < 2 || normalize(glieder[0].name) !== normalize(name)) return null;
     const summe = glieder.reduce((s, d) => s + d.onlineShare, 0);
-    return summe - glieder[0].onlineShare >= FAMILIE_AB_PUNKTEN ? { key, summe, decks: glieder.length } : null;
+    return summe - glieder[0].onlineShare >= FAMILIE_AB_PUNKTEN ? { key: key.replace(/ \(other\)$/i, ''), summe, decks: glieder.length } : null;
   }
 
   function _mctFamilienZeile(name) {
     const f = _mctFamilienSumme(name, _feldSortiert());
     if (!f) return '';
     const de = _mcIstDeutsch();
-    const titel = de ? `${f.decks} Decks mit ${f.key} zusammen, jedes steht auch einzeln in der Tabelle`
-      : `${f.decks} ${f.key} decks combined, each one is also listed separately`;
+    const titel = de ? `${f.decks} Decks mit ${f.key} zusammen, auch die kleinen, die unter „Sonstige“ stehen`
+      : `${f.decks} ${f.key} decks combined, including the small ones listed under “Others”`;
     return `<span class="mc-mct-familie" title="${esc(titel)}">${esc(de ? 'alle ' + f.key : 'all ' + f.key)} ${_mcPct(f.summe, 1)}</span>`;
   }
 

@@ -2,8 +2,10 @@
  *
  * Die Gruende sind von Hand gepflegt (data/karten_gruende.json) und stehen auf Kartentexten.
  * Der Anteil kommt NICHT aus dieser Datei, sondern aus den Karten, die die Seite gerade
- * geladen hat — er kann also nie von der Kachel darunter abweichen. Eine Karte, die in
- * keiner geladenen Liste steht, wird weggelassen.
+ * geladen hat — er kann also nie von der Kachel darunter abweichen. Ausnahme (FE-145): eine
+ * Fassung, die die Uebersicht unter einem gleichnamigen Pokemon mitzaehlt (Abra TWM 80), hat
+ * dort keine Kachel; ihr Anteil gilt fuer das ganze Format und sagt das dazu. Eine Karte, die
+ * in keiner Liste steht, wird weggelassen.
  */
 (function () {
     'use strict';
@@ -42,9 +44,10 @@
     function html(eintraege, karten, hilfe) {
         const e = en();
         const zeilen = (eintraege || []).map(function (x) {
-            const p = anteil(x, karten, hilfe.drucke(x.set, x.nr)) || (hilfe.fassung ? hilfe.fassung(x.set, x.nr, x.name) : null);
+            const kachel = anteil(x, karten, hilfe.drucke(x.set, x.nr));
+            const p = kachel || (hilfe.fassung ? hilfe.fassung(x.set, x.nr, x.name) : null);
             if (!p) return '';
-            const wert = p.toFixed(0) + (e ? '% of the lists' : ' % der Listen');
+            const wert = p.toFixed(0) + (kachel ? (e ? '% of the lists' : ' % der Listen') : (e ? '% of all lists in this format' : ' % aller Listen im Format'));
             return `<li class="kg-zeile"><img src="${esc(hilfe.bild(x.set, x.nr))}" alt="" loading="lazy">
                 <div><div class="kg-name"><b>${esc(x.name)}</b> <span>${esc(x.set)} ${esc(x.nr)} · ${wert}</span></div>
                 <div class="kg-grund">${esc(e ? x.en : x.de)}</div>

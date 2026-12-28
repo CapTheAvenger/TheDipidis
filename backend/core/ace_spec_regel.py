@@ -217,6 +217,8 @@ def sammle_belege(dateien):
                 if m is not None and m > 1:
                     mehrfach.add(name)
             continue
+        # Auch hier zaehlt eine kaputte Datei GAR nicht: erst sammeln, dann uebernehmen.
+        m_datei, t_datei = set(), {}
         try:
             with open(pfad, encoding='utf-8-sig', newline='') as fh:
                 probe = fh.read(4096)
@@ -239,14 +241,17 @@ def sammle_belege(dateien):
                     if i_typ is not None and len(zeile) > i_typ:
                         t = (zeile[i_typ] or '').strip()
                         if t:
-                            typen.setdefault(name, set()).add(t)
+                            t_datei.setdefault(name, set()).add(t)
                     if i_max is not None and len(zeile) > i_max:
                         m = _zahl(zeile[i_max])
                         if m is not None and m > 1:
-                            mehrfach.add(name)
+                            m_datei.add(name)
         except (OSError, ValueError, _csv.Error) as e:
             _melde_kaputt(pfad, e)
             continue
+        mehrfach |= m_datei
+        for name, t in t_datei.items():
+            typen.setdefault(name, set()).update(t)
     return mehrfach, typen
 
 
@@ -267,7 +272,8 @@ def belege_aus_bestand(ordner=None):
         try:
             with open(pfad, encoding='utf-8-sig') as fh:
                 kopf = fh.readline()
-        except OSError:
+        except (OSError, ValueError) as e:   # ValueError: kaputte Bytes schon in der Kopfzeile
+            _melde_kaputt(pfad, e)
             continue
         if 'card_name' in kopf:
             dateien.append(pfad)

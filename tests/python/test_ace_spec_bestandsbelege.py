@@ -185,6 +185,19 @@ def test_kaputte_csv_wird_genauso_uebersprungen(tmp_path, capsys):
     gut, _ = _zwei_auszuege(tmp_path)
     csv_datei = tmp_path / "x.csv"
     csv_datei.write_bytes(b"card_name,type,max_count\nA,Item,1\n\xe9\xff,Item,2\n")
-    mehrfach, _typen = regel.sammle_belege([str(csv_datei), str(gut)])
+    mehrfach, typen = regel.sammle_belege([str(csv_datei), str(gut)])
     assert "ultra ball" in mehrfach
+    assert "a" not in typen, "die Zeilen vor der kaputten Stelle zaehlen auch nicht"
+    assert "x.csv" in capsys.readouterr().err
+
+
+@pytest.mark.parametrize("inhalt", [b"\xff\xfecard_name,type,max_count\nA,Item,1\n",
+                                    b"card_name,type,max_count\n\xe9\xff,Item,2\n",
+                                    b"card_name,type,max_count\n" + b"A,Item,1\n" * 2000 + b"\xe9\xff,Item,2\n"])
+def test_kaputte_csv_haelt_auch_den_weg_der_scraper_nicht_an(tmp_path, capsys, inhalt):
+    gut, schlecht = _zwei_auszuege(tmp_path)
+    schlecht.unlink()
+    (tmp_path / "x.csv").write_bytes(inhalt)
+    mehrfach, _typen = regel.belege_aus_bestand(str(tmp_path))
+    assert mehrfach == {"ultra ball"}
     assert "x.csv" in capsys.readouterr().err

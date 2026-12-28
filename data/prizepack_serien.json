@@ -1,5 +1,8 @@
 {
  "_meta": {
+  "widerspruch": {
+   "POR-76": "Serie 10, 28.12.2026: Bulbapedia und die Liste auf techtrotree.co.uk nennen Judge POR 76 (normal). Cardmarket führt in PPS10 keinen Judge, sondern Fossil Quarry (idProduct 929379, bei uns PBL 76). Wir folgen den zwei Setlisten; zu entscheiden mit den offiziellen Kartenbildern der Serie 10 (Ablauf prizepack-official-images)."
+  },
   "quelle": "Bulbapedia: Play! Pokémon Prize Pack Series One bis Ten (TCG), Rohtext (action=raw), je Setlist-Eintrag Set und Nummer aus {{TCG ID}} bzw. dem Kartenlink, Spalte Promotion („Standard Set Foil“ = foil, „Standard Set“ = normal); Basis-Energien nicht erfasst; Serie 1–9 abgerufen 18.12.2026, Serie 10 am 28.12.2026",
   "zweck": "FE-113: je (Set, Nummer) die Prize-Pack-Serien und ob dort Folie oder normal — damit jede Play!-Stempel-Fassung im Sammlungsfenster ihre Serien nennt",
   "sets": {

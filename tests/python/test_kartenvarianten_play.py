@@ -2,6 +2,7 @@
 GIBT (bildgeprueft ODER Cardmarket-Produkt mit passendem Namen) — nicht erst,
 wenn unser Stempelbild nachgemessen ist."""
 import importlib.util
+import json
 from pathlib import Path
 
 WURZEL = Path(__file__).resolve().parents[2]
@@ -311,3 +312,15 @@ def test_nur_folie_eine_grundfassung_ohne_reverse():
     assert je_set["LTR"]["RC9"] == [["holo", 1.0], ["holo-stempel-x", 5.0]]
     assert je_set["LTR"]["1"] == [["normal", 0.1], ["reverse", 0.2]], "das Hauptset bleibt"
     assert je_set["HIF"] == {"SV1": [["holo", None]]}
+
+
+def test_ausgelieferte_folien_unterserien_haben_nur_holo():
+    """Festlegung 28.12.2026: Shiny Vault und Radiant Collection gibt es nur als Holo — geprueft an den gebauten Dateien."""
+    gesehen = 0
+    for datei in (WURZEL / "data" / "kartenvarianten").glob("[A-Z0-9]*.json"):
+        for nr, zeilen in json.loads(datei.read_text(encoding="utf-8")).items():
+            if B.NUR_FOLIE.search(f"{datei.stem}-{nr}"):
+                gesehen += 1
+                arten = [z[0] for z in zeilen]
+                assert "holo" in arten and not {"normal", "reverse"} & set(arten), (datei.stem, nr, arten)
+    assert gesehen > 100, "keine SV-/RC-Karten gefunden — die Pruefung liefe leer"

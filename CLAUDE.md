@@ -453,8 +453,11 @@ Abbrechen macht nur Hausi. Job-Protokolle (`…/logs`) liegen auf
 Chrome auf der Laufseite.
 
 Der Klon auf dem Laptop (`C:\TheDipidis\repo`) ist Hausis Ansicht, kein
-Arbeitsort: er haengt hinter `main` (gemessen 21.12.2026: `4bffd236` vom
-19.12.).
+Arbeitsort. Seit 24.12.2026 zieht ihn eine Windows-Aufgabe alle 15 Minuten nach
+(gemessen 28.12.2026 23:14: derselbe Commit wie `main`); der letzte Abgleich
+steht in `06_Content/office/datenstand.json`. Gebaut wird trotzdem im
+Cloud-Klon. Zeigt `git status` dort Aenderungen mit gleich vielen neuen wie
+geloeschten Zeilen, sind es nur Zeilenenden (`git diff --ignore-cr-at-eol`).
 
 **Lehnt `add_repo` oder der Push ab,** ist das eine Freigabe dieser Sitzung,
 keine Einstellung des Betreibers: woertlich melden, nicht umgehen. Notloesung

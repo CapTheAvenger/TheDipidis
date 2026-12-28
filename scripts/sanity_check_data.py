@@ -322,6 +322,38 @@ def git_checkout(path: str, repo_root: str) -> bool:
         return False
 
 
+def lesbar(path: str) -> bool:
+    """Laesst sich die Datei als das lesen, was ihre Endung verspricht?"""
+    if not path.endswith('.json'):
+        return count_csv_rows(path) >= 0
+    import json as _json
+    try:
+        with open(path, encoding='utf-8') as f:
+            _json.load(f)
+        return True
+    except (OSError, UnicodeDecodeError, ValueError):
+        return False
+
+
+def zuruecksetzen(path: str, repo_root: str) -> str:
+    """Auf HEAD zuruecksetzen und NACHSEHEN, was da liegt (SC-81).
+
+    Bis 28.12.2026 hiess es „REVERTED“, sobald `git checkout` gelang — auch
+    wenn der Stand in HEAD genauso kaputt war. Dann hat niemand einen guten
+    Stand, und das muss dastehen. Der Rueckgabewert von main() bleibt davon
+    unberuehrt: ein Abbruch verwuerfe die guten Daten desselben Laufs, und
+    schlechter als der ausgelieferte Stand wird die Datei nicht.
+    """
+    if not git_checkout(path, repo_root):
+        return 'REVERT-FAILED'
+    if lesbar(path):
+        return 'REVERTED'
+    print(f'    ::error::Data sanity: {os.path.basename(path)} ist auch in HEAD '
+          f'nicht lesbar. Es gibt keinen guten Stand zum Zuruecksetzen; die '
+          f'Datei muss neu erzeugt oder aus der Historie geholt werden')
+    return 'HEAD-AUCH-KAPUTT'
+
+
 def main(argv: list[str]) -> int:
     args = [a for a in argv[1:] if not a.startswith('--')]
     strict = '--strict' in argv[1:]
@@ -351,8 +383,8 @@ def main(argv: list[str]) -> int:
         # "zu wenige Zeilen", also derselbe Weg (Revert aus HEAD) plus
         # ::error:: statt ::warning::.
         if not os.path.isfile(path):
-            ok = git_checkout(path, repo_root)
-            tag = 'RESTORED' if ok else 'RESTORE-FAILED'
+            tag = {'REVERTED': 'RESTORED', 'REVERT-FAILED': 'RESTORE-FAILED'}.get(
+                t := zuruecksetzen(path, repo_root), t)
             reverts.append(f'{fname}: fehlt → {tag}')
             print(f'  ❌ {fname:55s} {"fehlt":>8}        ({tag})')
             print(f'    ::error::Data sanity: {fname} fehlt auf der Platte; '
@@ -361,8 +393,7 @@ def main(argv: list[str]) -> int:
 
         rows = count_csv_rows(path)
         if rows < 0:
-            ok = git_checkout(path, repo_root)
-            tag = 'REVERTED' if ok else 'REVERT-FAILED'
+            tag = zuruecksetzen(path, repo_root)
             reverts.append(f'{fname}: unlesbar → {tag}')
             print(f'  ❌ {fname:55s} {"unlesbar":>8}     ({tag})')
             print(f'    ::error::Data sanity: {fname} ist nicht lesbar '
@@ -381,8 +412,7 @@ def main(argv: list[str]) -> int:
             # Revert the file from HEAD. The previous good snapshot
             # carries forward; the bad scrape gets dropped from this
             # commit's diff.
-            ok = git_checkout(path, repo_root)
-            tag = 'REVERTED' if ok else 'REVERT-FAILED'
+            tag = zuruecksetzen(path, repo_root)
             reverts.append(f'{fname}: {rows} < {threshold} → {tag}')
             print(f'  ❌ {fname:55s} {rows:>8} rows  (<{threshold}, {tag})')
             print(f'    ::warning::Data sanity: {fname} dropped below threshold '
@@ -405,8 +435,7 @@ def main(argv: list[str]) -> int:
             rows = count_csv_rows(path)
             vorher = head_csv_rows(path, repo_root)
             if rows < 0:
-                ok = git_checkout(path, repo_root)
-                tag = 'REVERTED' if ok else 'REVERT-FAILED'
+                tag = zuruecksetzen(path, repo_root)
                 reverts.append(f'{fname}: unlesbar → {tag}')
                 print(f'  ❌ {fname:55s} {"unlesbar":>8}     ({tag})')
                 print(f'    ::error::Data sanity: {fname} ist nicht lesbar; '
@@ -418,8 +447,7 @@ def main(argv: list[str]) -> int:
                 continue
             grenze = int(vorher * (1 - GLOB_MAX_LOSS))
             if rows < grenze:
-                ok = git_checkout(path, repo_root)
-                tag = 'REVERTED' if ok else 'REVERT-FAILED'
+                tag = zuruecksetzen(path, repo_root)
                 reverts.append(f'{fname}: {rows} < {grenze} (HEAD {vorher}) → {tag}')
                 print(f'  ❌ {fname:55s} {rows:>8} rows  (HEAD {vorher}, {tag})')
                 print(f'    ::warning::Data sanity: {fname} verliert '
@@ -446,8 +474,7 @@ def main(argv: list[str]) -> int:
             continue      # unlesbar → oben gemeldet; neu → kein Vergleich
         grenze = int(vorher * (1 - KUMULATIV_MAX_LOSS))
         if rows < grenze:
-            ok = git_checkout(path, repo_root)
-            tag = 'REVERTED' if ok else 'REVERT-FAILED'
+            tag = zuruecksetzen(path, repo_root)
             reverts.append(f'{fname}: {rows} < {grenze} (HEAD {vorher}, waechst sonst nur) → {tag}')
             print(f'  ❌ {fname:55s} {rows:>8} rows  (HEAD {vorher}, {tag})')
             print(f'    ::error::Data sanity: {fname} waechst sonst nur und '
@@ -468,8 +495,9 @@ def main(argv: list[str]) -> int:
             with open(path, encoding='utf-8') as f:
                 _json.load(f)
         except (OSError, UnicodeDecodeError, ValueError) as e:
-            ok = git_checkout(path, repo_root)
-            tag = 'REVERTED' if ok else 'REVERT-FAILED (neu, nicht in HEAD)'
+            tag = zuruecksetzen(path, repo_root)
+            if tag == 'REVERT-FAILED':
+                tag = 'REVERT-FAILED (neu, nicht in HEAD)'
             reverts.append(f'{fname}: kein gueltiges JSON → {tag}')
             print(f'  ❌ {fname:55s} kein JSON  ({tag})')
             print(f'    ::error::Data sanity: {fname} ist kein gueltiges JSON '

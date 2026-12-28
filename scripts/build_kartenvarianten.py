@@ -226,7 +226,35 @@ def bauen(karten: dict[str, list[dict]]) -> dict[str, dict[str, list]]:
     halloween_dazu(je_set, unsere, idx)
     herkunft_dazu(je_set)
     zusatz_dazu(je_set, unsere, idx, cm_je_zeile)
+    nur_folie_dazu(je_set, unsere)
     return je_set
+
+
+# DA-107: Unterserien, die es nur als Folie gibt und die TCGdex ohne Varianten fuehrt.
+# Shiny Vault (HIF): „All have a special embossed Holofoil treatment“, Radiant Collection:
+# „have a special coating and foil patterns“ (Bulbapedia, gelesen 28.12.2026). Ohne Zeile
+# riet das Kartenfenster „Normal“, bei GEN RC (Common/Uncommon) dazu eine Reverse.
+NUR_FOLIE = re.compile(r"-(SV|RC)\d+$")
+
+
+def nur_folie_dazu(je_set, unsere: dict[str, str]) -> int:
+    """Genau eine Grundfassung (Holo), keine Reverse (Festlegung 28.12.2026).
+
+    LTR RC fuehrt TCGdex als „normal“ plus eine Reverse mit DEMSELBEN Cardmarket-
+    Produkt; das ist kein zweiter Druck. Stempel und andere Zeilen bleiben."""
+    n = 0
+    for kid in unsere:
+        if not NUR_FOLIE.search(kid):
+            continue
+        setcode, nr = kid.rsplit("-", 1)
+        alt = je_set.get(setcode, {}).get(nr) or []
+        grund = next((z for z in alt if z[0] == "holo"), None) or next((z for z in alt if z[0] == "normal"), None)
+        neu = [["holo", *(grund[1:] if grund else [None])]]
+        neu += [z for z in alt if z is not grund and z[0] not in ("normal", "reverse")]
+        if neu != alt:
+            je_set.setdefault(setcode, {})[nr] = neu
+            n += 1
+    return n
 
 
 def zusatz_dazu(je_set, unsere: dict[str, str], idx: dict, cm_je_zeile: dict, zusatz=None, produkte=None) -> int:
@@ -338,7 +366,7 @@ def prizepack_dazu(je_set, unsere: dict[str, str], idx: dict, cm_je_zeile: dict 
 
 
 def _pps_erweiterungen() -> dict[int, int]:
-    """idExpansion -> Serie der Prize Packs (PPS1 … PPS9) aus data/cm_expansions.csv."""
+    """idExpansion -> Serie der Prize Packs (PPS1, PPS2, …) aus data/cm_expansions.csv."""
     aus: dict[int, int] = {}
     if not CM_ERWEITERUNGEN.exists():
         return aus
@@ -357,7 +385,7 @@ def serien_dazu(je_set, idx: dict, cm_je_zeile: dict | None = None, serien=None,
                 unsere: dict[str, str] | None = None) -> int:
     """FE-113 (Hausi 18.12.2026, Skarabaks TEF 24: „bei jeder Serie dran stehen“).
 
-    data/prizepack_serien.json (Bulbapedia, Serie 1–9) nennt je (Set, Nummer), in
+    data/prizepack_serien.json (Bulbapedia, ab Serie 1) nennt je (Set, Nummer), in
     welchen Serien der Druck als Folie oder normal im Prize Pack lag. Jede
     Play!-Stempel-Zeile bekommt die Serien ihrer Art: „…-stempel-player-rewards-
     program“ nach dem Schluessel (normal-… = normal, sonst Folie), unsere Zeile
@@ -375,6 +403,12 @@ def serien_dazu(je_set, idx: dict, cm_je_zeile: dict | None = None, serien=None,
             produkte = roh.get("products", roh) if isinstance(roh, dict) else roh
     if pps is None:
         pps = _pps_erweiterungen()
+    # DA-107: Serie 10 kam am 21.12.2026 zu Cardmarket, die Liste blieb bei 9 stehen.
+    gelistet = {str(x) for k, v in serien.items() if not k.startswith("_") and isinstance(v, dict) for x in v}
+    for neu in sorted(set(pps.values())):
+        if gelistet and str(neu) not in gelistet:
+            print(f"::warning::Prize Pack Serie {neu} steht bei Cardmarket, aber nicht in "
+                  f"data/prizepack_serien.json (Bulbapedia-Liste nachtragen)", file=sys.stderr)
     meta_von = {p.get("idProduct"): p.get("idMetacard") for p in produkte if isinstance(p, dict)}
     je_meta_serie: dict[tuple, list] = {}
     for p in produkte:

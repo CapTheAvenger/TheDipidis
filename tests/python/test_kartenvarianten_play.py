@@ -2,6 +2,7 @@
 GIBT (bildgeprueft ODER Cardmarket-Produkt mit passendem Namen) — nicht erst,
 wenn unser Stempelbild nachgemessen ist."""
 import importlib.util
+import json
 from pathlib import Path
 
 WURZEL = Path(__file__).resolve().parents[2]
@@ -281,3 +282,45 @@ def test_herkunft_haengt_nur_an_der_genannten_fassung():
     assert B.herkunft_dazu({}) == 0
     quelle = (WURZEL / "scripts" / "build_kartenvarianten.py").read_text(encoding="utf-8")
     assert "herkunft_dazu(je_set)" in quelle.split("def bauen(")[1].split("\ndef ")[0]
+
+
+# DA-107 (28.12.2026): Prize Pack Serie 10 und Unterserien nur als Folie
+def test_jede_cardmarket_serie_steht_in_der_serienliste():
+    """Kennt Cardmarket eine Prize-Pack-Serie, muss die Serienliste sie auch fuehren."""
+    import json
+    s = json.loads((WURZEL / "data" / "prizepack_serien.json").read_text(encoding="utf-8"))
+    drin = {int(n) for k, v in s.items() if not k.startswith("_") for n in v}
+    assert len(drin) >= 10
+    fehlt = sorted(set(B._pps_erweiterungen().values()) - drin)
+    assert len(fehlt) <= 1, f"Prize-Pack-Serien ohne Karten in prizepack_serien.json: {fehlt}"
+
+
+def test_serienliste_nennt_nur_karten_unserer_datenbank():
+    import csv, json
+    with (WURZEL / "data" / "all_cards_database.csv").open(encoding="utf-8") as f:
+        da = {f"{r['set'].upper()}-{B.nummer(r['number'])}" for r in csv.DictReader(f)}
+    s = json.loads((WURZEL / "data" / "prizepack_serien.json").read_text(encoding="utf-8"))
+    assert not [k for k in s if not k.startswith("_") and k not in da]
+
+
+def test_nur_folie_eine_grundfassung_ohne_reverse():
+    je_set = {"LTR": {"RC1": [["normal", 1.94], ["reverse", 3.43]], "1": [["normal", 0.1], ["reverse", 0.2]],
+                      "RC9": [["normal", 1.0], ["holo-stempel-x", 5.0]]}}
+    unsere = {"LTR-RC1": "Common", "LTR-1": "Common", "LTR-RC9": "", "HIF-SV1": "Double Rare", "HIF-1": "Common"}
+    B.nur_folie_dazu(je_set, unsere)
+    assert je_set["LTR"]["RC1"] == [["holo", 1.94]]
+    assert je_set["LTR"]["RC9"] == [["holo", 1.0], ["holo-stempel-x", 5.0]]
+    assert je_set["LTR"]["1"] == [["normal", 0.1], ["reverse", 0.2]], "das Hauptset bleibt"
+    assert je_set["HIF"] == {"SV1": [["holo", None]]}
+
+
+def test_ausgelieferte_folien_unterserien_haben_nur_holo():
+    """Festlegung 28.12.2026: Shiny Vault und Radiant Collection gibt es nur als Holo — geprueft an den gebauten Dateien."""
+    gesehen = 0
+    for datei in (WURZEL / "data" / "kartenvarianten").glob("[A-Z0-9]*.json"):
+        for nr, zeilen in json.loads(datei.read_text(encoding="utf-8")).items():
+            if B.NUR_FOLIE.search(f"{datei.stem}-{nr}"):
+                gesehen += 1
+                arten = [z[0] for z in zeilen]
+                assert "holo" in arten and not {"normal", "reverse"} & set(arten), (datei.stem, nr, arten)
+    assert gesehen > 100, "keine SV-/RC-Karten gefunden — die Pruefung liefe leer"

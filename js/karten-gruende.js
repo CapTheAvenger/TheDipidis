@@ -37,10 +37,12 @@
         return best;
     }
 
+    /* fassung(set, nr, name): Anteil einer Fassung, die die Uebersicht unter einem gleichnamigen
+       Pokemon mitzaehlt (Abra TWM 80 unter MEG 54). Nur Ersatz, wenn die Karte dort fehlt. */
     function html(eintraege, karten, hilfe) {
         const e = en();
         const zeilen = (eintraege || []).map(function (x) {
-            const p = anteil(x, karten, hilfe.drucke(x.set, x.nr));
+            const p = anteil(x, karten, hilfe.drucke(x.set, x.nr)) || (hilfe.fassung ? hilfe.fassung(x.set, x.nr, x.name) : null);
             if (!p) return '';
             const wert = p.toFixed(0) + (e ? '% of the lists' : ' % der Listen');
             return `<li class="kg-zeile"><img src="${esc(hilfe.bild(x.set, x.nr))}" alt="" loading="lazy">
@@ -61,12 +63,18 @@
         }
     };
 
-    function zeichnen(ziel, archetyp, karten) {
+    /* variante: karten kommen aus Einzellisten einer Variante. Dort heisst „fehlt“ wirklich fehlt. */
+    function zeichnen(ziel, archetyp, karten, variante) {
         if (!ziel) return Promise.resolve();
         ziel.dataset.deck = archetyp || '';
-        return laden().then(function (d) {
+        const fassungen = !variante && typeof window.kartenFassungenLaden === 'function';
+        return Promise.all([laden(), fassungen ? window.kartenFassungenLaden() : null]).then(function (r) {
+            const d = r[0];
             if (ziel.dataset.deck !== (archetyp || '')) return;      // inzwischen anderes Deck
-            const h = html((d.decks || {})[archetyp], karten, HILFE);
+            const hilfe = fassungen ? Object.assign({}, HILFE, {
+                fassung: (s, n, name) => window.kartenFassungenAnteil('currentMeta', archetyp, name, s, n)
+            }) : HILFE;
+            const h = html((d.decks || {})[archetyp], karten, hilfe);
             ziel.innerHTML = h;
             ziel.hidden = !h;
         });

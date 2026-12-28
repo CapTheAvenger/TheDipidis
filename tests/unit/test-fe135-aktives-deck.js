@@ -127,7 +127,8 @@ function seite(opt) {
     const knoten = () => ({ classList: { add() {}, remove() {}, contains: () => false }, style: {}, setAttribute() {}, addEventListener() {}, appendChild() {},
         querySelector: () => inhalt, querySelectorAll: () => [], innerHTML: '', textContent: '' });
     const inhalt = knoten();
-    el.abxListe = { value: o.liste };
+    if (o.liste != null) el.abxListe = { value: o.liste };
+    Object.assign(el, o.felder || {});
     const geschrieben = [];
     const ctx = { console: { log() {}, warn() {}, error() {} }, Map, Set, Promise, Date, JSON, setTimeout, clearTimeout, URL,
         localStorage: { getItem: () => null, setItem() {} },
@@ -195,4 +196,29 @@ test('UI-180: gedruckt wird das festgelegte Artwork, sonst der Print der Liste',
     assert.equal(z.karte.number, '196', 'die Liste selbst bleibt, wie sie ist');
     assert.match(fs.readFileSync(path.join(__dirname, '..', '..', 'js', 'archetyp-box.js'), 'utf8'),
         /addCardToProxy\(z\.karte\.name, z\.druck\.set, z\.druck\.number, z\.proxy, true\)/);
+});
+
+test('FE-143: „Karten in die Box“ legt die Liste als fehlend hinein, ohne Aktives Deck', async () => {
+    const s = seite({ liste: '3 Night Stretcher ASC 196' });
+    await s.AB.boxenLaden();
+    await s.AB.listeEinfuegen();
+    assert.equal(s.geschrieben.length, 1);
+    assert.deepEqual([s.geschrieben[0].karten[0].status, s.geschrieben[0].karten[0].gefordert], ['fehlt', 3]);
+    assert.equal(s.geschrieben[0].aktiv, undefined);
+});
+
+test('FE-143: „Box anlegen“ nimmt Name und Liste in einem Schritt', async () => {
+    const s = seite({ felder: { abxEigenName: { value: 'ZZ-TEST Wailord' }, abxEigenListe: { value: '3 Night Stretcher ASC 196\n9 Quatsch XYZ 1' } } });
+    await s.AB.eigeneAnlegen();
+    const letzte = s.geschrieben[s.geschrieben.length - 1];
+    assert.equal(letzte.name, 'ZZ-TEST Wailord');
+    assert.deepEqual(letzte.karten.map((k) => [k.id, k.gefordert, k.status]), [[A.id, 3, 'fehlt']]);
+    assert.equal(letzte.aktiv, undefined);
+});
+
+test('FE-143: ohne Liste entsteht wie bisher eine leere Box', async () => {
+    const s = seite({ felder: { abxEigenName: { value: 'ZZ-TEST leer' }, abxEigenListe: { value: '  ' } } });
+    await s.AB.eigeneAnlegen();
+    assert.equal(s.geschrieben.length, 1);
+    assert.equal(s.geschrieben[0].karten.length, 0);
 });

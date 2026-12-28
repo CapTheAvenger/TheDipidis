@@ -1714,7 +1714,9 @@
         const altR = nullBis(alt && alt.r);
         if (!Array.isArray(daten) || !daten.length) {
             zeilen.push({ key: 'n', schluessel: 'normal', preis: null, gesperrt: false });
-            zeilen.push({ key: 'r', schluessel: 'reverse', preis: null, gesperrt: !revOk && !altR });
+            // DA-105 (Hausi 28.12.2026): eine Fassung, die es nicht gibt, bekommt keine Zeile
+            // (vorher ausgegraut mit „kein Reverse“). Bestand darauf bleibt sichtbar.
+            if (revOk || altR) zeilen.push({ key: 'r', schluessel: 'reverse', preis: null, gesperrt: false });
         } else {
             let grund = false;
             let rev = false;
@@ -4275,7 +4277,7 @@
                 : z.verwaist ? tx('abx.verwaistHinweis', null, 'alter Eintrag — bitte prüfen, ob doppelt')
                 : z.unklar ? tx('abx.unklarHinweis', null, 'Folie unbekannt — bitte auf Normal oder Holo umbuchen')
                 : z.ohneMuster ? tx('abx.ohneMusterHinweis', null, 'bitte einem Muster zuordnen')
-                : (z.preis != null ? euro(z.preis) : (z.gesperrt ? tx('abx.keinReverse', null, 'kein Reverse') : tx('abx.preisKein', null, 'kein Preis')));
+                : (z.preis != null ? euro(z.preis) : tx('abx.preisKein', null, 'kein Preis'));
             const alt = z.ohneMuster || z.verwaist || z.unklar || z.ersatz;
             return '<span class="abx-vt-name' + (alt ? ' is-alt' : '') + '">' + esc(z.name) + '<small>' + esc(unter) + '</small></span>'
                 + zaehlerHtml('s', i, sw, z.name, (z.gesperrt || z.verwaist || z.unklar || z.ersatz) && !sw, z.key, alt)
@@ -4886,10 +4888,13 @@
     function eigeneBoxBlock() {
         return '<details class="abx-eigen"><summary class="btn btn-primary abx-eigen-knopf">' + esc(tx('abx.eigenKnopf', null, 'Eigene Box anlegen')) + '</summary>'
             + '<p class="abx-leer">' + esc(tx('abx.eigenText', null,
-                'Eine Box ohne Turnierdaten: du gibst ihr einen Namen und fügst Decklisten ein. Es kommt nur dazu, was noch fehlt.')) + '</p>'
+                'Name eintragen, Deckliste einfügen, fertig: Alle Karten der Liste kommen als „fehlt“ in die Box.')) + '</p>'
             + '<label for="abxEigenName">' + esc(tx('abx.eigenName', null, 'Name der Box')) + '</label>'
             + '<input type="text" id="abxEigenName" class="input-system" maxlength="60" autocomplete="off" placeholder="'
             + esc(tx('abx.eigenPlatzhalter', null, 'z. B. Rotom-Tool-Deck')) + '">'
+            + '<label for="abxEigenListe">' + esc(tx('abx.eigenListe', null, 'Deckliste (kann auch später kommen)')) + '</label>'
+            + '<textarea id="abxEigenListe" class="input-system" rows="8" spellcheck="false" placeholder="'
+            + esc(tx('abx.listePlatzhalter', null, '3 Mow Rotom DRI 9\n2 Rotom ex PFL 29\n4 Arven OBF 186')) + '"></textarea>'
             + '<button type="button" class="btn btn-primary" onclick="ArchetypBox.eigeneAnlegen()">'
             + esc(tx('abx.eigenAnlegen', null, 'Box anlegen')) + '</button></details>';
     }
@@ -5057,20 +5062,25 @@
                 'Name in der Liste weicht von der Datenbankkarte ab (zugeordnet wurde über Set + Nummer):')) + ' ' + esc(r.abweichend.join('; ')) + '</p>';
             erg = html;
         }
-        const weg = function (art, klasse, key, text) {
-            return '<button type="button" class="btn ' + klasse + '" onclick="ArchetypBox.deckEinlegen(\'' + art + '\')">' + esc(tx(key, null, text)) + '</button>';
+        const knopf = function (aufruf, klasse, key, text, hinweisKey, hinweis) {
+            return '<button type="button" class="btn ' + klasse + ' abx-weg" onclick="ArchetypBox.' + aufruf + '">'
+                + '<strong>' + esc(tx(key, null, text)) + '</strong><small>' + esc(tx(hinweisKey, null, hinweis)) + '</small></button>';
         };
+        const weg = function (art, key, text, hinweisKey, hinweis) { return knopf('deckEinlegen(\'' + art + '\')', 'btn-outline', key, text, hinweisKey, hinweis); };
         return '<section class="abx-aktiv">' + aktivKopf(box)
             + '<details class="abx-liste"' + (r ? ' open' : '') + '><summary class="btn btn-primary abx-eigen-knopf">' + esc(tx('abx.listeKnopf', null, 'Neue Liste einfügen (PTCGL oder Limitless)')) + '</summary>'
             + '<label for="abxListe">' + esc(tx('abx.listeLabel', null, 'Deckliste (eine Karte je Zeile)')) + '</label>'
             + '<textarea id="abxListe" class="input-system" rows="10" spellcheck="false" placeholder="'
             + esc(tx('abx.listePlatzhalter', null, '3 Mow Rotom DRI 9\n2 Rotom ex PFL 29\n4 Arven OBF 186')) + '"></textarea>'
+            // FE-143: der einfachste Weg steht oben und sieht aus wie ein Knopf (vorher ein
+            // unterstrichener Satz unter drei grossen Knoepfen, Hausi hat ihn nicht gefunden).
             + '<div class="abx-aktiv-wege">'
-            + weg('proxy', 'btn-primary', 'abx.wegProxy', 'Als Proxy in die Box')
-            + weg('sammlung', 'btn-outline', 'abx.wegSammlung', 'Aus Sammlung in die Box')
-            + weg('aufnehmen', 'btn-outline', 'abx.wegAufnehmen', 'In Sammlung aufnehmen und in die Box')
-            + '<button type="button" class="abx-aktiv-still" onclick="ArchetypBox.listeEinfuegen()">'
-            + esc(tx('abx.listeAbgleichen', null, 'Nur Fehlendes ergänzen, ohne Aktives Deck')) + '</button></div>' + erg + '</details></section>';
+            + knopf('listeEinfuegen()', 'btn-primary', 'abx.listeAbgleichen', 'Karten in die Box', 'abx.listeAbgleichenText', 'Fehlende Karten kommen als „fehlt“ dazu.')
+            + '<p class="abx-weg-titel">' + esc(tx('abx.wegTitel', null, 'Oder als Aktives Deck einlegen')) + '</p>'
+            + weg('proxy', 'abx.wegProxy', 'Als Proxy in die Box', 'abx.wegProxyText', 'Alle Karten als Proxy, deine Sammlung bleibt unverändert.')
+            + weg('sammlung', 'abx.wegSammlung', 'Aus Sammlung in die Box', 'abx.wegSammlungText', 'Was du hast, kommt aus der Sammlung, der Rest als Proxy.')
+            + weg('aufnehmen', 'abx.wegAufnehmen', 'In Sammlung aufnehmen und in die Box', 'abx.wegAufnehmenText', 'Karten, die du neu hast und gleich einpackst.')
+            + '</div>' + erg + '</details></section>';
     }
 
     /** FE-135: Kopfzeile des Aktiven Decks und seine Liste. */
@@ -5215,6 +5225,8 @@
         }
         const feld = el('abxEigenName');
         const name = feld ? String(feld.value || '').trim() : '';
+        const listenFeld = el('abxEigenListe');
+        const liste = listenFeld ? String(listenFeld.value || '') : '';
         if (!name) {
             toast(tx('abx.eigenNameFehlt', null, 'Bitte gib der Box einen Namen.'), 'warning');
             return;
@@ -5229,7 +5241,13 @@
         if (!(await schreiben(box))) return;
         aktiveId = box.id;
         letzteListe = null;
-        toast(tx('abx.eigenAngelegt', { name: name }, 'Box „{name}“ angelegt — füge jetzt eine Deckliste ein.'), 'success');
+        // FE-143 (Hausi 28.12.2026): Name und Liste in einem Schritt.
+        if (liste.trim()) {
+            const g = await listeAufloesen(box, liste);
+            if (g) await listeInBox(g);
+        }
+        toast(liste.trim() ? tx('abx.eigenAngelegtListe', { name: name }, 'Box „{name}“ mit deiner Liste angelegt.')
+            : tx('abx.eigenAngelegt', { name: name }, 'Box „{name}“ angelegt — füge jetzt eine Deckliste ein.'), 'success');
         zeichnen();
         zurNeuenBox();
     }
@@ -5253,11 +5271,11 @@
     }
 
     /** Das Listenfeld lesen und jede Zeile ueber Set + Nummer zuordnen; null = nichts zu tun. */
-    async function listeAufloesen() {
-        const box = aktiveId ? boxVon(aktiveId) : (boxen.length === 1 ? boxen[0] : null);
+    async function listeAufloesen(zielBox, text) {
+        const box = zielBox || (aktiveId ? boxVon(aktiveId) : (boxen.length === 1 ? boxen[0] : null));
         const feld = el('abxListe');
-        if (!box || !feld) return null;
-        const gelesen = deckzeilenLesen(feld.value);
+        if (!box || (text == null && !feld)) return null;
+        const gelesen = deckzeilenLesen(text == null ? feld.value : text);
         if (!gelesen.zeilen.length && !gelesen.unlesbar.length) {
             toast(tx('abx.listeLeer', null, 'Die Liste ist leer.'), 'warning');
             return null;
@@ -5287,13 +5305,18 @@
     async function listeEinfuegen() {
         const liste = await listeAufloesen();
         if (!liste) return;
+        if (await listeInBox(liste)) zeichnen();
+    }
+
+    /** Die Karten der Liste in die Box legen, ohne Aktives Deck. */
+    async function listeInBox(liste) {
         const erg = listeEinlegen(liste.box, liste.aufgeloest, heuteIso());
         erg.box.id = liste.box.id;
         if (erg.hinzu.length || erg.erhoeht.length) {
-            if (!(await schreiben(erg.box))) return;
+            if (!(await schreiben(erg.box))) return false;
         }
         listeMerken(liste, erg);
-        zeichnen();
+        return true;
     }
 
     // ── FE-135: die drei Wege zum Aktiven Deck ──

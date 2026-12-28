@@ -428,7 +428,9 @@
 .abx-aktiv-fuss .btn { min-height: 44px; }
 .abx-aktiv-wege { display: flex; flex-direction: column; gap: var(--s-2); margin-top: var(--s-2); }
 .abx-liste .abx-aktiv-wege .btn { margin-top: 0; width: 100%; white-space: normal; }
-.abx-aktiv-still { min-height: 44px; border: 0; background: none; color: var(--ink-2); font: inherit; font-size: var(--fs-sm); font-weight: 700; text-decoration: underline; cursor: pointer; text-align: left; padding: 0; }
+.abx-liste .abx-aktiv-wege .abx-weg { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 10px 14px; text-align: left; font-family: inherit; }
+.abx-weg small { font-size: var(--fs-xs); font-weight: 500; line-height: 1.35; opacity: .85; }
+.abx-weg-titel { margin: var(--s-2) 0 0; font-size: var(--fs-sm); font-weight: 700; color: var(--ink-2); }
 .abx-deck-wahl { display: flex; align-items: center; justify-content: space-between; gap: var(--s-2); }
 .abx-deck-wahl > span:first-child { min-width: 0; overflow-wrap: anywhere; }
 .abx-deck-wahl small { color: var(--ink-3); font-size: var(--fs-xs); white-space: nowrap; }
@@ -448,7 +450,7 @@
 .abx-eigen > summary.abx-eigen-knopf::before, .abx-liste > summary.abx-eigen-knopf::before { content: '+'; font-weight: 700; margin-right: var(--s-2); }
 .abx-eigen[open] > summary.abx-eigen-knopf::before, .abx-liste[open] > summary.abx-eigen-knopf::before { content: '\2212'; }
 .abx-eigen label, .abx-liste label { display: block; font-weight: 700; font-size: var(--fs-sm); color: var(--ink-2); margin: var(--s-2) 0 var(--s-1); }
-.abx-eigen input, .abx-liste textarea { width: 100%; box-sizing: border-box; }
+.abx-eigen input, .abx-eigen textarea, .abx-liste textarea { width: 100%; box-sizing: border-box; }
 .abx-eigen input { min-height: 44px; }
 .abx-eigen .btn, .abx-liste .btn { min-height: 44px; margin-top: var(--s-2); }
 /* FE-84: Archetypen in der Box (Chips mit ×) und das Suchfeld */
@@ -463,6 +465,8 @@
 .abx-ergebnis-zeile.abx-warn { font-weight: 700; }
 
 /* Das Einfuegefeld: gross genug zum Arbeiten, 16 px gegen den iOS-Zoom beim Antippen. */
+.abx-eigen textarea, .abx-liste textarea { padding: 10px 12px; }
+.abx-eigen textarea { min-height: 11em; font-size: 17px; line-height: 1.4; }
 .abx-liste textarea { min-height: 16em; font-size: 17px; line-height: 1.4; }
 
 /* Standard-Marke an der Kachel (Hausi, 03.10.2026): beim Durchblaettern sehen, ob eine Karte Standard ist. */

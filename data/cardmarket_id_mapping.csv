@@ -23,20 +23,20 @@
 30C,22,907629,unique,Wishiwashi
 30C,23,907645,priced-by-date(31↔31),Pikachu
 30C,24,907656,priced-by-date(31↔31),Pikachu
-30C,25,907634,priced-by-date(31↔31),Pikachu
+30C,25,907659,priced-by-date(31↔31),Pikachu
 30C,26,907637,priced-by-date(31↔31),Pikachu
-30C,27,907644,priced-by-date(31↔31),Pikachu
-30C,28,907658,priced-by-date(31↔31),Pikachu
-30C,29,907659,priced-by-date(31↔31),Pikachu
-30C,30,907640,priced-by-date(31↔31),Pikachu
-30C,31,907646,priced-by-date(31↔31),Pikachu
-30C,32,907648,priced-by-date(31↔31),Pikachu
+30C,27,907640,priced-by-date(31↔31),Pikachu
+30C,28,907644,priced-by-date(31↔31),Pikachu
+30C,29,907646,priced-by-date(31↔31),Pikachu
+30C,30,907648,priced-by-date(31↔31),Pikachu
+30C,31,907658,priced-by-date(31↔31),Pikachu
+30C,32,907634,priced-by-date(31↔31),Pikachu
 30C,33,907631,priced-by-date(31↔31),Pikachu
 30C,34,907632,priced-by-date(31↔31),Pikachu
-30C,35,907652,priced-by-date(31↔31),Pikachu
-30C,36,907641,priced-by-date(31↔31),Pikachu
-30C,37,907650,priced-by-date(31↔31),Pikachu
-30C,38,907651,priced-by-date(31↔31),Pikachu
+30C,35,907651,priced-by-date(31↔31),Pikachu
+30C,36,907652,priced-by-date(31↔31),Pikachu
+30C,37,907641,priced-by-date(31↔31),Pikachu
+30C,38,907650,priced-by-date(31↔31),Pikachu
 30C,39,907630,priced-by-date(31↔31),Pikachu
 30C,40,907635,priced-by-date(31↔31),Pikachu
 30C,41,907643,priced-by-date(31↔31),Pikachu
@@ -44,10 +44,10 @@
 30C,43,907653,priced-by-date(31↔31),Pikachu
 30C,44,907649,priced-by-date(31↔31),Pikachu
 30C,45,907655,priced-by-date(31↔31),Pikachu
-30C,46,907642,priced-by-date(31↔31),Pikachu
+30C,46,907636,priced-by-date(31↔31),Pikachu
 30C,47,907633,priced-by-date(31↔31),Pikachu
-30C,48,907636,priced-by-date(31↔31),Pikachu
-30C,49,907638,priced-by-date(31↔31),Pikachu
+30C,48,907638,priced-by-date(31↔31),Pikachu
+30C,49,907642,priced-by-date(31↔31),Pikachu
 30C,50,907657,priced-by-date(31↔31),Pikachu
 30C,51,907639,priced-by-date(31↔31),Pikachu
 30C,52,907647,priced-by-date(31↔31),Pikachu
@@ -7174,7 +7174,7 @@ GRI,10,297474,unique,Victini
 GRI,11,297475,unique,Litwick
 GRI,12,297476,unique,Lampent
 GRI,13,297477,unique,Chandelure
-GRI,14,297518,priced-by-date(4↔11),Oricorio
+GRI,14,297478,priced-by-date(4↔11),Oricorio
 GRI,15,297479,unique,Salandit
 GRI,16,297480,unique,Salazzle
 GRI,17,297481,unique,Turtonator
@@ -7204,7 +7204,7 @@ GRI,41,297503,unique,Alolan Graveler
 GRI,42,297504,unique,Alolan Golem
 GRI,43,297505,unique,Helioptile
 GRI,44,297506,unique,Heliolisk
-GRI,46,297478,priced-by-date(4↔11),Oricorio
+GRI,46,297518,priced-by-date(4↔11),Oricorio
 GRI,48,297510,unique,Slowpoke
 GRI,49,297511,unique,Slowbro
 GRI,50,297512,unique,Trubbish
@@ -13942,7 +13942,7 @@ SP,134,576733,live-verified,Dark Sylveon V
 SP,135,576734,unique,Zacian LV.X
 SP,137,576736,live-verified,Light Toxtricity
 SP,139,576738,live-verified,Pikachu V-UNION
-SP,140,576739,priced-by-date(4↔5),Pikachu V-UNION
+SP,140,576738,priced-by-date(4↔5),Pikachu V-UNION
 SP,141,576741,priced-by-date(4↔5),Pikachu V-UNION
 SP,142,576740,priced-by-date(4↔5),Pikachu V-UNION
 SP,143,604984,priced-by-all(6↔8),Pikachu V
@@ -13961,8 +13961,8 @@ SP,156,572158,priced-by-date(4↔5),Greninja V-UNION
 SP,157,572157,priced-by-date(4↔5),Greninja V-UNION
 SP,158,572155,priced-by-date(4↔5),Greninja V-UNION
 SP,159,572161,priced-by-date(4↔5),Mewtwo V-UNION
-SP,160,572162,priced-by-date(4↔5),Mewtwo V-UNION
-SP,161,572159,priced-by-date(4↔5),Mewtwo V-UNION
+SP,160,572159,priced-by-date(4↔5),Mewtwo V-UNION
+SP,161,572162,priced-by-date(4↔5),Mewtwo V-UNION
 SP,162,572160,priced-by-date(4↔5),Mewtwo V-UNION
 SP,163,572163,live-verified,Zacian V-UNION
 SP,164,572164,priced-by-date(4↔5),Zacian V-UNION
@@ -14932,7 +14932,7 @@ SVE,5,903160,priced-by-date(3↔10),Psychic Energy
 SVE,6,903162,priced-by-date(3↔10),Fighting Energy
 SVE,7,903168,priced-by-date(3↔8),Darkness Energy
 SVE,8,609095,live-verified,Metal Energy
-SVE,9,903141,priced-by-date(3↔10),Grass Energy
+SVE,9,903139,priced-by-date(3↔10),Grass Energy
 SVE,10,903142,live-verified,Fire Energy
 SVE,11,903147,priced-by-date(3↔10),Water Energy
 SVE,12,903155,priced-by-date(3↔10),Lightning Energy
@@ -14964,15 +14964,15 @@ SVI,13,689763,live-verified,Sprigatito
 SVI,14,702310,unique,Floragato
 SVI,15,702311,live-verified,Meowscarada
 SVI,16,702313,priced-by-all(4↔4),Tarountula
-SVI,17,702314,priced-by-all(4↔4),Tarountula
-SVI,18,702312,priced-by-all(4↔4),Tarountula
+SVI,17,702312,priced-by-all(4↔4),Tarountula
+SVI,18,702314,priced-by-all(4↔4),Tarountula
 SVI,19,702315,live-verified,Spidops ex
 SVI,20,702316,live-verified,Smoliv
 SVI,21,702317,priced-by-date(2↔2),Smoliv
 SVI,22,702318,live-verified,Dolliv
 SVI,23,702319,live-verified,Arboliva
 SVI,24,702320,live-verified,Toedscool
-SVI,25,702321,priced-by-all(3↔3),Toedscool
+SVI,25,702320,priced-by-all(3↔3),Toedscool
 SVI,26,702322,unique,Toedscruel
 SVI,27,702323,priced-by-date(2↔2),Capsakid
 SVI,28,702324,priced-by-date(2↔2),Capsakid
@@ -15002,8 +15002,8 @@ SVI,51,702346,unique,Bruxish
 SVI,52,689765,live-verified,Quaxly
 SVI,53,702347,unique,Quaxwell
 SVI,54,702348,live-verified,Quaquaval
-SVI,55,702350,priced-by-date(3↔3),Wiglett
-SVI,56,702351,priced-by-date(3↔3),Wiglett
+SVI,55,702351,priced-by-date(3↔3),Wiglett
+SVI,56,702350,priced-by-date(3↔3),Wiglett
 SVI,57,702352,unique,Wugtrio
 SVI,58,702353,live-verified,Cetoddle
 SVI,59,702354,priced-by-date(2↔2),Cetoddle
@@ -15049,7 +15049,7 @@ SVI,98,702394,live-verified,Fidough
 SVI,99,702395,unique,Dachsbun
 SVI,100,702396,live-verified,Flittle
 SVI,101,702397,live-verified,Flittle
-SVI,102,702397,priced-by-date(3↔3),Flittle
+SVI,102,702398,priced-by-date(3↔3),Flittle
 SVI,103,702399,unique,Espathra
 SVI,104,702400,live-verified,Greavard
 SVI,105,702401,live-verified,Greavard
@@ -16599,7 +16599,7 @@ UL,35,279191,unique,Numel
 UL,36,279192,unique,Plusle
 UL,37,279193,live-verified,Poliwhirl
 UL,38,279194,live-verified,Pupitar
-UL,39,279195,priced-by-date(2↔2),Pupitar
+UL,39,279194,priced-by-date(2↔2),Pupitar
 UL,40,279196,unique,Seadra
 UL,41,279197,unique,Tauros
 UL,42,279198,unique,Wartortle

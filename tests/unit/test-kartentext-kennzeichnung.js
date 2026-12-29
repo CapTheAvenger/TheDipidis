@@ -162,7 +162,7 @@ function jsDateien() {
 
 function erhebung() {
     const gruppen = { zeichenkette: [], uebernahme: [], suche: [],
-                      auswahl: [], anzeige: [] };
+                      auswahl: [], regelwerk: [], anzeige: [] };
     for (const datei of jsDateien()) {
         const roh    = lies(path.join('js', datei));
         const code   = blanke(roh, false);
@@ -204,6 +204,10 @@ function erhebung() {
             // wird gezaehlt, damit eine zweite Fundstelle in dieser
             // Datei nicht unbemerkt durchrutscht.
             else if (datei === 'kartentext-hinweis.js')            gruppen.auswahl.push(e);
+            // Regelwerk (DA-110, 29.12.2026): der Consistency-Generator
+            // liest, welche Energien ein Kartentext verlangt. Gezeigt wird
+            // davon nichts.
+            else if (/const bedarfsText = /.test(zeile))           gruppen.regelwerk.push(e);
             else                                                   gruppen.anzeige.push(e);
             i = code.indexOf('card_text', i + 1);
         }
@@ -348,6 +352,7 @@ describe('Erhebung: jede Anzeigestelle von card_text traegt die Kennzeichnung', 
             uebernahme:   ERHEBUNG.uebernahme.length,
             suche:        ERHEBUNG.suche.length,
             auswahl:      ERHEBUNG.auswahl.length,
+            regelwerk:    ERHEBUNG.regelwerk.length,
             anzeige:      ERHEBUNG.anzeige.length,
         };
         // 21.09.2026, nachgezaehlt nach dem Umbau auf zwei Sprachen.
@@ -362,8 +367,8 @@ describe('Erhebung: jede Anzeigestelle von card_text traegt die Kennzeichnung', 
         //   anzeige     1 ->  1  (unveraendert eine Stelle, jetzt ueber
         //                         KartentextHinweis.waehlen gefunden)
         const soll = { zeichenkette: 1, uebernahme: 12, suche: 4,
-                       auswahl: 4, anzeige: 1 };
-        const liste = ['zeichenkette', 'uebernahme', 'suche', 'auswahl', 'anzeige']
+                       auswahl: 4, regelwerk: 1, anzeige: 1 };
+        const liste = ['zeichenkette', 'uebernahme', 'suche', 'auswahl', 'regelwerk', 'anzeige']
             .map(k => `  ${k}: ${ist[k]} (erwartet ${soll[k]})\n` +
                       ERHEBUNG[k].map(e => '      ' + ort(e)).join('\n'))
             .join('\n');

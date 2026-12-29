@@ -1715,7 +1715,9 @@
                             packages, slotsRemaining, trace) {
     const candidates = scoredCards
       .filter(c =>
-        !coreKeys.has(c.key) && c.key !== aceKey && c.weightedShare > 0
+        // Eine ACE SPEC je Deck: eine zweite fiel beim Einlegen still weg, das Deck hatte 59 Karten
+        // (29.12.2026: Lucario Hariyama mit Secret Box UND Unfair Stamp).
+        !coreKeys.has(c.key) && c.key !== aceKey && c.weightedShare > 0 && !_isAceSpec(c)
       )
       .sort((a, b) => b.weightedShare - a.weightedShare);
 

@@ -586,7 +586,10 @@ function showTableSkeleton(containerOrId, opts) {
             // while preserving gameplay-critical suffixes like ex/V/GX/VMAX.
             const noTrailingPrint = raw
                 .replace(/\s*\(([A-Z0-9]{2,6})\s+([A-Z0-9-]{1,8})\)\s*$/i, '')
-                .replace(/\s+([A-Z0-9]{2,6})\s+([A-Z0-9-]{1,8})\s*$/i, '')
+                // Ohne Klammern nur, was wie ein Druck aussieht: Set in Grossbuchstaben und eine Nummer mit
+                // Ziffer (oder ein Buchstabe, BRS R). Vorher schnitt die Regel jedes kurze Wortpaar ab:
+                // „Iron Leaves ex" stand als „Iron" im Deck und fehlte beim Kopieren (Hausi 29.12.2026).
+                .replace(/\s+[A-Z0-9]{2,6}\s+(?:(?=[A-Z0-9-]*\d)[A-Z0-9-]{1,8}|[A-Z])\s*$/, '')
                 .trim();
 
             return noTrailingPrint || raw;
@@ -942,7 +945,7 @@ function showTableSkeleton(containerOrId, opts) {
             // 1. Remove trailing set/number markers: "Lucario ex (PAL 123)" → "Lucario ex"
             name = name
                 .replace(/\s*\(([A-Z0-9]{2,6})\s+([A-Z0-9-]{1,8})\)\s*$/i, '')
-                .replace(/\s+([A-Z0-9]{2,6})\s+([A-Z0-9-]{1,8})\s*$/i, '')
+                .replace(/\s+[A-Z0-9]{2,6}\s+(?:(?=[A-Z0-9-]*\d)[A-Z0-9-]{1,8}|[A-Z])\s*$/, '')
                 .trim();
 
             // 2. Normalize Unicode curly quotes / apostrophes → straight apostrophe

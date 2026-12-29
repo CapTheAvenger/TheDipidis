@@ -1,17 +1,17 @@
 {
   "_meta": {
-    "last_updated": "2026-12-28",
+    "last_updated": "2026-12-29",
     "window_days": 14,
-    "window_start": "2026-12-14",
-    "window_end": "2026-12-28",
+    "window_start": "2026-12-15",
+    "window_end": "2026-12-29",
     "window_applies_to": "the recency pool only. The corpus is that pool UNION the rank-selected top teams, which carry no date bound — so samples outside this window are expected, not a defect. For what the file actually covers, read content_from / content_to.",
     "content_from": "2026-12-03",
     "content_to": "2026-12-19",
-    "samples_outside_window": 162,
-    "team_count": 61,
-    "teams_with_samples": 61,
-    "sample_count": 366,
-    "species_count": 83,
+    "samples_outside_window": 180,
+    "team_count": 60,
+    "teams_with_samples": 60,
+    "sample_count": 360,
+    "species_count": 82,
     "source": "VGCPastes Champions M-A spreadsheet (gid=791705272)"
   },
   "samples": [
@@ -2534,48 +2534,6 @@
       "nature": "Adamant",
       "date": "13 Dec 2026",
       "replica": "B6YX5YLEFV"
-    },
-    {
-      "species": "Whimsicott",
-      "evs": "2 HP / 32 SpA / 32 Spe",
-      "nature": "Timid",
-      "date": "14 Dec 2026",
-      "replica": "G1KK7BL8CC"
-    },
-    {
-      "species": "Terrakion",
-      "evs": "2 HP / 32 Atk / 32 Spe",
-      "nature": "Jolly",
-      "date": "14 Dec 2026",
-      "replica": "G1KK7BL8CC"
-    },
-    {
-      "species": "Rillaboom",
-      "evs": "32 HP / 15 Atk / 19 Spe",
-      "nature": "Adamant",
-      "date": "14 Dec 2026",
-      "replica": "G1KK7BL8CC"
-    },
-    {
-      "species": "Registeel",
-      "evs": "26 HP / 7 Atk / 22 Def / 11 SpD",
-      "nature": "Careful",
-      "date": "14 Dec 2026",
-      "replica": "G1KK7BL8CC"
-    },
-    {
-      "species": "Milotic",
-      "evs": "30 HP / 18 Def / 6 SpA / 12 Spe",
-      "nature": "Bold",
-      "date": "14 Dec 2026",
-      "replica": "G1KK7BL8CC"
-    },
-    {
-      "species": "Charizard",
-      "evs": "14 HP / 28 Def / 11 SpA / 13 Spe",
-      "nature": "Modest",
-      "date": "14 Dec 2026",
-      "replica": "G1KK7BL8CC"
     }
   ]
 }

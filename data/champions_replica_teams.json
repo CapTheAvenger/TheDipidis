@@ -2,7 +2,7 @@
   "_meta": {
     "title": "Pokémon Champions — Current Top Doubles Teams",
     "subtitle": "Replica codes from top tournament finishes. Tap a code to copy.",
-    "last_updated": "2026-12-28",
+    "last_updated": "2026-12-29",
     "source": "VGCPastes Champions spreadsheet (auto-discovered tabs: M-D=gid1931060032, M-C=gid2001945654, M-B=gid1458357160, M-A=gid791705272)",
     "source_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTXHOfUSKTZyVoxF7BO-XIEqtbrsq1OSh_4bSaO0bhAMHqtsvYqM_4eZWIMqdZ--SKCb86EXuk75o1i/pub?gid=1458357160&single=true&output=csv",
     "current_regulation": "M-D",
@@ -12,7 +12,7 @@
       "M-B",
       "M-A"
     ],
-    "team_count": 61
+    "team_count": 60
   },
   "teams": [
     {
@@ -5949,105 +5949,6 @@
             "Wave Crash",
             "Last Respects",
             "Aqua Jet",
-            "Protect"
-          ]
-        }
-      ],
-      "strategy": []
-    },
-    {
-      "rank": 61,
-      "replica_code": "G1KK7BL8CC",
-      "team_name": "RevZardVGC's Charizard-Y Terrakion Team",
-      "tournament": "-",
-      "trainer": "RevZardVGC",
-      "format": "VGC Champions",
-      "regulation": "M-D",
-      "sheet_rank": "",
-      "date_shared": "14 Dec 2026",
-      "pokepaste_url": "https://pokepast.es/d0b51def6ae52d8d",
-      "pokemon": [
-        {
-          "name": "Whimsicott",
-          "item": "Focus Sash",
-          "ability": "Prankster",
-          "tera_type": "",
-          "evs": "2 HP / 32 SpA / 32 Spe",
-          "nature": "Timid",
-          "moves": [
-            "Moonblast",
-            "Tailwind",
-            "Encore",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Terrakion",
-          "item": "Choice Band",
-          "ability": "Justified",
-          "tera_type": "",
-          "evs": "2 HP / 32 Atk / 32 Spe",
-          "nature": "Jolly",
-          "moves": [
-            "Rock Slide",
-            "Close Combat",
-            "High Horsepower",
-            "Poison Jab"
-          ]
-        },
-        {
-          "name": "Rillaboom",
-          "item": "Assault Vest",
-          "ability": "Grassy Surge",
-          "tera_type": "",
-          "evs": "32 HP / 15 Atk / 19 Spe",
-          "nature": "Adamant",
-          "moves": [
-            "Wood Hammer",
-            "Grassy Glide",
-            "High Horsepower",
-            "Fake Out"
-          ]
-        },
-        {
-          "name": "Registeel",
-          "item": "Leftovers",
-          "ability": "Clear Body",
-          "tera_type": "",
-          "evs": "26 HP / 7 Atk / 22 Def / 11 SpD",
-          "nature": "Careful",
-          "moves": [
-            "Iron Head",
-            "Iron Defense",
-            "Body Press",
-            "Protect"
-          ]
-        },
-        {
-          "name": "Milotic",
-          "item": "Sitrus Berry",
-          "ability": "Competitive",
-          "tera_type": "",
-          "evs": "30 HP / 18 Def / 6 SpA / 12 Spe",
-          "nature": "Bold",
-          "moves": [
-            "Muddy Water",
-            "Coil",
-            "Hypnosis",
-            "Recover"
-          ]
-        },
-        {
-          "name": "Charizard",
-          "item": "Charizardite Y",
-          "ability": "Blaze",
-          "tera_type": "",
-          "evs": "14 HP / 28 Def / 11 SpA / 13 Spe",
-          "nature": "Modest",
-          "moves": [
-            "Heat Wave",
-            "Solar Beam",
-            "Weather Ball",
             "Protect"
           ]
         }

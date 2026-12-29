@@ -112,6 +112,7 @@ test('jede Nachricht stoesst den Teamleiter an, mit dem Teil, zu dem sie gehoert
         Telegraf, firestore: () => null, setTimeout: () => 0, Date, String, Set, fetch() {}, AbortSignal,
         anstosser: () => (teil) => angestossen.push(teil), ausloeser: () => null,
         nachrichtEreignis: (msg) => ({ fuer: msg.teil, message_id: 5 }), loeschIds: () => [],
+        express: { json: () => () => {} }, bremse: () => () => true, fehlerMeldung() {},
         entscheidung() {}, fehlerKurz: String, holeEreignisse() {}, rueckfrage() {}, statusKnopf() {}, uhrzeit() {}, zerlege() {},
     };
     vm.createContext(k);

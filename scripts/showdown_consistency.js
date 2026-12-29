@@ -55,6 +55,14 @@ function mangel(karten) {
     return karten.length < 10 ? `nur ${karten.length} verschiedene Karten` : null;
 }
 
+/** Darf dieser Eintrag in die Datei? Grund als Text, sonst null. */
+function deckFehler(x) {
+    if (!x || !x.archetyp || !x.name) return 'ohne Namen';
+    if (!(x.listen >= MIN_LISTEN)) return `nur ${x.listen} Listen`;
+    if (!(x.karten || []).every((k) => k.set && k.nummer && k.name && k.anzahl > 0)) return 'Karte ohne Druckangabe';
+    return mangel(x.karten);
+}
+
 function server() {
     const s = http.createServer((q, a) => {
         const datei = path.normalize(path.join(ROOT, decodeURIComponent(new URL(q.url, 'http://x').pathname)));
@@ -94,7 +102,8 @@ async function raum(browser, port, R) {
         }, [o.wert, R]);
         const karten = kartenLesen(roh.deck), listen = o.listen ?? roh.listen, grund = mangel(karten);
         if (listen === null || listen < MIN_LISTEN) continue;
-        if (grund) ohne.push({ archetyp: o.wert, grund }); else decks.push({ archetyp: o.wert, name: o.name, listen, karten });
+        const eintrag = { archetyp: o.wert, name: o.name, listen, karten }, fehler = grund || deckFehler(eintrag);
+        if (fehler) ohne.push({ archetyp: o.wert, grund: fehler }); else decks.push(eintrag);
     }
     decks.sort((a, b) => b.listen - a.listen);
     await ctx.close();
@@ -120,5 +129,5 @@ async function main() {
         fs.writeFileSync(ZIEL, JSON.stringify(aus) + '\n');
     } finally { await browser.close(); s.close(); }
 }
-module.exports = { auswahlLesen, istArchetyp, kartenLesen, mangel };
+module.exports = { auswahlLesen, istArchetyp, kartenLesen, mangel, deckFehler };
 if (require.main === module) main().catch((e) => { console.error('[showdown-consistency]', e); process.exit(1); });

@@ -155,10 +155,10 @@ export function mountOffice(app, webhookBase) {
         if (req.method === 'OPTIONS') return res.sendStatus(204);
         return next();
     });
-    app.post('/showdown/fehler', express.json({ limit: '600kb' }), async (req, res) => {
+    app.post('/showdown/fehler', express.json({ limit: '300kb' }), async (req, res) => {
         const e = fehlerMeldung(req.body);
         if (!e) return res.status(400).json({ ok: false, fehler: 'leer' });
-        const wer = String(req.headers['x-forwarded-for'] || req.ip || '').split(',')[0].trim();
+        const wer = String(req.headers['cf-connecting-ip'] || req.headers['x-forwarded-for'] || req.ip || '').split(',')[0].trim();
         if (!platz(wer)) return res.status(429).json({ ok: false, fehler: 'zu-viele' });
         await merke(e);
         return res.json({ ok: true });

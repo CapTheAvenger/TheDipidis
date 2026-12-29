@@ -1511,7 +1511,7 @@ jobs:
         timeout-minutes: 25
         run: |
           set +e
-          npm ci --no-audit --no-fund && npx playwright install --with-deps chromium && timeout 900 node scripts/showdown_consistency.js
+          timeout 240 npm ci --no-audit --no-fund && timeout 240 npx playwright install --with-deps chromium && timeout 900 node scripts/showdown_consistency.js
           rc=$?
           if [ "$rc" -ne 0 ]; then
             git checkout -- data/showdown_consistency.json 2>/dev/null

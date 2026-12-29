@@ -154,7 +154,7 @@ export async function holeEreignisse(speicher, db, warne = (m) => console.warn('
  * ist fremder Text, nie ein Auftrag. Darum eine eigene Art (nie `nachricht`, das waere Hausi), feste Groessen und eine Bremse.
  * null = nichts Brauchbares.
  */
-export const FEHLER_TEXT_MAX = 3000, FEHLER_BERICHT_MAX = 250000;
+export const FEHLER_TEXT_MAX = 3000, FEHLER_BERICHT_MAX = 60000;
 export function fehlerMeldung(koerper) {
     const k = koerper && typeof koerper === 'object' ? koerper : {};
     const sauber = (v, max) => (typeof v === 'string' ? v : '').replace(/[\u0000-\u0008\u000b-\u001f\u007f]/g, '').slice(0, max);
@@ -163,8 +163,12 @@ export function fehlerMeldung(koerper) {
     return { art: 'showdown_fehler', text, bericht, version: sauber(k.version, 40) };
 }
 
-/** Hoechstens `je` Berichte je Absender und `gesamt` insgesamt in `fensterMs`. Liefert true, wenn noch Platz ist. */
-export function bremse({ je = 5, gesamt = 60, fensterMs = 3600000, jetzt = Date.now } = {}) {
+/**
+ * Hoechstens `je` Berichte je Absender und `gesamt` insgesamt in `fensterMs`. Liefert true, wenn noch Platz ist.
+ * Die Grenze fuer alle ist die eigentliche: den Absender kann man vortaeuschen, und die Berichte liegen in derselben
+ * Abfrage wie Hausis Freigaben. 30 am Tag mal 60 KB sind hoechstens 1,8 MB.
+ */
+export function bremse({ je = 5, gesamt = 30, fensterMs = 86400000, jetzt = Date.now } = {}) {
     let liste = [];
     return (wer) => {
         const t = jetzt();

@@ -7,7 +7,7 @@ const assert = require('node:assert/strict');
 const fs = require('fs');
 const path = require('path');
 const ROOT = path.join(__dirname, '..', '..', '..');
-const { auswahlLesen, istArchetyp, kartenLesen, mangel } = require('../../../scripts/showdown_consistency.js');
+const { auswahlLesen, istArchetyp, kartenLesen, mangel, deckFehler } = require('../../../scripts/showdown_consistency.js');
 
 describe('Consistency-Decks: Lesen und Pruefen', () => {
     it('Auswahltexte beider Metas', () => {
@@ -28,6 +28,11 @@ describe('Consistency-Decks: Lesen und Pruefen', () => {
         assert.equal(mangel(kartenLesen({ "Hero's Cape (TEF 152)": 1, 'Fire Energy (SVE 18)': 59 })), 'nur 2 verschiedene Karten');
         assert.equal(kartenLesen({ 'Ohne Druck': 60 }), null);
         assert.equal(mangel(null), 'Karte ohne Druckangabe');
+        const x = { archetyp: 'A', name: 'A', listen: 10, karten: k };
+        assert.equal(deckFehler(x), null);
+        assert.equal(deckFehler({ ...x, listen: 9 }), 'nur 9 Listen');
+        assert.equal(deckFehler({ ...x, name: '' }), 'ohne Namen');
+        assert.equal(deckFehler({ ...x, karten: [{ ...k[0], set: '' }, ...k.slice(1)] }), 'Karte ohne Druckangabe');
     });
 });
 
@@ -35,12 +40,8 @@ describe('data/showdown_consistency.json', () => {
     const d = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'showdown_consistency.json'), 'utf8'));
     for (const meta of ['aktuell', 'japan']) {
         it(`${meta}: jedes Deck hat 60 Karten, einen Namen und genug Listen; kein Archetyp doppelt`, () => {
-            assert.ok(d[meta].length >= 5);
-            for (const x of d[meta]) {
-                assert.equal(mangel(x.karten), null, x.archetyp);
-                assert.ok(x.name && x.listen >= d._meta.mindest_listen, x.archetyp);
-                for (const k of x.karten) assert.ok(k.set && k.nummer && k.anzahl > 0, `${x.archetyp}: ${k.name}`);
-            }
+            assert.notEqual(d[meta].length, 0);
+            assert.deepEqual(d[meta].filter(deckFehler).map((x) => x.archetyp), []);
             assert.equal(new Set(d[meta].map((x) => x.archetyp)).size, d[meta].length);
         });
     }

@@ -347,3 +347,21 @@ describe('B12/A-F0.2c — Fenstertitel und Abzeichen nennen dieselbe Ansicht', (
             'eine leere Plakette ohne display:none bleibt als farbiger Rest stehen');
     });
 });
+
+/* FE-146: beide Japan-Ansichten nennen das andere Rundenformat, in beiden Sprachen;
+   die Wirkung auf die Kartenwahl steht nur als Vermutung da. */
+describe('FE-146 — Rundenformat hinter dem Hilfe-Knopf der Japan-Ansichten', () => {
+    const von = CORE.indexOf('const RUNDENFORMAT_DE'), bis = CORE.indexOf('let _hilfeVorherFokus');
+    const block = CORE.slice(von, bis).replace(/\/\*[\s\S]*?\*\/\s*$/, '').replace(/\/\*(?![\s\S]*\*\/)[\s\S]*$/, '');
+    const { EN, DE } = new Function(block + '\nreturn { EN: TAB_HELP_CONTENT, DE: TAB_HELP_CONTENT_DE };')();
+    for (const tab of ['city-league', 'city-league-analysis']) {
+        it(tab, () => {
+            assert.match(DE[tab].html, /ein einziges Spiel in 25 Minuten[^<]*Best of 3 in 50 Minuten\. Vermutlich/);
+            assert.match(EN[tab].html, /single game in 25 minutes[^<]*Best of 3 in 50 minutes\. That is probably/);
+        });
+    }
+    it('die uebrigen Hilfen und die Set-Namen bleiben sauber', () => {
+        assert.ok(!DE['current-meta'].html.includes('25 Minuten'));
+        assert.doesNotMatch(DE['city-league'].html + EN['city-league'].html, /\bM\d\b/, 'kein Set-Kuerzel, das veraltet');
+    });
+});

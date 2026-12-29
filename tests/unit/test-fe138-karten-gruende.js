@@ -53,7 +53,7 @@ test('jeder gepflegte Eintrag nennt Grund, Grenze und Beleg in beiden Sprachen â
 test('die Deck-Analyse zeichnet den Block', () => {
     assert.ok(lies('index.html').includes('id="currentMetaKartenGruende"'));
     // allCards = dieselben Karten wie die Kacheln, auch unter einer Variante
-    assert.ok(/KartenGruende\.zeichnen\(document\.getElementById\('currentMetaKartenGruende'\), archetype, allCards\)/.test(lies('js/app-current-meta-analysis.js')));
+    assert.ok(/KartenGruende\.zeichnen\(document\.getElementById\('currentMetaKartenGruende'\), archetype, allCards, !!\(_var && _var\.aktiv\(archetype\)\)\)/.test(lies('js/app-current-meta-analysis.js')));
 });
 
 test('zeichnen zeigt den Block, versteckt ihn ohne Eintrag und schreibt nicht in ein inzwischen anderes Deck', async () => {
@@ -71,4 +71,32 @@ test('zeichnen zeigt den Block, versteckt ihn ohne Eintrag und schreibt nicht in
     await K.zeichnen(ziel, 'A', karten);
     assert.strictEqual(ziel.hidden, false);
     assert.ok(ziel.innerHTML.includes('35 % der Listen'), 'der Anteil des haeufigsten Drucks');
+});
+
+test('FE-145: eine Fassung, die die Uebersicht unter einem gleichnamigen Pokemon mitzaehlt, bekommt ihren eigenen Anteil', async () => {
+    const abra = { set: 'TWM', nr: '80', name: 'Abra', de: 'Grund', en: 'R', grenze_de: 'G', grenze_en: 'L' };
+    const fehlt = Object.assign({}, abra, { set: 'XYZ', nr: '1', de: 'gibtesnicht' });
+    const fassungen = { archetypen: { a: { Abra: [['MEG', '54', 98.4], ['TWM', '80', 34.3]] } } };
+    const c = vm.createContext({ window: {}, console, getLang: () => 'de',
+        fetch: (u) => Promise.resolve({ ok: true, json: () => (String(u).includes('fassungen') ? fassungen : { decks: { A: [abra, fehlt] } }) }) });
+    c.document = { querySelectorAll: () => [], addEventListener() {} };
+    vm.runInContext(lies('js/karten-fassungen.js'), c);
+    vm.runInContext(lies('js/karten-gruende.js'), c);
+    const karten = [{ card_name: 'Abra', set_code: 'MEG', set_number: '54', type: 'Basic', percentage_in_archetype: '100,0' }];
+    const ziel = { dataset: {}, hidden: true, innerHTML: '' };
+    await c.window.KartenGruende.zeichnen(ziel, 'A', karten);
+    assert.ok(ziel.innerHTML.includes('34 % aller Listen im Format') && !ziel.innerHTML.includes('100 %'), ziel.innerHTML);
+    assert.ok(!ziel.innerHTML.includes('gibtesnicht'));
+    await c.window.KartenGruende.zeichnen(ziel, 'A', karten, true);
+    assert.strictEqual(ziel.hidden, true, 'in einer Variante heisst fehlt wirklich fehlt');
+});
+
+test('FE-145: die gepflegten Decks heissen wie in den Daten', () => {
+    const d = JSON.parse(lies('data/karten_gruende.json')).decks;
+    const namen = new Set(lies('data/limitless_online_decks.csv').split('\n').flatMap((z) => z.split(';')));
+    const fremd = Object.keys(d).filter((x) => !namen.has(x));
+    assert.ok(fremd.length <= Object.keys(d).length / 2, 'Decknamen passen nicht mehr zu den Daten: ' + fremd.join(', '));
+    // Ein Deck darf aus den Daten verschwinden (Rotation), ein Tippfehler nicht: dann fehlte der Block still
+    const abstand = (a, b) => { let v = Array.from({ length: b.length + 1 }, (_, i) => i); for (let i = 1; i <= a.length; i++) { const n = [i]; for (let j = 1; j <= b.length; j++) n[j] = Math.min(v[j] + 1, n[j - 1] + 1, v[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); v = n; } return v[b.length]; };
+    assert.deepStrictEqual(fremd.filter((x) => [...namen].some((n) => Math.abs(n.length - x.length) <= 2 && x.length > 5 && abstand(x, n) <= 2)), [], 'Tippfehler im Decknamen');
 });

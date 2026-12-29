@@ -11440,6 +11440,30 @@ window.MetaCall = (function () {
       _mcNum(z.n, 1)}–${_mcNum(z.u, 1)}</span>`;
   }
 
+  /* FE-144 (Hausi 26.12.2026: „Erwarten wir rechnerisch wirklich so wenig
+     Dragapult?“): 12,9 % gilt nur fuer das reine Dragapult, die Varianten stehen
+     als eigene Zeilen weiter unten. Die Summe steht einmal, beim groessten Deck
+     der Familie, und nur, wenn die Varianten zusammen mindestens einen Punkt
+     ausmachen — sonst waere sie Rauschen. Dieselbe Prognose wie die Spalte, also
+     nie eine zweite Wahrheit. */
+  const FAMILIE_AB_PUNKTEN = 1;
+  function _mctFamilienSumme(name, sortiert) {
+    const key = _familyKeyForDeck(name);
+    const glieder = (sortiert || []).filter(d => d.name !== '_junk' && _familyKeyForDeck(d.name) === key);
+    if (glieder.length < 2 || normalize(glieder[0].name) !== normalize(name)) return null;
+    const summe = glieder.reduce((s, d) => s + d.onlineShare, 0);
+    return summe - glieder[0].onlineShare >= FAMILIE_AB_PUNKTEN ? { key: key.replace(/ \(other\)$/i, ''), summe, decks: glieder.length } : null;
+  }
+
+  function _mctFamilienZeile(name) {
+    const f = _mctFamilienSumme(name, _feldSortiert());
+    if (!f) return '';
+    const de = _mcIstDeutsch();
+    const titel = de ? `${f.decks} Decks mit ${f.key} zusammen, auch die kleinen, die unter „Sonstige“ stehen`
+      : `${f.decks} ${f.key} decks combined, including the small ones listed under “Others”`;
+    return `<span class="mc-mct-familie" title="${esc(titel)}">${esc(de ? 'alle ' + f.key : 'all ' + f.key)} ${_mcPct(f.summe, 1)}</span>`;
+  }
+
   function _mctPrognoseZelle(prog, online) {
     const band = (Number.isFinite(online.von) && Number.isFinite(online.bis))
       ? `<span class="mc-mct-band">${_mcNum(online.von, 1)}–${_mcNum(online.bis, 1)}</span>` : '';
@@ -11511,7 +11535,7 @@ window.MetaCall = (function () {
         istMein ? `<span class="mc-mct-mein-marke">${esc(L('dein Deck', 'your deck'))}</span>` : ''}</span>${toggle}</div></td>
       <td class="mc-mct-online" ${lab(L('Online', 'Online'))}>${online.wert == null ? '<span class="mc-cell-dash">—</span>'
         : `<span class="mc-mct-onlinezahl">${_mcPct(online.wert, 1)}</span>${online.listen ? `<span class="mc-mct-listen">${zahlLokal(online.listen)} ${esc(L('Listen', 'lists'))}</span>` : ''}`}</td>
-      <td class="mc-mct-prog" ${lab(L('Prediction', 'Prediction'))}>${isCustom ? '<span class="mc-cell-dash">—</span>' : _mctPrognoseZelle(progZahl, online)}</td>
+      <td class="mc-mct-prog" ${lab(L('Prediction', 'Prediction'))}>${isCustom ? '<span class="mc-cell-dash">—</span>' : _mctPrognoseZelle(progZahl, online) + _mctFamilienZeile(deck.name)}</td>
       <td class="mc-mct-est" ${lab(L('Deine Schätzung', 'Your estimate'))}>${personalCell}</td>
       <td class="mc-mct-enc" ${lab(L('Matchups', 'Encounters'))}><span class="mc-mct-enc-zahl mc-enc-${encTier}">∅ ${_mcNum(lambda, 2)}</span><span class="mc-mct-spieler" title="${esc(t('mc.tipPlayers'))}">≈ ${zahlLokal(deck.count)} ${esc(L('Spieler', 'players'))}</span></td>
       <td class="mc-mct-wrz" ${lab(_mctWrKopf(L))}>${_mctZelleWr(z, L, isCustom ? '' : deck.name)}</td>

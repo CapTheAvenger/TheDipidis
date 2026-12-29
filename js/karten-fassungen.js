@@ -37,6 +37,7 @@
                 .then(function (d) { daten = d; fuelle(); })
                 .catch(function (e) { laeuft = null; console.warn('[karten-fassungen]', e); });
         }
+        return laeuft || Promise.resolve();
     }
     function fuelle() {
         document.querySelectorAll('details.karten-fassungen[hidden]').forEach(function (el) {
@@ -62,6 +63,14 @@
             if (bild && typeof window.showSingleCard === 'function') window.showSingleCard(bild, name + ' (' + set + ' ' + nr + ')');
         }, true);
     }
+    /* FE-145: Anteil EINER Fassung (Prozent der Listen) oder null. Die Kartenuebersicht legt Abra
+       MEG 54 und TWM 80 zusammen; wer die zweite sucht, findet sie nur hier. */
+    function anteil(quelle, archetyp, name, set, nr) {
+        var z = (karten(quelle, archetyp)[name] || []).filter(function (x) { return x[0] === set && String(x[1]) === String(nr); })[0];
+        return z ? z[2] : null;
+    }
+    window.kartenFassungenLaden = function () { return daten ? Promise.resolve() : lade(); };
+    window.kartenFassungenAnteil = anteil;
     window.kartenFassungenPlatz = platz;
     window.kartenFassungenSchluessel = schluessel;
     window._kartenFassungenDaten = function (d) { daten = d; };

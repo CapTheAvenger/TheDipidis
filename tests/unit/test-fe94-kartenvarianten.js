@@ -30,6 +30,15 @@ describe('FE-94: Zeilen je Print', () => {
         assert.equal(z[z.length - 1].key, 'r');
         assert.equal(z[z.length - 1].ohneMuster, true);
     });
+    it('Bestand auf einer Reverse, die es gar nicht gibt (Radiant Collection, Shiny Vault): umbuchen statt Muster suchen', () => {
+        const rc = L.variantenZeilen([['holo', 1.94]], true, { r: 1 }, true).find((x) => x.key === 'r');
+        assert.deepEqual([rc.ohneMuster, rc.ersatz], [false, true]);
+        const muster = L.variantenZeilen([['normal', 0.1], ['reverse-pokeball', 1]], true, { r: 1 }, true).find((x) => x.key === 'r');
+        assert.deepEqual([muster.ohneMuster, muster.ersatz], [true, false]);
+        const ex = L.variantenZeilen([['holo', 9], ['holo-stempel-set-logo', null]], true, { r: 1 }, true).find((x) => x.key === 'r');
+        assert.deepEqual([ex.ohneMuster, ex.ersatz], [true, false], 'EX-Sets: die Reverse mit Set-Logo gibt es');
+        assert.ok(!L.variantenZeilen([['holo', 1.94]], true, { r: 0 }, true).some((x) => x.key === 'r'));
+    });
     it('ein schlichter Reverse ist der bisherige Reverse-Zaehler', () => {
         const z = L.variantenZeilen([['normal', 0.03], ['reverse', 0.12]], true, { r: 3 }, true);
         assert.deepEqual(z.map((x) => x.key), ['n', 'r']);

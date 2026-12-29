@@ -4891,7 +4891,7 @@
                 ? _var.variantenKarten(window.currentCurrentMetaDeckCards, _var.listenDerVariante(archetype))
                 : window.currentCurrentMetaDeckCards;
             if (window.KartenGruende) {
-                window.KartenGruende.zeichnen(document.getElementById('currentMetaKartenGruende'), archetype, allCards);
+                window.KartenGruende.zeichnen(document.getElementById('currentMetaKartenGruende'), archetype, allCards, !!(_var && _var.aktiv(archetype)));
             }
             const filteredCards = applyShareFilterWithAceSpecBoost(allCards, filterValue);
             

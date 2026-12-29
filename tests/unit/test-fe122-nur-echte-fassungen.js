@@ -63,4 +63,16 @@ describe('FE-122: nur verfuegbare Fassungen', () => {
         const t = schneide('variantenTabelle').replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:])\/\/[^\n]*/g, '$1');
         assert.ok(/ersatzAusblenden\(zeilen, x, sk, deutsch\);/.test(t));
     });
+    it('nur eine Fassung ohne eigenen Preis: der Trendpreis der Karte ist ihr Preis; bei mehreren bleibt es „kein Preis“', () => {
+        const ctx = { nullBis: (v) => Math.max(0, Number(v) || 0), variantenName: (k) => k };
+        vm.createContext(ctx);
+        vm.runInContext([schneide('variantenZeilen'), schneide('einzigerPreis'),
+            'this.f = function (d, p) { const z = variantenZeilen(d, true, { r: 0 }, true); einzigerPreis(z, d, p); return z.map(function (x) { return x.preis; }).join(); };'].join('\n'), ctx);
+        assert.equal(ctx.f([['holo', null]], { trend: 6.91 }), '6.91');
+        assert.equal(ctx.f([['holo', 2.5]], { trend: 6.91 }), '2.5', 'der eigene Preis geht vor');
+        assert.equal(ctx.f([['normal', null], ['reverse', null]], { trend: 6.91 }), ',');
+        assert.ok(!ctx.f([['holo-gold', null]], { trend: 6.91 }).includes('6.91'), 'nicht auf die Ersatzzeile');
+        assert.equal(ctx.f([['holo', null]], null), '');
+        assert.match(schneide('variantenTabelle'), /einzigerPreis\(zeilen, daten, p\)/);
+    });
 });

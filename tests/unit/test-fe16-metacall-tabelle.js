@@ -163,6 +163,8 @@ describe('FE-16 — die Meta-Call-Tabelle rechnet jede Zeile', () => {
             'function _mctZelleWr(z, L, deckName)',
             'function _mctZelleDay2(z)',
             'function _mctZelleBilanz(z, L)',
+            'function _mctFamilienSumme(name, sortiert)',   // FE-144
+            'function _mctFamilienZeile(name)',
             'function _mctPrognoseZelle(prog, online)',
             'function _mctSternKnopf(name, L)',
             'function _mctZeileFeld(deck, field, L)',
@@ -170,7 +172,8 @@ describe('FE-16 — die Meta-Call-Tabelle rechnet jede Zeile', () => {
             'function _mctSortWert(eintrag, spalte)',
             'function _mctTbody(field, L)',
         ], {
-            window: {}, normalize,
+            window: {}, normalize, FAMILIE_AB_PUNKTEN: 1,
+            _familyKeyForDeck: (n) => String(n).split(' ')[0], _mcIstDeutsch: () => true,
             _winRateOverrides: {}, WR_EINGABE_MAX: 96.04,
             _findByNormalized: (o, n) => { for (const k of Object.keys(o)) if (normalize(k) === normalize(n)) return o[k]; return undefined; },
             _settings: { rounds: 8, day2Points: 16, myDeck: o.mein || '' },
@@ -181,7 +184,8 @@ describe('FE-16 — die Meta-Call-Tabelle rechnet jede Zeile', () => {
                 { name: 'Beta',  ladderShare: 30, prognoseZeile: null },
                 { name: 'Gamma', ladderShare: 1,  prognoseZeile: null, onlineShare: 1 },
             ],
-            _feldSortiert: () => [{ name: 'Alpha', onlineShare: 40 }, { name: 'Beta', onlineShare: 30 }, { name: 'Gamma', onlineShare: 1 }],
+            _feldSortiert: () => [{ name: 'Alpha', onlineShare: 40 }, { name: 'Beta', onlineShare: 30 }, { name: 'Gamma', onlineShare: 1 }]
+                .concat(o.familie ? [{ name: 'Alpha Zwei', onlineShare: 5 }] : []),
             calcDay2: (f, name) => {
                 aufrufe.push(name === undefined ? '(mein Deck)' : name);
                 const p = day2[name === undefined ? o.mein : name];
@@ -204,6 +208,29 @@ describe('FE-16 — die Meta-Call-Tabelle rechnet jede Zeile', () => {
         return { html: ctx._mctTbody(field, L), aufrufe };
     }
     const zeilen = (html) => html.split('<tr class="mc-mct-zeile').slice(1);
+
+    it('FE-144: die Summe der Varianten steht einmal, beim groessten Deck der Familie', () => {
+        const ctx = baue(MC, ['function _mctFamilienSumme(name, sortiert)'],
+            { normalize, FAMILIE_AB_PUNKTEN: 1, _familyKeyForDeck: (n) => String(n).split(' ')[0] });
+        const s = (n, liste) => ctx._mctFamilienSumme(n, liste);
+        const liste = [{ name: 'Drache', onlineShare: 12.9 }, { name: 'Box', onlineShare: 9 },
+            { name: 'Drache Feuer', onlineShare: 3 }, { name: 'Box Klein', onlineShare: 0.4 }, { name: 'Drache Geist', onlineShare: 1.5 }];
+        const d = s('Drache', liste);
+        assert.equal(d.decks, 3);
+        gleich(d.summe, 17.4, 'Summe ' + d.summe);
+        assert.equal(s('Drache Feuer', liste), null, 'nur beim groessten Deck');
+        assert.equal(s('Box', liste), null, 'unter einem Punkt ist es Rauschen');
+        assert.equal(s('Allein', [{ name: 'Allein', onlineShare: 5 }]), null);
+    });
+
+    it('FE-144: die Zeile steht in der Tabelle unter der Prediction', () => {
+        const html = tabelle({ familie: true }).html;
+        assert.match(html, /mc-mct-familie[^>]*>alle Alpha 45\.0 %</);
+        // Kleine Decks der Familie stehen unter „Sonstige“: der Hinweis darf nicht behaupten, jedes stehe einzeln da
+        assert.match(html, /mc-mct-familie" title="\d+ Decks mit Alpha zusammen, auch die kleinen, die unter „Sonstige“ stehen"/);
+        assert.match(require('node:fs').readFileSync(require('node:path').join(__dirname, '../../js/app-meta-call.js'), 'utf8'), /const FAMILIE_AB_PUNKTEN = 1;/, 'die Tests hier rechnen mit der Schwelle aus dem Quelltext');
+        assert.ok(!tabelle().html.includes('mc-mct-familie'), 'ohne Varianten keine Zeile');
+    });
 
     it('jede Feldzeile traegt ihre eigene Day-2-Chance', () => {
         const { html } = tabelle();

@@ -1736,7 +1736,13 @@
             // Stempel, nur Gold …) ist „Normal“ keine verfuegbare Version. Die Zeile bleibt
             // nur als Ersatz fuer Bestand, der schon darauf liegt (ersatzAusblenden).
             if (!grund) zeilen.unshift({ key: 'n', schluessel: 'normal', preis: null, gesperrt: false, ersatz: true });
-            if (!rev && altR) zeilen.push({ key: 'r', schluessel: 'reverse', preis: null, gesperrt: false, ohneMuster: true });
+            // Gibt es Reverse nur als Muster (Poké Ball, Master Ball …) oder als Druck mit Set-Logo (EX-Sets: DS, LM, HP,
+            // PK, CG fuehren sie als „…-stempel-set-logo“), gehoert der Bestand auf eines davon; gibt es
+            // gar keine Reverse (Radiant Collection, Shiny Vault), auf die echte Fassung (Release 28.12.2026).
+            if (!rev && altR) {
+                const muster = daten.some(function (z) { return /^reverse|-stempel-set-logo$/.test(String(z[0] || '')); });
+                zeilen.push({ key: 'r', schluessel: 'reverse', preis: null, gesperrt: false, ohneMuster: muster, ersatz: !muster });
+            }
         }
         // Grundfassung zuerst, dann der schlichte Reverse, dann Muster/Stempel; „ohne Muster“ ans Ende.
         const rang = function (z) { return z.ohneMuster ? 3 : (z.key === 'n' ? 0 : (z.key === 'r' ? 1 : 2)); };
@@ -4254,6 +4260,12 @@
         }
         return zeilen;
     }
+    /** Gibt es nur EINE Fassung, ist der allgemeine Trendpreis der Karte ihr Preis (Shiny Vault aus Hidden Fates, 28.12.2026). */
+    function einzigerPreis(zeilen, daten, p) {
+        if (daten.length !== 1 || !p) return;
+        const einzige = zeilen.find(function (z) { return z.key === 'n' && !z.ersatz; });
+        if (einzige && einzige.preis == null) einzige.preis = p.trend;
+    }
     function variantenTabelle(x, i, sk, revOk, p, rp, nurSammlung) {
         const daten = variantenVon(x.set, x.number);
         playStempelUmziehen(x, sk);
@@ -4262,6 +4274,8 @@
         const zeilen = variantenZeilen(daten, revOk, { r: altR }, deutsch);
         if (!daten) {
             zeilen.forEach(function (z) { z.preis = z.key === 'n' ? (p ? p.trend : null) : rp; });
+        } else {
+            einzigerPreis(zeilen, daten, p);
         }
         verwaisteZeilen(zeilen, x, sk, deutsch);
         unklareAusblenden(zeilen, x, sk);

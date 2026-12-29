@@ -25,24 +25,24 @@
 30C,24,907656,priced-by-date(31↔31),Pikachu
 30C,25,907659,priced-by-date(31↔31),Pikachu
 30C,26,907637,priced-by-date(31↔31),Pikachu
-30C,27,907640,priced-by-date(31↔31),Pikachu
-30C,28,907644,priced-by-date(31↔31),Pikachu
-30C,29,907646,priced-by-date(31↔31),Pikachu
-30C,30,907648,priced-by-date(31↔31),Pikachu
-30C,31,907658,priced-by-date(31↔31),Pikachu
-30C,32,907634,priced-by-date(31↔31),Pikachu
-30C,33,907631,priced-by-date(31↔31),Pikachu
-30C,34,907632,priced-by-date(31↔31),Pikachu
-30C,35,907651,priced-by-date(31↔31),Pikachu
-30C,36,907652,priced-by-date(31↔31),Pikachu
+30C,27,907644,priced-by-date(31↔31),Pikachu
+30C,28,907648,priced-by-date(31↔31),Pikachu
+30C,29,907634,priced-by-date(31↔31),Pikachu
+30C,30,907640,priced-by-date(31↔31),Pikachu
+30C,31,907646,priced-by-date(31↔31),Pikachu
+30C,32,907658,priced-by-date(31↔31),Pikachu
+30C,33,907632,priced-by-date(31↔31),Pikachu
+30C,34,907631,priced-by-date(31↔31),Pikachu
+30C,35,907650,priced-by-date(31↔31),Pikachu
+30C,36,907651,priced-by-date(31↔31),Pikachu
 30C,37,907641,priced-by-date(31↔31),Pikachu
-30C,38,907650,priced-by-date(31↔31),Pikachu
-30C,39,907630,priced-by-date(31↔31),Pikachu
-30C,40,907635,priced-by-date(31↔31),Pikachu
+30C,38,907635,priced-by-date(31↔31),Pikachu
+30C,39,907652,priced-by-date(31↔31),Pikachu
+30C,40,907630,priced-by-date(31↔31),Pikachu
 30C,41,907643,priced-by-date(31↔31),Pikachu
-30C,42,907654,priced-by-date(31↔31),Pikachu
+30C,42,907649,priced-by-date(31↔31),Pikachu
 30C,43,907653,priced-by-date(31↔31),Pikachu
-30C,44,907649,priced-by-date(31↔31),Pikachu
+30C,44,907654,priced-by-date(31↔31),Pikachu
 30C,45,907655,priced-by-date(31↔31),Pikachu
 30C,46,907636,priced-by-date(31↔31),Pikachu
 30C,47,907633,priced-by-date(31↔31),Pikachu
@@ -5996,7 +5996,7 @@ EVS,197,574255,live-verified,Duraludon V
 EVS,198,574256,live-verified,Duraludon V
 EVS,199,574257,live-verified,Aroma Lady
 EVS,200,574258,live-verified,Copycat
-EVS,201,574259,priced-by-date(3↔3),Gordie
+EVS,201,574281,priced-by-date(3↔3),Gordie
 EVS,202,574260,live-verified,Raihan
 EVS,203,574261,live-verified,Zinnia's Resolve
 EVS,204,574262,live-verified,Leafeon VMAX
@@ -6018,7 +6018,7 @@ EVS,219,574277,live-verified,Duraludon VMAX
 EVS,220,574278,live-verified,Duraludon VMAX
 EVS,221,574279,live-verified,Aroma Lady
 EVS,222,574280,live-verified,Copycat
-EVS,223,574281,priced-by-date(3↔3),Gordie
+EVS,223,574259,priced-by-date(3↔3),Gordie
 EVS,224,574282,live-verified,Raihan
 EVS,225,574283,live-verified,Zinnia's Resolve
 EVS,226,574284,unique,Froslass
@@ -11652,7 +11652,7 @@ PK,107,277413,unique,Psychic Energy
 PK,108,277414,unique,Fighting Energy
 PL,5,278428,live-verified,Dialga
 PL,6,278543,live-verified,Dialga
-PL,23,371546,priced-by-all(3↔3),Dialga
+PL,23,278543,priced-by-all(3↔3),Dialga
 PL,37,278433,priced-by-date(1↔2),Palkia
 PL,104,278525,live-verified,Broken Time-Space
 PL,105,278526,unique,Cyrus's Conspiracy
@@ -14015,8 +14015,8 @@ SP,212,491204,priced-by-all(7↔7),Eevee
 SP,213,606783,unique,Lucario V
 SP,214,606784,live-verified,Lucario VSTAR
 SP,215,651356,priced-by-date(4↔10),Morpeko V-UNION
-SP,216,651355,priced-by-date(4↔10),Morpeko V-UNION
-SP,217,651353,priced-by-date(4↔10),Morpeko V-UNION
+SP,216,651353,priced-by-date(4↔10),Morpeko V-UNION
+SP,217,651354,priced-by-date(4↔10),Morpeko V-UNION
 SP,218,651357,priced-by-date(4↔10),Morpeko V-UNION
 SP,219,540646,live-verified,Boltund V
 SP,220,609466,unique,Rowlet
@@ -15107,7 +15107,7 @@ SVI,156,702452,priced-by-date(3↔9),Lechonk
 SVI,157,702453,unique,Oinkologne
 SVI,158,702454,live-verified,Oinkologne ex
 SVI,159,702456,live-verified,Tandemaus
-SVI,160,702455,priced-by-date(2↔2),Tandemaus
+SVI,160,702456,priced-by-date(2↔2),Tandemaus
 SVI,161,702457,unique,Maushold
 SVI,162,702458,unique,Squawkabilly
 SVI,163,702459,live-verified,Cyclizar
@@ -15415,8 +15415,8 @@ SVP,212,836658,unique,Reuniclus
 SVP,216,830111,priced-by-date(2↔3),Team Rocket's Mewtwo ex
 SVP,217,832226,unique,Team Rocket's Nidoking ex
 SVP,218,832227,unique,Team Rocket's Persian ex
-SVP,219,855673,priced-by-date(2↔2),Black Belt's Training
-SVP,220,855672,priced-by-date(2↔2),Black Belt's Training
+SVP,219,855672,priced-by-date(2↔2),Black Belt's Training
+SVP,220,855673,priced-by-date(2↔2),Black Belt's Training
 SVP,221,855674,live-verified,Professor's Research
 SVP,222,855676,live-verified,Professor's Research
 SVP,223,855675,live-verified,Professor's Research
@@ -16386,8 +16386,8 @@ UD,54,279307,priced-by-date(2↔2),Houndour
 UD,55,279308,unique,Makuhita
 UD,56,279309,unique,Mawile
 UD,57,279310,unique,Misdreavus
-UD,58,279312,priced-by-date(2↔2),Murkrow
-UD,59,279311,priced-by-date(2↔2),Murkrow
+UD,58,279311,priced-by-date(2↔2),Murkrow
+UD,59,279312,priced-by-date(2↔2),Murkrow
 UD,60,279313,unique,Oddish
 UD,61,279314,unique,Pikachu
 UD,62,279315,priced-by-date(2↔2),Pineco
@@ -16412,7 +16412,7 @@ UD,80,279333,live-verified,Metal Energy
 UD,81,279334,priced-by-date(2↔2),Espeon
 UD,82,279335,live-verified,Houndoom
 UD,83,279336,priced-by-date(2↔2),Raichu
-UD,84,279260,priced-by-date(2↔2),Scizor
+UD,84,279337,priced-by-date(2↔2),Scizor
 UD,85,279338,unique,Slowking
 UD,86,279339,priced-by-date(2↔4),Umbreon
 UD,87,279340,live-verified,Kyogre & Groudon LEGEND
@@ -16554,8 +16554,8 @@ UF,P,276645,priced-by-date(28↔28),Unown
 UF,Q,276622,priced-by-date(28↔28),Unown
 UF,R,276629,priced-by-date(28↔28),Unown
 UF,S,276642,priced-by-date(28↔28),Unown
-UF,T,276631,priced-by-date(28↔28),Unown
-UF,U,276624,priced-by-date(28↔28),Unown
+UF,T,276624,priced-by-date(28↔28),Unown
+UF,U,276631,priced-by-date(28↔28),Unown
 UF,V,276626,priced-by-date(28↔28),Unown
 UF,W,276639,priced-by-date(28↔28),Unown
 UF,X,276646,priced-by-date(28↔28),Unown
@@ -17133,8 +17133,8 @@ UPR,75,316003,unique,Stunky
 UPR,76,316004,unique,Skuntank
 UPR,78,316005,unique,Alolan Diglett
 UPR,79,316006,unique,Alolan Dugtrio
-UPR,80,316008,priced-by-date(2↔2),Magnemite
-UPR,81,316007,priced-by-date(2↔2),Magnemite
+UPR,80,316007,priced-by-date(2↔2),Magnemite
+UPR,81,316008,priced-by-date(2↔2),Magnemite
 UPR,82,316009,unique,Magneton
 UPR,83,316010,live-verified,Magnezone
 UPR,84,316011,unique,Shieldon

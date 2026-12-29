@@ -21,7 +21,7 @@
    "set": "M7",
    "nummer": "75",
    "bild": "https://www.pokemonproxies.com/assets/7a-075-Korrina%27s_Seriousness-CnK9ngBB.png",
-   "anteil": 6.9,
+   "anteil": 6.7,
    "kopien": 1.0,
    "deck": "Metagross Mega Lucario-Z"
   },
@@ -30,7 +30,7 @@
    "set": "M7",
    "nummer": "30",
    "bild": "https://www.pokemonproxies.com/assets/7a-030-Mega_Absol_Z_ex-BoHNRIoo.png",
-   "anteil": 2.8,
+   "anteil": 3.1,
    "kopien": 1.2,
    "deck": "Mega Kangaskhan Ogerpon"
   },
@@ -39,8 +39,8 @@
    "set": "M7",
    "nummer": "61",
    "bild": "https://www.pokemonproxies.com/assets/7a-061-Revavroom-Dkomhh2-.png",
-   "anteil": 2.0,
-   "kopien": 1.4,
+   "anteil": 2.2,
+   "kopien": 1.3,
    "deck": "Metagross Mega Lucario-Z"
   },
   {
@@ -48,7 +48,7 @@
    "set": "M7",
    "nummer": "78",
    "bild": "https://www.pokemonproxies.com/assets/7a-078-Fight_Arena-Bj_BnIXn.png",
-   "anteil": 1.6,
+   "anteil": 1.5,
    "kopien": 1.1,
    "deck": "Metagross Mega Lucario-Z"
   },
@@ -57,7 +57,7 @@
    "set": "M7",
    "nummer": "70",
    "bild": "https://www.pokemonproxies.com/assets/7a-070-Persian-SQXEE-uK.png",
-   "anteil": 0.7,
+   "anteil": 0.9,
    "kopien": 4.0,
    "deck": "Persian Meowth-Galar"
   },
@@ -86,7 +86,7 @@
    "bild": "https://www.pokemonproxies.com/assets/7a-074-Bonding_Sash-BxttWcWt.png",
    "anteil": 0.1,
    "kopien": 1.0,
-   "deck": "Mega Lucario Solrock"
+   "deck": "Mega Kangaskhan Mega Rayquaza"
   },
   {
    "name": "Crasher Wake's Passion",
@@ -104,7 +104,7 @@
    "bild": "https://www.pokemonproxies.com/assets/7a-069-Meowth-D-N8vFkV.png",
    "anteil": 0.1,
    "kopien": 4.0,
-   "deck": "Persian Meowth-Galar"
+   "deck": "Persian Dudunsparce"
   },
   {
    "name": "Yanma",
@@ -112,8 +112,8 @@
    "nummer": "4",
    "bild": "https://www.pokemonproxies.com/assets/7a-004-Yanma-DnAe0DaZ.png",
    "anteil": 0.1,
-   "kopien": 2.6,
-   "deck": "Sinistcha Ogerpon"
+   "kopien": 2.7,
+   "deck": "Mega Meganium Yanmega"
   },
   {
    "name": "Gabite",
@@ -287,7 +287,7 @@
    "deck": "Yanmega Arboliva"
   }
  ],
- "listen": 4093,
+ "listen": 4709,
  "listen_vorher": 7869,
  "passend": [
   {
@@ -303,7 +303,7 @@
    "set": "CRI",
    "nummer": "61",
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_061_R_EN_LG.png",
-   "anteil": 16.6,
+   "anteil": 16.5,
    "vorher": 9.0
   },
   {
@@ -311,7 +311,7 @@
    "set": "PRE",
    "nummer": "50",
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_050_R_EN_LG.png",
-   "anteil": 8.9,
+   "anteil": 9.1,
    "vorher": 1.9,
    "geht": true
   },
@@ -333,12 +333,13 @@
    "vorher": 4.9
   },
   {
-   "name": "Wally's Compassion",
-   "set": "MEG",
-   "nummer": "132",
-   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_132_R_EN_LG.png",
-   "anteil": 12.6,
-   "vorher": 5.8
+   "name": "Black Belt's Training",
+   "set": "JTG",
+   "nummer": "143",
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/JTG/JTG_143_R_EN_LG.png",
+   "anteil": 15.1,
+   "vorher": 8.4,
+   "geht": true
   }
  ],
  "bewegt": [
@@ -347,7 +348,7 @@
    "set": "POR",
    "nummer": "76",
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_076_R_EN_LG.png",
-   "anteil": 60.1,
+   "anteil": 60.2,
    "vorher": 49.9
   },
   {
@@ -355,7 +356,7 @@
    "set": "ASC",
    "nummer": "212",
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_212_R_EN_LG.png",
-   "anteil": 13.4,
+   "anteil": 13.7,
    "vorher": 3.6
   },
   {
@@ -363,41 +364,40 @@
    "set": "TWM",
    "nummer": "153",
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TWM/TWM_153_R_EN_LG.png",
-   "anteil": 22.0,
+   "anteil": 21.9,
    "vorher": 15.1,
    "geht": true
   },
   {
-   "name": "Gravity Mountain",
-   "set": "SSP",
-   "nummer": "177",
-   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_177_R_EN_LG.png",
-   "anteil": 22.2,
-   "vorher": 15.6,
-   "geht": true
-  },
-  {
-   "name": "Lillie's Determination",
+   "name": "Wally's Compassion",
    "set": "MEG",
-   "nummer": "119",
-   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_119_R_EN_LG.png",
-   "anteil": 78.5,
-   "vorher": 86.7
+   "nummer": "132",
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_132_R_EN_LG.png",
+   "anteil": 12.4,
+   "vorher": 5.8
   },
   {
    "name": "Rosa's Encouragement",
    "set": "POR",
    "nummer": "84",
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_084_R_EN_LG.png",
-   "anteil": 13.9,
+   "anteil": 13.8,
    "vorher": 22.6
+  },
+  {
+   "name": "Lillie's Determination",
+   "set": "MEG",
+   "nummer": "119",
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_119_R_EN_LG.png",
+   "anteil": 77.7,
+   "vorher": 86.7
   },
   {
    "name": "Team Rocket's Watchtower",
    "set": "DRI",
    "nummer": "180",
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_180_R_EN_LG.png",
-   "anteil": 14.5,
+   "anteil": 14.4,
    "vorher": 26.7
   },
   {

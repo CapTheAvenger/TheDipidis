@@ -11,35 +11,43 @@
   },
   "Banette Sinistcha": {
    "name": "Dhelmise",
-   "aehnlich": 0.972
+   "aehnlich": 0.966
   },
   "Crustle Mega Kangaskhan": {
    "name": "Crustle",
-   "aehnlich": 0.972
+   "aehnlich": 0.967
+  },
+  "Dragapult Meowth": {
+   "name": "Dragapult Dusknoir",
+   "aehnlich": 0.958
   },
   "Dudunsparce Mega Lopunny": {
    "name": "Lopunny Dudunsparce",
-   "aehnlich": 0.925
+   "aehnlich": 0.932
   },
   "Dusknoir Mega Kangaskhan": {
    "name": "Talonflame Dusknoir",
-   "aehnlich": 0.922
+   "aehnlich": 0.924
   },
   "Garchomp Roserade": {
    "name": "Cynthia's Garchomp",
-   "aehnlich": 0.981
+   "aehnlich": 0.98
   },
   "Greninja Dusknoir": {
    "name": "Greninja",
-   "aehnlich": 0.965
+   "aehnlich": 0.963
+  },
+  "Greninja Mega Froslass": {
+   "name": "Greninja",
+   "aehnlich": 0.939
   },
   "Hydrapple Ogerpon": {
    "name": "Ogerpon Meganium Hydrapple",
-   "aehnlich": 0.976
+   "aehnlich": 0.977
   },
   "Mega Kangaskhan Crustle": {
    "name": "Crustle",
-   "aehnlich": 0.973
+   "aehnlich": 0.975
   },
   "Mega Kangaskhan Mega Rayquaza": {
    "name": "Mega Rayquaza",
@@ -47,7 +55,7 @@
   },
   "Mega Kangaskhan Meowth": {
    "name": "Basic Box",
-   "aehnlich": 0.974
+   "aehnlich": 0.978
   },
   "Mega Kangaskhan Ogerpon": {
    "name": "Basic Box",
@@ -59,7 +67,7 @@
   },
   "Mega Kangaskhan Talonflame": {
    "name": "Mega Rayquaza",
-   "aehnlich": 0.94
+   "aehnlich": 0.934
   },
   "Mega Lucario Dudunsparce": {
    "name": "Mega Lucario",
@@ -67,7 +75,7 @@
   },
   "Mega Lucario Hariyama": {
    "name": "Lucario Hariyama",
-   "aehnlich": 0.951
+   "aehnlich": 0.95
   },
   "Mega Lucario Solrock": {
    "name": "Mega Lucario",
@@ -75,19 +83,19 @@
   },
   "Mega Sharpedo Pecharunt": {
    "name": "Sharpedo Toxtricity",
-   "aehnlich": 0.965
+   "aehnlich": 0.963
   },
   "Mega Sharpedo Toxtricity": {
    "name": "Sharpedo Toxtricity",
-   "aehnlich": 0.972
+   "aehnlich": 0.977
   },
   "Metagross Mega Excadrill": {
    "name": "Mega Excadrill",
-   "aehnlich": 0.945
+   "aehnlich": 0.947
   },
   "Ogerpon Mega Kangaskhan": {
    "name": "Basic Box",
-   "aehnlich": 0.935
+   "aehnlich": 0.932
   },
   "Slowking Mega Kangaskhan": {
    "name": "Slowking",
@@ -95,11 +103,11 @@
   },
   "Typhlosion Drakloak": {
    "name": "Ethan's Typhlosion",
-   "aehnlich": 0.959
+   "aehnlich": 0.96
   },
   "Zoroark Pecharunt": {
    "name": "N's Zoroark",
-   "aehnlich": 0.976
+   "aehnlich": 0.972
   }
  }
 }

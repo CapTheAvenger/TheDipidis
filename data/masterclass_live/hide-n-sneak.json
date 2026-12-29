@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "erzeugt_am": "2026-12-29T03:54:05Z",
+  "erzeugt_am": "2026-12-29T08:28:01Z",
   "id": "hide-n-sneak",
   "quelle": "data/ (Turnierdaten), erzeugt von scripts/masterclass_zahlen_nachziehen.py und scripts/masterclass_listen_nachziehen.py"
  },
@@ -1734,8 +1734,8 @@
    }
   ],
   "liste_online": {
-   "bilanz": "5-1-0",
-   "datum": "21.12.2026",
+   "bilanz": "10-0-1",
+   "datum": "26.12.2026",
    "karten": [
     [
      4,
@@ -1768,12 +1768,6 @@
      "39"
     ],
     [
-     2,
-     "Lillie's Clefairy ex",
-     "JTG",
-     "56"
-    ],
-    [
      1,
      "Latias ex",
      "SSP",
@@ -1781,15 +1775,15 @@
     ],
     [
      1,
-     "Shaymin",
-     "DRI",
-     "10"
-    ],
-    [
-     1,
      "Bloodmoon Ursaluna ex",
      "TWM",
      "141"
+    ],
+    [
+     1,
+     "Lillie's Clefairy ex",
+     "JTG",
+     "56"
     ],
     [
      1,
@@ -1822,10 +1816,10 @@
      "78"
     ],
     [
-     1,
-     "Kieran",
-     "TWM",
-     "154"
+     4,
+     "Poké Pad",
+     "POR",
+     "81"
     ],
     [
      4,
@@ -1840,13 +1834,13 @@
      "196"
     ],
     [
-     3,
-     "Poké Pad",
-     "POR",
-     "81"
+     1,
+     "Pokégear 3.0",
+     "SVI",
+     "186"
     ],
     [
-     2,
+     3,
      "Prism Tower",
      "CRI",
      "80"
@@ -1870,10 +1864,10 @@
      "167"
     ]
    ],
-   "platz": 2,
-   "spieler": "Jaimbot Gonzalez",
-   "turnier": "Wizards Collection | Road to JHB | TCG #03",
-   "von": 60
+   "platz": 1,
+   "spieler": "Blazerkan",
+   "turnier": "SEASAC League Challenge #14 (SEASON 7) [50 CODES]",
+   "von": 136
   },
   "listen_vor_ort": [
    {
@@ -2188,14 +2182,14 @@
   "name": "Dhelmise",
   "online": {
    "anteil": "2,43",
-   "anteil14": "2,56",
+   "anteil14": "2,38",
    "bilanz": [
     1235,
     1433,
     15
    ],
    "bis": "28.12.2026",
-   "fenster14": "11.12.–25.12.2026",
+   "fenster14": "15.12.–29.12.2026",
    "format": "TEF–DLR",
    "kurz_anteil": "1,99",
    "kurz_bilanz": [
@@ -2208,7 +2202,7 @@
    "kurz_von": "22.12.2026",
    "listen": 545,
    "seit": "06.11.2026",
-   "trend14": "0,05",
+   "trend14": "-0,02",
    "turniere": 137
   },
   "vor_ort": {

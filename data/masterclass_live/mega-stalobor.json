@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "erzeugt_am": "2026-12-29T03:54:05Z",
+  "erzeugt_am": "2026-12-29T08:28:01Z",
   "id": "mega-stalobor",
   "quelle": "data/ (Turnierdaten), erzeugt von scripts/masterclass_zahlen_nachziehen.py und scripts/masterclass_listen_nachziehen.py"
  },
@@ -1689,8 +1689,8 @@
    }
   ],
   "liste_online": {
-   "bilanz": "8-1-1",
-   "datum": "19.12.2026",
+   "bilanz": "8-2-1",
+   "datum": "28.12.2026",
    "karten": [
     [
      4,
@@ -1711,7 +1711,7 @@
      "61"
     ],
     [
-     3,
+     2,
      "Drilbur",
      "PBL",
      "46"
@@ -1730,9 +1730,9 @@
     ],
     [
      1,
-     "Mega Skarmory ex",
-     "POR",
-     "55"
+     "Shaymin",
+     "DRI",
+     "10"
     ],
     [
      1,
@@ -1742,9 +1742,9 @@
     ],
     [
      1,
-     "Shaymin",
-     "DRI",
-     "10"
+     "Mega Skarmory ex",
+     "POR",
+     "55"
     ],
     [
      4,
@@ -1753,16 +1753,16 @@
      "176"
     ],
     [
-     2,
-     "Boss's Orders",
-     "MEG",
-     "114"
-    ],
-    [
-     2,
+     3,
      "Brock's Scouting",
      "JTG",
      "146"
+    ],
+    [
+     1,
+     "Boss's Orders",
+     "MEG",
+     "114"
     ],
     [
      1,
@@ -1771,16 +1771,22 @@
      "154"
     ],
     [
-     4,
+     3,
+     "Special Red Card",
+     "CRI",
+     "82"
+    ],
+    [
+     3,
      "Team Rocket's Transceiver",
      "DRI",
      "178"
     ],
     [
-     3,
-     "Special Red Card",
-     "CRI",
-     "82"
+     2,
+     "Buddy-Buddy Poffin",
+     "TEF",
+     "144"
     ],
     [
      2,
@@ -1796,9 +1802,9 @@
     ],
     [
      1,
-     "Buddy-Buddy Poffin",
-     "TEF",
-     "144"
+     "Jumbo Ice Cream",
+     "PFL",
+     "91"
     ],
     [
      1,
@@ -1825,10 +1831,10 @@
      "16"
     ]
    ],
-   "platz": 1,
-   "spieler": "Playing_Cincinno Fan",
-   "turnier": "SEASAC League Challenge #7 (SEASON 7) [50 CODES]",
-   "von": 118
+   "platz": 4,
+   "spieler": "Xenophe",
+   "turnier": "Rare Candy Club Showdown #58 Invitationals Soon!",
+   "von": 308
   },
   "listen_vor_ort": [
    {
@@ -2101,14 +2107,14 @@
   "name": "Mega Excadrill",
   "online": {
    "anteil": "4,55",
-   "anteil14": "5,78",
+   "anteil14": "5,03",
    "bilanz": [
     2328,
     2788,
     36
    ],
    "bis": "28.12.2026",
-   "fenster14": "11.12.–25.12.2026",
+   "fenster14": "15.12.–29.12.2026",
    "format": "TEF–DLR",
    "kurz_anteil": "4,58",
    "kurz_bilanz": [
@@ -2121,7 +2127,7 @@
    "kurz_von": "22.12.2026",
    "listen": 1019,
    "seit": "06.11.2026",
-   "trend14": "0,97",
+   "trend14": "-0,8",
    "turniere": 137
   },
   "vor_ort": {
@@ -2190,157 +2196,158 @@
  },
  "matchups": {
   "anteile": {
-   "absol audino": "0,38",
+   "absol audino": "0,36",
    "alakazam": "0,06",
-   "alakazam dudunsparce": "3,59",
-   "alakazam dusknoir": "0,75",
+   "alakazam dudunsparce": "3,68",
+   "alakazam dusknoir": "0,80",
    "alolan exeggutor ex": "0,01",
    "ancient box": "0,00",
    "archaludon": "0,11",
-   "archaludon dudunsparce": "0,11",
+   "archaludon dudunsparce": "0,12",
    "archaludon zoroark": "0,04",
    "azumarill": "0,02",
-   "basic box": "5,61",
-   "beedrill": "0,76",
+   "basic box": "5,70",
+   "beedrill": "0,75",
    "blaziken": "0,08",
    "blaziken zoroark": "0,02",
    "blissey": "0,00",
    "bloodmoon ursaluna": "0,01",
    "bronzong": "0,01",
-   "ceruledge": "0,48",
-   "cinccino": "0,35",
+   "ceruledge": "0,46",
+   "cinccino": "0,34",
    "cinderace": "0,02",
    "clefairy ogerpon": "0,01",
    "cornerstone mask ogerpon": "0,01",
-   "crustle": "2,16",
-   "cynthia's garchomp": "1,63",
+   "crustle": "2,12",
+   "cynthia's garchomp": "1,69",
    "decidueye": "0,15",
-   "dhelmise": "2,53",
+   "dhelmise": "2,48",
    "diancie dusknoir": "0,01",
-   "doublade": "0,22",
-   "dragapult": "8,53",
+   "doublade": "0,23",
+   "dragapult": "8,37",
    "dragapult alakazam": "0,05",
-   "dragapult blaziken": "1,91",
-   "dragapult dudunsparce": "1,93",
+   "dragapult blaziken": "2,02",
+   "dragapult dudunsparce": "1,96",
    "dragapult dusknoir": "1,46",
-   "dragapult froslass": "0,05",
+   "dragapult froslass": "0,07",
    "dragapult iron thorns": "0,05",
    "dragapult toucannon": "0,02",
    "dragapult zoroark": "0,00",
-   "dragonite eelektrik": "0,03",
+   "dragonite eelektrik": "0,02",
    "dudunsparce control": "0,01",
-   "eelektrik": "0,08",
+   "eelektrik": "0,09",
    "erika's victreebel": "0,02",
    "ethan's magcargo": "0,02",
-   "ethan's typhlosion": "1,50",
+   "ethan's typhlosion": "1,51",
    "farigiraf": "0,00",
-   "feraligatr": "0,03",
-   "festival lead": "1,92",
-   "flareon": "0,10",
-   "flareon noctowl": "0,17",
+   "feraligatr": "0,02",
+   "festival lead": "1,97",
+   "flareon": "0,12",
+   "flareon noctowl": "0,18",
    "flygon": "0,01",
-   "froslass dudunsparce": "0,11",
-   "froslass munkidori": "0,18",
+   "froslass dudunsparce": "0,10",
+   "froslass munkidori": "0,17",
    "future box": "0,01",
    "galvantula": "0,02",
-   "gengar": "0,23",
-   "greninja": "1,66",
+   "gengar": "0,21",
+   "gouging fire": "0,00",
+   "greninja": "1,65",
    "greninja froslass": "0,02",
    "grimmsnarl froslass": "0,81",
    "heatran metang": "0,00",
-   "hop's trevenant": "0,29",
-   "hop's zacian": "0,16",
+   "hop's trevenant": "0,28",
+   "hop's zacian": "0,17",
    "hydrapple": "0,02",
    "hydrapple ogerpon": "0,01",
    "hydreigon": "0,23",
-   "igglybuff": "0,47",
+   "igglybuff": "0,44",
    "incineroar": "0,01",
    "iono's bellibolt": "0,23",
-   "iron thorns": "0,49",
+   "iron thorns": "0,46",
    "iron thorns crustle": "0,01",
    "jellicent dusknoir": "0,01",
-   "joltik box": "0,19",
-   "kangaskhan bouffalant": "0,40",
+   "joltik box": "0,20",
+   "kangaskhan bouffalant": "0,39",
    "koraidon": "0,00",
-   "lillie's clefairy": "0,08",
-   "lopunny dudunsparce": "1,57",
+   "lillie's clefairy": "0,09",
+   "lopunny dudunsparce": "1,53",
    "lopunny dusknoir": "0,56",
-   "lucario hariyama": "2,44",
+   "lucario hariyama": "2,55",
    "luxray": "0,03",
-   "mamoswine": "0,12",
+   "mamoswine": "0,13",
    "manectric eelektrik": "0,45",
-   "marnie's grimmsnarl": "0,06",
+   "marnie's grimmsnarl": "0,05",
    "mega abomasnow": "0,18",
    "mega absol box": "0,18",
-   "mega camerupt": "0,30",
+   "mega camerupt": "0,33",
    "mega chandelure": "0,34",
-   "mega charizard x": "0,29",
-   "mega charizard y": "0,50",
+   "mega charizard x": "0,28",
+   "mega charizard y": "0,47",
    "mega darkrai": "0,21",
    "mega diancie": "0,01",
-   "mega dragonite": "0,16",
-   "mega excadrill": "4,33",
+   "mega dragonite": "0,15",
+   "mega excadrill": "4,35",
    "mega feraligatr": "0,04",
-   "mega froslass": "0,13",
+   "mega froslass": "0,12",
    "mega gengar": "0,07",
-   "mega golisopod": "0,93",
-   "mega greninja": "1,28",
+   "mega golisopod": "0,88",
+   "mega greninja": "1,43",
    "mega latias": "0,04",
-   "mega lopunny": "0,12",
-   "mega lucario": "2,42",
-   "mega malamar": "0,37",
+   "mega lopunny": "0,11",
+   "mega lucario": "2,38",
+   "mega malamar": "0,36",
    "mega manectric": "0,13",
-   "mega rayquaza": "6,36",
+   "mega rayquaza": "6,13",
    "mega sharpedo": "0,01",
-   "mega starmie": "0,66",
-   "mega venusaur": "1,91",
-   "mega zygarde": "0,13",
-   "meowscarada": "0,03",
-   "metagross": "0,23",
-   "mew box": "0,33",
+   "mega starmie": "0,69",
+   "mega venusaur": "2,03",
+   "mega zygarde": "0,12",
+   "meowscarada": "0,02",
+   "metagross": "0,24",
+   "mew box": "0,32",
    "milotic": "0,01",
-   "miraidon": "0,03",
+   "miraidon": "0,02",
    "misty's gyarados": "0,08",
-   "n's zoroark": "4,94",
+   "n's zoroark": "4,97",
    "ogerpon": "0,00",
    "ogerpon meganium": "0,13",
-   "ogerpon meganium arboliva": "0,53",
-   "ogerpon meganium hydrapple": "4,17",
+   "ogerpon meganium arboliva": "0,52",
+   "ogerpon meganium hydrapple": "4,13",
    "okidogi": "0,01",
    "okidogi barbaracle": "0,37",
-   "palafin": "0,10",
+   "palafin": "0,11",
    "paldean tauros": "0,03",
    "raging bolt": "0,10",
    "raging bolt bellibolt": "0,00",
    "raging bolt ogerpon": "0,44",
    "relicanth": "0,01",
-   "rocket's honchkrow": "2,46",
-   "rocket's mewtwo": "0,64",
-   "rocket's nidoking": "0,00",
-   "rocket's porygon-z": "0,00",
+   "rocket's honchkrow": "2,45",
+   "rocket's mewtwo": "0,62",
+   "rocket's nidoking": "0,02",
+   "rocket's porygon-z": "0,01",
    "rocket's spidops": "0,09",
    "salamence": "0,00",
    "scizor": "0,01",
    "scovillain": "0,03",
-   "seaking festival lead": "0,43",
-   "sharpedo toxtricity": "1,24",
+   "seaking festival lead": "0,42",
+   "sharpedo toxtricity": "1,22",
    "sinistcha ogerpon": "0,07",
-   "slaking": "0,08",
-   "slowking": "4,70",
-   "starmie dusknoir": "0,39",
-   "starmie froslass": "0,49",
-   "steven's metagross": "0,22",
+   "slaking": "0,09",
+   "slowking": "4,67",
+   "starmie dusknoir": "0,37",
+   "starmie froslass": "0,50",
+   "steven's metagross": "0,21",
    "sylveon": "0,01",
-   "talonflame dusknoir": "3,00",
-   "tapu koko spread": "0,04",
+   "talonflame dusknoir": "2,96",
+   "tapu koko spread": "0,03",
    "tera box": "0,03",
    "terapagos noctowl": "0,03",
-   "toucannon": "0,94",
-   "toxtricity": "0,16",
+   "toucannon": "0,93",
+   "toxtricity": "0,15",
    "toxtricity box": "0,33",
    "toxtricity brute bonnet": "0,02",
    "tyranitar": "0,00",
-   "ursaluna lunatone": "0,07",
+   "ursaluna lunatone": "0,08",
    "wailord": "0,03",
    "yanmega": "0,14",
    "zoroark crustle": "0,00",
@@ -4362,7 +4369,7 @@
   "leer_hinweis": "<span class=\"mcl-listgruppe-leer\">Keine Online-Liste ab 100 Spielern in den letzten 7 Tagen — ältere Listen stehen unter „Worlds · Day 2“.</span>",
   "listen": [
    {
-    "fakten": "1. Platz von 118 (8–1–1), „SEASAC League Challenge #7 (SEASON 7) [50 CODES]“, 19.12.2026.",
+    "fakten": "4. Platz von 308 (8–2–1), „Rare Candy Club Showdown #58 Invitationals Soon!“, 28.12.2026.",
     "karten": [
      {
       "ace": false,
@@ -4411,7 +4418,7 @@
      },
      {
       "ace": false,
-      "n": 3,
+      "n": 2,
       "name": "Drilbur",
       "neu": {
        "ace": false,
@@ -4457,17 +4464,17 @@
      {
       "ace": false,
       "n": 1,
-      "name": "Mega Skarmory ex",
+      "name": "Shaymin",
       "neu": {
        "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_055_R_EN_LG.png",
-       "de": "Mega-Panzaeron-ex",
-       "druck": "POR-55",
-       "en": "Mega Skarmory ex",
-       "hoch": "POR-106",
-       "karte": "mega-skarmory-ex"
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_010_R_EN_LG.png",
+       "de": "Shaymin",
+       "druck": "DRI-10",
+       "en": "Shaymin",
+       "hoch": "DRI-185",
+       "karte": "shaymin"
       },
-      "schluessel": "mega skarmory ex"
+      "schluessel": "shaymin"
      },
      {
       "ace": false,
@@ -4487,17 +4494,17 @@
      {
       "ace": false,
       "n": 1,
-      "name": "Shaymin",
+      "name": "Mega Skarmory ex",
       "neu": {
        "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_010_R_EN_LG.png",
-       "de": "Shaymin",
-       "druck": "DRI-10",
-       "en": "Shaymin",
-       "hoch": "DRI-185",
-       "karte": "shaymin"
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_055_R_EN_LG.png",
+       "de": "Mega-Panzaeron-ex",
+       "druck": "POR-55",
+       "en": "Mega Skarmory ex",
+       "hoch": "POR-106",
+       "karte": "mega-skarmory-ex"
       },
-      "schluessel": "shaymin"
+      "schluessel": "mega skarmory ex"
      },
      {
       "ace": false,
@@ -4516,22 +4523,7 @@
      },
      {
       "ace": false,
-      "n": 2,
-      "name": "Boss's Orders",
-      "neu": {
-       "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_183_R_EN_LG.png",
-       "de": "Befehl vom Boss",
-       "druck": "ASC-183",
-       "en": "Boss's Orders",
-       "hoch": "ASC-256",
-       "karte": "boss-s-orders"
-      },
-      "schluessel": "boss's orders"
-     },
-     {
-      "ace": false,
-      "n": 2,
+      "n": 3,
       "name": "Brock's Scouting",
       "neu": {
        "ace": false,
@@ -4543,6 +4535,21 @@
        "karte": "brock-s-scouting"
       },
       "schluessel": "brock's scouting"
+     },
+     {
+      "ace": false,
+      "n": 1,
+      "name": "Boss's Orders",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_183_R_EN_LG.png",
+       "de": "Befehl vom Boss",
+       "druck": "ASC-183",
+       "en": "Boss's Orders",
+       "hoch": "ASC-256",
+       "karte": "boss-s-orders"
+      },
+      "schluessel": "boss's orders"
      },
      {
       "ace": false,
@@ -4561,7 +4568,22 @@
      },
      {
       "ace": false,
-      "n": 4,
+      "n": 3,
+      "name": "Special Red Card",
+      "neu": {
+       "ace": false,
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_082_R_EN_LG.png",
+       "de": "Spezielle Rote Karte",
+       "druck": "CRI-82",
+       "en": "Special Red Card",
+       "hoch": "CRI-113",
+       "karte": "special-red-card"
+      },
+      "schluessel": "special red card"
+     },
+     {
+      "ace": false,
+      "n": 3,
       "name": "Team Rocket's Transceiver",
       "neu": {
        "ace": false,
@@ -4576,18 +4598,18 @@
      },
      {
       "ace": false,
-      "n": 3,
-      "name": "Special Red Card",
+      "n": 2,
+      "name": "Buddy-Buddy Poffin",
       "neu": {
        "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_082_R_EN_LG.png",
-       "de": "Spezielle Rote Karte",
-       "druck": "CRI-82",
-       "en": "Special Red Card",
-       "hoch": "CRI-113",
-       "karte": "special-red-card"
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_184_R_EN_LG.png",
+       "de": "Dicke-Freunde-Knursp",
+       "druck": "ASC-184",
+       "en": "Buddy-Buddy Poffin",
+       "hoch": "TWM-223",
+       "karte": "buddy-buddy-poffin"
       },
-      "schluessel": "special red card"
+      "schluessel": "buddy-buddy poffin"
      },
      {
       "ace": false,
@@ -4622,17 +4644,17 @@
      {
       "ace": false,
       "n": 1,
-      "name": "Buddy-Buddy Poffin",
+      "name": "Jumbo Ice Cream",
       "neu": {
        "ace": false,
-       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_184_R_EN_LG.png",
-       "de": "Dicke-Freunde-Knursp",
-       "druck": "ASC-184",
-       "en": "Buddy-Buddy Poffin",
-       "hoch": "TWM-223",
-       "karte": "buddy-buddy-poffin"
+       "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PFL/PFL_091_R_EN_LG.png",
+       "de": "Rieseneis",
+       "druck": "PFL-91",
+       "en": "Jumbo Ice Cream",
+       "hoch": "PFL-91",
+       "karte": "jumbo-ice-cream"
       },
-      "schluessel": "buddy-buddy poffin"
+      "schluessel": "jumbo ice cream"
      },
      {
       "ace": true,
@@ -4695,7 +4717,7 @@
       "schluessel": "metal energy"
      }
     ],
-    "name": "Playing_Cincinno Fan · 1. von 118"
+    "name": "Xenophe · 4. von 308"
    }
   ],
   "max_plaetze": 5,

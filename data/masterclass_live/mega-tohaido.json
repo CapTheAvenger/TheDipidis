@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "erzeugt_am": "2026-12-29T03:54:05Z",
+  "erzeugt_am": "2026-12-29T08:28:01Z",
   "id": "mega-tohaido",
   "quelle": "data/ (Turnierdaten), erzeugt von scripts/masterclass_zahlen_nachziehen.py und scripts/masterclass_listen_nachziehen.py"
  },
@@ -1554,8 +1554,8 @@
    }
   ],
   "liste_online": {
-   "bilanz": "10-1-0",
-   "datum": "21.12.2026",
+   "bilanz": "6-1-0",
+   "datum": "28.12.2026",
    "karten": [
     [
      3,
@@ -1570,16 +1570,10 @@
      "61"
     ],
     [
-     2,
-     "Buneary",
-     "PFL",
-     "83"
-    ],
-    [
-     2,
-     "Mega Lopunny ex",
-     "PFL",
-     "84"
+     3,
+     "Pecharunt ex",
+     "SFA",
+     "39"
     ],
     [
      2,
@@ -1595,21 +1589,33 @@
     ],
     [
      2,
-     "Pecharunt ex",
-     "SFA",
-     "39"
-    ],
-    [
-     2,
      "Munkidori",
      "TWM",
      "95"
     ],
     [
-     1,
+     2,
      "Tatsugiri",
      "TWM",
      "131"
+    ],
+    [
+     1,
+     "Buneary",
+     "PFL",
+     "83"
+    ],
+    [
+     1,
+     "Mega Lopunny ex",
+     "PFL",
+     "84"
+    ],
+    [
+     1,
+     "Fezandipiti ex",
+     "ASC",
+     "142"
     ],
     [
      1,
@@ -1631,21 +1637,15 @@
     ],
     [
      2,
-     "Judge",
-     "POR",
-     "76"
-    ],
-    [
-     1,
-     "Wally's Compassion",
-     "MEG",
-     "132"
-    ],
-    [
-     1,
      "Team Rocket's Petrel",
      "DRI",
      "176"
+    ],
+    [
+     2,
+     "Judge",
+     "POR",
+     "76"
     ],
     [
      4,
@@ -1654,34 +1654,16 @@
      "144"
     ],
     [
-     3,
-     "Poké Pad",
-     "POR",
-     "81"
-    ],
-    [
-     3,
+     4,
      "Ultra Ball",
      "MEG",
      "131"
     ],
     [
-     1,
-     "Mega Signal",
-     "MEG",
-     "121"
-    ],
-    [
-     1,
-     "Night Stretcher",
-     "ASC",
-     "196"
-    ],
-    [
-     1,
-     "Tool Scrapper",
-     "ASC",
-     "212"
+     3,
+     "Poké Pad",
+     "POR",
+     "81"
     ],
     [
      1,
@@ -1691,21 +1673,21 @@
     ],
     [
      1,
-     "Prime Catcher",
-     "TEF",
-     "157"
+     "Night Stretcher",
+     "ASC",
+     "196"
     ],
     [
-     1,
-     "Energy Switch",
-     "MEG",
-     "115"
-    ],
-    [
-     2,
+     3,
      "Binding Mochi",
      "PRE",
      "95"
+    ],
+    [
+     2,
+     "Team Rocket's Watchtower",
+     "DRI",
+     "180"
     ],
     [
      1,
@@ -1714,22 +1696,22 @@
      "177"
     ],
     [
-     1,
-     "Team Rocket's Watchtower",
-     "DRI",
-     "180"
-    ],
-    [
-     9,
+     8,
      "Darkness Energy",
      "MEE",
      "15"
+    ],
+    [
+     1,
+     "Legacy Energy",
+     "TWM",
+     "167"
     ]
    ],
-   "platz": 1,
-   "spieler": "Jiyuu",
-   "turnier": "SEASAC League Challenge #9 (SEASON 7) [50 CODES]",
-   "von": 155
+   "platz": 5,
+   "spieler": "CrabMan",
+   "turnier": "Pumpkaweekly",
+   "von": 147
   },
   "listen_vor_ort": [
    {
@@ -1996,14 +1978,14 @@
   "name": "Sharpedo Toxtricity",
   "online": {
    "anteil": "1,17",
-   "anteil14": "0,85",
+   "anteil14": "0,95",
    "bilanz": [
     556,
     647,
     4
    ],
    "bis": "28.12.2026",
-   "fenster14": "11.12.–25.12.2026",
+   "fenster14": "15.12.–29.12.2026",
    "format": "TEF–DLR",
    "kurz_anteil": "0,88",
    "kurz_bilanz": [
@@ -2016,7 +1998,7 @@
    "kurz_von": "22.12.2026",
    "listen": 262,
    "seit": "06.11.2026",
-   "trend14": "-0,52",
+   "trend14": "-0,16",
    "turniere": 137
   },
   "vor_ort": {

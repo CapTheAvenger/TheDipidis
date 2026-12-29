@@ -17,6 +17,13 @@ je Karte die Summe von deck_inclusion_count. Pokemon werden ueber (Set, Nummer)
 verbunden; Trainer und Energie ueber den Namen, weil alle Drucke dieselbe Karte
 sind (Festlegung 18.12.2026). „geht im April“ = Marke H ohne spaeteren Nachdruck
 (data/regulation_marks.json + international_prints).
+
+Dazu data/jp_decknamen.json (FE-147, Hausi 28.12.2026: „mit dem internationalen
+Namen abgleichen … den internationalen Namen zeigen“): Limitless benennt dasselbe
+Deck in Japan anders als bei uns. Verglichen wird der INHALT, nie der Name: welche
+Karten stehen in wie viel Prozent der Listen (Kosinus der Anteile, ohne das neue
+Set, das es bei uns nicht gibt). Umbenannt wird nur die Anzeige; gezaehlt und
+gerankt wird weiter je japanischem Deck.
 """
 from __future__ import annotations
 
@@ -30,6 +37,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 ZIEL = DATA / "jp_vorbereitung.json"
+ZIEL_NAMEN = DATA / "jp_decknamen.json"
+NAMEN_SCHWELLE = 0.9      # darunter bleibt der japanische Name
+NAMEN_MIN_JP = 10         # Listen, ab denen ein Kartenbild etwas aussagt
+NAMEN_MIN_INTL = 5
+NAMEN_MIN_FORMAT = 200    # so viele Listen braucht das Format, sonst zaehlt das vorige
 MARKE_GEHT = "H"
 # Englischer Erscheinungstag, soweit angekuendigt. Fehlt ein Set, steht einfach kein Datum da.
 ENGLISCH_AB = {"M7": "2027-02-06"}
@@ -151,6 +163,42 @@ def berechne(jetzt, vorher, set_jp, marken, drucke, bilder):
     return aus
 
 
+def kartenbilder(zeilen, ohne_set=""):
+    """Je Archetyp: Listen und der Anteil der Listen mit jeder Karte (nach Kartenname)."""
+    gruppen, karten = {}, defaultdict(Counter)
+    for r in zeilen:
+        d = r["archetype"]
+        gruppen[(r["tournament_id"] or r.get("period", ""), d)] = zahl(r["total_decks_in_archetype"])
+        if r["set_code"] != ohne_set:
+            karten[d][r["card_name"]] += zahl(r["deck_inclusion_count"])
+    listen = Counter()
+    for (_, d), n in gruppen.items():
+        listen[d] += n
+    return {d: {k: v / n for k, v in karten[d].items()} for d, n in listen.items() if n}, listen
+
+
+def aehnlich(x, y) -> float:
+    laenge = lambda v: sum(a * a for a in v.values()) ** 0.5  # noqa: E731
+    beide = laenge(x) * laenge(y)
+    return sum(a * y.get(k, 0) for k, a in x.items()) / beide if beide else 0.0
+
+
+def decknamen(zeilen_jp, zeilen_intl, set_jp, seitenname=None):
+    jp, n_jp = kartenbilder(zeilen_jp, set_jp)
+    intl, n_intl = kartenbilder(zeilen_intl)
+    kandidaten = [d for d, n in n_intl.most_common(25) if n >= NAMEN_MIN_INTL]
+    aus = {}
+    for d in sorted(jp):
+        # Heisst es bei uns genauso, bleibt der Name — auch wenn ein Schwesterdeck knapp aehnlicher waere.
+        if n_jp[d] < NAMEN_MIN_JP or d in kandidaten or not kandidaten:
+            continue
+        wert, name = max((aehnlich(jp[d], intl[k]), k) for k in kandidaten)
+        name = (seitenname or {}).get(name, name)
+        if wert >= NAMEN_SCHWELLE and name != d:
+            aus[d] = {"name": name, "aehnlich": round(wert, 3)}
+    return aus
+
+
 def lies(datei):
     with open(DATA / datei, encoding="utf-8-sig") as f:
         return list(csv.DictReader(f, delimiter=";"))
@@ -173,9 +221,30 @@ def main() -> int:
     aus = {"_meta": {"beschreibung": "Vorbereitung auf das naechste Set aus den Japan-Listen (FE-139). Erzeugt von scripts/build_jp_vorbereitung.py.",
                      "quelle": "data/city_league_analysis.csv, data/city_league_analysis_past.csv"},
            "set": set_jp, "karten_im_set": im_set, "englisch_ab": ENGLISCH_AB.get(set_jp, ""), **erg}
+    fenster = json.loads((DATA / "format_window.json").read_text(encoding="utf-8"))
+    intl, format_ = [], ""
+    for format_ in (f"{fenster['oldest_legal_set']}-{fenster['current_set']}", fenster.get("previous_format_key")):
+        if format_ and (DATA / f"tournament_cards_data_cards_{format_}.csv").exists():
+            intl = lies(f"tournament_cards_data_cards_{format_}.csv")
+            if sum(kartenbilder(intl)[1].values()) >= NAMEN_MIN_FORMAT:
+                break
+    # Decklisten und labs/Online nennen einzelne Decks verschieden (FE-79). Die Bruecke gilt nur, wo labs
+    # im selben Format den Decklisten-Namen nicht selbst fuehrt.
+    labs = DATA / f"labs_tournament_decks_{format_}.csv"
+    fuehrt = set()
+    if labs.exists():
+        with open(labs, encoding="utf-8-sig") as f:
+            fuehrt = {r["deck_name"] for r in csv.DictReader(f)}
+    bruecke = json.loads((DATA / "archetype_aliases.json").read_text(encoding="utf-8")).get("decklisten_zu_labs", {})
+    seitenname = {k: v["labs"] for k, v in bruecke.items() if not k.startswith("_") and k not in fuehrt and v.get("labs") in fuehrt}
+    namen = decknamen(lies("city_league_analysis.csv"), intl, set_jp, seitenname)
+    ZIEL_NAMEN.write_text(json.dumps(
+        {"_meta": {"beschreibung": "Japanischer Deckname -> Name bei uns (FE-147), ueber den Inhalt der Listen. Nur Anzeige. Erzeugt von scripts/build_jp_vorbereitung.py.",
+                   "quelle": f"data/city_league_analysis.csv, data/tournament_cards_data_cards_{format_}.csv", "schwelle": NAMEN_SCHWELLE},
+         "namen": namen}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     ZIEL.write_text(json.dumps(aus, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{set_jp}: {len(erg['neu'])} neue Karten in {erg['listen']} Listen, vorher {erg['listen_vorher']}; "
-          f"{len(erg['passend'])} passend, {len(erg['bewegt'])} bewegt")
+          f"{len(erg['passend'])} passend, {len(erg['bewegt'])} bewegt; {len(namen)} Decknamen zugeordnet")
     return 0
 
 

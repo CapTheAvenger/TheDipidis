@@ -1,0 +1,56 @@
+"""FE-147 (Hausi 28.12.2026): japanische Decknamen -> Name bei uns, ueber den Inhalt der Listen."""
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "scripts"))
+import build_jp_vorbereitung as b  # noqa: E402
+
+
+def z(deck, listen, karten, turnier="1"):
+    return [{"tournament_id": turnier, "archetype": deck, "total_decks_in_archetype": str(listen), "card_name": k,
+             "set_code": s, "deck_inclusion_count": str(n)} for k, s, n in karten]
+
+
+INTL = (z("Kiste", 100, [("Kang", "A", 100), ("Oger", "A", 90), ("Ball", "A", 100)])
+        + z("Zwilling", 50, [("Kang", "A", 50), ("Oger", "A", 45), ("Ball", "A", 50), ("Dudu", "A", 20)])
+        + z("Fremd", 60, [("Rest", "A", 60), ("Ball", "A", 60)]))
+
+
+def test_gleicher_inhalt_anderer_name_wird_umbenannt():
+    jp = z("Kang Oger", 20, [("Kang", "A", 20), ("Oger", "A", 18), ("Ball", "A", 20)])
+    e = b.decknamen(jp, INTL, "MX")
+    assert e["Kang Oger"]["name"] == "Kiste" and e["Kang Oger"]["aehnlich"] >= b.NAMEN_SCHWELLE
+
+
+def test_ohne_deckung_und_bei_wenigen_listen_bleibt_der_japanische_name():
+    neu = z("Neues Deck", 40, [("Ganz neu", "A", 40), ("Ball", "A", 40)])
+    duenn = z("Kang Oger", b.NAMEN_MIN_JP - 1, [("Kang", "A", 9), ("Oger", "A", 8), ("Ball", "A", 9)])
+    assert b.decknamen(neu + duenn, INTL, "MX") == {}
+
+
+def test_heisst_das_deck_bei_uns_genauso_bleibt_es_dabei():
+    # Inhalt liegt naeher an „Kiste“, der Name ist aber auch bei uns vergeben
+    jp = z("Zwilling", 20, [("Kang", "A", 20), ("Oger", "A", 18), ("Ball", "A", 20)])
+    assert "Zwilling" not in b.decknamen(jp, INTL, "MX")
+
+
+def test_das_neue_japan_set_zaehlt_nicht_gegen_die_aehnlichkeit():
+    karten = [("Kang", "A", 20), ("Oger", "A", 18), ("Ball", "A", 20)] + [(f"Neu {i}", "MX", 20) for i in range(3)]
+    jp = z("Kang Oger", 20, karten)
+    assert b.decknamen(jp, INTL, "MX")["Kang Oger"]["name"] == "Kiste"
+    assert b.decknamen(jp, INTL, "anderes Set") == {}, "Gegenprobe: mitgezaehlt reicht es nicht"
+
+
+def test_seitenname_ersetzt_den_kuerzeren_listennamen():
+    jp = z("Kang Oger", 20, [("Kang", "A", 20), ("Oger", "A", 18), ("Ball", "A", 20)])
+    assert b.decknamen(jp, INTL, "MX", {"Kiste": "Grosse Kiste"})["Kang Oger"]["name"] == "Grosse Kiste"
+    assert b.decknamen(jp, [], "MX") == {}
+
+
+def test_ausgelieferte_datei_haelt_die_schwelle_und_nennt_nur_bekannte_decks():
+    d = json.loads((ROOT / "data" / "jp_decknamen.json").read_text(encoding="utf-8"))
+    for jp, e in d["namen"].items():
+        assert e["aehnlich"] >= d["_meta"]["schwelle"], jp
+        assert e["name"] and e["name"] != jp

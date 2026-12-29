@@ -1,0 +1,113 @@
+{
+ "_meta": {
+  "beschreibung": "Japanischer Deckname -> Name bei uns (FE-147), ueber den Inhalt der Listen. Nur Anzeige. Erzeugt von scripts/build_jp_vorbereitung.py.",
+  "quelle": "data/city_league_analysis.csv, data/tournament_cards_data_cards_TEF-DLR.csv",
+  "schwelle": 0.9
+ },
+ "namen": {
+  "Banette Dudunsparce": {
+   "name": "Dhelmise",
+   "aehnlich": 0.965
+  },
+  "Banette Sinistcha": {
+   "name": "Dhelmise",
+   "aehnlich": 0.972
+  },
+  "Crustle Mega Kangaskhan": {
+   "name": "Crustle",
+   "aehnlich": 0.972
+  },
+  "Dudunsparce Mega Lopunny": {
+   "name": "Lopunny Dudunsparce",
+   "aehnlich": 0.925
+  },
+  "Dusknoir Mega Kangaskhan": {
+   "name": "Talonflame Dusknoir",
+   "aehnlich": 0.922
+  },
+  "Garchomp Roserade": {
+   "name": "Cynthia's Garchomp",
+   "aehnlich": 0.981
+  },
+  "Greninja Dusknoir": {
+   "name": "Greninja",
+   "aehnlich": 0.965
+  },
+  "Hydrapple Ogerpon": {
+   "name": "Ogerpon Meganium Hydrapple",
+   "aehnlich": 0.976
+  },
+  "Mega Kangaskhan Crustle": {
+   "name": "Crustle",
+   "aehnlich": 0.973
+  },
+  "Mega Kangaskhan Mega Rayquaza": {
+   "name": "Mega Rayquaza",
+   "aehnlich": 0.965
+  },
+  "Mega Kangaskhan Meowth": {
+   "name": "Basic Box",
+   "aehnlich": 0.974
+  },
+  "Mega Kangaskhan Ogerpon": {
+   "name": "Basic Box",
+   "aehnlich": 0.957
+  },
+  "Mega Kangaskhan Slowking": {
+   "name": "Slowking",
+   "aehnlich": 0.936
+  },
+  "Mega Kangaskhan Talonflame": {
+   "name": "Mega Rayquaza",
+   "aehnlich": 0.94
+  },
+  "Mega Lucario Dudunsparce": {
+   "name": "Mega Lucario",
+   "aehnlich": 0.948
+  },
+  "Mega Lucario Hariyama": {
+   "name": "Lucario Hariyama",
+   "aehnlich": 0.951
+  },
+  "Mega Lucario Mega Lucario-Z": {
+   "name": "Mega Lucario",
+   "aehnlich": 0.935
+  },
+  "Mega Lucario Solrock": {
+   "name": "Lucario Hariyama",
+   "aehnlich": 0.942
+  },
+  "Mega Sharpedo Pecharunt": {
+   "name": "Sharpedo Toxtricity",
+   "aehnlich": 0.965
+  },
+  "Mega Sharpedo Toxtricity": {
+   "name": "Sharpedo Toxtricity",
+   "aehnlich": 0.972
+  },
+  "Metagross Genesect": {
+   "name": "Mega Excadrill",
+   "aehnlich": 0.915
+  },
+  "Metagross Mega Excadrill": {
+   "name": "Mega Excadrill",
+   "aehnlich": 0.945
+  },
+  "Ogerpon Mega Kangaskhan": {
+   "name": "Basic Box",
+   "aehnlich": 0.935
+  },
+  "Slowking Mega Kangaskhan": {
+   "name": "Slowking",
+   "aehnlich": 0.951
+  },
+  "Typhlosion Drakloak": {
+   "name": "Ethan's Typhlosion",
+   "aehnlich": 0.959
+  },
+  "Zoroark Pecharunt": {
+   "name": "N's Zoroark",
+   "aehnlich": 0.976
+  }
+ }
+}

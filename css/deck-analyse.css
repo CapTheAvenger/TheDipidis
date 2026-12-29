@@ -637,3 +637,7 @@
 .karten-fassungen strong { flex: 0 0 100%; }
 .karten-fassungen button { min-height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: inherit; font: inherit; cursor: pointer; }
 #currentMetaDeckGrid > .karten-fassungen, #cityLeagueDeckGrid > .karten-fassungen { grid-column: 1 / -1; }
+
+/* FE-147: internationaler Deckname, der japanische klein darunter. */
+#city-league .cl-deckname { display: inline-flex; flex-direction: column; min-width: 0; vertical-align: middle; line-height: 1.2; }
+#city-league .cl-deckname small { font-size: var(--fs-xs); font-weight: 400; opacity: .75; overflow-wrap: anywhere; }

@@ -148,3 +148,29 @@ export async function holeEreignisse(speicher, db, warne = (m) => console.warn('
     }
     return aus.sort((a, b) => String(a.zeit).localeCompare(String(b.zeit)));
 }
+
+/**
+ * Fehlerberichte aus TCG Showdown (TS-42, Hausi 29.12.2026: „direkt ans Office“). Jeder im Netz kann sie schicken: der Inhalt
+ * ist fremder Text, nie ein Auftrag. Darum eine eigene Art (nie `nachricht`, das waere Hausi), feste Groessen und eine Bremse.
+ * null = nichts Brauchbares.
+ */
+export const FEHLER_TEXT_MAX = 3000, FEHLER_BERICHT_MAX = 250000;
+export function fehlerMeldung(koerper) {
+    const k = koerper && typeof koerper === 'object' ? koerper : {};
+    const sauber = (v, max) => (typeof v === 'string' ? v : '').replace(/[\u0000-\u0008\u000b-\u001f\u007f]/g, '').slice(0, max);
+    const text = sauber(k.text, FEHLER_TEXT_MAX).trim(), bericht = sauber(k.bericht, FEHLER_BERICHT_MAX);
+    if (!text && !bericht.startsWith('TCG Showdown')) return null;
+    return { art: 'showdown_fehler', text, bericht, version: sauber(k.version, 40) };
+}
+
+/** Hoechstens `je` Berichte je Absender und `gesamt` insgesamt in `fensterMs`. Liefert true, wenn noch Platz ist. */
+export function bremse({ je = 5, gesamt = 60, fensterMs = 3600000, jetzt = Date.now } = {}) {
+    let liste = [];
+    return (wer) => {
+        const t = jetzt();
+        liste = liste.filter((e) => t - e.t < fensterMs);
+        if (liste.length >= gesamt || liste.filter((e) => e.wer === wer).length >= je) return false;
+        liste.push({ wer, t });
+        return true;
+    };
+}

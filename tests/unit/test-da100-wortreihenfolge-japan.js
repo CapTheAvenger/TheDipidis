@@ -66,6 +66,12 @@ describe('DA-100: beide Wortreihenfolgen eines Decks zaehlen', () => {
         gleich(R(['Greninja'], daten), ['Greninja']);
     });
 
+    it('laesst die Auswahl „Mega“ weg, zaehlen trotzdem beide Wortreihenfolgen', () => {
+        const { R } = umgebung();
+        const daten = new Set(['Mega Lopunny Dudunsparce', 'Dudunsparce Mega Lopunny', 'Mega Lopunny Dusknoir']);
+        gleich(R(['Lopunny Dudunsparce'], daten), ['Mega Lopunny Dudunsparce', 'Dudunsparce Mega Lopunny']);
+    });
+
     it('ohne Treffer bleibt der Name, wie er ist', () => {
         gleich(umgebung().R(['Gibt Es Nicht'], new Set(['Slowking'])), ['Gibt Es Nicht']);
     });

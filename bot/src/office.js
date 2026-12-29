@@ -23,9 +23,10 @@
  *
  * Aktiv nur, wenn OFFICE_BOT_TOKEN, OFFICE_CHAT_ID und OFFICE_API_KEY gesetzt sind.
  */
+import express from 'express';
 import { Telegraf } from 'telegraf';
 import { firestore } from './store.js';
-import { anstosser, ausloeser, entscheidung, fehlerKurz, holeEreignisse, loeschIds, nachrichtEreignis, rueckfrage, statusKnopf, uhrzeit, zerlege } from './office-logik.js';
+import { anstosser, ausloeser, bremse, entscheidung, fehlerKurz, fehlerMeldung, holeEreignisse, loeschIds, nachrichtEreignis, rueckfrage, statusKnopf, uhrzeit, zerlege } from './office-logik.js';
 
 const TOKEN = process.env.OFFICE_BOT_TOKEN || '';
 const CHAT = String(process.env.OFFICE_CHAT_ID || '');
@@ -143,6 +144,24 @@ export function mountOffice(app, webhookBase) {
             console.warn('[office] abholen fehlgeschlagen:', err?.message || err);
             res.status(500).json({ ok: false });
         }
+    });
+
+    // Fehlerberichte aus TCG Showdown: offen fuer alle, deshalb klein, gebremst und nur in die Warteschlange —
+    // sie starten den Teamleiter nicht und stehen nicht in Hausis Chat.
+    const platz = bremse();
+    const HERKUNFT = 'https://thedipidis.app';
+    app.use('/showdown/fehler', (req, res, next) => {
+        res.set({ 'Access-Control-Allow-Origin': HERKUNFT, 'Access-Control-Allow-Headers': 'content-type', 'Access-Control-Allow-Methods': 'POST', Vary: 'Origin' });
+        if (req.method === 'OPTIONS') return res.sendStatus(204);
+        return next();
+    });
+    app.post('/showdown/fehler', express.json({ limit: '600kb' }), async (req, res) => {
+        const e = fehlerMeldung(req.body);
+        if (!e) return res.status(400).json({ ok: false, fehler: 'leer' });
+        const wer = String(req.headers['x-forwarded-for'] || req.ip || '').split(',')[0].trim();
+        if (!platz(wer)) return res.status(429).json({ ok: false, fehler: 'zu-viele' });
+        await merke(e);
+        return res.json({ ok: true });
     });
 
     return {

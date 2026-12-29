@@ -190,3 +190,30 @@ describe('Office-Bot: Fragen mit einem Knopfdruck beantworten (Hausi 25.12.2026)
         assert.match(L.rueckfrage('skizze-x'), /skizze-x/);
     });
 });
+
+describe('Fehlerberichte aus TCG Showdown (TS-42)', () => {
+    it('ist fremder Text, nie eine Nachricht von Hausi: eigene Art, keine Felder, die etwas entscheiden', () => {
+        const e = L.fehlerMeldung({ text: ' Ablage weg ', bericht: 'TCG Showdown · Fehlerbericht', art: 'nachricht', fuer: 'plan', teil: 'x', status: 'ok', message_id: 7 });
+        assert.deepEqual(e, { art: 'showdown_fehler', text: 'Ablage weg', bericht: 'TCG Showdown · Fehlerbericht', version: '' });
+    });
+    it('begrenzt die Groesse und nimmt Leeres oder Unsinn nicht an', () => {
+        const e = L.fehlerMeldung({ text: 'a'.repeat(9999), bericht: 'b'.repeat(999999) });
+        assert.equal(e.text.length, L.FEHLER_TEXT_MAX);
+        assert.equal(e.bericht.length, L.FEHLER_BERICHT_MAX);
+        for (const k of [null, 'x', {}, { text: '  ' }, { text: 5, bericht: 'irgendwas' }]) assert.equal(L.fehlerMeldung(k), null);
+    });
+    it('Bremse: je Absender und insgesamt, nach dem Fenster wieder frei', () => {
+        let t = 0;
+        const b = L.bremse({ je: 2, gesamt: 3, fensterMs: 1000, jetzt: () => t });
+        assert.deepEqual([b('a'), b('a'), b('a'), b('b'), b('c')], [true, true, false, true, false]);
+        t = 1001;
+        assert.equal(b('a'), true);
+    });
+    it('der Weg legt nur ab: er startet weder den Teamleiter noch schreibt er in den Chat', () => {
+        const q = require('fs').readFileSync(path.join(__dirname, '..', '..', 'bot', 'src', 'office.js'), 'utf8');
+        const i = q.indexOf("app.post('/showdown/fehler'");
+        const weg = q.slice(i, q.indexOf('});', q.indexOf('merke(e)', i)));
+        assert.ok(i > 0 && weg.includes('merke(e)'));
+        assert.doesNotMatch(weg, /anstoss|telegram|sendMessage|ctx\./);
+    });
+});

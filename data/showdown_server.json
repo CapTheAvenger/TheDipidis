@@ -1,6 +1,8 @@
 {
     "url": "https://thedipidis-showdown.onrender.com",
+    "meldungen": "https://thedipidis-bot.onrender.com/showdown/fehler",
     "_meta": {
-        "zweck": "Spielserver fuer \u201eMit Kumpel\u201c in TCG Showdown (Render, Blueprint thedipidis-showdown, Repo CapTheAvenger/tcgshowdown, Zweig engine-im-browser). Gastmodus, kostenloser Tarif: schlaeft nach 15 Minuten ohne Anfragen."
+        "zweck": "Spielserver fuer \u201eMit Kumpel\u201c in TCG Showdown (Render, Blueprint thedipidis-showdown, Repo CapTheAvenger/tcgshowdown, Zweig engine-im-browser). Gastmodus, kostenloser Tarif: schlaeft nach 15 Minuten ohne Anfragen.",
+        "meldungen": "Annahme fuer \u201eFehler melden\u201c (bot/src/office.js, TS-42): legt den Bericht fuer das Office ab."
     }
 }

@@ -1502,6 +1502,23 @@ jobs:
           fi
           exit 0
 
+      # CONSISTENCY-DECKS FUER TCG SHOWDOWN (TS-45, Bestellung Hausi 29.12.2026)
+      #
+      # Der Generator der Seite laeuft in einem leeren Browser gegen die frischen
+      # Dateien dieses Laufs, je Archetyp einmal (gemessen 29.12.: 120 Decks in
+      # 2:18 min). Misslingt es, bleibt die Datei des letzten Laufs stehen.
+      - name: Showdown-Consistency-Decks neu erzeugen
+        timeout-minutes: 25
+        run: |
+          set +e
+          timeout 240 npm ci --no-audit --no-fund && timeout 240 npx playwright install --with-deps chromium && timeout 900 node scripts/showdown_consistency.js
+          rc=$?
+          if [ "$rc" -ne 0 ]; then
+            git checkout -- data/showdown_consistency.json 2>/dev/null
+            echo "::warning::Consistency-Decks fuer Showdown nicht erzeugt (Code $rc) — es bleibt der Stand des letzten Laufs"
+          fi
+          exit 0
+
       # SC-39 (17.10.2026, aus SC-34): hier lief bis heute ein eigenes Tor ohne
       # Zurueckrollen. Eine einzige rote Zusicherung warf die frischen Daten
       # der ganzen Woche weg (Wochenlauf #181, 13.10.: alles bis auf zwei

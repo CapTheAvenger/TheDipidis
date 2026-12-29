@@ -227,7 +227,13 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
             targets.forEach(t => {
                 const n = woerter(_normalizeArchetypeForMatch(t));
                 const m = woerter(_normalizeArchetypeNoMega(t));
-                const treffer = nachNorm.get(n) || ohneMega.get(m);
+                let treffer = nachNorm.get(n);
+                if (!treffer && ohneMega.has(m)) {
+                    // Die Auswahl laesst "Mega" weg ("Lopunny Dudunsparce", 21 Listen). Ohne den
+                    // zweiten Schreibweg ("Dudunsparce Mega Lopunny", 14) kamen nur 7 davon an und
+                    // jeder Anteil war gedrittelt (gefunden 29.12.2026, TS-45).
+                    treffer = [...new Set(ohneMega.get(m).flatMap(real => nachNorm.get(woerter(_normalizeArchetypeForMatch(real)))))];
+                }
                 if (treffer) { treffer.forEach(real => resolved.add(real)); return; }
                 // Last-resort: the target as-is, even though it won't match
                 // (preserves the previous "0 results" behaviour without

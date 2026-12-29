@@ -53,7 +53,7 @@ function lade() {
         Map, Date, Number, isNaN, String, Array
     };
     vm.createContext(ktx);
-    vm.runInContext(funktion('cityLeagueSiegerListe') + '\n' + funktion('cityLeagueSiegerHtml'), ktx);
+    vm.runInContext('var window = {}, _jpDecknamen = null;\n' + funktion('cityLeagueDeckName') + '\n' + funktion('cityLeagueDeckHtml') + '\n' + funktion('cityLeagueSiegerListe') + '\n' + funktion('cityLeagueSiegerHtml'), ktx);
     return {
         liste: vm.runInContext('cityLeagueSiegerListe', ktx),
         html: vm.runInContext('cityLeagueSiegerHtml', ktx)

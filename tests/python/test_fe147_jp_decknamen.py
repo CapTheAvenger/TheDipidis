@@ -10,7 +10,7 @@ import build_jp_vorbereitung as b  # noqa: E402
 
 def z(deck, listen, karten, turnier="1"):
     return [{"tournament_id": turnier, "archetype": deck, "total_decks_in_archetype": str(listen), "card_name": k,
-             "set_code": s, "deck_inclusion_count": str(n)} for k, s, n in karten]
+             "set_code": s, "set_number": k, "type": "Item" if k in ("Ball", "Rest") else "Basic", "deck_inclusion_count": str(n)} for k, s, n in karten]
 
 
 INTL = (z("Kiste", 100, [("Kang", "A", 100), ("Oger", "A", 90), ("Ball", "A", 100)])
@@ -38,9 +38,26 @@ def test_heisst_das_deck_bei_uns_genauso_bleibt_es_dabei():
 
 def test_das_neue_japan_set_zaehlt_nicht_gegen_die_aehnlichkeit():
     karten = [("Kang", "A", 20), ("Oger", "A", 18), ("Ball", "A", 20)] + [(f"Neu {i}", "MX", 20) for i in range(3)]
+    karten = [(k, s, 9 if s == "MX" else n) for k, s, n in karten]  # unter der Haelfte, also kein Deck vom neuen Set
     jp = z("Kang Oger", 20, karten)
     assert b.decknamen(jp, INTL, "MX")["Kang Oger"]["name"] == "Kiste"
-    assert b.decknamen(jp, INTL, "anderes Set") == {}, "Gegenprobe: mitgezaehlt reicht es nicht"
+    viele = z("Kang Oger", 20, karten + [(f"Rand {i}", "MX", 9) for i in range(4)])
+    assert b.decknamen(viele, INTL, "MX")["Kang Oger"]["aehnlich"] > 0.99
+    assert b.decknamen(viele, INTL, "anderes Set") == {}, "Gegenprobe: mitgezaehlt reicht es nicht"
+
+
+def test_ein_deck_vom_neuen_set_behaelt_seinen_namen():
+    jp = z("Kang Neu", 20, [("Kang", "A", 20), ("Oger", "A", 18), ("Ball", "A", 20), ("Neu", "MX", 15)])
+    assert b.decknamen(jp, INTL, "MX") == {}
+
+
+def test_der_name_passt_nur_wenn_sein_pokemon_in_den_meisten_listen_steht():
+    intl = (z("Lucario Hariyama", 100, [("Mega Lucario ex", "A", 100), ("Hariyama", "A", 60), ("Ball", "A", 100), ("Rest", "A", 100)])
+            + z("Mega Lucario", 50, [("Mega Lucario ex", "A", 50), ("Ball", "A", 50), ("Rest", "A", 38)]))
+    mit = z("Lucario Solrock", 20, [("Mega Lucario ex", "A", 20), ("Hariyama", "A", 11), ("Ball", "A", 20), ("Rest", "A", 20)])
+    ohne = z("Lucario Solrock", 20, [("Mega Lucario ex", "A", 20), ("Hariyama", "A", 9), ("Ball", "A", 20), ("Rest", "A", 20)])
+    assert b.decknamen(mit, intl, "MX")["Lucario Solrock"]["name"] == "Lucario Hariyama"
+    assert b.decknamen(ohne, intl, "MX")["Lucario Solrock"]["name"] == "Mega Lucario"
 
 
 def test_seitenname_ersetzt_den_kuerzeren_listennamen():

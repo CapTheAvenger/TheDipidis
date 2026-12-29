@@ -110,30 +110,6 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
 ﻿// app-city-league.js — extracted from app.js
 // Part of Hausi's Pokemon TCG Analysis
 
-        // =======================================================================
-        // ARCHETYPE NAME RESOLVER — fixes scraper inconsistency between
-        // city_league_archetypes.csv (dropdown source) and
-        // city_league_analysis.csv (cards source).
-        //
-        // The two scrapers can produce different names for the same physical
-        // deck — most commonly a "Mega " prefix, apostrophe variants, or
-        // case differences in trainer-Pokémon-decks ("Cynthia'S Garchomp"
-        // vs "Cynthia's Garchomp"). When we filter cards by the
-        // dropdown-selected archetype, an exact-match filter returns 0
-        // rows even though the data is sitting in the CSV under a slightly
-        // different label.
-        //
-        // _resolveArchetypeNames() takes the dropdown's targets + the set
-        // of archetype names actually present in the cards data, and
-        // returns the matching real names. Falls through two tiers:
-        //   1. Same words after lowercase + normalised apostrophes/whitespace,
-        //      in ANY order — every spelling in the data is returned (DA-100).
-        //   2. Same as (1) but ALSO strips an optional leading "mega ".
-        //
-        // Returns the actual archetype names found in the data, so
-        // downstream filters (`row.archetype === target`) keep working
-        // unchanged with the resolved values.
-        // =======================================================================
         /* FE-147 (Hausi 28.12.2026: „den internationalen Namen zeigen“): Limitless
            nennt dasselbe Deck in Japan anders. Umbenannt wird nur die ANZEIGE, der
            japanische Name steht klein darunter; Werte, Links und Zahlen laufen
@@ -158,6 +134,11 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
             const n = cityLeagueDeckName(name);
             return n === String(name == null ? '' : name) ? n : `${n} \u00b7 ${name}`;
         }
+        /** Auswahlfeld: die Listenzahl vor dem japanischen Namen, sonst schneidet das Feld am Handy sie ab. */
+        function cityLeagueDeckOption(name, zahl) {
+            const n = cityLeagueDeckName(name);
+            return `${n} (${zahl})${n === String(name) ? '' : ` \u00b7 ${name}`}`;
+        }
         function cityLeagueDeckHtml(name) {
             const n = cityLeagueDeckName(name);
             return n === String(name == null ? '' : name) ? escapeHtml(n)
@@ -166,6 +147,30 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
         window.cityLeagueDeckHtml = cityLeagueDeckHtml;
         window.cityLeagueDeckName = cityLeagueDeckName;
 
+        // =======================================================================
+        // ARCHETYPE NAME RESOLVER — fixes scraper inconsistency between
+        // city_league_archetypes.csv (dropdown source) and
+        // city_league_analysis.csv (cards source).
+        //
+        // The two scrapers can produce different names for the same physical
+        // deck — most commonly a "Mega " prefix, apostrophe variants, or
+        // case differences in trainer-Pokémon-decks ("Cynthia'S Garchomp"
+        // vs "Cynthia's Garchomp"). When we filter cards by the
+        // dropdown-selected archetype, an exact-match filter returns 0
+        // rows even though the data is sitting in the CSV under a slightly
+        // different label.
+        //
+        // _resolveArchetypeNames() takes the dropdown's targets + the set
+        // of archetype names actually present in the cards data, and
+        // returns the matching real names. Falls through two tiers:
+        //   1. Same words after lowercase + normalised apostrophes/whitespace,
+        //      in ANY order — every spelling in the data is returned (DA-100).
+        //   2. Same as (1) but ALSO strips an optional leading "mega ".
+        //
+        // Returns the actual archetype names found in the data, so
+        // downstream filters (`row.archetype === target`) keep working
+        // unchanged with the resolved values.
+        // =======================================================================
                 function _normalizeArchetypeForMatch(name) {
             return String(name || '')
                 .trim()
@@ -1804,7 +1809,7 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                         encodeURIComponent(JSON.stringify(d.variants || []))));
 
                     tableHTML += `
-                        <tr class="city-league-info-table-row city-league-info-table-row-mobile" title="${d.variants.join(', ')}">
+                        <tr class="city-league-info-table-row city-league-info-table-row-mobile" title="${escapeHtml(d.variants.map(cityLeagueDeckText).join(', '))}">
                             <td class="city-league-info-table-cell city-league-info-table-cell-archetype city-league-info-table-cell-main-mobile" onclick="analyzeCombinedArchetype('${escapeHtmlAttr(escapeJsStr(d.main || ''))}', '${variantsJson}')" title="${t('cl.analyzeVariants')}"><span style="display:inline-flex;align-items:center;gap:6px;">${(typeof window.ArchetypeIcons!=='undefined'?window.ArchetypeIcons.slugIconHtml(d.main,{size:'sm'}):'')}${displayName}</span></td>
                             <td class="city-league-info-table-cell city-league-info-table-cell-center city-league-info-table-cell-variants-mobile">${d.variant_count}</td>
                             <td class="city-league-info-table-cell city-league-info-table-cell-center city-league-info-table-cell-count-mobile">${d.new_count} ${_ohneBasis ? '' : `<span class="city-league-info-table-count-change-mobile" style="color: ${changeColor};">(${changeValue > 0 ? '+' : ''}${changeValue})</span>`}</td>
@@ -1862,7 +1867,7 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                         encodeURIComponent(JSON.stringify(d.variants || []))));
                     
                     tableHTML += `
-                        <tr class="city-league-info-table-row city-league-info-table-row-desktop" title="${d.variants.join(', ')}">
+                        <tr class="city-league-info-table-row city-league-info-table-row-desktop" title="${escapeHtml(d.variants.map(cityLeagueDeckText).join(', '))}">
                             <td class="city-league-info-table-cell city-league-info-table-cell-archetype city-league-info-table-cell-main-desktop" onclick="analyzeCombinedArchetype('${escapeHtmlAttr(escapeJsStr(d.main || ''))}', '${variantsJson}')" title="${t('cl.analyzeVariants')}"><span style="display:inline-flex;align-items:center;gap:6px;">${(typeof window.ArchetypeIcons!=='undefined'?window.ArchetypeIcons.slugIconHtml(d.main,{size:'sm'}):'')}${displayName}</span></td>
                             <td class="city-league-info-table-cell city-league-info-table-cell-center city-league-info-table-cell-variants-desktop">${d.variant_count}</td>
                             <td class="city-league-info-table-cell city-league-info-table-cell-center city-league-info-table-cell-count-desktop">${d.new_count} ${_ohneBasis ? '' : `<span class="city-league-info-table-count-change-desktop" style="--change-color: ${changeColor};">(${changeText})</span>`}</td>
@@ -2282,7 +2287,7 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                 top10.forEach(archetype => {
                     const option = document.createElement('option');
                     option.value = archetype.name;
-                    option.textContent = `${cityLeagueDeckText(archetype.name)} (${archetype.deckCount} ${t(archetype.deckCount === 1 ? 'cl.deckSingular' : 'cl.decks')})`;
+                    option.textContent = cityLeagueDeckOption(archetype.name, `${archetype.deckCount} ${t(archetype.deckCount === 1 ? 'cl.deckSingular' : 'cl.decks')}`);
                     topGroup.appendChild(option);
                 });
                 select.appendChild(topGroup);
@@ -2295,7 +2300,7 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                 rest.forEach(archetype => {
                     const option = document.createElement('option');
                     option.value = archetype.name;
-                    option.textContent = `${cityLeagueDeckText(archetype.name)} (${archetype.deckCount} ${t(archetype.deckCount === 1 ? 'cl.deckSingular' : 'cl.decks')})`;
+                    option.textContent = cityLeagueDeckOption(archetype.name, `${archetype.deckCount} ${t(archetype.deckCount === 1 ? 'cl.deckSingular' : 'cl.decks')}`);
                     restGroup.appendChild(option);
                 });
                 select.appendChild(restGroup);
@@ -5869,7 +5874,7 @@ function cityLeagueJpVorbereitungHtml(d, de, listeHtml) {
             + (tag.length === 3 ? ' ' + tx('Auf Englisch ab ' + tag[2] + '.' + tag[1] + '.' + tag[0] + '.', 'In English from ' + tag[2] + '/' + tag[1] + '/' + tag[0] + '.') : '')) + '</p>'
         + '<h3 class="jpv-titel">' + escapeHtml(tx('Neue Karten, die gespielt werden', 'New cards being played')) + '</h3><div class="jpv-grid">'
         + d.neu.slice(0, 6).map(function (k) {
-            return kachel(k, [komma(k.anteil) + ' % ' + tx('der Listen', 'of lists'), '\u00d8 ' + komma(k.kopien) + ' ' + tx('Kopien', 'copies'), tx('meist ', 'mostly ') + (typeof cityLeagueDeckName === 'function' ? cityLeagueDeckName(k.deck) : k.deck)]);
+            return kachel(k, [komma(k.anteil) + ' % ' + tx('der Listen', 'of lists'), '\u00d8 ' + komma(k.kopien) + ' ' + tx('Kopien', 'copies'), tx('meist ', 'mostly ') + (typeof cityLeagueDeckText === 'function' ? cityLeagueDeckText(k.deck) : k.deck)]);
         }).join('') + '</div>';
     if ((d.passend || []).length) {
         h += '<h3 class="jpv-titel">' + escapeHtml(tx('Schon erh\u00e4ltlich, geh\u00f6rt in die neuen Decks', 'Already out, belongs in the new decks')) + '</h3><div class="jpv-grid">'

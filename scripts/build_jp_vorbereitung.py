@@ -41,6 +41,7 @@ ZIEL_NAMEN = DATA / "jp_decknamen.json"
 NAMEN_SCHWELLE = 0.9      # darunter bleibt der japanische Name
 NAMEN_MIN_JP = 10         # Listen, ab denen ein Kartenbild etwas aussagt
 NAMEN_MIN_INTL = 5
+NAMEN_TRAEGER = 0.5       # die namensgebenden Pokemon stehen in den meisten japanischen Listen
 NAMEN_MIN_FORMAT = 200    # so viele Listen braucht das Format, sonst zaehlt das vorige
 MARKE_GEHT = "H"
 # Englischer Erscheinungstag, soweit angekuendigt. Fehlt ein Set, steht einfach kein Datum da.
@@ -183,16 +184,36 @@ def aehnlich(x, y) -> float:
     return sum(a * y.get(k, 0) for k, a in x.items()) / beide if beide else 0.0
 
 
+def decks_vom_neuen_set(zeilen, set_jp, listen):
+    zaehler = Counter()
+    for r in zeilen:
+        if r["set_code"] == set_jp and ist_pokemon(r):
+            zaehler[(r["archetype"], r["set_number"])] += zahl(r["deck_inclusion_count"])
+    return {d for (d, _), n in zaehler.items() if n >= NAMEN_TRAEGER * listen[d]}
+
+
 def decknamen(zeilen_jp, zeilen_intl, set_jp, seitenname=None):
     jp, n_jp = kartenbilder(zeilen_jp, set_jp)
     intl, n_intl = kartenbilder(zeilen_intl)
     kandidaten = [d for d, n in n_intl.most_common(25) if n >= NAMEN_MIN_INTL]
+    worte = lambda name: set(re.findall(r"[A-Za-z\u00c0-\u024f'-]+", re.sub(r"^.*?'s ", "", name))) - {"Mega", "ex"}  # noqa: E731
+    pokemon = {r["card_name"] for r in list(zeilen_intl) + list(zeilen_jp) if ist_pokemon(r)}
+    # Lebt ein Deck vom neuen Set, gibt es bei uns noch kein Gegenstueck.
+    neu = decks_vom_neuen_set(zeilen_jp, set_jp, n_jp)
+
+    def traegt(d, name):
+        for w in worte(name):
+            karten = [k for k in pokemon if w in worte(k)]
+            if karten and max(jp[d].get(k, 0) for k in karten) < NAMEN_TRAEGER:
+                return False
+        return True
+
     aus = {}
     for d in sorted(jp):
         # Heisst es bei uns genauso, bleibt der Name — auch wenn ein Schwesterdeck knapp aehnlicher waere.
-        if n_jp[d] < NAMEN_MIN_JP or d in kandidaten or not kandidaten:
+        if n_jp[d] < NAMEN_MIN_JP or d in kandidaten or d in neu:
             continue
-        wert, name = max((aehnlich(jp[d], intl[k]), k) for k in kandidaten)
+        wert, name = max(((aehnlich(jp[d], intl[k]), k) for k in kandidaten if traegt(d, k)), default=(0, ""))
         name = (seitenname or {}).get(name, name)
         if wert >= NAMEN_SCHWELLE and name != d:
             aus[d] = {"name": name, "aehnlich": round(wert, 3)}
@@ -204,23 +225,7 @@ def lies(datei):
         return list(csv.DictReader(f, delimiter=";"))
 
 
-def main() -> int:
-    set_jp = json.loads((DATA / "format_window.json").read_text(encoding="utf-8"))["current_set_jp"]
-    jp = json.loads((DATA / "showdown_jp_karten.json").read_text(encoding="utf-8"))["karten"]
-    bilder = {(k["setCode"], str(k["number"])): k["imageUrl"] for k in jp}
-    drucke = {}
-    with open(DATA / "all_cards_database.csv", encoding="utf-8-sig") as f:
-        for r in csv.DictReader(f):
-            drucke[(r["set"], r["number"])] = [tuple(p.strip().rsplit("-", 1)) for p in (r["international_prints"] or "").split(",") if "-" in p]
-    marken = marken_index(json.loads((DATA / "regulation_marks.json").read_text(encoding="utf-8")))
-    erg = berechne(lies("city_league_analysis.csv"), lies("city_league_analysis_past.csv"), set_jp, marken, drucke, bilder)
-    if not erg or not erg["neu"]:
-        # Nach einem Setwechsel ist das neue Set erst duenn gespielt: leere Datei, der Block bleibt weg.
-        erg = {"neu": [], "listen": erg["listen"] if erg else 0, "listen_vorher": 0, "passend": [], "bewegt": []}
-    im_set = sum(1 for k in jp if k["setCode"] == set_jp)
-    aus = {"_meta": {"beschreibung": "Vorbereitung auf das naechste Set aus den Japan-Listen (FE-139). Erzeugt von scripts/build_jp_vorbereitung.py.",
-                     "quelle": "data/city_league_analysis.csv, data/city_league_analysis_past.csv"},
-           "set": set_jp, "karten_im_set": im_set, "englisch_ab": ENGLISCH_AB.get(set_jp, ""), **erg}
+def schreibe_namen(set_jp) -> int:
     fenster = json.loads((DATA / "format_window.json").read_text(encoding="utf-8"))
     intl, format_ = [], ""
     for format_ in (f"{fenster['oldest_legal_set']}-{fenster['current_set']}", fenster.get("previous_format_key")):
@@ -242,9 +247,34 @@ def main() -> int:
         {"_meta": {"beschreibung": "Japanischer Deckname -> Name bei uns (FE-147), ueber den Inhalt der Listen. Nur Anzeige. Erzeugt von scripts/build_jp_vorbereitung.py.",
                    "quelle": f"data/city_league_analysis.csv, data/tournament_cards_data_cards_{format_}.csv", "schwelle": NAMEN_SCHWELLE},
          "namen": namen}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return len(namen)
+
+
+def main() -> int:
+    set_jp = json.loads((DATA / "format_window.json").read_text(encoding="utf-8"))["current_set_jp"]
+    jp = json.loads((DATA / "showdown_jp_karten.json").read_text(encoding="utf-8"))["karten"]
+    bilder = {(k["setCode"], str(k["number"])): k["imageUrl"] for k in jp}
+    drucke = {}
+    with open(DATA / "all_cards_database.csv", encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            drucke[(r["set"], r["number"])] = [tuple(p.strip().rsplit("-", 1)) for p in (r["international_prints"] or "").split(",") if "-" in p]
+    marken = marken_index(json.loads((DATA / "regulation_marks.json").read_text(encoding="utf-8")))
+    erg = berechne(lies("city_league_analysis.csv"), lies("city_league_analysis_past.csv"), set_jp, marken, drucke, bilder)
+    if not erg or not erg["neu"]:
+        # Nach einem Setwechsel ist das neue Set erst duenn gespielt: leere Datei, der Block bleibt weg.
+        erg = {"neu": [], "listen": erg["listen"] if erg else 0, "listen_vorher": 0, "passend": [], "bewegt": []}
+    im_set = sum(1 for k in jp if k["setCode"] == set_jp)
+    aus = {"_meta": {"beschreibung": "Vorbereitung auf das naechste Set aus den Japan-Listen (FE-139). Erzeugt von scripts/build_jp_vorbereitung.py.",
+                     "quelle": "data/city_league_analysis.csv, data/city_league_analysis_past.csv"},
+           "set": set_jp, "karten_im_set": im_set, "englisch_ab": ENGLISCH_AB.get(set_jp, ""), **erg}
     ZIEL.write_text(json.dumps(aus, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{set_jp}: {len(erg['neu'])} neue Karten in {erg['listen']} Listen, vorher {erg['listen_vorher']}; "
-          f"{len(erg['passend'])} passend, {len(erg['bewegt'])} bewegt; {len(namen)} Decknamen zugeordnet")
+          f"{len(erg['passend'])} passend, {len(erg['bewegt'])} bewegt")
+    # Die Namen haengen an weiteren Dateien; fehlt eine, bleibt nur jp_decknamen.json auf dem letzten Stand.
+    try:
+        print(f"{schreibe_namen(set_jp)} Decknamen zugeordnet")
+    except (OSError, KeyError, ValueError) as e:
+        print(f"::warning::jp_decknamen.json nicht erneuert ({type(e).__name__}: {e})")
     return 0
 
 

@@ -57,6 +57,7 @@ const FUNKTIONEN = [
     /* Die Siegerliste der japanischen Majors (25.09.2026) haengt
        renderCityLeagueTable() in dieselbe Ausgabe — ohne sie hier
        laeuft der Sandkasten in ein ReferenceError. */
+    'cityLeagueDeckName', 'cityLeagueDeckText', 'cityLeagueDeckHtml', // FE-147
     'cityLeagueSiegerListe', 'cityLeagueSiegerHtml',
     'getCityLeagueSortedSections', 'renderCityLeagueTable'
 ];
@@ -124,7 +125,7 @@ function rendern(o) {
     kasten.window.parseLocaleNumber = kasten.parseLocaleNumber;
     vm.createContext(kasten);
 
-    const code = GESCHNITTEN.map(zeile).join('\n') + '\n'
+    const code = 'let _jpDecknamen = null;\n' + GESCHNITTEN.map(zeile).join('\n') + '\n'
         + FUNKTIONEN.map(funktion).join('\n') + '\n'
         + FUNKTIONEN.map(n => `globalThis.${n} = ${n};`).join('\n');
     vm.runInContext(code, kasten, { filename: 'js/app-city-league.js' });

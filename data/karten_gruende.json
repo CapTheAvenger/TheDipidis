@@ -2,7 +2,7 @@
  "_meta": {
   "zweck": "FE-138: warum einzelne Karten in einem Deck stehen. Von Hand gepflegt, gezeigt in der Deck-Analyse.",
   "regel": "Nur, was der Kartentext belegt. Siegquoten und Anteile stehen NICHT hier (sie altern); den Anteil liest die Seite aus den geladenen Listen. Neuer Eintrag: Set, Nummer, Grund, Grenze, Beleg.",
-  "stand": "2026-12-28",
+  "stand": "2026-12-29",
   "quelle": "Kartentexte (pokemon-tcg-data), Karten-Synergien im Projektwissen (claude/office/synergien.md)"
  },
  "decks": {
@@ -337,6 +337,18 @@
     "grenze_de": "Nur, wenn im letzten Zug des Gegners ein eigenes Pokémon K.O. ging.",
     "grenze_en": "Only if one of your Pokémon was Knocked Out during your opponent's last turn.",
     "beleg": "TWM 165"
+   }
+  ],
+  "Basic Box": [
+   {
+    "set": "PRE",
+    "nr": "104",
+    "name": "Ciphermaniac's Codebreaking",
+    "de": "Legt zwei Karten deiner Wahl oben aufs Deck. Mega Kangaskhan ex zieht genau diese beiden mit Run Errand im selben Zug.",
+    "en": "Puts two cards of your choice on top of your deck. Mega Kangaskhan ex draws exactly those two with Run Errand in the same turn.",
+    "grenze_de": "Mega Kangaskhan ex muss dafür aktiv sein. Unter Team Rocket's Watchtower geht die Fähigkeit nicht.",
+    "grenze_en": "Mega Kangaskhan ex has to be Active. The Ability is off under Team Rocket's Watchtower.",
+    "beleg": "PRE 104, MEG 104, ASC 210"
    }
   ]
  }

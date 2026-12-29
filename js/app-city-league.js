@@ -110,6 +110,43 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
 ﻿// app-city-league.js — extracted from app.js
 // Part of Hausi's Pokemon TCG Analysis
 
+        /* FE-147 (Hausi 28.12.2026: „den internationalen Namen zeigen“): Limitless
+           nennt dasselbe Deck in Japan anders. Umbenannt wird nur die ANZEIGE, der
+           japanische Name steht klein darunter; Werte, Links und Zahlen laufen
+           weiter ueber den japanischen Namen. data/jp_decknamen.json kommt aus
+           scripts/build_jp_vorbereitung.py (Vergleich ueber den Listeninhalt) und
+           gilt fuer das laufende Fenster, nicht fuer „Vergangenes Meta“. */
+        let _jpDecknamen = null;
+        async function cityLeagueNamenLaden() {
+            if (_jpDecknamen) return;
+            try {
+                const antwort = await fetch(`${BASE_PATH}jp_decknamen.json?t=${Date.now()}`);
+                if (antwort.ok) _jpDecknamen = (await antwort.json()).namen || null;
+            } catch (_e) { /* ohne die Datei bleiben die japanischen Namen stehen */ }
+        }
+        function cityLeagueDeckName(name) {
+            const e = _jpDecknamen && (window.currentCityLeagueFormat || 'current') === 'current'
+                && Object.prototype.hasOwnProperty.call(_jpDecknamen, name) ? _jpDecknamen[name] : null;
+            return e && e.name ? e.name : String(name == null ? '' : name);
+        }
+        /** Einzeilig, wo kein zweiter Text darunter passt: „Basic Box · Mega Kangaskhan Ogerpon“. */
+        function cityLeagueDeckText(name) {
+            const n = cityLeagueDeckName(name);
+            return n === String(name == null ? '' : name) ? n : `${n} \u00b7 ${name}`;
+        }
+        /** Auswahlfeld: die Listenzahl vor dem japanischen Namen, sonst schneidet das Feld am Handy sie ab. */
+        function cityLeagueDeckOption(name, zahl) {
+            const n = cityLeagueDeckName(name);
+            return `${n} (${zahl})${n === String(name) ? '' : ` \u00b7 ${name}`}`;
+        }
+        function cityLeagueDeckHtml(name) {
+            const n = cityLeagueDeckName(name);
+            return n === String(name == null ? '' : name) ? escapeHtml(n)
+                : `<span class="cl-deckname">${escapeHtml(n)}<small>${escapeHtml(name)}</small></span>`;
+        }
+        window.cityLeagueDeckHtml = cityLeagueDeckHtml;
+        window.cityLeagueDeckName = cityLeagueDeckName;
+
         // =======================================================================
         // ARCHETYPE NAME RESOLVER — fixes scraper inconsistency between
         // city_league_archetypes.csv (dropdown source) and
@@ -706,6 +743,7 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
 
                 // FCP-Optimierung: Lade nur kleine Dateien sofort (~880 KB statt 36 MB).
                 // Die grosse Analysis-CSV wird im Hintergrund nachgeladen.
+                const namenBereit = typeof cityLeagueNamenLaden === 'function' ? cityLeagueNamenLaden() : null; // FE-147
                 const fetchPromises = [
                     fetch(`${imagesUrl}?t=${timestamp}`)
                         .then(response => response.ok ? response.json() : null)
@@ -741,6 +779,7 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                 }
 
                 const results = await Promise.all(fetchPromises);
+                await namenBereit;
                 const imageMap = results[0];
                 const archetypesText = results[1];
                 const comparisonText = results[2];
@@ -1489,7 +1528,7 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                 return `<td class="city-league-sieger-deck"><a href="#" class="archetype-jump-link"`
                     + ` data-cl-deck="${escapeHtml(arch)}"`
                     + ` onclick="event.preventDefault();jumpToCardAnalysis(this.dataset.clDeck,'cityLeague')">`
-                    + `${bild}${escapeHtml(arch)}</a></td>`;
+                    + `${bild}${cityLeagueDeckHtml(arch)}</a></td>`;
             };
             const zeilen = majors.map(e => `
                 <tr>
@@ -1556,17 +1595,17 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                         <div class="city-league-info-card-total">${totalArchetypes}</div>
                         <div class="city-league-info-card-details">
                             <strong>${t('cl.top3Count')}</strong><br>
-                            ${topByCount.map(d => `${d.archetype}: ${d.new_count}x`).join('<br>')}
+                            ${topByCount.map(d => `${escapeHtml(cityLeagueDeckText(d.archetype))}: ${d.new_count}x`).join('<br>')}
                             <br><br>
                             <strong>${t('cl.top3Placement')}</strong><br>
-                            ${topByPlacement.map(d => `${d.archetype}: ${d.new_avg_placement}`).join('<br>')}
+                            ${topByPlacement.map(d => `${escapeHtml(cityLeagueDeckText(d.archetype))}: ${d.new_avg_placement}`).join('<br>')}
                         </div>
                     </div>
                     <div class="city-league-info-card">
                         <h3 class="city-league-info-card-title">${t('cl.top10Changes')}</h3>
                         <div class="city-league-info-card-details">
-                            ${entries.length > 0 ? `<strong class="city-league-info-card-entry">+ ${t('cl.entries')}</strong><br>${entries.map(arch => `${arch}`).join('<br>')}<br><br>` : ''}
-                            ${exits.length > 0 ? `<strong class="city-league-info-card-exit">- ${t('cl.exits')}</strong><br>${exits.map(arch => `${arch}`).join('<br>')}<br>` : ''}
+                            ${entries.length > 0 ? `<strong class="city-league-info-card-entry">+ ${t('cl.entries')}</strong><br>${entries.map(arch => escapeHtml(cityLeagueDeckText(arch))).join('<br>')}<br><br>` : ''}
+                            ${exits.length > 0 ? `<strong class="city-league-info-card-exit">- ${t('cl.exits')}</strong><br>${exits.map(arch => escapeHtml(cityLeagueDeckText(arch))).join('<br>')}<br>` : ''}
                             ${keinVorzeitraum ? t('cl.noBaseline') : (entries.length === 0 && exits.length === 0 ? t('cl.noTop10Changes') : '')}
                         </div>
                     </div>
@@ -1770,7 +1809,7 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                         encodeURIComponent(JSON.stringify(d.variants || []))));
 
                     tableHTML += `
-                        <tr class="city-league-info-table-row city-league-info-table-row-mobile" title="${d.variants.join(', ')}">
+                        <tr class="city-league-info-table-row city-league-info-table-row-mobile" title="${escapeHtml(d.variants.map(cityLeagueDeckText).join(', '))}">
                             <td class="city-league-info-table-cell city-league-info-table-cell-archetype city-league-info-table-cell-main-mobile" onclick="analyzeCombinedArchetype('${escapeHtmlAttr(escapeJsStr(d.main || ''))}', '${variantsJson}')" title="${t('cl.analyzeVariants')}"><span style="display:inline-flex;align-items:center;gap:6px;">${(typeof window.ArchetypeIcons!=='undefined'?window.ArchetypeIcons.slugIconHtml(d.main,{size:'sm'}):'')}${displayName}</span></td>
                             <td class="city-league-info-table-cell city-league-info-table-cell-center city-league-info-table-cell-variants-mobile">${d.variant_count}</td>
                             <td class="city-league-info-table-cell city-league-info-table-cell-center city-league-info-table-cell-count-mobile">${d.new_count} ${_ohneBasis ? '' : `<span class="city-league-info-table-count-change-mobile" style="color: ${changeColor};">(${changeValue > 0 ? '+' : ''}${changeValue})</span>`}</td>
@@ -1828,7 +1867,7 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                         encodeURIComponent(JSON.stringify(d.variants || []))));
                     
                     tableHTML += `
-                        <tr class="city-league-info-table-row city-league-info-table-row-desktop" title="${d.variants.join(', ')}">
+                        <tr class="city-league-info-table-row city-league-info-table-row-desktop" title="${escapeHtml(d.variants.map(cityLeagueDeckText).join(', '))}">
                             <td class="city-league-info-table-cell city-league-info-table-cell-archetype city-league-info-table-cell-main-desktop" onclick="analyzeCombinedArchetype('${escapeHtmlAttr(escapeJsStr(d.main || ''))}', '${variantsJson}')" title="${t('cl.analyzeVariants')}"><span style="display:inline-flex;align-items:center;gap:6px;">${(typeof window.ArchetypeIcons!=='undefined'?window.ArchetypeIcons.slugIconHtml(d.main,{size:'sm'}):'')}${displayName}</span></td>
                             <td class="city-league-info-table-cell city-league-info-table-cell-center city-league-info-table-cell-variants-desktop">${d.variant_count}</td>
                             <td class="city-league-info-table-cell city-league-info-table-cell-center city-league-info-table-cell-count-desktop">${d.new_count} ${_ohneBasis ? '' : `<span class="city-league-info-table-count-change-desktop" style="--change-color: ${changeColor};">(${changeText})</span>`}</td>
@@ -1879,8 +1918,8 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                     const archetypeEscaped = escapeHtmlAttr(escapeJsStr(d.archetype));
                     
                     tableHTML += `
-                        <tr class="city-league-info-table-row city-league-info-table-row-mobile" title="${t('cl.goToAnalysis')} ${escapeHtml(d.archetype)}">
-                            <td class="city-league-info-table-cell city-league-info-table-cell-archetype city-league-info-table-cell-main-mobile"><a href="javascript:void(0)" onclick="jumpToCardAnalysis('${archetypeEscaped}', 'cityLeague')" class="archetype-jump-link">${(typeof window.ArchetypeIcons!=='undefined'?window.ArchetypeIcons.getIconHtml(d.archetype,{size:'sm',layout:'inline'}):'')}${escapeHtml(d.archetype)}</a></td>
+                        <tr class="city-league-info-table-row city-league-info-table-row-mobile" title="${t('cl.goToAnalysis')} ${escapeHtml(cityLeagueDeckText(d.archetype))}">
+                            <td class="city-league-info-table-cell city-league-info-table-cell-archetype city-league-info-table-cell-main-mobile"><a href="javascript:void(0)" onclick="jumpToCardAnalysis('${archetypeEscaped}', 'cityLeague')" class="archetype-jump-link">${(typeof window.ArchetypeIcons!=='undefined'?window.ArchetypeIcons.getIconHtml(d.archetype,{size:'sm',layout:'inline'}):'')}${cityLeagueDeckHtml(d.archetype)}</a></td>
                             <td class="city-league-info-table-cell city-league-info-table-cell-center city-league-info-table-cell-count-mobile">${d.new_count} ${_ohneBasis ? '' : `<span class="city-league-info-table-count-change-mobile" style="color: ${changeColor};">(${changeValue > 0 ? '+' : ''}${changeValue})</span>`}</td>
                             <td class="city-league-info-table-cell city-league-info-table-cell-center city-league-info-table-cell-placement-mobile">${_rang(d.new_avg_placement)} ${_ohneBasis ? '' : `<span class="city-league-info-table-placement-mobile" style="color: ${placementColor};">(${placementChange > 0 ? '+' : ''}${_komma(placementChange, 2)})</span>`}</td>
                         </tr>`;
@@ -1914,8 +1953,8 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                     const archetypeEscaped = escapeHtmlAttr(escapeJsStr(d.archetype));
                     
                     tableHTML += `
-                        <tr class="city-league-info-table-row city-league-info-table-row-desktop" title="${t('cl.goToAnalysis')} ${escapeHtml(d.archetype)}">
-                            <td class="city-league-info-table-cell city-league-info-table-cell-archetype city-league-info-table-cell-main-desktop"><a href="javascript:void(0)" onclick="jumpToCardAnalysis('${archetypeEscaped}', 'cityLeague')" class="archetype-jump-link">${(typeof window.ArchetypeIcons!=='undefined'?window.ArchetypeIcons.getIconHtml(d.archetype,{size:'sm',layout:'inline'}):'')}${escapeHtml(d.archetype)}</a></td>
+                        <tr class="city-league-info-table-row city-league-info-table-row-desktop" title="${t('cl.goToAnalysis')} ${escapeHtml(cityLeagueDeckText(d.archetype))}">
+                            <td class="city-league-info-table-cell city-league-info-table-cell-archetype city-league-info-table-cell-main-desktop"><a href="javascript:void(0)" onclick="jumpToCardAnalysis('${archetypeEscaped}', 'cityLeague')" class="archetype-jump-link">${(typeof window.ArchetypeIcons!=='undefined'?window.ArchetypeIcons.getIconHtml(d.archetype,{size:'sm',layout:'inline'}):'')}${cityLeagueDeckHtml(d.archetype)}</a></td>
                             <td class="city-league-info-table-cell city-league-info-table-cell-center city-league-info-table-cell-count-desktop">${d.new_count} ${_ohneBasis ? '' : `<span class="city-league-info-table-count-change-desktop" style="color: ${changeColor};">(${changeText})</span>`}</td>
                             <td class="city-league-info-table-cell city-league-info-table-cell-center city-league-info-table-cell-placement-desktop">${_rang(d.new_avg_placement)} ${_ohneBasis ? '' : `<span class="city-league-info-table-placement-desktop" style="color: ${placementColor};">(${placementText})</span>`}</td>
                         </tr>`;
@@ -1948,7 +1987,7 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
             
             // Filter: show decks that contain ANY of the search terms
             const filtered = window.cityLeagueSortedData.filter(d => {
-                const archetype = d.archetype.toLowerCase();
+                const archetype = cityLeagueDeckText(d.archetype).toLowerCase(); // beide Namen finden
                 return searchTerms.some(term => archetype.includes(term));
             });
             
@@ -2082,6 +2121,7 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
             
             devLog(`Loading City League Analysis for format: ${format}`);
 
+            if (typeof cityLeagueNamenLaden === 'function') await cityLeagueNamenLaden(); // FE-147
             // Analysis-CSV kann bereits im Hintergrund geladen worden sein
             let data = null;
             if (window._cityLeagueAnalysisPromise) {
@@ -2230,7 +2270,7 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
             // Sort by deck count descending to get top meta decks
             const sortedByMeta = [...archetypeList].sort((a, b) => b.deckCount - a.deckCount);
             const top10 = sortedByMeta.slice(0, 10);
-            const rest = sortedByMeta.slice(10).sort((a, b) => a.name.localeCompare(b.name));
+            const rest = sortedByMeta.slice(10).sort((a, b) => cityLeagueDeckText(a.name).localeCompare(cityLeagueDeckText(b.name)));
             
             devLog('Top 10 meta decks:', top10.map(d => `${d.name} (${d.deckCount})`));
             
@@ -2247,7 +2287,7 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                 top10.forEach(archetype => {
                     const option = document.createElement('option');
                     option.value = archetype.name;
-                    option.textContent = `${archetype.name} (${archetype.deckCount} ${t(archetype.deckCount === 1 ? 'cl.deckSingular' : 'cl.decks')})`;
+                    option.textContent = cityLeagueDeckOption(archetype.name, `${archetype.deckCount} ${t(archetype.deckCount === 1 ? 'cl.deckSingular' : 'cl.decks')}`);
                     topGroup.appendChild(option);
                 });
                 select.appendChild(topGroup);
@@ -2260,7 +2300,7 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                 rest.forEach(archetype => {
                     const option = document.createElement('option');
                     option.value = archetype.name;
-                    option.textContent = `${archetype.name} (${archetype.deckCount} ${t(archetype.deckCount === 1 ? 'cl.deckSingular' : 'cl.decks')})`;
+                    option.textContent = cityLeagueDeckOption(archetype.name, `${archetype.deckCount} ${t(archetype.deckCount === 1 ? 'cl.deckSingular' : 'cl.decks')}`);
                     restGroup.appendChild(option);
                 });
                 select.appendChild(restGroup);
@@ -5834,7 +5874,7 @@ function cityLeagueJpVorbereitungHtml(d, de, listeHtml) {
             + (tag.length === 3 ? ' ' + tx('Auf Englisch ab ' + tag[2] + '.' + tag[1] + '.' + tag[0] + '.', 'In English from ' + tag[2] + '/' + tag[1] + '/' + tag[0] + '.') : '')) + '</p>'
         + '<h3 class="jpv-titel">' + escapeHtml(tx('Neue Karten, die gespielt werden', 'New cards being played')) + '</h3><div class="jpv-grid">'
         + d.neu.slice(0, 6).map(function (k) {
-            return kachel(k, [komma(k.anteil) + ' % ' + tx('der Listen', 'of lists'), '\u00d8 ' + komma(k.kopien) + ' ' + tx('Kopien', 'copies'), tx('meist ', 'mostly ') + k.deck]);
+            return kachel(k, [komma(k.anteil) + ' % ' + tx('der Listen', 'of lists'), '\u00d8 ' + komma(k.kopien) + ' ' + tx('Kopien', 'copies'), tx('meist ', 'mostly ') + (typeof cityLeagueDeckText === 'function' ? cityLeagueDeckText(k.deck) : k.deck)]);
         }).join('') + '</div>';
     if ((d.passend || []).length) {
         h += '<h3 class="jpv-titel">' + escapeHtml(tx('Schon erh\u00e4ltlich, geh\u00f6rt in die neuen Decks', 'Already out, belongs in the new decks')) + '</h3><div class="jpv-grid">'

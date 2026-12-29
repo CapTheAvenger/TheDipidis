@@ -89,6 +89,7 @@ function loadFilterFns(overrides = {}) {
         extractFunction(citySrc, 'getAceSpecBonusCountForFilter'),
         extractFunction(citySrc, 'applyShareFilterWithAceSpecBoost'),
         extractFunction(citySrc, 'getCityLeagueSortedSections'),
+        'let _jpDecknamen = null;', extractFunction(citySrc, 'cityLeagueDeckName'), extractFunction(citySrc, 'cityLeagueDeckText'), // FE-147
         extractFunction(citySrc, 'filterCityLeagueTable'),
         extractFunction(currentMetaSrc, 'applyCurrentMetaFilter'),
         extractFunction(currentMetaSrc, 'updateCurrentMetaCardCounts'),

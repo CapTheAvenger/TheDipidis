@@ -1509,7 +1509,7 @@
                              title="Click to open Deck Analysis">
                             ${imageUrl ? `<div class="deck-banner-bg" style="background-image: url('${imageUrl}')"></div>` : ''}
                             <div class="deck-banner-content">
-                                <div class="deck-banner-name">${archetypeName}</div>
+                                <div class="deck-banner-name">${typeof window.cityLeagueDeckHtml === 'function' ? window.cityLeagueDeckHtml(archetypeName) : escapeHtml(archetypeName)}</div>
                                 ${statsHtml}
                             </div>
                         </div>`;

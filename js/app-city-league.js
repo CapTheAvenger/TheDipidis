@@ -171,7 +171,7 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
         // downstream filters (`row.archetype === target`) keep working
         // unchanged with the resolved values.
         // =======================================================================
-                function _normalizeArchetypeForMatch(name) {
+        function _normalizeArchetypeForMatch(name) {
             return String(name || '')
                 .trim()
                 .toLowerCase()

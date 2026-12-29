@@ -193,6 +193,12 @@ def decks_vom_neuen_set(zeilen, set_jp, listen):
 
 
 def decknamen(zeilen_jp, zeilen_intl, set_jp, seitenname=None):
+    # Ist das Set auch bei uns erschienen, zaehlen seine Karten ganz normal mit. Beleg sind seine
+    # Pokemon-ex in unseren Listen, die meisten davon: ein einzelner Name kann ein Nachdruck sein.
+    bei_uns = {r["card_name"] for r in zeilen_intl}
+    neue_ex = {r["card_name"] for r in zeilen_jp if r["set_code"] == set_jp and r["card_name"].endswith(" ex")}
+    if neue_ex and 2 * len(neue_ex & bei_uns) > len(neue_ex):
+        set_jp = None
     jp, n_jp = kartenbilder(zeilen_jp, set_jp)
     intl, n_intl = kartenbilder(zeilen_intl)
     kandidaten = [d for d, n in n_intl.most_common(25) if n >= NAMEN_MIN_INTL]

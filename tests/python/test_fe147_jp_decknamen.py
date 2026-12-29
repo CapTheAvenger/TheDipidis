@@ -51,6 +51,14 @@ def test_ein_deck_vom_neuen_set_behaelt_seinen_namen():
     assert b.decknamen(jp, INTL, "MX") == {}
 
 
+def test_ist_das_set_bei_uns_erschienen_zaehlt_es_mit():
+    karten = [("Neu ex", "MX", 20), ("Kang", "A", 20), ("Ball", "A", 20)]
+    jp = z("Neu Kang", 20, karten + [("Alt ex", "MX", 5), ("Drei ex", "MX", 5)])
+    unser = lambda *ex: INTL + z("Neubau", 40, [("Neu ex", "B", 40), ("Kang", "A", 40), ("Ball", "A", 40)] + [(e, "B", 5) for e in ex])  # noqa: E731
+    assert b.decknamen(jp, unser("Alt ex"), "MX")["Neu Kang"]["name"] == "Neubau"
+    assert b.decknamen(jp, unser(), "MX") == {}, "ein einzelner Name belegt das Erscheinen nicht"
+
+
 def test_der_name_passt_nur_wenn_sein_pokemon_in_den_meisten_listen_steht():
     intl = (z("Lucario Hariyama", 100, [("Mega Lucario ex", "A", 100), ("Hariyama", "A", 60), ("Ball", "A", 100), ("Rest", "A", 100)])
             + z("Mega Lucario", 50, [("Mega Lucario ex", "A", 50), ("Ball", "A", 50), ("Rest", "A", 38)]))

@@ -8196,6 +8196,78 @@ if (typeof window.addEventListener === 'function') {
         }
         if (typeof window !== 'undefined') window._allocateEnergyBudget = _allocateEnergyBudget;
 
+        /* DA-110 (29.12.2026, Hausi: „Warum ist die Feuer-Energie dabei?"): Eine Basis-Energie bleibt nur,
+           wenn eine Karte im FERTIGEN Deck sie nach ihrem Kartentext braucht. Das Budget sieht nur den
+           Anteil: Japan, Basic Box — Feuer in 33 von 195 Listen (16,9 %, fuer Paldean Tauros SSP 18),
+           knapp ueber ENERGY_MIN_SHARE_PERCENT; Tauros kam nicht ins Deck, die Energie schon.
+           Spielen drei Viertel der Listen sie, bleibt sie auch ohne erkannten Bedarf: dann haben die
+           Listen einen Grund, den der Text nicht hergibt. (50 % reichte nicht: Mega Kangaskhan Meowth
+           spielt Feuer zu 55 %, aber fuer Tauros 49 % und Koraidon 51 %, die beide nicht ins Deck kamen.) */
+        const ENERGY_OHNE_BEDARF_BLEIBT_AB = 75;
+        const _ENERGIE_ZEICHEN = { grass: 'G', fire: 'R', water: 'W', lightning: 'L', psychic: 'P', fighting: 'F', darkness: 'D', metal: 'M', fairy: 'Y' };
+        function _energieZeichen(name) {
+            const m = String(name || '').trim().toLowerCase().match(/^(?:basic\s+)?([a-z]+)\s+energy$/);
+            return (m && _ENERGIE_ZEICHEN[m[1]]) || null;
+        }
+        /** Energie-Typen, die ein Kartentext braucht: Angriffskosten und Nennungen, ohne Schwaeche/Resistenz. */
+        function _energieBedarfAusText(text) {
+            const bedarf = new Set();
+            const t = String(text || '').split(/\|\|\s*Weakness:/)[0];
+            t.split('||').forEach(teil => {
+                const kosten = teil.trim().match(/^([GRWLPFDMYC]+)\s+\S/);
+                if (kosten) for (const z of kosten[1]) if (z !== 'C') bedarf.add(z);
+            });
+            for (const m of t.matchAll(/\[\s*([GRWLPFDMY])\s*\]\s*(?:and\s*\[\s*([GRWLPFDMY])\s*\]\s*)?Energy/g)) { bedarf.add(m[1]); if (m[2]) bedarf.add(m[2]); }
+            for (const m of t.matchAll(/\b(Grass|Fire|Water|Lightning|Psychic|Fighting|Darkness|Metal|Fairy) Energy/g)) bedarf.add(_ENERGIE_ZEICHEN[m[1].toLowerCase()]);
+            return bedarf;
+        }
+        /** Eintraege der Basis-Energien, die nichts im Deck braucht. Fehlt ein Pokémon-Text, wird nichts behauptet: []. */
+        function _basisEnergienOhneBedarf(eintraege, h) {
+            const bedarf = new Set();
+            let zweiTypen = false;  // Crispin sucht zwei Energien VERSCHIEDENER Typen
+            for (const e of eintraege) {
+                if (!e || !e.card || !(e.count > 0) || h.istBasisEnergie(e.card)) continue;
+                const text = h.textVon(e.card);
+                if (!text) { if (h.istPokemon(e.card)) return []; continue; }
+                // Karten, die Energien VERSCHIEDENER Typen zaehlen, brauchen jede.
+                if (h.istPokemon(e.card) && /different types? of (?:basic )?energy|types? of (?:basic )?energy attached/i.test(text)) return [];
+                if (/different types/i.test(text)) zweiTypen = true;
+                _energieBedarfAusText(text).forEach(z => bedarf.add(z));
+            }
+            const energien = eintraege.filter(e => e && e.card && e.count > 0 && h.istBasisEnergie(e.card) && _energieZeichen(e.card.card_name));
+            const weg = energien.filter(e => !e.card._isPinned && !bedarf.has(_energieZeichen(e.card.card_name))
+                && Number(e.card.sharePercent) < ENERGY_OHNE_BEDARF_BLEIBT_AB);
+            const mindestens = zweiTypen ? Math.min(2, energien.length) : 1;
+            weg.sort((a, b) => a.card.sharePercent - b.card.sharePercent);
+            return weg.slice(0, Math.max(0, energien.length - mindestens));
+        }
+        /**
+         * Nimmt die Energien ohne Bedarf heraus und gibt jeden Platz der Karte, die am weitesten unter dem
+         * Schnitt ALLER Listen liegt (Anteil × Anzahl). Karten der Mehrheit zuerst, sonst jede im Deck.
+         * h.ausPool: Karten, die auch NEU ins Deck duerfen (Trainer der Mehrheit, die leer ausgingen).
+         */
+        function _energienOhneBedarfErsetzen(eintraege, h) {
+            const weg = _basisEnergienOhneBedarf(eintraege, h), protokoll = [];
+            for (const w of weg) {
+                const n = w.count;
+                eintraege.splice(eintraege.indexOf(w), 1);
+                for (let i = 0; i < n; i++) {
+                    const fehlt = (e) => (Number(e.card.sharePercent) || 0) / 100 * (Number(e.card.avgCountWhenUsed) || 0) - e.count;
+                    const drin = new Set(eintraege.map(e => String((e.card && e.card.card_name) || '').toLowerCase()));
+                    const neu = (h.ausPool || []).filter(c => (Number(c.sharePercent) || 0) >= 50 && !drin.has(String(c.card_name || '').toLowerCase()))
+                        .map(c => ({ card: c, count: 0 }));
+                    const frei = eintraege.concat(neu).filter(e => e.card && !e.card._isAceSpec && !h.istBasisEnergie(e.card) && e.count < h.hoechstens(e.card))
+                        .sort((a, b) => fehlt(b) - fehlt(a));
+                    const ziel = frei.find(e => (Number(e.card.sharePercent) || 0) >= 50) || frei[0];
+                    if (ziel) ziel.count += 1;
+                    if (ziel && !eintraege.includes(ziel)) eintraege.push(ziel);
+                    protokoll.push({ energie: w.card.card_name, statt: ziel ? ziel.card.card_name : null });
+                }
+            }
+            return protokoll;
+        }
+        if (typeof window !== 'undefined') window._energienOhneBedarfErsetzen = _energienOhneBedarfErsetzen;
+
         // ────────────────────────────────────────────────────────────
         // W3 Phase 4 — STADIUM-BUDGET
         //
@@ -8774,7 +8846,19 @@ if (typeof window.addEventListener === 'function') {
             // running another trim on top would risk yanking slots
             // the algorithm just defended.
             let totalApplied = 0;
-            for (const entry of result.deck) {
+            // UI-161 auch hier: ein Legendary-Stadion steht im Bau als EINE Karte und wird als zwei
+            // Haelften eingelegt. Vorher blieben von vier Pyroduct zwei (Mega Rayquaza: 57 Karten).
+            let _einzulegen = result.deck;
+            if (typeof legendaryHaelftenImDeck === 'function') {
+                _einzulegen = legendaryHaelftenImDeck(result.deck.map(e => {
+                    const v = (e.card && (e.card.best_variant || e.card)) || {};
+                    return { _e: e, card_name: v.name || (e.card && e.card.name) || '', set_code: v.set_code || '',
+                        set_number: v.set_number || '', addCount: e.count, consistencyScore: Number(e.card && e.card.weightedShare) || 0 };
+                })).map(z => (Number(z.addCount) > 0 ? (istLegendaryStadion(z.set_code, z.set_number)
+                    ? { count: z.addCount, legendary: true, card: { name: z.card_name, best_variant: { name: z.card_name, set_code: z.set_code, set_number: z.set_number } } }
+                    : { ...z._e, count: z.addCount }) : null)).filter(Boolean);
+            }
+            for (const entry of _einzulegen) {
                 const card = entry.card?.best_variant || entry.card || {};
                 const rawName = (card.name || entry.card?.name || '').toString().trim();
                 if (!rawName) continue;
@@ -8784,7 +8868,7 @@ if (typeof window.addEventListener === 'function') {
                 const origSet = card.set_code || '';
                 const origNum = card.set_number || '';
                 let setCode = origSet, setNumber = origNum;
-                if (typeof getPreferredVersionForCard === 'function') {
+                if (!entry.legendary && typeof getPreferredVersionForCard === 'function') {
                     const pref = getPreferredVersionForCard(fixedName, origSet, origNum);
                     if (pref) { setCode = pref.set; setNumber = pref.number; }
                 }
@@ -11781,6 +11865,22 @@ if (typeof window.addEventListener === 'function') {
                     devLog(`[Consistency][Synergy] resolved ${_synResult.resolved} synergy-stranded card(s)`);
                 }
             }
+
+            // DA-110: Basis-Energien, die im fertigen Deck keine Karte braucht, machen Platz.
+            const _ohneBedarf = _energienOhneBedarfErsetzen(consistencyDeck, {
+                istBasisEnergie: isBasicEnergyCardEntry,
+                istPokemon: (c) => !/energy|trainer|item|tool|stadium|supporter/i.test(String(c.type || c.card_type || 'energy')),
+                textVon: (c) => {
+                    const k = (window.cardsBySetNumberMap || {})[`${c.set_code}-${c.set_number}`];
+                    const bedarfsText = (k && k.card_text) || '';
+                    return bedarfsText;
+                },
+                hoechstens: (c) => isAceSpecCard(c) ? 0 : (c._legalMax || getLegalMaxCopies(c.card_name, c)),
+                // Nur Trainer ohne Stadion: ein neues Pokémon braeuchte womoeglich wieder eine Energie oder eine Vorstufe.
+                ausPool: deckCards.filter(c => /item|tool|supporter/i.test(String(c.type || c.card_type || ''))),
+            });
+            window.__lastEnergieOhneBedarf = _ohneBedarf;
+            _ohneBedarf.forEach(p => devLog(`[Consistency][Energie] ${p.energie}: keine Karte im Deck braucht sie → ${p.statt || 'frei'}`));
 
             // Recompute currentTotal after potential swap/floor mutations
             // so the post-build summary log matches the actual deck size.

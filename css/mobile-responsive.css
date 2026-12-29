@@ -1912,6 +1912,10 @@
     white-space: nowrap !important;
     overflow: hidden !important;
   }
+  /* Platz fuer den Pfeil: lange Namen („Basic Box (195 Decks) · …“) liefen darueber (29.12.2026).
+     Als flex-Behaelter kuerzt text-overflow seinen Text nicht, deshalb hier block. */
+  .control-input.modern-select { padding-right: 32px !important; }
+  .searchable-select-display.control-input { display: block; line-height: 28px; }
   /* Fix 2-col filter layouts that cause clipping */
   #past-meta .controls .control-row:first-of-type {
     grid-template-columns: 1fr !important;

@@ -2,7 +2,7 @@
  "_meta": {
   "zweck": "FE-138: warum einzelne Karten in einem Deck stehen. Von Hand gepflegt, gezeigt in der Deck-Analyse.",
   "regel": "Nur, was der Kartentext belegt. Siegquoten und Anteile stehen NICHT hier (sie altern); den Anteil liest die Seite aus den geladenen Listen. Neuer Eintrag: Set, Nummer, Grund, Grenze, Beleg.",
-  "stand": "2026-12-29",
+  "stand": "2026-12-31",
   "quelle": "Kartentexte (pokemon-tcg-data), Karten-Synergien im Projektwissen (claude/office/synergien.md)"
  },
  "decks": {
@@ -34,23 +34,23 @@
     "set": "JTG",
     "nr": "121",
     "name": "Dudunsparce ex",
-    "gegen": "Crustle",
-    "de": "Destructive Drill trifft auch Crustle: 150 Schaden, Effekte auf dem Ziel zählen nicht.",
-    "en": "Destructive Drill hits Crustle too: 150 damage, effects on the target don't count.",
-    "grenze_de": "Mit Growing Grass Energy oder Hero's Cape übersteht Crustle den Treffer.",
-    "grenze_en": "Crustle survives the hit with Growing Grass Energy or Hero's Cape.",
-    "beleg": "JTG 121, DRI 12, POR 86, TEF 152"
+    "gegen": "Basic Box, Crustle",
+    "de": "Tenacious Tail macht für eine Energie 60 Schaden je Pokémon-ex, das der Gegner im Spiel hat: Bei fünf fällt Mega Kangaskhan ex. Destructive Drill trifft mit 150 auch Crustle.",
+    "en": "Tenacious Tail does 60 damage for each of your opponent's Pokémon ex in play, for one Energy: five of them take out Mega Kangaskhan ex. Destructive Drill hits Crustle too, for 150.",
+    "grenze_de": "Mit Hero's Cape braucht es sieben Pokémon-ex, gegen Decks mit wenigen ex macht die Attacke kaum Schaden. Crustle übersteht den Treffer mit Growing Grass Energy oder Hero's Cape.",
+    "grenze_en": "Into Hero's Cape it takes seven Pokémon ex, and against decks with few of them it barely does damage. Crustle survives the hit with Growing Grass Energy or Hero's Cape.",
+    "beleg": "JTG 121, MEG 104, DRI 12, POR 86, TEF 152"
    },
    {
     "set": "PFL",
     "nr": "14",
     "name": "Moltres",
-    "gegen": "feuerschwache Pokémon-ex",
-    "de": "Angreifer für einen Preis: 110 gegen Pokémon-ex, 220 bei Feuer-Schwäche. Das reicht für Teal Mask Ogerpon ex.",
-    "en": "One-Prize attacker: 110 into a Pokémon ex, 220 into Fire weakness. Enough for Teal Mask Ogerpon ex.",
-    "grenze_de": "Reicht nicht mehr, sobald das Ziel mehr als 220 HP hat, etwa mit Hero's Cape.",
-    "grenze_en": "Falls short once the target has more than 220 HP, for example with Hero's Cape.",
-    "beleg": "PFL 14, TWM 25"
+    "gegen": "Mega Excadrill, feuerschwache Pokémon-ex",
+    "de": "Trifft Pokémon-ex mit Feuer-Schwäche für eine Energie mit 220, auch Mega Excadrill ex, und gibt nur eine Preiskarte ab. Teal Mask Ogerpon ex fällt sofort.",
+    "en": "Hits a Pokémon ex with Fire weakness for 220 with one Energy, Mega Excadrill ex included, and gives up only one Prize. Teal Mask Ogerpon ex goes down right away.",
+    "grenze_de": "Mega Excadrill ex fällt davon allein nicht: Es fehlen 120 Schaden, etwa die Marken von zwei Phantom Dive. Ohne Schwäche sind es nur 110.",
+    "grenze_en": "Not a KO on Mega Excadrill ex by itself: 120 damage is missing, for example the counters from two Phantom Dives. Without weakness it is only 110.",
+    "beleg": "PFL 14, PBL 65, TWM 25"
    }
   ],
   "Dragapult Dudunsparce": [
@@ -58,23 +58,34 @@
     "set": "JTG",
     "nr": "121",
     "name": "Dudunsparce ex",
-    "gegen": "Crustle",
-    "de": "Destructive Drill trifft auch Crustle: 150 Schaden, Effekte auf dem Ziel zählen nicht.",
-    "en": "Destructive Drill hits Crustle too: 150 damage, effects on the target don't count.",
-    "grenze_de": "Mit Growing Grass Energy oder Hero's Cape übersteht Crustle den Treffer.",
-    "grenze_en": "Crustle survives the hit with Growing Grass Energy or Hero's Cape.",
-    "beleg": "JTG 121, DRI 12, POR 86, TEF 152"
+    "gegen": "Basic Box, Crustle",
+    "de": "Tenacious Tail macht für eine Energie 60 Schaden je Pokémon-ex, das der Gegner im Spiel hat: Bei fünf fällt Mega Kangaskhan ex. Destructive Drill trifft mit 150 auch Crustle.",
+    "en": "Tenacious Tail does 60 damage for each of your opponent's Pokémon ex in play, for one Energy: five of them take out Mega Kangaskhan ex. Destructive Drill hits Crustle too, for 150.",
+    "grenze_de": "Mit Hero's Cape braucht es sieben Pokémon-ex, gegen Decks mit wenigen ex macht die Attacke kaum Schaden. Crustle übersteht den Treffer mit Growing Grass Energy oder Hero's Cape.",
+    "grenze_en": "Into Hero's Cape it takes seven Pokémon ex, and against decks with few of them it barely does damage. Crustle survives the hit with Growing Grass Energy or Hero's Cape.",
+    "beleg": "JTG 121, MEG 104, DRI 12, POR 86, TEF 152"
    },
    {
     "set": "PFL",
     "nr": "14",
     "name": "Moltres",
-    "gegen": "feuerschwache Pokémon-ex",
-    "de": "Angreifer für einen Preis: 220 gegen Pokémon-ex mit Feuer-Schwäche.",
-    "en": "One-Prize attacker: 220 into a Pokémon ex with Fire weakness.",
-    "grenze_de": "Ohne Schwäche nur 110. Gegen Pokémon ohne ex lohnt es sich nicht, der Aufdruck ist 20.",
-    "grenze_en": "Only 110 without weakness. Not worth it into a Pokémon that isn't an ex, the printed damage is 20.",
-    "beleg": "PFL 14"
+    "gegen": "Mega Excadrill, feuerschwache Pokémon-ex",
+    "de": "Trifft Pokémon-ex mit Feuer-Schwäche für eine Energie mit 220, auch Mega Excadrill ex, und gibt nur eine Preiskarte ab. Teal Mask Ogerpon ex fällt sofort.",
+    "en": "Hits a Pokémon ex with Fire weakness for 220 with one Energy, Mega Excadrill ex included, and gives up only one Prize. Teal Mask Ogerpon ex goes down right away.",
+    "grenze_de": "Mega Excadrill ex fällt davon allein nicht: Es fehlen 120 Schaden, etwa die Marken von zwei Phantom Dive. Ohne Schwäche sind es nur 110.",
+    "grenze_en": "Not a KO on Mega Excadrill ex by itself: 120 damage is missing, for example the counters from two Phantom Dives. Without weakness it is only 110.",
+    "beleg": "PFL 14, PBL 65, TWM 25"
+   },
+   {
+    "set": "DRI",
+    "nr": "10",
+    "name": "Shaymin",
+    "gegen": "Slowking",
+    "de": "Slowking kopiert Trifrost von Kyurem und trifft drei Pokémon mit je 110. Shaymin verhindert den Schaden an deiner Bank.",
+    "en": "Slowking copies Kyurem's Trifrost and hits three Pokémon for 110 each. Shaymin prevents the damage to your Bench.",
+    "grenze_de": "Schützt keine Pokémon mit Rule Box und nicht vor den Schadensmarken von Phantom Dive.",
+    "grenze_en": "Does not protect Pokémon with a Rule Box, and does not stop the damage counters from Phantom Dive.",
+    "beleg": "DRI 10, SCR 58, SFA 47, TWM 130"
    }
   ],
   "Dragapult Dusknoir": [
@@ -88,6 +99,38 @@
     "grenze_de": "Gilt auch für die eigenen farblosen Pokémon. Patrat hilft dann nicht.",
     "grenze_en": "Hits your own Colorless Pokémon as well. Patrat does nothing then.",
     "beleg": "ASC 210"
+   },
+   {
+    "set": "PFL",
+    "nr": "14",
+    "name": "Moltres",
+    "gegen": "Mega Excadrill, feuerschwache Pokémon-ex",
+    "de": "Trifft Pokémon-ex mit Feuer-Schwäche für eine Energie mit 220, auch Mega Excadrill ex, und gibt nur eine Preiskarte ab. Teal Mask Ogerpon ex fällt sofort.",
+    "en": "Hits a Pokémon ex with Fire weakness for 220 with one Energy, Mega Excadrill ex included, and gives up only one Prize. Teal Mask Ogerpon ex goes down right away.",
+    "grenze_de": "Mega Excadrill ex fällt davon allein nicht: Es fehlen 120 Schaden, etwa ein Cursed Blast von Dusknoir. Ohne Schwäche sind es nur 110.",
+    "grenze_en": "Not a KO on Mega Excadrill ex by itself: 120 damage is missing, for example a Cursed Blast from Dusknoir. Without weakness it is only 110.",
+    "beleg": "PFL 14, PBL 65, TWM 25, PRE 37"
+   },
+   {
+    "set": "POR",
+    "nr": "84",
+    "name": "Rosa's Encouragement",
+    "de": "Cursed Blast gibt dem Gegner eine Preiskarte. Lagt ihr gleichauf, bist du jetzt im Rückstand, und Rosa's Encouragement legt im selben Zug zwei Basis-Energien aus der Ablage an Dragapult ex.",
+    "en": "Cursed Blast gives your opponent a Prize card. If you were even, you are now behind, and Rosa's Encouragement attaches two Basic Energy from the discard pile to Dragapult ex in the same turn.",
+    "grenze_de": "Geht nur, wenn du danach mehr Preiskarten hast als der Gegner, und nur mit Basis-Energien in der Ablage.",
+    "grenze_en": "Only works if you then have more Prize cards left than your opponent, and only with Basic Energy in the discard pile.",
+    "beleg": "POR 84, PRE 37"
+   },
+   {
+    "set": "CRI",
+    "nr": "82",
+    "name": "Special Red Card",
+    "gegen": "Alakazam",
+    "de": "Powerful Hand von Alakazam zählt die Handkarten des Gegners. Danach hat er nur noch drei.",
+    "en": "Alakazam's Powerful Hand counts the cards in your opponent's hand. After this they have only three.",
+    "grenze_de": "Erst spielbar, wenn der Gegner höchstens drei Preiskarten übrig hat.",
+    "grenze_en": "Only playable once your opponent has three or fewer Prize cards left.",
+    "beleg": "CRI 82, MEG 56"
    }
   ],
   "Slowking": [
@@ -140,6 +183,17 @@
     "grenze_de": "Slowking nimmt dafür 60. Mist Energy verhindert die Paralyse.",
     "grenze_en": "Slowking takes 60 for it. Mist Energy prevents the Paralysis.",
     "beleg": "PFL 34, SCR 58, TEF 161"
+   },
+   {
+    "set": "PRE",
+    "nr": "119",
+    "name": "Prime Catcher",
+    "gegen": "Pokémon-ex auf der Bank",
+    "de": "Holt ein Pokémon-ex von der Bank des Gegners nach vorn. Slowking kopiert Destined Fight und tauscht einen Preis gegen zwei oder drei.",
+    "en": "Pulls a Pokémon ex from your opponent's Bench into the Active Spot. Slowking copies Destined Fight and trades one Prize for two or three.",
+    "grenze_de": "Dein Aktives wechselt mit, Slowking muss also vorher auf der Bank mit Energie bereitstehen. Mist Energy am Ziel verhindert den Effekt.",
+    "grenze_en": "Your own Active switches too, so Slowking has to be ready on the Bench with Energy first. Mist Energy on the target prevents the effect.",
+    "beleg": "PRE 119, SSP 100, SCR 58, TEF 161"
    }
   ],
   "N's Zoroark": [
@@ -163,6 +217,17 @@
     "grenze_de": "Du musst drei andere Handkarten ablegen.",
     "grenze_en": "You have to discard three other cards.",
     "beleg": "TWM 163"
+   },
+   {
+    "set": "CRI",
+    "nr": "82",
+    "name": "Special Red Card",
+    "gegen": "Alakazam",
+    "de": "Powerful Hand von Alakazam zählt die Handkarten des Gegners. Danach hat er nur noch drei.",
+    "en": "Alakazam's Powerful Hand counts the cards in your opponent's hand. After this they have only three.",
+    "grenze_de": "Erst spielbar, wenn der Gegner höchstens drei Preiskarten übrig hat.",
+    "grenze_en": "Only playable once your opponent has three or fewer Prize cards left.",
+    "beleg": "CRI 82, MEG 56"
    }
   ],
   "Mega Rayquaza": [
@@ -187,6 +252,17 @@
     "grenze_de": "Basis-Pokémon behalten ihre Fähigkeiten.",
     "grenze_en": "Basic Pokémon keep their Abilities.",
     "beleg": "DLR 94"
+   },
+   {
+    "set": "CRI",
+    "nr": "82",
+    "name": "Special Red Card",
+    "gegen": "Alakazam",
+    "de": "Powerful Hand von Alakazam zählt die Handkarten des Gegners. Danach hat er nur noch drei.",
+    "en": "Alakazam's Powerful Hand counts the cards in your opponent's hand. After this they have only three.",
+    "grenze_de": "Erst spielbar, wenn der Gegner höchstens drei Preiskarten übrig hat.",
+    "grenze_en": "Only playable once your opponent has three or fewer Prize cards left.",
+    "beleg": "CRI 82, MEG 56"
    }
   ],
   "Festival Lead": [
@@ -211,6 +287,17 @@
     "grenze_de": "Hilft nicht gegen Fähigkeiten wie die von Dusknoir und Munkidori.",
     "grenze_en": "Doesn't stop Abilities like those of Dusknoir and Munkidori.",
     "beleg": "TEF 24"
+   },
+   {
+    "set": "DRI",
+    "nr": "10",
+    "name": "Shaymin",
+    "gegen": "Slowking",
+    "de": "Slowking kopiert Trifrost von Kyurem und trifft drei Pokémon mit je 110. Shaymin verhindert den Schaden an deiner Bank.",
+    "en": "Slowking copies Kyurem's Trifrost and hits three Pokémon for 110 each. Shaymin prevents the damage to your Bench.",
+    "grenze_de": "Schützt keine Pokémon mit Rule Box und nicht vor den Schadensmarken von Phantom Dive.",
+    "grenze_en": "Does not protect Pokémon with a Rule Box, and does not stop the damage counters from Phantom Dive.",
+    "beleg": "DRI 10, SCR 58, SFA 47, TWM 130"
    }
   ],
   "Alakazam Dudunsparce": [
@@ -234,6 +321,39 @@
     "grenze_de": "Nur aus dem Aktiven und einmal pro Zug.",
     "grenze_en": "Only from the Active Spot and once per turn.",
     "beleg": "TWM 80"
+   },
+   {
+    "set": "JTG",
+    "nr": "56",
+    "name": "Lillie's Clefairy ex",
+    "gegen": "Dragapult",
+    "de": "Macht Dragapult ex schwach gegen Psycho. Full Moon Rondo schafft den K.O., sobald auf beiden Bänken zusammen sieben Pokémon liegen.",
+    "en": "Makes Dragapult ex weak to Psychic. Full Moon Rondo takes the KO once there are seven Pokémon on both Benches combined.",
+    "grenze_de": "Mit Hero's Cape braucht es zehn. Powerful Hand legt Marken und nutzt die Schwäche nicht.",
+    "grenze_en": "Into Hero's Cape it takes ten. Powerful Hand places damage counters and does not use the weakness.",
+    "beleg": "JTG 56, TWM 130, TEF 152"
+   },
+   {
+    "set": "DRI",
+    "nr": "10",
+    "name": "Shaymin",
+    "gegen": "Slowking",
+    "de": "Slowking kopiert Trifrost von Kyurem und trifft drei Pokémon mit je 110. Shaymin verhindert den Schaden an deiner Bank.",
+    "en": "Slowking copies Kyurem's Trifrost and hits three Pokémon for 110 each. Shaymin prevents the damage to your Bench.",
+    "grenze_de": "Schützt keine Pokémon mit Rule Box und nicht vor den Schadensmarken von Phantom Dive.",
+    "grenze_en": "Does not protect Pokémon with a Rule Box, and does not stop the damage counters from Phantom Dive.",
+    "beleg": "DRI 10, SCR 58, SFA 47, TWM 130"
+   },
+   {
+    "set": "SFA",
+    "nr": "40",
+    "name": "Genesect",
+    "gegen": "ACE-SPEC-Karten",
+    "de": "Trägt Genesect ein Tool, spielt der Gegner keine ACE-SPEC-Karten aus der Hand.",
+    "en": "While Genesect has a Tool attached, your opponent can't play ACE SPEC cards from their hand.",
+    "grenze_de": "Ohne Tool wirkt die Fähigkeit nicht. ACE-SPEC-Karten, die schon liegen, bleiben.",
+    "grenze_en": "Without a Tool the Ability does nothing. ACE SPEC cards already in play stay.",
+    "beleg": "SFA 40"
    }
   ],
   "Mega Venusaur": [
@@ -337,6 +457,17 @@
     "grenze_de": "Nur, wenn im letzten Zug des Gegners ein eigenes Pokémon K.O. ging.",
     "grenze_en": "Only if one of your Pokémon was Knocked Out during your opponent's last turn.",
     "beleg": "TWM 165"
+   },
+   {
+    "set": "DRI",
+    "nr": "10",
+    "name": "Shaymin",
+    "gegen": "Slowking",
+    "de": "Slowking kopiert Trifrost von Kyurem und trifft drei Pokémon mit je 110. Shaymin verhindert den Schaden an deiner Bank.",
+    "en": "Slowking copies Kyurem's Trifrost and hits three Pokémon for 110 each. Shaymin prevents the damage to your Bench.",
+    "grenze_de": "Schützt keine Pokémon mit Rule Box und nicht vor den Schadensmarken von Phantom Dive.",
+    "grenze_en": "Does not protect Pokémon with a Rule Box, and does not stop the damage counters from Phantom Dive.",
+    "beleg": "DRI 10, SCR 58, SFA 47, TWM 130"
    }
   ],
   "Basic Box": [
@@ -349,6 +480,54 @@
     "grenze_de": "Mega Kangaskhan ex muss dafür aktiv sein. Unter Team Rocket's Watchtower geht die Fähigkeit nicht.",
     "grenze_en": "Mega Kangaskhan ex has to be Active. The Ability is off under Team Rocket's Watchtower.",
     "beleg": "PRE 104, MEG 104, ASC 210"
+   },
+   {
+    "set": "CRI",
+    "nr": "82",
+    "name": "Special Red Card",
+    "gegen": "Alakazam",
+    "de": "Powerful Hand von Alakazam zählt die Handkarten des Gegners. Danach hat er nur noch drei.",
+    "en": "Alakazam's Powerful Hand counts the cards in your opponent's hand. After this they have only three.",
+    "grenze_de": "Erst spielbar, wenn der Gegner höchstens drei Preiskarten übrig hat.",
+    "grenze_en": "Only playable once your opponent has three or fewer Prize cards left.",
+    "beleg": "CRI 82, MEG 56"
+   }
+  ],
+  "Mega Excadrill": [
+   {
+    "set": "CRI",
+    "nr": "82",
+    "name": "Special Red Card",
+    "gegen": "Alakazam",
+    "de": "Powerful Hand von Alakazam zählt die Handkarten des Gegners. Danach hat er nur noch drei.",
+    "en": "Alakazam's Powerful Hand counts the cards in your opponent's hand. After this they have only three.",
+    "grenze_de": "Erst spielbar, wenn der Gegner höchstens drei Preiskarten übrig hat.",
+    "grenze_en": "Only playable once your opponent has three or fewer Prize cards left.",
+    "beleg": "CRI 82, MEG 56"
+   },
+   {
+    "set": "DRI",
+    "nr": "10",
+    "name": "Shaymin",
+    "gegen": "Slowking",
+    "de": "Slowking kopiert Trifrost von Kyurem und trifft drei Pokémon mit je 110. Shaymin verhindert den Schaden an deiner Bank.",
+    "en": "Slowking copies Kyurem's Trifrost and hits three Pokémon for 110 each. Shaymin prevents the damage to your Bench.",
+    "grenze_de": "Schützt keine Pokémon mit Rule Box und nicht vor den Schadensmarken von Phantom Dive.",
+    "grenze_en": "Does not protect Pokémon with a Rule Box, and does not stop the damage counters from Phantom Dive.",
+    "beleg": "DRI 10, SCR 58, SFA 47, TWM 130"
+   }
+  ],
+  "Dragapult Blaziken": [
+   {
+    "set": "DRI",
+    "nr": "10",
+    "name": "Shaymin",
+    "gegen": "Slowking",
+    "de": "Slowking kopiert Trifrost von Kyurem und trifft drei Pokémon mit je 110. Shaymin verhindert den Schaden an deiner Bank.",
+    "en": "Slowking copies Kyurem's Trifrost and hits three Pokémon for 110 each. Shaymin prevents the damage to your Bench.",
+    "grenze_de": "Schützt keine Pokémon mit Rule Box und nicht vor den Schadensmarken von Phantom Dive.",
+    "grenze_en": "Does not protect Pokémon with a Rule Box, and does not stop the damage counters from Phantom Dive.",
+    "beleg": "DRI 10, SCR 58, SFA 47, TWM 130"
    }
   ]
  }

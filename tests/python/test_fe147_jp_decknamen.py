@@ -26,7 +26,7 @@ def test_gleicher_inhalt_anderer_name_wird_umbenannt():
 
 def test_ohne_deckung_und_bei_wenigen_listen_bleibt_der_japanische_name():
     neu = z("Neues Deck", 40, [("Ganz neu", "A", 40), ("Ball", "A", 40)])
-    duenn = z("Kang Oger", b.NAMEN_MIN_JP - 1, [("Kang", "A", 9), ("Oger", "A", 8), ("Ball", "A", 9)])
+    duenn = z("Kang Oger", b.NAMEN_MIN_JP - 1, [("Kang", "A", b.NAMEN_MIN_JP - 1), ("Oger", "A", b.NAMEN_MIN_JP - 1), ("Ball", "A", b.NAMEN_MIN_JP - 1)])
     assert b.decknamen(neu + duenn, INTL, "MX") == {}
 
 
@@ -59,13 +59,20 @@ def test_ist_das_set_bei_uns_erschienen_zaehlt_es_mit():
     assert b.decknamen(jp, unser(), "MX") == {}, "ein einzelner Name belegt das Erscheinen nicht"
 
 
-def test_der_name_passt_nur_wenn_sein_pokemon_in_den_meisten_listen_steht():
+def test_der_ganze_inhalt_entscheidet_nicht_das_namensgebende_pokemon():
+    # DA-109, Hausi 29.12.2026: Mega Lucario Solrock ist bei uns Lucario Hariyama, obwohl Hariyama dort nur in 46 % steht
     intl = (z("Lucario Hariyama", 100, [("Mega Lucario ex", "A", 100), ("Hariyama", "A", 60), ("Ball", "A", 100), ("Rest", "A", 100)])
-            + z("Mega Lucario", 50, [("Mega Lucario ex", "A", 50), ("Ball", "A", 50), ("Rest", "A", 38)]))
-    mit = z("Lucario Solrock", 20, [("Mega Lucario ex", "A", 20), ("Hariyama", "A", 11), ("Ball", "A", 20), ("Rest", "A", 20)])
-    ohne = z("Lucario Solrock", 20, [("Mega Lucario ex", "A", 20), ("Hariyama", "A", 9), ("Ball", "A", 20), ("Rest", "A", 20)])
-    assert b.decknamen(mit, intl, "MX")["Lucario Solrock"]["name"] == "Lucario Hariyama"
-    assert b.decknamen(ohne, intl, "MX")["Lucario Solrock"]["name"] == "Mega Lucario"
+            + z("Mega Lucario", 50, [("Mega Lucario ex", "A", 50), ("Ball", "A", 50), ("Rest", "A", 20)]))
+    solrock = z("Lucario Solrock", 20, [("Mega Lucario ex", "A", 20), ("Hariyama", "A", 9), ("Ball", "A", 20), ("Rest", "A", 20)])
+    dudu = z("Lucario Dudu", 20, [("Mega Lucario ex", "A", 20), ("Ball", "A", 20), ("Rest", "A", 9)])
+    e = b.decknamen(solrock + dudu, intl, "MX")
+    assert e["Lucario Solrock"]["name"] == "Lucario Hariyama" and e["Lucario Dudu"]["name"] == "Mega Lucario"
+
+
+def test_fuenf_listen_reichen():
+    # Meowth Ogerpon hatte am 30.12.2026 fuenf Listen und zaehlt im Post zu Basic Box
+    jp = z("Kang Oger", 5, [("Kang", "A", 5), ("Oger", "A", 4), ("Ball", "A", 5)])
+    assert b.decknamen(jp, INTL, "MX")["Kang Oger"]["name"] == "Kiste"
 
 
 def test_seitenname_ersetzt_den_kuerzeren_listennamen():

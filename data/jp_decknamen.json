@@ -49,6 +49,10 @@
    "name": "Crustle",
    "aehnlich": 0.975
   },
+  "Mega Kangaskhan Ho-Oh": {
+   "name": "Mega Rayquaza",
+   "aehnlich": 0.937
+  },
   "Mega Kangaskhan Mega Rayquaza": {
    "name": "Mega Rayquaza",
    "aehnlich": 0.965
@@ -78,8 +82,8 @@
    "aehnlich": 0.95
   },
   "Mega Lucario Solrock": {
-   "name": "Mega Lucario",
-   "aehnlich": 0.911
+   "name": "Lucario Hariyama",
+   "aehnlich": 0.944
   },
   "Mega Sharpedo Pecharunt": {
    "name": "Sharpedo Toxtricity",
@@ -89,6 +93,10 @@
    "name": "Sharpedo Toxtricity",
    "aehnlich": 0.977
   },
+  "Meowth Ogerpon": {
+   "name": "Basic Box",
+   "aehnlich": 0.953
+  },
   "Metagross Mega Excadrill": {
    "name": "Mega Excadrill",
    "aehnlich": 0.947
@@ -96,6 +104,10 @@
   "Ogerpon Mega Kangaskhan": {
    "name": "Basic Box",
    "aehnlich": 0.932
+  },
+  "Slowking Latias": {
+   "name": "Slowking",
+   "aehnlich": 0.93
   },
   "Slowking Mega Kangaskhan": {
    "name": "Slowking",

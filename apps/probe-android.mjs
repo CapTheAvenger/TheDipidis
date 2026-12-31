@@ -12,6 +12,7 @@ const adb = (...a) => execFileSync('adb', a, { encoding: 'utf8', maxBuffer: 1e8 
 const warte = (ms) => new Promise((r) => setTimeout(r, ms));
 const bild = (n) => writeFileSync(`${AUS}/${n}.png`, execFileSync('adb', ['exec-out', 'screencap', '-p'], { maxBuffer: 1e8 }));
 const notiz = (t) => { console.log(t); appendFileSync(`${AUS}/protokoll.txt`, t + '\n'); };
+const UNTERWEGS = 'text=/^Üben ohne Netz$|^Practise offline$/';
 let rot = 0; const pruefe = (n, ok, was = '') => { notiz(`${ok ? 'ok ' : 'ROT'} ${n} ${was}`); if (!ok) { rot++; console.log(`::error::${n} ${was}`); } };
 
 adb('install', '-r', 'apps/showdown/android/app/build/outputs/apk/debug/app-debug.apk');
@@ -23,13 +24,13 @@ try {
   notiz(await p.evaluate(() => navigator.userAgent + ' Brücke ' + !!window.DipidisApp + ' Plugins ' + Object.keys(Capacitor.Plugins).join(',')));
   pruefe('Brücke läuft in der App', await p.evaluate(() => !!window.DipidisApp));
   bild('1-start');
-  await p.click('[data-bereich="practice"]'); await p.waitForSelector('[data-unterwegs]', { timeout: 60000 });
-  const lies = () => p.evaluate(() => document.querySelector('[data-unterwegs]')?.innerText.replace(/\n/g, ' | '));
+  await p.click('[data-bereich="practice"]'); await p.waitForSelector(UNTERWEGS, { timeout: 60000 });
+  const lies = () => p.evaluate(() => [...document.querySelectorAll('h2')].find((h) => /^(Üben ohne Netz|Practise offline)$/.test(h.innerText.trim()))?.parentElement.innerText.replace(/\n/g, ' | '));
   await warte(4000); notiz('Netz ' + await p.evaluate(async () => JSON.stringify(await Capacitor.Plugins.Network.getStatus())) + ' ' + await lies());
   await p.click('[data-unterwegs-decks]', { timeout: 2000 }).catch(() => {});
   let letzte = ''; for (let i = 0; i < 60; i++) { await warte(5000); const t = await lies(); if (/MB/.test(t)) letzte = t; else break; }
   notiz('Bilder: ' + letzte + ' -> ' + await lies()); bild('2-bilder');
-  pruefe('Bilder der Decks liegen auf dem Handy', await p.evaluate(() => document.querySelector('[data-unterwegs]').dataset.unterwegs !== 'offen'), await lies());
+  pruefe('Bilder der Decks liegen auf dem Handy', /Alle Decks|Every deck/.test(await lies()), await lies());
 
   sh('svc wifi disable'); sh('svc data disable'); await warte(3000);
   p = await starte(); pruefe('Start ohne Netz', true, 'navigator.onLine ' + await p.evaluate(() => navigator.onLine));

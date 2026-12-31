@@ -44,6 +44,8 @@ try {
   pruefe('Partie ohne Netz, alle Kartenbilder da', b.n > 5 && b.kaputt === 0, JSON.stringify(b));
 
   // Video: ein kurzes Replay reicht. Das Erlaubnis-Fenster gehört Android und wird über seine Beschriftung bedient.
+  // Manchmal steht hier erst ein Mulligan-Fenster
+  for (let i = 0; i < 4; i++) { if (!(await p.evaluate(() => { const b = [...document.querySelectorAll('.fixed button')].find((x) => /^(Weiter|Continue)$/.test(x.innerText.trim())); b?.click(); return !!b; }))) break; await warte(800); }
   await p.evaluate(() => { window.confirm = () => true; }); await p.click('text=/^TCG Showdown$/'); await warte(1500);
   await p.click('[data-bereich="replays"]'); await p.click('text=/^Ansehen$|^View$|^Watch$/'); await p.click('[data-replay-video]'); await warte(500); bild('5-video-frage'); await p.click('[data-video-los]');
   await warte(4000);

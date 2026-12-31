@@ -1,5 +1,5 @@
 /*
- * Brücke zwischen Seite und den Apps „The Dipidis“ und „TCG Showdown“ (31.12.2026, FE-152, TS-51).
+ * Brücke zwischen Seite und den Apps „The Dipidis“ und „TCG Showdown“ (31.12.2026, FE-153, TS-51).
  *
  * Die Apps (apps/) sind schlanke Hüllen: Sie laden thedipidis.app bzw. thedipidis.app/showdown/ und sind damit immer auf
  * dem Stand der Seite. Diese Datei gleicht aus, was in einer App-Hülle anders ist als im Browser, und schaltet frei, was

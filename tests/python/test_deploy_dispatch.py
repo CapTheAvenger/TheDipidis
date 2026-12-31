@@ -121,6 +121,9 @@ def _pusht_nach_main(text):
         nackt = zeile.strip()
         if not nackt or nackt.startswith("#"):
             continue
+        # apps-bauen.yml legt nur Bilder auf den Zweig app-bilder (31.12.2026)
+        if nackt.endswith(" app-bilder"):
+            continue
         # Seit dem 27.09.2026 schreiben drei Ablaeufe ueber
         # scripts/daten_pushen.sh — das ist ebenfalls ein Push nach main.
         # Seit dem 30.09.2026 pushen die Datenlaeufe ueber

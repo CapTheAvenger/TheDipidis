@@ -156,6 +156,7 @@ OHNE_TOR = {
     "patch-einspielen.yml": "schreibt nur auf patch/*-Zweige, nie nach main",
     "schriften-spiegeln.yml": "spiegelt Schriftdateien, keine Daten",
     "tutorial-screenshots.yml": "schreibt Bildschirmfotos, keine Daten",
+    "apps-bauen.yml": "schreibt nur Bilder auf den Zweig app-bilder, nie nach main",
 }
 
 

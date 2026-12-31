@@ -1,0 +1,14 @@
+{
+  "appId": "app.thedipidis.showdown",
+  "appName": "TCG Showdown",
+  "webDir": "www",
+  "appendUserAgent": "DipidisApp/showdown",
+  "backgroundColor": "#14142b",
+  "zoomEnabled": false,
+  "server": { "url": "https://thedipidis.app/showdown/", "errorPath": "index.html" },
+  "ios": { "limitsNavigationsToAppBoundDomains": true, "contentInset": "never" },
+  "plugins": {
+    "SplashScreen": { "launchAutoHide": true, "launchShowDuration": 6000, "launchFadeOutDuration": 200, "backgroundColor": "#14142b", "showSpinner": false },
+    "StatusBar": { "style": "DARK" }
+  }
+}

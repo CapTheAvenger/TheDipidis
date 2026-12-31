@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="strict-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://accounts.google.com; style-src 'self' 'unsafe-inline' https://accounts.google.com; img-src 'self' data: https:; connect-src 'self' https://*.googleapis.com https://accounts.google.com; frame-src https://accounts.google.com https://*.firebaseapp.com; base-uri 'none'; form-action 'self'">
+<title>Anmelden · The Dipidis</title>
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;display:flex;align-items:center;justify-content:center;background:#14142b;color:#fff;font:16px/1.45 system-ui,sans-serif;padding:max(24px,env(safe-area-inset-top)) 20px max(24px,env(safe-area-inset-bottom))}
+main{width:100%;max-width:380px}
+h1{font-size:24px;margin:0 0 6px}
+p{margin:0 0 18px;color:#c9c9dd}
+label{display:block;font-size:14px;color:#c9c9dd;margin:0 0 12px}
+input{display:block;width:100%;min-height:48px;margin-top:4px;padding:0 14px;font-size:16px;border-radius:10px;border:1px solid #5d5d86;background:#1f1f40;color:#fff}
+button,a.knopf{display:flex;align-items:center;justify-content:center;width:100%;min-height:50px;margin:0 0 12px;border-radius:10px;border:0;font:600 16px system-ui,sans-serif;text-decoration:none;background:#f2c94c;color:#14142b}
+button.zweit{background:transparent;border:1px solid #8a8ab5;color:#fff}
+a.leise{display:block;text-align:center;min-height:44px;line-height:44px;color:#a9c4ff}
+[hidden]{display:none!important}
+#meldung{min-height:24px;color:#ffc2c2}
+</style>
+</head>
+<body>
+<main>
+  <h1 id="titel">Anmelden</h1>
+  <p id="text"></p>
+  <button id="google" class="zweit" type="button">Mit Google anmelden</button>
+  <form id="mail">
+    <label>E-Mail<input id="email" type="email" autocomplete="username" required></label>
+    <label>Passwort<input id="passwort" type="password" autocomplete="current-password" required></label>
+    <button type="submit">Anmelden</button>
+  </form>
+  <a id="zurueck-app" class="knopf" hidden>Zurück zur App</a>
+  <p id="meldung" role="status"></p>
+  <a id="abbruch" class="leise" href="/showdown/">Ohne Anmeldung weiter</a>
+</main>
+<script src="/js/app-bruecke.js"></script>
+<script src="/js/vendor/firebase-app-compat.js"></script>
+<script src="/js/vendor/firebase-auth-compat.js"></script>
+<script src="/js/firebase-credentials.js"></script>
+<script src="https://accounts.google.com/gsi/client" async></script>
+<script src="/js/app-login.js"></script>
+</body>
+</html>

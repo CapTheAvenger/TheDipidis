@@ -75,6 +75,12 @@ function signInWithGoogle() {
     return;
   }
 
+  // In den Apps sperrt Google die Anmeldung im App-Fenster (js/app-bruecke.js schickt sie durch den Browser)
+  if (window.DipidisApp) {
+    window.DipidisApp.googleAnmelden().catch((err) => console.error('App sign-in error:', err));
+    return;
+  }
+
   // Primary path: Google Identity Services (GIS) — works on most browsers
   if (typeof google !== 'undefined' && google.accounts && google.accounts.oauth2) {
     const clientId = window.GOOGLE_CLIENT_ID || '';

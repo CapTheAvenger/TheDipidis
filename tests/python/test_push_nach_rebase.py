@@ -204,6 +204,7 @@ EIGENER_WEG = {
     "patch-einspielen.yml": "schreibt einen PR-Zweig",
     "schriften-spiegeln.yml": "Handlauf ohne Datenstand, schreibt Schriftdateien",
     "tutorial-screenshots.yml": "Handlauf, schreibt Bilder fuer das Tutorial",
+    "apps-bauen.yml": "schreibt nie nach main: Bilder auf den Zweig app-bilder, Apps in die Veroeffentlichung",
 }
 
 

@@ -11,6 +11,8 @@ public class MainActivity extends BridgeActivity {
         registerPlugin(AufnahmePlugin.class);
         super.onCreate(b);
         dunkel();
+        // Capacitor stellt die Leisten nach dem Laden der Seite noch einmal ein
+        for (int ms : new int[] {600, 2500, 7000}) getWindow().getDecorView().postDelayed(this::dunkel, ms);
     }
 
     @Override

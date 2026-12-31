@@ -1,0 +1,116 @@
+# Baut die Apps (apps/README.md): TCG Showdown fuer Android (APK) und iPhone, The Dipidis fuer iPhone.
+# Die iPhone-Dateien sind NICHT unterschrieben: Sideloadly auf dem Laptop unterschreibt sie mit der eigenen Apple-ID.
+# Die Apps laden die Seite selbst, also braucht ein neuer Stand der Seite KEINEN neuen Bau. Gebaut wird, wenn sich
+# apps/ aendert, oder von Hand. Veroeffentlicht wird nur von main; auf Zweigen gibt es Bilder und Artefakte.
+name: Apps bauen
+on:
+  workflow_dispatch:
+  push:
+    paths: ['apps/**', '.github/workflows/apps-bauen.yml']
+permissions:
+  contents: read
+concurrency:
+  group: apps-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  iphone:
+    runs-on: macos-26
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        app: [dipidis, showdown]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Projekt erzeugen
+        run: |
+          (cd apps/${{ matrix.app }} && npm ci --no-audit --no-fund)
+          node apps/bauen.mjs ${{ matrix.app }} ios
+      - name: Fuer das iPhone bauen
+        working-directory: apps/${{ matrix.app }}/ios/App
+        run: |
+          set -o pipefail
+          xcodebuild -project App.xcodeproj -scheme App -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath "$RUNNER_TEMP/dd" CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" CURRENT_PROJECT_VERSION=${{ github.run_number }} MARKETING_VERSION=1.0.${{ github.run_number }} build 2>&1 | tee "$RUNNER_TEMP/bau.log" | grep -E "error:|warning: unre|BUILD" || { grep -n "error" "$RUNNER_TEMP/bau.log" | head -30; exit 1; }
+          mkdir -p "$RUNNER_TEMP/Payload" "$GITHUB_WORKSPACE/fertig"
+          cp -R "$RUNNER_TEMP/dd/Build/Products/Release-iphoneos/App.app" "$RUNNER_TEMP/Payload/"
+          (cd "$RUNNER_TEMP" && zip -qry "$GITHUB_WORKSPACE/fertig/${{ matrix.app == 'dipidis' && 'TheDipidis' || 'TCG-Showdown' }}-iPhone.ipa" Payload)
+          ls -la "$GITHUB_WORKSPACE/fertig"
+      - name: Im Simulator starten und ansehen
+        working-directory: apps/${{ matrix.app }}/ios/App
+        run: bash "$GITHUB_WORKSPACE/apps/probe-iphone.sh" ${{ matrix.app }} "$GITHUB_WORKSPACE/bilder"
+      - uses: actions/upload-artifact@v4
+        with: { name: 'iphone-${{ matrix.app }}', path: fertig, if-no-files-found: error }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'bilder-iphone-${{ matrix.app }}', path: bilder, if-no-files-found: ignore }
+
+  android:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '21' }
+      - name: Projekt erzeugen
+        env: { APP_NUMMER: '${{ github.run_number }}' }
+        run: |
+          pip install --quiet --break-system-packages pillow
+          (cd apps/showdown && npm ci --no-audit --no-fund)
+          node apps/bauen.mjs showdown android
+      - name: APK bauen
+        run: |
+          (cd apps/showdown/android && bash ./gradlew --no-daemon -q assembleRelease)
+          mkdir -p fertig && cp apps/showdown/android/app/build/outputs/apk/release/app-release.apk fertig/TCG-Showdown-Android.apk && ls -la fertig
+      - name: Emulator freischalten
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Im Emulator starten und ansehen
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          script: bash apps/probe-android.sh bilder
+      - uses: actions/upload-artifact@v4
+        with: { name: android-showdown, path: fertig, if-no-files-found: error }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: bilder-android, path: bilder, if-no-files-found: ignore }
+
+  # Die Bilder zusaetzlich auf den Zweig app-bilder: Artefakte sind aus der Cloud-Sitzung nicht lesbar.
+  bilder:
+    needs: [iphone, android]
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions: { contents: write }
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'bilder-*', path: bilder }
+      - env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          cd bilder && git init -q -b app-bilder && git add -A
+          git -c user.name=apps -c user.email=apps@users.noreply.github.com commit -qm "Bilder aus Lauf ${{ github.run_number }}"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" app-bilder
+
+  veroeffentlichen:
+    needs: [iphone, android]
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions: { contents: write }
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: alles }
+      - env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
+        run: |
+          mkdir fertig && cp alles/iphone-*/*.ipa alles/android-showdown/*.apk fertig/
+          gh release view apps >/dev/null 2>&1 || gh release create apps --latest=false --title "Apps zum Testen" --notes "TCG Showdown (Android, iPhone) und The Dipidis (iPhone). Anleitung: https://thedipidis.app/apps.html"
+          gh release upload apps fertig/* --clobber

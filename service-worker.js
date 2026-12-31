@@ -160,6 +160,7 @@ const SHELL_ASSETS = [
   './js/auth-ui-helpers.js',
   './js/firebase-collection.js',
   './js/tcg-showdown-link.js',
+  './js/app-bruecke.js',
   './js/card-capability-engine.js',
   './js/tech-ideen.js',
   './js/karten-fassungen.js',

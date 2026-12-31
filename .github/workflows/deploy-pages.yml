@@ -318,6 +318,8 @@ jobs:
           # wo die Seitenkarte liegt.
           cp robots.txt _site/
           cp sitemap.xml _site/
+          # Anmeldeseite der Apps (apps/, js/app-login.js)
+          cp app-login.html _site/
           # IMPRESSUM UND DATENSCHUTZERKLAERUNG — MIT RIEGEL.
           #
           # Pflicht nach § 5 DDG und DSGVO Art. 13, sobald Konten

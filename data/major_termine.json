@@ -1,0 +1,170 @@
+{
+ "_meta": {
+  "beschreibung": "Kommende Majors im Standard-Format fuer das Widget der Apps (scripts/major_termine.py).",
+  "quelle": "https://limitlesstcg.com/tournaments/upcoming",
+  "stand": "2026-12-31"
+ },
+ "termine": [
+  {
+   "datum": "2027-01-16",
+   "ort": "Atlanta",
+   "art": "Regional",
+   "land": "US",
+   "name": "Regional Atlanta, GA"
+  },
+  {
+   "datum": "2027-01-16",
+   "ort": "Sydney",
+   "art": "Regional",
+   "land": "AU",
+   "name": "Regional Sydney"
+  },
+  {
+   "datum": "2027-01-23",
+   "ort": "Mérida",
+   "art": "Regional",
+   "land": "MX",
+   "name": "Regional Mérida"
+  },
+  {
+   "datum": "2027-01-30",
+   "ort": "Auckland",
+   "art": "Special Event",
+   "land": "NZ",
+   "name": "Special Event Auckland"
+  },
+  {
+   "datum": "2027-01-30",
+   "ort": "Birmingham",
+   "art": "Regional",
+   "land": "GB",
+   "name": "Regional Birmingham"
+  },
+  {
+   "datum": "2027-02-06",
+   "ort": "Seattle",
+   "art": "Regional",
+   "land": "US",
+   "name": "Regional Seattle, WA"
+  },
+  {
+   "datum": "2027-02-19",
+   "ort": "London",
+   "art": "EUIC",
+   "land": "GB",
+   "name": "EUIC 2027, London"
+  },
+  {
+   "datum": "2027-02-27",
+   "ort": "Johannesburg",
+   "art": "Special Event",
+   "land": "ZA",
+   "name": "Special Event Johannesburg"
+  },
+  {
+   "datum": "2027-02-27",
+   "ort": "San Antonio",
+   "art": "Regional",
+   "land": "US",
+   "name": "Regional San Antonio, TX"
+  },
+  {
+   "datum": "2027-02-27",
+   "ort": "Santiago",
+   "art": "Regional",
+   "land": "CL",
+   "name": "Regional Santiago"
+  },
+  {
+   "datum": "2027-03-06",
+   "ort": "Rio de Janeiro",
+   "art": "Regional",
+   "land": "BR",
+   "name": "Regional Rio de Janeiro"
+  },
+  {
+   "datum": "2027-04-03",
+   "ort": "Toronto",
+   "art": "Regional",
+   "land": "CA",
+   "name": "Regional Toronto"
+  },
+  {
+   "datum": "2027-04-10",
+   "ort": "Lisbon",
+   "art": "Special Event",
+   "land": "PT",
+   "name": "Special Event Lisbon"
+  },
+  {
+   "datum": "2027-04-10",
+   "ort": "Monterrey",
+   "art": "Regional",
+   "land": "MX",
+   "name": "Regional Monterrey"
+  },
+  {
+   "datum": "2027-04-17",
+   "ort": "Milwaukee",
+   "art": "Regional",
+   "land": "US",
+   "name": "Regional Milwaukee, WI"
+  },
+  {
+   "datum": "2027-04-24",
+   "ort": "Lima",
+   "art": "Special Event",
+   "land": "PE",
+   "name": "Special Event Lima"
+  },
+  {
+   "datum": "2027-05-08",
+   "ort": "Porto Alegre",
+   "art": "Regional",
+   "land": "BR",
+   "name": "Regional Porto Alegre"
+  },
+  {
+   "datum": "2027-05-08",
+   "ort": "Prague",
+   "art": "Regional",
+   "land": "CZ",
+   "name": "Regional Prague"
+  },
+  {
+   "datum": "2027-05-22",
+   "ort": "Utrecht",
+   "art": "Regional",
+   "land": "NL",
+   "name": "Regional Utrecht"
+  },
+  {
+   "datum": "2027-05-29",
+   "ort": "Melbourne",
+   "art": "Regional",
+   "land": "AU",
+   "name": "Regional Melbourne"
+  },
+  {
+   "datum": "2027-05-29",
+   "ort": "San Diego",
+   "art": "Regional",
+   "land": "US",
+   "name": "Regional San Diego, CA"
+  },
+  {
+   "datum": "2027-06-05",
+   "ort": "Bologna",
+   "art": "Special Event",
+   "land": "IT",
+   "name": "Special Event Bologna"
+  },
+  {
+   "datum": "2027-06-18",
+   "ort": "Chicago",
+   "art": "NAIC",
+   "land": "US",
+   "name": "NAIC 2027, Chicago"
+  }
+ ]
+}

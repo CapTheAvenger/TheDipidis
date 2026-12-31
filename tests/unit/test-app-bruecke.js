@@ -8,7 +8,7 @@ function lade(ua) {
     class A {} A.prototype.click = function () {};
     const U = class extends URL {}; U.createObjectURL = () => 'blob:x';
     const w = { navigator: { userAgent: ua }, location: loc, localStorage: ls, sessionStorage: ls, history: { replaceState() {} }, URL: U, URLSearchParams, Blob, TextDecoder, TextEncoder, atob, btoa, Uint8Array, HTMLAnchorElement: A, console,
-        document: { documentElement: { lang: 'de', classList: { add() {} } }, addEventListener() {}, readyState: 'complete', hidden: false }, open() {}, addEventListener() {},
+        document: { createElement: () => ({}), head: { appendChild() {} }, documentElement: { lang: 'de', classList: { add() {} }, hasAttribute: () => false }, addEventListener() {}, readyState: 'complete', hidden: false }, open() {}, addEventListener() {},
         Capacitor: { Plugins: { App: { addListener: (n, f) => { hoerer[n] = f; }, getLaunchUrl: async () => null, minimizeApp: async () => {} } } } };
     w.window = w; vm.runInNewContext(lies('js/app-bruecke.js'), w);
     return { w, hoerer, orte, speicher };
@@ -27,7 +27,7 @@ describe('App-Bruecke', () => {
     });
     it('eine Uebergabe schreibt nur die beiden bekannten Schluessel', () => {
         const a = lade('X DipidisApp/showdown'), u = Buffer.from(JSON.stringify({ 'thedipidis-showdown-uebergabe': 'deck', 'firebase:authUser': 'x' })).toString('base64url');
-        a.hoerer.appUrlOpen({ url: 'tcgshowdown://open?p=%2Fshowdown%2F&u=' + u }); assert.deepEqual([...a.speicher], [['thedipidis-showdown-uebergabe', 'deck']]);
+        a.hoerer.appUrlOpen({ url: 'tcgshowdown://open?p=%2Fshowdown%2F&u=' + u }); assert.deepEqual([...a.speicher].filter(([k]) => k !== 'app-startlink'), [['thedipidis-showdown-uebergabe', 'deck']]);
     });
     it('eine Anmeldung, die niemand angefragt hat, wird verworfen', () => {
         const a = lade('X DipidisApp/showdown'); a.hoerer.appUrlOpen({ url: 'tcgshowdown://login?s=1&e=2&i=3&c=4' }); assert.deepEqual(a.orte, []);

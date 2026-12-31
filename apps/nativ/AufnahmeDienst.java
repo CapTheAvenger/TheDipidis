@@ -40,8 +40,8 @@ public class AufnahmeDienst extends Service {
 
             DisplayMetrics m = new DisplayMetrics();
             ((WindowManager) getSystemService(WINDOW_SERVICE)).getDefaultDisplay().getRealMetrics(m);
-            // Höchstens 1080 breit, gerade Zahlen: krumme Maße lehnen viele Encoder ab
-            double f = Math.min(1.0, 1080.0 / Math.min(m.widthPixels, m.heightPixels));
+            // Höchstens 1080 × 1920 und durch 16 teilbar: mehr oder Krummes lehnen günstige Geräte ab
+            double f = Math.min(1.0, Math.min(1080.0 / Math.min(m.widthPixels, m.heightPixels), 1920.0 / Math.max(m.widthPixels, m.heightPixels)));
             int b = (int) (m.widthPixels * f) / 16 * 16, h = (int) (m.heightPixels * f) / 16 * 16;
             datei = new File(getCacheDir(), "aufnahme.mp4");
             datei.delete();

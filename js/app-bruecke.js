@@ -26,6 +26,10 @@
         if (typeof window.showNotification === 'function') window.showNotification(text, 'error'); else alert(text);
     };
     document.documentElement.classList.add('in-app', 'in-app-' + APP);
+    const stil = document.createElement('style');
+    // Kein heller Streifen über dem Kopf, kein Bildmenü beim Halten einer Karte, kein Gummiband am Seitenrand
+    stil.textContent = 'html.in-app-dipidis body{padding-top:0}html.in-app{overscroll-behavior:none}html.in-app img{-webkit-touch-callout:none}';
+    (document.head || document.documentElement).appendChild(stil);
 
     /* ---------- Vibration: Safari kennt sie nicht, die App schon ---------- */
     const vibriere = (muster) => {
@@ -185,23 +189,34 @@
 
     /* ---------- Links in die App: Wechsel, Anmeldung, Einladung, Kurzbefehl auf dem Symbol ---------- */
     function kommtAn(url) {
-        let u;
-        try { u = new URL(url); } catch (_) { return; }
-        if (u.origin === location.origin) { location.href = u.href; return; } // Android: geprüfter Link auf thedipidis.app
-        if (u.protocol !== SCHEMA[APP] + ':') return;
-        if (u.host === 'login') { anmeldungFertig(u.searchParams); return; }
-        if (u.host !== 'open') return;
-        const p = u.searchParams.get('p') || '/';
+        try { sessionStorage.setItem('app-startlink', url); } catch (_) { /* siehe getLaunchUrl unten */ }
+        // Von Hand zerlegt: ältere Android-Fassungen kennen bei eigenen Schemata keinen Host (new URL liefert ihn leer)
+        const m = /^([a-z]+):\/\/([^/?#]*)[^?#]*(?:\?([^#]*))?/i.exec(String(url));
+        if (!m) return;
+        if (/^https:/i.test(url) && new URL(url).origin === location.origin) { gehe(new URL(url), false); return; } // Android: geprüfter Link
+        if (m[1].toLowerCase() !== SCHEMA[APP]) return;
+        const q = new URLSearchParams(m[3] || '');
+        if (m[2] === 'login') { anmeldungFertig(q); return; }
+        if (m[2] !== 'open') return;
+        const p = q.get('p') || '/';
         let neu;
         try { neu = new URL(p, location.origin); } catch (_) { return; }
         if (!p.startsWith('/') || neu.origin !== location.origin) return; // nie auf eine fremde Seite
+        const mit = {};
         try {
-            const mit = JSON.parse(new TextDecoder().decode(vonB64(u.searchParams.get('u') || '')) || '{}');
-            for (const k of UEBERGABEN) if (typeof mit[k] === 'string') localStorage.setItem(k, mit[k]);
+            const d = JSON.parse(new TextDecoder().decode(vonB64(q.get('u') || '')) || '{}');
+            for (const k of UEBERGABEN) if (typeof d[k] === 'string') mit[k] = d[k];
         } catch (_) { /* ohne Übergabe */ }
-        const hier = location.pathname + location.search;
-        if (neu.pathname + neu.search === hier && !u.searchParams.get('u')) { if (neu.hash) location.hash = neu.hash; return; }
-        if (neu.pathname + neu.search === hier) { history.replaceState(null, '', neu.href); location.reload(); } else location.href = neu.href;
+        gehe(neu, mit);
+    }
+    function gehe(neu, mit) {
+        const etwas = mit && Object.keys(mit).length > 0;
+        const gleich = neu.pathname + neu.search === location.pathname + location.search;
+        if (gleich && !etwas) { if (neu.hash) location.hash = neu.hash; return; }
+        const de = !(document.documentElement.lang || 'de').startsWith('en');
+        if (document.documentElement.hasAttribute('data-uebung-laeuft') && !window.confirm(de ? 'Partie verlassen?' : 'Leave this game?')) return;
+        for (const k of Object.keys(mit || {})) localStorage.setItem(k, mit[k]);
+        if (gleich) { history.replaceState(null, '', neu.href); location.reload(); } else location.href = neu.href;
     }
     if (P.App) {
         P.App.addListener('appUrlOpen', (d) => kommtAn(d.url));
@@ -209,10 +224,10 @@
             // Ein laufendes Match verlässt man nie über die Zurück-Taste (Festlegung 26.12.).
             if (location.pathname.startsWith('/showdown') || !d.canGoBack) leise(P.App.minimizeApp()); else history.back();
         });
-        // Kaltstart über einen Link: den gibt es nur einmal je App-Start.
+        // Kaltstart über einen Link. Das iPhone nennt hier den ZULETZT geöffneten, also auch schon erledigte: die merkt sich kommtAn.
         leise(P.App.getLaunchUrl().then((d) => {
             if (!d || !d.url || sessionStorage.getItem('app-startlink') === d.url) return;
-            sessionStorage.setItem('app-startlink', d.url); kommtAn(d.url);
+            kommtAn(d.url);
         }));
     }
 

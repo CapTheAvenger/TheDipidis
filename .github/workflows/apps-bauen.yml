@@ -16,7 +16,7 @@ concurrency:
 jobs:
   iphone:
     runs-on: macos-26
-    timeout-minutes: 45
+    timeout-minutes: 80
     strategy:
       fail-fast: false
       matrix:
@@ -38,6 +38,12 @@ jobs:
           cp -R "$RUNNER_TEMP/dd/Build/Products/Release-iphoneos/App.app" "$RUNNER_TEMP/Payload/"
           (cd "$RUNNER_TEMP" && zip -qry "$GITHUB_WORKSPACE/fertig/${{ matrix.app == 'dipidis' && 'TheDipidis' || 'TCG-Showdown' }}-iPhone.ipa" Payload)
           ls -la "$GITHUB_WORKSPACE/fertig"
+      # Die Apps zeigen die Live-Seite: auf main erst pruefen, wenn dieser Stand dort angekommen ist
+      - name: Auf die Seite warten
+        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+        run: |
+          for i in $(seq 1 60); do curl -fs https://thedipidis.app/version.json | grep -q "$(echo "$GITHUB_SHA" | cut -c1-7)" && exit 0; sleep 30; done
+          echo "::warning::Der neue Stand ist nach 30 Minuten nicht live, geprueft wird gegen den alten."
       - name: Im Simulator starten und ansehen
         working-directory: apps/${{ matrix.app }}/ios/App
         run: bash "$GITHUB_WORKSPACE/apps/probe-iphone.sh" ${{ matrix.app }} "$GITHUB_WORKSPACE/bilder"
@@ -49,7 +55,7 @@ jobs:
 
   android:
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 80
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v6
@@ -66,13 +72,19 @@ jobs:
         run: |
           (cd apps/showdown/android && bash ./gradlew --no-daemon -q assembleRelease assembleDebug)
           mkdir -p fertig && cp apps/showdown/android/app/build/outputs/apk/release/app-release.apk fertig/TCG-Showdown-Android.apk && ls -la fertig
+      # Die Apps zeigen die Live-Seite: auf main erst pruefen, wenn dieser Stand dort angekommen ist
+      - name: Auf die Seite warten
+        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+        run: |
+          for i in $(seq 1 60); do curl -fs https://thedipidis.app/version.json | grep -q "$(echo "$GITHUB_SHA" | cut -c1-7)" && exit 0; sleep 30; done
+          echo "::warning::Der neue Stand ist nach 30 Minuten nicht live, geprueft wird gegen den alten."
       - name: Emulator freischalten
         run: |
           npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright-core@1.56.1
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
       - name: Im Emulator starten und ansehen
-        uses: reactivecircus/android-emulator-runner@e93c997dcab69054e999e3924af3d21c4a736e13 # v2.9.0
+        uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2.38.0
         with:
           api-level: 34
           target: google_apis

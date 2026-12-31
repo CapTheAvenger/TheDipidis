@@ -19,6 +19,11 @@ adb('install', '-r', 'apps/showdown/android/app/build/outputs/apk/debug/app-debu
 const [geraet] = await _android.devices();
 geraet.setDefaultTimeout(60000);
 const starte = async () => { sh(`am force-stop ${ID}`); await warte(1500); sh(`am start -W -n ${ID}/.MainActivity`); const p = await (await geraet.webView({ pkg: ID })).page(); await p.waitForSelector('[data-bereich="practice"]', { timeout: 90000 }); return p; };
+sh(`am start -W -n ${ID}/.WidgetBild`); await warte(25000); bild('0-widget'); {
+  const w = sh(`run-as ${ID} cat shared_prefs/widget.xml || true`);
+  pruefe('Widget hat die Prognose geladen', w.includes('meta_prognose') && w.includes('archetyp_name'), sh('logcat -d -s Widget:W | tail -3'));
+  pruefe('Widget hat die Termine geladen', w.includes('major_termine') && w.includes('datum'));
+}
 try {
   let p = await starte();
   notiz(await p.evaluate(() => navigator.userAgent + ' Brücke ' + !!window.DipidisApp + ' Plugins ' + Object.keys(Capacitor.Plugins).join(',')));

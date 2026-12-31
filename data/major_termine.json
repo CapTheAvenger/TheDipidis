@@ -7,6 +7,7 @@
  "termine": [
   {
    "datum": "2027-01-16",
+   "bis": "2027-01-17",
    "ort": "Atlanta",
    "art": "Regional",
    "land": "US",
@@ -14,6 +15,7 @@
   },
   {
    "datum": "2027-01-16",
+   "bis": "2027-01-17",
    "ort": "Sydney",
    "art": "Regional",
    "land": "AU",
@@ -21,6 +23,7 @@
   },
   {
    "datum": "2027-01-23",
+   "bis": "2027-01-24",
    "ort": "Mérida",
    "art": "Regional",
    "land": "MX",
@@ -28,6 +31,7 @@
   },
   {
    "datum": "2027-01-30",
+   "bis": "2027-01-31",
    "ort": "Auckland",
    "art": "Special Event",
    "land": "NZ",
@@ -35,6 +39,7 @@
   },
   {
    "datum": "2027-01-30",
+   "bis": "2027-01-31",
    "ort": "Birmingham",
    "art": "Regional",
    "land": "GB",
@@ -42,6 +47,7 @@
   },
   {
    "datum": "2027-02-06",
+   "bis": "2027-02-07",
    "ort": "Seattle",
    "art": "Regional",
    "land": "US",
@@ -49,6 +55,7 @@
   },
   {
    "datum": "2027-02-19",
+   "bis": "2027-02-21",
    "ort": "London",
    "art": "EUIC",
    "land": "GB",
@@ -56,6 +63,7 @@
   },
   {
    "datum": "2027-02-27",
+   "bis": "2027-02-28",
    "ort": "Johannesburg",
    "art": "Special Event",
    "land": "ZA",
@@ -63,6 +71,7 @@
   },
   {
    "datum": "2027-02-27",
+   "bis": "2027-02-28",
    "ort": "San Antonio",
    "art": "Regional",
    "land": "US",
@@ -70,6 +79,7 @@
   },
   {
    "datum": "2027-02-27",
+   "bis": "2027-02-28",
    "ort": "Santiago",
    "art": "Regional",
    "land": "CL",
@@ -77,6 +87,7 @@
   },
   {
    "datum": "2027-03-06",
+   "bis": "2027-03-07",
    "ort": "Rio de Janeiro",
    "art": "Regional",
    "land": "BR",
@@ -84,6 +95,7 @@
   },
   {
    "datum": "2027-04-03",
+   "bis": "2027-04-04",
    "ort": "Toronto",
    "art": "Regional",
    "land": "CA",
@@ -91,6 +103,7 @@
   },
   {
    "datum": "2027-04-10",
+   "bis": "2027-04-11",
    "ort": "Lisbon",
    "art": "Special Event",
    "land": "PT",
@@ -98,6 +111,7 @@
   },
   {
    "datum": "2027-04-10",
+   "bis": "2027-04-11",
    "ort": "Monterrey",
    "art": "Regional",
    "land": "MX",
@@ -105,6 +119,7 @@
   },
   {
    "datum": "2027-04-17",
+   "bis": "2027-04-18",
    "ort": "Milwaukee",
    "art": "Regional",
    "land": "US",
@@ -112,6 +127,7 @@
   },
   {
    "datum": "2027-04-24",
+   "bis": "2027-04-25",
    "ort": "Lima",
    "art": "Special Event",
    "land": "PE",
@@ -119,6 +135,7 @@
   },
   {
    "datum": "2027-05-08",
+   "bis": "2027-05-09",
    "ort": "Porto Alegre",
    "art": "Regional",
    "land": "BR",
@@ -126,6 +143,7 @@
   },
   {
    "datum": "2027-05-08",
+   "bis": "2027-05-09",
    "ort": "Prague",
    "art": "Regional",
    "land": "CZ",
@@ -133,6 +151,7 @@
   },
   {
    "datum": "2027-05-22",
+   "bis": "2027-05-23",
    "ort": "Utrecht",
    "art": "Regional",
    "land": "NL",
@@ -140,6 +159,7 @@
   },
   {
    "datum": "2027-05-29",
+   "bis": "2027-05-30",
    "ort": "Melbourne",
    "art": "Regional",
    "land": "AU",
@@ -147,6 +167,7 @@
   },
   {
    "datum": "2027-05-29",
+   "bis": "2027-05-30",
    "ort": "San Diego",
    "art": "Regional",
    "land": "US",
@@ -154,6 +175,7 @@
   },
   {
    "datum": "2027-06-05",
+   "bis": "2027-06-06",
    "ort": "Bologna",
    "art": "Special Event",
    "land": "IT",
@@ -161,6 +183,7 @@
   },
   {
    "datum": "2027-06-18",
+   "bis": "2027-06-20",
    "ort": "Chicago",
    "art": "NAIC",
    "land": "US",

@@ -27,6 +27,7 @@ jobs:
         with: { node-version: '22' }
       - name: Projekt erzeugen
         run: |
+          ruby -e 'require "xcodeproj"' 2>/dev/null || sudo gem install xcodeproj -v 1.27.0 --no-document
           (cd apps/${{ matrix.app }} && npm ci --no-audit --no-fund)
           node apps/bauen.mjs ${{ matrix.app }} ios
       - name: Fuer das iPhone bauen
@@ -38,6 +39,7 @@ jobs:
           cp -R "$RUNNER_TEMP/dd/Build/Products/Release-iphoneos/App.app" "$RUNNER_TEMP/Payload/"
           (cd "$RUNNER_TEMP" && zip -qry "$GITHUB_WORKSPACE/fertig/${{ matrix.app == 'dipidis' && 'TheDipidis' || 'TCG-Showdown' }}-iPhone.ipa" Payload)
           ls -la "$GITHUB_WORKSPACE/fertig"
+          if [ "${{ matrix.app }}" = dipidis ]; then unzip -l "$GITHUB_WORKSPACE/fertig/TheDipidis-iPhone.ipa" | grep -q 'PlugIns/DipidisWidget.appex/' || { echo "::error::Das Widget fehlt in der IPA"; exit 1; }; fi
       # Die Apps zeigen die Live-Seite: auf main erst pruefen, wenn dieser Stand dort angekommen ist
       - name: Auf die Seite warten
         if: github.ref == 'refs/heads/main' && github.event_name == 'push'

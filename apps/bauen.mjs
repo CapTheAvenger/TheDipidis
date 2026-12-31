@@ -15,7 +15,7 @@ export const APPS = {
   dipidis: {
     schema: 'thedipidis', andere: 'tcgshowdown', andereId: 'app.thedipidis.showdown',
     kurz: [['Meta', '/#current-meta'], ['Meine Decks', '/#decks'], ['Battle Journal', '/#journal'], ['Meta Call', '/#meta-call']],
-    ios: { NSPhotoLibraryAddUsageDescription: 'Damit du Deckbilder in deinen Fotos sichern kannst.', NSCameraUsageDescription: 'Damit du Bilder direkt aufnehmen kannst.', NSPhotoLibraryUsageDescription: 'Damit du Bilder auswählen kannst.' },
+    ios: { NSPhotoLibraryAddUsageDescription: 'Damit du Deckbilder in deinen Fotos sichern kannst.', NSCameraUsageDescription: 'Damit du Karten scannen und Bilder direkt aufnehmen kannst.', NSPhotoLibraryUsageDescription: 'Damit du Bilder auswählen kannst.' },
   },
   showdown: {
     schema: 'tcgshowdown', andere: 'thedipidis', andereId: 'app.thedipidis.dipidis',
@@ -55,7 +55,17 @@ if (plattform === 'ios') {
     ['<key>CFBundleDevelopmentRegion</key>\n\t<string>en</string>', '<key>CFBundleDevelopmentRegion</key>\n\t<string>de</string>'],
     ['<string>armv7</string>', '<string>arm64</string>']]);
   const delegate = join(ORDNER, 'ios/App/App/AppDelegate.swift');
-  writeFileSync(delegate, readFileSync(delegate, 'utf8').replace('import Capacitor', 'import Capacitor\nimport ReplayKit\nimport WebKit') + readFileSync(join(HIER, 'nativ/AppViewController.swift'), 'utf8'));
+  writeFileSync(delegate, readFileSync(delegate, 'utf8').replace('import Capacitor', 'import AVFoundation\nimport Capacitor\nimport ReplayKit\nimport SwiftUI\nimport Vision\nimport VisionKit\nimport WebKit')
+    + readFileSync(join(HIER, 'nativ/AppViewController.swift'), 'utf8').replace('// @dipidis', app === 'dipidis' ? 'bridge?.registerPluginInstance(KartenScanPlugin())' : '').replace('// @widgetbild', app === 'dipidis' ? readFileSync(join(HIER, 'nativ/Widgetbild.swift'), 'utf8').trim() : '')
+    + (app === 'dipidis' ? readFileSync(join(HIER, 'nativ/KartenScan.swift'), 'utf8') : ''));
+  if (app === 'dipidis') {
+    // Startbildschirm-Widget (TS-53) als eigenes Ziel; belegt bei Sideloadly eine zweite App-Kennung
+    const w = join(ORDNER, 'ios/App/DipidisWidget');
+    mkdirSync(w, { recursive: true });
+    for (const n of ['Widget.swift', 'WidgetStart.swift']) cpSync(join(HIER, 'nativ', n), join(w, n));
+    cpSync(join(HIER, 'nativ/Widget-Info.plist'), join(w, 'Info.plist'));
+    execFileSync('ruby', [join(HIER, 'nativ/widget-ziel.rb'), join(ORDNER, 'ios/App/App.xcodeproj'), 'app.thedipidis.dipidis.widget'], { stdio: 'inherit' });
+  }
   // Kurzbefehle auf dem Symbol: als Link an dieselbe Stelle geben, die auch Links aus der anderen App annimmt.
   aendere('ios/App/App/SceneDelegate.swift', [
     ['window?.rootViewController = CAPBridgeViewController()', 'window?.rootViewController = RahmenViewController()'],
@@ -89,10 +99,17 @@ if (plattform === 'ios') {
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
     <queries><package android:name="${A.andereId}" /><intent><action android:name="android.intent.action.VIEW" /><data android:scheme="${A.andere}" /></intent></queries>`],
     ['android:allowBackup="true"', 'android:allowBackup="false"'],
-    ['\n        <provider', '\n        <service android:name=".AufnahmeDienst" android:foregroundServiceType="mediaProjection" android:exported="false" />\n\n        <provider']]);
-  for (const n of ['MainActivity', 'AufnahmePlugin', 'AufnahmeDienst']) writeFileSync(join(ORDNER, main, `java/app/thedipidis/${app}/${n}.java`), `package app.thedipidis.${app};\n\n${readFileSync(join(HIER, `nativ/${n}.java`), 'utf8')}`);
+    ['\n        <provider', '\n        <service android:name=".AufnahmeDienst" android:foregroundServiceType="mediaProjection" android:exported="false" />\n        <receiver android:name=".WidgetAnbieter" android:exported="false"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_info" /></receiver>\n\n        <provider']]);
+  for (const n of ['MainActivity', 'AufnahmePlugin', 'AufnahmeDienst', 'WidgetAnbieter']) writeFileSync(join(ORDNER, main, `java/app/thedipidis/${app}/${n}.java`), `package app.thedipidis.${app};\n\n${readFileSync(join(HIER, `nativ/${n}.java`), 'utf8')}`);
   const res = join(ORDNER, main, 'res');
   mkdirSync(join(res, 'xml'), { recursive: true });
+  // Startbildschirm-Widget (TS-53) und sein Prüfbild, das nur im Prüfbau steckt
+  mkdirSync(join(res, 'layout'), { recursive: true }); cpSync(join(HIER, 'nativ/widget.xml'), join(res, 'layout/widget.xml'));
+  writeFileSync(join(res, 'drawable/widget_grund.xml'), '<shape xmlns:android="http://schemas.android.com/apk/res/android"><solid android:color="#14142b" /><corners android:radius="20dp" /></shape>\n');
+  writeFileSync(join(res, 'xml/widget_info.xml'), '<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android" android:minWidth="250dp" android:minHeight="110dp" android:targetCellWidth="4" android:targetCellHeight="2" android:resizeMode="horizontal|vertical" android:updatePeriodMillis="21600000" android:initialLayout="@layout/widget" android:previewLayout="@layout/widget" android:widgetCategory="home_screen" />\n');
+  const pruef = join(ORDNER, 'android/app/src/debug'); mkdirSync(join(pruef, `java/app/thedipidis/${app}`), { recursive: true });
+  writeFileSync(join(pruef, `java/app/thedipidis/${app}/WidgetBild.java`), `package app.thedipidis.${app};\n\n${readFileSync(join(HIER, 'nativ/WidgetBild.java'), 'utf8')}`);
+  writeFileSync(join(pruef, 'AndroidManifest.xml'), '<manifest xmlns:android="http://schemas.android.com/apk/res/android"><application><activity android:name=".WidgetBild" android:exported="true" android:theme="@android:style/Theme.NoTitleBar.Fullscreen" /></application></manifest>\n');
   writeFileSync(join(res, 'xml/kurzbefehle.xml'), `<?xml version="1.0" encoding="utf-8"?>
 <shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
 ${A.kurz.map(([, p], i) => `  <shortcut android:shortcutId="k${i}" android:enabled="true" android:icon="@mipmap/ic_launcher" android:shortcutShortLabel="@string/kurz_${i}"><intent android:action="android.intent.action.VIEW" android:targetPackage="app.thedipidis.${app}" android:targetClass="app.thedipidis.${app}.MainActivity" android:data="${xml(link(p))}" /></shortcut>`).join('\n')}

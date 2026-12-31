@@ -9,6 +9,7 @@
   "ios": { "limitsNavigationsToAppBoundDomains": true, "contentInset": "never" },
   "plugins": {
     "SplashScreen": { "launchAutoHide": true, "launchShowDuration": 6000, "launchFadeOutDuration": 200, "backgroundColor": "#14142b", "showSpinner": false },
-    "StatusBar": { "style": "DARK" }
+    "StatusBar": { "style": "DARK", "backgroundColor": "#14142b", "overlaysWebView": false },
+    "SystemBars": { "style": "DARK" }
   }
 }

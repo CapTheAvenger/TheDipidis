@@ -11,11 +11,11 @@ const srv = http.createServer((q, r) => {
   if (art === 'haengt') return; // Funkloch: verbunden, aber es kommt nichts
   const neu = art !== 'alt';
   // Die neue Fassung heisst nur anders: Dateien tragen -NEU im Namen
-  let f = path.join(W, p.replace('-NEU.js', '.js'));
+  let f = path.join(W, p.replace(/-NEU\.js$/, '.js'));
   if (art === 'reisst' && /\/assets\/|dateien\.json/.test(p)) { q.socket.destroy(); return; }
   if (!f.startsWith(W) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { r.writeHead(404); return r.end(); }
   let t = fs.readFileSync(f);
-  if (neu && /showdown\/(index\.html|dateien\.json|assets\/.*\.js)$/.test(p)) t = String(t).replace(new RegExp(/assets\/(index-[^"']+)\.js/.exec(fs.readFileSync(path.join(W, 'showdown/index.html'), 'utf8'))[1], 'g'), (x) => x + '-NEU');
+  if (neu && /showdown\/(index\.html|dateien\.json|assets\/.*\.js)$/.test(p)) t = String(t).replace(/([\w]+-[\w-]{8})\.js(?!on)/g, '$1-NEU.js');
   r.writeHead(200, { 'content-type': TYP[path.extname(f)] || 'application/octet-stream' }); r.end(t);
 });
 let fehler = 0; const pruefe = (n, ok, was = '') => { console.log(ok ? 'ok ' : 'ROT', n, was); if (!ok) fehler++; };
@@ -30,7 +30,7 @@ let fehler = 0; const pruefe = (n, ok, was = '') => { console.log(ok ? 'ok ' : '
   await c.setOffline(false); art = 'haengt'; const t = await da(); pruefe('Netz verbunden, nichts antwortet: Start in unter 15 s', t !== null && t < 15000, `${t} ms`);
   srv.closeAllConnections(); art = 'neu'; await da(); await p.waitForTimeout(500); pruefe('Netz wieder da: neue Fassung beim naechsten Start', (await da()) !== null && await fassung() === 'neu');
   await c.setOffline(true); pruefe('und startet auch ohne Netz', (await da()) !== null && await fassung() === 'neu');
-  pruefe('von der alten Fassung bleibt nichts liegen', await p.evaluate(async () => { const k = (await (await caches.open('showdown-app-2')).keys()).map((x) => x.url).filter((u) => /assets\/index-/.test(u)); return k.filter((u) => /-NEU/.test(u)).length === 1; }));
+  pruefe('von der alten Fassung bleibt nichts liegen', await p.evaluate(async () => { const k = (await (await caches.open('showdown-app-2')).keys()).map((x) => x.url).filter((u) => /assets\/.*\.js$/.test(u)); return k.length > 3 && k.every((u) => /-NEU/.test(u)); }));
   // Eine Partie ohne Netz, gegen sich selbst und gegen die CPU
   for (const [knopf, name] of [['Beide Seiten|Both sides', 'gegen sich selbst'], ['Gegen CPU|Vs CPU|Against', 'gegen die CPU']]) {
     await da(); await p.click('[data-bereich="practice"]'); await p.waitForTimeout(1200);

@@ -213,8 +213,8 @@
         const etwas = mit && Object.keys(mit).length > 0;
         const gleich = neu.pathname + neu.search === location.pathname + location.search;
         if (gleich && !etwas) { if (neu.hash) location.hash = neu.hash; return; }
-        const de = !(document.documentElement.lang || 'de').startsWith('en');
-        if (document.documentElement.hasAttribute('data-uebung-laeuft') && !window.confirm(de ? 'Partie verlassen?' : 'Leave this game?')) return;
+        // Showdown fragt nach, wenn dadurch eine Übungspartie verloren ginge, und bricht bei „Nein“ ab
+        if (!window.dispatchEvent(new CustomEvent('dipidis-verlassen', { cancelable: true }))) return;
         for (const k of Object.keys(mit || {})) localStorage.setItem(k, mit[k]);
         if (gleich) { history.replaceState(null, '', neu.href); location.reload(); } else location.href = neu.href;
     }

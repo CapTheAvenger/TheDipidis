@@ -27,6 +27,7 @@ jobs:
         with: { node-version: '22' }
       - name: Projekt erzeugen
         run: |
+          ruby -e 'require "xcodeproj"' 2>/dev/null || sudo gem install xcodeproj -v 1.27.0 --no-document
           (cd apps/${{ matrix.app }} && npm ci --no-audit --no-fund)
           node apps/bauen.mjs ${{ matrix.app }} ios
       - name: Fuer das iPhone bauen

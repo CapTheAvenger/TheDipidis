@@ -6,6 +6,7 @@ class AppViewController: CAPBridgeViewController {
     override func capacitorDidLoad() {
         bridge?.registerPluginInstance(DruckenPlugin())
         bridge?.registerPluginInstance(AufnahmePlugin())
+        // @dipidis
         // Zurückwischen vom Rand wie in Safari; im laufenden Match stört es nicht, Showdown legt dort keine Seiten an.
         webView?.allowsBackForwardNavigationGestures = Bundle.main.bundleIdentifier?.contains("dipidis.dipidis") ?? false
     }
@@ -91,6 +92,7 @@ class RahmenViewController: UIViewController {
     override var preferredStatusBarStyle: UIStatusBarStyle { .lightContent }
     override func viewDidLoad() {
         super.viewDidLoad()
+        // @widgetbild
         view.backgroundColor = UIColor(red: 20 / 255, green: 20 / 255, blue: 43 / 255, alpha: 1)
         addChild(innen)
         let v = innen.view!

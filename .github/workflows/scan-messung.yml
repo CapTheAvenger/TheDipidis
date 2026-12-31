@@ -1,0 +1,14 @@
+name: Scan messen (nur Zweig)
+on: { push: { branches: [release-3112-apps], paths: ['apps/pruef/**'] } }
+permissions: { contents: write }
+jobs:
+  messen:
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: |
+          python3 -m venv /tmp/v && /tmp/v/bin/pip install -q pillow numpy
+          /tmp/v/bin/python apps/pruef/fotos.py /tmp/fotos && swift apps/pruef/lies.swift /tmp/fotos apps/pruef/gelesen.json
+          mkdir -p apps/pruef/beispiel && cp $(ls /tmp/fotos/*.jpg | sed -n '1p;2p;150p') apps/pruef/beispiel/
+          git add apps/pruef && git -c user.name=messung -c user.email=messung@users.noreply.github.com commit -qm "Messung der Texterkennung" && git pull -q --rebase && git push -q

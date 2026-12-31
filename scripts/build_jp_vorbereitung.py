@@ -281,6 +281,9 @@ def main() -> int:
         print(f"{schreibe_namen(set_jp)} Decknamen zugeordnet")
     except (OSError, KeyError, ValueError) as e:
         print(f"::warning::jp_decknamen.json nicht erneuert ({type(e).__name__}: {e})")
+    # Kommende Majors fuer das Widget der Apps (TS-53); meldet sich selbst, haelt den Lauf nie an.
+    import major_termine
+    major_termine.main()
     return 0
 
 

@@ -13,6 +13,7 @@ xcrun simctl boot "$SIM" || true; xcrun simctl bootstatus "$SIM" -b >/dev/null
 xcrun simctl install "$SIM" "$RUNNER_TEMP/sim/Build/Products/Debug-iphonesimulator/App.app"
 bild() { xcrun simctl io "$SIM" screenshot "$AUS/$1.png" >/dev/null 2>&1; sips -Z 1300 "$AUS/$1.png" >/dev/null; }
 start() { xcrun simctl terminate "$SIM" "$ID" 2>/dev/null || true; sleep 2; xcrun simctl launch "$SIM" "$ID" -AppleLanguages "(de)" -AppleLocale de_DE "$@"; }
+if [ "$APP" = dipidis ]; then start -widgetbild 1; sleep 15; bild 0-widget; fi
 start; sleep 3; bild 1-start; sleep 40; bild 2-geladen
 if [ "$APP" = dipidis ]; then ZIEL='%2F%23meta-call'; else ZIEL='%2Fshowdown%2F%3Fziel%3Dpractice'; fi
 start -startlink "$SCHEMA://open?p=$ZIEL"; sleep 45; bild 3-link

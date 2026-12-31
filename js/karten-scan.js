@@ -22,11 +22,28 @@
             if (!jeNummer.has(nr)) jeNummer.set(nr, []);
             jeNummer.get(nr).push(k);
         }
-        return { sets, jeDruck, jeNummer };
+        return { sets, jeDruck, jeNummer, groesse: groessen(karten) };
+    }
+    /**
+     * Die Zahl hinter dem Schrägstrich („052/203“) je Set: die letzte Karte vor den geheimen Drucken. Die Datenbank führt sie
+     * nicht, sie folgt aus den Seltenheiten; wo Ultra Rares mal davor, mal dahinter zählen, gelten beide Werte.
+     */
+    const GEHEIM = /^(?:Art|Special Art|Secret|Rainbow) Rare$/;
+    function groessen(karten) {
+        const je = new Map();
+        for (const k of karten || []) if (k.set && /^\d+$/.test(k.number)) { if (!je.has(k.set)) je.set(k.set, []); je.get(k.set).push([+k.number, k.rarity || '']); }
+        const aus = new Map();
+        for (const [set, l] of je) {
+            const geheim = l.filter((x) => GEHEIM.test(x[1])).map((x) => x[0]), normal = l.filter((x) => !GEHEIM.test(x[1]) && x[1] !== 'Ultra Rare').map((x) => x[0]);
+            const w = new Set([geheim.length ? Math.min(...geheim) - 1 : Math.max(...l.map((x) => x[0]))]);
+            if (normal.length) { w.add(Math.max(...normal)); w.add(Math.max(...normal) + 1); } // + 1: eine Spezial-Energie als Ultra Rare ganz hinten
+            aus.set(set, w);
+        }
+        return aus;
     }
     /** Steht der Name der Karte (englisch oder deutsch) irgendwo im Gelesenen? */
     function nameGelesen(k, text) {
-        return [k.name_en || k.name, k.name_de].filter(Boolean).some((n) => { const w = glatt(n).replace(/ ex$/, ''); return w.length > 2 && (' ' + text + ' ').includes(' ' + w + ' '); });
+        return [k.name_en || k.name, k.name_de].filter(Boolean).some((n) => { const w = glatt(n).replace(/ (?:ex|v|vmax|vstar|gx)$/, ''); return (w.length > 2 && (' ' + text + ' ').includes(' ' + w + ' ')) || (w.length > 4 && text.replace(/ /g, '').includes(w.replace(/ /g, ''))); });
     }
 
     /**
@@ -39,7 +56,8 @@
             const k = v.jeDruck.get(set + ' ' + nr.replace(/^0+(?=\d)/, '').toUpperCase());
             if (k) treffer.set(k.set + ' ' + k.number, k);
         };
-        const nummern = [...alles.matchAll(/(?:^|[^\d/])([0-9OIl]{1,3})\s*\/\s*([0-9OIl]{2,3})(?!\d)/g)].map((m) => m[1].replace(/[Oo]/g, '0').replace(/[Il]/g, '1'));
+        const ziffern = (x) => x.replace(/[Oo]/g, '0').replace(/[Il]/g, '1');
+        const paare = [...alles.matchAll(/(?:^|[^\d/])([0-9OIl]{1,3})\s*\/\s*([0-9OIl]{2,3})/g)].map((m) => [ziffern(m[1]), ziffern(m[2])]), nummern = paare.map((x) => x[0]);
         // „TWM DE 130/167“, „SVP EN 085“, auch über zwei Zeilen: jedes Kürzel, das es gibt, mit jeder Nummer
         const kuerzel = new Set();
         for (const m of alles.toUpperCase().matchAll(new RegExp('(?:^|[^A-Z0-9])([A-Z0-9]{2,4})(?=\\s*' + SPRACHE + '\\b|\\s+[0-9O]{1,3}\\s*/)', 'g'))) for (const s of v.sets.get(grob(m[1])) || []) kuerzel.add(s);
@@ -48,12 +66,18 @@
         let liste = [...treffer.values()];
         const mitName = liste.filter((k) => nameGelesen(k, name));
         if (mitName.length === 1) return { karte: mitName[0], sicher: true };
+        // Ohne Namen zählt das Kürzel nur, wenn auch die Größe des Sets stimmt: „H1 61/146“ ist nicht HL 61
+        const passt = (k, von) => (v.groesse.get(k.set) || new Set()).has(+von);
+        liste = liste.filter((k) => !paare.length || paare.some(([, von]) => passt(k, von)));
         if (liste.length === 1) return { karte: liste[0], sicher: false };
-        // Ältere Karten tragen kein Kürzel: Nummer und Name müssen zusammen auf genau eine Karte zeigen
+        // Kürzel nicht gelesen (ältere Karten tragen keins): Nummer, Name und die Größe des Sets müssen auf genau eine Karte zeigen
         if (!liste.length) {
-            liste = nummern.flatMap((n) => v.jeNummer.get(n.replace(/^0+(?=\d)/, '')) || []).filter((k) => nameGelesen(k, name));
-            const eindeutig = [...new Map(liste.map((k) => [k.set + ' ' + k.number, k])).values()];
-            if (eindeutig.length === 1) return { karte: eindeutig[0], sicher: false };
+            const jede = (l) => { const e = [...new Map(l.filter((k) => nameGelesen(k, name)).map((k) => [k.set + ' ' + k.number, k])).values()]; return e.length === 1 ? { karte: e[0], sicher: false } : null; };
+            const mitNr = (n) => v.jeNummer.get(n.replace(/^0+(?=\d)/, '')) || [];
+            if (paare.length) return jede(paare.flatMap(([n, von]) => mitNr(n).filter((k) => passt(k, von))));
+            // Promos: Nummer allein in ihrer Zeile, das Kürzel oft verklebt („HFSVPENP“)
+            const oben = alles.toUpperCase(), promo = [...v.sets.values()].flatMap((x) => [...x]).filter((x) => /^[A-Z]{2}P$/.test(x) && oben.includes(x));
+            return jede([...alles.matchAll(/^\D{0,12}(\d{3})\D{0,3}$/gm)].flatMap((m) => mitNr(m[1])).filter((k) => promo.includes(k.set)));
         }
         return null;
     }

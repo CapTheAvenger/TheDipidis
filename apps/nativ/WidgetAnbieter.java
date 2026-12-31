@@ -42,7 +42,7 @@ public class WidgetAnbieter extends AppWidgetProvider {
                 try (InputStream e = h.getInputStream()) { for (int k; (k = e.read(b)) > 0; ) o.write(b, 0, k); }
                 String s = o.toString("UTF-8"); new JSONObject(s);
                 speicher(c).edit().putString(n, s).apply();
-            } catch (Exception x) { /* der letzte Stand bleibt */ }
+            } catch (Exception x) { android.util.Log.w("Widget", n + ": " + x); /* der letzte Stand bleibt */ }
         }
     }
 

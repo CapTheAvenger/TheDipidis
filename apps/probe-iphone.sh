@@ -14,6 +14,10 @@ xcrun simctl install "$SIM" "$RUNNER_TEMP/sim/Build/Products/Debug-iphonesimulat
 bild() { xcrun simctl io "$SIM" screenshot "$AUS/$1.png" >/dev/null 2>&1; sips -Z 1300 "$AUS/$1.png" >/dev/null; }
 start() { xcrun simctl terminate "$SIM" "$ID" 2>/dev/null || true; sleep 2; xcrun simctl launch "$SIM" "$ID" -AppleLanguages "(de)" -AppleLocale de_DE "$@"; }
 start; sleep 3; bild 1-start; sleep 40; bild 2-geladen
+if [ "$APP" = dipidis ]; then start -widgetbild 1; sleep 25; bild 0-widget
+  test -d "$RUNNER_TEMP/sim/Build/Products/Debug-iphonesimulator/App.app/PlugIns/DipidisWidget.appex" || { echo "::error::Das Widget steckt nicht in der App"; exit 1; }
+  plutil -p "$(xcrun simctl get_app_container "$SIM" "$ID" data)/Library/Preferences/$ID.plist" | grep -c widget-stand || { echo "::error::Das Widget hat keine Daten geladen"; exit 1; }
+fi
 if [ "$APP" = dipidis ]; then ZIEL='%2F%23meta-call'; else ZIEL='%2Fshowdown%2F%3Fziel%3Dpractice'; fi
 start -startlink "$SCHEMA://open?p=$ZIEL"; sleep 45; bild 3-link
 # Ohne Netz: die Namen der Server zeigen ins Leere, der Lauf selbst behaelt seine Verbindung

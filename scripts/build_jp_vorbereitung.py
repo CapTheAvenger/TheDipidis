@@ -39,9 +39,9 @@ DATA = ROOT / "data"
 ZIEL = DATA / "jp_vorbereitung.json"
 ZIEL_NAMEN = DATA / "jp_decknamen.json"
 NAMEN_SCHWELLE = 0.9      # darunter bleibt der japanische Name
-NAMEN_MIN_JP = 10         # Listen, ab denen ein Kartenbild etwas aussagt
+NAMEN_MIN_JP = 5          # Listen, ab denen ein Kartenbild etwas aussagt
 NAMEN_MIN_INTL = 5
-NAMEN_TRAEGER = 0.5       # die namensgebenden Pokemon stehen in den meisten japanischen Listen
+NEUES_SET_ANTEIL = 0.5    # so viele Listen mit einem Pokemon des neuen Sets machen daraus ein Deck vom neuen Set
 NAMEN_MIN_FORMAT = 200    # so viele Listen braucht das Format, sonst zaehlt das vorige
 MARKE_GEHT = "H"
 # Englischer Erscheinungstag, soweit angekuendigt. Fehlt ein Set, steht einfach kein Datum da.
@@ -189,7 +189,7 @@ def decks_vom_neuen_set(zeilen, set_jp, listen):
     for r in zeilen:
         if r["set_code"] == set_jp and ist_pokemon(r):
             zaehler[(r["archetype"], r["set_number"])] += zahl(r["deck_inclusion_count"])
-    return {d for (d, _), n in zaehler.items() if n >= NAMEN_TRAEGER * listen[d]}
+    return {d for (d, _), n in zaehler.items() if n >= NEUES_SET_ANTEIL * listen[d]}
 
 
 def decknamen(zeilen_jp, zeilen_intl, set_jp, seitenname=None):
@@ -202,24 +202,17 @@ def decknamen(zeilen_jp, zeilen_intl, set_jp, seitenname=None):
     jp, n_jp = kartenbilder(zeilen_jp, set_jp)
     intl, n_intl = kartenbilder(zeilen_intl)
     kandidaten = [d for d, n in n_intl.most_common(25) if n >= NAMEN_MIN_INTL]
-    worte = lambda name: set(re.findall(r"[A-Za-z\u00c0-\u024f'-]+", re.sub(r"^.*?'s ", "", name))) - {"Mega", "ex"}  # noqa: E731
-    pokemon = {r["card_name"] for r in list(zeilen_intl) + list(zeilen_jp) if ist_pokemon(r)}
     # Lebt ein Deck vom neuen Set, gibt es bei uns noch kein Gegenstueck.
     neu = decks_vom_neuen_set(zeilen_jp, set_jp, n_jp)
-
-    def traegt(d, name):
-        for w in worte(name):
-            karten = [k for k in pokemon if w in worte(k)]
-            if karten and max(jp[d].get(k, 0) for k in karten) < NAMEN_TRAEGER:
-                return False
-        return True
 
     aus = {}
     for d in sorted(jp):
         # Heisst es bei uns genauso, bleibt der Name — auch wenn ein Schwesterdeck knapp aehnlicher waere.
         if n_jp[d] < NAMEN_MIN_JP or d in kandidaten or d in neu:
             continue
-        wert, name = max(((aehnlich(jp[d], intl[k]), k) for k in kandidaten if traegt(d, k)), default=(0, ""))
+        # Der ganze Inhalt entscheidet, nicht das namensgebende Pokemon (Hausi 29.12.2026: die Solrock-Fassung
+        # ist die Hariyama-Fassung, auch wenn Hariyama nur in 46 % der Listen steht). So zaehlt auch der Post.
+        wert, name = max(((aehnlich(jp[d], intl[k]), k) for k in kandidaten), default=(0, ""))
         name = (seitenname or {}).get(name, name)
         if wert >= NAMEN_SCHWELLE and name != d:
             aus[d] = {"name": name, "aehnlich": round(wert, 3)}

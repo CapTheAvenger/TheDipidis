@@ -59,9 +59,22 @@
         Object.defineProperty(navigator, 'canShare', { configurable: true, value: () => true });
         Object.defineProperty(navigator, 'share', { configurable: true, value: teilen });
     } catch (_) { /* bleibt */ }
+    // blob:-Adressen darf die Seite wegen ihrer Sicherheitsregel (CSP) nicht abrufen: die letzten Dateien hier merken.
+    const erzeugt = new Map(), erzeuge = URL.createObjectURL;
+    URL.createObjectURL = function (o) {
+        const u = erzeuge.call(URL, o);
+        if (o instanceof Blob) { erzeugt.set(u, o); if (erzeugt.size > 12) erzeugt.delete(erzeugt.keys().next().value); }
+        return u;
+    };
+    async function holeDatei(adresse) {
+        if (erzeugt.has(adresse)) return erzeugt.get(adresse);
+        const d = /^data:([^;,]*)(;base64)?,(.*)$/s.exec(adresse);
+        if (d) return new Blob([d[2] ? Uint8Array.from(atob(d[3]), (c) => c.charCodeAt(0)) : decodeURIComponent(d[3])], { type: d[1] });
+        return (await fetch(adresse)).blob();
+    }
     async function lade(a) {
         try {
-            const blob = await (await fetch(a.href)).blob();
+            const blob = await holeDatei(a.href);
             await teileDateien([new File([blob], a.download || 'datei', { type: blob.type })], {});
         } catch (e) { if (e.name !== 'AbortError') meldung('Die Datei ließ sich nicht teilen.', 'The file could not be shared.'); }
     }
@@ -188,8 +201,7 @@
         } catch (_) { /* ohne Übergabe */ }
         const hier = location.pathname + location.search;
         if (neu.pathname + neu.search === hier && !u.searchParams.get('u')) { if (neu.hash) location.hash = neu.hash; return; }
-        location.href = neu.href;
-        if (neu.pathname + neu.search === hier) location.reload();
+        if (neu.pathname + neu.search === hier) { history.replaceState(null, '', neu.href); location.reload(); } else location.href = neu.href;
     }
     if (P.App) {
         P.App.addListener('appUrlOpen', (d) => kommtAn(d.url));

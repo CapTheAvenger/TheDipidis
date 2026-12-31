@@ -319,7 +319,8 @@ jobs:
           cp robots.txt _site/
           cp sitemap.xml _site/
           # Anmeldeseite der Apps (apps/, js/app-login.js)
-          cp app-login.html _site/
+          cp app-login.html apps.html _site/
+          cp -r .well-known _site/.well-known   # Android: Einladungslinks oeffnen die App
           # IMPRESSUM UND DATENSCHUTZERKLAERUNG — MIT RIEGEL.
           #
           # Pflicht nach § 5 DDG und DSGVO Art. 13, sobald Konten
@@ -631,6 +632,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
+          include-hidden-files: true   # .well-known (Android-Links)
           path: _site
 
   deploy:

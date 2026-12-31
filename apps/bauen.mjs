@@ -55,11 +55,11 @@ if (plattform === 'ios') {
     ['<key>CFBundleDevelopmentRegion</key>\n\t<string>en</string>', '<key>CFBundleDevelopmentRegion</key>\n\t<string>de</string>'],
     ['<string>armv7</string>', '<string>arm64</string>']]);
   const delegate = join(ORDNER, 'ios/App/App/AppDelegate.swift');
-  writeFileSync(delegate, readFileSync(delegate, 'utf8').replace('import Capacitor', 'import Capacitor\nimport WebKit') + readFileSync(join(HIER, 'nativ/AppViewController.swift'), 'utf8'));
+  writeFileSync(delegate, readFileSync(delegate, 'utf8').replace('import Capacitor', 'import Capacitor\nimport ReplayKit\nimport WebKit') + readFileSync(join(HIER, 'nativ/AppViewController.swift'), 'utf8'));
   // Kurzbefehle auf dem Symbol: als Link an dieselbe Stelle geben, die auch Links aus der anderen App annimmt.
   aendere('ios/App/App/SceneDelegate.swift', [
-    ['window?.rootViewController = CAPBridgeViewController()', `window?.rootViewController = ${app === 'showdown' ? 'RahmenViewController' : 'AppViewController'}()`],
-    ['willConnectTo: session, options: connectionOptions)\n', 'willConnectTo: session, options: connectionOptions)\n        oeffneKurzbefehl(connectionOptions.shortcutItem)\n'],
+    ['window?.rootViewController = CAPBridgeViewController()', 'window?.rootViewController = RahmenViewController()'],
+    ['willConnectTo: session, options: connectionOptions)\n', 'willConnectTo: session, options: connectionOptions)\n        oeffneKurzbefehl(connectionOptions.shortcutItem)\n        pruefLink()\n'],
     ['    func scene(_ scene: UIScene, continue userActivity', readFileSync(join(HIER, 'nativ/Kurzbefehle.swift'), 'utf8') + '    func scene(_ scene: UIScene, continue userActivity'],
   ]);
   cpSync(join(HIER, `symbole/${app}-1024.png`), join(ORDNER, 'ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png'));
@@ -85,8 +85,12 @@ if (plattform === 'ios') {
   aendere(`${main}/AndroidManifest.xml`, [['\n        </activity>', filter],
     ['<uses-permission android:name="android.permission.INTERNET" />', `<uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
     <queries><package android:name="${A.andereId}" /><intent><action android:name="android.intent.action.VIEW" /><data android:scheme="${A.andere}" /></intent></queries>`],
-    ['android:allowBackup="true"', 'android:allowBackup="false"']]);
+    ['android:allowBackup="true"', 'android:allowBackup="false"'],
+    ['\n        <provider', '\n        <service android:name=".AufnahmeDienst" android:foregroundServiceType="mediaProjection" android:exported="false" />\n\n        <provider']]);
+  for (const n of ['MainActivity', 'AufnahmePlugin', 'AufnahmeDienst']) writeFileSync(join(ORDNER, main, `java/app/thedipidis/${app}/${n}.java`), `package app.thedipidis.${app};\n\n${readFileSync(join(HIER, `nativ/${n}.java`), 'utf8')}`);
   const res = join(ORDNER, main, 'res');
   mkdirSync(join(res, 'xml'), { recursive: true });
   writeFileSync(join(res, 'xml/kurzbefehle.xml'), `<?xml version="1.0" encoding="utf-8"?>

@@ -19,7 +19,7 @@ describe('WZ-37: alle Ablaeufe auf ubuntu-24.04 festgelegt', () => {
     it('jeder runs-on nennt eine feste Version', () => {
         for (const f of dateien) {
             for (const m of ohneKommentare(fs.readFileSync(path.join(ordner, f), 'utf8')).matchAll(/runs-on:\s*(\S+)/g)) {
-                assert.match(m[1], /^ubuntu-\d\d\.\d\d$/, `${f}: ${m[1]}`);
+                assert.match(m[1], /^(ubuntu-\d\d\.\d\d|macos-\d\d)$/, `${f}: ${m[1]}`);
             }
         }
     });

@@ -22,8 +22,8 @@ jobs:
       matrix:
         app: [dipidis, showdown]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v6
         with: { node-version: '22' }
       - name: Projekt erzeugen
         run: |
@@ -41,9 +41,9 @@ jobs:
       - name: Im Simulator starten und ansehen
         working-directory: apps/${{ matrix.app }}/ios/App
         run: bash "$GITHUB_WORKSPACE/apps/probe-iphone.sh" ${{ matrix.app }} "$GITHUB_WORKSPACE/bilder"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with: { name: 'iphone-${{ matrix.app }}', path: fertig, if-no-files-found: error }
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with: { name: 'bilder-iphone-${{ matrix.app }}', path: bilder, if-no-files-found: ignore }
 
@@ -51,10 +51,10 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v6
         with: { node-version: '22' }
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with: { distribution: temurin, java-version: '21' }
       - name: Projekt erzeugen
         env: { APP_NUMMER: '${{ github.run_number }}' }
@@ -64,23 +64,24 @@ jobs:
           node apps/bauen.mjs showdown android
       - name: APK bauen
         run: |
-          (cd apps/showdown/android && bash ./gradlew --no-daemon -q assembleRelease)
+          (cd apps/showdown/android && bash ./gradlew --no-daemon -q assembleRelease assembleDebug)
           mkdir -p fertig && cp apps/showdown/android/app/build/outputs/apk/release/app-release.apk fertig/TCG-Showdown-Android.apk && ls -la fertig
       - name: Emulator freischalten
         run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright-core@1.56.1
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
       - name: Im Emulator starten und ansehen
-        uses: reactivecircus/android-emulator-runner@v2
+        uses: reactivecircus/android-emulator-runner@e93c997dcab69054e999e3924af3d21c4a736e13 # v2.9.0
         with:
           api-level: 34
           target: google_apis
           arch: x86_64
           profile: pixel_6
-          script: bash apps/probe-android.sh bilder
-      - uses: actions/upload-artifact@v4
+          script: node apps/probe-android.mjs bilder
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with: { name: android-showdown, path: fertig, if-no-files-found: error }
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with: { name: bilder-android, path: bilder, if-no-files-found: ignore }
 
@@ -92,7 +93,7 @@ jobs:
     timeout-minutes: 10
     permissions: { contents: write }
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with: { pattern: 'bilder-*', path: bilder }
       - env: { GH_TOKEN: '${{ github.token }}' }
         run: |
@@ -107,7 +108,7 @@ jobs:
     timeout-minutes: 10
     permissions: { contents: write }
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with: { path: alles }
       - env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
         run: |

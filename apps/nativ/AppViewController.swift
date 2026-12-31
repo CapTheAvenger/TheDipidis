@@ -5,6 +5,7 @@
 class AppViewController: CAPBridgeViewController {
     override func capacitorDidLoad() {
         bridge?.registerPluginInstance(DruckenPlugin())
+        bridge?.registerPluginInstance(AufnahmePlugin())
         // Zurückwischen vom Rand wie in Safari; im laufenden Match stört es nicht, Showdown legt dort keine Seiten an.
         webView?.allowsBackForwardNavigationGestures = Bundle.main.bundleIdentifier?.contains("dipidis.dipidis") ?? false
     }
@@ -53,8 +54,38 @@ class DruckenPlugin: CAPPlugin, CAPBridgedPlugin, WKNavigationDelegate {
     func webView(_ webView: WKWebView, didFailProvisionalNavigation navigation: WKNavigation!, withError error: Error) { fertig(error.localizedDescription) }
 }
 
-/// TCG Showdown rechnet mit der ganzen Bildhöhe: Die Seite bekommt deshalb nur die Fläche zwischen Uhr und Home-Strich.
-/// Die Hauptseite kümmert sich selbst um die Ränder und bekommt den ganzen Bildschirm.
+/// Nimmt den Bildschirm der App als Video auf (Replays, TS-52). iOS fragt dabei jedes Mal um Erlaubnis; Ton ist nicht dabei.
+@objc(AufnahmePlugin)
+class AufnahmePlugin: CAPPlugin, CAPBridgedPlugin {
+    let identifier = "AufnahmePlugin"
+    let jsName = "Aufnahme"
+    let pluginMethods: [CAPPluginMethod] = [CAPPluginMethod(name: "start", returnType: CAPPluginReturnPromise), CAPPluginMethod(name: "stopp", returnType: CAPPluginReturnPromise)]
+
+    @objc func start(_ call: CAPPluginCall) {
+        DispatchQueue.main.async {
+            let r = RPScreenRecorder.shared()
+            guard r.isAvailable, !r.isRecording else { call.reject("Aufnahme gerade nicht möglich"); return }
+            r.isMicrophoneEnabled = false
+            r.startRecording { fehler in
+                if let f = fehler { call.reject(f.localizedDescription) } else { call.resolve() }
+            }
+        }
+    }
+
+    @objc func stopp(_ call: CAPPluginCall) {
+        let name = (call.getString("name") ?? "replay").components(separatedBy: CharacterSet(charactersIn: "/\\:")).joined(separator: "-")
+        let ziel = FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask)[0].appendingPathComponent(name + ".mp4")
+        try? FileManager.default.removeItem(at: ziel)
+        DispatchQueue.main.async {
+            RPScreenRecorder.shared().stopRecording(withOutput: ziel) { fehler in
+                if let f = fehler { call.reject(f.localizedDescription) } else { call.resolve(["uri": ziel.absoluteString]) }
+            }
+        }
+    }
+}
+
+/// Die Seiten bekommen die Fläche zwischen Uhr und Home-Strich: Showdown rechnet mit der ganzen Bildhöhe, und der Kopf
+/// der Hauptseite lag sonst unter der Kamera (gesehen im Simulator, 31.12.2026).
 class RahmenViewController: UIViewController {
     private let innen = AppViewController()
     override var preferredStatusBarStyle: UIStatusBarStyle { .lightContent }

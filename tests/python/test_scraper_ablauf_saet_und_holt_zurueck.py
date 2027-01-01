@@ -177,3 +177,8 @@ def test_wer_japan_listen_holt_erneuert_auch_die_decknamen():
     assert len(holer) >= 2, "Gegenprobe: Wochenlauf und Nachzieh-Ablauf holen Japan-Listen"
     for name, t in holer.items():
         assert t.rfind("python3 scripts/build_jp_vorbereitung.py") > t.find("city_league_archetype_scraper.py"), name
+
+    nach = holer["city-league-nachziehen.yml"]
+    stellen = [nach.find(w) for w in ("name: Erzeugte Dateien zurueck nach data/", "python3 scripts/build_jp_vorbereitung.py",
+                                      "python3 scripts/build_data_stand.py", "scripts/tor_vor_dem_push.sh")]
+    assert -1 not in stellen and stellen == sorted(stellen), "erst die neuen Listen, dann die Namen, dann Datenstand und Tor"

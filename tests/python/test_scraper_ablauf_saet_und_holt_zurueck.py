@@ -162,3 +162,18 @@ def test_der_nachzieh_ablauf_saet_die_kartendatenbank():
             "%s saet %s nicht — ohne diese Datei laeuft der Scraper ins "
             "Leere oder streicht den Bestand auf die Zeilen dieses Laufs "
             "zusammen" % (name, noetig))
+
+
+def _befehle(text: str) -> str:
+    """Der Ablauf ohne Kommentarzeilen: ein erwaehnter Schritt ist kein ausgefuehrter."""
+    return "\n".join(z for z in text.splitlines() if not z.lstrip().startswith("#"))
+
+
+def test_wer_japan_listen_holt_erneuert_auch_die_decknamen():
+    # DA-109 (01.01.2027): die Seite zaehlt nach data/jp_decknamen.json zusammen; der Nachzieh-Ablauf
+    # schrieb neue Listen und liess die Namen bis zum naechsten Wochenlauf alt.
+    texte = {n: _befehle(_lies(n)) for n in _ablaeufe()}
+    holer = {n: t for n, t in texte.items() if "city_league_archetype_scraper.py" in t}
+    assert len(holer) >= 2, "Gegenprobe: Wochenlauf und Nachzieh-Ablauf holen Japan-Listen"
+    for name, t in holer.items():
+        assert t.rfind("python3 scripts/build_jp_vorbereitung.py") > t.find("city_league_archetype_scraper.py"), name

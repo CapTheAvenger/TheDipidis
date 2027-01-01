@@ -253,6 +253,16 @@ jobs:
           sys.exit(1 if fehler else 0)
           PY
 
+      # DA-109 (01.01.2027): data/jp_decknamen.json entsteht aus den Listen, die dieser Lauf gerade
+      # geschrieben hat. Ohne den Schritt zaehlt die Seite bis zum naechsten Wochenlauf nach alten Namen
+      # zusammen. Nicht blockierend wie im Wochenlauf: faellt er um, bleiben die alten Namen stehen.
+      - name: Japan-Vorbereitung und Decknamen fortschreiben
+        run: |
+          if ! python3 scripts/build_jp_vorbereitung.py; then
+            git checkout -- data/jp_vorbereitung.json data/jp_decknamen.json
+            echo "::warning::build_jp_vorbereitung.py gescheitert — es bleibt der Stand des letzten Laufs"
+          fi
+
       # Dieser Schritt DARF den Lauf rot faerben — anders als im
       # Wochenlauf, wo er einer von zwanzig ist. Hier ist die frische
       # City-League-Auswertung in der Kartenmappe der Zweck des Laufs:

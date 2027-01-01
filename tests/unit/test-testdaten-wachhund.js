@@ -390,7 +390,14 @@ const REGISTER = {
  *
  * Netto ist das eine Verbesserung: eine harte Gleichheit weniger, eine
  * begruendete Weite mehr. Die Obergrenze steigt trotzdem um eins, weil
- * der Zaehler nur die eine Richtung kennt. */
+ * der Zaehler nur die eine Richtung kennt.
+ *
+ * BERICHTIGT 01.01.2027: die 0,02 % folgten NICHT aus der Rechnung —
+ * wie weit die Mitte wandern darf, setzt die Breite des
+ * Ueberlappungsbereichs, also das Feld der Woche (Tor-Befund 01.01.:
+ * 0,025 %, voellig im Bereich). Das Band ist ersetzt durch die Bedingung
+ * selbst: jede ruhige Zeile, die den alten Nenner traegt, traegt auch den
+ * neuen. Eine Zusicherung blieb eine Zusicherung, die Obergrenze bleibt. */
 /* 04.09.2026, zweite Erhoehung des Tages: 70 -> 81. Elf Ungleichungen
  * in der neuen tests/unit/test-post-quellen.js.
  *

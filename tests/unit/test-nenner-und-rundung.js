@@ -277,21 +277,41 @@ describe('Donut: der Share steht auf dem ganzen Feld', () => {
            sich der Bereich um weniger als eine ganze Liste, kippt die
            Rundung — das ist Arithmetik, kein Fehler. Der Fehler, um den es
            geht, sah anders aus: der Nenner fiel auf 0 und der Donut verlor
-           seinen Massstab. Gemessen wird deshalb, dass er stehen bleibt,
-           mit einer Nachsicht von 0,02 % (rund acht Listen auf 40.000).
-           Beobachtet wurden 0,005 %; ein Rueckfall auf 0 sind 100 %, ein
-           verdoppelter Nenner ebenso. Die Grenze liegt also um den Faktor
-           vier ueber dem Rauschen und um Groessenordnungen unter jedem
-           echten Bruch. */
+           seinen Massstab.
+
+           WARUM KEIN PROZENTBAND MEHR (01.01.2027, Tor-Befund im Data
+           Guardian). Hier stand eine Nachsicht von 0,02 % mit der
+           Begruendung, sie "folge aus der Rechnung, nicht aus dem Feld".
+           Das stimmte nicht: wie weit die Mitte wandern darf, haengt an der
+           BREITE des Ueberlappungsbereichs, und die setzt das Feld der
+           Woche (je groesser der groesste Anteil, desto enger). Der
+           Wochenlauf vom 01.01.2027 lieferte einen Bereich von rund 35
+           Listen (40.000 bis 40.034); die fuenf driftenden Zeilen schoben
+           die Mitte von 40.017 auf 40.027 — 0,025 %, voellig innerhalb des
+           Bereichs, und trotzdem rot.
+
+           Die Bedingung, die eigentlich gemeint ist, laesst sich direkt
+           hinschreiben: JEDE nicht driftende Zeile, die den alten Nenner
+           traegt, traegt auch den neuen. Die ruhige Mehrheit bestimmt den
+           Nenner, die unruhigen Zeilen duerfen ihn nicht aus ihrem Bereich
+           ziehen. Ein Nenner von 0 oder ein verdoppelter liegt in keinem
+           Intervall und faellt damit weiterhin auf. Die halbe Liste
+           Spielraum ist die Rundung auf eine ganze Zahl in der Funktion. */
         const gedriftet = zeilen.map((z, i) => ([3, 10, 20, 40, 60].indexOf(i) >= 0
             ? { anteil: z.anteil, anzahl: z.anzahl + 1 } : z));
         const drift = fn(gedriftet);
-        assert.ok(Math.abs(drift - echt) / echt <= 0.0002,
+        const traegt = (z, n) => z.anteil > 0.005
+            && z.anzahl / ((z.anteil + 0.005) / 100) - 0.5 <= n
+            && n <= z.anzahl / ((z.anteil - 0.005) / 100) + 0.5;
+        const abtruennig = zeilen.filter((z, i) => [3, 10, 20, 40, 60].indexOf(i) < 0
+            && traegt(z, echt) && !traegt(z, drift));
+        assert.ok(abtruennig.length === 0,
             `fuenf um eine Liste driftende Zeilen bewegen den Nenner von ${echt} `
-            + `auf ${drift} (${((Math.abs(drift - echt) / echt) * 100).toFixed(4)} %) — `
-            + 'eine unruhige Quelle darf ihn nicht verschieben. '
+            + `auf ${drift}, und ${abtruennig.length} ruhige Zeile(n), die ${echt} `
+            + 'tragen, tragen ihn nicht mehr — eine unruhige Quelle darf den Nenner '
+            + 'nicht aus dem Bereich der ruhigen Mehrheit ziehen. '
             + 'Steht dort 0, ist es der Befund vom 03.09.: der Donut hat seinen '
-            + 'Massstab verloren. Eine EINZELNE Ungleichung deckt beides ab; '
+            + 'Massstab verloren. Eine EINZELNE Zusicherung deckt beides ab; '
             + 'eine zweite `drift > 0` waere nur Zierrat und wuerde die '
             + 'Obergrenze in test-testdaten-wachhund.js unnoetig heben.');
 

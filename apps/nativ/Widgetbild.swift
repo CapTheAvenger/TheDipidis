@@ -6,6 +6,7 @@
                 let h = UIHostingController(rootView: VStack(spacing: 24) {
                     WidgetAnsicht(eintrag: e, breit: false).padding(16).frame(width: 170, height: 170).background(widgetGrund).cornerRadius(22)
                     WidgetAnsicht(eintrag: e, breit: true).padding(16).frame(width: 364, height: 170).background(widgetGrund).cornerRadius(22)
+                    ScanAnsicht(rund: false).padding(16).frame(width: 170, height: 170).background(widgetGrund).cornerRadius(22)
                 }.frame(maxWidth: .infinity, maxHeight: .infinity).background(Color.gray))
                 h.modalPresentationStyle = .fullScreen
                 self.present(h, animated: false)

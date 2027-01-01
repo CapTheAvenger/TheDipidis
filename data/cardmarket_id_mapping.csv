@@ -715,7 +715,7 @@ ASR,143,658804,live-verified,Gardenia's Vigor
 ASR,144,658805,live-verified,Grant
 ASR,145,658806,unique,Gutsy Pickaxe
 ASR,146,658807,unique,Hisuian Heavy Ball
-ASR,147,700342,live-verified,Irida
+ASR,147,658808,fassung,Irida
 ASR,148,658809,live-verified,Jubilife Village
 ASR,149,658810,live-verified,Kamado
 ASR,150,658811,live-verified,Roxanne
@@ -1415,7 +1415,7 @@ BLW,23,279761,live-verified,Darumaka
 BLW,24,279762,live-verified,Darumaka
 BLW,25,279763,live-verified,Darmanitan
 BLW,26,279764,live-verified,Reshiram
-BLW,27,279766,live-verified,Oshawott
+BLW,27,279765,fassung,Oshawott
 BLW,28,279766,priced-by-date(2↔3),Oshawott
 BLW,29,279767,live-verified,Dewott
 BLW,30,279768,live-verified,Dewott
@@ -2238,7 +2238,7 @@ BUS,112,299513,live-verified,Acerola
 BUS,112a,371642,manual-pin,Acerola
 BUS,113,299514,live-verified,Bodybuilding Dumbbells
 BUS,114,299515,live-verified,Escape Rope
-BUS,115,312218,priced-by-date(3↔12),Guzma
+BUS,115,298778,fassung,Guzma
 BUS,115a,312262,priced-by-date(3↔12),Guzma
 BUS,116,299516,live-verified,Kiawe
 BUS,116a,448148,live-verified,Kiawe
@@ -2773,7 +2773,7 @@ CES,181,362174,live-verified,PokéNav
 CES,182,362175,live-verified,Rainbow Brush
 CES,183,362176,live-verified,Rainbow Energy
 CG,1,277082,unique,Banette
-CG,2,277095,priced-by-all(2↔1),Blastoise
+CG,2,277083,card-text,Blastoise
 CG,3,277084,unique,Camerupt
 CG,5,277086,unique,Dugtrio
 CG,7,277088,unique,Luvdisc
@@ -2785,7 +2785,7 @@ CG,12,277093,unique,Tauros
 CG,13,277094,unique,Wigglytuff
 CG,16,277097,live-verified,Combusken
 CG,17,277098,unique,Dusclops
-CG,19,277113,priced-by-all(2↔1),Grovyle
+CG,19,277100,card-text,Grovyle
 CG,20,277101,unique,Grumpig
 CG,21,277102,unique,Igglybuff
 CG,23,277104,unique,Loudred
@@ -3330,7 +3330,7 @@ CRE,182,567290,live-verified,Blissey V
 CRE,183,567291,live-verified,Blissey V
 CRE,184,567292,live-verified,Tornadus V
 CRE,185,567293,live-verified,Tornadus V
-CRE,186,567318,priced-by-date(3↔3),Agatha
+CRE,186,567294,fassung,Agatha
 CRE,187,567295,live-verified,Avery
 CRE,188,567296,live-verified,Brawly
 CRE,189,567297,live-verified,Caitlin
@@ -3354,7 +3354,7 @@ CRE,206,567314,live-verified,Sandaconda VMAX
 CRE,207,567315,live-verified,Galarian Slowking VMAX
 CRE,208,567316,live-verified,Metagross VMAX
 CRE,209,567317,live-verified,Tornadus VMAX
-CRE,210,567294,live-verified,Agatha
+CRE,210,567318,fassung,Agatha
 CRE,211,567319,live-verified,Avery
 CRE,212,567320,live-verified,Brawly
 CRE,213,567321,live-verified,Caitlin
@@ -3653,7 +3653,7 @@ CRZ,153,691872,live-verified,Fire Energy
 CRZ,154,691873,live-verified,Water Energy
 CRZ,155,691874,live-verified,Lightning Energy
 CRZ,156,691875,live-verified,Psychic Energy
-CRZ,157,695867,live-verified,Fighting Energy
+CRZ,157,691876,fassung,Fighting Energy
 CRZ,158,691877,live-verified,Darkness Energy
 CRZ,159,691878,live-verified,Metal Energy
 CRZ,160,691879,live-verified,Pikachu
@@ -4800,7 +4800,7 @@ DRX,125,280564,unique,Serperior
 DRX,126,280565,unique,Reuniclus
 DRX,127,280566,unique,Krookodile
 DRX,128,280567,unique,Rayquaza
-DS,19,276877,priced-by-all(2↔1),Azumarill
+DS,19,276782,fassung,Azumarill
 DS,20,276783,unique,Azurill
 DS,21,276784,unique,Holon's Electrode
 DS,22,276785,unique,Holon's Magneton
@@ -4813,12 +4813,12 @@ DS,31,276794,unique,Sunny Castform
 DS,32,276795,unique,Swellow
 DS,33,276796,unique,Weezing
 DS,34,276797,unique,Castform
-DS,35,276825,priced-by-date(10↔10),Ditto
-DS,36,276824,priced-by-date(10↔10),Ditto
-DS,37,276801,priced-by-date(10↔10),Ditto
-DS,38,276827,priced-by-date(10↔10),Ditto
-DS,39,276798,priced-by-date(10↔10),Ditto
-DS,40,276800,priced-by-date(10↔10),Ditto
+DS,35,276798,fassung,Ditto
+DS,36,276799,fassung,Ditto
+DS,37,276800,fassung,Ditto
+DS,38,276801,fassung,Ditto
+DS,39,276802,fassung,Ditto
+DS,40,276803,fassung,Ditto
 DS,43,276806,unique,Golbat
 DS,44,276807,unique,Hariyama
 DS,45,276808,unique,Illumise
@@ -4830,12 +4830,12 @@ DS,52,276815,unique,Rapidash
 DS,55,276818,unique,Skarmory
 DS,56,276819,unique,Volbeat
 DS,60,276823,unique,Cubone
-DS,61,276826,priced-by-date(10↔10),Ditto
-DS,62,276803,priced-by-date(10↔10),Ditto
-DS,63,276802,priced-by-date(10↔10),Ditto
-DS,64,276799,priced-by-date(10↔10),Ditto
+DS,61,276824,fassung,Ditto
+DS,62,276825,fassung,Ditto
+DS,63,276826,fassung,Ditto
+DS,64,276827,fassung,Ditto
 DS,67,276830,unique,Drowzee
-DS,68,276832,live-verified,Eevee
+DS,68,276831,card-text,Eevee
 DS,70,276833,unique,Holon's Magnemite
 DS,71,276834,unique,Holon's Voltorb
 DS,72,276835,unique,Koffing
@@ -4891,9 +4891,9 @@ DX,12,276415,unique,Mightyena
 DX,13,276416,unique,Ninjask
 DX,14,276417,unique,Shedinja
 DX,15,276418,unique,Slaking
-DX,16,276421,live-verified,Deoxys
-DX,17,276420,live-verified,Deoxys
-DX,18,276420,priced-by-date(3↔5),Deoxys
+DX,16,276419,fassung,Deoxys
+DX,17,276419,fassung,Deoxys
+DX,18,276419,fassung,Deoxys
 DX,19,276422,live-verified,Ludicolo
 DX,20,276423,live-verified,Magcargo
 DX,21,276424,unique,Pelipper
@@ -4973,8 +4973,8 @@ DX,94,276497,unique,Heal Energy
 DX,95,276498,unique,Scramble Energy
 DX,96,276499,unique,Crobat ex
 DX,97,276500,live-verified,Deoxys ex
-DX,98,276502,live-verified,Deoxys ex
-DX,99,276501,priced-by-date(3↔3),Deoxys ex
+DX,98,276501,fassung,Deoxys ex
+DX,99,276502,fassung,Deoxys ex
 DX,100,276503,unique,Hariyama ex
 DX,101,276504,unique,Manectric ex
 DX,102,276505,unique,Rayquaza ex
@@ -5995,7 +5995,7 @@ EVS,197,574255,live-verified,Duraludon V
 EVS,198,574256,live-verified,Duraludon V
 EVS,199,574257,live-verified,Aroma Lady
 EVS,200,574258,live-verified,Copycat
-EVS,201,574281,priced-by-date(3↔3),Gordie
+EVS,201,574259,fassung,Gordie
 EVS,202,574260,live-verified,Raihan
 EVS,203,574261,live-verified,Zinnia's Resolve
 EVS,204,574262,live-verified,Leafeon VMAX
@@ -6017,7 +6017,7 @@ EVS,219,574277,live-verified,Duraludon VMAX
 EVS,220,574278,live-verified,Duraludon VMAX
 EVS,221,574279,live-verified,Aroma Lady
 EVS,222,574280,live-verified,Copycat
-EVS,223,574259,priced-by-date(3↔3),Gordie
+EVS,223,574281,fassung,Gordie
 EVS,224,574282,live-verified,Raihan
 EVS,225,574283,live-verified,Zinnia's Resolve
 EVS,226,574284,unique,Froslass
@@ -7510,7 +7510,7 @@ HL,99,276173,unique,Registeel ex
 HL,100,276174,unique,Vileplume ex
 HL,101,276175,unique,Wigglytuff ex
 HL,102,276176,unique,Groudon
-HP,15,277021,priced-by-all(2↔1),Raichu
+HP,15,276985,card-text,Raichu
 HP,18,276988,unique,Absol
 HP,20,276990,unique,Blaziken
 HP,23,276993,unique,Mawile
@@ -8904,22 +8904,22 @@ MD,97,278146,unique,Garchomp LV.X
 MD,98,278147,unique,Glaceon LV.X
 MD,99,278148,unique,Leafeon LV.X
 MD,100,278149,unique,Porygon-Z LV.X
-MEE,1,609088,live-verified,Grass Energy
-MEE,2,609089,live-verified,Fire Energy
-MEE,3,609090,live-verified,Water Energy
-MEE,4,609091,live-verified,Lightning Energy
-MEE,5,439948,live-verified,Psychic Energy
-MEE,6,609092,live-verified,Fighting Energy
-MEE,7,609094,live-verified,Darkness Energy
-MEE,8,439943,live-verified,Metal Energy
-MEE,9,903138,priced-by-date(2↔10),Grass Energy
-MEE,10,903142,priced-by-date(2↔10),Fire Energy
-MEE,11,903150,priced-by-date(2↔10),Water Energy
-MEE,12,903153,priced-by-date(2↔10),Lightning Energy
-MEE,13,370183,live-verified,Psychic Energy
-MEE,14,903165,priced-by-date(2↔10),Fighting Energy
-MEE,15,903167,priced-by-date(2↔8),Darkness Energy
-MEE,16,903170,priced-by-date(2↔8),Metal Energy
+MEE,1,851008,fassung,Grass Energy
+MEE,2,851009,fassung,Fire Energy
+MEE,3,851010,fassung,Water Energy
+MEE,4,851011,fassung,Lightning Energy
+MEE,5,851012,fassung,Psychic Energy
+MEE,6,851013,fassung,Fighting Energy
+MEE,7,851014,fassung,Darkness Energy
+MEE,8,851015,fassung,Metal Energy
+MEE,9,909307,fassung,Grass Energy
+MEE,10,909308,fassung,Fire Energy
+MEE,11,909310,fassung,Water Energy
+MEE,12,909312,fassung,Lightning Energy
+MEE,13,909313,fassung,Psychic Energy
+MEE,14,909314,fassung,Fighting Energy
+MEE,15,909315,fassung,Darkness Energy
+MEE,16,909316,fassung,Metal Energy
 MEG,1,851072,live-verified,Bulbasaur
 MEG,2,851073,live-verified,Ivysaur
 MEG,3,851074,live-verified,Mega Venusaur ex
@@ -9153,7 +9153,7 @@ MEP,42,875191,unique,Piplup
 MEP,43,875192,unique,Rowlet
 MEP,44,875193,unique,Litten
 MEP,45,875194,unique,Popplio
-MEP,46,886615,live-verified,Chikorita
+MEP,46,879255,fassung,Chikorita
 MEP,47,886616,unique,Cyndaquil
 MEP,48,886617,unique,Totodile
 MEP,49,886618,unique,Snivy
@@ -9188,7 +9188,7 @@ MEP,77,884758,live-verified,Goodra
 MEP,78,888609,unique,Toxel
 MEP,79,888607,unique,Charmeleon
 MEP,80,888506,live-verified,Fennekin
-MEP,81,885517,live-verified,Mega Greninja ex
+MEP,81,885516,fassung,Mega Greninja ex
 MEP,82,894261,manual-pin,Miraidon
 MEP,83,894262,manual-pin,Slowbro
 MEP,84,894263,manual-pin,Dhelmise
@@ -9224,7 +9224,7 @@ MEP,114,921293,live-verified,Kommo-o
 MEP,115,923521,unique,Spritzee
 MEP,116,923539,unique,Seel
 MEP,117,922655,live-verified,Kyogre
-MEP,120,914431,priced-by-all(2↔3),Celebratory Fanfare
+MEP,120,903004,fassung,Celebratory Fanfare
 MEW,1,733596,live-verified,Bulbasaur
 MEW,2,733597,live-verified,Ivysaur
 MEW,3,733598,live-verified,Venusaur ex
@@ -9285,8 +9285,8 @@ MEW,59,733654,unique,Arcanine
 MEW,60,733655,unique,Poliwag
 MEW,61,733656,live-verified,Poliwhirl
 MEW,62,733657,unique,Poliwrath
-MEW,63,720396,live-verified,Abra
-MEW,64,720397,live-verified,Kadabra
+MEW,63,733658,fassung,Abra
+MEW,64,733659,fassung,Kadabra
 MEW,65,733660,live-verified,Alakazam ex
 MEW,66,733661,unique,Machop
 MEW,67,733662,live-verified,Machoke
@@ -9415,7 +9415,7 @@ MEW,189,733784,live-verified,Golem ex
 MEW,190,733785,live-verified,Kangaskhan ex
 MEW,191,733786,live-verified,Jynx ex
 MEW,192,733787,live-verified,Zapdos ex
-MEW,193,733800,priced-by-date(3↔5),Mew ex
+MEW,193,733788,fassung,Mew ex
 MEW,194,733789,live-verified,Bill's Transfer
 MEW,195,733790,live-verified,Daisy's Help
 MEW,196,733791,live-verified,Erika's Invitation
@@ -9427,7 +9427,7 @@ MEW,201,733796,live-verified,Alakazam ex
 MEW,202,733797,live-verified,Zapdos ex
 MEW,203,733798,live-verified,Erika's Invitation
 MEW,204,733799,live-verified,Giovanni's Charisma
-MEW,205,733788,priced-by-date(3↔5),Mew ex
+MEW,205,720951,fassung,Mew ex
 MEW,206,733801,unique,Switch
 MT,109,277738,unique,Bebe's Search
 MT,110,277739,unique,Dusk Ball
@@ -9816,7 +9816,7 @@ NP,31,275504,unique,Moltres ex
 NP,32,275505,unique,Articuno ex
 NP,33,275506,unique,Zapdos ex
 NP,34,275507,unique,Typhlosion
-NP,35,275485,priced-by-all(2↔2),Pikachu
+NP,35,275508,card-text,Pikachu
 NP,36,275509,live-verified,Tropical Tidal Wave
 NP,37,275510,live-verified,Kyogre ex
 NP,38,275511,live-verified,Groudon ex
@@ -9835,8 +9835,8 @@ NVI,10,280133,unique,Amoonguss
 NVI,11,280134,live-verified,Shelmet
 NVI,12,280135,live-verified,Accelgor
 NVI,13,280136,live-verified,Virizion
-NVI,14,363652,live-verified,Victini
-NVI,15,280137,live-verified,Victini
+NVI,14,280137,fassung,Victini
+NVI,15,280138,fassung,Victini
 NVI,16,280139,unique,Pansear
 NVI,17,280140,unique,Simisear
 NVI,18,280141,unique,Heatmor
@@ -10076,7 +10076,7 @@ OBF,58,725138,unique,Wiglett
 OBF,59,725139,unique,Wugtrio
 OBF,60,725140,live-verified,Finizen
 OBF,61,725141,live-verified,Finizen
-OBF,62,727118,live-verified,Palafin
+OBF,62,725142,fassung,Palafin
 OBF,63,725143,unique,Magnemite
 OBF,64,725144,unique,Magneton
 OBF,65,725145,unique,Magnezone
@@ -10099,7 +10099,7 @@ OBF,81,725161,unique,Clefairy
 OBF,82,725162,unique,Clefable ex
 OBF,83,725163,unique,Togepi
 OBF,84,725164,unique,Togetic
-OBF,85,727120,live-verified,Togekiss
+OBF,85,725165,fassung,Togekiss
 OBF,86,725166,live-verified,Espeon
 OBF,87,725167,unique,Snubbull
 OBF,88,725168,unique,Granbull
@@ -10437,7 +10437,7 @@ PAF,116,751655,unique,Slowpoke
 PAF,117,751656,unique,Slowbro
 PAF,118,751657,unique,Staryu
 PAF,119,751658,unique,Starmie
-PAF,120,751711,priced-by-date(3↔3),Paldean Tauros
+PAF,120,751659,fassung,Paldean Tauros
 PAF,121,751660,unique,Wiglett
 PAF,122,751661,live-verified,Wugtrio
 PAF,123,751662,unique,Finizen
@@ -10489,7 +10489,7 @@ PAF,168,751707,live-verified,Houndstone
 PAF,169,751708,live-verified,Mankey
 PAF,170,751709,live-verified,Primeape
 PAF,171,751710,live-verified,Annihilape
-PAF,172,751659,priced-by-date(3↔3),Paldean Tauros
+PAF,172,751711,fassung,Paldean Tauros
 PAF,173,751712,unique,Riolu
 PAF,174,751713,unique,Lucario
 PAF,175,751714,unique,Hawlucha
@@ -10575,7 +10575,7 @@ PAL,9,715481,unique,Vespiquen
 PAL,10,715482,unique,Snover
 PAL,11,715483,unique,Abomasnow
 PAL,12,715484,live-verified,Sprigatito
-PAL,13,715486,live-verified,Sprigatito
+PAL,13,715485,fassung,Sprigatito
 PAL,14,715487,live-verified,Floragato
 PAL,15,715488,live-verified,Meowscarada ex
 PAL,16,715489,live-verified,Tarountula
@@ -10612,15 +10612,15 @@ PAL,46,715520,live-verified,Delibird
 PAL,47,715521,unique,Luvdisc
 PAL,48,715522,live-verified,Eiscue
 PAL,49,715523,live-verified,Quaxly
-PAL,50,715525,live-verified,Quaxly
+PAL,50,715524,fassung,Quaxly
 PAL,51,715526,live-verified,Quaxwell
 PAL,52,715527,live-verified,Quaquaval ex
 PAL,53,715528,live-verified,Cetoddle
 PAL,54,715529,live-verified,Cetoddle
 PAL,55,715530,unique,Cetitan
 PAL,56,715531,unique,Veluza
-PAL,57,715533,live-verified,Frigibax
-PAL,58,785461,priced-by-all(3↔4),Frigibax
+PAL,57,715532,fassung,Frigibax
+PAL,58,715533,fassung,Frigibax
 PAL,59,715534,live-verified,Arctibax
 PAL,60,715535,live-verified,Baxcalibur
 PAL,61,715536,live-verified,Chien-Pao ex
@@ -12509,7 +12509,7 @@ RCL,58,457723,unique,Electabuzz
 RCL,59,457728,unique,Electivire
 RCL,60,457733,unique,Shinx
 RCL,61,457738,unique,Luxio
-RCL,62,701498,live-verified,Luxray
+RCL,62,457743,fassung,Luxray
 RCL,63,457748,unique,Helioptile
 RCL,64,457753,unique,Heliolisk
 RCL,65,457758,unique,Charjabug
@@ -12858,7 +12858,7 @@ ROS,107,282775,live-verified,Wally
 ROS,108,282776,live-verified,Winona
 ROS,109,282777,unique,Energy Switch
 ROS,110,282778,live-verified,VS Seeker
-RR,19,278634,unique,Flareon
+RR,19,278593,card-text,Flareon
 RR,25,278599,card-text,Hippowdon
 RR,88,278662,unique,Aaron's Collection
 RR,89,278663,live-verified,Bebe's Search
@@ -13474,24 +13474,24 @@ SHF,SV96,539868,unique,Swanna
 SHF,SV97,539873,unique,Bunnelby
 SHF,SV98,539878,unique,Oranguru
 SHF,SV99,539883,unique,Skwovet
-SI,1,571754,unique,Mew
-SI,2,571755,unique,Pidgeot
-SI,3,571756,unique,Onix
-SI,4,571757,unique,Togepi
-SI,5,571758,unique,Ivysaur
-SI,6,571759,unique,Raticate
-SI,7,571760,unique,Ledyba
-SI,8,571761,unique,Jigglypuff
-SI,9,571762,unique,Butterfree
-SI,10,571751,unique,Tentacruel
-SI,11,571752,unique,Marill
-SI,12,571753,unique,Lapras
-SI,13,571748,unique,Exeggutor
-SI,14,571749,unique,Slowking
-SI,15,571750,unique,Wartortle
-SI,16,571746,unique,Lickitung
-SI,17,571745,unique,Vileplume
-SI,18,571747,unique,Primeape
+SI,1,275631,fassung,Mew
+SI,2,275632,fassung,Pidgeot
+SI,3,275633,fassung,Onix
+SI,4,275634,fassung,Togepi
+SI,5,275635,fassung,Ivysaur
+SI,6,275636,fassung,Raticate
+SI,7,275637,fassung,Ledyba
+SI,8,275638,fassung,Jigglypuff
+SI,9,275639,fassung,Butterfree
+SI,10,275640,fassung,Tentacruel
+SI,11,275641,fassung,Marill
+SI,12,275642,fassung,Lapras
+SI,13,275643,fassung,Exeggutor
+SI,14,275644,fassung,Slowking
+SI,15,275645,fassung,Wartortle
+SI,16,275646,fassung,Lickitung
+SI,17,275647,fassung,Vileplume
+SI,18,275648,fassung,Primeape
 SIT,1,682040,unique,Venonat
 SIT,2,682041,unique,Venomoth
 SIT,3,682042,unique,Spinarak
@@ -13680,7 +13680,7 @@ SIT,185,682232,live-verified,Lugia V
 SIT,186,682234,live-verified,Lugia V
 SIT,187,682235,live-verified,Ho-Oh V
 SIT,188,682236,live-verified,Brandon
-SIT,189,682252,priced-by-date(3↔3),Candice
+SIT,189,682237,fassung,Candice
 SIT,190,682238,live-verified,Furisode Girl
 SIT,191,682239,live-verified,Gym Trainer
 SIT,192,682240,priced-by-date(3↔3),Lance
@@ -13695,7 +13695,7 @@ SIT,200,682248,live-verified,Mawile VSTAR
 SIT,201,682249,live-verified,Regidrago VSTAR
 SIT,202,682250,live-verified,Lugia VSTAR
 SIT,203,682251,live-verified,Brandon
-SIT,204,682237,priced-by-date(3↔3),Candice
+SIT,204,682252,fassung,Candice
 SIT,205,682253,live-verified,Furisode Girl
 SIT,206,682255,priced-by-date(3↔3),Lance
 SIT,207,682256,live-verified,Serena
@@ -13835,7 +13835,7 @@ SP,27,461674,unique,Noctowl
 SP,28,453308,live-verified,Duraludon
 SP,29,453313,unique,Rayquaza
 SP,30,477159,live-verified,Copperajah V
-SP,31,549431,priced-by-all(3↔4),Morpeko
+SP,31,461679,fassung,Morpeko
 SP,32,461684,live-verified,Snorlax
 SP,33,491179,unique,Zacian
 SP,34,491184,unique,Zamazenta
@@ -13865,7 +13865,7 @@ SP,57,510190,live-verified,Grimmsnarl V
 SP,58,516314,unique,Alcremie
 SP,59,516319,live-verified,Galarian Obstagoon
 SP,60,516324,live-verified,Duraludon
-SP,61,565010,priced-by-all(6↔8),Pikachu V
+SP,61,540616,fassung,Pikachu V
 SP,62,576730,live-verified,Pikachu VMAX
 SP,63,496545,card-text,Pikachu V
 SP,64,496550,live-verified,Eternatus V
@@ -13887,7 +13887,7 @@ SP,81,540631,unique,Polteageist
 SP,82,540636,unique,Bunnelby
 SP,83,530487,live-verified,Alakazam V
 SP,84,540641,live-verified,Eldegoss V
-SP,85,608110,live-verified,Boltund V
+SP,85,540646,fassung,Boltund V
 SP,86,540651,live-verified,Cramorant V
 SP,87,540656,unique,Eevee VMAX
 SP,88,546936,unique,Cherrim
@@ -13929,7 +13929,7 @@ SP,123,573858,live-verified,Galarian Articuno
 SP,124,573859,live-verified,Galarian Zapdos
 SP,125,573860,live-verified,Galarian Moltres
 SP,126,568798,unique,Galarian Slowpoke
-SP,127,557975,priced-by-all(7↔7),Eevee
+SP,127,568799,fassung,Eevee
 SP,128,568800,unique,Eiscue
 SP,129,568801,unique,Umbreon
 SP,130,572539,live-verified,Ice Rider Calyrex V
@@ -13943,14 +13943,14 @@ SP,139,576738,live-verified,Pikachu V-UNION
 SP,140,576739,card-text,Pikachu V-UNION
 SP,141,576740,card-text,Pikachu V-UNION
 SP,142,576741,card-text,Pikachu V-UNION
-SP,143,604984,priced-by-all(6↔8),Pikachu V
+SP,143,576742,fassung,Pikachu V
 SP,146,576745,unique,Poké Ball
 SP,147,576723,unique,Rayquaza V
 SP,148,576724,unique,Noivern V
 SP,149,576502,live-verified,Flareon V
 SP,150,576503,live-verified,Vaporeon V
 SP,151,576504,live-verified,Jolteon V
-SP,152,817865,live-verified,Professor's Research
+SP,152,611309,fassung,Professor's Research
 SP,153,672386,live-verified,Pikachu
 SP,154,576501,live-verified,Dragonite V
 SP,155,572155,live-verified,Greninja V-UNION
@@ -13992,8 +13992,8 @@ SP,192,606749,unique,Glaceon
 SP,194,604996,unique,Leafeon V
 SP,195,604997,live-verified,Leafeon VSTAR
 SP,196,604998,unique,Glaceon V
-SP,197,605847,live-verified,Glaceon VSTAR
-SP,198,576742,priced-by-all(6↔8),Pikachu V
+SP,197,604999,fassung,Glaceon VSTAR
+SP,198,604984,fassung,Pikachu V
 SP,199,584316,unique,Lycanroc V
 SP,200,584317,unique,Corviknight V
 SP,201,609460,unique,Espeon V
@@ -14007,14 +14007,14 @@ SP,208,611339,unique,Magnezone
 SP,209,659061,unique,Toxel
 SP,210,659062,live-verified,Oricorio
 SP,211,659063,unique,Sylveon
-SP,212,491204,priced-by-all(7↔7),Eevee
+SP,212,659064,fassung,Eevee
 SP,213,606783,unique,Lucario V
 SP,214,606784,live-verified,Lucario VSTAR
-SP,215,651356,priced-by-date(4↔10),Morpeko V-UNION
-SP,216,651355,priced-by-date(4↔10),Morpeko V-UNION
-SP,217,651353,priced-by-date(4↔10),Morpeko V-UNION
-SP,218,651357,priced-by-date(4↔10),Morpeko V-UNION
-SP,219,540646,live-verified,Boltund V
+SP,215,651353,fassung,Morpeko V-UNION
+SP,216,651354,fassung,Morpeko V-UNION
+SP,217,651355,fassung,Morpeko V-UNION
+SP,218,651356,fassung,Morpeko V-UNION
+SP,219,608109,fassung,Boltund V
 SP,220,609466,unique,Rowlet
 SP,221,609467,unique,Cyndaquil
 SP,222,609468,unique,Oshawott
@@ -14044,7 +14044,7 @@ SP,245,665988,unique,Croagunk
 SP,246,665989,unique,Weavile
 SP,247,665990,unique,Regigigas
 SP,248,660941,unique,Kleavor V
-SP,249,660943,live-verified,Kleavor VSTAR
+SP,249,660942,fassung,Kleavor VSTAR
 SP,250,665991,unique,Lumineon V
 SP,251,691252,unique,Boss's Orders
 SP,252,665992,live-verified,Infernape V
@@ -14063,7 +14063,7 @@ SP,264,669839,unique,Zeraora VMAX
 SP,265,669840,live-verified,Zeraora VSTAR
 SP,266,669842,unique,Deoxys V
 SP,267,669843,unique,Deoxys VMAX
-SP,268,669845,live-verified,Deoxys VSTAR
+SP,268,669844,fassung,Deoxys VSTAR
 SP,269,681798,unique,Sunflora
 SP,270,681799,unique,Rapidash
 SP,271,681800,unique,Kirlia
@@ -14905,11 +14905,11 @@ SUM,P,295675,live-verified,Psychic Energy
 SUM,R,295671,live-verified,Fire Energy
 SUM,W,295676,live-verified,Water Energy
 SUM,Y,312210,unique,Fairy Energy
-SV,5,278751,priced-by-date(1↔3),Garchomp
+SV,5,278696,fassung,Garchomp
 SV,18,278709,card-text,Camerupt
-SV,50,278706,priced-by-date(1↔2),Arcanine
+SV,50,278741,fassung,Arcanine
 SV,57,278748,card-text,Drifblim
-SV,70,278726,live-verified,Milotic
+SV,70,278761,fassung,Milotic
 SV,81,278772,card-text,Roserade
 SV,95,278786,card-text,Chatot
 SV,134,278825,unique,Battle Tower
@@ -14920,30 +14920,30 @@ SV,138,278829,unique,Night Teleporter
 SV,139,278830,unique,Palmer's Contribution
 SV,140,278831,unique,VS Seeker
 SV,SH7,278689,card-text,Milotic
-SVE,1,370180,live-verified,Grass Energy
-SVE,2,903146,priced-by-date(3↔10),Fire Energy
-SVE,3,370184,live-verified,Water Energy
-SVE,4,439938,live-verified,Lightning Energy
-SVE,5,609093,live-verified,Psychic Energy
-SVE,6,903162,priced-by-date(3↔10),Fighting Energy
-SVE,7,903168,priced-by-date(3↔8),Darkness Energy
-SVE,8,609095,live-verified,Metal Energy
-SVE,9,903139,priced-by-date(3↔10),Grass Energy
-SVE,10,903142,live-verified,Fire Energy
-SVE,11,903147,priced-by-date(3↔10),Water Energy
-SVE,12,903152,priced-by-date(3↔10),Lightning Energy
-SVE,13,903160,live-verified,Psychic Energy
-SVE,14,439923,live-verified,Fighting Energy
-SVE,15,903169,priced-by-date(3↔8),Darkness Energy
-SVE,16,903172,priced-by-date(3↔8),Metal Energy
-SVE,17,903138,priced-by-date(3↔10),Grass Energy
-SVE,18,903146,live-verified,Fire Energy
-SVE,19,903150,priced-by-date(3↔10),Water Energy
-SVE,20,370181,live-verified,Lightning Energy
-SVE,21,903161,priced-by-date(3↔10),Psychic Energy
-SVE,22,370178,live-verified,Fighting Energy
-SVE,23,903167,priced-by-date(3↔8),Darkness Energy
-SVE,24,370182,live-verified,Metal Energy
+SVE,1,689750,fassung,Grass Energy
+SVE,2,689751,fassung,Fire Energy
+SVE,3,689753,fassung,Water Energy
+SVE,4,689755,fassung,Lightning Energy
+SVE,5,689757,fassung,Psychic Energy
+SVE,6,689758,fassung,Fighting Energy
+SVE,7,689760,fassung,Darkness Energy
+SVE,8,689762,fassung,Metal Energy
+SVE,9,786113,fassung,Grass Energy
+SVE,10,786114,fassung,Fire Energy
+SVE,11,786115,fassung,Water Energy
+SVE,12,786116,fassung,Lightning Energy
+SVE,13,786117,fassung,Psychic Energy
+SVE,14,786118,fassung,Fighting Energy
+SVE,15,786119,fassung,Darkness Energy
+SVE,16,786120,fassung,Metal Energy
+SVE,17,836249,fassung,Grass Energy
+SVE,18,836250,fassung,Fire Energy
+SVE,19,836251,fassung,Water Energy
+SVE,20,836252,fassung,Lightning Energy
+SVE,21,836253,fassung,Psychic Energy
+SVE,22,836254,fassung,Fighting Energy
+SVE,23,836255,fassung,Darkness Energy
+SVE,24,836256,fassung,Metal Energy
 SVI,1,702298,unique,Pineco
 SVI,2,702299,unique,Heracross
 SVI,3,702300,unique,Shroomish
@@ -15226,7 +15226,7 @@ SVP,23,703191,unique,Smoliv
 SVP,24,703192,unique,Growlithe
 SVP,25,703193,unique,Tinkatink
 SVP,26,703194,unique,Varoom
-SVP,27,832224,priced-by-all(3↔10),Pikachu
+SVP,27,703195,fassung,Pikachu
 SVP,28,703197,live-verified,Miraidon ex
 SVP,29,703198,live-verified,Koraidon ex
 SVP,30,709539,unique,Chien-Pao ex
@@ -15255,7 +15255,7 @@ SVP,52,720949,unique,Mewtwo
 SVP,53,720950,unique,Mew ex
 SVP,54,723928,live-verified,Greninja ex
 SVP,55,723929,unique,Kangaskhan ex
-SVP,56,821616,priced-by-all(4↔5),Charizard ex
+SVP,56,740401,fassung,Charizard ex
 SVP,57,739441,live-verified,Chi-Yu
 SVP,58,739443,live-verified,Iron Bundle
 SVP,59,739448,live-verified,Xatu
@@ -15266,7 +15266,7 @@ SVP,63,729207,unique,Cetitan
 SVP,64,729208,unique,Arctibax
 SVP,65,740403,live-verified,Scream Tail
 SVP,66,740405,live-verified,Iron Bundle
-SVP,67,740408,live-verified,Roaring Moon ex
+SVP,67,740407,fassung,Roaring Moon ex
 SVP,68,740409,live-verified,Iron Valiant ex
 SVP,69,751793,unique,Fidough
 SVP,70,751794,unique,Greavard
@@ -15277,7 +15277,7 @@ SVP,75,751799,live-verified,Mimikyu
 SVP,76,751801,live-verified,Sprigatito
 SVP,77,751802,unique,Floragato
 SVP,78,751803,live-verified,Meowscarada ex
-SVP,79,690962,priced-by-all(2↔3),Fuecoco
+SVP,79,751804,fassung,Fuecoco
 SVP,80,751805,unique,Crocalor
 SVP,81,751806,live-verified,Skeledirge ex
 SVP,82,751807,live-verified,Quaxly
@@ -15390,7 +15390,7 @@ SVP,189,817780,live-verified,N's Zorua
 SVP,193,819265,live-verified,Hop's Zacian ex
 SVP,194,819266,unique,Iono's Bellibolt ex
 SVP,195,810396,unique,Lillie's Clefairy ex
-SVP,196,751798,priced-by-all(4↔5),Charizard ex
+SVP,196,821616,fassung,Charizard ex
 SVP,197,813956,live-verified,Koraidon ex
 SVP,198,813957,unique,Zacian ex
 SVP,199,826137,unique,Zarude
@@ -15399,7 +15399,7 @@ SVP,201,826139,unique,Zebstrika
 SVP,202,826141,unique,Kangaskhan
 SVP,203,826852,live-verified,Team Rocket's Wobbuffet
 SVP,204,830109,unique,Cynthia's Garchomp ex
-SVP,205,830111,priced-by-date(2↔3),Team Rocket's Mewtwo ex
+SVP,205,830110,fassung,Team Rocket's Mewtwo ex
 SVP,206,813958,unique,Marnie's Morpeko
 SVP,207,813959,unique,Steven's Beldum
 SVP,208,836653,live-verified,Victini
@@ -15407,11 +15407,11 @@ SVP,209,836655,live-verified,Thundurus
 SVP,210,836656,live-verified,Tornadus
 SVP,211,836659,unique,Gothitelle
 SVP,212,836658,unique,Reuniclus
-SVP,216,830110,priced-by-date(2↔3),Team Rocket's Mewtwo ex
+SVP,216,832225,fassung,Team Rocket's Mewtwo ex
 SVP,217,832226,unique,Team Rocket's Nidoking ex
 SVP,218,832227,unique,Team Rocket's Persian ex
-SVP,219,855673,priced-by-date(2↔2),Black Belt's Training
-SVP,220,855672,priced-by-date(2↔2),Black Belt's Training
+SVP,219,855672,fassung,Black Belt's Training
+SVP,220,855673,fassung,Black Belt's Training
 SVP,221,855674,live-verified,Professor's Research
 SVP,222,855676,live-verified,Professor's Research
 SVP,223,855675,live-verified,Professor's Research
@@ -16606,7 +16606,7 @@ UL,47,279203,unique,Cherubi
 UL,48,279204,priced-by-date(1↔2),Chinchou
 UL,49,279205,priced-by-date(1↔2),Horsea
 UL,50,279206,live-verified,Larvitar
-UL,51,279206,priced-by-date(2↔3),Larvitar
+UL,51,279207,fassung,Larvitar
 UL,52,279208,unique,Magmar
 UL,53,279209,unique,Mankey
 UL,54,279210,unique,Misdreavus
@@ -16646,9 +16646,9 @@ UL,87,279243,live-verified,Steelix
 UL,88,279244,priced-by-date(2↔2),Tyranitar
 UL,89,279245,live-verified,Ursaring
 UL,90,279246,live-verified,Entei & Raikou LEGEND
-UL,91,279246,priced-by-date(2↔2),Entei & Raikou LEGEND
-UL,92,279249,priced-by-date(2↔2),Raikou & Suicune LEGEND
-UL,93,279248,priced-by-date(2↔2),Raikou & Suicune LEGEND
+UL,91,279247,fassung,Entei & Raikou LEGEND
+UL,92,279248,fassung,Raikou & Suicune LEGEND
+UL,93,279249,fassung,Raikou & Suicune LEGEND
 UL,94,279250,live-verified,Suicune & Entei LEGEND
 UL,95,279251,live-verified,Suicune & Entei LEGEND
 UL,TWO,279156,unique,Alph Lithograph
@@ -17370,11 +17370,11 @@ VIV,175,512585,live-verified,Drapion V
 VIV,176,512590,live-verified,Steelix V
 VIV,177,512595,live-verified,Aegislash V
 VIV,178,512600,live-verified,Togekiss V
-VIV,179,512670,priced-by-date(3↔3),Allister
-VIV,180,512675,priced-by-date(3↔3),Bea
+VIV,179,512605,fassung,Allister
+VIV,180,512610,fassung,Bea
 VIV,181,512615,live-verified,Beauty
-VIV,182,512685,priced-by-date(3↔4),Leon
-VIV,183,512690,priced-by-date(3↔3),Nessa
+VIV,182,512620,fassung,Leon
+VIV,183,512625,fassung,Nessa
 VIV,184,512630,live-verified,Opal
 VIV,185,512635,unique,Pokémon Center Lady
 VIV,186,512640,live-verified,Orbeetle VMAX
@@ -17383,11 +17383,11 @@ VIV,188,512650,live-verified,Pikachu VMAX
 VIV,189,512655,live-verified,Coalossal VMAX
 VIV,190,512660,live-verified,Aegislash VMAX
 VIV,191,512665,live-verified,Togekiss VMAX
-VIV,192,512605,priced-by-date(3↔3),Allister
-VIV,193,512610,priced-by-date(3↔3),Bea
+VIV,192,512670,fassung,Allister
+VIV,193,512675,fassung,Bea
 VIV,194,512680,priced-by-date(3↔3),Beauty
-VIV,195,512620,priced-by-date(3↔4),Leon
-VIV,196,512625,priced-by-date(3↔3),Nessa
+VIV,195,512685,fassung,Leon
+VIV,196,512690,fassung,Nessa
 VIV,197,512695,live-verified,Opal
 VIV,198,512700,unique,Galarian Obstagoon
 VIV,199,512705,unique,Oranguru

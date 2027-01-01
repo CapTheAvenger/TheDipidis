@@ -82,7 +82,7 @@ def attacken(kartentext: str) -> set[str]:
 def gemeinsame(a: set[str], b: set[str]) -> set[str]:
     """Attacken aus a, die auch in b stehen. Kleine Abweichungen der Schreibweise zaehlen mit
     („Wild Lance“ / „Wild Lances“, „Wash the State Clean“ / „Wash the Slate Clean“)."""
-    return {x for x in a if x in b or any(min(len(x), len(y)) > 6 and difflib.SequenceMatcher(None, x, y).ratio() >= 0.8 for y in b)}
+    return {x for x in a if x in b or any(min(len(x), len(y)) > 6 and difflib.SequenceMatcher(None, x, y).ratio() > 0.8 for y in b)}
 
 
 class Produkte:
@@ -119,7 +119,8 @@ class Produkte:
 
     def attacke_passt(self, pid: int, kid: str) -> bool | None:
         a, b = self.teile[pid][1], self.att.get(kid, set())
-        if a and namensform(self.nach_id[pid].get("name")) == self.name.get(kid):
+        voll = namensform(self.nach_id[pid].get("name"))
+        if a and voll == self.name.get(kid) and voll != namensform(str(self.nach_id[pid]["name"]).rsplit("[", 1)[0]):
             return None               # die Klammer gehoert zum Namen: „Ancient Technical Machine [Rock]“
         return None if not a or not b else bool(gemeinsame(a, b))
 
@@ -164,7 +165,15 @@ class Produkte:
         """(Produkt, Grund, falls keins) der Grundfassung."""
         # Unser geprueftes Produkt vor dem von TCGdex: JU 24 Pidgeot stand dort auf dem Holo-Druck (JU 8)
         fest = self.belegt.get(kid)
-        if kid in self.sicher and fest in self.nach_id and (kid in self.pins or self._passt(fest, kid)):
+        if fest in self.nach_id and kid in self.pins:
+            return fest, None
+        # Nennt TCGdex ein passendes Produkt aus einer ANDEREN Erweiterung, gilt dieses: bei Basis-Energien und Southern
+        # Islands zeigte unsere Zuordnung auf Sammel-Erweiterungen (SI 9 auf „Tropical Island Jungle Set“).
+        fremd = bool(genannt and fest in self.nach_id and genannt in self.nach_id
+                     and self.nach_id[genannt]["idExpansion"] != self.nach_id[fest]["idExpansion"] and self.gehoert(genannt, kid))
+        if fremd:
+            return genannt, None
+        if kid in self.sicher and fest in self.nach_id and self._passt(fest, kid) and fest in (self.kandidaten(kid) or [fest]):
             return fest, None
         for pid in (genannt, self.belegt.get(kid)):
             if pid and self.gehoert(pid, kid) and pid in (self.kandidaten(kid) or [pid]):
@@ -199,6 +208,6 @@ def laden(nummer) -> Produkte:
                 belegt[kid] = int(r[feld])
                 if "manual" in datei:
                     pins.add(kid)
-                elif "verified" in datei or not (r.get("match_method") or "").startswith("priced-by"):
+                elif "verified" in datei or not (r.get("match_method") or "").startswith(("priced-by", "fassung")):
                     sicher.add(kid)
     return Produkte(roh.get("products", roh) if isinstance(roh, dict) else roh, karten, belegt, sicher=sicher, pins=pins)

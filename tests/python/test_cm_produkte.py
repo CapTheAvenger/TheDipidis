@@ -161,3 +161,39 @@ def test_nachdruck_bekommt_nicht_die_grundkarte():
                          {"type": "normal", "stamp": ["horizons"], "thirdParty": {"cardmarket": 1}}]}
     B.bereinigen(karten, p, {1: {"trend-holo": 0.06}, 9: {"trend-holo": 0}})
     assert [v["thirdParty"]["cardmarket"] for v in karten["SSP-50"]] == [1, 1, 9]
+
+
+def test_jedes_set_kommt_aus_seiner_erweiterung():
+    """Southern Islands stand auf „Tropical Island Jungle Set“, die Basis-Energien auf einer Sammel-Erweiterung:
+    Name und Attacke passten, das Set nicht. Darum: fast alle Grundfassungen eines Sets aus EINER Erweiterung, und
+    diese Erweiterung gehoert keinem anderen Set."""
+    import collections
+    p = C.laden(B.nummer)
+    haupt, schlecht = {}, []
+    for f in (WURZEL / "data" / "kartenvarianten").glob("[!_]*.json"):
+        c = collections.Counter()
+        for zeilen in json.loads(f.read_text(encoding="utf-8")).values():
+            z = zeilen[0]
+            cm = z[2].get("cm") if len(z) > 2 else None
+            if cm in p.nach_id:
+                c[p.nach_id[cm]["idExpansion"]] += 1
+        if sum(c.values()) < 10:
+            continue
+        exp, n = c.most_common(1)[0]
+        haupt[f.stem] = exp
+        if n / sum(c.values()) < 0.9:
+            schlecht.append((f.stem, c.most_common(3)))
+    assert len(haupt) > 80
+    assert not schlecht, schlecht
+    doppelt = [(s, e) for s, e in haupt.items() if list(haupt.values()).count(e) > 1]
+    assert not doppelt, doppelt
+
+
+def test_mapper_folgt_der_geprueften_grundfassung(tmp_path):
+    import cardmarket_id_mapper as M
+    (tmp_path / "kartenvarianten").mkdir()
+    (tmp_path / "kartenvarianten" / "AAA.json").write_text(json.dumps({"1": [["reverse", 1, {"cm": 9}], ["normal", 1, {"cm": 7}]], "2": [["normal", 1]]}), encoding="utf-8")
+    zeilen = [{"set": "AAA", "number": n, "cardmarket_product_id": 5, "match_method": "unique", "base_name": "x"} for n in ("001", "2")]
+    zeilen.append({**zeilen[0], "set": "BBB"})
+    assert M.apply_fassungen(zeilen, str(tmp_path)) == 1
+    assert [(z["cardmarket_product_id"], z["match_method"]) for z in zeilen] == [(7, "fassung"), (5, "unique"), (5, "unique")]

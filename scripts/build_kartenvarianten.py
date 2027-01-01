@@ -206,8 +206,7 @@ def bereinigen(karten: dict[str, list[dict]], p: "cm_produkte.Produkte", idx: di
         doppelt = bool(genannt) and any((v.get("thirdParty") or {}).get("cardmarket") == genannt for v in liste if v not in schlicht)
         if pid and genannt and (doppelt or pid != genannt) and len(grund) == 1:
             rev = any(x.get("type") == "reverse" for x in schlicht)
-            haupt = p.erweiterung.get(kid.rsplit("-", 1)[0])
-            rang = lambda i: (rev and bool((idx or {}).get(i, {}).get("trend-holo")), p.nach_id[i].get("idExpansion") == haupt, -i)
+            rang = lambda i: (rev and bool((idx or {}).get(i, {}).get("trend-holo")), p.nach_id[i].get("idExpansion") == p.nach_id[pid].get("idExpansion"), -i)
             pid = max([pid, genannt] + ([i for i in p.kandidaten(kid) if p.gehoert(i, kid)] if doppelt else []), key=rang)
         if pid and genannt and pid != genannt and len(grund) == 1:
             for v in liste:

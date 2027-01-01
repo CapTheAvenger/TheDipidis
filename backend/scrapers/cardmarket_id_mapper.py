@@ -498,6 +498,37 @@ def apply_card_text(mappings: list, singles: list, cards: list, data_dir: str):
     return berichtigt, vorher - len(mappings)
 
 
+def apply_fassungen(mappings: list, data_dir: str):
+    """Die Grundfassung aus data/kartenvarianten berichtigt geratene und fremde Zuordnungen (DA-112).
+
+    Dort sind unsere Zuordnung, TCGdex und der Kartentext gegeneinander geprueft. Anlass: MEW 63 Abra
+    (Beilage statt Setkarte), Southern Islands, die Basis-Energien SVE und MEE; am 02.01.2027 auf den
+    Produktseiten nachgesehen (SI 9, MEW 63, DX 98, SSP 50). Handpins kommen danach und gewinnen.
+    Rueckgabe: Zahl der geaenderten Zeilen.
+    """
+    import json as _json
+    import re as _re
+    zwischen, n = {}, 0
+    for m in mappings:
+        s = str(m['set']).strip().upper()
+        if s not in zwischen:
+            pfad = os.path.join(data_dir, 'kartenvarianten', f'{s}.json')
+            try:
+                with open(pfad, encoding='utf-8') as f:
+                    zwischen[s] = _json.load(f)
+            except (OSError, ValueError):
+                zwischen[s] = {}
+        nr = _re.sub(r'^([A-Z]*)0+(?=\w)', r'\1', str(m['number']).strip().upper())
+        zeilen = zwischen[s].get(nr) or []
+        z = next((x for x in zeilen if x[0] in ('normal', 'holo')), zeilen[0] if len(zeilen) == 1 else None)
+        cm = z[2].get('cm') if z and len(z) > 2 and isinstance(z[2], dict) else None
+        if cm and int(m['cardmarket_product_id']) != int(cm):
+            m['cardmarket_product_id'], m['match_method'] = int(cm), 'fassung'
+            n += 1
+    logger.info("Fassungen: %s Zuordnungen nach data/kartenvarianten berichtigt", n)
+    return n
+
+
 def apply_manual_overrides(mappings: list, data_dir: str, cards: list = None):
     """Highest-precedence pins from data/cardmarket_mapping_manual.csv.
 
@@ -647,6 +678,7 @@ def main():
     mappings, stats = map_cards_to_products(cards, singles, set_to_exp, price_guide)
     apply_live_verification(mappings, data_dir)
     apply_card_text(mappings, singles, cards, data_dir)
+    apply_fassungen(mappings, data_dir)
     apply_manual_overrides(mappings, data_dir, cards)
     total_cards = sum(1 for c in cards if c.get('number'))
     coverage = len(mappings) / total_cards * 100 if total_cards else 0

@@ -3740,7 +3740,7 @@ if (typeof window.addEventListener === 'function') {
             const pmTab = document.getElementById(DECK_REITER.pastMeta);
 
             if (clTab && clTab.classList.contains('active')) {
-                return window.currentCityLeagueArchetype || 'City League Deck';
+                return (window.cityLeagueArchetypName ? window.cityLeagueArchetypName(window.currentCityLeagueArchetype) : window.currentCityLeagueArchetype) || 'City League Deck';
             }
             if (cmTab && cmTab.classList.contains('active')) {
                 return window.currentMetaArchetype || 'Current Meta Deck';
@@ -4178,7 +4178,7 @@ if (typeof window.addEventListener === 'function') {
 
             // Title
             const title = document.createElement('h3');
-            const archLabel = report.archetype ? ` — ${report.archetype}` : '';
+            const archLabel = report.archetype ? ` — ${window.cityLeagueArchetypName ? window.cityLeagueArchetypName(report.archetype) : report.archetype}` : '';
             title.textContent = (t('buildInfo.title') || 'Why this deck?') + archLabel + ` (${report.deck_size}/60)`;
             modal.appendChild(title);
 
@@ -4573,7 +4573,7 @@ if (typeof window.addEventListener === 'function') {
             try {
                 stand = await window.TechIdeen.datenstand();
                 erg = await window.TechIdeen.ideen({
-                    archetyp: report.archetype,
+                    archetyp: window.cityLeagueArchetypName ? window.cityLeagueArchetypName(report.archetype) : report.archetype,
                     eigeneKarten: (report.deck || []).map(c => ({
                         key: c.card_identifier || c.key || '',
                         name: c.name || c.card_name || ''
@@ -7594,8 +7594,11 @@ if (typeof window.addEventListener === 'function') {
             const matcher = (typeof window.normalizeArchetypeForMatch === 'function')
                 ? window.normalizeArchetypeForMatch
                 : (s) => (s || '').toLowerCase().trim();
-            const targetKey = matcher(archetypeKey || '');
-            if (!targetKey) return null;
+            // DA-109: „GROUP:A|B“ sind mehrere japanische Fassungen mit demselben Namen. Jede zaehlt je Turnier
+            // mit ihrer eigenen Listenzahl; der Schluessel traegt dann den Namen mit.
+            const istGruppe = /^GROUP:/.test(String(archetypeKey || ''));
+            const targetKeys = new Set(String(archetypeKey || '').replace(/^GROUP:/, '').split('|').map(matcher).filter(Boolean));
+            if (!targetKeys.size) return null;
             const aggregationMode = (mode === 'snapshot') ? 'snapshot' : 'aggregate';
             // W3 Phase 1 — per-tournament attendance weight multiplier.
             // Online sources pass `_onlineAttendanceWeight` so events with
@@ -7617,7 +7620,7 @@ if (typeof window.addEventListener === 'function') {
                     const archForMatch = archetypeFieldNormalizer
                         ? archetypeFieldNormalizer(archRaw)
                         : archRaw;
-                    if (matcher(archForMatch) !== targetKey) return;
+                    if (!targetKeys.has(matcher(archForMatch))) return;
 
                     const tid = String(row.tournament_id || row.tournament_name || '').trim();
                     if (!tid) return;
@@ -7673,10 +7676,11 @@ if (typeof window.addEventListener === 'function') {
                 const archRaw = archetypeFieldNormalizer
                     ? archetypeFieldNormalizer(row.archetype || '')
                     : (row.archetype || '');
-                if (matcher(archRaw) !== targetKey) return;
+                if (!targetKeys.has(matcher(archRaw))) return;
 
-                const tid = String(row.tournament_id || row.tournament_name || '').trim();
-                if (!tid) return;
+                const turnier = String(row.tournament_id || row.tournament_name || '').trim();
+                if (!turnier) return;
+                const tid = istGruppe ? turnier + '||' + archRaw : turnier;
                 const cardName = (row.card_name || row.full_card_name || '').toString().trim().toLowerCase();
                 if (!cardName) return;
 
@@ -7688,7 +7692,7 @@ if (typeof window.addEventListener === 'function') {
                     if (archTotal <= 0) return;
                     const attMult = _attWeight ? _attWeight(row.total_players) : 1.0;
                     const weight = _recencyWeight(ageDays) * (sourceWeight || 1.0) * attMult;
-                    tournamentMeta.set(tid, { weight, archetypeTotal: archTotal, ageDays });
+                    tournamentMeta.set(tid, { weight, archetypeTotal: archTotal, ageDays, turnier });
                 }
 
                 const inclusion = parseInt(row.deck_inclusion_count || row.deck_count || 0, 10) || 0;
@@ -7723,7 +7727,7 @@ if (typeof window.addEventListener === 'function') {
             return {
                 weightedNumerators,
                 weightedDenominator,
-                tournamentCount: tournamentMeta.size,
+                tournamentCount: new Set([...tournamentMeta.values()].map(m => m.turnier)).size,
                 deckCount: aggregateDeckCount,
             };
         }
@@ -10095,8 +10099,12 @@ if (typeof window.addEventListener === 'function') {
                     // City League JP rows already in window.cityLeagueRawDeckCards
                     // — date-tagged per-tournament. Single-source decay (no Major).
                     const cityRows = window.cityLeagueRawDeckCards || [];
+                    // Die Zeilen sind schon auf die Auswahl gefiltert; ihre Schreibweise weicht von der Auswahl ab
+                    // („Mega Lucario Hariyama“ statt „Lucario Hariyama“), deshalb kommen die Namen aus ihnen selbst.
+                    const fassungen = /^GROUP:/.test(currentArchetype)
+                        ? 'GROUP:' + [...new Set(cityRows.map(r => r.archetype).filter(Boolean))].join('|') : currentArchetype;
                     onlineAgg = _aggregateWeightedSource(
-                        cityRows, currentArchetype, SOURCE_WEIGHT_ONLINE, todayMs, null
+                        cityRows, fassungen, SOURCE_WEIGHT_ONLINE, todayMs, null
                     );
                 } else if (source === 'pastMeta') {
                     // pastMeta is intentionally a historical bucket; only

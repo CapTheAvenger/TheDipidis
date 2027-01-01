@@ -198,7 +198,7 @@
 
     function getBattleJournalCurrentOwnDeck() {
         const activeTab = getBattleJournalActiveTab();
-        if (activeTab === 'city-league' || activeTab === 'city-league-analysis') return String(window.currentCityLeagueArchetype || '').trim();
+        if (activeTab === 'city-league' || activeTab === 'city-league-analysis') return String((window.cityLeagueArchetypName ? window.cityLeagueArchetypName(window.currentCityLeagueArchetype) : window.currentCityLeagueArchetype) || '').trim();
         if (activeTab === 'current-meta' || activeTab === 'current-analysis') return String(window.currentMetaArchetype || '').trim();
         if (activeTab === 'past-meta') return String(window.pastMetaCurrentArchetype || '').trim();
         return String(window.currentMetaArchetype || window.currentCityLeagueArchetype || window.pastMetaCurrentArchetype || '').trim();

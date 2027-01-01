@@ -443,7 +443,7 @@ describe('Einschleusungsversuche durch jede reparierte Bauform', () => {
  * ist Absicht: der Eintrag zwingt zum Hinsehen.
  */
 const ERWARTET = {
-    'app-city-league.js': 12,
+    'app-city-league.js': 11,   // 12 -> 11 (DA-109, 01.01.2027): Handy und Desktop der grossen Tabelle teilen sich eine Zeile
     'app-deck-builder.js': 8,   // FE-97 (16.12.2026): + Sammlungsknopf der Einzelkartenansicht (Set, Nummer)
     'app-meta-cards.js': 5,
     // 10 -> 9 (UI-165, 24.11.2026): das Staples-Herz liest seine Kartennummer jetzt aus

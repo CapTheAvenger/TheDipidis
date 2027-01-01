@@ -112,16 +112,20 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
 
         /* FE-147 (Hausi 28.12.2026: „den internationalen Namen zeigen“): Limitless
            nennt dasselbe Deck in Japan anders. Umbenannt wird nur die ANZEIGE, der
-           japanische Name steht klein darunter; Werte, Links und Zahlen laufen
-           weiter ueber den japanischen Namen. data/jp_decknamen.json kommt aus
+           japanische Name steht klein darunter; Werte und Links laufen weiter
+           ueber den japanischen Namen. Zusammengezaehlt wird unten (DA-109). data/jp_decknamen.json kommt aus
            scripts/build_jp_vorbereitung.py (Vergleich ueber den Listeninhalt) und
            gilt fuer das laufende Fenster, nicht fuer „Vergangenes Meta“. */
-        let _jpDecknamen = null;
+        let _jpDecknamen = null, _jpGleichnamig = [];
         async function cityLeagueNamenLaden() {
             if (_jpDecknamen) return;
             try {
                 const antwort = await fetch(`${BASE_PATH}jp_decknamen.json?t=${Date.now()}`);
-                if (antwort.ok) _jpDecknamen = (await antwort.json()).namen || null;
+                if (antwort.ok) {
+                    const datei = await antwort.json();
+                    _jpGleichnamig = datei.gleichnamig || [];
+                    _jpDecknamen = datei.namen || null;
+                }
             } catch (_e) { /* ohne die Datei bleiben die japanischen Namen stehen */ }
         }
         function cityLeagueDeckName(name) {
@@ -131,6 +135,8 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
         }
         /** Einzeilig, wo kein zweiter Text darunter passt: „Basic Box · Mega Kangaskhan Ogerpon“. */
         function cityLeagueDeckText(name) {
+            if (name && name._fassungen) return name._name; // zusammengezaehlt (DA-109)
+            if (name && name.archetype) name = name.archetype;
             const n = cityLeagueDeckName(name);
             return n === String(name == null ? '' : name) ? n : `${n} \u00b7 ${name}`;
         }
@@ -140,12 +146,143 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
             return `${n} (${zahl})${n === String(name) ? '' : ` \u00b7 ${name}`}`;
         }
         function cityLeagueDeckHtml(name) {
+            if (name && name._fassungen) return `<span class="cl-deckname">${escapeHtml(name._name)}<small>${escapeHtml(cityLeagueFassungenText(name._fassungen.length))}</small></span>`;
+            if (name && name.archetype) name = name.archetype;
             const n = cityLeagueDeckName(name);
             return n === String(name == null ? '' : name) ? escapeHtml(n)
                 : `<span class="cl-deckname">${escapeHtml(n)}<small>${escapeHtml(name)}</small></span>`;
         }
         window.cityLeagueDeckHtml = cityLeagueDeckHtml;
         window.cityLeagueDeckName = cityLeagueDeckName;
+
+        /* DA-109 (Hausi 01.01.2027): japanische Decks mit demselben internationalen
+           Namen sind EIN Deck. Die Fassungen klappen in der Tabelle darunter auf.
+           Gezaehlt wird, was data/jp_decknamen.json zuordnet („namen“) oder schon so
+           heisst („gleichnamig“). Ein Deck vom neuen Set steht in keinem von beiden
+           und bleibt fuer sich, bis das Set bei uns erschienen ist. */
+        function cityLeagueNamensGruppe(name) {
+            if (!_jpDecknamen || (window.currentCityLeagueFormat || 'current') !== 'current') return null;
+            const hat = (n) => Object.prototype.hasOwnProperty.call(_jpDecknamen, n);
+            if (hat(name)) return _jpDecknamen[name].name || null;
+            if (_jpGleichnamig.includes(name)) return name;
+            // Derselbe Name in anderer Wortreihenfolge (DA-100)
+            const k = archetypSchreibwegSchluessel(name);
+            const andere = Object.keys(_jpDecknamen).find(n => archetypSchreibwegSchluessel(n) === k);
+            return andere ? _jpDecknamen[andere].name : (_jpGleichnamig.some(n => archetypSchreibwegSchluessel(n) === k) ? name : null);
+        }
+        /** Eintraege mit demselben internationalen Namen: [{ name, teile }], die groesste Fassung zuerst; ab zwei Fassungen. */
+        function cityLeagueNamensGruppen(eintraege, nameVon, zahlVon) {
+            const nach = new Map();
+            (eintraege || []).forEach(e => {
+                const g = cityLeagueNamensGruppe(nameVon(e));
+                if (!g) return;
+                const k = archetypSchreibwegSchluessel(g);
+                if (!nach.has(k)) nach.set(k, { name: g, teile: [] });
+                nach.get(k).teile.push(e);
+            });
+            return [...nach.values()].filter(g => g.teile.length > 1).map(g => ({
+                name: g.name,
+                teile: g.teile.sort((a, b) => zahlVon(b) - zahlVon(a) || nameVon(a).localeCompare(nameVon(b)))
+            }));
+        }
+        const cityLeagueGruppenWert = (namen) => 'GROUP:' + namen.join('|');
+        /**
+         * Die Zeilen der Japan-Tabellen, Decks mit demselben Namen zusammengezaehlt. Listen werden addiert, der Anteil
+         * aus der Summe neu gerechnet (nicht aus gerundeten Anteilen), die Platzierung aus den einzelnen Listen.
+         * Die Zeile behaelt den Namen der groessten Fassung in `archetype` (Bild); `_ziel` oeffnet alle Fassungen.
+         * vorher: Werte des vergangenen Formats je japanischem Namen (Vergleich in der Tier-Liste).
+         */
+        function cityLeagueNamenZusammen(zeilen, listen, vorher) {
+            const ganz = (x) => parseInt(x || 0, 10) || 0, zahl = (x) => parseLocaleNumber(x || '0', 0);
+            const gruppen = cityLeagueNamensGruppen(zeilen, z => z.archetype, z => ganz(z.new_count));
+            if (!gruppen.length) return zeilen;
+            const summe = (l, f) => l.reduce((s, z) => s + f(z), 0);
+            const text = (x) => x.toFixed(2).replace('.', ',');
+            const alleNeu = summe(zeilen, z => ganz(z.new_count)), alleAlt = summe(zeilen, z => ganz(z.old_count));
+            const mittel = (l, n, p) => {
+                const mit = l.filter(z => n(z) > 0 && p(z) > 0), g = summe(mit, n);
+                return g > 0 ? summe(mit, z => p(z) * n(z)) / g : 0;
+            };
+            const weg = new Set(), neu = [];
+            gruppen.forEach(g => {
+                const t = g.teile, schluessel = new Set(t.map(z => archetypSchreibwegSchluessel(z.archetype)));
+                const n = summe(t, z => ganz(z.new_count)), alt = summe(t, z => ganz(z.old_count));
+                const plaetze = (listen || []).filter(r => schluessel.has(archetypSchreibwegSchluessel(r.archetype)))
+                    .map(r => parseInt(r.placement, 10)).filter(x => x > 0);
+                const platz = plaetze.length ? summe(plaetze, x => x) / plaetze.length
+                    : mittel(t, z => ganz(z.new_count), z => zahl(z.new_avg_placement));
+                const platzAlt = mittel(t, z => ganz(z.old_count), z => zahl(z.old_avg_placement));
+                const anteil = alleNeu ? n / alleNeu * 100 : 0, anteilAlt = alleAlt ? alt / alleAlt * 100 : 0;
+                const beste = (k) => { const b = t.map(z => parseInt(z[k], 10)).filter(x => x > 0); return b.length ? String(Math.min(...b)) : ''; };
+                const frueher = t.map(z => (vorher || {})[z.archetype]).filter(Boolean);
+                t.forEach(z => weg.add(z));
+                neu.push({
+                    ...t[0],
+                    status: alt > 0 ? (n > 0 ? 'BESTEHEND' : 'VERSCHWUNDEN') : 'NEU',
+                    new_count: String(n), old_count: String(alt), count_change: String(n - alt),
+                    new_meta_share: text(anteil), old_meta_share: text(anteilAlt), meta_share_change: text(anteil - anteilAlt),
+                    share: text(anteil), percentage_in_archetype: text(anteil),
+                    new_avg_placement: text(platz), old_avg_placement: text(platzAlt),
+                    avg_placement_change: platz > 0 && platzAlt > 0 ? text(platz - platzAlt) : '0',
+                    average_placement: text(platz), avg_placement: text(platz),
+                    new_best: beste('new_best'), old_best: beste('old_best'),
+                    _name: g.name, _fassungen: t, _ziel: cityLeagueGruppenWert(t.map(z => z.archetype)),
+                    _vorher: frueher.length ? {
+                        new_count: String(summe(frueher, z => ganz(z.new_count))),
+                        share: String(summe(frueher, z => zahl(z.share))),
+                        average_placement: String(mittel(frueher, z => ganz(z.new_count), z => zahl(z.average_placement)))
+                    } : null
+                });
+            });
+            return zeilen.filter(z => !weg.has(z)).concat(neu)
+                .sort((a, b) => ganz(b.new_count) - ganz(a.new_count));
+        }
+        /** Steht im Auswahlfeld: genau, dann in anderer Schreibweise oder Reihenfolge. */
+        function cityLeagueOptionFinden(select, wert) {
+            const schluessel = (w) => String(w || '').replace(/^GROUP:/i, '').split('|').map(archetypSchreibwegSchluessel).sort().join('|');
+            const optionen = Array.from(select.options).filter(o => o.value), klein = String(wert || '').toLowerCase();
+            return optionen.find(o => o.value.toLowerCase() === klein)
+                || optionen.find(o => schluessel(o.value) === schluessel(wert)) || null;
+        }
+        window.cityLeagueOptionFinden = cityLeagueOptionFinden;
+        /** Die vorige Auswahl nach Formatwechsel oder Nachladen: gibt es die Gruppe dort nicht, die erste Fassung daraus.
+            „Alle Varianten“ ist ein anderes Deck und springt nie ein. Zurueck im alten Format gilt wieder die Gruppe. */
+        let _clErsatzFuer = null;
+        function cityLeagueWiederfinden(select, wert) {
+            if (!select || !wert) return '';
+            if (_clErsatzFuer && _clErsatzFuer.fassung === wert) wert = _clErsatzFuer.gruppe;
+            _clErsatzFuer = null;
+            const teile = (w) => String(w).replace(/^GROUP:/, '').split('|').filter(Boolean), einzeln = teile(wert);
+            const selbesDeck = (w) => {
+                const namen = new Set(teile(w).concat(einzeln).map(n => cityLeagueNamensGruppe(n)));
+                return namen.size === 1 && !namen.has(null);
+            };
+            const option = cityLeagueOptionFinden(select, wert);
+            if (option) return option.value;
+            if (!/^GROUP:/.test(wert)) return '';
+            const ersatz = Array.from(select.options).find(o => /^GROUP:/.test(o.value) && selbesDeck(o.value))
+                || einzeln.map(n => cityLeagueOptionFinden(select, n)).find(Boolean);
+            if (ersatz) _clErsatzFuer = { fassung: ersatz.value, gruppe: wert };
+            return ersatz ? ersatz.value : '';
+        }
+        /** Ein lesbarer Name fuer Bildkopf, Deckname und Journal: nie „GROUP:A|B“. */
+        function cityLeagueArchetypName(wert) {
+            if (!/^GROUP:/.test(String(wert || ''))) return wert;
+            const wahl = parseArchetypeSelection(wert), namen = new Set(wahl.targetArchetypes.map(n => cityLeagueNamensGruppe(n)));
+            return namen.size === 1 && !namen.has(null) ? [...namen][0] : wahl.displayArchetypeName;
+        }
+        window.cityLeagueArchetypName = cityLeagueArchetypName;
+        function cityLeagueFassungenText(n) {
+            const de = (typeof getLang === 'function' ? getLang() : 'de') === 'de';
+            return n + ' ' + (de ? 'japanische Fassungen' : 'Japanese versions');
+        }
+        /** Klappt die Fassungen unter ihrer Zeile auf und zu. */
+        function cityLeagueFassungenZeigen(knopf) {
+            const offen = knopf.getAttribute('aria-expanded') !== 'true';
+            knopf.setAttribute('aria-expanded', String(offen));
+            for (let z = knopf.closest('tr').nextElementSibling; z && z.classList.contains('cl-fassung'); z = z.nextElementSibling) z.hidden = !offen;
+        }
+        window.cityLeagueFassungenZeigen = cityLeagueFassungenZeigen;
 
         // =======================================================================
         // ARCHETYPE NAME RESOLVER — fixes scraper inconsistency between
@@ -1047,6 +1184,11 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                  */
                 window.cityLeagueArchetypesData = archetypesData;
                 window.cityLeagueComparisonData = cityLeagueData;
+                /* DA-109: ab hier zaehlen gleichnamige Decks zusammen. Alles, was nach dem
+                   Haupt-Pokemon gruppiert (Kacheln oben, „Archetypen kombiniert“), rechnet
+                   weiter je japanischem Deck. */
+                window.cityLeagueJeFassung = cityLeagueData;
+                cityLeagueData = cityLeagueNamenZusammen(cityLeagueData, archetypesData, window.m3BaselineData);
                 window.cityLeagueImageMap = imageMap;
 
                 renderCityLeagueTable(tournamentCount, dateRange, window._cityLeagueTurnierHerkunft);
@@ -1061,10 +1203,10 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                 const currentValue = deckSelect ? deckSelect.value : '';
                 let restoredSelection = currentValue; // already set by pending
                 if (!currentValue && deckSelect && previousDeckValue) {
-                    const stillExists = Array.from(deckSelect.options).some(option => option.value === previousDeckValue);
-                    if (stillExists) {
-                        deckSelect.value = previousDeckValue;
-                        restoredSelection = previousDeckValue;
+                    const wieder = cityLeagueWiederfinden(deckSelect, previousDeckValue);
+                    if (wieder) {
+                        deckSelect.value = wieder;
+                        restoredSelection = wieder;
                         syncSearchableSelectDisplay(deckSelect);
                     }
                 }
@@ -1593,6 +1735,7 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
             const entries = keinVorzeitraum ? [] : top10New.filter(arch => !top10Old.includes(arch));
             const exits = keinVorzeitraum ? [] : top10Old.filter(arch => !top10New.includes(arch));
             
+            const zeileZu = (arch) => cityLeagueData.find(d => d.archetype === arch) || arch;
             let html = `
                 <div id="cityLeagueTierSections"></div>
                 <div class="city-league-info-grid">
@@ -1601,17 +1744,17 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                         <div class="city-league-info-card-total">${totalArchetypes}</div>
                         <div class="city-league-info-card-details">
                             <strong>${t('cl.top3Count')}</strong><br>
-                            ${topByCount.map(d => `${escapeHtml(cityLeagueDeckText(d.archetype))}: ${d.new_count}x`).join('<br>')}
+                            ${topByCount.map(d => `${escapeHtml(cityLeagueDeckText(d))}: ${d.new_count}x`).join('<br>')}
                             <br><br>
                             <strong>${t('cl.top3Placement')}</strong><br>
-                            ${topByPlacement.map(d => `${escapeHtml(cityLeagueDeckText(d.archetype))}: ${d.new_avg_placement}`).join('<br>')}
+                            ${topByPlacement.map(d => `${escapeHtml(cityLeagueDeckText(d))}: ${d.new_avg_placement}`).join('<br>')}
                         </div>
                     </div>
                     <div class="city-league-info-card">
                         <h3 class="city-league-info-card-title">${t('cl.top10Changes')}</h3>
                         <div class="city-league-info-card-details">
-                            ${entries.length > 0 ? `<strong class="city-league-info-card-entry">+ ${t('cl.entries')}</strong><br>${entries.map(arch => escapeHtml(cityLeagueDeckText(arch))).join('<br>')}<br><br>` : ''}
-                            ${exits.length > 0 ? `<strong class="city-league-info-card-exit">- ${t('cl.exits')}</strong><br>${exits.map(arch => escapeHtml(cityLeagueDeckText(arch))).join('<br>')}<br>` : ''}
+                            ${entries.length > 0 ? `<strong class="city-league-info-card-entry">+ ${t('cl.entries')}</strong><br>${entries.map(arch => escapeHtml(cityLeagueDeckText(zeileZu(arch)))).join('<br>')}<br><br>` : ''}
+                            ${exits.length > 0 ? `<strong class="city-league-info-card-exit">- ${t('cl.exits')}</strong><br>${exits.map(arch => escapeHtml(cityLeagueDeckText(zeileZu(arch)))).join('<br>')}<br>` : ''}
                             ${keinVorzeitraum ? t('cl.noBaseline') : (entries.length === 0 && exits.length === 0 ? t('cl.noTop10Changes') : '')}
                         </div>
                     </div>
@@ -1671,7 +1814,7 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
             window.cityLeagueSortedData = sorted;
             
             // Group data by main Pokemon (first word)
-            const groupedData = groupByMainPokemon(cityLeagueData);
+            const groupedData = groupByMainPokemon(window.cityLeagueJeFassung || cityLeagueData);
             
             // Initial render
             renderFullComparisonTable(sorted.slice(0, 30));
@@ -1888,90 +2031,54 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
         }
         
         // Render Full Comparison Table
-        function renderFullComparisonTable(data) {
+        function renderFullComparisonTable(data, suche) {
             const container = document.getElementById('cityLeagueFullTable');
             if (!container) return;
-            
-            const isMobile = window.innerWidth <= 768;
-            let tableHTML = '';
-            
-            if (isMobile) {
-                // Mobile: Kompakte Version
-                tableHTML = `
-                <table class="city-league-info-table city-league-info-table-mobile">
-                    <colgroup>
+
+            const art = window.innerWidth <= 768 ? 'mobile' : 'desktop', mobil = art === 'mobile';
+            /* Eine Zeile, fuer beide Breiten und fuer die Fassungen darunter (DA-109). */
+            const zeile = (d, fassung, offen) => {
+                /* Siehe Befund weiter oben: ohne Vorzeitraum ist jede
+                   Klammer nur der Wert davor mit einem Vorzeichen. */
+                const _ohneBasis = (parseInt(d.old_count || 0, 10) || 0) === 0;
+                const changeValue = parseInt(d.count_change || 0);
+                const changeColor = changeValue > 0 ? 'var(--tint-ok-ink)' : changeValue < 0 ? 'var(--tint-bad-ink)' : 'var(--ink-3)';
+                const placementChange = parseLocaleNumber(d.avg_placement_change || '0', 0);
+                const placementColor = placementChange < 0 ? 'var(--tint-ok-ink)' : placementChange > 0 ? 'var(--tint-bad-ink)' : 'var(--ink-3)';
+                const ziel = escapeHtmlAttr(escapeJsStr(d._ziel || d.archetype)), n = (d._fassungen || []).length;
+                const bild = typeof window.ArchetypeIcons!=='undefined'?window.ArchetypeIcons.getIconHtml(d.archetype,{size:'sm',layout:'inline'}):'';
+                const link = (inhalt) => `<a href="javascript:void(0)" onclick="jumpToCardAnalysis('${ziel}', 'cityLeague')" class="archetype-jump-link">${inhalt}</a>`;
+                const zelle = !n ? link(bild + (fassung ? escapeHtml(d.archetype) : cityLeagueDeckHtml(d)))
+                    : `<div class="cl-sammelzeile">${bild}<div>${link(escapeHtml(d._name))}<button type="button" class="cl-fassungen-knopf" aria-expanded="${!!offen}" onclick="cityLeagueFassungenZeigen(this)">${escapeHtml(cityLeagueFassungenText(n))}</button></div></div>`;
+                return `
+                        <tr class="city-league-info-table-row city-league-info-table-row-${art}${fassung ? ' cl-fassung' : ''}"${fassung && !offen ? ' hidden' : ''} title="${t('cl.goToAnalysis')} ${escapeHtml(fassung ? d.archetype : cityLeagueDeckText(d))}">
+                            <td class="city-league-info-table-cell city-league-info-table-cell-archetype city-league-info-table-cell-main-${art}">${zelle}</td>
+                            <td class="city-league-info-table-cell city-league-info-table-cell-center city-league-info-table-cell-count-${art}">${d.new_count} ${_ohneBasis ? '' : `<span class="city-league-info-table-count-change-${art}" style="color: ${changeColor};">(${changeValue > 0 ? '+' : ''}${changeValue})</span>`}</td>
+                            <td class="city-league-info-table-cell city-league-info-table-cell-center city-league-info-table-cell-placement-${art}">${_rang(d.new_avg_placement)} ${_ohneBasis ? '' : `<span class="city-league-info-table-placement-${art}" style="color: ${placementColor};">(${placementChange > 0 ? '+' : ''}${_komma(placementChange, 2)})</span>`}</td>
+                        </tr>`;
+            };
+            container.innerHTML = `
+                <table class="city-league-info-table city-league-info-table-${art}">
+                    ${mobil ? `<colgroup>
                         <col class="city-league-info-col-main">
                         <col class="city-league-info-col-count">
                         <col class="city-league-info-col-placement">
-                    </colgroup>
+                    </colgroup>` : ''}
                     <thead>
                         <tr class="city-league-info-table-header-row">
-                            <th class="city-league-info-table-header city-league-info-table-header-archetype">${t('cl.thDeck')}</th>
+                            <th class="city-league-info-table-header city-league-info-table-header-archetype">${t(mobil ? 'cl.thDeck' : 'cl.thArchetype')}</th>
                             <th class="city-league-info-table-header" title="${escapeHtml(t('cl.tipCount'))}">${t('cl.thCount')}</th>
                             <th class="city-league-info-table-header" title="${escapeHtml(t('cl.tipAvgPlacement'))}">${t('cl.thAvgPlacementShort')}</th>
                         </tr>
                     </thead>
-                    <tbody>`;
-                
-                data.forEach(d => {
-                    /* Siehe Befund weiter oben: ohne Vorzeitraum ist jede
-                       Klammer nur der Wert davor mit einem Vorzeichen. */
-                    const _ohneBasis = (parseInt(d.old_count || 0, 10) || 0) === 0;
-                    const changeValue = parseInt(d.count_change || 0);
-                    const changeColor = changeValue > 0 ? 'var(--tint-ok-ink)' : changeValue < 0 ? 'var(--tint-bad-ink)' : 'var(--ink-3)';
-                    const placementChange = parseLocaleNumber(d.avg_placement_change || '0', 0);
-                    const placementColor = placementChange < 0 ? 'var(--tint-ok-ink)' : placementChange > 0 ? 'var(--tint-bad-ink)' : 'var(--ink-3)';
-                    const archetypeEscaped = escapeHtmlAttr(escapeJsStr(d.archetype));
-                    
-                    tableHTML += `
-                        <tr class="city-league-info-table-row city-league-info-table-row-mobile" title="${t('cl.goToAnalysis')} ${escapeHtml(cityLeagueDeckText(d.archetype))}">
-                            <td class="city-league-info-table-cell city-league-info-table-cell-archetype city-league-info-table-cell-main-mobile"><a href="javascript:void(0)" onclick="jumpToCardAnalysis('${archetypeEscaped}', 'cityLeague')" class="archetype-jump-link">${(typeof window.ArchetypeIcons!=='undefined'?window.ArchetypeIcons.getIconHtml(d.archetype,{size:'sm',layout:'inline'}):'')}${cityLeagueDeckHtml(d.archetype)}</a></td>
-                            <td class="city-league-info-table-cell city-league-info-table-cell-center city-league-info-table-cell-count-mobile">${d.new_count} ${_ohneBasis ? '' : `<span class="city-league-info-table-count-change-mobile" style="color: ${changeColor};">(${changeValue > 0 ? '+' : ''}${changeValue})</span>`}</td>
-                            <td class="city-league-info-table-cell city-league-info-table-cell-center city-league-info-table-cell-placement-mobile">${_rang(d.new_avg_placement)} ${_ohneBasis ? '' : `<span class="city-league-info-table-placement-mobile" style="color: ${placementColor};">(${placementChange > 0 ? '+' : ''}${_komma(placementChange, 2)})</span>`}</td>
-                        </tr>`;
-                });
-                
-                tableHTML += `</tbody></table>`;
-            } else {
-                // Desktop: Kompakte Version mit Aenderungen in Klammern
-                tableHTML = `
-                <table class="city-league-info-table city-league-info-table-desktop">
-                    <thead>
-                        <tr class="city-league-info-table-header-row">
-                            <th class="city-league-info-table-header city-league-info-table-header-archetype">${t('cl.thArchetype')}</th>
-                            <th class="city-league-info-table-header" title="${escapeHtml(t('cl.tipCount'))}">${t('cl.thCount')}</th>
-                            <th class="city-league-info-table-header" title="${escapeHtml(t('cl.tipAvgPlacement'))}">${t('cl.thAvgPlacementShort')}</th>
-                        </tr>
-                    </thead>
-                    <tbody>`;
-            
-                data.forEach(d => {
-                    /* Siehe Befund weiter oben: ohne Vorzeitraum ist jede
-                       Klammer nur der Wert davor mit einem Vorzeichen. */
-                    const _ohneBasis = (parseInt(d.old_count || 0, 10) || 0) === 0;
-                    const changeValue = parseInt(d.count_change || 0);
-                    const changeColor = changeValue > 0 ? 'var(--tint-ok-ink)' : changeValue < 0 ? 'var(--tint-bad-ink)' : 'var(--ink-3)';
-                    const changeText = changeValue > 0 ? `+${changeValue}` : `${changeValue}`;
-                    
-                    const placementChange = parseLocaleNumber(d.avg_placement_change || '0', 0);
-                    const placementColor = placementChange < 0 ? 'var(--tint-ok-ink)' : placementChange > 0 ? 'var(--tint-bad-ink)' : 'var(--ink-3)';
-                    const placementText = (placementChange > 0 ? '+' : '') + _komma(placementChange, 2);
-                    const archetypeEscaped = escapeHtmlAttr(escapeJsStr(d.archetype));
-                    
-                    tableHTML += `
-                        <tr class="city-league-info-table-row city-league-info-table-row-desktop" title="${t('cl.goToAnalysis')} ${escapeHtml(cityLeagueDeckText(d.archetype))}">
-                            <td class="city-league-info-table-cell city-league-info-table-cell-archetype city-league-info-table-cell-main-desktop"><a href="javascript:void(0)" onclick="jumpToCardAnalysis('${archetypeEscaped}', 'cityLeague')" class="archetype-jump-link">${(typeof window.ArchetypeIcons!=='undefined'?window.ArchetypeIcons.getIconHtml(d.archetype,{size:'sm',layout:'inline'}):'')}${cityLeagueDeckHtml(d.archetype)}</a></td>
-                            <td class="city-league-info-table-cell city-league-info-table-cell-center city-league-info-table-cell-count-desktop">${d.new_count} ${_ohneBasis ? '' : `<span class="city-league-info-table-count-change-desktop" style="color: ${changeColor};">(${changeText})</span>`}</td>
-                            <td class="city-league-info-table-cell city-league-info-table-cell-center city-league-info-table-cell-placement-desktop">${_rang(d.new_avg_placement)} ${_ohneBasis ? '' : `<span class="city-league-info-table-placement-desktop" style="color: ${placementColor};">(${placementText})</span>`}</td>
-                        </tr>`;
-                });
-                
-                tableHTML += `</tbody></table>`;
-            }
-            
-            container.innerHTML = tableHTML;
+                    <tbody>${data.map(d => {
+                        const teile = d._fassungen || [];
+                        // Wer eine Fassung sucht, sieht sie gleich
+                        const offen = !!suche && !suche(cityLeagueDeckText(d)) && teile.some(f => suche(f.archetype));
+                        return zeile(d, false, offen) + teile.map(f => zeile(f, true, offen)).join('');
+                    }).join('')}</tbody></table>`;
         }
-        
+
         // Filter City League Table
         const debouncedFilterCityLeagueTable = debounce(filterCityLeagueTable, 250);
         function filterCityLeagueTable() {
@@ -1992,13 +2099,12 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
             const searchTerms = searchText.split(',').map(term => term.trim().toLowerCase()).filter(term => term);
             
             // Filter: show decks that contain ANY of the search terms
-            const filtered = window.cityLeagueSortedData.filter(d => {
-                const archetype = cityLeagueDeckText(d.archetype).toLowerCase(); // beide Namen finden
-                return searchTerms.some(term => archetype.includes(term));
-            });
+            const trifft = (name) => searchTerms.some(term => String(name).toLowerCase().includes(term));
+            const filtered = window.cityLeagueSortedData.filter(d =>
+                trifft(cityLeagueDeckText(d)) || (d._fassungen || []).some(f => trifft(f.archetype))); // beide Namen finden
             
             // Render filtered results
-            renderFullComparisonTable(filtered);
+            renderFullComparisonTable(filtered, trifft);
             
             // Update results info
             if (filtered.length === 0) {
@@ -2190,10 +2296,10 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                 const currentValue = deckSelect ? deckSelect.value : '';
                 let restoredAnalysisDeck = currentValue;
                 if (!currentValue && deckSelect && previousDeckValue) {
-                    const stillExists = Array.from(deckSelect.options).some(option => option.value === previousDeckValue);
-                    if (stillExists) {
-                        deckSelect.value = previousDeckValue;
-                        restoredAnalysisDeck = previousDeckValue;
+                    const wieder = cityLeagueWiederfinden(deckSelect, previousDeckValue);
+                    if (wieder) {
+                        deckSelect.value = wieder;
+                        restoredAnalysisDeck = wieder;
                         syncSearchableSelectDisplay(deckSelect);
                     }
                 }
@@ -2273,10 +2379,22 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                 : Array.from(archetypeMap.values());
             devLog('Found archetypes:', archetypeList.length);
             
+            /* DA-109: Decks mit demselben Namen stehen einmal mit der Summe da. Die einzelnen
+               Fassungen bleiben weiter unten waehlbar, mit eigener Zahl. */
+            const gruppen = (typeof cityLeagueNamensGruppen === 'function' ? cityLeagueNamensGruppen(archetypeList, a => a.name, a => a.deckCount) : [])
+                .map(g => ({ name: cityLeagueGruppenWert(g.teile.map(a => a.name)), titel: g.name, teile: g.teile,
+                    deckCount: g.teile.reduce((s, a) => s + a.deckCount, 0) }));
+            const inGruppe = new Set(gruppen.flatMap(g => g.teile));
+            const anzeige = (a) => a.titel || cityLeagueDeckText(a.name);
+            const beschriftung = (a) => {
+                const zahl = `${a.deckCount} ${t(a.deckCount === 1 ? 'cl.deckSingular' : 'cl.decks')}`;
+                return a.titel ? `${a.titel} (${zahl}) \u00b7 ${cityLeagueFassungenText(a.teile.length)}` : cityLeagueDeckOption(a.name, zahl);
+            };
+
             // Sort by deck count descending to get top meta decks
-            const sortedByMeta = [...archetypeList].sort((a, b) => b.deckCount - a.deckCount);
+            const sortedByMeta = archetypeList.filter(a => !inGruppe.has(a)).concat(gruppen).sort((a, b) => b.deckCount - a.deckCount);
             const top10 = sortedByMeta.slice(0, 10);
-            const rest = sortedByMeta.slice(10).sort((a, b) => cityLeagueDeckText(a.name).localeCompare(cityLeagueDeckText(b.name)));
+            const rest = sortedByMeta.slice(10).concat([...inGruppe]).sort((a, b) => anzeige(a).localeCompare(anzeige(b)));
             
             devLog('Top 10 meta decks:', top10.map(d => `${d.name} (${d.deckCount})`));
             
@@ -2293,7 +2411,7 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                 top10.forEach(archetype => {
                     const option = document.createElement('option');
                     option.value = archetype.name;
-                    option.textContent = cityLeagueDeckOption(archetype.name, `${archetype.deckCount} ${t(archetype.deckCount === 1 ? 'cl.deckSingular' : 'cl.decks')}`);
+                    option.textContent = beschriftung(archetype);
                     topGroup.appendChild(option);
                 });
                 select.appendChild(topGroup);
@@ -2306,7 +2424,7 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                 rest.forEach(archetype => {
                     const option = document.createElement('option');
                     option.value = archetype.name;
-                    option.textContent = cityLeagueDeckOption(archetype.name, `${archetype.deckCount} ${t(archetype.deckCount === 1 ? 'cl.deckSingular' : 'cl.decks')}`);
+                    option.textContent = beschriftung(archetype);
                     restGroup.appendChild(option);
                 });
                 select.appendChild(restGroup);
@@ -2328,6 +2446,8 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
             });
             const combinedGroups = Object.values(combinedGroupMap)
                 .filter(g => g.variants.length >= 2)
+                // Dieselben Decks stehen schon unter ihrem gemeinsamen Namen
+                .filter(g => !gruppen.some(x => x.teile.length === g.variants.length && x.teile.every(a => g.variants.includes(a.name))))
                 .sort((a, b) => a.main.localeCompare(b.main));
             if (combinedGroups.length > 0) {
                 const combinedOptGroup = document.createElement('optgroup');
@@ -2354,13 +2474,8 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
             // If navigation requested a specific deck while data was loading, apply it now.
             const pendingDeck = String(window.pendingCityLeagueDeckSelection || '').trim();
             if (pendingDeck) {
-                const matchingOption = Array.from(select.options).find(option =>
-                    option.value && option.value.toLowerCase() === pendingDeck.toLowerCase()
-                ) || Array.from(select.options).find(option =>
-                    // Ein Link kann den anderen Schreibweg tragen (DA-100).
-                    option.value && typeof window.archetypSchreibwegSchluessel === 'function'
-                    && window.archetypSchreibwegSchluessel(option.value) === window.archetypSchreibwegSchluessel(pendingDeck)
-                );
+                // Ein Link kann den anderen Schreibweg tragen (DA-100) oder alle Fassungen (DA-109).
+                const matchingOption = cityLeagueOptionFinden(select, pendingDeck);
                 if (matchingOption) {
                     select.value = matchingOption.value;
                     // Sync the custom searchable dropdown's display label
@@ -2881,9 +2996,9 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                 return currentValue;
             }
 
-            const stillExists = Array.from(select.options).some(option => option.value === previousValue);
-            if (stillExists && previousValue) {
-                select.value = previousValue;
+            const wieder = cityLeagueWiederfinden(select, previousValue);
+            if (wieder) {
+                select.value = wieder;
                 syncSearchableSelectDisplay(select);
             } else {
                 select.value = '';

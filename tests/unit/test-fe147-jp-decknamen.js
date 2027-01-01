@@ -4,8 +4,9 @@
 const fs = require('fs'), path = require('path'), vm = require('vm'), assert = require('assert');
 const lies = f => fs.readFileSync(path.join(__dirname, '..', '..', f), 'utf8');
 const text = lies('js/app-city-league.js');
-const a = text.indexOf('let _jpDecknamen = null;'), e = text.indexOf('window.cityLeagueDeckHtml = cityLeagueDeckHtml;');
+const a = text.indexOf('let _jpDecknamen = null'), e = text.indexOf('window.cityLeagueFassungenZeigen = cityLeagueFassungenZeigen;');
 assert.ok(a > 0 && e > a, 'Abschnitt FE-147 nicht gefunden');
+const utils = lies('js/app-utils.js'), SCHLUESSEL = utils.slice(utils.indexOf('function archetypSchreibwegSchluessel('), utils.indexOf('/**', utils.indexOf('function archetypSchreibwegSchluessel('))) + '\n';
 let ok = 0;
 const pruefe = (was, f) => f().then(() => { ok++; console.log('ok - ' + was); });
 const welt = (format, antwort) => {
@@ -13,7 +14,7 @@ const welt = (format, antwort) => {
         escapeHtml: s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'),
         fetch: async () => antwort };
     vm.createContext(k);
-    vm.runInContext(text.slice(a, e) + '\nthis.f={laden:cityLeagueNamenLaden,name:cityLeagueDeckName,html:cityLeagueDeckHtml,zeile:cityLeagueDeckText};', k);
+    vm.runInContext(SCHLUESSEL + text.slice(a, e) + '\nthis.f={laden:cityLeagueNamenLaden,name:cityLeagueDeckName,html:cityLeagueDeckHtml,zeile:cityLeagueDeckText};', k);
     return k.f;
 };
 const DATEI = { ok: true, json: async () => ({ namen: { 'Kang Oger': { name: 'Kiste', aehnlich: 0.95 } } }) };
@@ -51,7 +52,7 @@ const DATEI = { ok: true, json: async () => ({ namen: { 'Kang Oger': { name: 'Ki
             initSearchableSelect() {}, applyPendingCombinedArchetypeSelection() {}, loadCityLeagueDeckData() {}, clearCityLeagueDeckView() {},
             document: { getElementById: el, createElement: () => ({ kinder: [], appendChild(x) { this.kinder.push(x); } }) } };
         vm.createContext(k);
-        vm.runInContext(text.slice(a, e) + ['renderFullComparisonTable', 'filterCityLeagueTable', 'populateCityLeagueDeckSelect'].map(n => funktion(text, n)).join('\n')
+        vm.runInContext(SCHLUESSEL + text.slice(a, e) + ['renderFullComparisonTable', 'filterCityLeagueTable', 'populateCityLeagueDeckSelect'].map(n => funktion(text, n)).join('\n')
             + '\nthis.f={laden:cityLeagueNamenLaden,tabelle:renderFullComparisonTable,suche:filterCityLeagueTable,auswahl:populateCityLeagueDeckSelect};', k);
         await k.f.laden();
         return { k, el };
@@ -88,7 +89,7 @@ const DATEI = { ok: true, json: async () => ({ namen: { 'Kang Oger': { name: 'Ki
     await pruefe('Tier-Liste nimmt denselben Helfer, die Namen sind vor dem Zeichnen geladen', async () => {
         const tier = lies('js/app-tier-meta.js'), i = tier.indexOf('async function renderCityLeagueTierList');
         const banner = /<div class="deck-banner-name">([^<]*)<\/div>/.exec(tier.slice(i))[1];
-        assert.ok(/window\.cityLeagueDeckHtml\(archetypeName\)/.test(banner), banner);
+        assert.ok(/window\.cityLeagueDeckHtml\(deck\)/.test(banner), banner);
         const laden = funktion(text, 'loadCityLeagueData').replace(/\/\/[^\n]*/g, '');
         assert.ok(laden.indexOf('await namenBereit') > 0 && laden.indexOf('await namenBereit') < laden.indexOf('results[0]'));
     });

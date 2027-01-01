@@ -193,6 +193,15 @@ describe('_aggregateWeightedSource', () => {
     // tournaments at controlled ages.
     const TODAY = new Date('2026-05-06T00:00:00Z').getTime();
 
+    it('DA-109: eine Gruppe zaehlt jede Fassung je Turnier mit ihrer eigenen Listenzahl', () => {
+        const z = (archetype, card_name, n, von) => ({ tournament_id: 'T1', tournament_date: '2026-05-04', archetype, card_name, deck_inclusion_count: n, total_decks_in_archetype: von });
+        const rows = [z('Kang Oger', 'Ball', 6, 6), z('Kang Meo', 'Ball', 1, 2), z('Kang Meo', 'Netz', 2, 2), z('Fremd', 'Ball', 9, 9)];
+        const r = FNS._aggregateWeightedSource(rows, 'GROUP:Kang Oger|Kang Meo', 1, TODAY, null);
+        assert.equal(r.weightedDenominator, 8); assert.equal(r.deckCount, 8); assert.equal(r.tournamentCount, 1);
+        assert.equal(r.weightedNumerators.get('ball'), 7); assert.equal(r.weightedNumerators.get('netz'), 2);
+        assert.equal(FNS._aggregateWeightedSource(rows, 'Kang Meo', 1, TODAY, null).weightedDenominator, 2);
+    });
+
     function makeRows() {
         return [
             // T1: 2026-05-04 → 2 days old (full weight)

@@ -245,6 +245,15 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                 || optionen.find(o => schluessel(o.value) === schluessel(wert)) || null;
         }
         window.cityLeagueOptionFinden = cityLeagueOptionFinden;
+        /** Die vorige Auswahl nach Formatwechsel oder Nachladen: gibt es die Gruppe dort nicht, die erste Fassung daraus. */
+        function cityLeagueWiederfinden(select, wert) {
+            if (!select || !wert) return '';
+            const einzeln = String(wert).replace(/^GROUP:/, '').split('|').filter(Boolean);
+            const option = cityLeagueOptionFinden(select, wert)
+                || Array.from(select.options).find(o => /^GROUP:/.test(o.value) && einzeln.some(n => o.value.slice(6).split('|').includes(n)))
+                || einzeln.map(n => cityLeagueOptionFinden(select, n)).find(Boolean);
+            return option ? option.value : '';
+        }
         /** Ein lesbarer Name fuer Bildkopf, Deckname und Journal: nie „GROUP:A|B“. */
         function cityLeagueArchetypName(wert) {
             if (!/^GROUP:/.test(String(wert || ''))) return wert;
@@ -1183,10 +1192,10 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                 const currentValue = deckSelect ? deckSelect.value : '';
                 let restoredSelection = currentValue; // already set by pending
                 if (!currentValue && deckSelect && previousDeckValue) {
-                    const stillExists = Array.from(deckSelect.options).some(option => option.value === previousDeckValue);
-                    if (stillExists) {
-                        deckSelect.value = previousDeckValue;
-                        restoredSelection = previousDeckValue;
+                    const wieder = cityLeagueWiederfinden(deckSelect, previousDeckValue);
+                    if (wieder) {
+                        deckSelect.value = wieder;
+                        restoredSelection = wieder;
                         syncSearchableSelectDisplay(deckSelect);
                     }
                 }
@@ -2276,10 +2285,10 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                 const currentValue = deckSelect ? deckSelect.value : '';
                 let restoredAnalysisDeck = currentValue;
                 if (!currentValue && deckSelect && previousDeckValue) {
-                    const stillExists = Array.from(deckSelect.options).some(option => option.value === previousDeckValue);
-                    if (stillExists) {
-                        deckSelect.value = previousDeckValue;
-                        restoredAnalysisDeck = previousDeckValue;
+                    const wieder = cityLeagueWiederfinden(deckSelect, previousDeckValue);
+                    if (wieder) {
+                        deckSelect.value = wieder;
+                        restoredAnalysisDeck = wieder;
                         syncSearchableSelectDisplay(deckSelect);
                     }
                 }
@@ -2976,9 +2985,9 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                 return currentValue;
             }
 
-            const stillExists = Array.from(select.options).some(option => option.value === previousValue);
-            if (stillExists && previousValue) {
-                select.value = previousValue;
+            const wieder = cityLeagueWiederfinden(select, previousValue);
+            if (wieder) {
+                select.value = wieder;
                 syncSearchableSelectDisplay(select);
             } else {
                 select.value = '';

@@ -194,13 +194,17 @@ def decks_vom_neuen_set(zeilen, set_jp, listen):
     return {d for (d, _), n in zaehler.items() if n >= NEUES_SET_ANTEIL * listen[d]}
 
 
-def decknamen(zeilen_jp, zeilen_intl, set_jp, seitenname=None):
+def nur_in_japan(zeilen_jp, zeilen_intl, set_jp):
+    """Das Set-Kuerzel, solange das Set bei uns noch nicht erschienen ist, sonst None."""
     # Ist das Set auch bei uns erschienen, zaehlen seine Karten ganz normal mit. Beleg sind seine
     # Pokemon-ex in unseren Listen, die meisten davon: ein einzelner Name kann ein Nachdruck sein.
     bei_uns = {r["card_name"] for r in zeilen_intl}
     neue_ex = {r["card_name"] for r in zeilen_jp if r["set_code"] == set_jp and r["card_name"].endswith(" ex")}
-    if neue_ex and 2 * len(neue_ex & bei_uns) > len(neue_ex):
-        set_jp = None
+    return None if neue_ex and 2 * len(neue_ex & bei_uns) > len(neue_ex) else set_jp
+
+
+def decknamen(zeilen_jp, zeilen_intl, set_jp, seitenname=None):
+    set_jp = nur_in_japan(zeilen_jp, zeilen_intl, set_jp)
     jp, n_jp = kartenbilder(zeilen_jp, set_jp)
     intl, n_intl = kartenbilder(zeilen_intl)
     kandidaten = [d for d, n in n_intl.most_common(25) if n >= NAMEN_MIN_INTL]
@@ -221,7 +225,7 @@ def decknamen(zeilen_jp, zeilen_intl, set_jp, seitenname=None):
     return aus
 
 
-def gleichnamige(alle, zeilen_jp, set_jp, namen) -> list:
+def gleichnamige(alle, zeilen_jp, zeilen_intl, set_jp, namen) -> list:
     """Japanische Decks, die selbst heissen wie ein Ziel in namen — ohne die Decks vom neuen Set.
 
     alle: die Namen aus city_league_archetypes.csv. Die laesst „Mega“ manchmal weg („Lucario Hariyama“), die
@@ -231,7 +235,7 @@ def gleichnamige(alle, zeilen_jp, set_jp, namen) -> list:
     ohne_mega = lambda d: wort(re.sub(r"^mega ", "", d.lower()))  # noqa: E731  (wie _normalizeArchetypeNoMega)
     ziele = {wort(e["name"]) for e in namen.values()}
     karten = {r["archetype"] for r in zeilen_jp}
-    neu = decks_vom_neuen_set(zeilen_jp, set_jp, kartenbilder(zeilen_jp)[1])
+    neu = decks_vom_neuen_set(zeilen_jp, nur_in_japan(zeilen_jp, zeilen_intl, set_jp), kartenbilder(zeilen_jp)[1])
     aus = set()
     for d in (set(alle) | karten) - set(namen):
         if wort(d) in ziele:
@@ -268,7 +272,7 @@ def schreibe_namen(set_jp) -> int:
     ZIEL_NAMEN.write_text(json.dumps(
         {"_meta": {"beschreibung": "Japanischer Deckname -> Name bei uns (FE-147), ueber den Inhalt der Listen. Decks mit demselben Namen zaehlt die Seite zusammen, samt den gleichnamigen (DA-109). Erzeugt von scripts/build_jp_vorbereitung.py.",
                    "quelle": f"data/city_league_analysis.csv, data/tournament_cards_data_cards_{format_}.csv", "schwelle": NAMEN_SCHWELLE},
-         "gleichnamig": gleichnamige({r["archetype"] for r in lies("city_league_archetypes.csv")}, jp, set_jp, namen), "namen": namen}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+         "gleichnamig": gleichnamige({r["archetype"] for r in lies("city_league_archetypes.csv")}, jp, intl, set_jp, namen), "namen": namen}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return len(namen)
 
 

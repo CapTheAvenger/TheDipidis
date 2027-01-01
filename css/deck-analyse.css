@@ -645,7 +645,9 @@
 
 /* DA-109: gleichnamige Japan-Decks zusammengezaehlt, die Fassungen klappen darunter auf. */
 #city-league .cl-sammelzeile { display: flex; align-items: center; gap: 6px; text-align: left; }
-#city-league .cl-fassungen-knopf { display: block; min-height: 32px; padding: 0; border: 0; background: none; color: var(--ink-2); font: inherit; font-size: var(--fs-xs); font-weight: 400; text-align: left; cursor: pointer; }
+/* Zwei Zeilen uebereinander: je 28 px (Mindestmass der Seite 24), sonst wird die Zeile am Handy 101 px hoch. */
+#city-league .cl-sammelzeile .archetype-jump-link { display: flex; align-items: flex-end; min-height: 28px !important; padding-block: 0 !important; line-height: 1.2; }
+#city-league .cl-fassungen-knopf { display: flex; align-items: flex-start; gap: 4px; min-height: 28px !important; padding: 0; border: 0; background: none; color: var(--ink-2); font: inherit; font-size: var(--fs-xs); font-weight: 400; text-align: left; cursor: pointer; }
 #city-league .cl-fassungen-knopf::after { content: ' \25BE'; }
 #city-league .cl-fassungen-knopf[aria-expanded="true"]::after { content: ' \25B4'; }
 #city-league .cl-fassung[hidden] { display: none; }

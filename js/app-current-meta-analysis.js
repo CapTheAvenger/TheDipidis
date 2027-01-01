@@ -4233,7 +4233,7 @@
             const mismatchBanner = archMismatch
                 ? `<div class="uv-card-diff-mismatch">${
                     (t('matchup.userVsVanillaDiffMismatch') || 'Vanilla baseline was captured for "{src}" — run Consistency Generate for "{tgt}" to refresh.')
-                        .replace('{src}', baselineArch).replace('{tgt}', archetype)
+                        .replace('{src}', window.cityLeagueArchetypName ? window.cityLeagueArchetypName(baselineArch) : baselineArch).replace('{tgt}', archetype)
                 }</div>`
                 : '';
 

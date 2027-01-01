@@ -37,7 +37,7 @@ async function welt({ datei = DATEI, format = 'current', breite = 1400, sprache 
     vm.runInContext([...['archetypSchreibwegSchluessel', 'legeSchreibwegeZusammen'].map(n => schneide(UTILS, n)), schneide(CORE, 'parseArchetypeSelection'),
         'window.archetypSchreibwegSchluessel = archetypSchreibwegSchluessel; window.legeSchreibwegeZusammen = legeSchreibwegeZusammen;', BLOCK,
         ...['renderFullComparisonTable', 'filterCityLeagueTable', 'populateCityLeagueDeckSelect'].map(n => schneide(CITY, n)),
-        'this.f = { zusammen: cityLeagueNamenZusammen, text: cityLeagueDeckText, html: cityLeagueDeckHtml, tabelle: renderFullComparisonTable, suche: filterCityLeagueTable, auswahl: populateCityLeagueDeckSelect, name: cityLeagueArchetypName, laden: cityLeagueNamenLaden };'].join('\n'), k);
+        'this.f = { zusammen: cityLeagueNamenZusammen, text: cityLeagueDeckText, html: cityLeagueDeckHtml, tabelle: renderFullComparisonTable, suche: filterCityLeagueTable, auswahl: populateCityLeagueDeckSelect, name: cityLeagueArchetypName, laden: cityLeagueNamenLaden, wieder: cityLeagueWiederfinden };'].join('\n'), k);
     await k.f.laden();
     return { k, f: k.f, el };
 }
@@ -116,6 +116,21 @@ describe('DA-109: gleichnamige Japan-Decks zusammengezaehlt', () => {
         const o = el('cityLeagueDeckSelect').options.map(x => [x.value, x.textContent]);
         assert.deepEqual(o.filter(x => /Kang/.test(x[0])), [['GROUP:Kang Oger|Kang Meo', 'Kiste (4 cl.decks) \u00b7 2 japanische Fassungen'], ['Kang Meo', 'Kiste (1 cl.deckSingular) \u00b7 Kang Meo'], ['Kang Oger', 'Kiste (3 cl.decks) \u00b7 Kang Oger']]);
         assert.deepEqual(k.geladen, ['GROUP:Kang Oger|Kang Meo'], 'ein Link in anderer Reihenfolge trifft dieselbe Auswahl');
+    });
+
+    it('Formatwechsel: fehlt die Gruppe im anderen Format, traegt die erste vorhandene Fassung die Auswahl', async () => {
+        const { f } = await welt(), sel = (...w) => ({ options: ['', ...w].map(value => ({ value })) });
+        assert.equal(f.wieder(sel('Anderes', 'Kang Meo'), 'GROUP:Kang Oger|Kang Meo'), 'Kang Meo');
+        assert.equal(f.wieder(sel('Kang Oger', 'GROUP:Kang Oger|Kang Meo|Meo Oger'), 'GROUP:Kang Oger|Kang Meo'), 'GROUP:Kang Oger|Kang Meo|Meo Oger');
+        assert.equal(f.wieder(sel('GROUP:Kang Oger|Kang Meo', 'Kang Meo'), 'Kang Meo'), 'Kang Meo', 'eine einzeln gewaehlte Fassung bleibt einzeln');
+        assert.equal(f.wieder(sel('Anderes'), 'GROUP:Kang Oger|Kang Meo'), '');
+    });
+
+    it('„Warum dieses Deck?“ nennt den lesbaren Namen', () => {
+        const ohne = lies('js', 'app-deck-builder.js').replace(/^\s*\/\/.*$/gm, ''), stellen = ohne.match(/.*(archLabel = |archetyp: ).*report\.archetype.*/g);
+        assert.equal(stellen.length, 2);
+        for (const s of stellen) assert.match(s, /cityLeagueArchetypName\(report\.archetype\)/);
+        for (const s of ohne.match(/\$\{[^}]*report\.archetype[^}]*\}/g)) assert.match(s, /cityLeagueArchetypName/);
     });
 
     it('nirgends steht „GROUP:“ als Name: Bildkopf, gespeichertes Deck, Journal, Build-vs', async () => {

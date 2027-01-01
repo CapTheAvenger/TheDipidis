@@ -872,6 +872,7 @@ const translations = {
     'profile.dexImport':        'Dex Import',
     'profile.save':             'Save',
     'profile.metaBinder':       'Meta Binder',
+    'profile.binder': 'Card Binder', 'binder.neu': 'New binder', 'binder.untertitel': 'Your cards as a binder to flip through and show. Plan cards for decks in the Custom Binder.',
     'profile.customBinder':     'Custom Binder',
 
     // ── Archetyp-Box (FE-13) ─────────────────────────────────
@@ -4032,6 +4033,7 @@ const translations = {
     'profile.dexImport':        'Dex Import',
     'profile.save':             'Speichern',
     'profile.metaBinder':       'Meta Binder',
+    'profile.binder': 'Sammelbinder', 'binder.neu': 'Neuer Binder', 'binder.untertitel': 'Deine Karten als Binder zum Blättern und Zeigen. Karten für Decks planst du im Custom Binder.',
     'profile.customBinder':     'Custom Binder',
 
     // ── Archetyp-Box (FE-13) ─────────────────────────────────

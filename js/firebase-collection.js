@@ -4293,6 +4293,7 @@ function switchProfileTab(tabName) {
   }
 
   // Archetyp-Boxen (FE-13): Liste aus dem Konto holen und zeichnen.
+  if (tabName === 'binder' && window.Binder) window.Binder.profilOeffnen();   // FE-158
   if (tabName === 'archetypbox' && window.ArchetypBox) {
     window.ArchetypBox.profilOeffnen();
   }

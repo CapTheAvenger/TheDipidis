@@ -124,6 +124,9 @@ describe('DA-109: gleichnamige Japan-Decks zusammengezaehlt', () => {
         assert.equal(f.wieder(sel('Kang Oger', 'GROUP:Kang Oger|Kang Meo|Meo Oger'), 'GROUP:Kang Oger|Kang Meo'), 'GROUP:Kang Oger|Kang Meo|Meo Oger');
         assert.equal(f.wieder(sel('GROUP:Kang Oger|Kang Meo', 'Kang Meo'), 'Kang Meo'), 'Kang Meo', 'eine einzeln gewaehlte Fassung bleibt einzeln');
         assert.equal(f.wieder(sel('Anderes'), 'GROUP:Kang Oger|Kang Meo'), '');
+        assert.equal(f.wieder(sel('GROUP:Kang Oger|Kang Meo|Fremd', 'Kang Oger'), 'GROUP:Kang Oger|Kang Meo'), 'Kang Oger', '„Alle Varianten“ ist ein anderes Deck');
+        assert.equal(f.wieder(sel('GROUP:Kang Oger|Kang Meo', 'Kang Oger'), 'Kang Oger'), 'GROUP:Kang Oger|Kang Meo', 'zurueck im alten Format gilt wieder die Gruppe');
+        assert.equal(f.wieder(sel('GROUP:Kang Oger|Kang Meo', 'Kang Oger'), 'Kang Oger'), 'Kang Oger', 'danach bleibt eine selbst gewaehlte Fassung stehen');
     });
 
     it('„Warum dieses Deck?“ nennt den lesbaren Namen', () => {

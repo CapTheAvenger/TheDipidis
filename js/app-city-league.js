@@ -245,14 +245,25 @@ function cityLeagueOffSeasonHtml(istVergangenheit) {
                 || optionen.find(o => schluessel(o.value) === schluessel(wert)) || null;
         }
         window.cityLeagueOptionFinden = cityLeagueOptionFinden;
-        /** Die vorige Auswahl nach Formatwechsel oder Nachladen: gibt es die Gruppe dort nicht, die erste Fassung daraus. */
+        /** Die vorige Auswahl nach Formatwechsel oder Nachladen: gibt es die Gruppe dort nicht, die erste Fassung daraus.
+            „Alle Varianten“ ist ein anderes Deck und springt nie ein. Zurueck im alten Format gilt wieder die Gruppe. */
+        let _clErsatzFuer = null;
         function cityLeagueWiederfinden(select, wert) {
             if (!select || !wert) return '';
-            const einzeln = String(wert).replace(/^GROUP:/, '').split('|').filter(Boolean);
-            const option = cityLeagueOptionFinden(select, wert)
-                || Array.from(select.options).find(o => /^GROUP:/.test(o.value) && einzeln.some(n => o.value.slice(6).split('|').includes(n)))
+            if (_clErsatzFuer && _clErsatzFuer.fassung === wert) wert = _clErsatzFuer.gruppe;
+            _clErsatzFuer = null;
+            const teile = (w) => String(w).replace(/^GROUP:/, '').split('|').filter(Boolean), einzeln = teile(wert);
+            const selbesDeck = (w) => {
+                const namen = new Set(teile(w).concat(einzeln).map(n => cityLeagueNamensGruppe(n)));
+                return namen.size === 1 && !namen.has(null);
+            };
+            const option = cityLeagueOptionFinden(select, wert);
+            if (option) return option.value;
+            if (!/^GROUP:/.test(wert)) return '';
+            const ersatz = Array.from(select.options).find(o => /^GROUP:/.test(o.value) && selbesDeck(o.value))
                 || einzeln.map(n => cityLeagueOptionFinden(select, n)).find(Boolean);
-            return option ? option.value : '';
+            if (ersatz) _clErsatzFuer = { fassung: ersatz.value, gruppe: wert };
+            return ersatz ? ersatz.value : '';
         }
         /** Ein lesbarer Name fuer Bildkopf, Deckname und Journal: nie „GROUP:A|B“. */
         function cityLeagueArchetypName(wert) {

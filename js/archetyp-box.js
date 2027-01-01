@@ -4524,9 +4524,51 @@
         const teile = String(id || '').split('|');
         const sk = teile.slice(0, 3).join('|');
         const key = teile[3];
+        // Der Play!-Stempel liegt unter dem Schlüssel der Kartendatenbank (FE-95), nicht bei den Fassungen
+        if (key === PLAY_STEMPEL) { const o = bestandOrt(id); return (o.art === 'normal' ? besitzIn(o.id) : 0) + alterPlayStempel(sk); }
         if (!key) return besitzIn(sk);
         if (key === 'reverse') return besitzReverseIn(sk);
         return typeof window.sammlungVarianteVon === 'function' ? window.sammlungVarianteVon(sk, key) : 0;
+    }
+    /** Wo der Bestand dieser Kennung liegt: {art: 'normal'|'reverse'|'variante', id, key} (js/tausch.js). */
+    function bestandOrt(id) {
+        const t = String(id || '').split('|'), sk = t.slice(0, 3).join('|'), key = t[3];
+        if (!key) return { art: 'normal', id: sk, key: '' };
+        if (key === 'reverse') return { art: 'reverse', id: sk, key: '' };
+        const pk = key === PLAY_STEMPEL && !alterPlayStempel(sk) ? prizePackSchluessel({ set: t[1], number: t[2] }, { name: t[0] }) : null;
+        return pk ? { art: 'normal', id: pk, key: '' } : { art: 'variante', id: sk, key: key };
+    }
+    /** Die Boxen, in denen genau diese Fassung als echte Karte steckt: [{boxId, name, kartenId, druckId, key, n}], Spielboxen zuletzt. */
+    function boxStellen(id) {
+        const t = String(id || '').split('|'), pps = /^PPS\d+([A-Z0-9]+)$/i.exec(t[1] || '');
+        const ziel = pps ? [t[0], pps[1].toUpperCase(), t[2], PLAY_STEMPEL].join('|') : id, aus = [];
+        boxen.concat([autoBox, autoBoxLegal, autoBoxRot].filter(Boolean)).forEach(function (b) {
+            (b.karten || []).forEach(function (roh) {
+                const k = normiert(roh);
+                if (k.status === 'proxy') return;
+                (k.drucke || []).forEach(function (d) {
+                    const sk = sammlungsSchluessel(d, k);
+                    const nimm = function (key, n) { if (n > 0 && tauschId(sk, key) === ziel) aus.push({ boxId: b.id, name: fensterName(b), kartenId: roh.id, druckId: d.id, key: key, n: n }); };
+                    nimm('n', Math.max(0, nullBis(d.n) - nullBis(d.r) - variantenSumme(d.v))); nimm('r', nullBis(d.r));
+                    if (d.v) Object.keys(d.v).forEach(function (key) { nimm(key, nullBis(d.v[key])); });
+                });
+            });
+        });
+        return aus;
+    }
+    /** Stellen aus boxStellen leeren (richtung -1) oder wieder füllen (1). */
+    function boxenAendern(stellen, richtung) {
+        stellen.forEach(function (s) {
+            const box = boxVon(s.boxId), roh = box && (box.karten || []).find(function (k) { return k.id === s.kartenId; });
+            if (!roh) return;
+            const liste = fensterListe(normiert(roh)), j = liste.findIndex(function (x) { return x.id === s.druckId; });
+            if (j >= 0) { const neu = druckeSetzen(box, s.kartenId, druckVariante(liste, j, s.key, richtung * s.n)); neu.id = box.id; schreiben(neu); }
+        });
+    }
+    /** Auswahl der Fassungen eines Prints für js/tausch.js: [{key, name}], Grundfassung zuerst. */
+    function fassungsWahl(id) {
+        const t = String(id || '').split('|'), r = rec(t[1], t[2]), daten = variantenVon(t[1], t[2]);
+        return variantenZeilen(daten, reverseMoeglich(r && r.rarity, reversePreis(r)), null, seiteDeutsch()).filter(function (z) { return !z.ersatz && !z.unklar && !z.ohneMuster; });
     }
     let tauschTakt = null;
     let tauschLaeuft = false;
@@ -4726,7 +4768,7 @@
         const k = normiert(roh), liste = fensterListe(k), j = liste.findIndex(function (y) { return y.id === x.id; });
         if (j < 0) return null;
         const drinZahl = drin(k), soll = gefordertVon(k);
-        return { box: box, k: k, liste: liste, j: j, drin: drinZahl, soll: soll, offen: Math.max(0, soll - drinZahl), fassung: boxWert(liste[j], w.key) };
+        return { box: box, k: k, liste: liste, j: j, drin: drinZahl, soll: soll, proxy: k.status === 'proxy', offen: Math.max(0, soll - drinZahl), fassung: boxWert(liste[j], w.key) };
     }
     function boxWahlZeichnen() {
         const d = el('abxBoxWahl');
@@ -4740,10 +4782,11 @@
             w.menge[n] = menge;
             return '<div class="abx-bw-zeile"><span class="abx-vt-name"><span>' + esc(fensterName(s.box)) + '<small>'
                 + esc(tx('abx.bwStand', { n: s.drin, soll: s.soll > 0 ? s.soll : '–' }, '{n} von {soll} drin')
+                    + (s.proxy ? ' (Proxy)' : s.soll > 0 && !s.offen ? ' · ' + tx('abx.bwKomplett', null, 'komplett') : '')
                     + (s.fassung ? ' · ' + tx('abx.bwFassung', { n: s.fassung }, 'davon {n}× diese Fassung') : '')) + '</small></span></span>'
                 + '<span class="abx-z"><button type="button" onclick="ArchetypBox._fBoxMenge(' + n + ',-1)" aria-label="' + esc(fensterName(s.box) + ' ' + tx('abx.zWeniger', null, 'weniger')) + '">−</button>'
                 + '<b class="abx-bw-n">' + menge + '</b><button type="button" onclick="ArchetypBox._fBoxMenge(' + n + ',1)" aria-label="' + esc(fensterName(s.box) + ' ' + tx('abx.zMehr', null, 'mehr')) + '">+</button></span>'
-                + '<button type="button" class="btn btn-primary abx-bw-los" onclick="ArchetypBox._fBoxPacken(' + n + ')">' + esc(tx('abx.bwPacken', null, 'Einpacken')) + '</button></div>';
+                + '<button type="button" class="btn ' + (s.soll > 0 && !s.offen ? 'btn-outline' : 'btn-primary') + ' abx-bw-los" onclick="ArchetypBox._fBoxPacken(' + n + ')">' + esc(tx('abx.bwPacken', null, 'Einpacken')) + '</button></div>';
         }).join('');
         d.querySelector('.abx-dialog-inhalt').innerHTML = '<h3 id="abxBoxWahlTitel">' + esc(tx('abx.bwTitel', null, 'In welche Box?')) + '</h3>'
             + '<p class="abx-dialog-zeile">' + esc(x.set + ' ' + x.number + name) + '</p>' + zeilen
@@ -5781,6 +5824,7 @@
         variantenName: variantenName,
         variantenPreis: function (set, number, key) { const z = fassungVon(set, number, key); return z ? z[1] : null; },
         variantenLaden: variantenLaden,
+        bestandOrt: bestandOrt, boxStellen: boxStellen, boxenAendern: boxenAendern, fassungen: fassungsWahl,
         variantenProdukt: function (set, number, key) { const z = fassungVon(set, number, key); return (z && z[2] && z[2].cm) || null; },
         _fGross: fassungGross, _fBoxWahl: boxWahlOeffnen, _fBoxMenge: boxMenge, _fBoxPacken: boxPacken, _fBoxZu: boxWahlSchliessen,
         _fAktion: fensterAktion,

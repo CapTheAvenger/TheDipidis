@@ -1,12 +1,12 @@
 // Service Worker for Pokemon TCG Analysis PWA
-// v202701012318
+// v202701012340
 // Strategies:
 //   HTML / navigation → Network-first  (users always see latest version)
 //   JS / CSS          → Network-first  (always serve fresh; fall back to cache offline)
 //   Images            → Cache-first    (rarely change)
 //   Data files        → Network-first  (fresh scraper output; fall back to cache offline)
 
-const CACHE_NAME = 'tcg-analysis-v202701012318';
+const CACHE_NAME = 'tcg-analysis-v202701012340';
 
 // Static shell — cached on install.
 //
@@ -165,6 +165,7 @@ const SHELL_ASSETS = [
   './js/karten-stempel.js',
   './js/binder-buch.js',
   './js/binder.js',
+  './js/tausch.js',
   './js/karten-scan.js',
   './js/card-capability-engine.js',
   './js/tech-ideen.js',

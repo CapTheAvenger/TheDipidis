@@ -2101,6 +2101,7 @@ function updateWishlistUI(searchFilter = '', setFilter = '') {
     });
     const searchResults = document.getElementById('wishlist-search-results');
     if (searchResults) searchResults.textContent = '';
+    if (window.Tausch) window.Tausch.leiste('rein');
     return;
   }
 
@@ -2233,6 +2234,7 @@ function updateWishlistUI(searchFilter = '', setFilter = '') {
               <span class="wunsch-ziel-eur">€</span>
               ${buildWishlistTargetPill(wishlistPriceRaw, maxPrice)}
             </div>
+            ${window.Tausch ? window.Tausch.knopf('rein', cardId, price, card.name) : ''}
             <div class="wunsch-knoepfe">
               <button type="button" data-klein class="wunsch-knopf wunsch-prints" onclick="openRaritySwitcherFromDB('${safeNameJs}', '${escapeJsSingleQuoted(cardSet || '')}', '${escapeJsSingleQuoted(cardNumber || '')}', 'wunschliste')" title="${getLang()==='de' ? 'Andere Prints dieser Karte — einzeln auf die Wunschliste' : 'Other prints of this card — add individually to the wishlist'}">★<span class="wunsch-knopf-text"> Prints</span></button>
               <button type="button" data-klein class="wunsch-knopf wunsch-sammlung${ownedCount > 0 ? ' hat' : ''}" onclick="addOwnedFromWishlist('${safeCardIdJs}')" title="${escapeHtml(t('akt.addCollectionOwned').replace('{n}', ownedCount))}">+<span class="wunsch-knopf-text"> ${getLang()==='de' ? 'Sammlung' : 'Owned'}</span> ${ownedCount}/${maxLabel}</button>
@@ -2263,6 +2265,7 @@ function updateWishlistUI(searchFilter = '', setFilter = '') {
   } else {
     wishlistGrid.innerHTML = getEmptyStateBoxHtml({ title: t('leer.wishlistTitle'), description: t('leer.wishlistDesc'), icon: 'pokeball' });
   }
+  if (window.Tausch) window.Tausch.leiste('rein');
 }
 
 // Open wishlist as compact grid modal (for screenshot / sharing)
@@ -6673,6 +6676,7 @@ function updateTradelistUI(searchFilter = '', setFilter = '') {
     });
     const searchResults = document.getElementById('tradelist-search-results');
     if (searchResults) searchResults.textContent = '';
+    if (window.Tausch) window.Tausch.leiste('raus');
     return;
   }
 
@@ -6803,6 +6807,7 @@ function updateTradelistUI(searchFilter = '', setFilter = '') {
               <span style="font-size: max(11px, 0.72em); color: var(--tint-ok-ink); font-weight: 600;">\u20ac</span>
             </div>
             ${buildTradelistUnderpricedPill(price || card.eur_price, minPriceRaw)}
+            ${window.Tausch ? window.Tausch.knopf('raus', cardId, price, card.name) : ''}
           </div>
         </div>
       `);
@@ -6812,10 +6817,11 @@ function updateTradelistUI(searchFilter = '', setFilter = '') {
   const searchResults = document.getElementById('tradelist-search-results');
   if (searchResults) {
     const isFiltered = searchFilter || setFilter;
-    const minValStr = totalMinValue > 0 ? ` \u00b7 Trade-Wert: ca ${totalMinValue.toFixed(2).replace('.', ',')} \u20ac` : '';
+    const de = getLang() === 'de';
+    const minValStr = totalMinValue > 0 ? ` \u00b7 ${de ? 'Tauschwert' : 'Trade value'}: ca ${totalMinValue.toFixed(2).replace('.', ',')} \u20ac` : '';
     searchResults.textContent = isFiltered
-      ? `Showing ${matchingCards} of ${totalCards} cards${minValStr}`
-      : (totalCards > 0 ? `${totalCards} cards${minValStr}` : '');
+      ? (de ? `${matchingCards} von ${totalCards} Karten${minValStr}` : `Showing ${matchingCards} of ${totalCards} cards${minValStr}`)
+      : (totalCards > 0 ? `${totalCards} ${de ? (totalCards === 1 ? 'Karte' : 'Karten') : (totalCards === 1 ? 'card' : 'cards')}${minValStr}` : '');
   }
 
   if (tradelistHtml.length > 0) {
@@ -6825,6 +6831,7 @@ function updateTradelistUI(searchFilter = '', setFilter = '') {
   } else {
     tradelistGrid.innerHTML = getEmptyStateBoxHtml({ title: t('leer.tradelistTitle'), description: t('leer.tradelistDesc'), icon: 'pokeball' });
   }
+  if (window.Tausch) window.Tausch.leiste('raus');
   // Preise und Links je Fassung liegen in je einer Datei je Set: holen, dann einmal neu zeichnen
   const AB = window.ArchetypBox;
   if (AB && typeof AB.variantenLaden === 'function') {

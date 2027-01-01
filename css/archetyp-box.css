@@ -534,3 +534,24 @@
 .abx-bw-zeile .abx-z { justify-self: start; }
 .abx-bw-n { min-width: 1.6em; text-align: center; font-size: 16px; }
 .abx-bw-los { min-height: 36px; padding: 6px 12px; }
+
+/* FE-161, FE-162: markieren und abschließen in Tausch- und Wunschliste (js/tausch.js) */
+.tz-zeile { display: flex; align-items: center; justify-content: center; gap: 4px; margin-top: 6px; min-height: 40px; }
+.tz-zeile button { flex: 0 1 40px; min-width: 32px; padding: 0; height: 40px; border: 1px solid var(--line); border-radius: 20px; background: transparent; color: var(--ink-2); font-weight: 700; font-size: 16px; cursor: pointer; }
+.tz-zeile .tz-an { flex: 1 1 auto; font-size: 14px; padding: 0 8px; }
+.tz-zeile b { flex: 1 1 0; min-width: 0; text-align: center; font-size: 14px; white-space: nowrap; }
+.tz-zeile button:disabled { opacity: .35; cursor: default; }
+.tz-zeile.tz-markiert { border-radius: 20px; background: var(--tint-ok); color: var(--tint-ok-ink); }
+.tz-zeile.tz-markiert button { border-color: var(--tint-ok-ink); color: var(--tint-ok-ink); }
+.tz-leiste { position: sticky; top: 8px; z-index: var(--z-sticky); display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; margin-bottom: 12px; padding: 10px 14px; border: 1px solid var(--tint-ok-ink); border-radius: var(--r-md); background: var(--surface-1); color: var(--ink); box-shadow: 0 4px 14px rgba(0, 0, 0, .18); }
+.tz-leiste[hidden] { display: none; }
+.tz-summen { display: flex; flex-direction: column; gap: 2px; font-size: var(--fs-sm); }
+.tz-knoepfe { display: flex; gap: 8px; margin-left: auto; }
+.tz-dialog h4 { margin: 14px 0 4px; }
+.tz-dialog ul { list-style: none; margin: 0; padding: 0; }
+.tz-dialog li { padding: 8px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.tz-dialog li small { display: block; color: var(--ink-3); font-size: var(--fs-sm); }
+.tz-dialog select { display: block; min-height: 40px; margin: 4px 0; max-width: 100%; font-size: 16px; }
+/* Nachbesserung der Abnahme 02.01.: eine Trennlinie in der Boxwahl, größere Tippfläche am Preis */
+.abx-bw-zeile .abx-vt-name { border-top: 0; padding-top: 0; }
+.abx-vt-preis { min-height: 32px; padding: 7px 0; }

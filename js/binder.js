@@ -206,5 +206,16 @@
 
     document.addEventListener('click', (e) => { const k = e.target.closest && e.target.closest('#profile-binder button'); if (!k) return; if (k.dataset.auf) oeffnen(k.dataset.auf); else if (k.dataset.weg) loeschen(k.dataset.weg); else if (k.id === 'binderNeu') neuerBinder(); });
     document.addEventListener('languageChanged', () => { const p = document.getElementById('profile-binder'); if (p && !p.classList.contains('d-none')) zeichne(); });
-    window.Binder = Object.assign({ profilOeffnen, oeffnen }, API);
+    /* Ein abgeschlossener Tausch nimmt die Karten auch aus den Bindern (js/tausch.js) und legt sie beim Rückgängigmachen zurück. */
+    function stellen(liste) { return liste.flatMap((x) => binder.flatMap((b) => b.karten.filter((k) => k.id === x.id).map((k) => ({ binder: b.id, name: b.name, id: x.id, n: Math.min(k.n, x.n) })))); }
+    function buche(liste, richtung) {
+        new Set(liste.map((x) => x.binder)).forEach((bid) => {
+            const b = binder.find((x) => x.id === bid); if (!b) return;
+            liste.filter((x) => x.binder === bid).forEach((x) => { const k = b.karten.find((y) => y.id === x.id), n = (k ? k.n : 0) + richtung * x.n; if (k) k.n = n; else if (n > 0) b.karten.push({ id: x.id, n }); });
+            b.karten = b.karten.filter((k) => k.n > 0); speichern(b);
+        });
+        zeichne();
+    }
+    const abziehen = (liste) => { const s = stellen(liste); buche(s, -1); return s; }, zurueckLegen = (s) => buche(s, 1);
+    window.Binder = Object.assign({ profilOeffnen, oeffnen, laden, stellen, abziehen, zurueckLegen }, API);
 })();

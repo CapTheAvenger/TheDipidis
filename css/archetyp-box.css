@@ -505,3 +505,22 @@
 .abx-umzug-karte img { width: 48px; aspect-ratio: 63 / 88; object-fit: cover; border-radius: 4px; flex: none; }
 .abx-umzug-karte b { color: var(--ink); }
 .abx-umzug-mehr { align-self: center; font-size: var(--fs-sm); color: var(--ink-3); }
+
+/* UI-184: gestempelte Fassung mit eigenem Bild; der Stempel liegt in Prozent auf dem Kartenbild (js/karten-stempel.js). */
+.ks-karte { position: relative; display: block; line-height: 0; }
+.ks-karte .ks-bild { width: 100%; display: block; }
+.ks-karte .ks-st, .abx-fenster-druck .ks-karte .ks-st { position: absolute; width: auto; height: auto; aspect-ratio: auto; background: none; border-radius: 0; outline: none; pointer-events: none; }
+.abx-vt-name { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.abx-vt-name > span { min-width: 0; }
+.abx-vt-bild { flex: none; width: 46px; padding: 0; border: 0; border-radius: 4px; background: none; cursor: zoom-in; overflow: hidden; }
+.abx-fenster-druck .abx-vt-bild .ks-bild { width: 100%; border-radius: 4px; outline: none; }
+.abx-vt-preis { display: inline-block; padding: 4px 0; color: var(--brand); font-weight: 700; text-decoration: none; }
+.abx-vt-preis:hover { text-decoration: underline; }
+.ks-gross { position: fixed; inset: 0; z-index: 2147483000; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgba(0, 0, 0, 0.8); cursor: zoom-out; outline: none; }
+.ks-gross .ks-karte { width: min(420px, 92vw, 62vh); }
+.ks-gross .ks-bild { border-radius: 4.5% / 3.2%; }
+/* FE-156: einpacken aus dem Sammlungsfenster */
+.abx-vt.is-sammlung .abx-tausch-zelle { flex-wrap: wrap; max-width: 92px; }
+.abx-bw-zeile { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 8px; align-items: center; padding: 8px 0; border-top: 1px solid var(--line); }
+.abx-bw-n { min-width: 1.6em; text-align: center; font-size: 16px; }
+.abx-bw-los { min-height: 36px; padding: 6px 12px; }

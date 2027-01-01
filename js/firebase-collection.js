@@ -6641,6 +6641,14 @@ async function clearTradelist() {
 }
 
 // ── Update Trade List UI ─────────────────────────────────
+/** Preis genau dieser Fassung, oder null (DA-113): eigener Preis, beim Reverse notfalls der Reverse-Preis der Karte. */
+function _tauschVariantenPreis(card, set, number, variante) {
+  const AB = window.ArchetypBox;
+  const vp = (AB && typeof AB.variantenPreis === 'function') ? AB.variantenPreis(set, number, variante) : null;
+  if (vp != null) return vp;
+  return variante === 'reverse' && card && card.eur_price_reverse ? parseLocaleNumber(card.eur_price_reverse, 0) : null;
+}
+
 function updateTradelistUI(searchFilter = '', setFilter = '') {
   const tradelistGrid = document.getElementById('tradelist-grid');
   if (!tradelistGrid) return;
@@ -6728,7 +6736,10 @@ function updateTradelistUI(searchFilter = '', setFilter = '') {
       const safeNameHtml = escapeHtml(card.name);
       const safeSetHtml = escapeHtml(cardSet);
       const safeNumberHtml = escapeHtml(cardNumber);
-      const safeImageAttr = escapeHtml(card.image_url);
+      // UI-184: die gestempelte Fassung mit ihrem eigenen Bild
+      const KS = window.KartenStempel, ks = KS && KS.teile(cardId);
+      const ksFassung = KS ? KS.fassung(ks.set, ks.number, ks.variante, card.image_url, card, getLang()) : { bild: card.image_url };
+      const safeImageAttr = escapeHtml(ksFassung.bild);
       const safeImageJs = escapeJsSingleQuoted(card.image_url);
       const safeNameJs = escapeJsSingleQuoted(card.name);
       const safeCardIdJs = escapeJsSingleQuoted(cardId);
@@ -6738,16 +6749,19 @@ function updateTradelistUI(searchFilter = '', setFilter = '') {
       if (variante) {
         const AB = window.ArchetypBox;
         varianteText = (AB && typeof AB.variantenName === 'function') ? AB.variantenName(variante, getLang() === 'de') : variante;
-        const vp = (AB && typeof AB.variantenPreis === 'function') ? AB.variantenPreis(cardSet, cardNumber, variante) : null;
-        if (vp == null && variante === 'reverse' && card.eur_price_reverse) price = parseLocaleNumber(card.eur_price_reverse, 0);
-        else price = vp == null ? 0 : vp;
-        if (vp == null) _tauschPreisFehlt = true;
+        const vp = _tauschVariantenPreis(card, cardSet, cardNumber, variante);
+        price = vp == null ? 0 : vp;
+        if (!(AB && typeof AB.variantenPreis === 'function' && AB.variantenPreis(cardSet, cardNumber, variante) != null)) _tauschPreisFehlt = true;
       }
       const priceDisplay = (!isNaN(price) && price > 0) ? `${price.toFixed(2).replace('.', ',')} \u20ac` : 'N/A';
       if (!isNaN(price) && price > 0) totalValue += price * tradeCount;
 
+      // DA-113: der Preis gehört zu einem Produkt, der Link öffnet genau dieses
+      const cm = (KS && window.ArchetypBox && typeof window.ArchetypBox.variantenProdukt === 'function' && !/^PPS\d/.test(cardSet))
+        ? window.ArchetypBox.variantenProdukt(cardSet, cardNumber, variante) : null;
       const rawCmUrl = card.cardmarket_url || '';
-      const cmUrl = rawCmUrl ? rawCmUrl.split('?')[0] + '?sellerCountry=7&language=1,3' : '';
+      const cmUrl = cm ? KS.produktLink(cm, getLang(), variante === 'reverse') + '&sellerCountry=7'
+        : (rawCmUrl && !variante ? rawCmUrl.split('?')[0] + '?sellerCountry=7&language=1,3' : '');
       const safeCmUrl = escapeHtml(cmUrl);
 
       let ownedCount = window.userCollectionCounts ? (window.userCollectionCounts.get(cardId) || 0) : 0;
@@ -6761,7 +6775,7 @@ function updateTradelistUI(searchFilter = '', setFilter = '') {
 
       tradelistHtml.push(`
         <div style="position: relative; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.2s;" onmouseover="this.style.transform='translateY(-4px)'" onmouseout="this.style.transform=''">
-          <img src="${safeImageAttr}" alt="${safeNameHtml}" style="width: 100%; display: block; cursor: pointer;" loading="lazy" decoding="async" onerror="if(!this.dataset.retried){this.dataset.retried='1';var s=this.src;this.src='';setTimeout(()=>{this.src=s;},3000);}" onclick="showImageView('${safeImageJs}', '${safeNameJs}', '${escapeJsSingleQuoted(card.cardmarket_url || '')}', '${escapeJsSingleQuoted(cardSet || '')}', '${escapeJsSingleQuoted(cardNumber || '')}')">
+          <span class="ks-karte"><img src="${safeImageAttr}" alt="${safeNameHtml}" style="width: 100%; display: block; cursor: pointer;" loading="lazy" decoding="async" onerror="if(!this.dataset.retried){this.dataset.retried='1';var s=this.src;this.src='';setTimeout(()=>{this.src=s;},3000);}" onclick="showImageView('${safeImageJs}', '${safeNameJs}', '${escapeJsSingleQuoted(card.cardmarket_url || '')}', '${escapeJsSingleQuoted(cardSet || '')}', '${escapeJsSingleQuoted(cardNumber || '')}')">${KS ? KS.stempelHtml(ksFassung) : ''}</span>
           <div style="position: absolute; top: 5px; left: 5px; background: #117d68; color: white; min-width: 25px; height: 25px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: bold; box-shadow: 0 2px 8px rgba(0,0,0,0.3); padding: 0 4px;" title="${tradeCount}x for trade">${tradeCount}x</div>
           <div style="position: absolute; top: 5px; right: 5px; display: flex; gap: 4px;">
             <button onclick="addToTradelist('${safeCardIdJs}')" style="background: #117d68; color: white; border: none; width: 26px; height: 26px; border-radius: 50%; cursor: pointer; font-size: 16px; font-weight: bold; box-shadow: 0 2px 8px rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center;" title="Add copy (${tradeCount}/4)">+</button>
@@ -6785,7 +6799,7 @@ function updateTradelistUI(searchFilter = '', setFilter = '') {
                 onkeydown="if(event.key==='Enter'){this.blur();}">
               <span style="font-size: max(11px, 0.72em); color: var(--tint-ok-ink); font-weight: 600;">\u20ac</span>
             </div>
-            ${buildTradelistUnderpricedPill(card.eur_price, minPriceRaw)}
+            ${buildTradelistUnderpricedPill(variante ? price : card.eur_price, minPriceRaw)}
           </div>
         </div>
       `);
@@ -6835,13 +6849,15 @@ function openTradelistGridModal() {
     if (!card || !card.image_url) return;
     const tradeCount = window.userTradelistCounts ? (window.userTradelistCounts.get(cardId) || 1) : 1;
     const minPrice = window.userTradelistMinPrices ? (window.userTradelistMinPrices.get(cardId) || 0) : 0;
-    const safeImage = escapeHtml(card.image_url);
+    const KS = window.KartenStempel, ks = KS && KS.teile(cardId);
+    const ksFassung = KS ? KS.fassung(ks.set, ks.number, ks.variante, card.image_url, card, getLang()) : { bild: card.image_url };
+    const safeImage = escapeHtml(ksFassung.bild);
     const safeName = escapeHtml(card.name);
     const minPriceStrip = minPrice > 0
       ? `<div style="position:absolute;bottom:0;left:0;right:0;background:rgba(22,160,133,0.85);color:#fff;text-align:center;font-size:8px;font-weight:700;padding:2px 0;border-radius:0 0 5px 5px;white-space:nowrap;overflow:hidden;">ca ${minPrice.toFixed(2).replace('.',',')} \u20ac</div>`
       : '';
     html += `<div class="compact-card" data-export-card${minPrice > 0 ? ` data-min-price="${minPrice.toFixed(2)}"` : ''}>
-      <img src="${safeImage}" alt="${safeName}" style="width:100%;display:block;border-radius:5px;" loading="lazy" decoding="async" onerror="if(!this.dataset.retried){this.dataset.retried='1';var s=this.src;this.src='';setTimeout(()=>{this.src=s;},3000);}">
+      <span class="ks-karte"><img src="${safeImage}" alt="${safeName}" style="width:100%;display:block;border-radius:5px;" loading="lazy" decoding="async" onerror="if(!this.dataset.retried){this.dataset.retried='1';var s=this.src;this.src='';setTimeout(()=>{this.src=s;},3000);}">${KS ? KS.stempelHtml(ksFassung) : ''}</span>
       ${tradeCount > 1 ? `<span class="compact-badge" style="position:absolute;top:2px;right:2px;background:#117d68;color:#fff;border-radius:50%;min-width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:bold;box-shadow:0 1px 4px rgba(0,0,0,.4);padding:0 3px;">${tradeCount}x</span>` : ''}
       ${minPriceStrip}
     </div>`;
@@ -6916,12 +6932,16 @@ function copyTradelistToClipboard() {
     const card = _lookupCardBySetNumber(cardSet, cardNumber)
       || allCards.find(c => c.name === cardName && c.set === cardSet && c.number === cardNumber);
     const count = window.userTradelistCounts ? (window.userTradelistCounts.get(cardId) || 1) : 1;
-    const price = card && card.eur_price ? parseLocaleNumber(card.eur_price, 0) : 0;
+    const variante = cardId.split('|')[3] || '', AB = window.ArchetypBox;
+    // DA-113: die Fassung mit ihrem Namen und ihrem Preis, nie mit dem der Normalkarte
+    const price = variante ? _tauschVariantenPreis(card, cardSet, cardNumber, variante) || 0
+      : (card && card.eur_price ? parseLocaleNumber(card.eur_price, 0) : 0);
+    const variantenText = variante ? ', ' + (AB && typeof AB.variantenName === 'function' ? AB.variantenName(variante, getLang() === 'de') : variante) : '';
     const priceStr = (!isNaN(price) && price > 0) ? `${price.toFixed(2).replace('.', ',')} \u20ac` : '';
     const minP = window.userTradelistMinPrices ? (window.userTradelistMinPrices.get(cardId) || 0) : 0;
     const minPStr = minP > 0 ? ` (ca ${minP.toFixed(2).replace('.', ',')} \u20ac)` : '';
     if (!isNaN(price) && price > 0) totalVal += price * count;
-    lines.push(`${count}x ${cardName} (${cardSet} ${cardNumber})${priceStr ? ' - ' + priceStr : ''}${minPStr}`);
+    lines.push(`${count}x ${cardName} (${cardSet} ${cardNumber}${variantenText})${priceStr ? ' - ' + priceStr : ''}${minPStr}`);
   });
   const totalStr = totalVal > 0 ? `\n\nTotal: ~${totalVal.toFixed(2).replace('.', ',')} \u20ac` : '';
   const text = `Trade List (${window.userTradelist.size} cards):\n${lines.join('\n')}${totalStr}`;

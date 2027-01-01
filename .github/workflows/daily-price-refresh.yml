@@ -169,6 +169,13 @@ jobs:
       # commits a month and churn the service worker's CACHE_NAME, which makes
       # the activate handler drop every client cache several times a day.
 
+      # Preise je Fassung (Reverse, Stempel, Muster) aus demselben Preisfuehrer, ohne Netz (DA-113).
+      # Die Produktnummern stehen in den Dateien; neue Fassungen holt der Wochenlauf.
+      - name: Preise je Fassung auffrischen
+        run: |
+          python scripts/build_kartenvarianten.py --preise || \
+            echo "::warning::Preise je Fassung nicht aufgefrischt, der Stand von gestern bleibt."
+
       # Commit FIRST so the day's price snapshot is on main even if
       # the alert step fails. The alert script reads the file on
       # disk (already fresh), so commit order doesn't affect alert
@@ -225,7 +232,7 @@ jobs:
                   data/cards_chunk_standard.json data/cards_chunk_extended.json \
                   data/cards_chunk_legacy.json data/cards_manifest.json \
                   data/all_cards_merged.json data/all_cards_merged.csv \
-                  data/prizepack_official_images.json
+                  data/prizepack_official_images.json data/kartenvarianten
           if git diff --cached --quiet; then
             echo "No price changes to commit — skipping push."
             echo "pushed=false" >> "$GITHUB_OUTPUT"

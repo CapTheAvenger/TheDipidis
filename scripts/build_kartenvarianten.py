@@ -207,7 +207,10 @@ def bereinigen(karten: dict[str, list[dict]], p: "cm_produkte.Produkte", idx: di
         if pid and genannt and (doppelt or pid != genannt) and len(grund) == 1:
             rev = any(x.get("type") == "reverse" for x in schlicht)
             rang = lambda i: (rev and bool((idx or {}).get(i, {}).get("trend-holo")), p.nach_id[i].get("idExpansion") == p.nach_id[pid].get("idExpansion"), -i)
-            pid = max([pid, genannt] + ([i for i in p.kandidaten(kid) if p.gehoert(i, kid)] if doppelt else []), key=rang)
+            kand = p.kandidaten(kid)
+            wahl = [pid, genannt] + ([i for i in kand if p.gehoert(i, kid)] if doppelt else [])
+            # DX 17: „Form Change“ haben alle drei Deoxys, entscheidend ist das Produkt mit den meisten gemeinsamen Attacken
+            pid = max([i for i in wahl if i in kand] or wahl, key=rang)
         if pid and genannt and pid != genannt and len(grund) == 1:
             for v in liste:
                 cm = (v.get("thirdParty") or {}).get("cardmarket")

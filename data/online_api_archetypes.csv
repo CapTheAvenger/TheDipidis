@@ -31352,3 +31352,187 @@ tournament_id;date;meta;players;archetype_id;archetype_name;lists;lists_total;sh
 6b045c8ce0b5cca158bbbb83;2026-12-30;TEF-DLR;109;mega-greninja-ex;Mega Greninja;1;109;0.009174;1;4;0;5;0.2;mitUnentschieden;pairings
 6b045c8ce0b5cca158bbbb83;2026-12-30;TEF-DLR;109;toxtricity-box;Toxtricity Box;1;109;0.009174;0;5;0;5;0.0;mitUnentschieden;pairings
 6b045c8ce0b5cca158bbbb83;2026-12-30;TEF-DLR;109;dragapult-toucannon;Dragapult Toucannon;1;109;0.009174;0;5;0;5;0.0;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;dragapult-ex;Dragapult;17;226;0.075221;81;57;2;140;0.578571;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;slowking-scr;Slowking;16;226;0.070796;35;37;0;72;0.486111;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;basic-box-m;Basic Box;15;226;0.066372;30;45;1;76;0.394737;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;other;Other;14;226;0.061947;32;42;2;76;0.421053;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;mega-excadrill-ex;Mega Excadrill;10;226;0.044248;27;29;0;56;0.482143;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;lucario-hariyama;Lucario Hariyama;9;226;0.039823;25;29;0;54;0.462963;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;mega-venusaur-ex;Mega Venusaur;9;226;0.039823;25;23;1;49;0.510204;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;ogerpon-meganium-hydrapple;Ogerpon Meganium Hydrapple;8;226;0.035398;18;22;0;40;0.45;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;mega-rayquaza-ex;Mega Rayquaza;8;226;0.035398;16;29;0;45;0.355556;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;dragapult-dudunsparce;Dragapult Dudunsparce;8;226;0.035398;35;25;2;62;0.564516;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;ethan-typhlosion;Ethan's Typhlosion;7;226;0.030973;17;20;0;37;0.459459;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;sharpedo-toxtricity;Sharpedo Toxtricity;6;226;0.026549;7;11;0;18;0.388889;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;mega-greninja-ex;Mega Greninja;6;226;0.026549;8;21;0;29;0.275862;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;alakazam-dudunsparce;Alakazam Dudunsparce;6;226;0.026549;15;27;0;42;0.357143;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;talonflame-dusknoir;Talonflame Dusknoir;6;226;0.026549;28;17;3;48;0.583333;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;cynthia-garchomp-ex;Cynthia's Garchomp;5;226;0.022124;19;13;0;32;0.59375;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;dhelmise-pbl;Dhelmise;5;226;0.022124;17;15;1;33;0.515152;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;dragapult-blaziken;Dragapult Blaziken;5;226;0.022124;16;21;1;38;0.421053;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;n-zoroark;N's Zoroark;5;226;0.022124;4;21;0;25;0.16;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;dragapult-dusknoir;Dragapult Dusknoir;4;226;0.017699;8;9;0;17;0.470588;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;crustle-dri;Crustle;4;226;0.017699;2;18;0;20;0.1;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;mega-lucario-ex;Mega Lucario;3;226;0.013274;12;7;1;20;0.6;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;festival-lead;Festival Lead;3;226;0.013274;7;10;0;17;0.411765;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;rockets-honchkrow;Rocket's Honchkrow;3;226;0.013274;1;11;1;13;0.076923;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;mega-camerupt-ex;Mega Camerupt;3;226;0.013274;12;10;0;22;0.545455;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;beedrill-ex-cri;Beedrill;2;226;0.00885;4;4;0;8;0.5;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;kangaskhan-bouffalant;Kangaskhan Bouffalant;2;226;0.00885;2;7;0;9;0.222222;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;toucannon-pbl;Toucannon;2;226;0.00885;7;6;0;13;0.538462;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;decidueye-ex;Decidueye;2;226;0.00885;2;6;0;8;0.25;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;lopunny-dudunsparce;Lopunny Dudunsparce;2;226;0.00885;3;6;0;9;0.333333;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;mega-starmie-ex;Mega Starmie;2;226;0.00885;6;3;0;9;0.666667;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;lopunny-dusknoir;Lopunny Dusknoir;2;226;0.00885;10;4;0;14;0.714286;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;greninja-ex;Greninja;2;226;0.00885;3;3;0;6;0.5;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;joltik-box;Joltik Box;2;226;0.00885;6;6;0;12;0.5;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;alakazam-dusknoir;Alakazam Dusknoir;2;226;0.00885;6;10;0;16;0.375;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;mega-abomasnow-ex;Mega Abomasnow;2;226;0.00885;7;9;0;16;0.4375;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;archaludon-dudunsparce;Archaludon Dudunsparce;1;226;0.004425;2;2;0;4;0.5;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;mega-golisopod-ex;Mega Golisopod;1;226;0.004425;0;3;0;3;0.0;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;gengar-ex;Gengar;1;226;0.004425;0;1;0;1;0.0;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;mega-charizard-y-ex;Mega Charizard Y;1;226;0.004425;1;2;0;3;0.333333;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;mew-ex-30c;Mew Box;1;226;0.004425;1;5;0;6;0.166667;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;flareon-noctowl;Flareon Noctowl;1;226;0.004425;0;2;0;2;0.0;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;flareon-ex;Flareon;1;226;0.004425;2;4;0;6;0.333333;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;rocket-mewtwo-ex;Rocket's Mewtwo;1;226;0.004425;3;1;0;4;0.75;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;okidogi-barbaracle;Okidogi Barbaracle;1;226;0.004425;2;2;0;4;0.5;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;alakazam-meg;Alakazam;1;226;0.004425;1;4;0;5;0.2;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;eelektrik-blk;Eelektrik;1;226;0.004425;1;3;0;4;0.25;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;mamoswine-ex;Mamoswine;1;226;0.004425;2;3;0;5;0.4;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;raging-bolt-ogerpon;Raging Bolt Ogerpon;1;226;0.004425;4;3;0;7;0.571429;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;ogerpon-meganium-arboliva;Ogerpon Meganium Arboliva;1;226;0.004425;1;3;0;4;0.25;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;tera-box;Tera Box;1;226;0.004425;8;1;4;13;0.615385;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;igglybuff-30c;Igglybuff;1;226;0.004425;7;4;1;12;0.583333;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;ursaluna-lunatone;Ursaluna Lunatone;1;226;0.004425;4;4;0;8;0.5;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;starmie-froslass;Starmie Froslass;1;226;0.004425;2;6;0;8;0.25;mitUnentschieden;pairings
+6b29426eef9304f9b97aa7eb;2026-12-31;TEF-DLR;226;toxtricity-pfl;Toxtricity;1;226;0.004425;1;7;0;8;0.125;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;other;Other;12;150;0.08;18;31;3;52;0.346154;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;ogerpon-meganium-hydrapple;Ogerpon Meganium Hydrapple;9;150;0.06;35;19;2;56;0.625;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;dragapult-ex;Dragapult;8;150;0.053333;17;24;1;42;0.404762;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;rockets-honchkrow;Rocket's Honchkrow;8;150;0.053333;20;22;2;44;0.454545;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;basic-box-m;Basic Box;7;150;0.046667;32;21;1;54;0.592593;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;slowking-scr;Slowking;7;150;0.046667;24;23;1;48;0.5;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;mega-greninja-ex;Mega Greninja;7;150;0.046667;10;22;0;32;0.3125;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;mega-excadrill-ex;Mega Excadrill;7;150;0.046667;18;22;0;40;0.45;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;n-zoroark;N's Zoroark;7;150;0.046667;4;19;0;23;0.173913;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;mega-lucario-ex;Mega Lucario;6;150;0.04;19;16;0;35;0.542857;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;alakazam-dudunsparce;Alakazam Dudunsparce;5;150;0.033333;21;14;1;36;0.583333;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;lopunny-dusknoir;Lopunny Dusknoir;5;150;0.033333;11;13;0;24;0.458333;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;lucario-hariyama;Lucario Hariyama;5;150;0.033333;11;14;0;25;0.44;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;cynthia-garchomp-ex;Cynthia's Garchomp;5;150;0.033333;6;16;0;22;0.272727;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;mega-rayquaza-ex;Mega Rayquaza;4;150;0.026667;11;9;0;20;0.55;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;dragapult-dusknoir;Dragapult Dusknoir;4;150;0.026667;7;13;0;20;0.35;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;alakazam-dusknoir;Alakazam Dusknoir;4;150;0.026667;6;15;0;21;0.285714;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;talonflame-dusknoir;Talonflame Dusknoir;4;150;0.026667;12;11;0;23;0.521739;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;festival-lead;Festival Lead;3;150;0.02;9;7;0;16;0.5625;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;mega-venusaur-ex;Mega Venusaur;3;150;0.02;9;12;1;22;0.409091;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;mega-starmie-ex;Mega Starmie;3;150;0.02;5;11;0;16;0.3125;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;dragapult-dudunsparce;Dragapult Dudunsparce;2;150;0.013333;10;7;1;18;0.555556;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;raging-bolt-ogerpon;Raging Bolt Ogerpon;2;150;0.013333;9;6;0;15;0.6;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;toxtricity-box;Toxtricity Box;2;150;0.013333;6;6;0;12;0.5;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;dragapult-blaziken;Dragapult Blaziken;2;150;0.013333;5;11;0;16;0.3125;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;greninja-ex;Greninja;2;150;0.013333;0;4;0;4;0.0;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;metagross-cri;Metagross;1;150;0.006667;6;2;0;8;0.75;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;iron-thorns-ex;Iron Thorns;1;150;0.006667;4;4;0;8;0.5;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;mega-feraligatr-ex;Mega Feraligatr;1;150;0.006667;4;3;0;7;0.571429;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;iono-bellibolt;Iono's Bellibolt;1;150;0.006667;4;4;0;8;0.5;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;archaludon-ex;Archaludon;1;150;0.006667;3;3;0;6;0.5;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;mega-camerupt-ex;Mega Camerupt;1;150;0.006667;3;5;0;8;0.375;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;lopunny-dudunsparce;Lopunny Dudunsparce;1;150;0.006667;3;5;0;8;0.375;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;dragapult-toucannon;Dragapult Toucannon;1;150;0.006667;3;3;0;6;0.5;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;crustle-dri;Crustle;1;150;0.006667;3;3;0;6;0.5;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;dhelmise-pbl;Dhelmise;1;150;0.006667;2;3;0;5;0.4;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;mega-golisopod-ex;Mega Golisopod;1;150;0.006667;1;3;1;5;0.2;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;starmie-froslass;Starmie Froslass;1;150;0.006667;1;2;0;3;0.333333;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;grimmsnarl-froslass;Grimmsnarl Froslass;1;150;0.006667;0;3;0;3;0.0;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;toucannon-pbl;Toucannon;1;150;0.006667;0;2;0;2;0.0;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;sharpedo-toxtricity;Sharpedo Toxtricity;1;150;0.006667;0;1;0;1;0.0;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;doublade-por;Doublade;1;150;0.006667;0;8;0;8;0.0;mitUnentschieden;pairings
+6b3249431778cf2281e84ef8;2026-12-31;TEF-DLR;150;stevens-metagross;Steven's Metagross;1;150;0.006667;0;6;0;6;0.0;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;dragapult-ex;Dragapult;11;148;0.074324;22;28;0;50;0.44;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;other;Other;11;148;0.074324;12;29;0;41;0.292683;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;basic-box-m;Basic Box;9;148;0.060811;18;16;0;34;0.529412;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;mega-excadrill-ex;Mega Excadrill;7;148;0.047297;14;20;0;34;0.411765;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;mega-rayquaza-ex;Mega Rayquaza;7;148;0.047297;7;19;0;26;0.269231;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;mega-venusaur-ex;Mega Venusaur;7;148;0.047297;25;15;0;40;0.625;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;n-zoroark;N's Zoroark;6;148;0.040541;17;11;0;28;0.607143;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;slowking-scr;Slowking;6;148;0.040541;13;14;0;27;0.481481;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;cynthia-garchomp-ex;Cynthia's Garchomp;5;148;0.033784;10;11;0;21;0.47619;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;dhelmise-pbl;Dhelmise;5;148;0.033784;10;10;0;20;0.5;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;alakazam-dudunsparce;Alakazam Dudunsparce;5;148;0.033784;3;6;0;9;0.333333;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;talonflame-dusknoir;Talonflame Dusknoir;5;148;0.033784;14;13;0;27;0.518519;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;festival-lead;Festival Lead;5;148;0.033784;21;9;0;30;0.7;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;rockets-honchkrow;Rocket's Honchkrow;4;148;0.027027;4;8;0;12;0.333333;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;ogerpon-meganium-hydrapple;Ogerpon Meganium Hydrapple;4;148;0.027027;17;3;0;20;0.85;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;dragapult-dusknoir;Dragapult Dusknoir;4;148;0.027027;10;7;0;17;0.588235;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;alakazam-dusknoir;Alakazam Dusknoir;4;148;0.027027;4;9;0;13;0.307692;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;greninja-ex;Greninja;4;148;0.027027;9;10;0;19;0.473684;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;lopunny-dusknoir;Lopunny Dusknoir;3;148;0.02027;8;6;0;14;0.571429;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;ethan-typhlosion;Ethan's Typhlosion;3;148;0.02027;3;8;0;11;0.272727;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;toucannon-pbl;Toucannon;3;148;0.02027;7;5;0;12;0.583333;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;ceruledge-ex;Ceruledge;2;148;0.013514;0;3;0;3;0.0;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;crustle-dri;Crustle;2;148;0.013514;2;6;0;8;0.25;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;mega-greninja-ex;Mega Greninja;2;148;0.013514;1;3;0;4;0.25;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;grimmsnarl-froslass;Grimmsnarl Froslass;2;148;0.013514;3;4;0;7;0.428571;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;lucario-hariyama;Lucario Hariyama;2;148;0.013514;6;5;0;11;0.545455;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;beedrill-ex-cri;Beedrill;2;148;0.013514;4;4;0;8;0.5;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;rocket-mewtwo-ex;Rocket's Mewtwo;2;148;0.013514;2;1;0;3;0.666667;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;mega-golisopod-ex;Mega Golisopod;1;148;0.006757;1;3;0;4;0.25;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;hop-zacian;Hop's Zacian;1;148;0.006757;0;1;0;1;0.0;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;mega-camerupt-ex;Mega Camerupt;1;148;0.006757;2;2;0;4;0.5;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;igglybuff-30c;Igglybuff;1;148;0.006757;0;2;0;2;0.0;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;okidogi-barbaracle;Okidogi Barbaracle;1;148;0.006757;1;2;0;3;0.333333;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;mega-absol-mega-audino;Absol Audino;1;148;0.006757;2;2;0;4;0.5;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;mamoswine-ex;Mamoswine;1;148;0.006757;1;2;0;3;0.333333;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;kangaskhan-bouffalant;Kangaskhan Bouffalant;1;148;0.006757;0;1;0;1;0.0;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;ursaluna-lunatone;Ursaluna Lunatone;1;148;0.006757;1;2;0;3;0.333333;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;mega-dragonite-ex;Mega Dragonite;1;148;0.006757;2;3;0;5;0.4;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;lopunny-dudunsparce;Lopunny Dudunsparce;1;148;0.006757;1;3;0;4;0.25;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;sinistcha-ogerpon;Sinistcha Ogerpon;1;148;0.006757;3;3;0;6;0.5;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;archaludon-dudunsparce;Archaludon Dudunsparce;1;148;0.006757;3;3;0;6;0.5;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;toxtricity-pfl;Toxtricity;1;148;0.006757;3;3;0;6;0.5;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;cinccino-ex;Cinccino;1;148;0.006757;3;3;0;6;0.5;mitUnentschieden;pairings
+6b35891e1778cf2281e8788b;2026-12-31;TEF-DLR;148;starmie-froslass;Starmie Froslass;1;148;0.006757;2;4;0;6;0.333333;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;dragapult-ex;Dragapult;11;128;0.085938;17;21;0;38;0.447368;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;mega-venusaur-ex;Mega Venusaur;11;128;0.085938;18;20;0;38;0.473684;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;n-zoroark;N's Zoroark;9;128;0.070312;28;23;0;51;0.54902;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;ogerpon-meganium-hydrapple;Ogerpon Meganium Hydrapple;6;128;0.046875;24;9;0;33;0.727273;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;mega-excadrill-ex;Mega Excadrill;6;128;0.046875;20;10;0;30;0.666667;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;dragapult-blaziken;Dragapult Blaziken;5;128;0.039062;11;7;0;18;0.611111;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;basic-box-m;Basic Box;5;128;0.039062;6;10;0;16;0.375;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;rockets-honchkrow;Rocket's Honchkrow;5;128;0.039062;10;13;0;23;0.434783;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;other;Other;4;128;0.03125;15;12;0;27;0.555556;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;dragapult-dudunsparce;Dragapult Dudunsparce;4;128;0.03125;18;7;0;25;0.72;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;lucario-hariyama;Lucario Hariyama;4;128;0.03125;7;9;0;16;0.4375;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;toucannon-pbl;Toucannon;4;128;0.03125;7;7;0;14;0.5;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;talonflame-dusknoir;Talonflame Dusknoir;4;128;0.03125;6;6;0;12;0.5;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;dragapult-dusknoir;Dragapult Dusknoir;4;128;0.03125;3;7;0;10;0.3;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;mega-greninja-ex;Mega Greninja;3;128;0.023438;6;8;0;14;0.428571;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;festival-lead;Festival Lead;3;128;0.023438;4;8;0;12;0.333333;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;alakazam-dudunsparce;Alakazam Dudunsparce;3;128;0.023438;3;7;0;10;0.3;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;slowking-scr;Slowking;3;128;0.023438;5;7;0;12;0.416667;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;beedrill-ex-cri;Beedrill;2;128;0.015625;5;3;0;8;0.625;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;rocket-mewtwo-ex;Rocket's Mewtwo;2;128;0.015625;5;9;0;14;0.357143;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;mega-lucario-ex;Mega Lucario;2;128;0.015625;3;3;0;6;0.5;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;mega-charizard-y-ex;Mega Charizard Y;2;128;0.015625;2;2;0;4;0.5;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;sharpedo-toxtricity;Sharpedo Toxtricity;2;128;0.015625;2;5;0;7;0.285714;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;cynthia-garchomp-ex;Cynthia's Garchomp;2;128;0.015625;2;2;0;4;0.5;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;dhelmise-pbl;Dhelmise;2;128;0.015625;1;3;0;4;0.25;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;mega-chandelure-ex;Mega Chandelure;2;128;0.015625;1;4;0;5;0.2;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;grimmsnarl-froslass;Grimmsnarl Froslass;2;128;0.015625;0;5;0;5;0.0;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;ethan-typhlosion;Ethan's Typhlosion;2;128;0.015625;0;4;0;4;0.0;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;starmie-froslass;Starmie Froslass;1;128;0.007812;5;2;0;7;0.714286;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;archaludon-dudunsparce;Archaludon Dudunsparce;1;128;0.007812;5;2;0;7;0.714286;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;mega-starmie-ex;Mega Starmie;1;128;0.007812;4;3;0;7;0.571429;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;mega-dragonite-ex;Mega Dragonite;1;128;0.007812;3;3;0;6;0.5;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;mega-rayquaza-ex;Mega Rayquaza;1;128;0.007812;3;4;0;7;0.428571;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;greninja-ex;Greninja;1;128;0.007812;3;2;0;5;0.6;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;alakazam-dusknoir;Alakazam Dusknoir;1;128;0.007812;3;3;0;6;0.5;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;mega-darkrai-ex;Mega Darkrai;1;128;0.007812;2;4;0;6;0.333333;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;joltik-box;Joltik Box;1;128;0.007812;1;1;0;2;0.5;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;hydreigon-ex;Hydreigon;1;128;0.007812;1;2;0;3;0.333333;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;crustle-dri;Crustle;1;128;0.007812;1;2;0;3;0.333333;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;ogerpon-meganium-arboliva;Ogerpon Meganium Arboliva;1;128;0.007812;1;1;0;2;0.5;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;mega-golisopod-ex;Mega Golisopod;1;128;0.007812;0;2;0;2;0.0;mitUnentschieden;pairings
+6b2c99f7ef9304f9b97ad0d0;2026-12-31;TEF-DLR;128;cinccino-ex;Cinccino;1;128;0.007812;0;2;0;2;0.0;mitUnentschieden;pairings

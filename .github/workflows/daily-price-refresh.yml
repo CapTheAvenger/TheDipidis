@@ -173,8 +173,10 @@ jobs:
       # Die Produktnummern stehen in den Dateien; neue Fassungen holt der Wochenlauf.
       - name: Preise je Fassung auffrischen
         run: |
-          python scripts/build_kartenvarianten.py --preise || \
+          python scripts/build_kartenvarianten.py --preise || {
+            git checkout -- data/kartenvarianten
             echo "::warning::Preise je Fassung nicht aufgefrischt, der Stand von gestern bleibt."
+          }
 
       # Commit FIRST so the day's price snapshot is on main even if
       # the alert step fails. The alert script reads the file on

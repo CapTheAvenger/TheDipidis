@@ -7,6 +7,7 @@ datenabhaengiger roter Test warf den ganzen Tageslauf weg; fuenf von sieben
 roten Planlaeufen seit dem 25.09. waren genau das.
 """
 import json
+from pathlib import Path
 import os
 import shutil
 import subprocess
@@ -580,3 +581,16 @@ def test_sc41_suchen_nutzt_die_halbierung():
     code = "\n".join(z for z in inspect.getsource(T.suchen).splitlines() if not z.lstrip().startswith("#"))
     assert "halbierend(" in code and "for einheit in alle_einheiten" not in code
     assert T.SUCHE_SEKUNDEN <= 3600
+
+
+def test_hundert_setdateien_sind_eine_einheit():
+    """DA-113: die taeglich aufgefrischten Setdateien duerfen die Obergrenze der Suche nicht reissen."""
+    import importlib.util
+    pfad = Path(__file__).resolve().parents[2] / "scripts" / "tor_rollback.py"
+    spec = importlib.util.spec_from_file_location("tor_rollback_fam", pfad)
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    buendler = next(f for n, f in vars(m).items() if callable(f) and (getattr(f, "__doc__", None) or "").startswith("Kandidaten zu Einheiten"))
+    dateien = [f"data/kartenvarianten/S{i}.json" for i in range(m.MAX_KANDIDATEN + 30)] + ["data/price_data.csv"]
+    einheiten = buendler(dateien)
+    assert len(einheiten) == 2 and ["data/price_data.csv"] in einheiten

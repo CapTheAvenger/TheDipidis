@@ -4,7 +4,7 @@
   "erzeugt_am": "2027-01-01",
   "preise": "data/price_guide_6.json (trend; Reverse ohne eigenes Produkt oder ohne trend: trend-holo)",
   "drucke": 14771,
-  "schluessel": "typ[-muster][-stempel[-art]]; typ normal|holo|reverse; stempel-play-pokemon aus data/prizepack_official_images.json (Prize Packs: bildgeprueft oder Cardmarket-Produkt mit passendem Namen); ersetzt die passende TCGdex-Fassung *-stempel-player-rewards-program (Serie/Folie aus data/prizepack_folie.json), dritte Spalte {serie, folie, herkunft}"
+  "schluessel": "typ[-muster][-stempel[-art]]; typ normal|holo|reverse; stempel-play-pokemon aus data/prizepack_official_images.json (Prize Packs: bildgeprueft oder Cardmarket-Produkt mit passendem Namen); ersetzt die passende TCGdex-Fassung *-stempel-player-rewards-program (Serie/Folie aus data/prizepack_folie.json), dritte Spalte {serie, folie, herkunft, cm = Cardmarket-Produkt}"
  },
  "sets": {
   "30C": 161,

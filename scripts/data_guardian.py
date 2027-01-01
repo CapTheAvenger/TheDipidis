@@ -1589,7 +1589,7 @@ def check_geteilte_produkt_ids(findings):
     prod_pfad = os.path.join(DATA, "products_singles_6.json")
     if not (os.path.isfile(map_pfad) and os.path.isfile(prod_pfad)):
         return
-    BESTAETIGT = ("live-verified", "manual-pin")
+    BESTAETIGT = ("live-verified", "card-text", "manual-pin")
     try:
         with open(prod_pfad, encoding="utf-8") as f:
             roh = json.load(f)

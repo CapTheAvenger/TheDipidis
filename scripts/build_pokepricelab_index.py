@@ -94,7 +94,7 @@ def load_our_expansions():
             if exp is None:
                 continue
             weight = 3 if r.get('match_method', '') in (
-                'unique', 'live-verified', 'manual-pin') else 1
+                'unique', 'live-verified', 'card-text', 'manual-pin') else 1
             by_code[r['set'].strip().upper()][exp] += weight
     return {code: {exp for exp, _ in c.most_common(3)} for code, c in by_code.items()}
 

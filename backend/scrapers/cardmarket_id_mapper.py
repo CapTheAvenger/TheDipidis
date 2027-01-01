@@ -446,6 +446,52 @@ def apply_live_verification(mappings: list, data_dir: str):
     return corrected, confirmed
 
 
+def apply_card_text(mappings: list, singles: list, cards: list, data_dir: str):
+    """Der Kartentext entscheidet, wo der Katalog die Attacken nennt (DA-112, 02.01.2027).
+
+    Anlass: Pikachu 30C 24 kann „Volt Tackle“, zugeordnet war „Pikachu [Fighting
+    Lightning]“; ebenso CRI 31/33/34, PAL 38/39, OBF 75/76. Geaendert wird nur, wenn
+    das bisherige Produkt KEINE Attacke der Karte nennt und genau eines im Set es tut.
+    Ein Produkt, das per Hand an eine andere Karte gepinnt ist, bleibt dort. Wer
+    danach ein Produkt mit einer so belegten Karte teilt und selbst nicht passt,
+    verliert es: kein Produkt ist besser als ein fremdes.
+    Rueckgabe: (berichtigt, entfernt).
+    """
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'scripts'))
+    from cm_produkte import Produkte
+
+    schluessel = lambda s, n: f"{str(s).strip().upper()}-{str(n).strip()}"
+    karten = {schluessel(c.get('set'), c.get('number')): {
+        'name': c.get('name_en') or c.get('name') or '', 'text': c.get('card_text') or ''} for c in cards}
+    belegt = {schluessel(m['set'], m['number']): int(m['cardmarket_product_id']) for m in mappings}
+    p = Produkte(singles, karten, belegt)
+    gepinnt = {}
+    pfad = os.path.join(data_dir, 'cardmarket_mapping_manual.csv')
+    if os.path.isfile(pfad):
+        with open(pfad, encoding='utf-8-sig', newline='') as f:
+            for r in csv.DictReader(f):
+                if str(r.get('cardmarket_product_id') or '').strip().isdigit():
+                    gepinnt[int(r['cardmarket_product_id'])] = schluessel(r.get('set'), r.get('number'))
+    sicher = {}
+    berichtigt = 0
+    for m in mappings:
+        kid, pid = schluessel(m['set'], m['number']), int(m['cardmarket_product_id'])
+        if pid not in p.nach_id or p.attacke_passt(pid, kid) is not False:
+            continue
+        passend = [i for i in p.kandidaten(kid) if p.attacke_passt(i, kid)]
+        if len(passend) != 1 or gepinnt.get(passend[0], kid) != kid:
+            continue
+        m['cardmarket_product_id'], m['match_method'] = passend[0], 'card-text'
+        sicher[passend[0]] = kid
+        berichtigt += 1
+    vorher = len(mappings)
+    mappings[:] = [m for m in mappings
+                   if sicher.get(int(m['cardmarket_product_id']), schluessel(m['set'], m['number'])) == schluessel(m['set'], m['number'])
+                   or p.attacke_passt(int(m['cardmarket_product_id']), schluessel(m['set'], m['number'])) is not False]
+    logger.info("Kartentext: %s Zuordnungen berichtigt, %s fremde entfernt", berichtigt, vorher - len(mappings))
+    return berichtigt, vorher - len(mappings)
+
+
 def apply_manual_overrides(mappings: list, data_dir: str, cards: list = None):
     """Highest-precedence pins from data/cardmarket_mapping_manual.csv.
 
@@ -594,6 +640,7 @@ def main():
 
     mappings, stats = map_cards_to_products(cards, singles, set_to_exp, price_guide)
     apply_live_verification(mappings, data_dir)
+    apply_card_text(mappings, singles, cards, data_dir)
     apply_manual_overrides(mappings, data_dir, cards)
     total_cards = sum(1 for c in cards if c.get('number'))
     coverage = len(mappings) / total_cards * 100 if total_cards else 0

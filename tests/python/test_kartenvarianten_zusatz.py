@@ -54,5 +54,5 @@ def test_zusatz_kommt_nicht_doppelt_und_preis_nur_bei_einem_freien_produkt():
     assert je["PAL"]["60"][1] == ["normal", 0.15, {"herkunft": "Build & Battle Box"}]
     assert len(je["PAL"]["21"]) == 2
     je = {"PAL": {"60": [["holo", 0.1]]}}
-    B.zusatz_dazu(je, unsere, {2: {"trend": 0.15}, 3: {"trend": 5}}, cm, zusatz, produkte + [{"idProduct": 3, "idExpansion": 1, "idMetacard": 7}])
+    B.zusatz_dazu(je, unsere, {2: {"trend": 0.15}, 3: {"trend": 5}}, {"PAL-60": {"holo": 1}}, zusatz, produkte + [{"idProduct": 3, "idExpansion": 1, "idMetacard": 7}])
     assert je["PAL"]["60"][1][1] is None

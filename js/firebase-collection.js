@@ -6750,6 +6750,10 @@ function updateTradelistUI(searchFilter = '', setFilter = '') {
         varianteText = (AB && typeof AB.variantenName === 'function') ? AB.variantenName(variante, getLang() === 'de') : variante;
         const vp = _tauschVariantenPreis(card, cardSet, cardNumber, variante);
         price = vp == null ? 0 : vp;
+      } else if (KS && !/^PPS\d/.test(cardSet)) {
+        // Preis und Link der Grundfassung aus demselben Produkt
+        const vp = _tauschVariantenPreis(card, cardSet, cardNumber, 'n');
+        if (vp != null) price = vp;
       }
       const priceDisplay = (!isNaN(price) && price > 0) ? `${price.toFixed(2).replace('.', ',')} \u20ac` : 'N/A';
       if (!isNaN(price) && price > 0) totalValue += price * tradeCount;
@@ -6797,7 +6801,7 @@ function updateTradelistUI(searchFilter = '', setFilter = '') {
                 onkeydown="if(event.key==='Enter'){this.blur();}">
               <span style="font-size: max(11px, 0.72em); color: var(--tint-ok-ink); font-weight: 600;">\u20ac</span>
             </div>
-            ${buildTradelistUnderpricedPill(variante ? price : card.eur_price, minPriceRaw)}
+            ${buildTradelistUnderpricedPill(price || card.eur_price, minPriceRaw)}
           </div>
         </div>
       `);
@@ -6935,7 +6939,7 @@ function copyTradelistToClipboard() {
     const variante = cardId.split('|')[3] || '', AB = window.ArchetypBox;
     // DA-113: die Fassung mit ihrem Namen und ihrem Preis, nie mit dem der Normalkarte
     const price = variante ? _tauschVariantenPreis(card, cardSet, cardNumber, variante) || 0
-      : (card && card.eur_price ? parseLocaleNumber(card.eur_price, 0) : 0);
+      : (!/^PPS\d/.test(cardSet) && _tauschVariantenPreis(card, cardSet, cardNumber, 'n')) || (card && card.eur_price ? parseLocaleNumber(card.eur_price, 0) : 0);
     const variantenText = variante ? ', ' + (AB && typeof AB.variantenName === 'function' ? AB.variantenName(variante, getLang() === 'de') : variante) : '';
     const priceStr = (!isNaN(price) && price > 0) ? `${price.toFixed(2).replace('.', ',')} \u20ac` : '';
     const minP = window.userTradelistMinPrices ? (window.userTradelistMinPrices.get(cardId) || 0) : 0;

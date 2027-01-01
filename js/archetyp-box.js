@@ -4166,6 +4166,11 @@
         if (daten === undefined) return undefined;
         return daten[String(nummer || '').replace(/^0+(?=\w)/, '').toUpperCase()] || null;
     }
+    /** Die Zeile einer Fassung; ohne Schlüssel oder mit 'n' die Grundfassung. 30th Celebration: jeder Druck trägt den Stempel, die einzige Fassung ist die Grundfassung. */
+    function fassungVon(set, number, key) {
+        const d = variantenVon(set, number) || [], grund = !key || key === 'n';
+        return d.find(function (x) { return grund ? x[0] === 'normal' || x[0] === 'holo' : x[0] === key; }) || (grund && d.length === 1 ? d[0] : null);
+    }
     /** Alle Fassungen dieser Sets holen; true, wenn etwas Neues dazukam. Die Tauschliste zeichnet danach EINMAL neu. */
     async function variantenLaden(sets) {
         let neu = false;
@@ -5774,19 +5779,9 @@
         _fTauschPlus: fensterTauschPlus,
         tauschId: tauschId,
         variantenName: variantenName,
-        variantenPreis: function (set, number, key) {
-            const d = variantenVon(set, number);
-            const z = (d || []).find(function (x) { return x[0] === key; });
-            return z ? z[1] : null;
-        },
+        variantenPreis: function (set, number, key) { const z = fassungVon(set, number, key); return z ? z[1] : null; },
         variantenLaden: variantenLaden,
-        variantenProdukt: function (set, number, key) {
-            const d = variantenVon(set, number) || [];
-            const z = d.find(function (x) { return key && key !== 'n' ? x[0] === key : x[0] === 'normal' || x[0] === 'holo'; });
-            // 30th Celebration: jeder Druck trägt den Stempel, die einzige Fassung ist die Grundfassung
-            const x = z || (d.length === 1 && (!key || key === 'n') ? d[0] : null);
-            return (x && x[2] && x[2].cm) || null;
-        },
+        variantenProdukt: function (set, number, key) { const z = fassungVon(set, number, key); return (z && z[2] && z[2].cm) || null; },
         _fGross: fassungGross, _fBoxWahl: boxWahlOeffnen, _fBoxMenge: boxMenge, _fBoxPacken: boxPacken, _fBoxZu: boxWahlSchliessen,
         _fAktion: fensterAktion,
         sammlungOeffnen: sammlungOeffnen,

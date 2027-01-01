@@ -838,7 +838,7 @@
     function _getCurrentArchetype() {
         if (typeof window === 'undefined') return null;
         if (_source === 'currentMeta') return window.currentMetaArchetype || null;
-        if (_source === 'cityLeague') return window.currentCityLeagueArchetype || null;
+        if (_source === 'cityLeague') return (window.cityLeagueArchetypName ? window.cityLeagueArchetypName(window.currentCityLeagueArchetype) : window.currentCityLeagueArchetype) || null;
         if (_source === 'pastMeta')   return window.pastMetaCurrentArchetype || null;
         return null;
     }

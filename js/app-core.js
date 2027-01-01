@@ -1964,9 +1964,7 @@ const BASE_PATH = './data/';
                 if (window.cityLeagueAnalysisLoaded) {
                     const select = document.getElementById('cityLeagueDeckSelect');
                     if (select && select.options.length > 1) {
-                        const match = Array.from(select.options).find(o =>
-                            String(o.value || '').toLowerCase() === safeArchetype.toLowerCase()
-                        );
+                        const match = window.cityLeagueOptionFinden(select, safeArchetype);
                         if (match) {
                             select.value = match.value;
                             // Don't clear pending — let populateCityLeagueDeckSelect consume it
@@ -2076,7 +2074,7 @@ const BASE_PATH = './data/';
                     const target = String(archetypeName || '').trim().toLowerCase();
 
                     // Prefer exact single-archetype match first.
-                    const exactOption = options.find(opt => String(opt.value || '').toLowerCase() === target);
+                    const exactOption = window.cityLeagueOptionFinden(select, target);
 
                     // Fallback to combined archetype entries (GROUP:...) only when no exact match exists.
                     const combinedOption = !exactOption && options.find(opt => {

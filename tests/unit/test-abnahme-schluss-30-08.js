@@ -76,14 +76,19 @@ describe('Ø-Platzierung steht ueberall mit zwei Nachkommastellen', () => {
 describe('Ohne Vorzeitraum steht keine Veraenderung in Klammern', () => {
     const CL = ohneKomm(lies('js/app-city-league.js'));
 
-    it('jede der vier Tabellen kennt _ohneBasis', () => {
+    it('jede Tabelle kennt _ohneBasis', () => {
         // Der Fehler, der diesen Test noetig macht: die Konstante war in
         // EINER der vier forEach-Schleifen definiert und in allen vier
         // benutzt — ReferenceError, und die ganze Ansicht fiel in den
         // catch-Zweig ("Keine City-League-Daten").
         const bloecke = CL.split('data.forEach(d => {').slice(1);
         const mitKlammer = bloecke.filter(b => b.includes('_ohneBasis ?'));
-        assert.equal(mitKlammer.length, 4, 'es sind nicht mehr genau vier Tabellenschleifen');
+        // Seit DA-109 (01.01.2027) bauen Handy und Desktop der grossen Tabelle
+        // ihre Zeile in EINER Funktion; zwei Schleifen sind uebrig.
+        assert.equal(mitKlammer.length, 2, 'es sind nicht mehr genau zwei Tabellenschleifen');
+        const zeile = CL.slice(CL.indexOf('const zeile = (d, fassung, offen)'), CL.indexOf('container.innerHTML', CL.indexOf('const zeile = (d, fassung, offen)')));
+        assert.ok(/const _ohneBasis = /.test(zeile.slice(0, zeile.indexOf('return `'))) && /_ohneBasis \?/.test(zeile),
+            'die Zeile der grossen Tabelle benutzt _ohneBasis nicht oder definiert es nicht selbst');
         for (const b of mitKlammer) {
             const kopf = b.slice(0, b.indexOf('tableHTML +='));
             assert.ok(/const _ohneBasis = /.test(kopf),

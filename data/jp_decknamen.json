@@ -1,9 +1,18 @@
 {
  "_meta": {
-  "beschreibung": "Japanischer Deckname -> Name bei uns (FE-147), ueber den Inhalt der Listen. Nur Anzeige. Erzeugt von scripts/build_jp_vorbereitung.py.",
+  "beschreibung": "Japanischer Deckname -> Name bei uns (FE-147), ueber den Inhalt der Listen. Decks mit demselben Namen zaehlt die Seite zusammen, samt den gleichnamigen (DA-109). Erzeugt von scripts/build_jp_vorbereitung.py.",
   "quelle": "data/city_league_analysis.csv, data/tournament_cards_data_cards_TEF-DLR.csv",
   "schwelle": 0.9
  },
+ "gleichnamig": [
+  "Dragapult Dusknoir",
+  "Ethan's Typhlosion",
+  "Lopunny Dudunsparce",
+  "Lucario Hariyama",
+  "Mega Lucario",
+  "N's Zoroark",
+  "Sharpedo Toxtricity"
+ ],
  "namen": {
   "Banette Dudunsparce": {
    "name": "Dhelmise",

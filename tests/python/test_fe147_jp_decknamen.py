@@ -86,3 +86,17 @@ def test_ausgelieferte_datei_haelt_die_schwelle_und_nennt_nur_bekannte_decks():
     for jp, e in d["namen"].items():
         assert e["aehnlich"] >= d["_meta"]["schwelle"], jp
         assert e["name"] and e["name"] != jp
+
+
+def test_gleichnamige_decks_zaehlen_mit_ausser_sie_leben_vom_neuen_set():
+    # DA-109: „Lucario Hariyama“ heisst in der Kartendatei „Mega Lucario Hariyama“; „Kiste“ lebt hier vom neuen Set
+    namen = {"Kang Oger": {"name": "Kiste"}, "Solrock Lucario": {"name": "Lucario Hariyama"}}
+    jp = z("Mega Lucario Hariyama", 10, [("Mega Lucario ex", "A", 10)]) + z("Kiste", 10, [("Neu", "MX", 9)]) + z("Kang Oger", 9, [("Kang", "A", 9)])
+    alle = {"Lucario Hariyama", "Kiste", "Kang Oger", "Fremd"}
+    assert b.gleichnamige(alle, jp, "MX", namen) == ["Lucario Hariyama"]
+    assert b.gleichnamige(alle, jp, "anderes Set", namen) == ["Kiste", "Lucario Hariyama"], "Gegenprobe: ohne neues Set zaehlt es mit"
+
+
+def test_ausgelieferte_gleichnamige_sind_nicht_zugleich_umbenannt():
+    d = json.loads((ROOT / "data" / "jp_decknamen.json").read_text(encoding="utf-8"))
+    assert not set(d["gleichnamig"]) & set(d["namen"])

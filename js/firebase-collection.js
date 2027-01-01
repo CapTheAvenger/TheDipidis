@@ -765,7 +765,7 @@ async function saveCurrentDeckToProfile(source) {
   let deck, archetype;
   if (source === 'cityLeague') {
     deck = window.cityLeagueDeck || {};
-    archetype = window.currentCityLeagueArchetype;
+    archetype = (window.cityLeagueArchetypName ? window.cityLeagueArchetypName(window.currentCityLeagueArchetype) : window.currentCityLeagueArchetype);
   } else if (source === 'currentMeta') {
     deck = window.currentMetaDeck || {};
     archetype = window.currentMetaArchetype;

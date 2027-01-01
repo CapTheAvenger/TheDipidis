@@ -1093,8 +1093,9 @@
             const archetypeArray = [...cityLeagueData].sort((a, b) => parseDeckCount(b) - parseDeckCount(a));
 
             // Hero section: combine variants by main Pokemon using same grouping rules as Archetype Combined.
+            // Je japanischem Deck (DA-109): die Kachel zaehlt das Haupt-Pokemon, nicht den Decknamen.
             const combinedHeroMap = new Map();
-            archetypeArray.forEach(deck => {
+            [...(window.cityLeagueJeFassung || cityLeagueData)].sort((a, b) => parseDeckCount(b) - parseDeckCount(a)).forEach(deck => {
                 const archetypeName = String(deck.archetype || '').trim();
                 if (!archetypeName) return;
 
@@ -1375,7 +1376,7 @@
                        Ø-Platzierung hat auf dieser Seite zwei. */
                     const currentRank = currentRankValue > 0 ? kommaAus(currentRankValue, 2) : kommaAus(0, 2);
                     const currentShare = kommaAus(currentShareValue, 1);
-                    const m3Deck = window.m3BaselineData ? window.m3BaselineData[deckName] : null;
+                    const m3Deck = deck._fassungen ? deck._vorher : (window.m3BaselineData ? window.m3BaselineData[deckName] : null);
 
                     // Wie viele Listen stehen hinter dieser Zeile? Ohne diese
                     // Zahl sieht "Rank: 1.0" aus einer einzigen Liste genauso
@@ -1500,7 +1501,7 @@
                         </div>
                     `;
                     
-                    const archetypeEscaped = escapeHtmlAttr(escapeJsStr(archetypeName));
+                    const archetypeEscaped = escapeHtmlAttr(escapeJsStr(deck._ziel || archetypeName));
                     
                     html += `
                         <div class="deck-banner-card" role="button" tabindex="0"
@@ -1509,7 +1510,7 @@
                              title="Click to open Deck Analysis">
                             ${imageUrl ? `<div class="deck-banner-bg" style="background-image: url('${imageUrl}')"></div>` : ''}
                             <div class="deck-banner-content">
-                                <div class="deck-banner-name">${typeof window.cityLeagueDeckHtml === 'function' ? window.cityLeagueDeckHtml(archetypeName) : escapeHtml(archetypeName)}</div>
+                                <div class="deck-banner-name">${typeof window.cityLeagueDeckHtml === 'function' ? window.cityLeagueDeckHtml(deck) : escapeHtml(archetypeName)}</div>
                                 ${statsHtml}
                             </div>
                         </div>`;

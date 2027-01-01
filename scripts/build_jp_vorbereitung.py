@@ -22,8 +22,10 @@ Dazu data/jp_decknamen.json (FE-147, Hausi 28.12.2026: „mit dem internationale
 Namen abgleichen … den internationalen Namen zeigen“): Limitless benennt dasselbe
 Deck in Japan anders als bei uns. Verglichen wird der INHALT, nie der Name: welche
 Karten stehen in wie viel Prozent der Listen (Kosinus der Anteile, ohne das neue
-Set, das es bei uns nicht gibt). Umbenannt wird nur die Anzeige; gezaehlt und
-gerankt wird weiter je japanischem Deck.
+Set, das es bei uns nicht gibt). Seit 01.01.2027 (DA-109) zaehlt die Seite Decks
+mit demselben internationalen Namen zusammen; „gleichnamig“ nennt die japanischen
+Decks, die schon so heissen und deshalb mitzaehlen. Lebt ein Deck vom neuen Set, zaehlt
+es nirgends mit: das gibt es bei uns noch nicht (Hausi 01.01.2027, Fassung A).
 """
 from __future__ import annotations
 
@@ -219,6 +221,26 @@ def decknamen(zeilen_jp, zeilen_intl, set_jp, seitenname=None):
     return aus
 
 
+def gleichnamige(alle, zeilen_jp, set_jp, namen) -> list:
+    """Japanische Decks, die selbst heissen wie ein Ziel in namen — ohne die Decks vom neuen Set.
+
+    alle: die Namen aus city_league_archetypes.csv. Die laesst „Mega“ manchmal weg („Lucario Hariyama“), die
+    Kartendatei schreibt es („Mega Lucario Hariyama“); ob das Deck vom neuen Set lebt, steht nur in der zweiten.
+    """
+    wort = lambda d: " ".join(sorted(d.lower().split()))  # noqa: E731  (wie archetypSchreibwegSchluessel)
+    ohne_mega = lambda d: wort(re.sub(r"^mega ", "", d.lower()))  # noqa: E731  (wie _normalizeArchetypeNoMega)
+    ziele = {wort(e["name"]) for e in namen.values()}
+    karten = {r["archetype"] for r in zeilen_jp}
+    neu = decks_vom_neuen_set(zeilen_jp, set_jp, kartenbilder(zeilen_jp)[1])
+    aus = set()
+    for d in (set(alle) | karten) - set(namen):
+        if wort(d) in ziele:
+            gleich = {k for k in karten if wort(k) == wort(d)} or {k for k in karten if ohne_mega(k) == ohne_mega(d)}
+            if not gleich & neu:
+                aus.add(d)
+    return sorted(aus)
+
+
 def lies(datei):
     with open(DATA / datei, encoding="utf-8-sig") as f:
         return list(csv.DictReader(f, delimiter=";"))
@@ -241,11 +263,12 @@ def schreibe_namen(set_jp) -> int:
             fuehrt = {r["deck_name"] for r in csv.DictReader(f)}
     bruecke = json.loads((DATA / "archetype_aliases.json").read_text(encoding="utf-8")).get("decklisten_zu_labs", {})
     seitenname = {k: v["labs"] for k, v in bruecke.items() if not k.startswith("_") and k not in fuehrt and v.get("labs") in fuehrt}
-    namen = decknamen(lies("city_league_analysis.csv"), intl, set_jp, seitenname)
+    jp = lies("city_league_analysis.csv")
+    namen = decknamen(jp, intl, set_jp, seitenname)
     ZIEL_NAMEN.write_text(json.dumps(
-        {"_meta": {"beschreibung": "Japanischer Deckname -> Name bei uns (FE-147), ueber den Inhalt der Listen. Nur Anzeige. Erzeugt von scripts/build_jp_vorbereitung.py.",
+        {"_meta": {"beschreibung": "Japanischer Deckname -> Name bei uns (FE-147), ueber den Inhalt der Listen. Decks mit demselben Namen zaehlt die Seite zusammen, samt den gleichnamigen (DA-109). Erzeugt von scripts/build_jp_vorbereitung.py.",
                    "quelle": f"data/city_league_analysis.csv, data/tournament_cards_data_cards_{format_}.csv", "schwelle": NAMEN_SCHWELLE},
-         "namen": namen}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+         "gleichnamig": gleichnamige({r["archetype"] for r in lies("city_league_archetypes.csv")}, jp, set_jp, namen), "namen": namen}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return len(namen)
 
 

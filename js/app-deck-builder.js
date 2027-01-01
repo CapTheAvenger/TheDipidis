@@ -3740,7 +3740,7 @@ if (typeof window.addEventListener === 'function') {
             const pmTab = document.getElementById(DECK_REITER.pastMeta);
 
             if (clTab && clTab.classList.contains('active')) {
-                return window.currentCityLeagueArchetype || 'City League Deck';
+                return (window.cityLeagueArchetypName ? window.cityLeagueArchetypName(window.currentCityLeagueArchetype) : window.currentCityLeagueArchetype) || 'City League Deck';
             }
             if (cmTab && cmTab.classList.contains('active')) {
                 return window.currentMetaArchetype || 'Current Meta Deck';

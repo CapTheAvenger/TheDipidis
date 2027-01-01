@@ -173,7 +173,7 @@ def tcgdex_lesen(daten: Path) -> dict[str, list[dict]]:
     return karten
 
 
-def bereinigen(karten: dict[str, list[dict]], p: "cm_produkte.Produkte") -> dict[str, int]:
+def bereinigen(karten: dict[str, list[dict]], p: "cm_produkte.Produkte", idx: dict | None = None) -> dict[str, int]:
     """Cardmarket-Nummern von TCGdex pruefen, falsche werfen, fehlende Grundprodukte ergaenzen.
 
     DA-112 (02.01.2027): 636 Nummern zeigten auf eine fremde Karte (Pikachu 30C 24 auf
@@ -199,6 +199,23 @@ def bereinigen(karten: dict[str, list[dict]], p: "cm_produkte.Produkte") -> dict
         grund = [v for v in schlicht if v.get("type") != "reverse"]
         genannt = next(((v.get("thirdParty") or {}).get("cardmarket") for v in grund + schlicht if (v.get("thirdParty") or {}).get("cardmarket")), None)
         pid, warum = p.grundprodukt(kid, genannt)
+        # Unser geprueftes Produkt und das von TCGdex passen beide (SSP 50: die Grundkarte trug das des Horizons-Stempels).
+        # Das Produkt des Sets hat einen Reverse-Preis, wo es einen Reverse gibt, und ist das aeltere; Nachdrucke, Stempel
+        # und Beilagen legt Cardmarket spaeter an. Die andere Fassung bekommt die Nummer, die bei der Grundkarte stand.
+        # SV 70: TCGdex nennt bei der Grundkarte dasselbe Produkt wie beim Stempel, dann zaehlen alle passenden
+        doppelt = bool(genannt) and any((v.get("thirdParty") or {}).get("cardmarket") == genannt for v in liste if v not in schlicht)
+        if pid and genannt and (doppelt or pid != genannt) and len(grund) == 1:
+            rev = any(x.get("type") == "reverse" for x in schlicht)
+            haupt = p.erweiterung.get(kid.rsplit("-", 1)[0])
+            rang = lambda i: (rev and bool((idx or {}).get(i, {}).get("trend-holo")), p.nach_id[i].get("idExpansion") == haupt, -i)
+            pid = max([pid, genannt] + ([i for i in p.kandidaten(kid) if p.gehoert(i, kid)] if doppelt else []), key=rang)
+        if pid and genannt and pid != genannt and len(grund) == 1:
+            for v in liste:
+                cm = (v.get("thirdParty") or {}).get("cardmarket")
+                if v in schlicht and cm == genannt:
+                    v["thirdParty"] = {**v["thirdParty"], "cardmarket": pid}
+                elif v not in schlicht and cm == pid and not doppelt:
+                    v["thirdParty"] = {**v["thirdParty"], "cardmarket": genannt}
         for v in (grund[:1] + [x for x in schlicht if x.get("type") == "reverse"]):
             if (v.get("thirdParty") or {}).get("cardmarket"):
                 continue
@@ -261,7 +278,7 @@ def bauen(karten: dict[str, list[dict]]) -> dict[str, dict[str, list]]:
     cm_je_zeile: dict[str, dict[str, int]] = {}
     p = cm_produkte.laden(nummer) if CM_EINZEL.exists() else None
     if p:
-        stand = bereinigen(karten, p)
+        stand = bereinigen(karten, p, idx)
         print(f"Cardmarket-Produkte: {stand['falsch']} falsche Nummern verworfen, {stand['ergaenzt']} Fassungen ergaenzt")
     for kid, liste in karten.items():
         if kid not in unsere:

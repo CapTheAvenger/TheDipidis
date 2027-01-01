@@ -162,7 +162,7 @@
 30C,CC12,907950,unique,Palkia LV.X
 30C,CC15,907953,unique,Gengar
 30C,CC16,907955,priced-by-date(2↔2),Darkrai & Cresselia LEGEND
-30C,CC17,907955,card-text,Darkrai & Cresselia LEGEND
+30C,CC17,907954,priced-by-date(2↔2),Darkrai & Cresselia LEGEND
 30C,CC18,907956,unique,N
 30C,CC2,907940,unique,Charizard
 30C,CC22,907960,unique,Greninja BREAK
@@ -2773,7 +2773,7 @@ CES,181,362174,live-verified,PokéNav
 CES,182,362175,live-verified,Rainbow Brush
 CES,183,362176,live-verified,Rainbow Energy
 CG,1,277082,unique,Banette
-CG,2,277083,card-text,Blastoise
+CG,2,277095,priced-by-all(2↔1),Blastoise
 CG,3,277084,unique,Camerupt
 CG,5,277086,unique,Dugtrio
 CG,7,277088,unique,Luvdisc
@@ -2785,7 +2785,7 @@ CG,12,277093,unique,Tauros
 CG,13,277094,unique,Wigglytuff
 CG,16,277097,live-verified,Combusken
 CG,17,277098,unique,Dusclops
-CG,19,277100,card-text,Grovyle
+CG,19,277113,priced-by-all(2↔1),Grovyle
 CG,20,277101,unique,Grumpig
 CG,21,277102,unique,Igglybuff
 CG,23,277104,unique,Loudred
@@ -4835,7 +4835,7 @@ DS,62,276803,priced-by-date(10↔10),Ditto
 DS,63,276802,priced-by-date(10↔10),Ditto
 DS,64,276799,priced-by-date(10↔10),Ditto
 DS,67,276830,unique,Drowzee
-DS,68,276831,card-text,Eevee
+DS,68,276832,live-verified,Eevee
 DS,70,276833,unique,Holon's Magnemite
 DS,71,276834,unique,Holon's Voltorb
 DS,72,276835,unique,Koffing
@@ -7510,7 +7510,7 @@ HL,99,276173,unique,Registeel ex
 HL,100,276174,unique,Vileplume ex
 HL,101,276175,unique,Wigglytuff ex
 HL,102,276176,unique,Groudon
-HP,15,276985,card-text,Raichu
+HP,15,277021,priced-by-all(2↔1),Raichu
 HP,18,276988,unique,Absol
 HP,20,276990,unique,Blaziken
 HP,23,276993,unique,Mawile
@@ -7678,9 +7678,9 @@ HS,107,279079,live-verified,Donphan
 HS,108,279080,live-verified,Feraligatr
 HS,109,279081,live-verified,Meganium
 HS,110,279082,live-verified,Typhlosion
-HS,111,279084,card-text,Ho-Oh LEGEND
+HS,111,279083,live-verified,Ho-Oh LEGEND
 HS,112,279084,live-verified,Ho-Oh LEGEND
-HS,113,279086,card-text,Lugia LEGEND
+HS,113,279085,live-verified,Lugia LEGEND
 HS,114,279086,live-verified,Lugia LEGEND
 HS,115,279087,live-verified,Grass Energy
 HS,116,279088,live-verified,Fire Energy
@@ -9816,7 +9816,7 @@ NP,31,275504,unique,Moltres ex
 NP,32,275505,unique,Articuno ex
 NP,33,275506,unique,Zapdos ex
 NP,34,275507,unique,Typhlosion
-NP,35,275508,card-text,Pikachu
+NP,35,275485,priced-by-all(2↔2),Pikachu
 NP,36,275509,live-verified,Tropical Tidal Wave
 NP,37,275510,live-verified,Kyogre ex
 NP,38,275511,live-verified,Groudon ex
@@ -12858,7 +12858,7 @@ ROS,107,282775,live-verified,Wally
 ROS,108,282776,live-verified,Winona
 ROS,109,282777,unique,Energy Switch
 ROS,110,282778,live-verified,VS Seeker
-RR,19,278593,card-text,Flareon
+RR,19,278634,unique,Flareon
 RR,25,278599,card-text,Hippowdon
 RR,88,278662,unique,Aaron's Collection
 RR,89,278663,live-verified,Bebe's Search
@@ -15903,8 +15903,8 @@ TM,96,279626,unique,Magnezone
 TM,97,279627,unique,Mew
 TM,98,279628,live-verified,Yanmega
 TM,99,279630,priced-by-date(2↔3),Darkrai & Cresselia LEGEND
-TM,100,279630,card-text,Darkrai & Cresselia LEGEND
-TM,101,279632,card-text,Palkia & Dialga LEGEND
+TM,100,279629,priced-by-date(2↔3),Darkrai & Cresselia LEGEND
+TM,101,279631,priced-by-date(2↔3),Palkia & Dialga LEGEND
 TM,102,279632,priced-by-date(2↔3),Palkia & Dialga LEGEND
 TM,FOUR,279530,unique,Alph Lithograph
 TR,1,274054,live-verified,Dark Alakazam
@@ -16410,9 +16410,9 @@ UD,83,279336,priced-by-date(2↔2),Raichu
 UD,84,279337,priced-by-date(2↔2),Scizor
 UD,85,279338,unique,Slowking
 UD,86,279339,priced-by-date(2↔4),Umbreon
-UD,87,279341,card-text,Kyogre & Groudon LEGEND
+UD,87,279340,live-verified,Kyogre & Groudon LEGEND
 UD,88,279341,live-verified,Kyogre & Groudon LEGEND
-UD,89,279343,card-text,Rayquaza & Deoxys LEGEND
+UD,89,279342,priced-by-date(2↔2),Rayquaza & Deoxys LEGEND
 UD,90,279343,priced-by-date(2↔2),Rayquaza & Deoxys LEGEND
 UD,THREE,279253,unique,Alph Lithograph
 UF,1,276647,unique,Ampharos
@@ -16645,11 +16645,11 @@ UL,86,279242,priced-by-date(2↔2),Lanturn
 UL,87,279243,live-verified,Steelix
 UL,88,279244,priced-by-date(2↔2),Tyranitar
 UL,89,279245,live-verified,Ursaring
-UL,90,279247,card-text,Entei & Raikou LEGEND
-UL,91,279247,card-text,Entei & Raikou LEGEND
+UL,90,279246,live-verified,Entei & Raikou LEGEND
+UL,91,279246,priced-by-date(2↔2),Entei & Raikou LEGEND
 UL,92,279249,priced-by-date(2↔2),Raikou & Suicune LEGEND
-UL,93,279249,card-text,Raikou & Suicune LEGEND
-UL,94,279251,card-text,Suicune & Entei LEGEND
+UL,93,279248,priced-by-date(2↔2),Raikou & Suicune LEGEND
+UL,94,279250,live-verified,Suicune & Entei LEGEND
 UL,95,279251,live-verified,Suicune & Entei LEGEND
 UL,TWO,279156,unique,Alph Lithograph
 UNB,2,372295,unique,Caterpie

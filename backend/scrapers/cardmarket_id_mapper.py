@@ -473,6 +473,9 @@ def apply_card_text(mappings: list, singles: list, cards: list, data_dir: str):
                 if str(r.get('cardmarket_product_id') or '').strip().isdigit():
                     gepinnt[int(r['cardmarket_product_id'])] = schluessel(r.get('set'), r.get('number'))
     sicher = {}
+    inhaber = {}
+    for kid, pid in belegt.items():
+        inhaber.setdefault(pid, []).append(kid)
     berichtigt = 0
     for m in mappings:
         kid, pid = schluessel(m['set'], m['number']), int(m['cardmarket_product_id'])
@@ -480,6 +483,9 @@ def apply_card_text(mappings: list, singles: list, cards: list, data_dir: str):
             continue
         passend = [i for i in p.kandidaten(kid) if p.attacke_passt(i, kid)]
         if len(passend) != 1 or gepinnt.get(passend[0], kid) != kid:
+            continue
+        # Gehoert das Ziel schon einer Karte, deren Text dazu passt, bleibt es dort
+        if any(a != kid and p.attacke_passt(passend[0], a) for a in inhaber.get(passend[0], ())):
             continue
         m['cardmarket_product_id'], m['match_method'] = passend[0], 'card-text'
         sicher[passend[0]] = kid

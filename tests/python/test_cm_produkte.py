@@ -113,4 +113,51 @@ def test_bestand_zeigt_nicht_auf_fremde_karten():
                     falsch += 1
                     beispiele.append((kid, z[0], cm, p.nach_id[cm]["name"]))
     assert alle > 10000, alle
-    assert falsch / alle < 0.02, (falsch, alle, beispiele[:10])
+    assert falsch / alle < 0.004, (falsch, alle, beispiele[:10])
+
+
+def test_ein_produkt_steht_hoechstens_bei_wenigen_zwillingen_an_zwei_nummern():
+    """Unabhaengig vom Erzeuger gezaehlt: JU 24 trug das Produkt von JU 8, beide Haelften einer Legendary dasselbe."""
+    je = {}
+    for f in (WURZEL / "data" / "kartenvarianten").glob("[!_]*.json"):
+        for nr, zeilen in json.loads(f.read_text(encoding="utf-8")).items():
+            for z in zeilen:
+                if len(z) > 2 and z[2].get("cm"):
+                    je.setdefault(z[2]["cm"], set()).add(f"{f.stem}-{nr}")
+    mehrfach = {k: sorted(v) for k, v in je.items() if len(v) > 1}
+    assert len(je) > 10000
+    assert len(mehrfach) / len(je) < 0.004, (len(mehrfach), list(mehrfach.items())[:10])
+
+
+def test_haelften_einer_legendary_bekommen_nicht_dasselbe_produkt():
+    produkte = [_prod(1, "Ho-Oh LEGEND [Top]"), _prod(2, "Ho-Oh LEGEND [Sacred Rainbow | Bright Wing | Bottom]")]
+    karten = {f"HS-{n}": {"name": "Ho-Oh LEGEND", "text": "[Ability] Sacred Rainbow"} for n in (111, 112)}
+    p = C.Produkte(produkte, karten, {"HS-111": 1, "HS-112": 2}, {"HS": 1}, sicher={"HS-111", "HS-112"})
+    assert [p.grundprodukt(k, 1)[0] for k in karten] == [1, 2]
+
+
+def test_handpin_gilt_immer_auch_bei_anderem_namen():
+    p = C.Produkte([_prod(1, "Legendary Lava Tube [Left]"), _prod(2, "Legendary Pyroduct")], {"DLR-94": {"name": "Legendary Pyroduct", "text": ""}},
+                   {"DLR-94": 1}, {"DLR": 1}, pins={"DLR-94"})
+    assert p.gehoert(1, "DLR-94") and p.grundprodukt("DLR-94", 2) == (1, None)
+    import csv
+    bestand = C.laden(B.nummer)
+    with (WURZEL / "data" / "cardmarket_mapping_manual.csv").open(encoding="utf-8-sig") as f:
+        pins = [(f"{r['set'].upper()}-{B.nummer(r['number'])}", int(r["cardmarket_product_id"])) for r in csv.DictReader(f) if r["cardmarket_product_id"].isdigit()]
+    weg = [k for k, pid in pins if pid in bestand.nach_id and not bestand.gehoert(pid, k)]
+    assert pins and not weg, weg
+
+
+def test_schreibweisen_von_cardmarket():
+    for a, b in (("Charizard Gold Star δ Delta Species", "Charizard Star"), ("Alakazam [4] Lv.X", "Alakazam E4 LV.X"), ("Blend Energy GFPD", "Blend Energy GRPD")):
+        assert C.namensform(a) == C.namensform(b), (a, b)
+    assert C.gemeinsame({"wildlance"}, {"wildlances"}) and not C.gemeinsame({"gnaw"}, {"thunderjolt"})
+
+
+def test_nachdruck_bekommt_nicht_die_grundkarte():
+    """SSP 50: TCGdex hatte Grundkarte und Horizons-Stempel vertauscht (14,34 statt 0,03)."""
+    p = C.Produkte([_prod(1, "Quaxly [Pound]"), _prod(9, "Quaxly [Pound]")], {"SSP-50": {"name": "Quaxly", "text": "C Pound 10"}}, {"SSP-50": 1}, {"SSP": 1}, sicher={"SSP-50"})
+    karten = {"SSP-50": [{"type": "normal", "thirdParty": {"cardmarket": 9}}, {"type": "reverse", "thirdParty": {"cardmarket": 9}},
+                         {"type": "normal", "stamp": ["horizons"], "thirdParty": {"cardmarket": 1}}]}
+    B.bereinigen(karten, p, {1: {"trend-holo": 0.06}, 9: {"trend-holo": 0}})
+    assert [v["thirdParty"]["cardmarket"] for v in karten["SSP-50"]] == [1, 1, 9]

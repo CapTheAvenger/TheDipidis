@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "erzeugt_am": "2027-01-01T03:44:34Z",
+  "erzeugt_am": "2027-01-01T08:09:06Z",
   "id": "hide-n-sneak",
   "quelle": "data/ (Turnierdaten), erzeugt von scripts/masterclass_zahlen_nachziehen.py und scripts/masterclass_listen_nachziehen.py"
  },
@@ -2212,14 +2212,14 @@
   "name": "Dhelmise",
   "online": {
    "anteil": "2,40",
-   "anteil14": "2,38",
+   "anteil14": "2,31",
    "bilanz": [
     1346,
     1548,
     18
    ],
    "bis": "31.12.2026",
-   "fenster14": "15.12.–29.12.2026",
+   "fenster14": "18.12.–01.01.2027",
    "format": "TEF–DLR",
    "kurz_anteil": "1,96",
    "kurz_bilanz": [
@@ -2232,7 +2232,7 @@
    "kurz_von": "25.12.2026",
    "listen": 590,
    "seit": "06.11.2026",
-   "trend14": "-0,02",
+   "trend14": "-0,17",
    "turniere": 149
   },
   "vor_ort": {

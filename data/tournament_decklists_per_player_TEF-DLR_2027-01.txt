@@ -1,0 +1,669 @@
+#decklisten-kompakt 1
+S	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	card_name	card_identifier	set_code	set_number	count	type	is_ace_spec	quelle	spielerzahl	druck_quelle	scraped_at
+K	card_name	card_identifier	set_code	set_number	type	is_ace_spec	druck_quelle
+D	tournament_id	limitless_tournament_id	tournament_name	tournament_date	meta	place	player_name	deck_archetype	deck_slug	wins	losses	ties	quelle	spielerzahl	scraped_at
+k	Duraludon	SCR 106	SCR	106	Basic	No	seite
+k	Archaludon ex	SSP 130	SSP	130	Stage 1	No	seite
+k	Dunsparce	JTG 120	JTG	120	Basic	No	seite
+k	Dudunsparce	TEF 129	TEF	129	Stage 1	No	seite
+k	Fan Rotom	SCR 118	SCR	118	Basic	No	seite
+k	Mega Mawile ex	MEG 94	MEG	94	Basic	No	seite
+k	Meowth ex	POR 62	POR	62	Basic	No	seite
+k	Lillie's Determination	MEG 119	MEG	119	Supporter	No	seite
+k	Judge	POR 76	POR	76	Supporter	No	seite
+k	Boss's Orders	MEG 114	MEG	114	Supporter	No	seite
+k	Poké Pad	POR 81	POR	81	Item	No	seite
+k	Ultra Ball	MEG 131	MEG	131	Item	No	seite
+k	Pokémon Catcher	POR 82	POR	82	Item	No	seite
+k	Buddy-Buddy Poffin	TEF 144	TEF	144	Item	No	seite
+k	Night Stretcher	ASC 196	ASC	196	Item	No	seite
+k	Unfair Stamp	TWM 165	TWM	165	Item	Yes	seite
+k	Prism Tower	CRI 80	CRI	80	Stadium	No	seite
+k	Metal Energy	MEE 16	MEE	16	Basic Energy	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	1	Reservemate21	Archaludon Dudunsparce	archaludon-dudunsparce	6	0	0	online	221	2027-01-01T07:24:50.555157+00:00	0:4 1:4 2:4 3:3 4:2 5:1 6:1 7:4 8:4 9:3 10:4 11:4 12:3 13:3 14:2 15:1 16:3 17:10
+k	Dreepy	TWM 128	TWM	128	Basic	No	seite
+k	Drakloak	TWM 129	TWM	129	Stage 1	No	seite
+k	Dragapult ex	TWM 130	TWM	130	Stage 2	No	seite
+k	Budew	ASC 16	ASC	16	Basic	No	seite
+k	Munkidori	TWM 95	TWM	95	Basic	No	seite
+k	Dunsparce	TEF 128	TEF	128	Basic	No	seite
+k	Dudunsparce ex	JTG 121	JTG	121	Stage 1	No	seite
+k	Fezandipiti ex	ASC 142	ASC	142	Basic	No	seite
+k	Crispin	SCR 133	SCR	133	Supporter	No	seite
+k	Rosa's Encouragement	POR 84	POR	84	Supporter	No	seite
+k	Crushing Hammer	POR 71	POR	71	Item	No	seite
+k	Risky Ruins	MEG 127	MEG	127	Stadium	No	seite
+k	Psychic Energy	MEE 13	MEE	13	Basic Energy	No	seite
+k	Fire Energy	MEE 10	MEE	10	Basic Energy	No	seite
+k	Darkness Energy	MEE 15	MEE	15	Basic Energy	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	2	Alex L	Dragapult	dragapult-ex	6	0	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:3 21:2 22:2 23:1 24:1 3:1 6:1 25:1 7:4 9:3 26:2 8:1 27:1 13:4 10:4 28:4 11:3 14:3 15:1 29:2 30:3 31:3 32:2
+k	Teal Mask Ogerpon ex	TWM 25	TWM	25	Basic	No	seite
+k	Chikorita	MEG 8	MEG	8	Basic	No	seite
+k	Bayleef	MEG 9	MEG	9	Stage 1	No	seite
+k	Meganium	MEG 10	MEG	10	Stage 2	No	seite
+k	Smoliv	DLR 15	DLR	15	Basic	No	seite
+k	Dolliv	DLR 16	DLR	16	Stage 1	No	seite
+k	Arboliva ex	DRI 23	DRI	23	Stage 2	No	seite
+k	Dawn	PFL 87	PFL	87	Supporter	No	seite
+k	N's Plan	BLK 83	BLK	83	Supporter	No	seite
+k	Lana's Aid	TWM 155	TWM	155	Supporter	No	seite
+k	Colress's Tenacity	SFA 57	SFA	57	Supporter	No	seite
+k	Bug Catching Set	TWM 143	TWM	143	Item	No	seite
+k	Forest of Vitality	MEG 117	MEG	117	Stadium	No	seite
+k	Grass Energy	MEE 9	MEE	9	Basic Energy	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	3	Malamari 0687	Ogerpon Meganium Arboliva	ogerpon-meganium-arboliva	6	0	0	online	221	2027-01-01T07:24:50.555157+00:00	33:4 34:2 35:2 36:2 37:2 38:2 39:2 6:2 21:1 25:1 7:4 40:3 9:2 41:1 42:1 43:1 44:4 11:4 10:2 15:1 14:1 45:4 46:12
+k	Froakie	CRI 20	CRI	20	Basic	No	seite
+k	Frogadier	CRI 21	CRI	21	Stage 1	No	seite
+k	Mega Greninja ex	CRI 22	CRI	22	Stage 2	No	seite
+k	Greninja ex	TWM 106	TWM	106	Stage 2	No	seite
+k	Greninja ex	30C 21	30C	21	Stage 2	No	seite
+k	Mega Kangaskhan ex	MEG 104	MEG	104	Basic	No	seite
+k	Talonflame ex	DLR 88	DLR	88	Stage 2	No	seite
+k	Eevee ex	PRE 75	PRE	75	Basic	No	seite
+k	Latias ex	SSP 76	SSP	76	Basic	No	seite
+k	Sylveon ex	SSP 86	SSP	86	Stage 1	No	seite
+k	Aarune	DLR 89	DLR	89	Supporter	No	seite
+k	Zinnia's Trust	DLR 103	DLR	103	Supporter	No	seite
+k	Ciphermaniac's Codebreaking	TEF 145	TEF	145	Supporter	No	seite
+k	Hilda	WHT 84	WHT	84	Supporter	No	seite
+k	Morty's Conviction	TEF 155	TEF	155	Supporter	No	seite
+k	Glass Trumpet	SCR 135	SCR	135	Item	No	seite
+k	Rare Candy	MEG 125	MEG	125	Item	No	seite
+k	Energy Retrieval	SVI 171	SVI	171	Item	No	seite
+k	Prime Catcher	TEF 157	TEF	157	Item	Yes	seite
+k	Switch	MEG 130	MEG	130	Item	No	seite
+k	Special Red Card	CRI 82	CRI	82	Item	No	seite
+k	Lumiose City	POR 77	POR	77	Stadium	No	seite
+k	Water Energy	MEE 11	MEE	11	Basic Energy	No	seite
+k	Ignition Energy	WHT 86	WHT	86	Special Energy	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	4	Wolfhunter	Mega Greninja	mega-greninja-ex	5	1	0	online	221	2027-01-01T07:24:50.555157+00:00	47:3 48:2 49:2 50:1 51:1 52:3 53:2 54:1 55:1 6:1 56:1 40:3 57:2 58:2 9:2 59:1 60:1 8:1 43:1 61:1 11:4 14:2 62:2 63:2 64:1 65:1 66:1 67:1 68:2 69:8 70:3 30:1
+k	Torchic	DRI 40	DRI	40	Basic	No	seite
+k	Combusken	DRI 41	DRI	41	Stage 1	No	seite
+k	Blaziken ex	JTG 24	JTG	24	Stage 2	No	seite
+k	Chi-Yu	TWM 39	TWM	39	Basic	No	seite
+k	Shaymin	DRI 10	DRI	10	Basic	No	seite
+k	Area Zero Underdepths	SCR 131	SCR	131	Stadium	No	seite
+k	Team Rocket's Watchtower	DRI 180	DRI	180	Stadium	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	5	JacobTCGS	Dragapult Blaziken	dragapult-blaziken	5	1	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:2 71:2 72:1 73:2 22:2 21:2 6:1 74:1 25:1 75:1 7:4 9:3 26:2 8:1 40:1 13:4 11:4 10:3 14:2 63:2 15:1 76:1 77:1 30:3 31:3 32:2
+k	Chikorita	ASC 8	ASC	8	Basic	No	seite
+k	Applin	TWM 17	TWM	17	Basic	No	seite
+k	Dipplin	TWM 18	TWM	18	Stage 1	No	seite
+k	Hydrapple ex	SCR 14	SCR	14	Stage 2	No	seite
+k	Celebi	MEG 12	MEG	12	Basic	No	seite
+k	Tapu Bulu	SFA 6	SFA	6	Basic	No	seite
+k	Tera Orb	SSP 189	SSP	189	Item	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	6	Antlo21	Ogerpon Meganium Hydrapple	ogerpon-meganium-hydrapple	5	1	0	online	221	2027-01-01T07:24:50.555157+00:00	33:4 78:2 35:2 36:2 79:2 80:2 81:2 82:2 6:1 25:1 83:1 7:4 9:2 42:1 8:1 11:4 44:4 14:3 84:2 15:1 10:1 45:3 46:13
+k	Bayleef	ASC 9	ASC	9	Stage 1	No	seite
+k	Briar	SCR 132	SCR	132	Supporter	No	seite
+k	Tool Scrapper	ASC 212	ASC	212	Item	No	seite
+k	Energy Switch	MEG 115	MEG	115	Item	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	7	MetaQuatro	Ogerpon Meganium Arboliva	ogerpon-meganium-arboliva	5	1	0	online	221	2027-01-01T07:24:50.555157+00:00	33:4 37:2 38:2 39:2 78:2 85:2 36:2 6:2 25:1 21:1 7:4 9:2 40:2 8:1 86:1 42:1 11:4 44:4 14:1 87:1 88:1 15:1 10:1 45:4 46:12
+k	Riolu	MEG 76	MEG	76	Basic	No	seite
+k	Mega Lucario ex	MEG 77	MEG	77	Stage 1	No	seite
+k	Solrock	MEG 75	MEG	75	Basic	No	seite
+k	Lunatone	MEG 74	MEG	74	Basic	No	seite
+k	Groudon	DLR 53	DLR	53	Basic	No	seite
+k	Fighting Gong	MEG 116	MEG	116	Item	No	seite
+k	Premium Power Pro	MEG 124	MEG	124	Item	No	seite
+k	Secret Box	TWM 163	TWM	163	Item	Yes	seite
+k	Air Balloon	ASC 181	ASC	181	Tool	No	seite
+k	Legendary Pyroduct	DLR 94	DLR	94	Stadium	No	seite
+k	Legendary Pyroduct	DLR 95	DLR	95	Stadium	No	seite
+k	Fighting Energy	MEE 14	MEE	14	Basic Energy	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	8	CAT | Matt M	Mega Lucario	mega-lucario-ex	5	1	0	online	221	2027-01-01T07:24:50.555157+00:00	89:4 90:3 91:3 92:2 25:1 93:1 6:1 7:4 8:3 9:3 94:4 11:4 95:4 10:3 96:1 67:1 97:2 98:2 99:2 77:1 100:11
+k	Cynthia's Roselia	DRI 7	DRI	7	Basic	No	seite
+k	Cynthia's Roserade	DRI 8	DRI	8	Stage 1	No	seite
+k	Cynthia's Gible	DRI 102	DRI	102	Basic	No	seite
+k	Cynthia's Gabite	DRI 103	DRI	103	Stage 1	No	seite
+k	Cynthia's Garchomp ex	DRI 104	DRI	104	Stage 2	No	seite
+k	Cynthia's Spiritomb	DRI 129	DRI	129	Basic	No	seite
+k	Team Rocket's Petrel	DRI 176	DRI	176	Supporter	No	seite
+k	Cynthia's Power Weight	DRI 162	DRI	162	Tool	No	seite
+k	Rocky Fighting Energy	POR 87	POR	87	Special Energy	No	seite
+k	Neo Upper Energy	TEF 162	TEF	162	Special Energy	Yes	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	9	Osouzai	Cynthia's Garchomp	cynthia-garchomp-ex	5	1	0	online	221	2027-01-01T07:24:50.555157+00:00	101:4 102:3 103:4 104:4 105:3 106:1 7:4 9:3 107:2 60:2 8:1 94:4 13:4 10:4 66:1 95:1 14:1 63:1 108:3 45:2 100:4 109:3 110:1
+k	Bulbasaur	MEG 1	MEG	1	Basic	No	seite
+k	Ivysaur	MEG 2	MEG	2	Stage 1	No	seite
+k	Mega Venusaur ex	MEG 3	MEG	3	Stage 2	No	seite
+k	Genesect	PFL 8	PFL	8	Basic	No	seite
+k	Regigigas	PRE 86	PRE	86	Basic	No	seite
+k	Scoop Up Cyclone	TWM 162	TWM	162	Item	Yes	seite
+k	Growing Grass Energy	POR 86	POR	86	Special Energy	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	10	marioyobro	Mega Venusaur	mega-venusaur-ex	5	1	0	online	221	2027-01-01T07:24:50.555157+00:00	33:4 111:2 112:2 113:2 82:1 114:1 115:1 25:1 6:1 7:4 9:3 8:2 44:4 11:4 84:3 14:2 116:1 64:1 97:1 45:3 46:16 117:1
+k	Psyduck	ASC 39	ASC	39	Basic	No	seite
+k	Harlequin	WHT 83	WHT	83	Supporter	No	seite
+k	Wally's Compassion	MEG 132	MEG	132	Supporter	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	11	MrSmelly	Mega Venusaur	mega-venusaur-ex	5	1	0	online	221	2027-01-01T07:24:50.555157+00:00	33:4 111:2 112:2 113:2 25:1 82:1 6:1 83:1 118:1 115:1 7:4 9:2 119:1 59:1 120:1 44:4 11:4 84:3 14:2 15:1 97:1 45:3 46:16 117:1
+k	Smoliv	DRI 21	DRI	21	Basic	No	seite
+k	Dolliv	DRI 22	DRI	22	Stage 1	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	12	kikerda	Ogerpon Meganium Arboliva	ogerpon-meganium-arboliva	5	1	0	online	221	2027-01-01T07:24:50.555157+00:00	33:4 34:2 35:2 36:2 121:2 122:2 39:2 6:1 25:1 21:1 7:4 40:2 9:2 8:2 86:1 11:4 44:4 10:2 14:2 88:2 15:1 97:1 45:3 46:11
+k	Slowpoke	SCR 57	SCR	57	Basic	No	seite
+k	Slowking	SCR 58	SCR	58	Stage 1	No	seite
+k	Kyurem	SFA 47	SFA	47	Basic	No	seite
+k	Metagross	CRI 61	CRI	61	Stage 2	No	seite
+k	Annihilape	SSP 100	SSP	100	Stage 2	No	seite
+k	Zeraora	DRI 78	DRI	78	Basic	No	seite
+k	Lillie's Clefairy ex	JTG 56	JTG	56	Basic	No	seite
+k	Surfer	SSP 187	SSP	187	Supporter	No	seite
+k	Wondrous Patch	PFL 94	PFL	94	Item	No	seite
+k	Lucky Helmet	TWM 158	TWM	158	Tool	No	seite
+k	Academy at Night	SFA 54	SFA	54	Stadium	No	seite
+k	Telepathic Psychic Energy	POR 88	POR	88	Special Energy	No	seite
+k	Boomerang Energy	TWM 166	TWM	166	Special Energy	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	13	Alexander_Thompson	Slowking	slowking-scr	5	1	0	online	221	2027-01-01T07:24:50.555157+00:00	123:4 124:3 52:3 55:2 125:2 126:1 127:1 128:1 129:1 25:1 6:1 7:4 59:4 130:1 11:4 10:4 131:3 14:3 96:1 66:1 132:1 133:4 134:4 30:4 135:2
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	14	dustyj20	Dragapult	dragapult-ex	5	1	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:3 22:2 21:2 25:1 74:1 6:1 7:4 9:3 26:2 27:1 8:1 28:4 10:4 13:4 14:3 11:3 15:1 77:2 29:1 31:3 30:3 32:3
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	15	Team R.E.D|Red Explorer	Ogerpon Meganium Hydrapple	ogerpon-meganium-hydrapple	5	1	0	online	221	2027-01-01T07:24:50.555157+00:00	33:4 79:2 80:2 81:2 78:2 35:2 36:2 82:1 6:1 25:1 7:4 9:2 8:1 42:1 44:4 11:4 84:2 14:2 10:1 15:1 45:3 46:16
+k	Bronzor	PRE 66	PRE	66	Basic	No	seite
+k	Bronzong	TEF 69	TEF	69	Stage 1	No	seite
+k	Moltres	PFL 14	PFL	14	Basic	No	seite
+k	Salvatore	TEF 160	TEF	160	Supporter	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	16	Lockylocky10077	Dragapult	dragapult-ex	5	1	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:2 136:2 137:2 6:2 55:1 22:1 25:1 75:1 21:1 138:1 7:4 26:2 9:2 27:1 139:1 11:4 13:4 10:4 14:2 15:1 66:1 29:1 76:1 30:3 31:3 32:2 134:2
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	17	Estroardo_2	Dragapult	dragapult-ex	5	1	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:3 22:2 21:2 6:1 25:1 138:1 7:4 9:3 26:2 27:1 8:1 28:4 13:4 10:4 11:3 14:3 67:1 15:1 77:2 29:1 31:3 30:3 32:2
+k	Team Rocket's Murkrow	DRI 127	DRI	127	Basic	No	seite
+k	Team Rocket's Honchkrow	ASC 127	ASC	127	Stage 1	No	seite
+k	Team Rocket's Articuno	DRI 51	DRI	51	Basic	No	seite
+k	Team Rocket's Giovanni	DRI 174	DRI	174	Supporter	No	seite
+k	Team Rocket's Archer	DRI 170	DRI	170	Supporter	No	seite
+k	Team Rocket's Proton	DRI 177	DRI	177	Supporter	No	seite
+k	Team Rocket's Ariana	DRI 171	DRI	171	Supporter	No	seite
+k	Team Rocket's Transceiver	DRI 178	DRI	178	Item	No	seite
+k	Pokégear 3.0	SVI 186	SVI	186	Item	No	seite
+k	Miracle Headset	SSP 183	SSP	183	Item	Yes	seite
+k	Roto-Stick	PRE 127	PRE	127	Item	No	seite
+k	Brave Bangle	WHT 80	WHT	80	Tool	No	seite
+k	Team Rocket's Factory	DRI 173	DRI	173	Stadium	No	seite
+k	Team Rocket's Energy	DRI 182	DRI	182	Special Energy	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	18	paytoncs	Other	other	5	1	0	online	221	2027-01-01T07:24:50.555157+00:00	140:4 141:4 142:1 143:4 144:4 145:4 146:4 107:4 147:4 148:4 14:4 10:3 149:1 150:1 151:3 152:3 153:4 70:4
+k	Mew ex	30C 66	30C	66	Basic	No	seite
+k	Golett	DLR 46	DLR	46	Basic	No	seite
+k	Mega Golurk ex	DLR 47	DLR	47	Stage 1	No	seite
+k	Iron Crown ex	TEF 81	TEF	81	Basic	No	seite
+k	Frillish	WHT 44	WHT	44	Basic	No	seite
+k	Mega Diancie ex	PFL 41	PFL	41	Basic	No	seite
+k	AZ's Tranquility	CRI 76	CRI	76	Supporter	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	19	Officialcmt	Basic Box	basic-box-m	5	1	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 154:3 155:2 156:2 55:2 129:2 157:1 25:1 158:1 6:1 159:1 7:4 59:3 9:3 57:1 8:1 160:1 11:4 131:4 65:1 66:1 67:1 98:2 99:2 30:8 134:4
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	20	HigherLimits	Dragapult Blaziken	dragapult-blaziken	5	1	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:2 71:2 72:1 73:2 22:2 74:1 25:1 6:1 21:1 138:1 7:4 9:3 26:2 8:1 40:1 11:4 13:4 10:4 14:2 63:2 15:1 77:2 31:3 30:3 32:2
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	21	Jtg664	Slowking	slowking-scr	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	123:4 124:3 52:3 55:2 126:2 125:2 127:1 25:1 129:1 6:1 128:1 154:1 7:4 59:3 130:1 10:4 11:4 131:3 14:2 96:1 66:1 132:1 133:4 134:4 30:4 135:2
+k	Joltik	SCR 50	SCR	50	Basic	No	seite
+k	Galvantula	SFA 2	SFA	2	Stage 1	No	seite
+k	Pikachu ex	SSP 57	SSP	57	Basic	No	seite
+k	Wellspring Mask Ogerpon ex	TWM 64	TWM	64	Basic	No	seite
+k	Iron Leaves ex	TEF 25	TEF	25	Basic	No	seite
+k	Bloodmoon Ursaluna ex	TWM 141	TWM	141	Basic	No	seite
+k	Brock's Scouting	JTG 146	JTG	146	Supporter	No	seite
+k	Precious Trolley	SSP 185	SSP	185	Item	Yes	seite
+k	Light Ball	ASC 191	ASC	191	Tool	No	seite
+k	Lightning Energy	MEE 12	MEE	12	Basic Energy	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	22	Lowpohbeats	Joltik Box	joltik-box	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	161:2 162:1 163:2 25:2 164:2 55:2 129:2 6:1 165:1 166:1 26:4 167:4 107:4 9:4 148:4 11:3 14:2 131:1 168:1 169:1 170:4 46:4 30:3 69:3 17:2
+k	Jamming Tower	TWM 153	TWM	153	Stadium	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	23	jmsonic55	Dragapult	dragapult-ex	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:3 22:2 23:1 3:1 6:1 138:1 25:1 21:1 7:4 9:3 26:2 8:1 27:1 28:4 13:4 10:4 11:3 14:3 15:1 29:1 171:1 30:4 31:3 32:2
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	24	RFranciszek	Ogerpon Meganium Hydrapple	ogerpon-meganium-hydrapple	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	33:4 78:2 35:2 36:2 79:2 80:2 81:2 6:2 82:2 25:1 7:4 9:3 8:1 86:1 44:4 14:3 11:3 15:1 45:3 46:16
+k	Annihilape	PBL 41	PBL	41	Stage 2	No	seite
+k	Haxorus	BLK 70	BLK	70	Stage 2	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	25	Mastermind321	Slowking	slowking-scr	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	123:4 124:3 52:3 125:2 55:2 172:1 127:1 25:1 129:1 126:1 154:1 173:1 6:1 7:4 59:3 42:1 9:1 10:4 131:3 11:3 14:2 96:1 66:1 67:1 151:1 133:3 134:4 30:3 135:3
+k	Beldum	TEF 113	TEF	113	Basic	No	seite
+k	Metang	TEF 114	TEF	114	Stage 1	No	seite
+k	Drilbur	PBL 46	PBL	46	Basic	No	seite
+k	Mega Excadrill ex	PBL 65	PBL	65	Stage 1	No	seite
+k	Genesect ex	BLK 67	BLK	67	Basic	No	seite
+k	Piplup	PFL 27	PFL	27	Basic	No	seite
+k	Empoleon ex	PFL 70	PFL	70	Stage 2	No	seite
+k	Mega Skarmory ex	POR 55	POR	55	Basic	No	seite
+k	Kieran	TWM 154	TWM	154	Supporter	No	seite
+k	Jumbo Ice Cream	PFL 91	PFL	91	Item	No	seite
+k	Energy Recycler	DRI 164	DRI	164	Item	No	seite
+k	Gravity Mountain	SSP 177	SSP	177	Stadium	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	26	Wilbert Á	Mega Excadrill	mega-excadrill-ex	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	174:4 175:4 126:1 176:2 177:2 178:2 179:1 180:1 181:1 75:1 8:4 107:3 9:2 182:1 167:1 147:3 13:2 183:2 168:1 184:1 66:1 63:1 77:1 171:1 185:1 17:16
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	27	H3lloBrandon	Other	other	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	140:4 141:4 142:1 145:4 146:4 143:4 107:4 144:4 147:4 14:4 148:4 10:3 149:1 150:1 151:3 152:3 153:4 70:4
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	28	Mizt | NRTCG	Mega Venusaur	mega-venusaur-ex	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	33:4 111:2 112:2 113:2 6:1 115:1 25:1 164:1 82:1 7:4 9:3 8:1 40:1 11:4 44:4 14:2 84:2 64:1 116:1 97:1 45:3 46:16 69:2
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	29	BNETony	Dragapult	dragapult-ex	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:3 22:2 23:1 3:1 24:1 21:1 6:1 75:1 25:1 74:1 7:4 9:3 26:2 8:1 27:1 13:4 10:4 28:4 11:3 14:2 15:1 29:2 30:3 31:3 32:2
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	30	Bweave2244	Dragapult Blaziken	dragapult-blaziken	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:2 71:2 72:1 73:2 22:2 6:1 74:1 75:1 25:1 21:1 7:4 9:3 26:2 40:1 8:1 13:4 10:4 11:4 14:2 63:2 15:1 77:2 30:3 31:3 32:2
+k	Raging Bolt ex	TEF 123	TEF	123	Basic	No	seite
+k	Koraidon ex	ASC 121	ASC	121	Basic	No	seite
+k	Chien-Pao	SSP 56	SSP	56	Basic	No	seite
+k	Enamorus	TWM 93	TWM	93	Basic	No	seite
+k	Cyrano	SSP 170	SSP	170	Supporter	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	31	Nycmatt1	Basic Box	basic-box-m	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 6:3 129:2 33:2 55:2 25:1 53:1 165:1 186:1 164:1 187:1 188:1 189:1 26:4 9:2 190:2 59:1 8:1 88:4 11:4 14:2 65:1 67:1 62:1 76:3 46:6 100:2 170:2 30:2 69:1
+k	Powerglass	SFA 63	SFA	63	Tool	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	32	SAVAGExGHOUL	Cynthia's Garchomp	cynthia-garchomp-ex	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	103:4 104:4 105:3 101:4 102:3 21:2 106:1 7:4 9:3 8:2 60:2 10:4 94:3 13:3 96:1 66:1 95:1 14:1 108:2 97:1 191:1 77:2 100:5 109:3
+k	Applin	TWM 126	TWM	126	Basic	No	seite
+k	Grookey	TWM 14	TWM	14	Basic	No	seite
+k	Thwackey	TWM 15	TWM	15	Stage 1	No	seite
+k	Goldeen	TWM 44	TWM	44	Basic	No	seite
+k	Seaking	PRE 21	PRE	21	Stage 1	No	seite
+k	Rellor	TEF 23	TEF	23	Basic	No	seite
+k	Rabsca	TEF 24	TEF	24	Stage 1	No	seite
+k	Gladion's Final Battle	PBL 77	PBL	77	Supporter	No	seite
+k	Festival Grounds	TWM 149	TWM	149	Stadium	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	33	jthom7505	Festival Lead	festival-lead	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	79:3 192:1 80:3 193:3 194:4 195:2 196:1 197:1 198:1 75:1 7:4 199:2 9:2 182:1 42:1 13:4 10:4 44:3 11:2 12:1 14:1 66:1 96:1 97:2 151:2 200:4 45:1 46:4
+k	Duskull	PRE 35	PRE	35	Basic	No	seite
+k	Dusclops	PRE 36	PRE	36	Stage 1	No	seite
+k	Dusknoir	PRE 37	PRE	37	Stage 2	No	seite
+k	Abra	MEG 54	MEG	54	Basic	No	seite
+k	Abra	TWM 80	TWM	80	Basic	No	seite
+k	Kadabra	MEG 55	MEG	55	Stage 1	No	seite
+k	Alakazam	MEG 56	MEG	56	Stage 2	No	seite
+k	Gwynn	PBL 78	PBL	78	Supporter	No	seite
+k	Enhanced Hammer	TWM 148	TWM	148	Item	No	seite
+k	Sacred Ash	DRI 168	DRI	168	Item	No	seite
+k	Battle Cage	PFL 85	PFL	85	Stadium	No	seite
+k	Enriching Energy	SSP 191	SSP	191	Special Energy	Yes	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	34	noisyboyrapz	Alakazam Dusknoir	alakazam-dusknoir	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	201:4 202:2 203:2 204:3 205:1 206:4 207:3 21:2 23:1 3:1 25:1 75:1 208:3 40:3 60:3 9:2 63:3 10:3 14:2 13:2 66:2 209:2 67:1 210:1 211:2 134:4 212:1 30:1
+k	Super Potion	JTG 158	JTG	158	Item	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	35	Ninjakells	Mega Excadrill	mega-excadrill-ex	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	174:4 175:4 126:2 176:2 177:2 178:2 179:1 180:1 181:1 75:1 25:1 107:4 167:3 9:2 147:4 67:2 184:1 213:1 63:1 66:1 13:1 168:1 185:1 171:1 17:16
+k	Riolu	PRE 50	PRE	50	Basic	No	seite
+k	Genesect	SFA 40	SFA	40	Basic	No	seite
+k	Legacy Energy	TWM 167	TWM	167	Special Energy	Yes	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	36	KingKoroni	Mega Lucario	mega-lucario-ex	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	214:3 89:1 90:3 2:2 3:2 24:1 92:2 91:2 215:1 7:4 9:4 60:2 94:4 10:4 95:4 13:2 11:2 132:2 97:1 185:2 100:8 109:3 216:1
+k	Strange Timepiece	MEG 128	MEG	128	Item	No	seite
+k	Handheld Fan	TWM 150	TWM	150	Tool	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	37	Abels0101	Alakazam Dusknoir	alakazam-dusknoir	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	201:4 202:2 203:3 204:3 205:1 206:4 207:3 25:1 75:1 40:4 60:3 208:3 9:2 10:3 14:3 63:3 13:3 209:2 217:2 210:1 65:1 218:1 77:2 134:4 30:1
+k	Mega Rayquaza ex	DLR 84	DLR	84	Basic	No	seite
+k	Terapagos ex	SCR 128	SCR	128	Basic	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	38	Mikesu396	Mega Rayquaza	mega-rayquaza-ex	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 219:3 6:3 53:2 55:2 220:2 188:1 25:1 138:1 26:3 190:3 9:2 59:2 160:1 11:4 62:4 15:1 87:1 98:2 99:2 76:2 31:7 170:7
+k	Black Belt's Training	JTG 143	JTG	143	Supporter	No	seite
+k	Acerola's Mischief	MEG 113	MEG	113	Supporter	No	seite
+k	Dusk Ball	SSP 175	SSP	175	Item	No	seite
+k	Babiri Berry	SSP 163	SSP	163	Tool		seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	39	CardFondler	Talonflame Dusknoir	talonflame-dusknoir	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	53:4 52:4 201:3 202:2 203:3 55:3 166:1 6:1 25:1 9:3 60:3 221:2 8:2 40:2 7:2 222:1 190:1 11:3 63:3 223:3 14:2 13:1 66:1 67:1 224:1 171:1 185:1 70:4 110:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	40	Dude_McMan	Dragapult	dragapult-ex	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:3 22:2 21:2 23:1 24:1 3:1 6:1 25:1 7:4 9:3 26:2 27:1 8:1 10:4 28:4 13:4 11:3 14:3 15:1 29:2 31:3 30:3 32:2
+k	Weedle	CRI 1	CRI	1	Basic	No	seite
+k	Kakuna	CRI 2	CRI	2	Stage 1	No	seite
+k	Beedrill ex	CRI 3	CRI	3	Stage 2	No	seite
+k	Rellor	DRI 24	DRI	24	Basic	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	41	Tristan V	Beedrill	beedrill-ex-cri	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	23:4 3:3 225:4 226:4 227:4 228:1 198:1 25:1 6:1 4:1 7:4 9:2 182:1 221:1 44:4 10:4 13:3 11:3 14:2 15:1 67:1 210:1 45:4 46:5
+k	Ethan's Cyndaquil	DRI 32	DRI	32	Basic	No	seite
+k	Ethan's Quilava	DRI 33	DRI	33	Stage 1	No	seite
+k	Ethan's Typhlosion	DRI 34	DRI	34	Stage 2	No	seite
+k	Victini	SSP 21	SSP	21	Basic	No	seite
+k	Ethan's Adventure	DRI 165	DRI	165	Supporter	No	seite
+k	Redeemable Ticket	JTG 156	JTG	156	Item	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	42	zaxuwu	Ethan's Typhlosion	ethan-typhlosion	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	229:4 230:4 231:3 18:3 19:3 232:2 25:1 75:1 233:4 7:3 9:2 182:1 42:1 10:4 13:3 14:3 11:3 63:2 96:1 234:1 67:1 210:1 151:2 211:2 31:5
+k	Team Rocket's Porygon	DRI 153	DRI	153	Basic	No	seite
+k	Team Rocket's Porygon2	DRI 154	DRI	154	Stage 1	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	43	thebookseven	Rocket's Honchkrow	rockets-honchkrow	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	140:4 141:3 235:2 236:2 142:2 75:1 143:4 144:4 145:4 146:4 107:4 57:1 10:4 147:4 14:2 149:1 150:1 87:1 11:1 152:3 70:4 153:4
+k	Hero's Cape	TEF 152	TEF	152	Tool	Yes	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	44	soyjoshlantis	Basic Box	basic-box-m	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 6:3 33:2 55:2 129:2 187:1 53:1 188:1 186:1 25:1 165:1 164:1 26:4 9:2 190:2 8:1 59:1 88:4 11:4 14:2 62:1 237:1 76:4 46:6 30:3 170:2 100:2 69:1
+k	Mega Meganium ex	ASC 10	ASC	10	Stage 2	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	45	TheUrbanCowboy	Mega Venusaur	mega-venusaur-ex	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	78:4 35:4 36:2 238:2 33:3 111:2 112:2 113:2 82:1 115:1 7:4 9:2 40:2 44:4 13:3 14:2 66:1 67:1 237:1 97:1 45:3 46:10 117:3
+k	Lillie's Pearl	JTG 151	JTG	151	Tool	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	46	Corey Krause	Alakazam Dusknoir	alakazam-dusknoir	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	204:4 206:3 207:3 201:2 202:2 203:2 21:2 25:1 129:1 9:3 40:3 60:3 208:2 7:2 10:4 13:3 63:2 14:1 65:1 67:1 131:1 210:1 97:1 239:1 132:1 211:2 185:1 134:4 30:3
+k	N's Zorua	JTG 97	JTG	97	Basic	No	seite
+k	N's Zoroark ex	JTG 98	JTG	98	Stage 1	No	seite
+k	Buneary	PFL 83	PFL	83	Basic	No	seite
+k	Mega Lopunny ex	PFL 84	PFL	84	Stage 1	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	47	He_211	Mega Greninja	mega-greninja-ex	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	47:4 48:3 50:2 51:1 49:2 240:2 241:2 242:1 243:1 6:1 25:1 7:4 9:2 60:2 190:1 107:1 13:4 10:3 63:3 14:2 11:2 66:1 64:1 67:1 97:2 77:2 69:6 70:2 110:1
+k	Mega Audino ex	ASC 172	ASC	172	Basic	No	seite
+k	Mega Absol ex	MEG 86	MEG	86	Basic	No	seite
+k	Cornerstone Mask Ogerpon ex	TWM 112	TWM	112	Basic	No	seite
+k	Xerosic's Machinations	SFA 64	SFA	64	Supporter	No	seite
+k	Lisia's Appeal	SSP 179	SSP	179	Supporter	No	seite
+k	Ruffian	JTG 157	JTG	157	Supporter	No	seite
+k	Energy Search	POR 72	POR	72	Item	No	seite
+k	Backtrack Badge	PBL 74	PBL	74	Tool	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	48	CadillacD	Absol Audino	mega-absol-mega-audino	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	22:3 244:2 245:2 55:2 154:1 53:1 246:1 164:1 107:4 9:3 7:3 26:2 247:1 167:1 248:1 42:1 57:1 190:1 249:1 147:3 14:2 88:2 148:2 250:1 67:1 10:1 168:1 183:1 251:1 77:2 76:1 32:6 30:2 100:1 69:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	49	Astrocornio	Dragapult	dragapult-ex	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:3 22:2 21:2 23:1 3:1 138:1 6:1 25:1 7:4 9:3 26:2 8:1 27:1 13:4 28:4 10:4 11:3 14:3 15:1 29:2 31:3 30:3 32:2
+k	Cacnea	DLR 4	DLR	4	Basic	No	seite
+k	Cacturne	DLR 5	DLR	5	Stage 1	No	seite
+k	Mist Energy	TEF 161	TEF	161	Special Energy	No	seite
+k	Prism Energy	ASC 216	ASC	216	Special Energy	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	50	Brandon Jones	Lopunny Dudunsparce	lopunny-dudunsparce	4	2	0	online	221	2027-01-01T07:24:50.555157+00:00	2:2 23:1 3:2 24:1 252:2 253:1 242:2 243:1 75:1 138:1 129:1 154:1 4:1 6:1 7:4 9:3 60:3 13:4 10:4 148:4 14:3 11:3 67:1 97:3 211:3 254:2 255:2 117:1 216:1 46:1
+k	Pikipek	PBL 66	PBL	66	Basic	No	seite
+k	Trumbeak	PBL 67	PBL	67	Stage 1	No	seite
+k	Toucannon	PBL 68	PBL	68	Stage 2	No	seite
+k	Hassel	TWM 151	TWM	151	Supporter	No	seite
+k	Spiky Energy	JTG 159	JTG	159	Special Energy	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	51	TheMainRebel	Toucannon	toucannon-pbl	3	2	0	online	221	2027-01-01T07:24:50.555157+00:00	256:4 257:2 258:4 18:2 19:2 4:2 163:2 75:1 215:1 7:4 259:3 9:2 221:2 10:4 63:4 13:3 11:1 210:1 15:1 97:3 151:2 76:3 254:4 260:3
+k	N's Zekrom	ASC 155	ASC	155	Basic	No	seite
+k	N's Darumaka	JTG 26	JTG	26	Basic	No	seite
+k	N's Darmanitan	JTG 27	JTG	27	Stage 1	No	seite
+k	Pecharunt ex	SFA 39	SFA	39	Basic	No	seite
+k	N's Reshiram	JTG 116	JTG	116	Basic	No	seite
+k	Yveltal	MEG 88	MEG	88	Basic	No	seite
+k	N's Sigilyph	JTG 64	JTG	64	Basic	No	seite
+k	Transformation Tome	CRI 83	CRI	83	Item	No	seite
+k	N's PP Up	JTG 153	JTG	153	Item	No	seite
+k	Binding Mochi	PRE 95	PRE	95	Tool	No	seite
+k	N's Castle	JTG 152	JTG	152	Stadium	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	52	dannylan07	N's Zoroark	n-zoroark	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	240:4 241:4 261:2 262:1 263:1 22:1 264:1 25:1 265:1 6:1 266:1 267:1 21:1 7:3 9:3 190:2 8:1 221:1 13:3 268:3 11:3 269:3 14:2 10:2 96:1 67:1 270:2 271:2 32:8
+k	Hop's Phantump	ASC 95	ASC	95	Basic	No	seite
+k	Hop's Trevenant	ASC 96	ASC	96	Stage 1	No	seite
+k	Hop's Snorlax	JTG 117	JTG	117	Basic	No	seite
+k	Hop's Cramorant	JTG 138	JTG	138	Basic	No	seite
+k	Hop's Bag	JTG 147	JTG	147	Item	No	seite
+k	Hop's Choice Band	JTG 148	JTG	148	Tool	No	seite
+k	Postwick	JTG 154	JTG	154	Stadium	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	53	Caminknight	Hop's Trevenant	hops-trevenant	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	272:4 273:4 274:2 275:1 129:1 75:1 7:4 9:4 107:4 259:2 60:2 14:4 66:4 10:3 276:2 96:1 11:1 277:4 278:4 134:4 254:4
+k	Totodile	TEF 39	TEF	39	Basic	No	seite
+k	Patrat	CRI 70	CRI	70	Basic	No	seite
+k	Tatsugiri	TWM 131	TWM	131	Basic	No	seite
+k	Surfing Beach	MEG 129	MEG	129	Stadium	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	54	Mariobee33	Mega Greninja	mega-greninja-ex	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	47:4 48:2 49:3 50:1 240:3 241:3 21:2 279:1 280:1 25:1 281:1 7:4 40:3 9:2 160:1 8:1 13:4 10:3 63:3 64:2 14:2 67:1 66:1 97:2 282:2 69:6 110:1
+k	Makuhita	MEG 72	MEG	72	Basic	No	seite
+k	Hariyama	MEG 73	MEG	73	Stage 1	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	55	Trystenkirby	Lucario Hariyama	lucario-hariyama	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	89:3 90:3 91:3 283:2 284:2 92:2 6:1 75:1 7:4 9:2 8:2 120:1 107:1 10:4 94:4 95:4 11:4 66:1 15:1 97:2 185:2 100:11
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	56	GaryJules	Alakazam Dudunsparce	alakazam-dudunsparce	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	204:4 206:4 207:3 2:3 3:2 129:2 75:1 25:1 215:1 40:4 60:4 9:2 13:4 10:4 131:3 63:2 67:1 210:1 239:3 211:3 134:4 30:3 212:1
+k	Team Rocket's Sneasel	DRI 128	DRI	128	Basic	No	seite
+k	Repel	MEG 126	MEG	126	Item	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	57	Lordeyebrow	Talonflame Dusknoir	talonflame-dusknoir	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	201:4 202:2 203:3 53:3 52:3 55:2 285:2 166:1 6:1 60:4 40:3 9:2 221:1 190:1 11:4 223:3 63:3 13:3 66:3 67:2 286:1 171:2 70:4 153:2 110:1
+k	Staryu	POR 20	POR	20	Basic	No	seite
+k	Mega Starmie ex	POR 21	POR	21	Stage 1	No	seite
+k	Snorunt	ASC 46	ASC	46	Basic	No	seite
+k	Mega Froslass ex	ASC 47	ASC	47	Stage 1	No	seite
+k	Bubbly Water Energy	CRI 84	CRI	84	Special Energy	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	58	Skarddd	Mega Starmie	mega-starmie-ex	3	2	0	online	221	2027-01-01T07:24:50.555157+00:00	287:3 288:3 18:2 19:2 289:2 290:1 6:1 75:1 154:1 9:3 7:3 120:3 8:2 107:1 148:4 13:4 10:3 66:2 14:2 11:2 250:1 237:1 77:2 282:1 69:5 70:3 291:2
+k	Marnie's Impidimp	DRI 134	DRI	134	Basic	No	seite
+k	Marnie's Morgrem	DRI 135	DRI	135	Stage 1	No	seite
+k	Marnie's Grimmsnarl ex	DRI 136	DRI	136	Stage 2	No	seite
+k	Froslass	TWM 53	TWM	53	Stage 1	No	seite
+k	Spikemuth Gym	DRI 169	DRI	169	Stadium	No	seite
+k	Neutralization Zone	SFA 60	SFA	60	Stadium	Yes	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	59	Chriscrossapplesauce	Grimmsnarl Froslass	grimmsnarl-froslass	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	22:4 292:3 293:2 294:2 289:2 295:2 281:1 266:1 21:1 7:4 8:3 9:3 57:2 10:4 13:2 14:2 67:2 148:2 63:1 97:3 296:4 297:1 32:9
+k	Slakoth	SSP 145	SSP	145	Basic	No	seite
+k	Vigoroth	SSP 146	SSP	146	Stage 1	No	seite
+k	Slaking ex	SSP 147	SSP	147	Stage 2	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	60	Ham160	Slaking	slaking-ex	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 298:3 299:2 300:3 53:3 6:2 55:2 166:1 25:1 7:4 60:3 9:3 190:2 57:1 221:1 40:1 11:4 63:3 13:2 66:2 14:1 67:1 98:2 99:2 70:4 135:2 110:1
+k	Pecharunt	SVP 149	SVP	149	Basic	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	61	Avoson	Dragapult Blaziken	dragapult-blaziken	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:2 71:2 72:1 73:2 22:2 6:1 74:1 129:1 25:1 301:1 21:1 7:4 9:3 26:2 40:1 13:4 11:3 10:3 63:2 14:2 15:1 67:1 29:1 76:1 77:1 31:3 30:3 32:2
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	62	slakemoth	Alakazam Dudunsparce	alakazam-dudunsparce	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	204:3 205:1 206:4 207:3 23:3 3:2 21:1 25:1 4:1 129:1 208:4 40:3 60:3 107:2 9:2 10:4 13:4 223:2 63:2 14:2 67:1 210:1 131:1 239:1 211:1 134:4 30:2 212:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	63	barmen1	Other	other	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	140:4 141:4 142:1 144:4 143:4 145:4 146:4 107:4 148:4 147:4 14:3 10:3 149:1 150:1 151:3 132:1 152:3 70:4 153:4
+k	Ethan's Ho-Oh ex	DRI 39	DRI	39	Basic	No	seite
+k	Iron Thorns ex	TWM 77	TWM	77	Basic	No	seite
+k	Adventure Lantern	DLR 90	DLR	90	Item	No	seite
+k	Blowtorch	PFL 86	PFL	86	Item	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	64	yaykalani	Mega Rayquaza	mega-rayquaza-ex	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 219:2 53:2 302:2 55:2 6:2 25:1 303:1 9:3 190:3 26:2 7:2 8:2 88:4 11:4 304:1 305:1 67:1 66:1 237:1 98:2 99:2 31:10 170:5
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	65	Xenophe	Rocket's Honchkrow	rockets-honchkrow	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	140:4 141:3 235:2 236:1 142:2 145:4 143:4 107:4 144:4 146:4 57:1 10:4 147:4 150:4 14:3 149:1 152:3 153:4 70:4
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	66	Tobskiee	Cynthia's Garchomp	cynthia-garchomp-ex	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	103:4 104:4 105:3 101:4 102:4 106:1 75:1 7:4 9:3 8:2 60:2 10:4 13:4 94:3 148:2 95:1 67:1 66:1 108:3 100:4 109:4 110:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	67	blitzz0143	Mega Greninja	mega-greninja-ex	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	47:4 48:2 49:3 50:1 240:3 241:3 25:1 280:1 21:1 281:1 7:4 40:3 9:2 160:1 8:1 10:4 13:4 63:3 64:2 14:2 67:1 66:1 97:3 282:2 69:6 110:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	68	Mr__Muffin__Moose	Mega Excadrill	mega-excadrill-ex	3	1	0	online	221	2027-01-01T07:24:50.555157+00:00	174:4 175:4 126:1 176:2 177:2 179:2 180:1 178:2 75:1 25:1 181:1 107:4 167:2 9:1 13:4 147:4 168:1 184:1 63:1 183:1 66:1 67:1 171:1 185:1 17:16
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	69	Gameirinho	N's Zoroark	n-zoroark	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	240:4 241:4 22:2 264:2 261:2 25:1 266:1 6:1 265:1 7:4 9:3 190:2 8:1 221:1 13:4 269:4 11:3 14:2 10:2 96:1 67:1 270:2 271:2 185:1 77:1 32:8
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	70	smokemustaine426	Dragapult Blaziken	dragapult-blaziken	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:2 71:2 72:1 73:2 22:2 74:1 6:1 25:1 21:1 7:4 9:3 26:2 8:2 40:1 11:4 13:4 10:4 14:2 63:2 15:1 77:2 31:3 30:3 32:2
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	71	UncleChiLL	Dragapult Dudunsparce	dragapult-dudunsparce	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:3 23:2 3:2 24:2 21:2 6:2 22:1 25:1 7:4 9:3 26:2 27:1 8:1 10:4 13:3 11:3 14:2 15:1 63:1 67:1 28:1 29:1 171:1 30:3 31:3 32:2
+k	Passimian	SSP 111	SSP	111	Basic	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	72	Ahill57	Basic Box	basic-box-m	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 6:3 33:2 55:2 129:2 166:1 25:1 53:1 164:1 306:1 188:1 186:1 26:3 59:2 9:2 190:2 8:1 88:4 11:4 14:2 62:1 67:1 237:1 76:2 98:1 99:1 46:6 30:2 170:2 100:2 69:1
+k	Ralts	MEG 58	MEG	58	Basic	No	seite
+k	Kirlia	MEG 59	MEG	59	Stage 1	No	seite
+k	Mega Gardevoir ex	MEG 60	MEG	60	Stage 2	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	73	Andrewtcg2012	Other	other	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	240:4 241:4 307:4 308:3 309:3 7:4 120:3 40:3 9:2 160:1 8:1 13:4 63:3 269:3 10:3 67:1 237:1 271:2 30:8 134:3
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	74	NMAN187	Talonflame Dusknoir	talonflame-dusknoir	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	201:4 202:3 203:3 52:4 53:3 6:2 55:2 25:1 166:1 7:3 9:3 60:3 221:2 8:1 40:1 223:4 11:4 63:3 13:2 67:2 14:1 66:1 171:2 70:4 110:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	75	zeusRizzi	Dragapult	dragapult-ex	3	2	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:3 22:2 21:2 23:1 24:1 3:1 25:1 6:1 7:4 9:3 26:2 8:1 27:1 10:4 13:4 28:4 14:3 11:3 15:1 29:2 30:3 31:3 32:2
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	76	PvPxRobin	Mega Rayquaza	mega-rayquaza-ex	3	2	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 302:2 55:2 53:2 219:2 6:2 25:1 303:1 190:3 26:2 9:2 8:2 59:1 7:1 11:4 88:4 66:2 67:1 15:1 305:1 304:1 98:2 99:2 31:10 170:5
+k	Flareon ex	PRE 14	PRE	14	Stage 1	No	seite
+k	Jolteon ex	PRE 30	PRE	30	Stage 1	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	77	Michael S	Flareon	flareon-ex	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	219:3 52:3 310:2 53:2 54:2 55:2 25:1 6:1 302:1 311:1 9:3 8:2 26:2 190:2 7:1 11:4 62:3 304:2 88:2 66:2 237:1 98:2 99:2 16:1 31:7 170:6
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	78	reilywilson	N's Zoroark	n-zoroark	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	240:4 241:4 52:3 264:2 261:2 262:1 263:1 22:1 25:1 266:1 7:4 9:3 190:3 221:1 13:4 268:4 269:3 11:2 14:1 10:1 67:1 96:1 270:2 271:2 32:8
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	79	Wigs	Ogerpon Meganium Hydrapple	ogerpon-meganium-hydrapple	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	33:4 79:2 80:2 81:2 78:2 35:2 36:2 6:2 82:1 25:1 83:1 7:3 9:2 42:1 86:1 8:1 40:1 107:1 44:4 11:3 14:2 10:2 15:1 45:3 77:1 46:13
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	80	WHL_1882	Dragapult	dragapult-ex	3	1	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:3 22:2 23:1 3:1 24:1 25:1 6:1 21:1 75:1 7:4 9:3 26:2 27:1 8:1 28:4 13:4 10:4 11:3 14:3 15:1 29:2 30:3 31:3 32:2
+k	Mega Rayquaza Cap	DLR 100	DLR	100	Tool	No	seite
+k	Nighttime Mine	ASC 197	ASC	197	Stadium	No	seite
+k	Voltaic Lightning Energy	PBL 84	PBL	84	Special Energy	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	81	TSO628	Iron Thorns	iron-thorns-ex	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	303:4 9:4 57:4 7:3 107:3 8:3 26:2 160:1 28:4 148:4 66:1 11:1 116:1 183:1 218:2 312:1 313:2 98:2 99:2 68:1 254:4 314:4 170:3 31:3
+k	Numel	ASC 27	ASC	27	Basic	No	seite
+k	Numel	MEG 21	MEG	21	Basic	No	seite
+k	Mega Camerupt ex	MEG 22	MEG	22	Stage 1	No	seite
+k	Volcanion ex	JTG 31	JTG	31	Basic	No	seite
+k	Maximum Belt	TEF 154	TEF	154	Tool	Yes	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	82	Phinsfanatic13	Mega Camerupt	mega-camerupt-ex	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 315:2 316:1 317:2 53:2 55:2 318:2 6:1 154:1 25:1 60:4 7:3 9:3 190:2 120:2 182:1 66:4 11:4 14:2 223:2 67:1 319:1 185:2 31:7 70:4
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	83	megmarie116	Mega Lucario	mega-lucario-ex	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	89:4 90:3 2:1 23:1 3:2 24:2 92:2 91:1 7:3 8:2 9:2 60:2 59:1 120:1 95:4 10:4 94:3 14:2 11:2 67:1 66:1 97:2 237:1 185:2 77:1 100:10
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	84	MrFamous435	Dragapult	dragapult-ex	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:3 22:2 21:2 23:1 24:1 3:1 6:1 138:1 25:1 7:4 9:3 26:2 27:1 8:1 28:4 10:4 13:4 11:3 14:2 15:1 29:2 30:3 31:3 32:2
+k	Tornadus	DLR 85	DLR	85	Basic	No	seite
+k	Landorus	DLR 54	DLR	54	Basic	No	seite
+k	Enamorus	DLR 48	DLR	48	Basic	No	seite
+k	Thundurus	DLR 35	DLR	35	Basic	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	85	Minsk1011590	Other	other	3	3	0	online	221	2027-01-01T07:24:50.555157+00:00	320:4 321:4 322:2 323:2 22:1 7:4 167:3 9:2 107:2 42:1 8:1 95:4 10:4 148:4 250:3 14:3 11:2 67:1 97:3 237:1 100:5 255:2 170:1 32:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	86	jonnybrah	Cynthia's Garchomp	cynthia-garchomp-ex	2	1	0	online	221	2027-01-01T07:24:50.555157+00:00	103:4 104:4 105:3 101:3 102:3 106:1 75:1 7:4 9:3 60:2 8:1 58:1 13:4 94:3 10:3 14:2 148:2 63:1 95:1 67:1 108:3 211:2 100:4 109:3 110:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	87	Steve Lee	Dragapult Dusknoir	dragapult-dusknoir	2	2	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:3 21:3 201:2 202:2 203:1 25:1 138:1 6:1 280:1 75:1 7:4 9:3 8:1 27:1 26:1 208:1 13:4 10:4 11:3 14:3 15:1 171:2 31:4 30:4
+k	Dwebble	DRI 11	DRI	11	Basic	No	seite
+k	Crustle	DRI 12	DRI	12	Stage 1	No	seite
+k	Azurill	DLR 80	DLR	80	Basic	No	seite
+k	Bianca's Devotion	TEF 142	TEF	142	Supporter	No	seite
+k	Eri	TEF 146	TEF	146	Supporter	No	seite
+k	Tasty Rice Ball	DLR 101	DLR	101	Item	No	seite
+k	Gravity Gemstone	SCR 137	SCR	137	Tool	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	88	Scotty H	Crustle	crustle-dri	2	3	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 324:3 325:3 326:1 107:4 60:3 7:3 9:3 327:1 328:1 247:1 183:4 329:4 13:2 209:2 148:2 66:2 67:1 11:1 237:1 330:1 68:1 200:1 254:4 117:4 260:3
+k	Slowpoke	PBL 29	PBL	29	Basic	No	seite
+k	Giratina	DLR 45	DLR	45	Basic	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	89	Strawtripod1864	Slowking	slowking-scr	2	4	0	online	221	2027-01-01T07:24:50.555157+00:00	331:3 124:3 52:3 55:2 6:2 154:2 25:1 126:1 332:1 127:1 125:1 7:3 59:3 9:2 43:1 14:4 131:4 11:4 13:3 10:2 96:1 151:2 133:3 30:4 135:2 134:2
+k	Ho-Oh	SSP 19	SSP	19	Basic	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	90	Pamwamsam	Basic Box	basic-box-m	2	4	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 6:3 55:2 33:2 129:2 187:1 188:1 25:1 53:1 333:1 165:1 164:1 138:1 26:4 9:2 190:2 59:1 8:1 11:4 88:4 14:1 65:1 67:1 76:3 46:6 31:4 30:2 100:1 69:1 255:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	91	glindh	Mega Venusaur	mega-venusaur-ex	2	3	0	online	221	2027-01-01T07:24:50.555157+00:00	33:4 111:2 112:2 113:2 25:1 83:1 6:1 82:1 115:1 114:1 7:4 9:2 8:1 40:1 44:4 11:4 84:3 14:2 116:1 97:1 45:3 46:17 117:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	92	gracemaribeth	Slowking	slowking-scr	2	2	0	online	221	2027-01-01T07:24:50.555157+00:00	123:4 124:3 52:3 125:2 126:2 55:2 129:1 25:1 127:1 6:1 128:1 7:4 59:4 9:1 10:4 11:4 131:3 96:1 66:1 14:1 67:1 210:1 133:4 134:4 30:4 135:2
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	93	Yuri de Castro	Dragapult Dudunsparce	dragapult-dudunsparce	2	2	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:3 23:2 3:1 24:1 22:2 21:2 25:1 6:1 75:1 7:4 9:3 26:2 8:1 27:1 40:1 10:4 13:4 14:3 11:3 15:1 29:2 31:3 30:3 32:3
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	94	lafuriablanca	Rocket's Honchkrow	rockets-honchkrow	2	4	0	online	221	2027-01-01T07:24:50.555157+00:00	140:4 141:3 235:2 236:1 142:2 145:4 146:4 143:4 107:4 144:4 57:1 147:4 10:4 150:4 14:2 149:1 210:1 132:1 152:2 153:4 70:4
+k	Legendary Summit	DLR 96	DLR	96	Stadium	No	seite
+k	Legendary Summit	DLR 97	DLR	97	Stadium	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	95	Nicholas S	Toucannon	toucannon-pbl	2	4	0	online	221	2027-01-01T07:24:50.555157+00:00	256:4 257:2 258:4 4:2 281:2 280:1 75:1 215:1 259:3 7:3 9:3 57:1 13:4 63:4 10:4 14:2 67:1 210:1 97:3 334:2 335:2 211:2 254:4 260:3 216:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	96	LanceM	Ogerpon Meganium Arboliva	ogerpon-meganium-arboliva	2	1	0	online	221	2027-01-01T07:24:50.555157+00:00	33:4 78:2 35:2 36:2 37:2 38:2 39:2 6:2 21:2 25:1 7:4 40:3 9:2 42:1 86:1 8:1 11:4 44:4 14:1 15:1 88:1 45:4 46:12
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	97	Suciosanchez	Mega Excadrill	mega-excadrill-ex	2	3	0	online	221	2027-01-01T07:24:50.555157+00:00	174:4 175:4 126:2 176:3 177:2 178:2 181:1 25:1 107:4 9:3 167:2 221:1 8:1 147:4 67:2 13:2 184:1 66:1 168:1 183:1 185:1 77:1 17:16
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	98	JoshuaMillerStyle	Mega Excadrill	mega-excadrill-ex	2	4	0	online	221	2027-01-01T07:24:50.555157+00:00	174:4 175:4 126:2 176:3 177:2 178:2 25:2 107:4 9:3 167:3 182:1 148:4 67:3 13:2 184:1 168:1 171:1 185:1 77:1 17:16
+k	Poltchageist	PBL 5	PBL	5	Basic	No	seite
+k	Sinistcha	PBL 6	PBL	6	Stage 1	No	seite
+k	Dhelmise	PBL 39	PBL	39	Basic	No	seite
+k	Shuppet	PBL 33	PBL	33	Basic	No	seite
+k	Banette	PBL 34	PBL	34	Stage 1	No	seite
+k	Spiritomb	PBL 35	PBL	35	Basic	No	seite
+k	Yveltal	30C 100	30C	100	Basic	No	seite
+k	Explorer's Guidance	TEF 147	TEF	147	Supporter	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	99	Mistyzoroark	Dhelmise	dhelmise-pbl	2	4	0	online	221	2027-01-01T07:24:50.555157+00:00	336:4 337:3 338:4 339:3 340:4 2:2 3:2 24:1 129:1 55:1 341:1 75:1 342:1 166:1 208:3 7:3 9:3 343:1 11:3 10:3 14:3 66:1 67:1 16:3 134:4 30:2 216:1
+k	Toxel	PFL 67	PFL	67	Basic	No	seite
+k	Toxtricity	PFL 68	PFL	68	Stage 1	No	seite
+k	Chi-Yu	PBL 59	PBL	59	Basic	No	seite
+k	Brute Bonnet	TWM 118	TWM	118	Basic	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	100	Sourcream	Toxtricity Box	toxtricity-box	2	2	0	online	221	2027-01-01T07:24:50.555157+00:00	344:4 345:3 22:2 245:1 346:1 25:1 264:1 347:1 266:1 301:1 285:1 75:1 7:4 107:3 9:3 259:2 10:4 88:2 14:2 148:2 67:1 96:1 13:1 11:1 184:1 97:2 77:1 152:1 32:11
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	101	Daishaun_Flippin	Mega Venusaur	mega-venusaur-ex	2	2	0	online	221	2027-01-01T07:24:50.555157+00:00	33:4 111:2 112:2 113:2 6:1 115:1 25:1 114:1 82:1 7:4 9:2 8:1 40:1 11:4 84:4 44:4 14:2 116:1 64:1 97:1 45:3 46:17
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	102	Z_Akkio	Talonflame Dusknoir	talonflame-dusknoir	2	4	0	online	221	2027-01-01T07:24:50.555157+00:00	201:4 202:4 203:4 52:4 53:3 6:1 55:1 25:1 166:1 7:4 9:3 221:2 60:2 8:1 222:1 40:1 11:4 63:3 28:3 223:3 13:2 67:2 66:1 70:4 110:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	103	Androide	Raging Bolt Ogerpon	raging-bolt-ogerpon	2	4	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 186:2 129:2 53:2 6:2 33:2 55:2 166:1 25:1 165:1 164:1 26:4 9:3 190:2 8:1 88:4 11:4 15:1 14:1 62:1 98:2 99:2 76:2 46:6 100:2 170:2 30:2 69:1
+k	Lillipup	WHT 74	WHT	74	Basic	No	seite
+k	Herdier	WHT 75	WHT	75	Stage 1	No	seite
+k	Stoutland	WHT 76	WHT	76	Stage 2	No	seite
+k	Audino	JTG 124	JTG	124	Basic	No	seite
+k	Kecleon	SSP 150	SSP	150	Basic	No	seite
+k	Dedenne	SSP 87	SSP	87	Basic	No	seite
+k	Furfrou	POR 67	POR	67	Basic	No	seite
+k	Rust Syndicate Grunt	PBL 81	PBL	81	Supporter	No	seite
+k	Counter Gain	SSP 169	SSP	169	Tool	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	104	theBROTH	Other	other	2	2	0	online	221	2027-01-01T07:24:50.555157+00:00	2:4 3:4 348:2 349:1 350:2 351:2 352:2 353:1 354:1 7:4 57:2 59:2 9:1 247:1 42:1 355:1 208:1 222:1 10:4 13:4 14:3 63:2 149:1 234:1 356:1 97:1 334:2 335:2 254:4 31:1 69:1
+k	Janine's Secret Art	PRE 112	PRE	112	Supporter	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	105	MungooseMan	N's Zoroark	n-zoroark	2	2	0	online	221	2027-01-01T07:24:50.555157+00:00	240:4 241:4 22:2 264:2 261:2 25:1 6:1 21:1 7:4 9:3 190:2 249:1 221:1 357:1 8:1 13:4 269:3 11:3 14:2 10:2 96:1 67:1 270:2 77:2 271:1 185:1 32:8
+k	Fezandipiti	TWM 96	TWM	96	Basic	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	106	Vinniemarch1992	Alakazam Dudunsparce	alakazam-dudunsparce	2	4	0	online	221	2027-01-01T07:24:50.555157+00:00	205:3 206:3 207:3 23:2 3:3 129:2 358:1 9:3 40:3 60:2 26:1 7:1 10:4 131:4 63:4 13:3 14:2 209:1 210:1 239:2 211:2 313:2 30:4 32:2 212:1 134:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	107	TtsKevvv	Dragapult Blaziken	dragapult-blaziken	2	4	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:2 71:2 72:1 73:2 22:2 138:1 6:1 25:1 75:1 129:1 21:1 7:3 9:2 26:2 8:1 247:1 107:1 13:4 10:4 11:3 63:2 14:2 67:1 15:1 29:1 77:1 31:3 30:3 32:2
+k	Tapu Koko ex	JTG 51	JTG	51	Basic	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	108	Andy Luong	Basic Box	basic-box-m	2	4	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 129:2 6:2 33:2 55:2 25:1 53:1 138:1 165:1 186:1 157:1 359:1 164:1 187:1 188:1 26:4 9:2 190:2 8:1 59:1 11:4 88:3 14:2 15:1 62:1 76:3 46:6 100:2 30:2 31:2 69:1 170:1
+k	Carvanha	PFL 60	PFL	60	Basic	No	seite
+k	Mega Sharpedo ex	PFL 61	PFL	61	Stage 1	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	109	viper724	Sharpedo Toxtricity	sharpedo-toxtricity	2	1	0	online	221	2027-01-01T07:24:50.555157+00:00	360:3 361:4 344:2 345:2 264:2 281:2 22:2 266:1 75:1 25:1 7:4 9:3 8:2 107:2 11:4 13:4 10:4 14:2 15:1 270:3 77:2 32:9
+k	Pincurchin	DLR 36	DLR	36	Basic	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	110	Yeikowong	Alakazam Dudunsparce	alakazam-dudunsparce	2	4	0	online	221	2027-01-01T07:24:50.555157+00:00	204:4 206:4 207:3 2:2 3:2 24:1 129:2 362:1 25:1 215:1 9:3 40:3 60:3 42:1 249:1 10:4 13:3 131:3 63:2 14:1 67:1 210:1 239:2 211:2 171:1 30:4 134:3 212:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	111	Cayden Y	Crustle	crustle-dri	2	2	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 324:3 325:3 326:1 9:4 7:4 107:4 328:2 60:2 247:1 329:4 183:4 148:2 66:2 11:1 13:1 97:1 237:1 218:1 200:1 152:1 68:1 254:4 117:4 260:4
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	112	ezodia	Mega Excadrill	mega-excadrill-ex	2	1	0	online	221	2027-01-01T07:24:50.555157+00:00	174:4 175:4 126:2 176:2 177:2 178:2 25:1 75:1 107:4 9:3 167:2 147:4 67:3 148:2 168:1 13:1 184:1 11:1 77:2 171:1 185:1 17:16
+k	Paldean Tauros	SSP 18	SSP	18	Basic	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	113	doka3k	Basic Box	basic-box-m	2	1	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 6:3 129:2 33:2 55:2 25:1 186:1 53:1 165:1 164:1 187:1 188:1 363:1 26:4 9:2 190:2 59:1 88:4 11:4 14:2 65:1 67:1 62:1 76:3 46:6 100:2 170:2 30:2 69:1 31:1
+k	Hoothoot	SCR 114	SCR	114	Basic	No	seite
+k	Hoothoot	PRE 77	PRE	77	Basic	No	seite
+k	Hoothoot	TEF 126	TEF	126	Basic	No	seite
+k	Noctowl	SCR 115	SCR	115	Stage 1	No	seite
+k	Eevee	SSP 143	SSP	143	Basic	No	seite
+k	Sylveon ex	30C 71	30C	71	Stage 1	No	seite
+k	Leafeon ex	PRE 6	PRE	6	Stage 1	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	114	DSAndraid26	Flareon Noctowl	flareon-noctowl	2	4	0	online	221	2027-01-01T07:24:50.555157+00:00	364:2 365:1 366:1 367:4 368:2 310:2 369:2 370:1 311:1 54:2 4:2 25:1 129:1 220:1 55:1 9:2 26:2 7:1 60:1 190:1 86:1 10:3 11:3 13:2 14:2 62:2 84:1 88:1 65:1 67:1 76:2 31:2 30:2 32:1 46:1 170:1 100:1 69:1 17:1
+k	Jellicent	DLR 28	DLR	28	Stage 1	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	115	EvanCampbell94	Other	other	2	2	0	online	221	2027-01-01T07:24:50.555157+00:00	158:4 371:4 307:4 308:3 309:3 75:1 7:4 120:3 40:3 9:2 160:1 10:4 131:3 13:2 11:2 67:1 97:3 237:1 30:8 134:4
+k	Bloodmoon Ursaluna	PRE 54	PRE	54	Basic	No	seite
+k	Tarragon	POR 85	POR	85	Supporter	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	116	Lyla King	Ursaluna Lunatone	ursaluna-lunatone	2	3	0	online	221	2027-01-01T07:24:50.555157+00:00	91:4 92:3 372:3 55:2 75:1 281:1 25:1 9:4 7:4 373:3 8:2 248:2 11:4 94:4 64:3 14:3 10:3 211:2 100:10 216:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	117	KingsZachrom	Other	other	2	1	0	online	221	2027-01-01T07:24:50.555157+00:00	140:4 141:4 142:1 143:4 144:4 145:4 146:4 107:4 148:4 14:4 147:4 10:3 149:1 150:1 151:3 152:3 153:4 70:4
+k	Vaporeon ex	PRE 23	PRE	23	Stage 1	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	118	Alex L	Mega Rayquaza	mega-rayquaza-ex	2	4	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 368:2 374:1 310:1 219:2 53:2 55:2 6:1 25:1 164:1 8:2 9:2 190:2 26:2 7:2 120:1 88:4 62:2 66:2 11:1 67:1 13:1 304:1 15:1 98:2 99:2 76:1 31:7 170:5 69:2
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	119	Doorstrike	Lucario Hariyama	lucario-hariyama	2	2	0	online	221	2027-01-01T07:24:50.555157+00:00	89:3 90:3 91:3 283:2 284:2 92:2 6:1 75:1 7:4 8:2 9:2 59:1 120:1 11:4 10:4 94:4 95:4 96:1 66:1 97:2 185:2 100:11
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	120	Aashir Zaidi	Dragapult Blaziken	dragapult-blaziken	2	3	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:2 71:2 72:1 73:2 22:2 6:1 25:1 21:1 74:1 7:4 9:3 8:2 26:2 40:1 13:4 11:4 10:4 63:2 14:2 15:1 77:2 30:3 31:3 32:2
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	121	Cowgirl0204	Dragapult	dragapult-ex	2	4	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:3 22:2 21:2 23:1 24:1 3:1 6:1 25:1 7:4 9:3 26:2 27:1 8:1 13:4 10:4 28:4 11:3 14:2 15:1 29:2 30:3 31:3 32:3
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	122	JoyfulSandwich	Basic Box	basic-box-m	2	1	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 6:3 55:2 33:2 129:2 186:1 165:1 25:1 187:1 53:1 164:1 188:1 157:1 26:4 190:2 9:2 59:1 11:4 88:4 14:2 67:1 62:1 237:1 76:3 46:6 30:3 100:2 170:2 69:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	123	JonesDiaz	Lucario Hariyama	lucario-hariyama	1	0	0	online	221	2027-01-01T07:24:50.555157+00:00	89:3 90:3 91:3 283:2 284:2 92:2 6:1 7:4 8:2 9:2 107:1 120:1 94:4 10:4 95:4 11:4 15:1 66:1 97:2 185:3 100:11
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	124	CamargoKaio	Beedrill	beedrill-ex-cri	1	2	0	online	221	2027-01-01T07:24:50.555157+00:00	225:4 226:4 227:4 2:2 23:2 3:3 6:1 25:1 4:1 7:4 9:2 40:2 8:1 10:4 11:4 44:4 13:3 14:2 67:1 15:1 210:1 45:4 46:5
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	125	Samthemann	Ogerpon Meganium Hydrapple	ogerpon-meganium-hydrapple	1	2	0	online	221	2027-01-01T07:24:50.555157+00:00	33:4 78:2 35:2 36:2 79:2 80:2 81:2 6:1 25:1 82:1 7:4 9:3 8:1 59:1 86:1 44:4 14:3 11:3 15:1 84:1 45:3 46:16
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	126	Savid400	Talonflame Dusknoir	talonflame-dusknoir	1	1	0	online	221	2027-01-01T07:24:50.555157+00:00	201:4 202:2 203:3 53:3 52:3 55:2 285:2 166:1 6:1 60:4 40:3 9:2 221:1 190:1 11:4 223:3 63:3 13:3 66:3 67:2 286:1 171:2 70:4 153:2 110:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	127	Neil Leonardo	Basic Box	basic-box-m	1	1	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 6:3 33:2 55:2 129:2 164:1 25:1 188:1 53:1 165:1 333:1 138:1 187:1 26:4 9:2 190:2 59:1 8:1 11:4 88:4 14:2 67:1 65:1 76:3 46:5 31:3 30:3 100:1 69:1 255:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	128	loboguarah	Basic Box	basic-box-m	1	2	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 6:3 55:2 33:2 129:2 188:1 164:1 186:1 138:1 25:1 187:1 53:1 333:1 26:4 190:2 9:2 8:1 59:1 88:4 11:4 14:2 65:1 62:1 239:1 76:3 46:5 30:3 31:2 100:1 170:1 69:1
+k	Dratini	ASC 150	ASC	150	Basic	No	seite
+k	Dragonair	ASC 151	ASC	151	Stage 1	No	seite
+k	Mega Dragonite ex	ASC 152	ASC	152	Stage 2	No	seite
+k	Stunfisk	ASC 62	ASC	62	Basic	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	129	BlazikenBlastTcg	Mega Dragonite	mega-dragonite-ex	1	3	0	online	221	2027-01-01T07:24:50.555157+00:00	71:3 72:2 73:3 375:2 376:2 377:2 281:2 215:1 164:1 25:1 378:1 21:1 7:4 40:2 8:2 9:2 107:1 26:1 63:3 11:3 10:2 13:2 96:1 304:1 14:1 67:1 97:2 77:2 170:4 31:3 69:2
+k	Maractus	JTG 8	JTG	8	Basic	No	seite
+k	Mega Signal	MEG 121	MEG	121	Item	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	130	QuintonSit	Starmie Froslass	starmie-froslass	1	2	0	online	221	2027-01-01T07:24:50.555157+00:00	289:4 295:3 290:1 287:3 288:2 22:3 379:1 21:1 281:1 7:4 60:3 26:2 9:2 8:1 13:4 10:4 380:2 148:2 14:2 15:1 97:2 29:3 69:5 32:4
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	131	Ming0920	Alakazam Dudunsparce	alakazam-dudunsparce	1	1	0	online	221	2027-01-01T07:24:50.555157+00:00	204:4 206:3 207:3 2:2 3:2 256:1 257:1 258:1 129:1 75:1 25:1 60:3 9:2 40:2 42:1 328:1 208:1 13:4 63:4 10:4 209:2 14:2 131:2 66:1 210:1 211:2 171:1 134:4 30:2 212:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	132	SnazzyPlatypus	Slowking	slowking-scr	1	1	0	online	221	2027-01-01T07:24:50.555157+00:00	123:4 124:3 52:3 55:2 125:2 126:1 127:1 25:1 129:1 6:1 128:1 59:4 7:4 130:1 10:4 131:4 11:4 96:1 14:1 210:1 66:1 191:1 133:4 134:4 30:4 135:2
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	133	Dr_Lumpia	Mega Greninja	mega-greninja-ex	1	2	0	online	221	2027-01-01T07:24:50.555157+00:00	47:4 48:2 49:3 50:1 240:3 241:3 21:2 281:1 25:1 280:1 7:4 40:3 9:2 8:1 160:1 13:4 10:4 63:3 14:2 64:2 67:1 97:3 282:2 69:6 110:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	134	coolguyreece	Mega Excadrill	mega-excadrill-ex	1	2	0	online	221	2027-01-01T07:24:50.555157+00:00	174:4 175:4 126:2 176:2 177:2 178:2 179:1 180:1 75:1 25:1 181:1 107:4 167:3 9:1 13:4 147:4 148:2 184:1 213:1 168:1 63:1 185:1 17:16
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	135	Edgar Garcia	Mega Venusaur	mega-venusaur-ex	1	3	0	online	221	2027-01-01T07:24:50.555157+00:00	33:4 111:2 112:2 113:2 83:1 6:1 115:1 25:1 82:1 7:4 9:2 86:1 8:1 40:1 11:4 44:4 84:3 14:2 64:2 116:1 97:1 45:3 46:16
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	136	Pokemondee	Mega Rayquaza	mega-rayquaza-ex	1	3	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 53:2 6:2 302:2 219:2 55:2 25:1 303:1 190:3 9:3 7:2 8:2 26:2 88:4 11:4 304:1 66:1 67:1 305:1 237:1 98:2 99:2 31:10 170:5
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	137	MIDORYA78143	Greninja Blaziken	greninja-blaziken	1	2	0	online	221	2027-01-01T07:24:50.555157+00:00	47:3 48:2 50:3 51:1 49:1 2:2 3:2 24:1 71:2 72:1 73:2 25:1 6:1 21:1 7:4 9:3 60:2 10:4 13:3 63:3 11:3 14:1 95:1 67:1 97:1 16:1 69:6 31:2 70:1 110:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	138	knicksztape	Mega Lucario	mega-lucario-ex	1	2	0	online	221	2027-01-01T07:24:50.555157+00:00	214:3 90:3 91:3 2:2 3:2 24:1 92:2 215:1 7:4 9:3 8:3 60:1 10:4 94:4 95:4 13:2 14:1 67:1 66:1 97:2 319:1 185:2 100:8 109:2
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	139	JimmyJaimo	Mega Lucario	mega-lucario-ex	1	3	0	online	221	2027-01-01T07:24:50.555157+00:00	23:3 3:2 24:1 214:2 89:1 90:3 91:2 92:2 75:1 7:4 9:3 60:2 10:4 94:4 95:4 13:3 28:2 67:1 14:1 15:1 97:2 185:2 100:7 109:3
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	140	bigbagmakaveli	Dhelmise	dhelmise-pbl	1	2	0	online	221	2027-01-01T07:24:50.555157+00:00	205:4 206:4 207:3 339:4 340:4 338:3 215:1 55:1 25:1 75:1 129:1 208:4 7:4 9:2 10:4 11:3 217:1 65:1 131:1 210:1 132:2 211:3 134:4 30:3
+k	Inkay	PBL 51	PBL	51	Basic	No	seite
+k	Mega Malamar ex	DLR 69	DLR	69	Stage 1	No	seite
+k	Malamar	PBL 52	PBL	52	Stage 1	No	seite
+k	Mega Darkrai ex	PBL 48	PBL	48	Basic	No	seite
+k	Dark Bell	PBL 75	PBL	75	Item	No	seite
+k	Shadowy Darkness Energy	PBL 83	PBL	83	Special Energy	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	141	Tonzii2aW	Toxtricity	toxtricity-pfl	1	2	0	online	221	2027-01-01T07:24:50.555157+00:00	344:4 345:4 381:2 382:1 383:1 384:2 346:1 266:1 75:1 7:4 107:3 9:2 385:4 10:4 148:4 147:4 11:2 168:1 97:2 152:3 32:8 386:2
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	142	Hashxxdd	Dragapult Dusknoir	dragapult-dusknoir	1	3	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:3 201:2 202:2 203:1 21:2 22:1 25:1 6:1 7:4 9:3 26:2 8:1 27:1 13:4 28:4 10:4 11:3 14:2 15:1 67:1 171:1 77:1 30:3 31:3 32:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	143	Cord Anderson	Mega Greninja	mega-greninja-ex	1	2	0	online	221	2027-01-01T07:24:50.555157+00:00	47:4 48:2 49:3 50:1 240:3 241:3 21:2 281:1 280:1 25:1 7:4 40:3 9:2 160:1 8:1 13:4 10:4 63:3 14:2 64:2 66:1 67:1 97:2 282:2 69:6 110:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	144	Bruno L	Basic Box	basic-box-m	1	1	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 6:3 55:2 33:2 129:2 165:1 164:1 186:1 187:1 188:1 25:1 53:1 26:4 9:2 190:2 59:1 8:1 88:4 11:4 14:2 62:1 237:1 76:3 46:6 30:3 170:2 100:2 69:1 254:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	145	kota1313	Dragapult	dragapult-ex	1	1	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:3 22:2 21:2 25:1 6:1 138:1 7:4 9:4 26:2 27:1 8:1 11:4 28:4 13:4 10:4 14:3 15:1 29:2 30:3 31:3 32:2
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	146	MasterLeBui	Dragapult	dragapult-ex	1	1	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:3 21:2 6:1 22:1 25:1 138:1 7:4 9:3 26:2 8:1 27:1 10:4 28:4 13:4 14:4 11:3 67:1 15:1 29:2 77:1 31:3 30:3 32:2
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	147	lando11238	Absol Audino	mega-absol-mega-audino	1	1	0	online	221	2027-01-01T07:24:50.555157+00:00	22:4 245:2 244:2 246:1 264:1 266:1 55:1 52:1 107:4 9:3 7:2 167:2 247:1 8:1 11:3 148:2 67:2 14:2 183:2 380:2 147:2 88:2 96:1 250:1 209:1 251:1 77:2 32:8 30:2 100:1
+k	Exeggcute	30C 1	30C	1	Basic	No	seite
+k	Alolan Exeggutor	30C 2	30C	2	Stage 1	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	148	Emipoke	Ogerpon Meganium	ogerpon-meganium	1	1	0	online	221	2027-01-01T07:24:50.555157+00:00	33:4 387:3 388:3 34:2 35:2 36:2 6:1 25:1 21:1 7:3 40:2 9:2 88:4 44:4 11:3 10:2 183:2 184:1 14:1 237:1 45:3 46:13
+k	Ethan's Pichu	DRI 71	DRI	71	Basic	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	149	Cluelessenby1	Ethan's Typhlosion	ethan-typhlosion	1	2	0	online	221	2027-01-01T07:24:50.555157+00:00	229:4 230:4 231:3 18:2 19:2 232:2 75:1 389:1 25:1 154:1 233:4 7:2 9:2 42:1 182:1 10:4 11:4 13:3 14:2 63:1 67:1 234:1 96:1 210:1 151:2 211:2 185:1 77:1 31:5
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	150	yourkoreandad	Ethan's Typhlosion	ethan-typhlosion	1	2	0	online	221	2027-01-01T07:24:50.555157+00:00	229:4 230:4 231:3 2:2 3:2 232:2 75:1 118:1 233:4 7:3 9:2 42:1 57:1 13:4 10:4 11:3 14:2 63:1 234:1 210:1 66:1 87:1 96:1 151:2 211:3 16:1 31:5
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	151	Jayfl2024	Slowking	slowking-scr	1	3	0	online	221	2027-01-01T07:24:50.555157+00:00	123:3 124:3 55:2 52:2 125:2 126:2 129:1 332:1 6:1 154:1 25:1 127:1 128:1 59:4 7:4 9:1 11:4 10:4 14:3 131:3 66:1 96:1 133:4 30:4 134:4 135:2
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	152	tower1	Beedrill	beedrill-ex-cri	1	5	0	online	221	2027-01-01T07:24:50.555157+00:00	225:4 226:4 227:4 2:2 23:2 3:3 6:1 25:1 154:1 4:1 7:4 9:2 40:2 10:4 11:4 13:4 44:4 14:2 15:1 210:1 45:4 46:5
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	153	Bpg420	Dragapult	dragapult-ex	1	2	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:3 22:2 21:2 23:1 3:1 24:1 25:1 6:1 7:3 9:3 26:2 8:1 27:1 13:4 28:4 10:4 14:3 11:3 15:1 29:2 31:3 32:3 30:3
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	154	Brim__1	N's Zoroark	n-zoroark	1	5	0	online	221	2027-01-01T07:24:50.555157+00:00	240:4 241:4 22:2 264:2 261:2 6:1 25:1 21:1 7:4 9:3 190:1 8:1 357:1 221:1 13:4 11:4 269:4 14:2 10:2 67:1 96:1 270:2 77:2 185:1 271:1 32:8
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	155	Sebyxs 99	Dragapult Dudunsparce	dragapult-dudunsparce	1	5	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:3 23:2 24:1 3:1 6:1 22:1 75:1 25:1 21:1 7:4 9:3 26:2 8:1 27:1 28:4 13:4 10:4 63:2 11:2 14:2 67:1 15:1 29:1 171:1 31:3 30:3 32:1
+k	Grand Tree	SCR 136	SCR	136	Stadium	Yes	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	156	finalys	Other	other	1	5	0	online	221	2027-01-01T07:24:50.555157+00:00	240:4 241:4 307:4 308:3 309:3 154:1 7:4 120:3 190:2 9:2 130:1 40:1 8:1 13:4 269:3 63:3 10:2 67:1 271:2 390:1 30:8 134:3
+k	Team Rocket's Mimikyu	DRI 87	DRI	87	Basic	No	seite
+k	Gouging Fire ex	TEF 38	TEF	38	Basic	No	seite
+k	Okidogi	TWM 111	TWM	111	Basic	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	157	seamonkeyyyy	Basic Box	basic-box-m	1	5	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 129:3 6:3 55:3 25:2 391:1 138:1 164:1 187:1 166:1 392:1 188:1 393:1 26:4 9:2 59:2 160:1 8:1 190:1 223:4 11:4 131:2 65:1 239:1 76:2 30:4 255:3 100:2 31:2 69:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	158	Baziee	Festival Lead	festival-lead	1	3	0	online	221	2027-01-01T07:24:50.555157+00:00	79:2 192:2 80:3 193:3 194:4 195:2 196:1 197:1 198:1 75:1 7:4 199:2 9:2 42:1 182:1 10:4 13:4 11:3 14:2 96:1 87:1 66:1 151:2 97:2 200:4 45:1 117:3 46:2
+k	Max Rod	PRE 116	PRE	116	Item	Yes	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	159	PokePanther	Mega Venusaur	mega-venusaur-ex	1	4	0	online	221	2027-01-01T07:24:50.555157+00:00	33:4 82:4 111:2 112:2 113:2 6:1 115:1 7:3 120:3 9:3 8:2 44:4 11:3 84:3 66:2 394:1 45:3 46:17
+k	Beldum	CRI 59	CRI	59	Basic	No	seite
+k	Legendary Trench	DLR 98	DLR	98	Stadium	No	seite
+k	Legendary Trench	DLR 99	DLR	99	Stadium	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	160	Striker4325	Mega Excadrill	mega-excadrill-ex	1	2	0	online	221	2027-01-01T07:24:50.555157+00:00	176:4 177:2 395:4 175:4 126:1 178:2 25:1 181:1 107:4 57:3 9:1 148:4 183:3 168:1 13:1 184:1 67:1 147:1 396:2 397:2 77:1 17:16
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	161	JWBTCG	Slowking	slowking-scr	1	2	0	online	221	2027-01-01T07:24:50.555157+00:00	123:4 124:3 52:3 125:2 55:2 129:1 25:1 6:1 126:1 154:1 128:1 127:1 7:4 59:4 11:4 10:4 131:4 96:1 66:1 14:1 210:1 132:1 133:4 134:4 30:4 135:2
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	162	andrerjorge	Ethan's Typhlosion	ethan-typhlosion	1	2	0	online	221	2027-01-01T07:24:50.555157+00:00	229:4 230:4 231:3 18:2 19:2 25:1 232:1 75:1 389:1 233:4 7:2 9:2 182:1 42:1 10:4 11:4 13:3 14:2 63:2 96:1 234:1 67:1 210:1 305:1 151:2 211:2 77:1 185:1 31:5
+k	Spectrier	ASC 98	ASC	98	Basic	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	163	xWee	Slowking	slowking-scr	1	5	0	online	221	2027-01-01T07:24:50.555157+00:00	123:4 124:3 52:4 125:2 55:2 129:1 25:1 6:1 126:1 398:1 127:1 128:1 7:4 59:4 10:4 131:3 11:3 14:2 96:1 66:1 151:1 132:1 133:4 134:4 30:4 135:2
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	164	Kayke Alexandre	Basic Box	basic-box-m	1	5	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 6:3 129:2 55:2 33:2 165:1 306:1 188:1 164:1 186:1 25:1 53:1 26:4 190:2 9:2 59:1 8:1 11:4 88:4 14:2 62:1 15:1 239:1 76:3 46:6 30:3 100:2 170:2 69:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	165	Katnoaga	Mega Excadrill	mega-excadrill-ex	1	0	0	online	221	2027-01-01T07:24:50.555157+00:00	174:4 175:4 126:1 176:3 177:2 179:2 180:1 178:2 75:1 25:1 181:1 167:4 107:4 147:4 183:2 66:1 63:1 13:1 184:1 11:1 67:1 168:1 185:1 17:16
+k	Yanma	DRI 2	DRI	2	Basic	No	seite
+k	Yanmega ex	DRI 3	DRI	3	Stage 1	No	seite
+k	Scramble Switch	SSP 186	SSP	186	Item	Yes	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	166	KUTF1	Other	other	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	34:3 35:3 36:2 238:1 399:2 400:2 82:2 55:2 25:1 6:1 165:1 83:1 7:4 40:2 9:2 190:1 8:1 27:1 11:3 44:2 13:2 14:2 10:2 401:1 184:1 66:1 67:1 45:4 46:8 69:1
+k	Slowpoke	MEP 86	MEP	86	Basic	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	167	Alikey	Slowking	slowking-scr	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	331:3 402:1 124:3 52:3 201:2 202:3 203:2 55:2 126:2 125:2 25:1 129:1 6:1 7:4 59:3 10:3 131:3 13:2 11:2 96:1 67:1 210:1 63:1 133:4 134:4 30:3 135:2
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	168	*VistaNoir* Cactus	Crustle	crustle-dri	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 324:3 325:3 246:1 326:1 107:4 7:4 9:4 60:3 328:1 247:1 329:4 183:4 148:3 66:1 11:1 13:1 237:1 218:1 68:1 200:1 117:4 260:4 254:4 100:1
+k	Mega Hawlucha ex	ASC 116	ASC	116	Basic	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	169	RTCG_Joshua R	Basic Box	basic-box-m	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 6:3 33:2 55:2 129:2 164:1 53:1 186:1 188:1 25:1 403:1 165:1 26:4 190:2 9:2 59:1 8:1 88:4 11:4 14:2 62:1 67:1 237:1 76:2 98:1 99:1 46:6 170:2 100:2 30:2 69:1
+k	Magmar	DLR 20	DLR	20	Basic	No	seite
+k	Magmortar	DLR 21	DLR	21	Stage 1	No	seite
+k	Electabuzz	DLR 30	DLR	30	Basic	No	seite
+k	Electivire	DLR 31	DLR	31	Stage 1	No	seite
+k	Levincia	JTG 150	JTG	150	Stadium	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	170	starg33kercj	Other	other	0	2	0	online	221	2027-01-01T07:24:50.555157+00:00	404:4 405:4 406:4 407:4 25:1 7:4 42:2 9:2 259:2 304:4 10:4 11:3 64:3 66:2 14:1 67:1 394:1 408:3 170:6 31:5
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	171	Dylan C	Toucannon	toucannon-pbl	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	256:4 257:2 258:4 4:2 281:2 215:1 75:1 280:1 7:4 259:4 9:2 63:4 13:4 10:4 210:2 14:1 97:4 151:2 211:4 260:4 254:3 216:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	172	William T	Lucario Hariyama	lucario-hariyama	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	89:3 90:3 91:3 283:2 284:2 92:2 75:1 215:1 7:4 8:2 9:2 221:1 120:1 11:4 94:4 95:4 10:4 96:1 97:3 185:2 100:11
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	173	Apothanasia	Mega Greninja	mega-greninja-ex	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	47:4 48:2 49:3 50:1 240:3 241:3 21:2 281:1 25:1 280:1 7:4 40:3 9:2 160:1 8:1 13:4 10:4 63:3 14:2 64:2 67:1 66:1 97:2 282:2 69:6 110:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	174	pepitojr2	N's Zoroark	n-zoroark	0	2	0	online	221	2027-01-01T07:24:50.555157+00:00	240:4 241:4 264:2 52:2 261:2 262:1 263:1 22:1 25:1 266:1 7:4 9:3 190:3 221:1 268:4 269:4 13:4 10:2 11:1 14:1 67:1 96:1 270:2 271:2 32:8
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	175	micahpelli	Crustle	crustle-dri	0	2	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 324:3 325:3 326:1 7:4 9:4 107:4 60:3 328:2 247:1 327:1 329:4 183:4 13:2 148:2 66:1 11:1 237:1 16:1 68:1 200:1 254:4 117:4 260:4
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	176	Zeus_Ex_Machina	Mega Excadrill	mega-excadrill-ex	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	174:4 175:4 126:1 176:2 177:2 178:2 179:1 180:1 181:1 25:1 75:1 107:4 167:2 9:1 8:1 13:4 147:3 184:1 213:1 63:1 67:1 96:1 97:1 151:1 77:1 171:1 17:16
+k	Mega Latias ex	MEG 100	MEG	100	Basic	No	seite
+k	Unown	30C 72	30C	72	Basic	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	177	Nicholas Wetherbee	Mew Box	mew-ex-30c	0	3	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 6:3 154:3 55:2 164:2 129:2 188:1 409:1 187:1 157:1 25:1 410:1 26:4 59:2 9:2 190:1 8:1 11:4 223:3 131:3 65:1 76:4 134:4 30:4 31:2 69:2 100:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	178	0nly15	Grimmsnarl Froslass	grimmsnarl-froslass	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	292:4 293:3 294:3 22:4 289:3 295:3 21:1 75:1 281:1 7:4 107:3 208:3 9:3 10:4 14:2 13:2 96:1 63:1 97:1 296:4 32:9
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	179	robocop407	Slowking	slowking-scr	0	2	0	online	221	2027-01-01T07:24:50.555157+00:00	123:4 124:4 52:2 125:2 55:2 126:1 25:1 129:1 6:1 127:1 173:1 21:1 128:1 7:4 59:3 42:1 8:1 10:4 131:4 11:3 96:1 66:1 14:1 132:1 133:4 134:4 30:4 135:1 254:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	180	Dragonking	Talonflame Dusknoir	talonflame-dusknoir	0	3	0	online	221	2027-01-01T07:24:50.555157+00:00	201:4 202:2 203:3 53:4 52:3 23:2 24:1 55:2 25:1 6:1 9:3 7:3 60:3 8:2 182:2 63:4 223:4 11:3 67:2 210:2 66:1 14:1 185:1 171:1 70:4 110:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	181	El_cable	Lucario Hariyama	lucario-hariyama	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	89:3 90:3 91:3 283:2 284:2 92:2 6:1 75:1 7:4 120:2 8:2 9:2 107:1 94:4 95:4 10:4 11:3 88:1 67:1 97:2 237:1 185:1 100:9 109:2
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	182	Jlamagoo	Basic Box	basic-box-m	0	2	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 6:3 129:2 55:2 33:2 165:1 164:1 186:1 25:1 53:1 188:1 187:1 138:1 26:4 9:3 190:2 8:1 11:4 88:3 14:2 62:1 15:1 239:1 76:3 46:5 255:2 30:2 170:2 100:2 69:1
+k	Carbink	ASC 117	ASC	117	Basic	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	183	jasonbrocato	Basic Box	basic-box-m	0	2	0	online	221	2027-01-01T07:24:50.555157+00:00	53:3 52:3 55:2 129:2 246:2 6:1 411:1 188:1 25:1 118:1 164:1 372:1 9:3 26:3 8:2 59:2 190:2 107:2 60:1 14:3 131:2 223:2 88:2 239:2 237:1 76:2 30:4 100:3 109:2 69:2 134:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	184	Derrick Smith	Mega Absol Box	mega-absol-box	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	22:3 245:2 55:2 52:2 6:1 118:1 264:1 25:1 129:1 26:4 7:4 357:3 9:2 57:2 247:1 11:4 14:3 88:3 148:2 67:1 96:1 98:2 99:2 32:8 30:4
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	185	xdgalaxy	Basic Box	basic-box-m	0	2	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 6:3 33:2 55:2 129:2 165:1 186:1 164:1 187:1 188:1 25:1 53:1 26:4 9:2 190:2 59:1 11:4 88:4 14:2 62:1 67:1 15:1 239:1 76:3 46:6 30:3 170:2 100:2 69:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	186	tcgchad410	Ogerpon Meganium Hydrapple	ogerpon-meganium-hydrapple	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	33:4 79:2 80:2 81:2 78:1 34:1 35:2 36:2 82:1 25:1 6:1 83:1 7:4 9:2 42:1 8:1 107:1 44:4 11:4 14:3 10:2 15:1 45:4 46:13
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	187	Brennan R	Slowking	slowking-scr	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	123:4 124:3 52:3 125:2 55:2 126:2 201:1 203:1 6:1 127:1 25:1 129:1 128:1 7:4 59:4 11:4 131:3 14:3 10:3 96:1 66:1 63:1 133:4 134:4 30:4 135:1
+k	Elgyem	BLK 40	BLK	40	Basic	No	seite
+k	Flutter Mane	TEF 78	TEF	78	Basic	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	188	Digitallogik	Alakazam Dudunsparce	alakazam-dudunsparce	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	204:3 205:1 206:4 207:3 2:3 3:2 412:1 25:1 129:1 215:1 413:1 40:4 60:3 9:2 355:1 10:4 13:4 63:2 131:2 67:1 14:1 210:1 218:2 239:1 313:3 211:1 134:4 30:2 212:1
+k	Finizen	TWM 59	TWM	59	Basic	No	seite
+k	Palafin	TWM 60	TWM	60	Stage 1	No	seite
+k	Palafin ex	TWM 61	TWM	61	Stage 1	No	seite
+k	Lucian	TWM 157	TWM	157	Supporter	No	seite
+k	Perrin	TWM 160	TWM	160	Supporter	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	189	jkheiden	Palafin	palafin-ex	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	289:4 290:3 295:2 414:3 415:2 416:2 281:1 7:4 9:2 417:2 60:2 107:2 418:1 13:4 10:4 148:4 385:2 380:1 96:1 97:2 282:3 69:5 291:4
+k	Drapion	POR 52	POR	52	Stage 1	No	seite
+k	Seismitoad	30C 84	30C	84	Stage 2	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	190	Luis Matos	Slowking	slowking-scr	0	2	0	online	221	2027-01-01T07:24:50.555157+00:00	123:3 124:3 52:3 55:2 125:2 6:1 419:1 22:1 154:1 25:1 420:1 129:1 172:1 128:1 126:1 7:4 59:3 26:1 11:4 14:3 10:3 131:3 66:1 96:1 133:4 134:4 30:3 32:2 135:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	191	ArieBosy	N's Zoroark	n-zoroark	0	2	0	online	221	2027-01-01T07:24:50.555157+00:00	240:4 241:4 289:2 290:2 264:2 261:2 6:1 22:1 25:1 21:1 7:4 9:3 221:1 190:1 8:1 13:4 11:3 269:3 14:2 10:2 250:1 67:1 96:1 270:2 185:1 271:1 32:7 69:2
+k	Carmine	TWM 145	TWM	145	Supporter	No	seite
+k	Brilliant Blender	SSP 164	SSP	164	Item	Yes	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	192	DBForTheWin	Dhelmise	dhelmise-pbl	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	336:4 337:4 339:4 340:4 338:4 129:2 341:1 75:1 208:4 421:3 9:2 7:2 107:2 10:4 223:3 14:3 11:2 422:1 97:1 16:2 134:4 30:3
+k	Pawmot	PFL 34	PFL	34	Stage 2	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	193	davenznk	Slowking	slowking-scr	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	123:3 124:3 52:3 125:2 55:2 126:1 22:1 25:1 6:1 154:1 410:1 128:1 423:1 129:1 7:4 59:3 42:1 26:1 11:4 10:3 131:3 14:2 96:1 66:1 132:1 133:4 134:4 30:3 32:2 135:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	194	p d	Cynthia's Garchomp	cynthia-garchomp-ex	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	101:4 102:3 103:4 104:4 105:3 326:1 75:1 106:1 7:4 9:3 8:2 60:2 13:4 10:4 94:3 14:1 96:1 95:1 66:1 108:2 97:1 191:1 45:1 109:4 100:4
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	195	Igorbeavus	Mega Venusaur	mega-venusaur-ex	0	3	0	online	221	2027-01-01T07:24:50.555157+00:00	33:4 111:2 112:2 113:2 82:1 115:1 25:1 83:1 6:1 7:4 8:2 9:2 59:1 86:1 44:4 11:4 84:3 14:2 116:1 64:1 97:1 45:3 46:16
+k	Firebreather	PFL 89	PFL	89	Supporter	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	196	AstroRabbit	Mega Rayquaza	mega-rayquaza-ex	0	6	0	online	221	2027-01-01T07:24:50.555157+00:00	52:3 244:2 55:2 302:2 219:2 53:1 6:1 25:1 9:4 190:3 7:3 59:2 8:2 26:2 424:1 11:4 304:3 88:3 305:1 67:1 65:1 132:1 31:10 170:5
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	197	JoshP85	Joltik Box	joltik-box	0	2	0	online	221	2027-01-01T07:24:50.555157+00:00	161:2 162:1 129:2 55:2 163:2 164:2 25:2 6:1 165:1 166:1 107:4 26:4 167:4 9:4 148:4 11:3 14:2 131:1 168:1 169:1 46:4 170:4 69:3 30:3 17:2
+k	Fennekin	CRI 11	CRI	11	Basic	No	seite
+k	Braixen	CRI 12	CRI	12	Stage 1	No	seite
+k	Mega Delphox ex	PBL 8	PBL	8	Stage 2	No	seite
+k	Bastiodon	PBL 62	PBL	62	Stage 2	No	seite
+k	Aurorus	POR 24	POR	24	Stage 2	No	seite
+k	Ludicolo	JTG 37	JTG	37	Stage 2	No	seite
+k	Ninetales	CRI 9	CRI	9	Stage 1	No	seite
+k	Magnetic Metal Energy	CRI 85	CRI	85	Special Energy	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	198	yokang87	Toucannon	toucannon-pbl	0	6	0	online	221	2027-01-01T07:24:50.555157+00:00	425:4 426:3 427:3 428:4 73:3 258:3 429:2 430:2 431:2 43:4 107:4 9:2 26:2 7:2 148:2 250:1 67:1 63:1 183:1 210:1 97:1 390:1 16:1 31:5 69:4 432:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	199	wjcoop91	Archaludon Dudunsparce	archaludon-dudunsparce	0	2	0	online	221	2027-01-01T07:24:50.555157+00:00	0:4 1:3 2:4 3:4 4:2 6:1 5:1 7:4 9:4 8:3 10:4 11:4 12:3 13:3 14:1 15:1 16:3 171:1 17:10
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	200	Yoinks777	Talonflame Dusknoir	talonflame-dusknoir	0	2	0	online	221	2027-01-01T07:24:50.555157+00:00	201:4 202:3 203:3 52:4 53:3 55:2 6:2 166:1 25:1 60:3 7:3 9:3 221:2 8:1 40:1 11:4 223:4 63:3 13:2 67:2 14:1 66:1 171:2 70:4 110:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	201	W1amek	Other	other	0	3	0	online	221	2027-01-01T07:24:50.555157+00:00	240:4 241:4 307:4 308:3 309:3 75:1 129:1 7:4 40:3 120:3 9:2 160:1 8:1 13:4 10:4 63:3 269:1 237:1 271:2 30:8 134:3
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	202	Startrek_035	Alakazam Dusknoir	alakazam-dusknoir	0	2	0	online	221	2027-01-01T07:24:50.555157+00:00	201:4 202:2 203:2 204:3 205:1 206:4 207:3 21:2 25:1 75:1 60:4 40:3 208:3 9:1 63:4 10:4 13:3 217:3 14:2 67:2 65:1 210:1 77:1 134:4 30:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	203	Armin77	Mega Rayquaza	mega-rayquaza-ex	0	6	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 55:2 53:2 302:2 219:2 6:1 25:1 303:1 190:4 9:2 26:2 8:2 7:2 233:1 88:4 11:3 66:2 304:1 67:1 237:1 98:2 99:2 185:1 31:10 170:5
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	204	StonedStaxxTM	Festival Lead	festival-lead	0	6	0	online	221	2027-01-01T07:24:50.555157+00:00	79:3 192:1 80:3 193:3 194:4 195:2 196:1 197:1 198:1 75:1 7:4 199:2 9:2 221:1 182:1 13:4 10:4 44:3 14:2 11:2 96:1 210:1 97:2 151:2 200:4 46:5
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	205	foodking90	Talonflame Dusknoir	talonflame-dusknoir	0	2	0	online	221	2027-01-01T07:24:50.555157+00:00	201:4 202:3 203:3 52:4 53:3 6:2 55:2 413:1 25:1 166:1 9:3 40:2 60:2 221:1 190:1 8:1 223:4 11:4 63:3 13:2 67:2 14:1 66:1 171:1 185:1 98:1 99:1 70:4 110:1
+k	Alakazam	TWM 82	TWM	82	Stage 2	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	206	ijoke86190	Alakazam Dudunsparce	alakazam-dudunsparce	0	6	0	online	221	2027-01-01T07:24:50.555157+00:00	204:4 206:3 207:3 433:1 2:2 23:1 3:2 24:1 215:1 129:1 25:1 4:1 75:1 9:3 40:3 60:3 42:1 328:1 10:4 13:3 63:3 209:1 14:1 131:1 67:1 210:1 218:2 97:1 211:2 313:1 134:4 30:1 212:1
+k	Charcadet	SSP 32	SSP	32	Basic	No	seite
+k	Ceruledge ex	SSP 36	SSP	36	Stage 1	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	207	TomHagen0308	Ceruledge	ceruledge-ex	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	434:4 435:4 91:2 92:2 364:1 367:1 6:1 25:1 421:4 7:4 9:3 11:4 13:3 94:3 14:2 422:1 10:1 97:1 16:1 171:1 100:8 31:5 254:3
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	208	Zukariin	Slowking	slowking-scr	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	123:3 124:3 52:3 125:2 55:2 129:1 22:1 25:1 423:1 6:1 126:1 128:1 410:1 154:1 7:4 59:4 42:1 26:1 11:4 10:3 131:3 14:2 96:1 66:1 133:4 134:4 30:3 32:2 135:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	209	StormSilverDragon	Dragapult Blaziken	dragapult-blaziken	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:2 71:2 72:1 73:2 22:2 74:1 25:1 6:1 21:1 75:1 7:4 9:3 26:2 8:1 40:1 13:4 10:4 63:3 11:3 14:2 15:1 77:2 30:3 31:3 32:2
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	210	BlackRaizer	Mega Lucario	mega-lucario-ex	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	89:4 90:3 91:3 92:2 25:1 6:1 7:3 9:3 421:2 120:2 107:1 8:1 94:4 95:4 10:3 14:2 12:2 11:2 66:2 15:1 67:1 380:1 77:1 171:1 100:9 109:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	211	InfiniteKakashi	Mega Excadrill	mega-excadrill-ex	0	6	0	online	221	2027-01-01T07:24:50.555157+00:00	174:3 395:1 175:4 126:2 176:3 177:2 178:2 25:1 181:1 8:4 107:4 167:2 182:1 13:3 148:3 184:1 66:1 168:1 183:1 77:2 185:1 171:1 17:16
+k	Deoxys	CRI 33	CRI	33	Basic	No	seite
+k	Mystery Garden	MEG 122	MEG	122	Stadium	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	212	ExA_297	Other	other	0	6	0	online	221	2027-01-01T07:24:50.555157+00:00	154:3 155:2 156:2 129:2 55:2 52:1 25:1 410:1 436:1 7:3 8:3 9:3 190:2 107:2 148:4 131:4 11:3 14:2 96:1 67:1 97:1 98:2 99:2 437:1 30:7 134:4
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	213	Shackalacka55	Crustle	crustle-dri	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 324:3 325:3 326:1 9:4 7:4 107:3 328:2 60:2 327:1 247:1 329:4 183:4 66:2 148:2 11:1 13:1 97:1 237:1 330:1 200:1 16:1 68:1 254:4 117:4 260:4
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	214	Sampei0595	Lucario Hariyama	lucario-hariyama	0	6	0	online	221	2027-01-01T07:24:50.555157+00:00	89:3 90:3 283:2 284:2 91:2 92:2 6:1 154:1 7:3 42:2 9:2 120:1 8:1 107:1 94:4 11:4 95:4 10:3 14:2 67:1 66:1 15:1 97:2 185:2 100:10
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	215	DraymondThe Wizard	Toxtricity Box	toxtricity-box	0	6	0	online	221	2027-01-01T07:24:50.555157+00:00	344:4 345:4 22:3 347:1 264:1 346:1 285:1 266:1 75:1 245:1 25:1 301:1 7:4 107:4 9:3 259:1 61:1 10:4 14:2 11:1 67:1 88:1 184:1 13:1 96:1 97:2 152:1 77:1 32:11
+k	Reshiram	30C 14	30C	14	Basic	No	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	216	Nate94	Mega Rayquaza	mega-rayquaza-ex	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	52:4 55:2 302:2 53:2 219:2 25:1 6:1 438:1 190:3 7:3 8:3 26:3 9:2 11:4 88:3 66:2 304:1 67:1 237:1 98:2 99:2 31:10 170:5
+k	Pinsir	TWM 3	TWM	3	Basic	No	seite
+k	Spinarak	POR 1	POR	1	Basic	No	seite
+k	Ariados	TWM 5	TWM	5	Stage 1	No	seite
+k	Survival Brace	TWM 164	TWM	164	Tool	Yes	seite
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	217	DirtyJerseyBBQ	Other	other	0	3	0	online	221	2027-01-01T07:24:50.555157+00:00	439:4 78:2 35:2 36:2 440:2 441:2 21:1 83:1 7:4 40:3 9:3 43:1 10:4 14:3 28:2 210:2 13:2 64:1 184:1 67:1 442:1 97:1 132:1 45:3 46:11
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	218	maiaon	Other	other	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	140:4 141:4 391:2 142:1 145:4 144:4 143:4 107:4 146:4 147:4 10:3 14:3 150:3 148:2 149:1 151:2 152:3 153:4 70:4
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	219	brenergy_ninja	Lopunny Dudunsparce	lopunny-dudunsparce	0	2	0	online	221	2027-01-01T07:24:50.555157+00:00	2:3 23:1 3:3 24:1 242:2 243:2 289:2 290:2 4:1 7:4 9:3 120:3 60:3 417:1 13:4 10:4 11:4 148:3 14:1 97:2 237:1 211:3 254:4 291:2 69:1
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	220	epicfire5	Dragapult	dragapult-ex	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	18:4 19:4 20:3 22:2 21:2 23:1 3:1 138:1 25:1 6:1 7:4 9:3 26:2 27:1 8:1 28:4 13:4 10:4 14:3 11:3 15:1 29:1 171:1 31:3 30:3 32:2
+d		6b29de875f0cd3586df60d43	Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈	2027-01-01	TEF-DLR	221	jonmallen00	Mega Greninja	mega-greninja-ex	0	1	0	online	221	2027-01-01T07:24:50.555157+00:00	47:4 48:2 49:2 51:1 50:1 52:3 201:2 202:1 203:1 6:2 53:2 25:1 55:1 7:4 60:3 190:2 107:1 120:1 8:1 9:1 63:4 11:3 13:2 14:1 66:1 282:2 69:7 70:3 110:1
+E	5630

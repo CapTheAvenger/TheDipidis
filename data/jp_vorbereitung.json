@@ -12,7 +12,7 @@
    "set": "M7",
    "nummer": "57",
    "bild": "https://www.pokemonproxies.com/assets/7a-057-Mega_Lucario_Z_ex-9Llh4gNo.png",
-   "anteil": 10.3,
+   "anteil": 10.1,
    "kopien": 2.3,
    "deck": "Metagross Mega Lucario-Z"
   },
@@ -21,7 +21,7 @@
    "set": "M7",
    "nummer": "75",
    "bild": "https://www.pokemonproxies.com/assets/7a-075-Korrina%27s_Seriousness-CnK9ngBB.png",
-   "anteil": 6.7,
+   "anteil": 6.5,
    "kopien": 1.0,
    "deck": "Metagross Mega Lucario-Z"
   },
@@ -30,7 +30,7 @@
    "set": "M7",
    "nummer": "30",
    "bild": "https://www.pokemonproxies.com/assets/7a-030-Mega_Absol_Z_ex-BoHNRIoo.png",
-   "anteil": 3.1,
+   "anteil": 3.3,
    "kopien": 1.2,
    "deck": "Mega Kangaskhan Ogerpon"
   },
@@ -48,7 +48,7 @@
    "set": "M7",
    "nummer": "78",
    "bild": "https://www.pokemonproxies.com/assets/7a-078-Fight_Arena-Bj_BnIXn.png",
-   "anteil": 1.5,
+   "anteil": 1.4,
    "kopien": 1.1,
    "deck": "Metagross Mega Lucario-Z"
   },
@@ -57,7 +57,7 @@
    "set": "M7",
    "nummer": "70",
    "bild": "https://www.pokemonproxies.com/assets/7a-070-Persian-SQXEE-uK.png",
-   "anteil": 0.9,
+   "anteil": 0.8,
    "kopien": 4.0,
    "deck": "Persian Meowth-Galar"
   },
@@ -66,9 +66,18 @@
    "set": "M7",
    "nummer": "44",
    "bild": "https://www.pokemonproxies.com/assets/7a-044-Riolu-BNlew_Ub.png",
-   "anteil": 0.4,
+   "anteil": 0.3,
    "kopien": 1.8,
    "deck": "Metagross Mega Excadrill"
+  },
+  {
+   "name": "Bonding Sash",
+   "set": "M7",
+   "nummer": "74",
+   "bild": "https://www.pokemonproxies.com/assets/7a-074-Bonding_Sash-BxttWcWt.png",
+   "anteil": 0.2,
+   "kopien": 1.0,
+   "deck": "Mega Kangaskhan Mega Rayquaza"
   },
   {
    "name": "Varoom",
@@ -78,15 +87,6 @@
    "anteil": 0.2,
    "kopien": 1.1,
    "deck": "Metagross Mega Excadrill"
-  },
-  {
-   "name": "Bonding Sash",
-   "set": "M7",
-   "nummer": "74",
-   "bild": "https://www.pokemonproxies.com/assets/7a-074-Bonding_Sash-BxttWcWt.png",
-   "anteil": 0.1,
-   "kopien": 1.0,
-   "deck": "Mega Kangaskhan Mega Rayquaza"
   },
   {
    "name": "Crasher Wake's Passion",
@@ -287,7 +287,7 @@
    "deck": "Yanmega Arboliva"
   }
  ],
- "listen": 4709,
+ "listen": 5029,
  "listen_vorher": 7869,
  "passend": [
   {
@@ -295,7 +295,7 @@
    "set": "DRI",
    "nummer": "176",
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_176_R_EN_LG.png",
-   "anteil": 24.7,
+   "anteil": 24.5,
    "vorher": 16.8
   },
   {
@@ -303,7 +303,7 @@
    "set": "CRI",
    "nummer": "61",
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_061_R_EN_LG.png",
-   "anteil": 16.5,
+   "anteil": 16.3,
    "vorher": 9.0
   },
   {
@@ -311,7 +311,7 @@
    "set": "PRE",
    "nummer": "50",
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/PRE/PRE_050_R_EN_LG.png",
-   "anteil": 9.1,
+   "anteil": 9.0,
    "vorher": 1.9,
    "geht": true
   },
@@ -320,7 +320,7 @@
    "set": "TEF",
    "nummer": "114",
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/TEF/TEF_114_R_EN_LG.png",
-   "anteil": 11.5,
+   "anteil": 11.3,
    "vorher": 4.5,
    "geht": true
   },
@@ -329,7 +329,7 @@
    "set": "BLK",
    "nummer": "67",
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/BLK/BLK_067_R_EN_LG.png",
-   "anteil": 11.8,
+   "anteil": 11.6,
    "vorher": 4.9
   },
   {
@@ -348,7 +348,7 @@
    "set": "POR",
    "nummer": "76",
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_076_R_EN_LG.png",
-   "anteil": 60.2,
+   "anteil": 60.3,
    "vorher": 49.9
   },
   {
@@ -356,7 +356,7 @@
    "set": "ASC",
    "nummer": "212",
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/ASC/ASC_212_R_EN_LG.png",
-   "anteil": 13.7,
+   "anteil": 13.6,
    "vorher": 3.6
   },
   {
@@ -369,19 +369,20 @@
    "geht": true
   },
   {
-   "name": "Wally's Compassion",
-   "set": "MEG",
-   "nummer": "132",
-   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_132_R_EN_LG.png",
-   "anteil": 12.4,
-   "vorher": 5.8
+   "name": "Gravity Mountain",
+   "set": "SSP",
+   "nummer": "177",
+   "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/SSP/SSP_177_R_EN_LG.png",
+   "anteil": 22.1,
+   "vorher": 15.6,
+   "geht": true
   },
   {
    "name": "Rosa's Encouragement",
    "set": "POR",
    "nummer": "84",
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/POR/POR_084_R_EN_LG.png",
-   "anteil": 13.8,
+   "anteil": 13.9,
    "vorher": 22.6
   },
   {
@@ -389,7 +390,7 @@
    "set": "MEG",
    "nummer": "119",
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEG/MEG_119_R_EN_LG.png",
-   "anteil": 77.7,
+   "anteil": 77.6,
    "vorher": 86.7
   },
   {
@@ -397,7 +398,7 @@
    "set": "DRI",
    "nummer": "180",
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/DRI/DRI_180_R_EN_LG.png",
-   "anteil": 14.4,
+   "anteil": 14.6,
    "vorher": 26.7
   },
   {
@@ -405,7 +406,7 @@
    "set": "CRI",
    "nummer": "82",
    "bild": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/CRI/CRI_082_R_EN_LG.png",
-   "anteil": 38.3,
+   "anteil": 38.5,
    "vorher": 51.3
   }
  ]

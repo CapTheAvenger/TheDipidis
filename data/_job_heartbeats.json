@@ -1,39 +1,39 @@
 {
   "Cardmarket-Download": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "_hinweis": "Wann lief welcher nicht blockierende Schritt zuletzt, und mit welchem Ergebnis. Getrennt von der Frage, ob sich die zugehoerige Datei geaendert hat.",
   "core/prepare_card_data.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "core/update_sets.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scrapers/all_cards_scraper.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scrapers/archetype_icons_scraper.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scrapers/cardmarket_id_mapper.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scrapers/cardmarket_price_merger.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scrapers/champions_replica_scraper.py": {
     "status": "OK",
@@ -42,108 +42,108 @@
   },
   "scrapers/city_league_analysis_scraper.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scrapers/city_league_archetype_scraper.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scrapers/city_league_past_analysis_scraper.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scrapers/city_league_past_archetype_scraper.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scrapers/current_meta_analysis_scraper.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scrapers/japanese_cards_scraper.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scrapers/labs_paarungen_scraper.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scrapers/labs_tournament_scraper.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scrapers/limitless_online_decklist_scraper.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scrapers/limitless_online_scraper.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scrapers/online_tournament_scraper.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scrapers/per_decklist_scraper.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scrapers/player_continuity_scraper.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scrapers/pokemon_card_effects_scraper.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scrapers/pokemon_card_text_scraper.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scrapers/scrape_kartentexte.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scrapers/scrape_pokemonproxies_urls.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scrapers/tournament_scraper_JH.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scrapers/victory_road_major_scraper.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scrapers/victory_road_replika_scraper.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scripts/ace_specs_nachziehen.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scripts/build_champions_editionen.py": {
     "status": "OK",
@@ -172,18 +172,18 @@
   },
   "scripts/build_online_fenster.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scripts/pruefe_frische.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scripts/regulation_marks_nachziehen.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   },
   "scripts/scrape_champions_items.py": {
     "status": "OK",
@@ -232,7 +232,7 @@
   },
   "tools/build_threat_intel.py": {
     "status": "OK",
-    "zuletzt_erfolgreich": "2026-12-29T08:26:43Z",
-    "zuletzt_gelaufen": "2026-12-29T08:26:43Z"
+    "zuletzt_erfolgreich": "2027-01-01T08:08:03Z",
+    "zuletzt_gelaufen": "2027-01-01T08:08:03Z"
   }
 }

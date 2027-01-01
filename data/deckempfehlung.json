@@ -1,5 +1,5 @@
 {
- "erzeugt": "2026-12-29 08:26:48+00:00",
+ "erzeugt": "2027-01-01 08:08:08+00:00",
  "format": "TEF-DLR",
  "betriebsart": "A",
  "betriebsart_klartext": "Anker aus dem laufenden Format",
@@ -21,8 +21,8 @@
  ],
  "ankerspieler_gesamt": 5549,
  "online_abdeckung": {
-  "schnappschuss": "2026-12-29",
-  "anteil_unbekannt": 1.37,
+  "schnappschuss": "2027-01-01",
+  "anteil_unbekannt": 1.34,
   "groesste_unbekannte": [
    {
     "deck": "Hydreigon",
@@ -30,15 +30,15 @@
    },
    {
     "deck": "Mega Manectric",
-    "anteil": 0.13
-   },
-   {
-    "deck": "Lillie's Clefairy",
-    "anteil": 0.09
+    "anteil": 0.12
    },
    {
     "deck": "Slaking",
     "anteil": 0.09
+   },
+   {
+    "deck": "Lillie's Clefairy",
+    "anteil": 0.08
    },
    {
     "deck": "Blaziken",

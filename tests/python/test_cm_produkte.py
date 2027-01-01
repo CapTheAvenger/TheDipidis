@@ -177,7 +177,7 @@ def test_jedes_set_kommt_aus_seiner_erweiterung():
             cm = z[2].get("cm") if len(z) > 2 else None
             if cm in p.nach_id:
                 c[p.nach_id[cm]["idExpansion"]] += 1
-        if sum(c.values()) < 10:
+        if not c:
             continue
         exp, n = c.most_common(1)[0]
         haupt[f.stem] = exp

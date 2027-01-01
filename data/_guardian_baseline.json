@@ -141,10 +141,10 @@
   "champions_type_chart.json": 183,
   "cm_expansions.csv": 798,
   "japanese_cards_database.csv": 1192,
-  "online_api_archetypes.csv": 31353,
-  "online_api_cards_TEF-DLR.csv": 210174,
-  "online_api_matchups_TEF-DLR.csv": 66465,
-  "online_api_tournaments.csv": 707,
+  "online_api_archetypes.csv": 31537,
+  "online_api_cards_TEF-DLR.csv": 215842,
+  "online_api_matchups_TEF-DLR.csv": 68319,
+  "online_api_tournaments.csv": 711,
   "opgg_champions_moves.json": 5486,
   "pokemon_go_liste.json": 1041,
   "pokemon_go_shiny.json": 1011,
@@ -152,7 +152,7 @@
   "prizepack_official_images.csv": 266,
   "showdown_neue_karten.json": 498
  },
- "generated": "2026-12-31 09:34 UTC",
+ "generated": "2027-01-01 09:34 UTC",
  "jp_set_rows": {
   "HSP": 9,
   "M4": 83,

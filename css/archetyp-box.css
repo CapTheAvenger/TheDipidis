@@ -516,11 +516,21 @@
 .abx-fenster-druck .abx-vt-bild .ks-bild { width: 100%; border-radius: 4px; outline: none; }
 .abx-vt-preis { display: inline-block; padding: 4px 0; color: var(--brand); font-weight: 700; text-decoration: none; }
 .abx-vt-preis:hover { text-decoration: underline; }
-.ks-gross { position: fixed; inset: 0; z-index: 2147483000; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgba(0, 0, 0, 0.8); cursor: zoom-out; outline: none; }
+.ks-gross { position: fixed; inset: 0; overscroll-behavior: contain; z-index: 2147483000; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgba(0, 0, 0, 0.8); cursor: zoom-out; outline: none; }
 .ks-gross .ks-karte { width: min(420px, 92vw, 62vh); }
 .ks-gross .ks-bild { border-radius: 4.5% / 3.2%; }
 /* FE-156: einpacken aus dem Sammlungsfenster */
-.abx-vt.is-sammlung .abx-tausch-zelle { flex-wrap: wrap; max-width: 92px; }
+/* Am Handy steht jede Fassung in zwei Zeilen: Bild, Name und Preis oben, darunter die Zähler und Knöpfe */
+@media (max-width: 520px) {
+    .abx-vt, .abx-vt.is-sammlung { grid-template-columns: auto minmax(0, 1fr); gap: 4px 10px; }
+    .abx-vt-k:first-child { display: none; }
+    .abx-vt-name { grid-column: 1 / -1; padding-top: 8px; border-top: 1px solid var(--line); }
+    .abx-vt-name small { display: inline; margin-left: 8px; }
+    .abx-vt-name.is-alt small { display: block; margin-left: 0; }
+    .abx-vt .abx-tausch-zelle { justify-content: flex-start; flex-wrap: wrap; }
+}
 .abx-bw-zeile { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 8px; align-items: center; padding: 8px 0; border-top: 1px solid var(--line); }
+.abx-vt.is-sammlung .abx-tausch-zelle { justify-content: flex-start; }
+.abx-bw-zeile .abx-z { justify-self: start; }
 .abx-bw-n { min-width: 1.6em; text-align: center; font-size: 16px; }
 .abx-bw-los { min-height: 36px; padding: 6px 12px; }

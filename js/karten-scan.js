@@ -109,21 +109,26 @@
         const wahl = document.createElement('input'); wahl.type = 'file'; wahl.accept = 'image/*'; wahl.setAttribute('capture', 'environment');
         wahl.onchange = () => {
             const l = new FileReader();
-            l.onload = async () => { try { const e = finde((await P.lies({ bild: String(l.result).split(',')[1] })).texte, v); if (e) zeige(e.karte); else melde(T.nichts()); } catch (_) { melde(T.nichts()); } };
+            l.onload = async () => { try { if (!bereit()) { melde(T.laedt()); return; } const e = finde((await P.lies({ bild: String(l.result).split(',')[1] })).texte, v); if (e) zeige(e.karte); else melde(T.nichts()); } catch (_) { melde(T.nichts()); } };
             if (wahl.files[0]) l.readAsDataURL(wahl.files[0]);
         };
         wahl.click();
     }
-    async function scanne() {
-        if (laeuft) return; // Doppeltipp
-        // Zuerst sind nur die Standard-Karten da, der Rest lädt nach: dann neu aufbauen
+    /** Verzeichnis der geladenen Karten. Zuerst sind nur die Standard-Karten da, der Rest lädt nach: dann neu aufbauen. */
+    function bereit() {
         if (!v || vonListe !== window.allCardsDatabase || vonAnzahl !== (vonListe || []).length) { vonListe = window.allCardsDatabase; vonAnzahl = (vonListe || []).length; v = verzeichnis(vonListe); }
-        if (!v.jeDruck.size) { v = null; melde(T.laedt()); return; }
+        if (!v.jeDruck.size) v = null;
+        return v;
+    }
+    /** vomWidget: die Kamera geht sofort auf, auch wenn die Karten noch laden; gelesen wird, sobald sie da sind. */
+    async function scanne(vomWidget) {
+        if (laeuft) return; // Doppeltipp
+        if (!bereit() && !vomWidget) { melde(T.laedt()); return; }
         aus();
         laeuft = true;
         let letzte = '', fertig = false;
         hoerer = [await P.addListener('texte', async (e) => {
-            const f = !fertig && finde(e.texte, v);
+            const f = !fertig && bereit() && finde(e.texte, v);
             if (!f) return;
             const id = f.karte.set + ' ' + f.karte.number;
             if (!f.sicher && letzte !== id) { letzte = id; return; }
@@ -137,10 +142,18 @@
         if (!feld || document.getElementById('kartenScanKnopf')) return;
         const b = document.createElement('button');
         b.type = 'button'; b.id = 'kartenScanKnopf'; b.className = 'cards-filters-toggle'; b.style.display = 'block'; b.textContent = '📷 ' + T.knopf();
-        b.addEventListener('click', scanne);
+        b.addEventListener('click', () => scanne());
         feld.parentElement.insertAdjacentElement('afterend', b);
         document.addEventListener('languageChanged', () => { b.textContent = '📷 ' + T.knopf(); });
     };
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', einbauen); else einbauen();
+    // FE-157: das Widget „Karte scannen“ öffnet die App mit diesem Merker (js/app-bruecke.js). Er gilt eine Minute und einmal.
+    function vomWidget() {
+        let wann = 0;
+        try { wann = +sessionStorage.getItem('karten-scan-start') || 0; sessionStorage.removeItem('karten-scan-start'); } catch (_) { /* ohne Speicher */ }
+        if (wann && Date.now() - wann < 60000) scanne(true);
+    }
+    window.addEventListener('dipidis-scan', vomWidget);
+    if (document.readyState === 'complete') vomWidget(); else window.addEventListener('load', vomWidget);
     window.KartenScan = Object.assign({ scanne }, API);
 })();

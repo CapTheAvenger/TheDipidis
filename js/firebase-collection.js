@@ -6705,7 +6705,6 @@ function updateTradelistUI(searchFilter = '', setFilter = '') {
   let totalValue = 0;
   let totalMinValue = 0;
 
-  let _tauschPreisFehlt = false;
   window.userTradelist.forEach(cardId => {
     const [cardName, cardSet, cardNumber] = cardId.split('|');
     // FE-103: ein vierter Teil ist die Variante (reverse, reverse-masterball, …).
@@ -6751,7 +6750,6 @@ function updateTradelistUI(searchFilter = '', setFilter = '') {
         varianteText = (AB && typeof AB.variantenName === 'function') ? AB.variantenName(variante, getLang() === 'de') : variante;
         const vp = _tauschVariantenPreis(card, cardSet, cardNumber, variante);
         price = vp == null ? 0 : vp;
-        if (!(AB && typeof AB.variantenPreis === 'function' && AB.variantenPreis(cardSet, cardNumber, variante) != null)) _tauschPreisFehlt = true;
       }
       const priceDisplay = (!isNaN(price) && price > 0) ? `${price.toFixed(2).replace('.', ',')} \u20ac` : 'N/A';
       if (!isNaN(price) && price > 0) totalValue += price * tradeCount;
@@ -6822,9 +6820,11 @@ function updateTradelistUI(searchFilter = '', setFilter = '') {
   } else {
     tradelistGrid.innerHTML = getEmptyStateBoxHtml({ title: t('leer.tradelistTitle'), description: t('leer.tradelistDesc'), icon: 'pokeball' });
   }
-  if (_tauschPreisFehlt && !updateTradelistUI._nachgeladen) {
-    updateTradelistUI._nachgeladen = true;
-    setTimeout(() => updateTradelistUI(searchFilter, setFilter), 1500);
+  // Preise und Links je Fassung liegen in je einer Datei je Set: holen, dann einmal neu zeichnen
+  const AB = window.ArchetypBox;
+  if (AB && typeof AB.variantenLaden === 'function') {
+    AB.variantenLaden([...window.userTradelist].map(id => (window.KartenStempel ? window.KartenStempel.teile(id).set : id.split('|')[1] || '').toUpperCase()))
+      .then(neu => { if (neu) filterTradelist(); }).catch(e => console.warn('[Tauschliste] Fassungen', e && e.message));
   }
 }
 

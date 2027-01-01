@@ -4166,6 +4166,15 @@
         if (daten === undefined) return undefined;
         return daten[String(nummer || '').replace(/^0+(?=\w)/, '').toUpperCase()] || null;
     }
+    /** Alle Fassungen dieser Sets holen; true, wenn etwas Neues dazukam. Die Tauschliste zeichnet danach EINMAL neu. */
+    async function variantenLaden(sets) {
+        let neu = false;
+        if (!variantenIndex) { variantenIndexLaeuft = true; variantenIndex = ((await jsonHolen('kartenvarianten/_index.json')) || {}).sets || {}; neu = true; }
+        await Promise.all(Array.from(new Set(sets)).filter(function (s) { return s in variantenIndex && variantenCache[s] === undefined; }).map(async function (s) {
+            variantenCache[s] = (await jsonHolen('kartenvarianten/' + s + '.json')) || {}; neu = true;
+        }));
+        return neu;
+    }
     /*
      * FE-95 (Hausi 16.12.2026, DRI 20 mit Play!-Stempel): der Play! Pokémon
      * Stempel ist in der Kartendatenbank eine EIGENE Karte (Prize-Pack-Kachel)
@@ -5770,10 +5779,13 @@
             const z = (d || []).find(function (x) { return x[0] === key; });
             return z ? z[1] : null;
         },
+        variantenLaden: variantenLaden,
         variantenProdukt: function (set, number, key) {
             const d = variantenVon(set, number) || [];
             const z = d.find(function (x) { return key && key !== 'n' ? x[0] === key : x[0] === 'normal' || x[0] === 'holo'; });
-            return (z && z[2] && z[2].cm) || null;
+            // 30th Celebration: jeder Druck trägt den Stempel, die einzige Fassung ist die Grundfassung
+            const x = z || (d.length === 1 && (!key || key === 'n') ? d[0] : null);
+            return (x && x[2] && x[2].cm) || null;
         },
         _fGross: fassungGross, _fBoxWahl: boxWahlOeffnen, _fBoxMenge: boxMenge, _fBoxPacken: boxPacken, _fBoxZu: boxWahlSchliessen,
         _fAktion: fensterAktion,

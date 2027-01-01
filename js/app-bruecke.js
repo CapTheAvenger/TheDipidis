@@ -101,7 +101,9 @@
         if (Object.keys(mit).length) q.set('u', b64(new TextEncoder().encode(JSON.stringify(mit))));
         const link = SCHEMA[wohin] + '://open?' + q;
         let offen = false;
-        try { offen = (await P.AppLauncher.canOpenUrl({ url: link })).value && (await P.AppLauncher.openUrl({ url: link })).completed; } catch (_) { offen = false; }
+        // Gleich öffnen statt erst fragen: fehlt die andere App, meldet openUrl das selbst (completed: false), die Vorabfrage
+        // (canOpenUrl) verneint auf dem iPhone auch bei installierter App, wenn das Schema dort nicht eingetragen ist (UI-183)
+        try { offen = (await P.AppLauncher.openUrl({ url: link })).completed === true; } catch (_) { offen = false; }
         if (offen) { for (const k of Object.keys(mit)) localStorage.removeItem(k); } else location.href = u.href;
     }
     /** true: die Brücke übernimmt den Aufruf. */
@@ -202,6 +204,8 @@
         let neu;
         try { neu = new URL(p, location.origin); } catch (_) { return; }
         if (!p.startsWith('/') || neu.origin !== location.origin) return; // nie auf eine fremde Seite
+        // Widget „Karte scannen“ (FE-157): js/karten-scan.js holt sich den Merker, sobald es geladen ist
+        if (q.get('scan') === '1') { try { sessionStorage.setItem('karten-scan-start', String(Date.now())); } catch (_) { /* ohne Speicher */ } setTimeout(() => window.dispatchEvent(new Event('dipidis-scan')), 0); }
         const mit = {};
         try {
             const d = JSON.parse(new TextDecoder().decode(vonB64(q.get('u') || '')) || '{}');
@@ -241,7 +245,7 @@
     const wach = (an) => { if (P.KeepAwake) leise(an ? P.KeepAwake.keepAwake() : P.KeepAwake.allowSleep()); };
     document.addEventListener('visibilitychange', () => { if (!document.hidden && P.LocalNotifications) leise(P.LocalNotifications.removeAllDeliveredNotifications()); });
 
-    window.DipidisApp = { app: APP, ziel, wechsle, googleAnmelden, erlaubnis, melde, wach, kommtAn };
+    window.DipidisApp = { app: APP, ziel, oeffne: (adresse) => oeffne(adresse, false), wechsle, googleAnmelden, erlaubnis, melde, wach, kommtAn };
     const da = () => { if (P.SplashScreen) leise(P.SplashScreen.hide()); };
     if (document.readyState === 'complete') da(); else window.addEventListener('load', da);
 })();

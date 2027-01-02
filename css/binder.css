@@ -6,7 +6,7 @@
 @font-face { font-family: 'Figtree'; font-weight: 600; font-display: swap; src: url(fonts/figtree-latin-600-normal.woff2) format('woff2'); }
 @property --e { syntax: '<color>'; inherits: true; initial-value: #8a5a78; }
 .bb, .bb-d { --bb-ink: #f4eef1; --bb-leise: #a99ca4; --bb-gold: #d9b878; color-scheme: dark; color: var(--bb-ink); font: 400 16px/1.45 Figtree, system-ui, sans-serif; }
-.bb { position: fixed; inset: 0; z-index: 900; display: flex; flex-direction: column; background: radial-gradient(ellipse 90% 55% at 50% 48%, color-mix(in srgb, var(--e) 30%, #120d11), #0d0a0d 75%); transition: --e .8s; overflow: clip; overscroll-behavior: none; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+.bb { position: fixed; inset: 0; z-index: 9000; display: flex; flex-direction: column; background: radial-gradient(ellipse 90% 55% at 50% 48%, color-mix(in srgb, var(--e) 30%, #120d11), #0d0a0d 75%); transition: --e .8s; overflow: clip; overscroll-behavior: none; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
 .bb *, .bb-d * { box-sizing: border-box; min-width: 0; }
 .bb [hidden], .bb-d [hidden] { display: none !important; }
 .bb-band { padding-left: max(3vw, 12px, env(safe-area-inset-left, 0px)); padding-right: max(3vw, 12px, env(safe-area-inset-right, 0px)); }

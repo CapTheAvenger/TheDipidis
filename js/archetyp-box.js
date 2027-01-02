@@ -4556,14 +4556,29 @@
         });
         return aus;
     }
-    /** Stellen aus boxStellen leeren (richtung -1) oder wieder füllen (1). */
-    function boxenAendern(stellen, richtung) {
+    /**
+     * Die Boxen, wie sie nach dem Leeren (richtung -1) oder Zurücklegen (1) der Stellen aussehen: [{box, ref, daten}]. Geschrieben
+     * wird nichts; js/tausch.js legt ref und daten in denselben Schreibvorgang wie die Sammlung und ruft danach boxenUebernehmen.
+     */
+    function boxenBerechnen(stellen, richtung) {
+        const neu = new Map(), col = sammlung();
         stellen.forEach(function (s) {
-            const box = boxVon(s.boxId), roh = box && (box.karten || []).find(function (k) { return k.id === s.kartenId; });
+            const box = neu.get(s.boxId) || boxVon(s.boxId), roh = box && (box.karten || []).find(function (k) { return k.id === s.kartenId; });
             if (!roh) return;
             const liste = fensterListe(normiert(roh)), j = liste.findIndex(function (x) { return x.id === s.druckId; });
-            if (j >= 0) { const neu = druckeSetzen(box, s.kartenId, druckVariante(liste, j, s.key, richtung * s.n)); neu.id = box.id; schreiben(neu); }
+            if (j < 0) return;
+            const b = druckeSetzen(box, s.kartenId, druckVariante(liste, j, s.key, richtung * s.n)); b.id = box.id; neu.set(s.boxId, b);
         });
+        return Array.from(neu.values()).map(function (b) { const daten = JSON.parse(JSON.stringify(b)); delete daten.id; return { box: b, ref: col.doc(b.id), daten: daten }; });
+    }
+    function boxenUebernehmen(liste) {
+        liste.forEach(function (x) {
+            const b = x.box;
+            if (istRotSpielbox(b)) autoBoxRot = b; else if (istLegalSpielbox(b)) autoBoxLegal = b; else if (istAutoSpielbox(b)) autoBox = b;
+            else boxen = boxen.map(function (y) { return y.id === b.id ? b : y; });
+        });
+        boxenStand++;
+        spiegelSchreiben();
     }
     /** Auswahl der Fassungen eines Prints für js/tausch.js: [{key, name}], Grundfassung zuerst. */
     function fassungsWahl(id) {
@@ -5824,7 +5839,7 @@
         variantenName: variantenName,
         variantenPreis: function (set, number, key) { const z = fassungVon(set, number, key); return z ? z[1] : null; },
         variantenLaden: variantenLaden,
-        bestandOrt: bestandOrt, boxStellen: boxStellen, boxenAendern: boxenAendern, fassungen: fassungsWahl,
+        bestandOrt: bestandOrt, boxStellen: boxStellen, boxenBerechnen: boxenBerechnen, boxenUebernehmen: boxenUebernehmen, fassungen: fassungsWahl,
         variantenProdukt: function (set, number, key) { const z = fassungVon(set, number, key); return (z && z[2] && z[2].cm) || null; },
         _fGross: fassungGross, _fBoxWahl: boxWahlOeffnen, _fBoxMenge: boxMenge, _fBoxPacken: boxPacken, _fBoxZu: boxWahlSchliessen,
         _fAktion: fensterAktion,

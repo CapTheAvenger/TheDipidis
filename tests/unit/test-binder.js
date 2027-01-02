@@ -3,7 +3,7 @@
 const { test } = require('node:test'), assert = require('node:assert/strict'), fs = require('fs'), path = require('path');
 const W = path.join(__dirname, '../..'), lies = (f) => fs.readFileSync(path.join(W, f), 'utf8');
 const B = require(path.join(W, 'js/binder-buch.js')), D = require(path.join(W, 'js/binder.js'));
-const k = (id, e, p, c = 1) => ({ id, n: id, s: 'AAA', nr: '1', v: '', c, p, e, b: 'https://x.test/' + id + '.png', cm: '', st: null });
+const k = (id, e, p, c = 1) => ({ id, n: id, s: 'AAA', nr: '1', v: '', c, p, e, b: 'https://images.pokemontcg.io/' + id + '.png', cm: '', st: null });
 const ids = (seiten) => seiten.map((s) => s.map((x) => x && x.id));
 const auto = (dazu) => B.einstellung(Object.assign({ c: 2, r: 1 }, dazu));
 
@@ -61,4 +61,13 @@ test('das geteilte Dokument passt zu den Regeln der geteilten Decks', () => {
     const regel = /match \/shared_decks[\s\S]*?hasOnly\(\[([^\]]+)\]/.exec(lies('firestore.rules'))[1].match(/'(\w+)'/g).map((x) => x.slice(1, -1));
     const block = /s\.set\(link, \{([^\n]*)\}\);/.exec(lies('js/binder.js'))[1], felder = [...block.matchAll(/(?:^|, )\s*(\w+):/g)].map((m) => m[1]);
     assert.deepEqual(felder.filter((f) => !regel.includes(f)), []); assert.ok(felder.length >= 4);
+});
+test('fremde Farbe oder fremdes Element wie „constructor“ bleibt ohne Wirkung, ohne „Preise zeigen“ geht kein Preis hinaus', () => {
+    assert.equal(B.einstellung({ farbe: 'constructor' }).farbe, 'Beere');
+    assert.equal(B.seitenBauen([k('a', 'constructor', 1)], auto()).flat().length, 1);
+    assert.equal(D.entpacke(D.packe(Object.assign(auto({ preise: false }), { name: 'X' }), [k('a', 'Fire', 7)], '2027-01-02')).karten[0].p, null);
+    assert.equal(D.entpacke(JSON.stringify({ v: 1, name: 'x', k: [['a', 'S', '1', '', 1, 1, 'Fire', 'https://boese.test/zaehler.png', '', 0]] })).karten[0].b, '', 'Bilder nur von bekannten Servern');
+});
+test('jede Karte steht im Plan einmal, auch wenn Doppelte einzeln liegen', () => {
+    assert.deepEqual(B.planAus(B.seitenBauen([k('a', 'Fire', 1, 3)], auto({ einzeln: true })), 2), ['a']);
 });

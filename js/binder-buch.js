@@ -6,12 +6,13 @@
  */
 (function () {
     'use strict';
-    const E = { Grass: ['Pflanze', 'Grass', '#4fa86a'], Fire: ['Feuer', 'Fire', '#d9583a'], Water: ['Wasser', 'Water', '#3f8fd2'], Lightning: ['Elektro', 'Lightning', '#e0b02e'],
+    // Ohne Prototyp: „constructor“ aus einem fremden Link ist weder Element noch Farbe
+    const E = Object.assign(Object.create(null), { Grass: ['Pflanze', 'Grass', '#4fa86a'], Fire: ['Feuer', 'Fire', '#d9583a'], Water: ['Wasser', 'Water', '#3f8fd2'], Lightning: ['Elektro', 'Lightning', '#e0b02e'],
         Psychic: ['Psycho', 'Psychic', '#a86bc4'], Fighting: ['Kampf', 'Fighting', '#b5703c'], Darkness: ['Finsternis', 'Darkness', '#56788a'], Metal: ['Metall', 'Metal', '#9aa4ad'],
         Dragon: ['Drache', 'Dragon', '#b59a3c'], Fairy: ['Fee', 'Fairy', '#d977a8'], Colorless: ['Farblos', 'Colorless', '#c9c1b4'], Trainer: ['Trainer', 'Trainer', '#7f8fc9'],
-        Energy: ['Energie', 'Energy', '#cfae5c'], '': ['Weitere', 'Other', '#8a5a78'] };
+        Energy: ['Energie', 'Energy', '#cfae5c'], '': ['Weitere', 'Other', '#8a5a78'] });
     const REIHE = Object.keys(E);
-    const FARBEN = { Beere: ['#3a142c', 'Berry'], 'Tannengrün': ['#0f3324', 'Fir green'], Nachtblau: ['#131f45', 'Night blue'], Schwarz: ['#1b1a1d', 'Black'], Bordeaux: ['#4a0f1b', 'Bordeaux'], Petrol: ['#0b363f', 'Petrol'], Cognac: ['#5f3115', 'Cognac'] };
+    const FARBEN = Object.assign(Object.create(null), { Beere: ['#3a142c', 'Berry'], 'Tannengrün': ['#0f3324', 'Fir green'], Nachtblau: ['#131f45', 'Night blue'], Schwarz: ['#1b1a1d', 'Black'], Bordeaux: ['#4a0f1b', 'Bordeaux'], Petrol: ['#0b363f', 'Petrol'], Cognac: ['#5f3115', 'Cognac'] });
     const MAX_FACH = 6, NX = 44, NY = 10;
     const gr = (x, a, b) => Math.min(b, Math.max(a, x)), weich = (x) => x * x * (3 - 2 * x);
     const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => '&#' + c.charCodeAt(0) + ';');
@@ -104,11 +105,11 @@
         function holeBilder(f) {
             const l = Array.isArray(F[f]) ? F[f].filter((k) => k && k.b && !bild.has(k.b)) : [];
             if (!l.length) return;
-            const neu = [...new Set(l.map((k) => k.b))], fuer = F;
+            const neu = [...new Set(l.map((k) => k.b))];
             neu.forEach((b) => bild.set(b, null));
             Promise.all(neu.map(async (b) => { bild.set(b, await ladeBild(klein(b)) || false); })).then(() => {
-                if (geschlossen || F !== fuer) return;
-                const fertig = () => { if (geschlossen || F !== fuer) return; if (dreht) { setTimeout(fertig, 120); return; } wirf(f); bild1(); };
+                // Inzwischen können die Fächer anders liegen: jede Seite neu malen, auf der eins dieser Bilder steht
+                const fertig = () => { if (geschlossen) return; if (dreht) { setTimeout(fertig, 120); return; } const da = new Set(neu); F.forEach((s, i) => { if (Array.isArray(s) && s.some((k) => k && da.has(k.b))) wirf(i); }); bild1(); };
                 fertig();
             });
             while (bild.size > 260) bild.delete(bild.keys().next().value);
@@ -251,13 +252,13 @@ else{bool v=gl_FrontFacing;c=v?texture(V,t):texture(H,vec2(1.-t.x,t.y));float n=
                 const l = ox + (zwei && f % 2 ? -M.w : 0), s = F[f]; const kn = (a, y, w, h, at, t) => Ta.push(`<button type="button" ${at} aria-label="${esc(t)}" style="left:${l + a}px;top:${M.y + y}px;width:${w}px;height:${h}px"></button>`);
                 if (s === 'deckel' || s === 'ruecken') kn(0, 0, M.w, M.h, 'class="bb-deck" data-auf', s === 'deckel' ? L('Binder öffnen', 'Open binder') : L('Zurückblättern', 'Previous page'));
                 else if (s === 'inhalt') inhalt().forEach(([e, y, h]) => kn(12, y, M.w - 24, h - 4, `data-s="${Math.min(...vomElement(e).map((k) => ort[k.i][0])) + 1}"`, eName(e)));
-                else if (Array.isArray(s)) for (let b = 0; b < n; b++) { const k = s[b], platz = (f - 2) * n + b, [a, y] = fach(b); if (zieh && f - 2 < seiten.length) kn(a, y, M.k, M.kh + M.cap, `class="bb-ziel" data-p="${platz}"`, L(`Hierhin, Fach ${b + 1}`, `Here, slot ${b + 1}`)); else if (k) kn(a, y, M.k, M.kh + M.cap, `data-i="${k.i}" data-platz="${platz}"`, `${k.n}, ${k.s} ${k.nr}, ${eur(k.p)}`); }
+                else if (Array.isArray(s)) for (let b = 0; b < n; b++) { const k = s[b], platz = (f - 2) * n + b, [a, y] = fach(b); if (zieh && f - 2 < seiten.length) kn(a, y, M.k, M.kh + M.cap, `class="bb-ziel" data-p="${platz}"`, L(`Hierhin, Fach ${b + 1}`, `Here, slot ${b + 1}`)); else if (k) kn(a, y, M.k, M.kh + M.cap, `data-i="${k.i}" data-platz="${platz}"`, `${k.n}, ${k.s} ${k.nr}${S.preise ? ', ' + eur(k.p) : ''}`); }
             }
             $('.bb-tasten').innerHTML = Ta.join('');
             const es = [...new Set(sn.flatMap((f) => F[f].filter(Boolean).map((k) => k.e)))], N = seiten.length; W.style.setProperty('--e', es.length ? eFarbe(es[0]) : '#8a5a78');
             const z = sn.map((f) => f - 1).filter((i) => i <= N), menge = K.reduce((s, k) => s + k.c, 0);
             titel.firstChild.textContent = es.length && es.length < 3 ? es.map(eName).join(L(' und ', ' and ')) : o.name;
-            titel.lastChild.textContent = treffer ? trefferText() : z.length ? L(`Seite ${z.join(' und ')} von ${N}`, `Page ${z.join(' and ')} of ${N}`) : K.length ? L(`${menge} Karten`, `${menge} cards`) : L('Noch keine Karten', 'No cards yet');
+            titel.lastChild.textContent = treffer ? trefferText() : z.length ? L(`Seite ${z.join(' und ')} von ${N}`, `Page ${z.join(' and ')} of ${N}`) : K.length ? L(`${menge} ${menge === 1 ? 'Karte' : 'Karten'}`, `${menge} ${menge === 1 ? 'card' : 'cards'}`) : L('Noch keine Karten', 'No cards yet');
             // Bis 20 Seiten ein Strich je Seite, darüber ein Regler: so viele Striche träfe niemand
             weg.innerHTML = N > 20 ? `<input type="range" min="1" max="${N}" value="${z[0] || 1}" aria-label="${L('Seite', 'Page')}">`
                 : seiten.map((s, i) => `<button type="button" data-s="${i + 2}" style="--f:${eFarbe((s.find(Boolean) || {}).e)}"${z.includes(i + 1) ? ' class="bb-an"' : ''} aria-label="${L('Seite', 'Page')} ${i + 1}"></button>`).join('');
@@ -283,8 +284,10 @@ else{bool v=gl_FrontFacing;c=v?texture(V,t):texture(H,vec2(1.-t.x,t.y));float n=
         weg.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) gehe(zuPos(+b.dataset.s)); });
         weg.addEventListener('change', (e) => gehe(zuPos(+e.target.value + 1)));
         bb('vor').onclick = () => gehe(pos + 1); bb('zur').onclick = () => gehe(pos - 1);
-        const taste = (e) => { if (e.target.matches('input,textarea') || d.open || !W.isConnected || (document.activeElement && document.activeElement.closest('.modal-overlay,.abx-dialog,.ks-gross'))) return; if (e.key === 'ArrowRight') gehe(pos + 1); if (e.key === 'ArrowLeft') gehe(pos - 1); if (e.key === 'Escape') { if (zieh) ziehEnde(); else if (o.schliessen) zu(); } };
+        const taste = (e) => { if (e.target.matches('input,textarea') || document.querySelector('dialog[open]') || !W.isConnected || (document.activeElement && document.activeElement.closest('.modal-overlay,.abx-dialog,.ks-gross'))) return; if (e.key === 'ArrowRight') gehe(pos + 1); if (e.key === 'ArrowLeft') gehe(pos - 1); if (e.key === 'Escape') { if (zieh) ziehEnde(); else if (o.schliessen) zu(); } };
         document.addEventListener('keydown', taste);
+        // „Zurück“ im Browser schließt das Buch, statt darunter die Seite zu wechseln
+        const fort = () => { if (o.schliessen) zu(); }; window.addEventListener('popstate', fort);
 
         /* ---------- Suche ---------- */
         let uhr; const frisch = () => { vergiss(); zeige(); };
@@ -302,7 +305,7 @@ else{bool v=gl_FrontFacing;c=v?texture(V,t):texture(H,vec2(1.-t.x,t.y));float n=
         function karte(i, platz) {
             const k = K[i], st = k.st ? `<img class="ks-st" alt="" src="${esc(k.st.src)}" style="left:${k.st.x * 100}%;top:${k.st.y * 100}%;width:${k.st.w * 100}%">` : '';
             auf(`<div class="bb-gross" style="--f:${eFarbe(k.e)}"><div>${k.b ? `<img alt="${esc(k.n)}" draggable="false" referrerpolicy="no-referrer" src="${esc(k.b)}">` : ''}${st}</div></div><h2>${esc(k.n)}</h2><p>${esc(k.s)} ${esc(k.nr)}${k.v ? ', ' + esc(k.v) : ''}<br>`
-                + `${k.p == null ? L('Preis offen', 'Price open') : k.cm ? `<a href="${esc(k.cm)}" target="_blank" rel="noopener noreferrer">${eur(k.p)} ↗</a>` : eur(k.p)}${k.c > 1 ? ', ' + k.c + L('× vorhanden', '× available') : ''}</p><div class="bb-ort">${wo(i)}</div><div class="bb-zu">`
+                + `${!S.preise ? '' : k.p == null ? L('Preis offen', 'Price open') : k.cm ? `<a href="${esc(k.cm)}" target="_blank" rel="noopener noreferrer">${eur(k.p)} ↗</a>` : eur(k.p)}${k.c > 1 ? ', ' + k.c + L('× vorhanden', '× available') : ''}</p><div class="bb-ort">${wo(i)}</div><div class="bb-zu">`
                 + (gast ? `<button type="button" class="bb-voll" data-w="${i}">${will.has(i) ? L('Aus der Auswahl nehmen', 'Remove from selection') : L('Will ich haben', 'I want this')}</button>`
                     : `<button type="button" class="bb-voll" data-zieh="${i},${platz}">${L('Verschieben', 'Move')}</button><button type="button" class="bb-zart" data-raus="${i}">${L('Aus dem Binder nehmen', 'Take out')}</button>`)
                 + `<button type="button" class="bb-zart" data-zu>${L('Schließen', 'Close')}</button></div>`, 'bb-karte');
@@ -312,8 +315,8 @@ else{bool v=gl_FrontFacing;c=v?texture(V,t):texture(H,vec2(1.-t.x,t.y));float n=
         }
         const gewaehlt = () => [...will].map((i) => K[i]).filter((k) => ort[k.i]).sort((a, b) => ort[a.i][0] - ort[b.i][0] || ort[a.i][1] - ort[b.i][1]);
         function liste(angekommen) {
-            const l = gewaehlt(), text = () => L('Aus dem Binder ', 'From the binder ') + `„${o.name}“:\n` + l.map((k) => `${k.n} (${k.s} ${k.nr}${k.v ? ', ' + k.v : ''}), ${eur(k.p)}: ${wo(k.i)}`).join('\n');
-            auf(`<h2>${angekommen ? L('Diese Karten wurden ausgesucht', 'These cards were picked') : L('Diese Karten möchte ich', 'I want these cards')}</h2><p>${L('Zusammen', 'Total')} ${eur(l.reduce((s, k) => s + (k.p || 0), 0))}</p><ul>${l.map((k) => `<li>${esc(k.n)}${k.v ? ', ' + esc(k.v) : ''}, ${eur(k.p)}<small>${wo(k.i)}</small></li>`).join('')}</ul>`
+            const l = gewaehlt(), preis = (k) => (S.preise ? ', ' + eur(k.p) : ''), text = () => L('Aus dem Binder ', 'From the binder ') + `„${o.name}“:\n` + l.map((k) => `${k.n} (${k.s} ${k.nr}${k.v ? ', ' + k.v : ''})${preis(k)}: ${wo(k.i)}`).join('\n');
+            auf(`<h2>${angekommen ? L('Diese Karten wurden ausgesucht', 'These cards were picked') : L('Diese Karten möchte ich', 'I want these cards')}</h2>${S.preise ? `<p>${L('Zusammen', 'Total')} ${eur(l.reduce((s, k) => s + (k.p || 0), 0))}</p>` : ''}<ul>${l.map((k) => `<li>${esc(k.n)}${k.v ? ', ' + esc(k.v) : ''}${preis(k)}<small>${wo(k.i)}</small></li>`).join('')}</ul>`
                 + `<div class="bb-zu">${o.auswahlTeilen && !angekommen ? `<button type="button" class="bb-voll" data-senden>${L('Auswahl zurückschicken', 'Send selection back')}</button>` : ''}<button type="button" class="bb-zart" data-kopie>${L('Liste kopieren', 'Copy list')}</button>${angekommen ? '' : `<button type="button" class="bb-zart" data-leer>${L('Leeren', 'Clear')}</button>`}<button type="button" class="bb-zart" data-zu>${L('Schließen', 'Close')}</button></div>`);
             d.querySelector('[data-kopie]').onclick = async (e) => { try { await navigator.clipboard.writeText(text()); e.target.textContent = L('Kopiert', 'Copied'); } catch (_) { e.target.textContent = L('Kopieren ging nicht', 'Copy failed'); } };
             const s = d.querySelector('[data-senden]'); if (s) s.onclick = () => o.auswahlTeilen(l.map((k) => k.i), text(), (t) => { s.textContent = t; });
@@ -363,7 +366,7 @@ else{bool v=gl_FrontFacing;c=v?texture(V,t):texture(H,vec2(1.-t.x,t.y));float n=
 
         let waechter = null;
         function zu() {
-            if (geschlossen) return; geschlossen = true; document.removeEventListener('keydown', taste); if (waechter) waechter.disconnect(); vergiss(); if (ak) ak.close().catch(() => {});
+            if (geschlossen) return; geschlossen = true; document.removeEventListener('keydown', taste); window.removeEventListener('popstate', fort); if (waechter) waechter.disconnect(); vergiss(); if (ak) ak.close().catch(() => {});
             if (gl) { const e = gl.getExtension('WEBGL_lose_context'); if (e) e.loseContext(); } W.remove(); if (o.schliessen) o.schliessen();
         }
         const stempelLaden = () => Promise.all([...new Set(K.filter((k) => k.st).map((k) => k.st.src))].filter((s) => !stempelBild.has(s)).map(async (s) => stempelBild.set(s, await ladeBild(s))));

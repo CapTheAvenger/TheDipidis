@@ -537,9 +537,9 @@
 
 /* FE-161, FE-162: markieren und abschließen in Tausch- und Wunschliste (js/tausch.js) */
 .tz-zeile { display: flex; align-items: center; justify-content: center; gap: 4px; margin-top: 6px; min-height: 40px; }
-.tz-zeile button { flex: 0 1 40px; min-width: 32px; padding: 0; height: 40px; border: 1px solid var(--line); border-radius: 20px; background: transparent; color: var(--ink-2); font-weight: 700; font-size: 16px; cursor: pointer; }
+.tz-zeile button { flex: 0 1 40px; min-width: 26px; padding: 0; height: 40px; border: 1px solid var(--line); border-radius: 20px; background: transparent; color: var(--ink-2); font-weight: 700; font-size: 16px; cursor: pointer; }
 .tz-zeile .tz-an { flex: 1 1 auto; font-size: 14px; padding: 0 8px; }
-.tz-zeile b { flex: 1 1 0; min-width: 0; text-align: center; font-size: 14px; white-space: nowrap; }
+.tz-zeile b { flex: 1 0 auto; min-width: 2.4em; padding: 0 2px; text-align: center; font-size: 14px; white-space: nowrap; }
 .tz-zeile button:disabled { opacity: .35; cursor: default; }
 .tz-zeile.tz-markiert { border-radius: 20px; background: var(--tint-ok); color: var(--tint-ok-ink); }
 .tz-zeile.tz-markiert button { border-color: var(--tint-ok-ink); color: var(--tint-ok-ink); }

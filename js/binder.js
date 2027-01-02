@@ -7,19 +7,19 @@
 (function () {
     'use strict';
     const MAX_TEILEN = 2500;
-    /** Was der geteilte Link zeigt, als eine Zeichenkette: nur der Binder, keine Kennung des Kontos. */
+    /** Was der geteilte Link zeigt, als eine Zeichenkette: nur der Binder, keine Kennung des Kontos, ohne „Preise zeigen“ keine Preise. */
     function packe(b, karten, stand) {
         const index = new Map(karten.map((k, i) => [k.id, i]));
         return JSON.stringify({ v: 1, name: b.name, farbe: b.farbe, c: b.c, r: b.r, einzeln: b.einzeln, neu: b.neu, preise: b.preise, ordnung: b.ordnung, stand,
             plan: b.ordnung === 'hand' ? (b.plan || []).map((id) => (index.has(id) ? index.get(id) : -1)) : [],
-            k: karten.map((k) => [k.n, k.s, k.nr, k.v || '', k.c, k.p == null ? null : k.p, k.e, k.b, k.cm || '', k.st ? [k.st.art, k.st.x, k.st.y, k.st.w] : 0]) });
+            k: karten.map((k) => [k.n, k.s, k.nr, k.v || '', k.c, k.p == null || !b.preise ? null : k.p, k.e, k.b, k.cm || '', k.st ? [k.st.art, k.st.x, k.st.y, k.st.w] : 0]) });
     }
     /** Gegenstück für die Gästeseite. Der Inhalt kann von jedem stammen: nur bekannte Felder, Zahlen als Zahlen, Bilder und Links nur https. */
     function entpacke(text) {
         let d; try { d = JSON.parse(text); } catch (_) { return null; }
         if (!d || d.v !== 1 || !Array.isArray(d.k)) return null;
         const t = (x, n) => String(x == null ? '' : x).slice(0, n), z = (x, a, b) => Math.min(b, Math.max(a, +x || 0));
-        const https = (u) => (/^https:\/\/[^\s"'<>]+$/.test(u || '') ? u : ''), cm = (u) => (/^https:\/\/www\.cardmarket\.com\/[^\s"'<>]+$/.test(u || '') ? u : '');
+        const https = (u) => (/^https:\/\/(limitlesstcg\.nyc3\.cdn\.digitaloceanspaces\.com|images\.pokemontcg\.io|(www\.)?pokemonproxies\.com|d1wx537rtdixyy\.cloudfront\.net|thedipidis\.app)\/[^\s"'<>]+$/.test(u || '') ? u : ''), cm = (u) => (/^https:\/\/www\.cardmarket\.com\/[^\s"'<>]+$/.test(u || '') ? u : '');
         const BILD = { play: 'images/stempel/play.webp', halloween: 'images/stempel/halloween.webp', flocke: 'images/stempel/flocke.svg' };
         const karten = d.k.slice(0, MAX_TEILEN).filter(Array.isArray).map((k, i) => ({ id: 'k' + i, n: t(k[0], 80), s: t(k[1], 12), nr: t(k[2], 12), v: t(k[3], 60), c: Math.round(z(k[4], 1, 999)),
             p: typeof k[5] === 'number' && k[5] >= 0 ? k[5] : null, e: t(k[6], 12), b: https(k[7]), cm: cm(k[8]),
@@ -33,7 +33,20 @@
         neue.forEach((k) => je.set(k.id, { id: k.id, n: k.n }));
         return [...je.values()];
     }
-    const API = { packe, entpacke, dazu, MAX_TEILEN };
+    /** Dieselbe Karte, egal ob sie aus der Kartendatenbank („…|PPS9JTG|97“) oder der Tauschliste kommt („…|JTG|97|stempel-play-pokemon“). */
+    function einheitlich(id) { const t = String(id || '').split('|'), m = /^PPS\d+([A-Z0-9]+)$/i.exec(t[1] || ''); return m ? [t[0], m[1].toUpperCase(), t[2], 'stempel-play-pokemon'].join('|') : t.join('|'); }
+    const gleich = (a, b) => einheitlich(a).split('|').slice(1).join('|') === einheitlich(b).split('|').slice(1).join('|');
+    /** Wo die Karten eines Tauschs in den Bindern stecken, höchstens in der Anzahl, die weggeht. */
+    function stellenIn(binder, liste) { return liste.flatMap((x) => binder.flatMap((b) => b.karten.filter((k) => gleich(k.id, x.id)).map((k) => ({ binder: b.id, name: b.name, id: k.id, fuer: x.id, n: Math.min(k.n, x.n) })))); }
+    /** Die Binder danach: richtung -1 nimmt heraus, 1 legt zurück. Die übergebenen Binder bleiben, wie sie sind. */
+    function gebucht(binder, stellen, richtung) {
+        return binder.filter((b) => stellen.some((x) => x.binder === b.id)).map((b) => {
+            const karten = b.karten.map((k) => Object.assign({}, k));
+            stellen.filter((x) => x.binder === b.id).forEach((x) => { const k = karten.find((y) => y.id === x.id), n = (k ? k.n : 0) + richtung * x.n; if (k) k.n = n; else if (n > 0) karten.push({ id: x.id, n }); });
+            return Object.assign({}, b, { karten: karten.filter((k) => k.n > 0) });
+        });
+    }
+    const API = { packe, entpacke, dazu, einheitlich, stellenIn, gebucht, MAX_TEILEN };
     if (typeof module === 'object' && module.exports) { module.exports = API; return; }
     window.BinderDaten = API;
     if (!document.getElementById('profile-binder')) return;     // Gästeseite: nur entpacken
@@ -75,7 +88,7 @@
     }
     function tauschliste() { const aus = []; (window.userTradelist || new Set()).forEach((id) => aus.push({ id, n: (window.userTradelistCounts && window.userTradelistCounts.get(id)) || 1 })); return aus; }
     function sammlung() {
-        const aus = [], nimm = (id, n) => { if (n > 0) aus.push({ id, n }); };
+        const aus = [], nimm = (id, n) => { if (n > 0) aus.push({ id: einheitlich(id), n }); };
         (window.userCollectionCounts || new Map()).forEach((n, id) => nimm(id, n));
         (window.userCollectionReverseCounts || new Map()).forEach((n, id) => nimm(id + '|reverse', n));
         (window.userCollectionVariantCounts || new Map()).forEach((v, id) => Object.keys(v || {}).forEach((k) => nimm(id + '|' + k, v[k])));
@@ -102,12 +115,13 @@
         if (!nutzer()) { ort.innerHTML = '<p class="color-grey">' + L('Melde dich an, dann liegen deine Binder in deinem Konto.', 'Sign in to keep your binders in your account.') + '</p>'; return; }
         const F = window.BinderBuch.FARBEN;
         ort.innerHTML = '<div class="binder-liste">' + binder.map((b) => '<div class="binder-eintrag"><button type="button" class="binder-deckel" data-auf="' + esc(b.id) + '" style="--c:' + esc(F[b.farbe] ? F[b.farbe][0] : /^#[0-9a-f]{6}$/i.test(b.farbe || '') ? b.farbe : F.Beere[0]) + '"><img src="images/binder/logo.webp" alt="" loading="lazy">'
-            + esc(b.name) + '<small>' + b.karten.reduce((s, k) => s + k.n, 0) + ' ' + L('Karten', 'cards') + '</small></button><button type="button" class="btn btn-outline" data-weg="' + esc(b.id) + '">' + L('Löschen', 'Delete') + '</button></div>').join('') + '</div>'
+            + esc(b.name) + '<small>' + b.karten.reduce((s, k) => s + k.n, 0) + ' ' + (b.karten.reduce((s, k) => s + k.n, 0) === 1 ? L('Karte', 'card') : L('Karten', 'cards')) + '</small></button><button type="button" class="btn btn-outline" data-weg="' + esc(b.id) + '">' + L('Löschen', 'Delete') + '</button></div>').join('') + '</div>'
             + (binder.length ? '' : '<p class="color-grey">' + L('Noch kein Binder. Leg einen an und füll ihn mit deiner Tauschliste oder Sammlung.', 'No binder yet. Create one and fill it from your trade list or collection.') + '</p>');
     }
     async function profilOeffnen() {
         zeichne();
-        try { await laden(); } catch (e) { console.error('[Binder] laden', e); melde(L('Deine Binder ließen sich nicht laden.', 'Your binders could not be loaded.'), 'error'); }
+        // Immer frisch: ein zweites Gerät kann inzwischen etwas geändert haben, und gespeichert wird der ganze Binder
+        try { await laden(true); } catch (e) { console.error('[Binder] laden', e); melde(L('Deine Binder ließen sich nicht laden.', 'Your binders could not be loaded.'), 'error'); }
         zeichne();
     }
     async function neuerBinder() {
@@ -128,6 +142,7 @@
 
     /* ---------- Buch ---------- */
     async function oeffnen(id) {
+        if (buch) return; try { await laden(true); } catch (e) { console.warn('[Binder] laden', e && e.message); }
         const b = binder.find((x) => x.id === id); if (!b || buch) return;
         offen = b; const l = await karten(b); if (offen !== b || buch) return;
         if (window.HintergrundSperre) window.HintergrundSperre.sperren('binder');
@@ -190,7 +205,7 @@
         const b = offen; if (!b) return;
         const d = fenster('<div></div>'), ort = d.firstChild;
         const zeig = () => {
-            ort.innerHTML = '<h2>' + L('Binder teilen', 'Share binder') + '</h2>' + (b.link ? '<p>' + L('Der Link zeigt den Stand vom ', 'The link shows the binder as of ') + esc(b.link.am.split('-').reverse().join('.')) + '.</p><p><a href="' + adresse(b.link.id) + '" target="_blank" rel="noopener">' + adresse(b.link.id).replace('https://', '') + '</a></p>'
+            ort.innerHTML = '<h2>' + L('Binder teilen', 'Share binder') + '</h2>' + (b.link ? '<p>' + L('Der Link zeigt den Stand vom ', 'The link shows the binder as of ') + esc(b.link.am.split('-').reverse().join('.')) + '. ' + L('„Erneuern“ legt einen neuen Link an, der alte gilt dann nicht mehr.', '“Renew” creates a new link, the old one stops working.') + '</p><p><a href="' + adresse(b.link.id) + '" target="_blank" rel="noopener">' + adresse(b.link.id).replace('https://', '') + '</a></p>'
                 + '<div class="bb-zu"><button type="button" class="bb-voll" data-raus>' + L('Link schicken', 'Send link') + '</button><button type="button" class="bb-zart" data-neu>' + L('Mit heutigem Stand erneuern', 'Renew with today’s cards') + '</button><button type="button" class="bb-zart" data-weg>' + L('Link löschen', 'Delete link') + '</button>'
                 : '<p>' + L('Wer den Link hat, sieht nur diesen Binder: blättern, Karten aussuchen und dir die Auswahl zurückschicken. Ändern kann er nichts.', 'Anyone with the link sees only this binder: they can flip pages, pick cards and send the selection back. They cannot change anything.') + '</p><div class="bb-zu"><button type="button" class="bb-voll" data-neu>' + L('Link erstellen', 'Create link') + '</button>')
                 + '<button type="button" class="bb-zart" data-zu>' + L('Schließen', 'Close') + '</button></div>';
@@ -202,20 +217,15 @@
             else if ('raus' in k.dataset) { const url = adresse(b.link.id); try { if (navigator.share) await navigator.share({ title: b.name, url }); else { await navigator.clipboard.writeText(url); k.textContent = L('Kopiert', 'Copied'); } } catch (_) { /* abgebrochen */ } }
         });
         zeig();
+        // Unter „Meine Decks“ gelöscht? Dann gibt es hier auch keinen Link mehr
+        if (b.link) window.db.collection('shared_decks').doc(b.link.id).get().then((s) => { if (!s.exists && b.link) { b.link = null; speichern(b); zeig(); } }).catch(() => {});
     }
 
     document.addEventListener('click', (e) => { const k = e.target.closest && e.target.closest('#profile-binder button'); if (!k) return; if (k.dataset.auf) oeffnen(k.dataset.auf); else if (k.dataset.weg) loeschen(k.dataset.weg); else if (k.id === 'binderNeu') neuerBinder(); });
     document.addEventListener('languageChanged', () => { const p = document.getElementById('profile-binder'); if (p && !p.classList.contains('d-none')) zeichne(); });
-    /* Ein abgeschlossener Tausch nimmt die Karten auch aus den Bindern (js/tausch.js) und legt sie beim Rückgängigmachen zurück. */
-    function stellen(liste) { return liste.flatMap((x) => binder.flatMap((b) => b.karten.filter((k) => k.id === x.id).map((k) => ({ binder: b.id, name: b.name, id: x.id, n: Math.min(k.n, x.n) })))); }
-    function buche(liste, richtung) {
-        new Set(liste.map((x) => x.binder)).forEach((bid) => {
-            const b = binder.find((x) => x.id === bid); if (!b) return;
-            liste.filter((x) => x.binder === bid).forEach((x) => { const k = b.karten.find((y) => y.id === x.id), n = (k ? k.n : 0) + richtung * x.n; if (k) k.n = n; else if (n > 0) b.karten.push({ id: x.id, n }); });
-            b.karten = b.karten.filter((k) => k.n > 0); speichern(b);
-        });
-        zeichne();
-    }
-    const abziehen = (liste) => { const s = stellen(liste); buche(s, -1); return s; }, zurueckLegen = (s) => buche(s, 1);
-    window.Binder = Object.assign({ profilOeffnen, oeffnen, laden, stellen, abziehen, zurueckLegen }, API);
+    /* Ein abgeschlossener Tausch nimmt die Karten auch aus den Bindern (js/tausch.js). Geschrieben wird dort, in einem Zug mit der Sammlung. */
+    const stellen = (liste) => stellenIn(binder, liste);
+    const berechnen = (st, richtung) => gebucht(binder, st, richtung).map((b) => { const daten = JSON.parse(JSON.stringify(Object.assign({}, b, { aktualisiert: Date.now() }))); delete daten.id; return { binder: b, ref: ablage().doc(b.id), daten }; });
+    const uebernehmen = (l) => { l.forEach((x) => { binder = binder.map((b) => (b.id === x.binder.id ? x.binder : b)); }); zeichne(); };
+    window.Binder = Object.assign({ profilOeffnen, oeffnen, laden, stellen, berechnen, uebernehmen }, API);
 })();

@@ -36,3 +36,20 @@ test('der Wert zählt nur Markiertes, höchstens die Anzahl der Liste, Karten oh
     const s = T.summe(new Map([['a', 5], ['b', 1], ['weg', 1]]), (id) => ({ a: 2, b: 1 }[id] || 0), (id) => (id === 'a' ? 1.5 : 0));
     assert.deepEqual(s, { karten: 3, wert: 3, ohne: 1 });
 });
+test('die Aufträge ans Konto: je Liste ein Zusammenfassen, weg heißt entfernen, da heißt eintragen', () => {
+    const f = (feld, id, nach, key = '') => ({ feld, id, key, von: 1, nach });
+    const a = T.auftraege([f('tausch', 'a', 0), f('tausch', 'b', 2), f('normal', 'a', 0), f('normal', 'c', 1), f('reverse', 'a', 3), f('variante', 'a', 0, 'holo-cosmos')]);
+    assert.deepEqual(a.raus, { tradelist: ['a'], collection: ['a'] }); assert.deepEqual(a.rein, { tradelist: ['b'], collection: ['c'] });
+    assert.deepEqual(a.zahlen.map((z) => [z.pfad.join('/'), z.wert]), [['tradelistCounts/a', null], ['tradelistCounts/b', 2], ['collectionCounts/a', null], ['collectionCounts/c', 1], ['collectionReverseCounts/a', 3], ['collectionVariantCounts/a/holo-cosmos', null]]);
+});
+test('mehr als 99 steht nirgends', () => {
+    assert.deepEqual(kurz(T.plane([], [{ id: 'a', n: 4, ort: ort('a') }], bestand({ 'normal/a/': 97, 'wunsch/a/': 4 }), () => 0))['normal/a/'], [97, 99]);
+});
+test('der Sammelbinder gibt die Karte her, egal unter welcher Kennung sie dort liegt, und bekommt sie zurück', () => {
+    const D = require(path.join(__dirname, '../../js/binder.js')), binder = [{ id: 'x', name: 'X', karten: [{ id: "N's Zorua|PPS9JTG|97", n: 2 }, { id: 'A|S|1', n: 1 }] }, { id: 'y', name: 'Y', karten: [] }];
+    const st = D.stellenIn(binder, [{ id: "N's Zorua|JTG|97|stempel-play-pokemon", n: 1 }, { id: 'A|S|1', n: 3 }, { id: 'A|S|1|reverse', n: 1 }]);
+    assert.deepEqual(st.map((s) => [s.binder, s.id, s.n]), [['x', "N's Zorua|PPS9JTG|97", 1], ['x', 'A|S|1', 1]]);
+    const weg = D.gebucht(binder, st, -1); assert.deepEqual(weg.map((b) => b.karten), [[{ id: "N's Zorua|PPS9JTG|97", n: 1 }]]);
+    assert.equal(binder[0].karten[0].n, 2, 'der alte Stand bleibt unberührt, bis das Konto zugesagt hat');
+    assert.deepEqual(D.gebucht(weg, st, 1)[0].karten.map((k) => k.n).sort(), [1, 2]);
+});

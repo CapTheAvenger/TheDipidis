@@ -30,13 +30,27 @@
     function zurueck(felder, ist) {
         return felder.map((f) => { const von = ist(f.feld, f.id, f.key); return { feld: f.feld, id: f.id, key: f.key, von, nach: Math.min(MAX, Math.max(0, von + f.von - f.nach)) }; }).filter((f) => f.von !== f.nach);
     }
+    const PFAD = { tausch: ['tradelistCounts', 'tradelist'], wunsch: ['wishlistCounts', 'wishlist'], normal: ['collectionCounts', 'collection'], reverse: ['collectionReverseCounts'], variante: ['collectionVariantCounts'] };
+    /**
+     * Die Felder als möglichst wenige Aufträge für das Kontodokument: {zahlen:[{pfad:[…], wert|null}], rein:{liste:[ids]}, raus:{liste:[ids]}}.
+     * Firestore zählt jedes arrayUnion einzeln; je Karte eines wäre bei einigen Hundert Karten zu viel.
+     */
+    function auftraege(felder) {
+        const aus = { zahlen: [], rein: {}, raus: {} };
+        felder.forEach((f) => {
+            const [zahl, liste] = PFAD[f.feld];
+            aus.zahlen.push({ pfad: f.feld === 'variante' ? [zahl, f.id, f.key] : [zahl, f.id], wert: f.nach > 0 ? f.nach : null });
+            if (liste) { const w = f.nach > 0 ? aus.rein : aus.raus; (w[liste] = w[liste] || []).push(f.id); }
+        });
+        return aus;
+    }
     /** Summe der Markierten: nur, was noch auf der Liste steht, höchstens in der Anzahl der Liste. */
     function summe(wahl, menge, preis) {
         let karten = 0, wert = 0, ohne = 0;
         wahl.forEach((n, id) => { const m = Math.min(n, menge(id)); if (!(m > 0)) return; karten += m; const p = preis(id); if (p > 0) wert += p * m; else ohne += m; });
         return { karten, wert, ohne };
     }
-    const API = { plane, zurueck, summe };
+    const API = { plane, zurueck, summe, auftraege };
     if (typeof module === 'object' && module.exports) { module.exports = API; return; }
 
     const L = (d, e) => ((typeof window.getLang === 'function' ? window.getLang() : 'de') === 'en' ? e : d);
@@ -105,15 +119,15 @@
         return (karteVon(window.userCollectionVariantCounts, id) || {})[key] || 0;
     }
     /** Alle Felder in einem Zug ins Konto, erst danach in die Anzeige: lehnt der Server ab, hat sich nichts geändert. */
-    async function speichere(felder) {
+    async function speichere(felder, boxen, binder) {
         const FV = firebase.firestore.FieldValue, ref = window.db.collection('users').doc(uid()), b = window.db.batch();
-        const PFAD = { tausch: ['tradelistCounts', 'tradelist'], wunsch: ['wishlistCounts', 'wishlist'], normal: ['collectionCounts', 'collection'], reverse: ['collectionReverseCounts'], variante: ['collectionVariantCounts'] };
-        felder.forEach((f) => {
-            const [zahl, liste] = PFAD[f.feld], a = [f.feld === 'variante' ? countFieldRef(zahl, f.id, f.key) : countFieldRef(zahl, f.id), f.nach > 0 ? f.nach : FV.delete()];
-            if (liste) a.push(liste, f.nach > 0 ? FV.arrayUnion(f.id) : FV.arrayRemove(f.id));
-            b.update(ref, ...a);
-        });
+        const a = auftraege(felder), werte = a.zahlen.flatMap((z) => [countFieldRef(...z.pfad), z.wert === null ? FV.delete() : z.wert]);
+        if (werte.length) b.update(ref, ...werte);
+        Object.keys(a.rein).forEach((l) => b.update(ref, l, FV.arrayUnion(...a.rein[l])));
+        Object.keys(a.raus).forEach((l) => b.update(ref, l, FV.arrayRemove(...a.raus[l])));
+        boxen.concat(binder).forEach((x) => b.set(x.ref, x.daten));
         await b.commit();
+        AB().boxenUebernehmen(boxen); if (window.Binder) window.Binder.uebernehmen(binder);
         const setze = (mapName, setName, f) => { if (!(window[mapName] instanceof Map)) window[mapName] = new Map(); if (f.nach > 0) window[mapName].set(f.id, f.nach); else window[mapName].delete(f.id); if (setName) { if (!(window[setName] instanceof Set)) window[setName] = new Set(); if (f.nach > 0) window[setName].add(f.id); else window[setName].delete(f.id); } };
         felder.forEach((f) => {
             if (f.feld === 'tausch') setze('userTradelistCounts', 'userTradelist', f); else if (f.feld === 'wunsch') setze('userWishlistCounts', 'userWishlist', f);
@@ -128,12 +142,24 @@
     }
 
     /* ---------- Übersicht und Buchung ---------- */
+    /** Boxen und Binder frisch aus dem Konto: gebucht wird nie auf einen alten Stand (zweites Gerät). Ohne Netz wird nicht gebucht. */
+    async function frisch(sets) {
+        if (navigator.onLine === false) throw new Error('offline');
+        if (window.Binder) await window.Binder.laden(true);
+        await AB().boxenLaden(true); await AB().variantenLaden(sets);
+    }
+    const sage = (t, art) => { if (typeof window.showToast === 'function') window.showToast(t, art); };
     async function uebersicht() {
         if (!uid()) { if (typeof requireSignIn === 'function') requireSignIn(); return; }
+        if (laeuft || document.getElementById('tzDialog')) return;
         const listeVon = (art) => [...WAHL[art]].map(([id, n]) => ({ id, n: Math.min(n, menge(art, id)) })).filter((x) => x.n > 0), raus = listeVon('raus'), rein = listeVon('rein'), A = AB();
         if (!raus.length && !rein.length) return;
-        try { await A.boxenLaden(); if (window.Binder) await window.Binder.laden(); await A.variantenLaden(raus.concat(rein).map((x) => window.KartenStempel.teile(x.id).set.toUpperCase())); } catch (e) { console.warn('[Tausch] laden', e && e.message); }
-        rein.forEach((x) => { x.key = 'n'; });
+        laeuft = true;
+        try { await frisch(raus.concat(rein).map((x) => window.KartenStempel.teile(x.id).set.toUpperCase())); }
+        catch (e) { console.warn('[Tausch] laden', e && e.message); sage(L('Boxen und Binder ließen sich nicht laden. Versuch es mit Netz noch einmal.', 'Boxes and binders could not be loaded. Try again with a connection.'), 'error'); return; }
+        finally { laeuft = false; }
+        // Druck ohne Grundfassung: vorgewählt ist die Fassung, die es gibt, nicht „Normal“
+        rein.forEach((x) => { x.wahl = /\|PPS\d/.test(x.id) ? [] : A.fassungen(x.id); x.key = !x.wahl.length || x.wahl.some((y) => y.key === 'n') ? 'n' : x.wahl[0].key; });
         const d = document.createElement('div'); d.className = 'abx-dialog'; d.id = 'tzDialog'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true'); d.setAttribute('aria-labelledby', 'tzTitel');
         document.body.appendChild(d);
         let plan = null, boxen = [];
@@ -147,10 +173,10 @@
             const binder = window.Binder ? window.Binder.stellen(plan.binder) : [];
             const pfeil = (feld, x) => { const o = feld === 'tausch' || feld === 'wunsch' ? { art: feld, id: x.id, key: '' } : x.ort, f = plan.felder.find((y) => y.feld === o.art && y.id === o.id && y.key === (o.key || '')); return f ? f.von + ' → ' + f.nach : String(ist(o.art, o.id, o.key)); };
             const zeile = (x, art) => {
-                const t = art === 'raus' ? [L('Tauschliste ', 'Trade list ') + pfeil('tausch', x), L('Sammlung ', 'Collection ') + pfeil('s', x)].concat(boxen.filter((b) => b.id === x.id).map((b) => b.name + ' −' + b.n), binder.filter((b) => b.id === x.id).map((b) => L('Sammelbinder ', 'Binder ') + '„' + b.name + '“ −' + b.n))
+                const t = art === 'raus' ? [L('Tauschliste ', 'Trade list ') + pfeil('tausch', x), L('Sammlung ', 'Collection ') + pfeil('s', x)].concat(boxen.filter((b) => b.id === x.id).map((b) => b.name + ' −' + b.n), binder.filter((b) => b.fuer === x.id).map((b) => L('Sammelbinder ', 'Binder ') + '„' + b.name + '“ −' + b.n))
                     : [L('Sammlung ', 'Collection ') + pfeil('s', x), L('Wunschliste ', 'Wishlist ') + pfeil('wunsch', x)];
-                const f = art === 'rein' && !/\|PPS\d/.test(x.id) ? A.fassungen(x.id) : [];
-                return '<li><b>' + x.n + '× ' + titel(x) + '</b>' + (f.length > 1 ? '<select data-tz-fassung="' + rein.indexOf(x) + '" aria-label="' + L('Fassung', 'Version') + '">' + f.map((y) => '<option value="' + esc(y.key) + '"' + (y.key === x.key ? ' selected' : '') + '>' + esc(y.name) + '</option>').join('') + '</select>' : '') + '<small>' + t.map(esc).join(' · ') + '</small></li>';
+                const f = art === 'rein' ? x.wahl : [], einzig = f.length === 1 && f[0].key !== 'n' ? ' · ' + esc(f[0].name) : '';
+                return '<li><b>' + x.n + '× ' + titel(x) + einzig + '</b>' + (f.length > 1 ? '<select data-tz-fassung="' + rein.indexOf(x) + '" aria-label="' + L('Fassung', 'Version') + '">' + f.map((y) => '<option value="' + esc(y.key) + '"' + (y.key === x.key ? ' selected' : '') + '>' + esc(y.name) + '</option>').join('') + '</select>' : '') + '<small>' + t.map(esc).join(' · ') + '</small></li>';
             };
             const block = (l, art, h) => (l.length ? '<h4>' + h + ' · ' + euro(stand(art).wert) + '</h4><ul>' + l.map((x) => zeile(x, art)).join('') + '</ul>' : '');
             d.innerHTML = '<div class="abx-dialog-inhalt tz-dialog"><h3 id="tzTitel">' + L('Das wird gebucht', 'This will be booked') + '</h3>' + block(raus, 'raus', L('Geht weg', 'Going out')) + block(rein, 'rein', L('Kommt dazu', 'Coming in'))
@@ -163,11 +189,12 @@
             if (!e.target.closest('[data-tz-los]')) return;
             laeuft = true; e.target.closest('button').disabled = true;
             try {
-                await speichere(plan.felder); if (boxen.length) A.boxenAendern(boxen, -1); const binder = window.Binder ? window.Binder.abziehen(plan.binder) : [];
+                const binder = window.Binder ? window.Binder.stellen(plan.binder) : [];
+                await speichere(plan.felder, A.boxenBerechnen(boxen, -1), window.Binder ? window.Binder.berechnen(binder, -1) : []);
                 const z = (l) => l.reduce((a, x) => a + x.n, 0), teile = [z(raus) ? z(raus) + L(' weg', ' out') : '', z(rein) ? z(rein) + L(' dazu', ' in') : ''].filter(Boolean);
                 letzte = { am: Date.now(), felder: plan.felder, boxen, binder, text: L('Gebucht: ', 'Booked: ') + teile.join(', ') }; schreib('letzte', letzte);
                 WAHL.raus.clear(); WAHL.rein.clear(); merke(); zu(); zeichneAlles();
-            } catch (f) { console.error('[Tausch] buchen', f); if (typeof window.showToast === 'function') window.showToast(L('Nicht gebucht, es hat sich nichts geändert.', 'Not booked, nothing has changed.'), 'error'); e.target.closest('button').disabled = false; }
+            } catch (f) { console.error('[Tausch] buchen', f); sage(L('Nicht gebucht, es hat sich nichts geändert.', 'Not booked, nothing has changed.'), 'error'); e.target.closest('button').disabled = false; }
             laeuft = false;
         });
         zeichne();
@@ -175,10 +202,13 @@
     async function rueckgaengig() {
         if (!letzte || laeuft) return; laeuft = true; const l = letzte;
         try {
-            await AB().boxenLaden(); await speichere(zurueck(l.felder, ist)); if (l.boxen.length) AB().boxenAendern(l.boxen, 1); if (window.Binder && l.binder.length) { await window.Binder.laden(); window.Binder.zurueckLegen(l.binder); }
-            letzte = null; schreib('letzte', null); zeichneAlles(); if (typeof window.showToast === 'function') window.showToast(L('Zurückgebucht.', 'Undone.'), 'success');
-        } catch (e) { console.error('[Tausch] rückgängig', e); if (typeof window.showToast === 'function') window.showToast(L('Rückgängig ging nicht.', 'Could not undo.'), 'error'); }
-        laeuft = false;
+            await frisch([]);
+            // Erst als erledigt merken, dann schreiben: ein zweiter Tipp bucht nie noch einmal zurück
+            letzte = null; schreib('letzte', null); leisten();
+            try { await speichere(zurueck(l.felder, ist), AB().boxenBerechnen(l.boxen, 1), window.Binder ? window.Binder.berechnen(l.binder, 1) : []); } catch (e) { letzte = l; schreib('letzte', l); throw e; }
+            sage(L('Zurückgebucht.', 'Undone.'), 'success');
+        } catch (e) { console.error('[Tausch] rückgängig', e); sage(L('Rückgängig ging nicht, es hat sich nichts geändert.', 'Could not undo, nothing has changed.'), 'error'); }
+        laeuft = false; zeichneAlles();
     }
     document.addEventListener('languageChanged', () => { leisten(); });
     window.Tausch = Object.assign({ knopf, leiste, uebersicht, rueckgaengig }, API);

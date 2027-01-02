@@ -38,6 +38,9 @@ import sys
 import tempfile
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import cm_produkte  # noqa: E402
+
 WURZEL = Path(__file__).resolve().parent.parent
 ZIEL = WURZEL / "data" / "kartenvarianten"
 KARTEN = WURZEL / "data" / "all_cards_database.csv"
@@ -50,7 +53,9 @@ ZUSATZ = WURZEL / "data" / "kartenvarianten_zusatz.json"
 PRIZEPACK_SERIEN = WURZEL / "data" / "prizepack_serien.json"
 CM_ERWEITERUNGEN = WURZEL / "data" / "cm_expansions.csv"
 REVERSE_SELTENHEIT = {"common", "uncommon", "rare", "rare holo"}
+LUECKEN = WURZEL / "data" / "kartenvarianten_luecken.json"
 NAMEN: dict[str, str] = {}
+GRUENDE: dict[tuple[str, str], str] = {}
 
 
 def _name(n) -> str:
@@ -168,6 +173,78 @@ def tcgdex_lesen(daten: Path) -> dict[str, list[dict]]:
     return karten
 
 
+def bereinigen(karten: dict[str, list[dict]], p: "cm_produkte.Produkte", idx: dict | None = None) -> dict[str, int]:
+    """Cardmarket-Nummern von TCGdex pruefen, falsche werfen, fehlende Grundprodukte ergaenzen.
+
+    DA-112 (02.01.2027): 636 Nummern zeigten auf eine fremde Karte (Pikachu 30C 24 auf
+    Shining Celebi, das ganze Set MA), SVI hatte keine einzige. Grundfassung und Reverse
+    teilen ein Produkt; alle anderen Fassungen behalten nur eine Nummer, die zur Karte passt.
+    """
+    n = {"falsch": 0, "ergaenzt": 0}
+    for kid, liste in karten.items():
+        if kid not in p.karten:
+            continue
+        for v in liste:
+            tp = dict(v.get("thirdParty") or {})
+            cm = tp.get("cardmarket")
+            if cm and not p.gehoert(cm, kid):
+                n["falsch"] += 1
+                tp.pop("cardmarket")
+                v["thirdParty"] = tp
+                GRUENDE[kid, variantenschluessel(v) or ""] = "TCGdex nennt das Produkt einer anderen Karte"
+        schlicht = [v for v in liste if v.get("type") in ("normal", "holo", "reverse") and not v.get("foil") and not v.get("stamp")]
+        # 30th Celebration: jeder Druck traegt den Stempel, das gestempelte Produkt IST das Grundprodukt
+        if not schlicht and len(liste) == 1 and not liste[0].get("foil"):
+            schlicht = liste
+        grund = [v for v in schlicht if v.get("type") != "reverse"]
+        genannt = next(((v.get("thirdParty") or {}).get("cardmarket") for v in grund + schlicht if (v.get("thirdParty") or {}).get("cardmarket")), None)
+        pid, warum = p.grundprodukt(kid, genannt)
+        # Unser geprueftes Produkt und das von TCGdex passen beide (SSP 50: die Grundkarte trug das des Horizons-Stempels).
+        # Das Produkt des Sets hat einen Reverse-Preis, wo es einen Reverse gibt, und ist das aeltere; Nachdrucke, Stempel
+        # und Beilagen legt Cardmarket spaeter an. Die andere Fassung bekommt die Nummer, die bei der Grundkarte stand.
+        # SV 70: TCGdex nennt bei der Grundkarte dasselbe Produkt wie beim Stempel, dann zaehlen alle passenden
+        doppelt = bool(genannt) and any((v.get("thirdParty") or {}).get("cardmarket") == genannt for v in liste if v not in schlicht)
+        if pid and genannt and (doppelt or pid != genannt) and len(grund) == 1:
+            rev = any(x.get("type") == "reverse" for x in schlicht)
+            rang = lambda i: (rev and bool((idx or {}).get(i, {}).get("trend-holo")), p.nach_id[i].get("idExpansion") == p.nach_id[pid].get("idExpansion"), -i)
+            kand = p.kandidaten(kid)
+            wahl = [pid, genannt] + ([i for i in kand if p.gehoert(i, kid)] if doppelt else [])
+            # DX 17: „Form Change“ haben alle drei Deoxys, entscheidend ist das Produkt mit den meisten gemeinsamen Attacken
+            pid = max([i for i in wahl if i in kand] or wahl, key=rang)
+        if pid and genannt and pid != genannt and len(grund) == 1:
+            for v in liste:
+                cm = (v.get("thirdParty") or {}).get("cardmarket")
+                if v in schlicht and cm == genannt:
+                    v["thirdParty"] = {**v["thirdParty"], "cardmarket": pid}
+                elif v not in schlicht and cm == pid and not doppelt:
+                    v["thirdParty"] = {**v["thirdParty"], "cardmarket": genannt}
+        for v in (grund[:1] + [x for x in schlicht if x.get("type") == "reverse"]):
+            if (v.get("thirdParty") or {}).get("cardmarket"):
+                continue
+            if pid:
+                v["thirdParty"] = {**(v.get("thirdParty") or {}), "cardmarket": pid}
+                GRUENDE.pop((kid, variantenschluessel(v) or ""), None)
+                n["ergaenzt"] += 1
+            else:
+                GRUENDE.setdefault((kid, variantenschluessel(v) or ""), warum)
+    return n
+
+
+def paar_nach_art(ids: list[int]) -> dict[str, int]:
+    """Zwei Produkte derselben Prize-Pack-Serie: die kleinere Nummer ist normal, die groessere Folie.
+
+    Beleg (02.01.2027): alle 205 Karten mit beiden Arten (Bulbapedia) haben genau zwei Produkte,
+    und in 192 von 195 Paaren mit Preis kostet die groessere Nummer im 30-Tage-Schnitt mehr. Die
+    Folien der Serien 1 bis 6 legte Cardmarket am 16.07.2025 gesammelt nach."""
+    a = sorted(ids)
+    return {"normal": a[0], "foil": a[1]} if len(a) == 2 else {}
+
+
+def trend(idx: dict, pid) -> float | None:
+    w = (idx.get(pid) or {}).get("trend")
+    return round(float(w), 2) if isinstance(w, (int, float)) and w > 0 else None
+
+
 def preisindex() -> dict[int, dict]:
     if not PREISE.exists():
         return {}
@@ -176,11 +253,13 @@ def preisindex() -> dict[int, dict]:
 
 
 def preis_fuer(v: dict, grund_cm, idx: dict):
+    """grund_cm: Produkt (oder Produkte) der Fassungen, die kein Reverse sind."""
     cm = (v.get("thirdParty") or {}).get("cardmarket")
+    grund_cm = grund_cm if isinstance(grund_cm, (set, frozenset)) else {grund_cm}
     p = idx.get(cm)
     if not p:
         return None
-    feld = "trend-holo" if (v.get("type") == "reverse" and cm == grund_cm) else "trend"
+    feld = "trend-holo" if (v.get("type") == "reverse" and cm in grund_cm) else "trend"
     w = p.get(feld)
     # FE-102: ein Reverse mit EIGENEM Produkt (z. B. PRE 9 Meisterball,
     # 806423) fuehrt Cardmarket teils nur in den Holo-Feldern: trend 0,
@@ -199,11 +278,16 @@ def bauen(karten: dict[str, list[dict]]) -> dict[str, dict[str, list]]:
     idx = preisindex()
     je_set: dict[str, dict[str, list]] = {}
     cm_je_zeile: dict[str, dict[str, int]] = {}
+    p = cm_produkte.laden(nummer) if CM_EINZEL.exists() else None
+    if p:
+        stand = bereinigen(karten, p, idx)
+        print(f"Cardmarket-Produkte: {stand['falsch']} falsche Nummern verworfen, {stand['ergaenzt']} Fassungen ergaenzt")
     for kid, liste in karten.items():
         if kid not in unsere:
             continue
-        grund = next((v for v in liste if v.get("type") in ("normal", "holo")), None)
-        grund_cm = ((grund or {}).get("thirdParty") or {}).get("cardmarket")
+        # DA-113: ein Reverse teilt sein Produkt mit IRGENDEINER anderen Fassung, nicht nur mit der
+        # ersten der Liste (LOR 76: dort steht ein Prerelease-Stempel vorn, der Reverse bekam trend).
+        grund_cm = {(v.get("thirdParty") or {}).get("cardmarket") for v in liste if v.get("type") in ("normal", "holo")} - {None}
         zeilen, gesehen = [], set()
         for v in liste:
             s = variantenschluessel(v)
@@ -222,12 +306,41 @@ def bauen(karten: dict[str, list[dict]]) -> dict[str, dict[str, list]]:
             setcode, nr = kid.rsplit("-", 1)
             je_set.setdefault(setcode, {})[nr] = zeilen
     prizepack_dazu(je_set, unsere, idx, cm_je_zeile)
-    serien_dazu(je_set, idx, cm_je_zeile, unsere=unsere)
-    halloween_dazu(je_set, unsere, idx)
+    serien_dazu(je_set, idx, cm_je_zeile, unsere=unsere, grundprodukt=(lambda kid: p.grundprodukt(kid)[0]) if p else None)
+    halloween_dazu(je_set, unsere, idx, cm_je_zeile=cm_je_zeile)
     herkunft_dazu(je_set)
     zusatz_dazu(je_set, unsere, idx, cm_je_zeile)
     nur_folie_dazu(je_set, unsere)
+    produkte_anhaengen(je_set, cm_je_zeile)
     return je_set
+
+
+def produkte_anhaengen(je_set, cm_je_zeile: dict[str, dict[str, int]]) -> None:
+    """DA-113: jede Fassung nennt ihr Cardmarket-Produkt (dritte Spalte, „cm“). Preis und Link
+    kommen damit aus derselben Nummer; ohne sie oeffnete der Tipp auf den Preis die Grundkarte."""
+    for setcode, inhalt in je_set.items():
+        for nr, zeilen in inhalt.items():
+            cms = cm_je_zeile.get(f"{setcode}-{nr}", {})
+            for z in zeilen:
+                if z[0] in cms:
+                    z[2:] = [{**(z[2] if len(z) > 2 else {}), "cm": cms[z[0]]}]
+
+
+def luecken_liste(je_set) -> dict[str, list]:
+    """Fassungen ohne Preis, mit Grund. Nur die Sets ab Karmesin & Purpur stehen einzeln da."""
+    aus: dict[str, list] = {}
+    for setcode, inhalt in sorted(je_set.items()):
+        for nr, zeilen in inhalt.items():
+            for z in zeilen:
+                if z[1] is not None:
+                    continue
+                kid, cm = f"{setcode}-{nr}", (z[2].get("cm") if len(z) > 2 else None)
+                if len(z) > 2 and z[2].get("unklar"):
+                    continue      # die Ersatzzeile, beide Arten stehen mit eigenem Preis daneben
+                grund = "Cardmarket nennt fuer dieses Produkt keinen Preis" if cm else (
+                    GRUENDE.get((kid, z[0])) or "keine Quelle nennt ein Cardmarket-Produkt fuer diese Fassung")
+                aus.setdefault(grund, []).append(f"{kid} {z[0]}")
+    return aus
 
 
 # DA-107: Unterserien, die es nur als Folie gibt und die TCGdex ohne Varianten fuehrt.
@@ -291,6 +404,10 @@ def zusatz_dazu(je_set, unsere: dict[str, str], idx: dict, cm_je_zeile: dict, zu
                 frei = [x for x in je_karte[(grund["idExpansion"], grund["idMetacard"])] if x not in vergeben]
                 w = (idx.get(frei[0]) or {}).get("trend") if len(frei) == 1 else None
                 preis = round(float(w), 2) if isinstance(w, (int, float)) and w > 0 else None
+                if len(frei) == 1:
+                    cm_je_zeile.setdefault(kid, {})[schluessel] = frei[0]
+                elif frei:
+                    GRUENDE[kid, schluessel] = "mehrere freie Cardmarket-Produkte dieser Karte im Set"
             zeilen.append([schluessel, preis, meta] if meta else [schluessel, preis])
             n += 1
     return n
@@ -359,8 +476,11 @@ def prizepack_dazu(je_set, unsere: dict[str, str], idx: dict, cm_je_zeile: dict 
             meta["folie"] = str(ziel[0]).split("-stempel")[0]
             i = zeilen.index(ziel)
             zeilen[i] = ["stempel-play-pokemon", preis if preis is not None else ziel[1], meta]
+            cms.pop(ziel[0], None)
         else:
             zeilen.append(["stempel-play-pokemon", preis, meta] if meta else ["stempel-play-pokemon", preis])
+        if pid is not None and cm_je_zeile is not None:
+            cm_je_zeile.setdefault(kid, {})["stempel-play-pokemon"] = pid
         n += 1
     return n
 
@@ -382,7 +502,7 @@ UNKLAR: list[str] = []
 
 
 def serien_dazu(je_set, idx: dict, cm_je_zeile: dict | None = None, serien=None, produkte=None, pps=None,
-                unsere: dict[str, str] | None = None) -> int:
+                unsere: dict[str, str] | None = None, grundprodukt=None) -> int:
     """FE-113 (Hausi 18.12.2026, Skarabaks TEF 24: „bei jeder Serie dran stehen“).
 
     data/prizepack_serien.json (Bulbapedia, ab Serie 1) nennt je (Set, Nummer), in
@@ -432,6 +552,8 @@ def serien_dazu(je_set, idx: dict, cm_je_zeile: dict | None = None, serien=None,
             continue
         grund = next((v for k, v in (cm_je_zeile or {}).get(kid, {}).items()
                       if "stempel" not in k and "place" not in k), None)
+        if not grund and grundprodukt:
+            grund = grundprodukt(kid)
         metakarte = meta_von.get(grund) if grund else None
         je_art = {a: {int(s) for s, arten in je_serie.items() if str(s).isdigit() and a in (arten or [])}
                   for a in ("normal", "foil")}
@@ -497,23 +619,41 @@ def serien_dazu(je_set, idx: dict, cm_je_zeile: dict | None = None, serien=None,
                 continue
             meta["serie"] = ", ".join(str(x) for x in sorted(liste))
             preis = z[1]
-            if preis is None and metakarte is not None:
-                ids = je_meta_serie.get((metakarte, max(liste)), [])
-                p = idx.get(ids[0]) if len(ids) == 1 else None
-                w = p.get("trend") if p else None
-                preis = round(float(w), 2) if isinstance(w, (int, float)) and w > 0 else None
+            # DA-113: Produkt und Preis der neuesten Serie dieser Art, die einen Preis hat
+            art = "normal" if (sch.startswith("normal-") or meta.get("folie") == "normal") else (
+                "foil" if not sch.startswith("stempel-") or meta.get("folie") else None)
+            gefunden = None
+            for serie in sorted((s for s in liste if s in je_art.get(art, set())), reverse=True) if metakarte is not None and art else []:
+                ids = je_meta_serie.get((metakarte, serie), [])
+                beide = all(serie in je_art.get(a, set()) for a in ("normal", "foil"))
+                pid = paar_nach_art(ids).get(art) if beide else (ids[0] if len(ids) == 1 else None)
+                if pid is None:
+                    continue
+                if gefunden is None or trend(idx, pid) is not None:
+                    gefunden = pid
+                if trend(idx, pid) is not None:
+                    break
+            if gefunden is not None:
+                preis = trend(idx, gefunden)
+                if cm_je_zeile is not None:
+                    cm_je_zeile.setdefault(kid, {})[sch] = gefunden
+            elif preis is None:
+                GRUENDE[kid, sch] = ("Grundkarte ohne Cardmarket-Produkt" if metakarte is None
+                                     else "kein eindeutiges Produkt in der Prize-Pack-Serie")
             zeilen[i] = [sch, preis, meta]
             n += 1
     return n
 
-def halloween_dazu(je_set, unsere: dict[str, str], idx: dict, produkte=None) -> int:
+def halloween_dazu(je_set, unsere: dict[str, str], idx: dict, produkte=None, cm_je_zeile=None) -> int:
     """FE-106 (Hausi 17.12.2026): Halloween-Stempel (Trick or Trade 2022-2024).
 
     TCGdex fuehrt diese Drucke nicht. data/trick_or_trade.json nennt je Jahr
     (Set, Nummer) aus Bulbapedia; die Karte muss in unserer Datenbank stehen.
     Preis nur, wenn die Cardmarket-Erweiterung des Jahres GENAU EIN Produkt mit
-    dem englischen Namen fuehrt (geschlossene Liste von 30 Karten; zwei
-    Produkte = mehrdeutig = kein Preis, nie geraten).
+    dem englischen Namen fuehrt (geschlossene Liste von 30 Karten). Sechs Karten
+    aus 2024 haben zwei Produkte; gehandelt wurde je nur eines davon (Sinistcha
+    TWM 22: 785640 ohne jeden Preis, 785642 mit), dann gilt dieses (DA-113).
+    Haben beide einen Preis, ist es mehrdeutig: kein Preis, nie geraten.
     """
     if not TRICK_OR_TRADE.exists():
         return 0
@@ -535,11 +675,10 @@ def halloween_dazu(je_set, unsere: dict[str, str], idx: dict, produkte=None) -> 
             if kid not in unsere:
                 continue
             ids = namen.get(name_en, [])
-            preis = None
-            if len(ids) == 1:
-                p = idx.get(ids[0])
-                w = p.get("trend") if p else None
-                preis = round(float(w), 2) if isinstance(w, (int, float)) and w > 0 else None
+            if len(ids) > 1:
+                ids = [i for i in ids if any(isinstance(v, (int, float)) and v > 0 for k, v in (idx.get(i) or {}).items()
+                                             if k not in ("idProduct", "idCategory"))]
+            preis = trend(idx, ids[0]) if len(ids) == 1 else None
             setcode, nr2 = kid.rsplit("-", 1)
             zeilen = je_set.setdefault(setcode, {}).get(nr2)
             if zeilen is None:
@@ -551,6 +690,10 @@ def halloween_dazu(je_set, unsere: dict[str, str], idx: dict, produkte=None) -> 
             if not any(z[0] == schluessel for z in zeilen):
                 zeilen.append([schluessel, preis])
                 n += 1
+            if len(ids) == 1 and cm_je_zeile is not None:
+                cm_je_zeile.setdefault(kid, {})[schluessel] = ids[0]
+            elif len(ids) != 1:
+                GRUENDE[kid, schluessel] = "Cardmarket fuehrt diese Karte in Trick or Trade nicht eindeutig"
     return n
 
 
@@ -588,17 +731,54 @@ def schreiben(je_set: dict[str, dict[str, list]], quelle: str) -> None:
             "erzeugt_am": _dt.date.today().isoformat(),
             "preise": "data/price_guide_6.json (trend; Reverse ohne eigenes Produkt oder ohne trend: trend-holo)",
             "drucke": sum(len(v) for v in je_set.values()),
-            "schluessel": "typ[-muster][-stempel[-art]]; typ normal|holo|reverse; stempel-play-pokemon aus data/prizepack_official_images.json (Prize Packs: bildgeprueft oder Cardmarket-Produkt mit passendem Namen); ersetzt die passende TCGdex-Fassung *-stempel-player-rewards-program (Serie/Folie aus data/prizepack_folie.json), dritte Spalte {serie, folie, herkunft}",
+            "schluessel": "typ[-muster][-stempel[-art]]; typ normal|holo|reverse; stempel-play-pokemon aus data/prizepack_official_images.json (Prize Packs: bildgeprueft oder Cardmarket-Produkt mit passendem Namen); ersetzt die passende TCGdex-Fassung *-stempel-player-rewards-program (Serie/Folie aus data/prizepack_folie.json), dritte Spalte {serie, folie, herkunft, cm = Cardmarket-Produkt}",
         },
         "sets": {s: len(v) for s, v in sorted(je_set.items())},
     }
     (ZIEL / "_index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+def preise_auffrischen(ordner: Path = ZIEL, idx: dict | None = None) -> int:
+    """Taeglich (DA-113): nur die Preise neu, aus den gemerkten Produktnummern. Ohne Netz.
+
+    Dieselben Regeln wie beim Bau: teilt ein Reverse das Produkt der Grundfassung, gilt
+    trend-holo. Fuehrt der Preisfuehrer keinen Wert, bleibt der letzte stehen, aber nur bei
+    Fassungen, die schon einen hatten."""
+    idx = preisindex() if idx is None else idx
+    if len(idx) < 1000:
+        print("::warning::Kartenvarianten: Preisfuehrer fehlt oder ist leer, Preise bleiben", file=sys.stderr)
+        return 0
+    n = 0
+    for datei in sorted(ordner.glob("*.json")):
+        if datei.name.startswith("_"):
+            continue
+        inhalt = json.loads(datei.read_text(encoding="utf-8"))
+        anders = 0
+        for zeilen in inhalt.values():
+            grund = {z[2].get("cm") for z in zeilen if not str(z[0]).startswith("reverse") and len(z) > 2} - {None}
+            for z in zeilen:
+                cm = z[2].get("cm") if len(z) > 2 else None
+                if not cm:
+                    continue
+                typ = "reverse" if str(z[0]).startswith("reverse") else "normal"
+                neu = preis_fuer({"type": typ, "thirdParty": {"cardmarket": cm}}, grund, idx)
+                if neu is not None and neu != z[1]:
+                    z[1] = neu
+                    anders += 1
+        if anders:
+            datei.write_text(json.dumps(inhalt, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+            n += anders
+    print(f"Kartenvarianten: {n} Preise aufgefrischt")
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
+    ap.add_argument("--preise", action="store_true", help="nur die Preise aus data/price_guide_6.json auffrischen (ohne Netz)")
     ap.add_argument("--quelle", help="Ordner, der data/ von tcgdex/cards-database enthaelt")
     args = ap.parse_args()
+    if args.preise:
+        return preise_auffrischen()
     tmp = None
     try:
         if args.quelle:
@@ -623,6 +803,10 @@ def main() -> int:
     if n < 1000:
         print(f"::error::Kartenvarianten: nur {n} Drucke — Quelle umgebaut?", file=sys.stderr)
         return 1
+    luecken = luecken_liste(je_set)
+    LUECKEN.write_text(json.dumps({"_meta": {
+        "zweck": "DA-113: Fassungen ohne Preis, je Grund (Set-Nummer Fassung); erzeugt von scripts/build_kartenvarianten.py",
+        "anzahl": {k: len(v) for k, v in luecken.items()}}, "luecken": luecken}, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
     schreiben(je_set, "tcgdex/cards-database (data/**, Feld variants) + data/prizepack_official_images.json (Play! Pokémon Stempel)")
     print(f"Kartenvarianten: {n} Drucke in {len(je_set)} Sets")
     return 0

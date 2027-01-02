@@ -30,6 +30,11 @@ The join key for everything price-related: our `(set, number)` → Cardmarket
 
 `match_method` tells you how confident the row is:
 * `unique` — only one candidate product with that name in the expansion. Safe.
+* `card-text` — the previous product named none of the card's attacks, and exactly one
+  product in the same expansion does (Cardmarket lists them in the product name:
+  `Pikachu [Volt Tackle]`). Added 2027-01-02.
+* `fassung` — replaced by the base print of `data/kartenvarianten/<SET>.json`, where our
+  mapping, TCGdex and the card text are checked against each other. Added 2027-01-02.
 * `live-verified` — **a price fingerprint, not an identity statement.** This
   line used to claim the idProduct was read off the live Cardmarket product
   page. It is not. `scripts/verify_cardmarket_mapping.py` compares the price

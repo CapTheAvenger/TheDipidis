@@ -125,7 +125,7 @@
    "PLS 130"
   ]
  },
- "champions_teams": 60,
+ "champions_teams": 107,
  "champions_ueber_grenze": 0,
  "empty_files": {
   "labs_tournament_decks__unsorted.csv": true
@@ -134,17 +134,17 @@
   "all_cards_database.csv": 20797,
   "archetype_aliases.json": 69,
   "cardmarket_card_images.csv": 1412,
-  "cardmarket_id_mapping.csv": 17757,
+  "cardmarket_id_mapping.csv": 17751,
   "cardmarket_mapping_verified.csv": 6587,
   "champions_editionen.json": 28897,
   "champions_resources.json": 0,
   "champions_type_chart.json": 183,
   "cm_expansions.csv": 798,
   "japanese_cards_database.csv": 1192,
-  "online_api_archetypes.csv": 31537,
-  "online_api_cards_TEF-DLR.csv": 215842,
-  "online_api_matchups_TEF-DLR.csv": 68319,
-  "online_api_tournaments.csv": 711,
+  "online_api_archetypes.csv": 31678,
+  "online_api_cards_TEF-DLR.csv": 220282,
+  "online_api_matchups_TEF-DLR.csv": 69821,
+  "online_api_tournaments.csv": 714,
   "opgg_champions_moves.json": 5486,
   "pokemon_go_liste.json": 1041,
   "pokemon_go_shiny.json": 1011,
@@ -152,7 +152,7 @@
   "prizepack_official_images.csv": 266,
   "showdown_neue_karten.json": 498
  },
- "generated": "2027-01-01 11:25 UTC",
+ "generated": "2027-01-02 09:34 UTC",
  "jp_set_rows": {
   "HSP": 9,
   "M4": 83,
@@ -167,15 +167,17 @@
  },
  "kartentext_de_gefuellt": 14812,
  "price_integrity": {
-  "duplicate_idproducts": 51,
+  "duplicate_idproducts": 7,
   "match_methods": {
-   "live-verified": 6161,
+   "card-text": 139,
+   "fassung": 139,
+   "live-verified": 6073,
    "manual-pin": 95,
-   "priced-by-all": 56,
-   "priced-by-date": 305,
-   "unique": 11140
+   "priced-by-all": 23,
+   "priced-by-date": 166,
+   "unique": 11116
   },
-  "nonempty_eur_price": 20779,
+  "nonempty_eur_price": 20775,
   "verified_collision_owners": {},
   "verified_collisions": []
  },
@@ -396,9 +398,9 @@
    100.0
   ],
   "E2": [
-   181,
+   180,
    182,
-   99.5
+   98.9
   ],
   "E3": [
    172,
@@ -681,9 +683,9 @@
    99.3
   ],
   "PAR": [
+   265,
    266,
-   266,
-   100.0
+   99.6
   ],
   "PBL": [
    118,
@@ -816,9 +818,9 @@
    0.0
   ],
   "SP": [
-   289,
+   287,
    292,
-   99.0
+   98.3
   ],
   "SS": [
    100,
@@ -856,9 +858,9 @@
    100.0
   ],
   "SVI": [
-   256,
+   255,
    258,
-   99.2
+   98.8
   ],
   "SVP": [
    217,
@@ -896,9 +898,9 @@
    97.3
   ],
   "TWM": [
+   225,
    226,
-   226,
-   100.0
+   99.6
   ],
   "UD": [
    91,

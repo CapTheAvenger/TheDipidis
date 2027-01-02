@@ -3416,6 +3416,9 @@ if (typeof window.addEventListener === 'function') {
                     ctx.roundRect(x, y, CARD_W, CARD_H, 8);
                     ctx.clip();
                     ctx.drawImage(img, x, y, CARD_W, CARD_H);
+                    // UI-184: der Stempel der Fassung liegt als eigenes Bild auf der Karte
+                    const stempel = cards[i].querySelector('.ks-st');
+                    if (stempel && window.KartenStempel) window.KartenStempel.malen(ctx, stempel, x, y, CARD_W, CARD_H);
                     ctx.restore();
                 } else {
                     // Placeholder

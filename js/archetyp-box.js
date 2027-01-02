@@ -1724,13 +1724,14 @@
                 const sch = String(z[0] || '');
                 const preis = typeof z[1] === 'number' ? z[1] : null;
                 const meta = z[2] && typeof z[2] === 'object' ? z[2] : null;
+                const cm = (meta && meta.cm) || null;   // DA-113: Cardmarket-Produkt genau dieser Fassung
                 if (meta && sch !== 'normal' && sch !== 'holo' && sch !== 'reverse') {
-                    zeilen.push({ key: sch, schluessel: sch, preis: preis, gesperrt: false, serie: meta.serie || null, folie: meta.folie || null, unklar: !!meta.unklar });
+                    zeilen.push({ key: sch, schluessel: sch, preis: preis, gesperrt: false, serie: meta.serie || null, folie: meta.folie || null, unklar: !!meta.unklar, cm: cm });
                     return;
                 }
-                if (!grund && (sch === 'normal' || sch === 'holo')) { grund = true; zeilen.push({ key: 'n', schluessel: sch, preis: preis, gesperrt: false }); }
-                else if (!rev && sch === 'reverse') { rev = true; zeilen.push({ key: 'r', schluessel: sch, preis: preis, gesperrt: false }); }
-                else zeilen.push({ key: sch, schluessel: sch, preis: preis, gesperrt: false, herkunft: (meta && meta.herkunft) || null });
+                if (!grund && (sch === 'normal' || sch === 'holo')) { grund = true; zeilen.push({ key: 'n', schluessel: sch, preis: preis, gesperrt: false, cm: cm }); }
+                else if (!rev && sch === 'reverse') { rev = true; zeilen.push({ key: 'r', schluessel: sch, preis: preis, gesperrt: false, cm: cm }); }
+                else zeilen.push({ key: sch, schluessel: sch, preis: preis, gesperrt: false, herkunft: (meta && meta.herkunft) || null, cm: cm });
             });
             // FE-122 (Hausi 18.12.2026): ohne Grundfassung in den Daten (nur Cosmos, nur
             // Stempel, nur Gold …) ist „Normal“ keine verfuegbare Version. Die Zeile bleibt
@@ -2247,22 +2248,24 @@
         }
     }
 
-    async function laden(erzwingen) {
+    /** streng: nur der Stand vom Server zählt. Ohne Antwort wirft es, statt auf den Spiegel zu fallen (js/tausch.js bucht darauf). */
+    async function laden(erzwingen, streng) {
         const u = nutzer();
         if (!u) { boxen = []; boxenStand++; autoBox = null; autoBoxRot = null; autoBoxLegal = null; geladenFuer = null; return boxen; }
         if (geladenFuer === u.uid && !erzwingen) return boxen;
-        if (ladeLauf) return ladeLauf;
+        if (ladeLauf) { if (!streng) return ladeLauf; await ladeLauf; }
         ladeLauf = (async function () {
             const col = sammlung();
             try {
                 if (!col) throw new Error('keine Datenbank');
-                const snap = await col.get();
+                const snap = await (streng ? col.get({ source: 'server' }) : col.get());
                 boxen = snap.docs.map(function (d) { return Object.assign({ id: d.id }, d.data()); });
                 boxenStand++;
                 geladenFuer = u.uid;
                 spiegelSchreiben();
             } catch (e) {
                 console.warn('[ArchetypBox] Boxen nicht ladbar:', e && e.message);
+                if (streng) throw e;
                 boxen = spiegelLesen(u.uid);
                 boxenStand++;
                 geladenFuer = u.uid;
@@ -4165,6 +4168,20 @@
         if (daten === undefined) return undefined;
         return daten[String(nummer || '').replace(/^0+(?=\w)/, '').toUpperCase()] || null;
     }
+    /** Die Zeile einer Fassung; ohne Schlüssel oder mit 'n' die Grundfassung. 30th Celebration: jeder Druck trägt den Stempel, die einzige Fassung ist die Grundfassung. */
+    function fassungVon(set, number, key) {
+        const d = variantenVon(set, number) || [], grund = !key || key === 'n';
+        return d.find(function (x) { return grund ? x[0] === 'normal' || x[0] === 'holo' : x[0] === key; }) || (grund && d.length === 1 ? d[0] : null);
+    }
+    /** Alle Fassungen dieser Sets holen; true, wenn etwas Neues dazukam. Die Tauschliste zeichnet danach EINMAL neu. */
+    async function variantenLaden(sets) {
+        let neu = false;
+        if (!variantenIndex) { variantenIndexLaeuft = true; variantenIndex = ((await jsonHolen('kartenvarianten/_index.json')) || {}).sets || {}; neu = true; }
+        await Promise.all(Array.from(new Set(sets)).filter(function (s) { return s in variantenIndex && variantenCache[s] === undefined; }).map(async function (s) {
+            variantenCache[s] = (await jsonHolen('kartenvarianten/' + s + '.json')) || {}; neu = true;
+        }));
+        return neu;
+    }
     /*
      * FE-95 (Hausi 16.12.2026, DRI 20 mit Play!-Stempel): der Play! Pokémon
      * Stempel ist in der Kartendatenbank eine EIGENE Karte (Prize-Pack-Kachel)
@@ -4266,6 +4283,20 @@
         const einzige = zeilen.find(function (z) { return z.key === 'n' && !z.ersatz; });
         if (einzige && einzige.preis == null) einzige.preis = p.trend;
     }
+    /** UI-184: eine gestempelte Fassung zeigt ihr eigenes Bild; Tippen zeigt es groß. */
+    function stempelKnopf(x, i, z) {
+        const K = window.KartenStempel;
+        if (!K || !K.art(z.schluessel)) return '';
+        const f = K.fassung(x.set, x.number, z.schluessel, x.bild, rec(x.set, x.number), seiteDeutsch() ? 'de' : 'en');
+        return '<button type="button" class="abx-vt-bild" aria-label="' + esc(tx('abx.fassungGross', { name: z.name }, '{name} groß zeigen')) + '" onclick="ArchetypBox._fGross(' + i + ',\'' + esc(z.schluessel) + '\')">'
+            + K.html(f, '', 'loading="lazy" referrerpolicy="no-referrer"') + '</button>';
+    }
+    function fassungGross(i, schluessel) {
+        const x = fenster && fenster.liste && fenster.liste[i];
+        const K = window.KartenStempel;
+        if (!x || !K) return;
+        K.gross(K.fassung(x.set, x.number, schluessel, x.bild, rec(x.set, x.number), seiteDeutsch() ? 'de' : 'en'), x.set + ' ' + x.number + ' · ' + variantenName(schluessel, seiteDeutsch()));
+    }
     function variantenTabelle(x, i, sk, revOk, p, rp, nurSammlung) {
         const daten = variantenVon(x.set, x.number);
         playStempelUmziehen(x, sk);
@@ -4282,7 +4313,7 @@
         ersatzAusblenden(zeilen, x, sk, deutsch);
         const kopf = '<span class="abx-vt-k">' + esc(tx('abx.variante', null, 'Variante')) + '</span><span class="abx-vt-k">'
             + esc(tx('abx.fensterSammlung', null, 'Sammlung')) + '</span>'
-            + (nurSammlung ? '<span class="abx-vt-k">' + esc(tx('abx.tauschSpalte', null, 'Tausch')) + '</span>'
+            + (nurSammlung ? '<span class="abx-vt-k">' + esc(fenster && fenster.boxTeile && fenster.boxTeile.length ? tx('abx.tauschBoxSpalte', null, 'Tausch · Box') : tx('abx.tauschSpalte', null, 'Tausch')) + '</span>'
                 : '<span class="abx-vt-k">' + esc(tx('abx.fensterBoxZeile', null, 'In der Box')) + '</span>');
         return '<div class="abx-vt' + (nurSammlung ? ' is-sammlung' : '') + '">' + kopf + zeilen.map(function (z) {
             const sw = sammlungWert(sk, z.key, x);
@@ -4293,9 +4324,14 @@
                 : z.ohneMuster ? tx('abx.ohneMusterHinweis', null, 'bitte einem Muster zuordnen')
                 : (z.preis != null ? euro(z.preis) : tx('abx.preisKein', null, 'kein Preis'));
             const alt = z.ohneMuster || z.verwaist || z.unklar || z.ersatz;
-            return '<span class="abx-vt-name' + (alt ? ' is-alt' : '') + '">' + esc(z.name) + '<small>' + esc(unter) + '</small></span>'
+            // DA-113: der Preis führt zu dem Produkt, von dem er stammt
+            const link = !alt && z.preis != null && z.cm && window.KartenStempel
+                ? window.KartenStempel.produktLink(z.cm, deutsch ? 'de' : 'en', z.key === 'r') : '';
+            const preisHtml = link ? '<a class="abx-vt-preis" href="' + esc(link) + '" target="_blank" rel="noopener noreferrer" title="'
+                + esc(tx('abx.fassungCardmarket', null, 'Diese Fassung auf Cardmarket')) + '">' + esc(unter) + ' ↗</a>' : esc(unter);
+            return '<span class="abx-vt-name' + (alt ? ' is-alt' : '') + '">' + stempelKnopf(x, i, z) + '<span>' + esc(z.name) + '<small>' + preisHtml + '</small></span></span>'
                 + zaehlerHtml('s', i, sw, z.name, (z.gesperrt || z.verwaist || z.unklar || z.ersatz) && !sw, z.key, alt)
-                + (nurSammlung ? tauschZeile(tauschId(sk, z.key), i, z.name, z.gesperrt || z.verwaist || z.unklar || z.ersatz)
+                + (nurSammlung ? tauschZeile(tauschId(sk, z.key), i, z.name, z.gesperrt || z.verwaist || z.unklar || z.ersatz, alt ? '' : boxKnopf(i, z))
                     : zaehlerHtml('b', i, bw, z.name, (z.gesperrt || z.verwaist || z.unklar || z.ersatz) && !bw, z.key, alt));
         }).join('') + '</div>';
     }
@@ -4421,7 +4457,7 @@
      * JSON-Zeichenkette in doppelten Anfuehrungszeichen hinein.
      */
     function jsArg(s) { return esc(JSON.stringify(String(s == null ? '' : s))); }
-    function tauschZeile(id, i, label, gesperrt) {
+    function tauschZeile(id, i, label, gesperrt, dazu) {
         const n = (window.userTradelist && window.userTradelist.has(id))
             ? ((window.userTradelistCounts && window.userTradelistCounts.get(id)) || 1) : 0;
         const titel = n ? tx('abx.tauschAn', { n: n }, '{n}× auf der Tauschliste — tippen nimmt eine weg')
@@ -4430,7 +4466,7 @@
             + ' aria-pressed="' + (n ? 'true' : 'false') + '" title="' + esc(titel) + '" aria-label="' + esc(label + ': ' + titel) + '"'
             + ' onclick="ArchetypBox._fTausch(' + jsArg(id) + ')">&#8644;' + (n ? ' ' + esc(n) : '') + '</button>'
             + (n ? '<button type="button" class="abx-tausch-plus" aria-label="' + esc(label + ': ' + tx('abx.tauschMehr', null, 'eine mehr tauschen')) + '"'
-                + ' onclick="ArchetypBox._fTauschPlus(' + jsArg(id) + ')">+</button>' : '') + '</span>';
+                + ' onclick="ArchetypBox._fTauschPlus(' + jsArg(id) + ')">+</button>' : '') + (dazu || '') + '</span>';
     }
     async function fensterTausch(id) {
         if (!id) return;
@@ -4490,9 +4526,66 @@
         const teile = String(id || '').split('|');
         const sk = teile.slice(0, 3).join('|');
         const key = teile[3];
+        // Der Play!-Stempel liegt unter dem Schlüssel der Kartendatenbank (FE-95), nicht bei den Fassungen
+        if (key === PLAY_STEMPEL) { const o = bestandOrt(id); return (o.art === 'normal' ? besitzIn(o.id) : 0) + alterPlayStempel(sk); }
         if (!key) return besitzIn(sk);
         if (key === 'reverse') return besitzReverseIn(sk);
         return typeof window.sammlungVarianteVon === 'function' ? window.sammlungVarianteVon(sk, key) : 0;
+    }
+    /** Wo der Bestand dieser Kennung liegt: {art: 'normal'|'reverse'|'variante', id, key} (js/tausch.js). */
+    function bestandOrt(id) {
+        const t = String(id || '').split('|'), sk = t.slice(0, 3).join('|'), key = t[3];
+        if (!key) return { art: 'normal', id: sk, key: '' };
+        if (key === 'reverse') return { art: 'reverse', id: sk, key: '' };
+        const pk = key === PLAY_STEMPEL && !alterPlayStempel(sk) ? prizePackSchluessel({ set: t[1], number: t[2] }, { name: t[0] }) : null;
+        return pk ? { art: 'normal', id: pk, key: '' } : { art: 'variante', id: sk, key: key };
+    }
+    /** Die Boxen, in denen genau diese Fassung als echte Karte steckt: [{boxId, name, kartenId, druckId, key, n}], Spielboxen zuletzt. */
+    function boxStellen(id) {
+        const t = String(id || '').split('|'), pps = /^PPS\d+([A-Z0-9]+)$/i.exec(t[1] || '');
+        const ziel = pps ? [t[0], pps[1].toUpperCase(), t[2], PLAY_STEMPEL].join('|') : id, aus = [];
+        boxen.concat([autoBox, autoBoxLegal, autoBoxRot].filter(Boolean)).forEach(function (b) {
+            (b.karten || []).forEach(function (roh) {
+                const k = normiert(roh);
+                if (k.status === 'proxy') return;
+                (k.drucke || []).forEach(function (d) {
+                    const sk = sammlungsSchluessel(d, k);
+                    const nimm = function (key, n) { if (n > 0 && tauschId(sk, key) === ziel) aus.push({ boxId: b.id, name: fensterName(b), kartenId: roh.id, druckId: d.id, key: key, n: n }); };
+                    nimm('n', Math.max(0, nullBis(d.n) - nullBis(d.r) - variantenSumme(d.v))); nimm('r', nullBis(d.r));
+                    if (d.v) Object.keys(d.v).forEach(function (key) { nimm(key, nullBis(d.v[key])); });
+                });
+            });
+        });
+        return aus;
+    }
+    /**
+     * Die Boxen, wie sie nach dem Leeren (richtung -1) oder Zurücklegen (1) der Stellen aussehen: [{box, ref, daten}]. Geschrieben
+     * wird nichts; js/tausch.js legt ref und daten in denselben Schreibvorgang wie die Sammlung und ruft danach boxenUebernehmen.
+     */
+    function boxenBerechnen(stellen, richtung) {
+        const neu = new Map(), col = sammlung();
+        stellen.forEach(function (s) {
+            const box = neu.get(s.boxId) || boxVon(s.boxId), roh = box && (box.karten || []).find(function (k) { return k.id === s.kartenId; });
+            if (!roh) return;
+            const liste = fensterListe(normiert(roh)), j = liste.findIndex(function (x) { return x.id === s.druckId; });
+            if (j < 0) return;
+            const b = druckeSetzen(box, s.kartenId, druckVariante(liste, j, s.key, richtung * s.n)); b.id = box.id; neu.set(s.boxId, b);
+        });
+        return Array.from(neu.values()).map(function (b) { const daten = JSON.parse(JSON.stringify(b)); delete daten.id; return { box: b, ref: col.doc(b.id), daten: daten }; });
+    }
+    function boxenUebernehmen(liste) {
+        liste.forEach(function (x) {
+            const b = x.box;
+            if (istRotSpielbox(b)) autoBoxRot = b; else if (istLegalSpielbox(b)) autoBoxLegal = b; else if (istAutoSpielbox(b)) autoBox = b;
+            else boxen = boxen.map(function (y) { return y.id === b.id ? b : y; });
+        });
+        boxenStand++;
+        spiegelSchreiben();
+    }
+    /** Auswahl der Fassungen eines Prints für js/tausch.js: [{key, name}], Grundfassung zuerst. */
+    function fassungsWahl(id) {
+        const t = String(id || '').split('|'), r = rec(t[1], t[2]), daten = variantenVon(t[1], t[2]);
+        return variantenZeilen(daten, reverseMoeglich(r && r.rarity, reversePreis(r)), null, seiteDeutsch()).filter(function (z) { return !z.ersatz && !z.unklar && !z.ohneMuster; });
     }
     let tauschTakt = null;
     let tauschLaeuft = false;
@@ -4636,6 +4729,101 @@
         d.style.zIndex = isFinite(z) ? String(z + 1) : '';
         d.classList.remove('d-none');
         fensterZeichnen();
+        // FE-156: ob die Karte in eine Box gehört, weiß das Fenster erst mit geladenen Boxen
+        if (nutzer() && !geladenFuer) laden().then(function () { if (fenster && fenster.modus === 'sammlung') fensterZeichnen(); });
+    }
+
+    /*
+     * FE-156 (Hausi 01.01.2027): im Sammlungsfenster, auch nach „Karte scannen“, neben „Tauschen“ der Knopf „Box“.
+     * Er zeigt nur die Boxen, in denen die Karte vorkommt, und packt die gewählte Menge genau dieser Fassung ein.
+     * Gelesen werden die gespeicherten Boxen; das Fenster gleicht dabei keine Spielbox ab.
+     */
+    function boxTeileVon(liste) {
+        if (!nutzer() || !geladenFuer) return [];
+        const ids = new Set(liste.map(function (x) { return x.id; }));
+        const aus = [];
+        [autoBox, autoBoxLegal, autoBoxRot].filter(Boolean).concat(boxen).forEach(function (b) {
+            const roh = (b.karten || []).find(function (k) { return ids.has(kartenId(k.set, k.number)) || (k.drucke || []).some(function (d) { return ids.has(d.id); }); });
+            if (roh) aus.push({ boxId: b.id, kartenId: roh.id });
+        });
+        return aus;
+    }
+    function boxKnopf(i, z) {
+        if (!fenster || !fenster.boxTeile || !fenster.boxTeile.length) return '';
+        return '<button type="button" class="abx-tausch-z abx-box-z" aria-label="' + esc(z.name + ': ' + tx('abx.boxEinpacken', null, 'In eine Archetyp-Box packen')) + '" title="'
+            + esc(tx('abx.boxEinpacken', null, 'In eine Archetyp-Box packen')) + '" onclick="ArchetypBox._fBoxWahl(' + i + ',' + jsArg(z.key) + ')">' + esc(tx('abx.boxKurz', null, 'Box')) + '</button>';
+    }
+    function boxWahlOeffnen(i, key) {
+        if (!fenster || !fenster.liste || !fenster.liste[i]) return;
+        fenster.boxWahl = { i: i, key: key, menge: {} };
+        let d = el('abxBoxWahl');
+        if (!d) {
+            d = document.createElement('div');
+            d.id = 'abxBoxWahl'; d.className = 'abx-dialog';
+            d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true'); d.setAttribute('aria-labelledby', 'abxBoxWahlTitel');
+            d.innerHTML = '<div class="abx-dialog-inhalt abx-fenster"></div>';
+            d.addEventListener('click', function (e) { if (e.target === d) boxWahlSchliessen(); });
+            document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && fenster && fenster.boxWahl) { e.stopImmediatePropagation(); boxWahlSchliessen(); } }, true);
+            document.body.appendChild(d);
+        }
+        const unten = el('abxVertDialog');
+        const z = unten ? parseInt(getComputedStyle(unten).zIndex, 10) : NaN;
+        d.style.zIndex = isFinite(z) ? String(z + 1) : '';
+        d.classList.remove('d-none');
+        boxWahlZeichnen();
+    }
+    function boxWahlSchliessen() {
+        const d = el('abxBoxWahl');
+        if (d) d.classList.add('d-none');
+        if (fenster) { fenster.boxWahl = null; fensterZeichnen(); }
+    }
+    /** Stand einer Box für die gewählte Fassung: {box, k, liste, j, drin, soll, offen, fassung}. */
+    function boxWahlTeil(t) {
+        const w = fenster.boxWahl, x = fenster.liste[w.i], box = boxVon(t.boxId);
+        const roh = box && (box.karten || []).find(function (k) { return k.id === t.kartenId; });
+        if (!roh) return null;
+        const k = normiert(roh), liste = fensterListe(k), j = liste.findIndex(function (y) { return y.id === x.id; });
+        if (j < 0) return null;
+        const drinZahl = drin(k), soll = gefordertVon(k);
+        return { box: box, k: k, liste: liste, j: j, drin: drinZahl, soll: soll, proxy: k.status === 'proxy', offen: Math.max(0, soll - drinZahl), fassung: boxWert(liste[j], w.key) };
+    }
+    function boxWahlZeichnen() {
+        const d = el('abxBoxWahl');
+        if (!d || !fenster || !fenster.boxWahl) return;
+        const w = fenster.boxWahl, x = fenster.liste[w.i];
+        const name = w.key === 'n' ? '' : ' · ' + variantenName(w.key === 'r' ? 'reverse' : w.key, seiteDeutsch());
+        const zeilen = fenster.boxTeile.map(function (t, n) {
+            const s = boxWahlTeil(t);
+            if (!s) return '';
+            const menge = w.menge[n] || Math.max(1, s.offen);
+            w.menge[n] = menge;
+            return '<div class="abx-bw-zeile"><span class="abx-vt-name"><span>' + esc(fensterName(s.box)) + '<small>'
+                + esc(tx('abx.bwStand', { n: s.drin, soll: s.soll > 0 ? s.soll : '–' }, '{n} von {soll} drin')
+                    + (s.proxy ? ' (Proxy)' : s.soll > 0 && !s.offen ? ' · ' + tx('abx.bwKomplett', null, 'komplett') : '')
+                    + (s.fassung ? ' · ' + tx('abx.bwFassung', { n: s.fassung }, 'davon {n}× diese Fassung') : '')) + '</small></span></span>'
+                + '<span class="abx-z"><button type="button" onclick="ArchetypBox._fBoxMenge(' + n + ',-1)" aria-label="' + esc(fensterName(s.box) + ' ' + tx('abx.zWeniger', null, 'weniger')) + '">−</button>'
+                + '<b class="abx-bw-n">' + menge + '</b><button type="button" onclick="ArchetypBox._fBoxMenge(' + n + ',1)" aria-label="' + esc(fensterName(s.box) + ' ' + tx('abx.zMehr', null, 'mehr')) + '">+</button></span>'
+                + '<button type="button" class="btn ' + (s.soll > 0 && !s.offen ? 'btn-outline' : 'btn-primary') + ' abx-bw-los" onclick="ArchetypBox._fBoxPacken(' + n + ')">' + esc(tx('abx.bwPacken', null, 'Einpacken')) + '</button></div>';
+        }).join('');
+        d.querySelector('.abx-dialog-inhalt').innerHTML = '<h3 id="abxBoxWahlTitel">' + esc(tx('abx.bwTitel', null, 'In welche Box?')) + '</h3>'
+            + '<p class="abx-dialog-zeile">' + esc(x.set + ' ' + x.number + name) + '</p>' + zeilen
+            + '<div class="abx-dialog-fuss"><button type="button" class="btn btn-outline" onclick="ArchetypBox._fBoxZu()">' + esc(tx('abx.fertig', null, 'Fertig')) + '</button></div>';
+    }
+    function boxMenge(n, delta) {
+        const w = fenster && fenster.boxWahl;
+        if (!w) return;
+        w.menge[n] = Math.min(MAX_ANZAHL, Math.max(1, (w.menge[n] || 1) + delta));
+        boxWahlZeichnen();
+    }
+    function boxPacken(n) {
+        const w = fenster && fenster.boxWahl, t = w && fenster.boxTeile[n], s = t && boxWahlTeil(t);
+        if (!s) return;
+        const neu = druckVariante(s.liste, s.j, w.key, w.menge[n]);
+        if (neu[s.j].n === nullBis(s.liste[s.j].n)) { toast(tx('abx.bwVoll', { n: MAX_ANZAHL }, 'Mehr als {n} Stück passen nicht in eine Box.'), 'warning'); return; }
+        aendern(t.boxId, function (b) { return druckeSetzen(b, t.kartenId, neu); });
+        toast(tx('abx.bwGepackt', { n: w.menge[n], box: fensterName(s.box) }, '{n}× in „{box}“ gepackt'), 'success');
+        w.menge[n] = 0;
+        boxWahlZeichnen();
     }
     function sammlungsKarte(set, number, name) {
         const r0 = rec(set, number);
@@ -4652,6 +4840,7 @@
         const liste = druckeDerKarte(k);
         fenster.liste = liste;
         fenster.wunschMenge = 1;
+        fenster.boxTeile = boxTeileVon(liste);
         const drucke = liste.map(function (x, i) {
             const r = rec(x.set, x.number);
             const p = preisVon(r);
@@ -4669,7 +4858,9 @@
                 + '<a class="abx-artwork-btn abx-knopf-limitless" href="' + esc(lim) + '" target="_blank" rel="noopener noreferrer">Limitless</a>'
                 + '<button type="button" class="abx-artwork-btn abx-knopf-proxy" onclick="ArchetypBox._fAktion(\'proxy\',' + i + ')">'
                 + esc(tx('abx.knopfProxy', null, 'Proxy')) + '</button>'
-                + '<button type="button" class="abx-artwork-btn abx-knopf-cardmarket" onclick="ArchetypBox._fAktion(\'cardmarket\',' + i + ')">Cardmarket</button>'
+                // Nennt eine Fassung ihr Produkt, führt ihr Preis dorthin; der Knopf bliebe ein zweiter Weg zum selben Ziel
+                + ((variantenVon(x.set, x.number) || []).some(function (z) { return z[1] != null && z[2] && z[2].cm; }) ? ''
+                    : '<button type="button" class="abx-artwork-btn abx-knopf-cardmarket" onclick="ArchetypBox._fAktion(\'cardmarket\',' + i + ')">Cardmarket</button>')
                 + '</div></div>'
                 + variantenTabelle(x, i, sk, revOk, p, rp, true)
                 + '</div>';
@@ -5648,11 +5839,11 @@
         _fTauschPlus: fensterTauschPlus,
         tauschId: tauschId,
         variantenName: variantenName,
-        variantenPreis: function (set, number, key) {
-            const d = variantenVon(set, number);
-            const z = (d || []).find(function (x) { return x[0] === key; });
-            return z ? z[1] : null;
-        },
+        variantenPreis: function (set, number, key) { const z = fassungVon(set, number, key); return z ? z[1] : null; },
+        variantenLaden: variantenLaden,
+        bestandOrt: bestandOrt, boxStellen: boxStellen, boxenBerechnen: boxenBerechnen, boxenUebernehmen: boxenUebernehmen, fassungen: fassungsWahl,
+        variantenProdukt: function (set, number, key) { const z = fassungVon(set, number, key); return (z && z[2] && z[2].cm) || null; },
+        _fGross: fassungGross, _fBoxWahl: boxWahlOeffnen, _fBoxMenge: boxMenge, _fBoxPacken: boxPacken, _fBoxZu: boxWahlSchliessen,
         _fAktion: fensterAktion,
         sammlungOeffnen: sammlungOeffnen,
         sammlungsZahl: sammlungsZahl,

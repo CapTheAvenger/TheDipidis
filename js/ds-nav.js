@@ -253,7 +253,11 @@
                 sideQuestMenue(false);
                 var g = GROUPS.filter(function (x) { return x.id === btn.dataset.dsGroup; })[0];
                 if (!g) return;
-                if (g.href) { window.location.href = g.href; return; }
+                if (g.href) {
+                    // UI-183: in der App geht es in die App TCG Showdown; die Zuweisung an location sieht die Brücke nicht
+                    if (!(window.DipidisApp && window.DipidisApp.oeffne(g.href))) window.location.href = g.href;
+                    return;
+                }
                 if (typeof window.switchTabAndUpdateMenu === 'function') {
                     window.switchTabAndUpdateMenu(g.go);
                 } else if (typeof window.switchTab === 'function') {

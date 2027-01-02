@@ -25,7 +25,7 @@ ts="$(date -u +'%Y%m%d%H%M')"
 # sed -i works in place. The capture-and-replace patterns mirror the
 # regexes in bump-version.ps1 exactly. Using POSIX BRE because GNU sed
 # accepts \d via the -E switch only — we stick to [0-9] for portability.
-sed -i -E "s/\\?v=[0-9]+/?v=${ts}/g" index.html
+sed -i -E "s/\\?v=[0-9]+/?v=${ts}/g" index.html binder.html
 sed -i -E "s/window\\.APP_VERSION[[:space:]]*=[[:space:]]*'[^']+'/window.APP_VERSION = '${ts}'/" index.html
 
 # --- index.html: window._formatWindow snapshot ---

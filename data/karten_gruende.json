@@ -2,7 +2,7 @@
  "_meta": {
   "zweck": "FE-138: warum einzelne Karten in einem Deck stehen. Von Hand gepflegt, gezeigt in der Deck-Analyse.",
   "regel": "Nur, was der Kartentext belegt. Siegquoten und Anteile stehen NICHT hier (sie altern); den Anteil liest die Seite aus den geladenen Listen. Neuer Eintrag: Set, Nummer, Grund, Grenze, Beleg.",
-  "stand": "2026-12-31",
+  "stand": "2027-01-02",
   "quelle": "Kartentexte (pokemon-tcg-data), Karten-Synergien im Projektwissen (claude/office/synergien.md)"
  },
  "decks": {
@@ -528,6 +528,38 @@
     "grenze_de": "Schützt keine Pokémon mit Rule Box und nicht vor den Schadensmarken von Phantom Dive.",
     "grenze_en": "Does not protect Pokémon with a Rule Box, and does not stop the damage counters from Phantom Dive.",
     "beleg": "DRI 10, SCR 58, SFA 47, TWM 130"
+   }
+  ],
+  "Archaludon Dudunsparce": [
+   {
+    "set": "SSP",
+    "nr": "130",
+    "name": "Archaludon ex",
+    "de": "Legt beim Entwickeln zwei Metall-Energien aus der Ablage an; mit der Energie des Zugs greift es sofort für 220 an. Im nächsten Zug des Gegners hat es keine Schwäche.",
+    "en": "When it evolves, it attaches two Metal Energy from the discard pile; with the Energy for the turn it attacks right away for 220. It has no Weakness during the opponent's next turn.",
+    "grenze_de": "Nur Basis-Energie und nur, wenn sie schon in der Ablage liegt.",
+    "grenze_en": "Basic Energy only, and only if it is already in the discard pile.",
+    "beleg": "SSP 130"
+   },
+   {
+    "set": "SCR",
+    "nr": "118",
+    "name": "Fan Rotom",
+    "de": "Holt im ersten eigenen Zug bis zu drei farblose Pokémon mit höchstens 100 HP, hier Dunsparce.",
+    "en": "On your first turn it searches for up to three Colorless Pokémon with 100 HP or less, here Dunsparce.",
+    "grenze_de": "Nur im ersten Zug und nur einmal.",
+    "grenze_en": "First turn only, and only once.",
+    "beleg": "SCR 118"
+   },
+   {
+    "set": "CRI",
+    "nr": "80",
+    "name": "Prism Tower",
+    "de": "Zwei Handkarten abwerfen, eine ziehen. So kommt Metall für Archaludon ex in die Ablage.",
+    "en": "Discard two cards from your hand to draw one. That puts Metal Energy into the discard pile for Archaludon ex.",
+    "grenze_de": "Gilt für beide Spieler.",
+    "grenze_en": "Works for both players.",
+    "beleg": "CRI 80, SSP 130"
    }
   ]
  }

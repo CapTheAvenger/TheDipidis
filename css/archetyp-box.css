@@ -505,3 +505,53 @@
 .abx-umzug-karte img { width: 48px; aspect-ratio: 63 / 88; object-fit: cover; border-radius: 4px; flex: none; }
 .abx-umzug-karte b { color: var(--ink); }
 .abx-umzug-mehr { align-self: center; font-size: var(--fs-sm); color: var(--ink-3); }
+
+/* UI-184: gestempelte Fassung mit eigenem Bild; der Stempel liegt in Prozent auf dem Kartenbild (js/karten-stempel.js). */
+.ks-karte { position: relative; display: block; line-height: 0; }
+.ks-karte .ks-bild { width: 100%; display: block; }
+.ks-karte .ks-st, .abx-fenster-druck .ks-karte .ks-st { position: absolute; width: auto; height: auto; aspect-ratio: auto; background: none; border-radius: 0; outline: none; pointer-events: none; }
+.abx-vt-name { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.abx-vt-name > span { min-width: 0; }
+.abx-vt-bild { flex: none; width: 46px; padding: 0; border: 0; border-radius: 4px; background: none; cursor: zoom-in; overflow: hidden; }
+.abx-fenster-druck .abx-vt-bild .ks-bild { width: 100%; border-radius: 4px; outline: none; }
+.abx-vt-preis { display: inline-block; padding: 4px 0; color: var(--brand); font-weight: 700; text-decoration: none; }
+.abx-vt-preis:hover { text-decoration: underline; }
+.ks-gross { position: fixed; inset: 0; overscroll-behavior: contain; z-index: 2147483000; display: flex; align-items: center; justify-content: center; padding: 16px; background: rgba(0, 0, 0, 0.8); cursor: zoom-out; outline: none; }
+.ks-gross .ks-karte { width: min(420px, 92vw, 62vh); }
+.ks-gross .ks-bild { border-radius: 4.5% / 3.2%; }
+/* FE-156: einpacken aus dem Sammlungsfenster */
+/* Am Handy steht jede Fassung in zwei Zeilen: Bild, Name und Preis oben, darunter die Zähler und Knöpfe */
+@media (max-width: 520px) {
+    .abx-vt, .abx-vt.is-sammlung { grid-template-columns: auto minmax(0, 1fr); gap: 4px 10px; }
+    .abx-vt-k:first-child { display: none; }
+    .abx-vt-name { grid-column: 1 / -1; padding-top: 8px; border-top: 1px solid var(--line); }
+    .abx-vt-name small { display: inline; margin-left: 8px; }
+    .abx-vt-name.is-alt small { display: block; margin-left: 0; }
+    .abx-vt .abx-tausch-zelle { justify-content: flex-start; flex-wrap: wrap; }
+}
+.abx-bw-zeile { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 8px; align-items: center; padding: 8px 0; border-top: 1px solid var(--line); }
+.abx-vt.is-sammlung .abx-tausch-zelle { justify-content: flex-start; }
+.abx-bw-zeile .abx-z { justify-self: start; }
+.abx-bw-n { min-width: 1.6em; text-align: center; font-size: 16px; }
+.abx-bw-los { min-height: 36px; padding: 6px 12px; }
+
+/* FE-161, FE-162: markieren und abschließen in Tausch- und Wunschliste (js/tausch.js) */
+.tz-zeile { display: flex; align-items: center; justify-content: center; gap: 2px; margin-top: 6px; min-height: 40px; min-width: 0; }
+.tz-zeile button { flex: 0 1 40px; min-width: 0; padding: 0; height: 40px; border: 1px solid var(--line); border-radius: 20px; background: transparent; color: var(--ink-2); font-weight: 700; font-size: 16px; cursor: pointer; }
+.tz-zeile .tz-an { flex: 1 1 auto; font-size: 13px; padding: 0 2px; }
+.tz-zeile b { flex: 1 0 auto; min-width: 0; padding: 0; text-align: center; font-size: 13px; white-space: nowrap; }
+.tz-zeile button:disabled { opacity: .35; cursor: default; }
+.tz-zeile.tz-markiert { border-radius: 20px; background: var(--tint-ok); color: var(--tint-ok-ink); }
+.tz-zeile.tz-markiert button { border-color: var(--tint-ok-ink); color: var(--tint-ok-ink); }
+.tz-leiste { position: sticky; top: 8px; z-index: var(--z-sticky); display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; margin-bottom: 12px; padding: 10px 14px; border: 1px solid var(--tint-ok-ink); border-radius: var(--r-md); background: var(--surface-1); color: var(--ink); box-shadow: 0 4px 14px rgba(0, 0, 0, .18); }
+.tz-leiste[hidden] { display: none; }
+.tz-summen { display: flex; flex-direction: column; gap: 2px; font-size: var(--fs-sm); }
+.tz-knoepfe { display: flex; gap: 8px; margin-left: auto; }
+.tz-dialog h4 { margin: 14px 0 4px; }
+.tz-dialog ul { list-style: none; margin: 0; padding: 0; }
+.tz-dialog li { padding: 8px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.tz-dialog li small { display: block; color: var(--ink-3); font-size: var(--fs-sm); }
+.tz-dialog select { display: block; min-height: 40px; margin: 4px 0; max-width: 100%; font-size: 16px; }
+/* Nachbesserung der Abnahme 02.01.: eine Trennlinie in der Boxwahl, größere Tippfläche am Preis */
+.abx-bw-zeile .abx-vt-name { border-top: 0; padding-top: 0; }
+.abx-vt-preis { min-height: 32px; padding: 7px 0; }

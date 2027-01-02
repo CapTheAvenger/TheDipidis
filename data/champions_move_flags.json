@@ -2,7 +2,7 @@
  "_meta": {
   "quelle": "https://raw.githubusercontent.com/smogon/pokemon-showdown/master/data/moves.ts",
   "lizenz": "Pokemon Showdown, MIT",
-  "erzeugt_am": "2027-01-01T04:03:18+00:00",
+  "erzeugt_am": "2027-01-02T04:04:59+00:00",
   "erzeuger": "scripts/build_champions_move_flags.py",
   "attacken_im_bestand": 519,
   "davon_belegt": 519,
@@ -28,7 +28,7 @@
   ],
   "hinweis": "Nur Attacken, die data/champions_resources.json schon fuehrt. Diese Datei ergaenzt keine Attacke und korrigiert keine Staerke.",
   "ohne_eintrag": [],
-  "ohne_eintrag_stand": "2027-01-01"
+  "ohne_eintrag_stand": "2027-01-02"
  },
  "attacken": {
   "Accelerock": {

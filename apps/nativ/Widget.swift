@@ -95,3 +95,18 @@ struct WidgetAnsicht: View {
     }
 }
 let widgetGrund = Color(red: 20 / 255, green: 20 / 255, blue: 43 / 255)
+
+/// Widget „Karte scannen“ (FE-157). scan=1 versteht js/app-bruecke.js
+let scanLink = "thedipidis://open?p=%2F%23cards&scan=1"
+struct ScanAnsicht: View {
+    let rund: Bool
+    private var de: Bool { Locale.preferredLanguages.first?.hasPrefix("de") ?? true }
+    var body: some View {
+        if rund { Image(systemName: "camera.viewfinder").font(.system(size: 26)).accessibilityLabel(de ? "Karte scannen" : "Scan a card") } else {
+            VStack(spacing: 10) {
+                Image(systemName: "camera.viewfinder").font(.system(size: 54, weight: .light)).foregroundColor(Color(red: 1, green: 203 / 255, blue: 5 / 255))
+                Text(de ? "Karte scannen" : "Scan a card").font(.headline).foregroundColor(.white).lineLimit(1).minimumScaleFactor(0.7)
+            }.frame(maxWidth: .infinity, maxHeight: .infinity)
+        }
+    }
+}

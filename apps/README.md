@@ -19,4 +19,6 @@ Zwei eigenständige Apps, beide schlanke Hüllen (Capacitor 8.7.2) um die Seite:
 
 **Widget (TS-53):** nächstes Major und die Top-Decks unserer Prognose, auf dem iPhone in The Dipidis (`nativ/Widget.swift`, eigenes Ziel im Projekt, `nativ/widget-ziel.rb`), unter Android in TCG Showdown (`nativ/WidgetAnbieter.java`). Daten: `data/major_termine.json` (`scripts/major_termine.py`) und `data/meta_prognose.json`. In Sideloadly „Remove app extensions“ nicht anhaken, sonst fehlt es; es belegt bei Apple eine zweite App-Kennung.
 
+**Widget „Karte scannen“ (FE-157):** zweites Widget im selben Ziel (`ScanWidget` in `nativ/WidgetStart.swift`), Startbildschirm klein und Sperrbildschirm rund. Es öffnet `thedipidis://open?p=%2F%23cards&scan=1`; `js/app-bruecke.js` merkt sich `scan=1`, `js/karten-scan.js` öffnet die Kamera.
+
 **Ohne Apple-Entwicklerkonto geht nicht:** Mitteilungen vom Server, Einladungslinks, die direkt die App öffnen (Universal Links), TestFlight und App Store.

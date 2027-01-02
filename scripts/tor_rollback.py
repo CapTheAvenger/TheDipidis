@@ -63,6 +63,9 @@ NIE_ZURUECK = {"data/data_stand.json", "data/datenluecken.json"}
 # Kader, Namen; Ressourcen <- Nutzung, op.gg; Merkmale <- Ressourcen),
 # deshalb ist die Familie das ganze Champions-Datenpaket.
 FAMILIEN = [
+    # DA-113 (02.01.2027): rund 100 Setdateien aendern sich jeden Tag gemeinsam (Preise je Fassung, ein
+    # Erzeuger). Einzeln gezaehlt rissen sie MAX_KANDIDATEN, und das Zurueckrollen war fuer JEDE Datei aus.
+    ("kartenvarianten", re.compile(r"^data/kartenvarianten(/.+|_luecken\.json)$")),
     ("champions", re.compile(r"^(data/(champions_[^/]+|opgg_champions_moves\.json)"
                              r"|images/champions(-items)?/[^/]+)$")),
     # SC-39 (17.10.2026): der Wochenlauf rollt jetzt auch zurueck. Seine

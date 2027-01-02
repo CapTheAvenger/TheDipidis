@@ -320,6 +320,8 @@ jobs:
           cp sitemap.xml _site/
           # Anmeldeseite der Apps (apps/, js/app-login.js)
           cp app-login.html apps.html _site/
+          # Geteilter Binder (FE-159)
+          if [ -f binder.html ]; then cp binder.html _site/; fi
           cp -r .well-known _site/.well-known   # Android: Einladungslinks oeffnen die App
           # IMPRESSUM UND DATENSCHUTZERKLAERUNG — MIT RIEGEL.
           #

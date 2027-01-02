@@ -1,0 +1,3 @@
+Timestamp               Ty Process[PID:TID]
+2027-01-02 01:55:55.477 Df App[65662:28127] [com.apple.WebKit:Loading] 0x1042f5518 - [pageProxyID=7, webPageID=8, PID=65684] WebPageProxy::didSameDocumentNavigationForFrameViaJS: frameID=8589934593, isMainFrame=1, type=2
+2027-01-02 01:56:47.410 Df App[67259:2913f] [com.apple.WebKit:Loading] 0x1066ddc18 - [pageProxyID=7, webPageID=8, PID=67278] WebPageProxy::didSameDocumentNavigationForFrameViaJS: frameID=8589934593, isMainFrame=1, type=2

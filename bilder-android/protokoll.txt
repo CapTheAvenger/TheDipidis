@@ -1,0 +1,75 @@
+ok  Widget hat die Prognose geladen 
+ok  Widget hat die Termine geladen 
+Mozilla/5.0 (Linux; Android 14; sdk_gphone64_x86_64 Build/UE1A.230829.050; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/113.0.5672.136 Mobile Safari/537.36 DipidisApp/showdown Brücke true Plugins App,KeepAwake,StatusBar,SystemBars,Aufnahme,LocalNotifications,Network,SplashScreen,Haptics,CapacitorCookies,WebView,Filesystem,AppLauncher,Share,CapacitorHttp,Browser
+ok  Brücke läuft in der App 
+Netz {"connected":true,"connectionType":"wifi"} Practise offline |  | 18 of 511 card images · 2 MB |  | Pause
+Bilder: Practise offline |  | Every deck on this page is on your phone, images included. You can practise on a plane. |  | Load images of all 3,421 Standard cards (about 400 MB) -> Practise offline |  | Every deck on this page is on your phone, images included. You can practise on a plane. |  | Load images of all 3,421 Standard cards (about 400 MB)
+ok  Bilder der Decks liegen auf dem Handy Practise offline |  | Every deck on this page is on your phone, images included. You can practise on a plane. |  | Load images of all 3,421 Standard cards (about 400 MB)
+ok  Start ohne Netz navigator.onLine false
+ok  Partie ohne Netz, alle Kartenbilder da {"n":7,"kaputt":0,"text":"TCG Showdown\nDE\nP1 (Dragapult)\n⟳\nP1\nP2\n↶\nUndo\n↻\nNew\n✕\nQuit\nSetup\n\nChoose a Basic Pokémon as your Active. You can put more Basic Pokémon on your Bench.\n\nActive Pokémon\nActive\nBench\nYour hand — tap a Ba"}
+tippe Start now
+kein Knopf mehr: Sharing 1 file / P1-Dragapult--vs-P2-Basic-Box-.mp4 / No recommended people to share with / Nearby Share / Drive / Maps / Add to Maps / Messages / Photos / Upload to Photos
+Video -rw------- 1 u0_a192 u0_a192_cache 104052 2027-01-02 01:58 P1-Dragapult--vs-P2-Basic-Box-.mp4
+ok  Video ist entstanden -rw------- 1 u0_a192 u0_a192_cache 104052 2027-01-02 01:58 P1-Dragapult--vs-P2-Basic-Box-.mp4
+01-02 01:58:03.353  8964  9053 V Capacitor: callback: 43122416, pluginId: App, methodName: addListener, methodData: {"eventName":"backButton"}
+01-02 01:58:03.354  8964  8964 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+01-02 01:58:03.355  8964  9053 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 43122417, pluginId: App, methodName: getLaunchUrl
+01-02 01:58:03.355  8964  9053 V Capacitor: callback: 43122417, pluginId: App, methodName: getLaunchUrl, methodData: {}
+01-02 01:58:03.376  8964  8964 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+01-02 01:58:03.376  8964  9053 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 43122418, pluginId: SplashScreen, methodName: hide
+01-02 01:58:03.376  8964  9053 V Capacitor: callback: 43122418, pluginId: SplashScreen, methodName: hide, methodData: {}
+01-02 01:58:03.493  8964  8964 I Capacitor/Console: File:  - Line 323 - Msg: undefined
+01-02 01:58:03.517  8964  8964 I Capacitor/Console: File:  - Line 323 - Msg: undefined
+01-02 01:58:05.270  8964  8964 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+01-02 01:58:05.271  8964  9053 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 43122419, pluginId: KeepAwake, methodName: allowSleep
+01-02 01:58:05.271  8964  9053 V Capacitor: callback: 43122419, pluginId: KeepAwake, methodName: allowSleep, methodData: {}
+01-02 01:58:05.297  8964  8964 I Capacitor/Console: File:  - Line 323 - Msg: undefined
+01-02 01:58:14.796  8964  9053 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 43122420, pluginId: KeepAwake, methodName: keepAwake
+01-02 01:58:14.796  8964  9053 V Capacitor: callback: 43122420, pluginId: KeepAwake, methodName: keepAwake, methodData: {}
+01-02 01:58:14.796  8964  8964 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+01-02 01:58:14.823  8964  8964 I Capacitor/Console: File:  - Line 323 - Msg: undefined
+01-02 01:58:20.700  8964  9053 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 43122421, pluginId: KeepAwake, methodName: allowSleep
+01-02 01:58:20.700  8964  9053 V Capacitor: callback: 43122421, pluginId: KeepAwake, methodName: allowSleep, methodData: {}
+01-02 01:58:20.701  8964  8964 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+01-02 01:58:20.877  8964  8964 I Capacitor/Console: File:  - Line 323 - Msg: undefined
+01-02 01:58:25.756  8964  8964 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+01-02 01:58:25.757  8964  9053 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 43122422, pluginId: KeepAwake, methodName: keepAwake
+01-02 01:58:25.757  8964  9053 V Capacitor: callback: 43122422, pluginId: KeepAwake, methodName: keepAwake, methodData: {}
+01-02 01:58:25.771  8964  8964 I Capacitor/Console: File:  - Line 323 - Msg: undefined
+01-02 01:58:26.259  8964  8964 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+01-02 01:58:26.260  8964  9053 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 43122423, pluginId: Aufnahme, methodName: start
+01-02 01:58:26.260  8964  9053 V Capacitor: callback: 43122423, pluginId: Aufnahme, methodName: start, methodData: {}
+01-02 01:58:26.274  8964  8964 V Capacitor/AppPlugin: Notifying listeners for event pause
+01-02 01:58:26.274  8964  8964 D Capacitor/AppPlugin: No listeners found for event pause
+01-02 01:58:26.276  8964  8964 D Capacitor: App paused
+01-02 01:58:29.887  9281  9281 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 01:58:29.905  9281  9281 I AndroidRuntime: Using default boot image
+01-02 01:58:29.905  9281  9281 I AndroidRuntime: Leaving lock profiling enabled
+01-02 01:58:30.079  9281  9281 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+01-02 01:58:31.134  9281  9281 D AndroidRuntime: Shutting down VM
+01-02 01:58:32.206  8964  8964 D Capacitor: Unable to find a Capacitor plugin to handle requestCode, trying Cordova plugins 1516543747
+01-02 01:58:32.217   522  2150 I ActivityManager: Background started FGS: Allowed [callingPackage: app.thedipidis.showdown; callingUid: 10192; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { cmp=app.thedipidis.showdown/.AufnahmeDienst (has extras) }; code:PROC_STATE_TOP; tempAllowListReason:<null>; targetSdkVersion:36; callerTargetSdkVersion:36; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+01-02 01:58:32.225  8964  8964 D Capacitor/AppPlugin: Firing change: true
+01-02 01:58:32.225  8964  8964 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+01-02 01:58:32.225  8964  8964 D Capacitor/AppPlugin: No listeners found for event appStateChange
+01-02 01:58:32.225  8964  8964 V Capacitor/AppPlugin: Notifying listeners for event resume
+01-02 01:58:32.225  8964  8964 D Capacitor/AppPlugin: No listeners found for event resume
+01-02 01:58:32.234  8964  8964 D Capacitor: App resumed
+01-02 01:58:32.650  8964  8964 I Capacitor/Console: File:  - Line 323 - Msg: undefined
+01-02 01:58:34.587  9355  9355 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-02 01:58:34.591  9355  9355 I AndroidRuntime: Using default boot image
+01-02 01:58:34.591  9355  9355 I AndroidRuntime: Leaving lock profiling enabled
+01-02 01:58:34.719  9355  9355 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+01-02 01:58:34.753  8964  9053 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 43122424, pluginId: Aufnahme, methodName: stopp
+01-02 01:58:34.757  8964  9053 V Capacitor: callback: 43122424, pluginId: Aufnahme, methodName: stopp, methodData: {"name":"P1-Dragapult--vs-P2-Basic-Box-"}
+01-02 01:58:34.768  8964  8964 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+01-02 01:58:34.831  8964  8964 I Capacitor/Console: File:  - Line 323 - Msg: {"uri":"file:///data/user/0/app.thedipidis.showdown/cache/P1-Dragapult--vs-P2-Basic-Box-.mp4"}
+01-02 01:58:34.832  8964  8964 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+01-02 01:58:34.834  8964  9053 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 43122425, pluginId: Share, methodName: share
+01-02 01:58:34.835  8964  9053 V Capacitor: callback: 43122425, pluginId: Share, methodName: share, methodData: {"files":["file:\/\/\/data\/user\/0\/app.thedipidis.showdown\/cache\/P1-Dragapult--vs-P2-Basic-Box-.mp4"]}
+01-02 01:58:34.942  8964  8964 V Capacitor/AppPlugin: Notifying listeners for event pause
+01-02 01:58:34.943  8964  8964 D Capacitor/AppPlugin: No listeners found for event pause
+01-02 01:58:34.946  8964  8964 D Capacitor: App paused
+01-02 01:58:37.674  9355  9355 D AndroidRuntime: Shutting down VM
+      thedipidis.app: legacy_failure
+    versionName=1.0.18

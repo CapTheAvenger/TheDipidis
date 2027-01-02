@@ -211,6 +211,9 @@ FORM_DE = {
     ("Tatsugiri", "Droopy"):    ("label", "Hängende Form"),
     ("Tatsugiri", "Stretchy"):  ("label", "Gestreckte Form"),
     ("Greninja", "Bond"):       ("label", "Freundschaftsakt"),
+    # Waechter 02.01.2027: PokeAPI pokemon_form_names.csv, Form 10161
+    # "vivillon-fancy", Sprache 6 (Deutsch): form_name "Fantasiemuster".
+    ("Vivillon", "Fancy"):      ("label", "Fantasiemuster"),
 }
 
 

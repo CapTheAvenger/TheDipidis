@@ -18,7 +18,7 @@ const srv = http.createServer((q, a) => { let p = path.join(R, decodeURIComponen
   await p.evaluate(async () => {
     const SP = new Map(); window.__SP = SP; window.__U = []; const kopie = (d) => JSON.parse(JSON.stringify(d));
     const doc = (q) => ({ id: q.split('/').pop(), path: q, collection: (c) => col(q + '/' + c), set: async (d) => { SP.set(q, kopie(d)); }, update: async (...a) => { window.__U.push(a.length); }, delete: async () => { SP.delete(q); }, get: async () => ({ exists: SP.has(q), data: () => SP.get(q) }) });
-    const col = (q) => ({ doc: (i) => doc(q + '/' + (i || Math.random())), get: async () => { await new Promise((r) => setTimeout(r, 200)); if (window.__blind) throw new Error('blind'); return { docs: [...SP].filter(([k]) => k.startsWith(q + '/')).map(([k, v]) => ({ id: k.split('/').pop(), data: () => kopie(v) })) }; } });
+    const col = (q) => ({ doc: (i) => doc(q + '/' + (i || Math.random())), get: async (o) => { await new Promise((r) => setTimeout(r, 200)); if (window.__blind && (!window.__nur || q.endsWith(window.__nur))) { if (o && o.source === 'server') throw new Error('blind'); return { docs: [], empty: true, metadata: { fromCache: true } }; } return { docs: [...SP].filter(([k]) => k.startsWith(q + '/')).map(([k, v]) => ({ id: k.split('/').pop(), data: () => kopie(v) })) }; } });
     const auth1 = { currentUser: { uid: 'u1' }, onAuthStateChanged() {} }, db1 = { collection: col, batch: () => { const l = [], n = []; return { set: (r, d) => n.push([r, d]), update: (r, ...a) => l.push(a), delete() {}, commit: async () => { await new Promise((r) => setTimeout(r, 150)); if (window.__kaputt) throw new Error('offline'); for (const [r, d] of n) SP.set(r.path, kopie(d)); window.__U.push(l.length + n.length); } }; } };
     window.auth = auth1; window.db = db1; try { auth = auth1; db = db1; } catch (_) {}
     const dr = (n, v) => [{ id: 'TWM-22', set: 'TWM', number: '22', n, v }];
@@ -40,7 +40,7 @@ const srv = http.createServer((q, a) => { let p = path.join(R, decodeURIComponen
   for (const i of ['Sinistcha|TWM|22', 'Sinistcha|TWM|22', "N's Zorua|JTG|97|stempel-play-pokemon", 'Charmander|OBF|26', 'Charmander|OBF|26', 'Meganium|MEP|1']) await an(i);
   await T(200); await foto('1'); assert.equal(await p.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0);
   const fertig = p.locator('#tz-leiste-raus [data-tz-leiste=fertig]');
-  await p.evaluate(() => { window.__blind = true; }); await fertig.click(); await T(700); assert.equal(await p.locator('#tzDialog').count(), 0); await gleich('ohne Boxen und Binder wird nicht gebucht'); await p.evaluate(() => { window.__blind = false; });
+  for (const nur of ['', 'archetypBoxen', 'binder']) { await p.evaluate((x) => { window.__blind = true; window.__nur = x; }, nur); await fertig.click(); await T(900); assert.equal(await p.locator('#tzDialog').count(), 0); await gleich('keine Antwort vom Server (' + (nur || 'alles') + '): es wird nicht gebucht'); await p.evaluate(() => { window.__blind = false; window.__nur = ''; }); }
   await fertig.dblclick(); await p.waitForSelector('#tzDialog li'); await T(600); assert.equal(await p.locator('#tzDialog').count(), 1); console.log('ok  Doppelklick öffnet ein Fenster');
   await p.selectOption('#tzDialog select', 'r'); await T(300); await foto('2');
   const zeilen = await p.evaluate(() => [...document.querySelectorAll('#tzDialog li')].map((l) => l.querySelector('b').innerText + ' :: ' + l.querySelector('small').innerText)); console.log('    ' + zeilen.join('\n    '));

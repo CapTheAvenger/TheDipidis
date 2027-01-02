@@ -53,3 +53,9 @@ test('der Sammelbinder gibt die Karte her, egal unter welcher Kennung sie dort l
     assert.equal(binder[0].karten[0].n, 2, 'der alte Stand bleibt unberührt, bis das Konto zugesagt hat');
     assert.deepEqual(D.gebucht(weg, st, 1)[0].karten.map((k) => k.n).sort(), [1, 2]);
 });
+test('steht dieselbe Karte unter zwei Kennungen auf der Tauschliste, geht aus dem Binder nie mehr weg, als drin ist', () => {
+    const D = require(path.join(__dirname, '../../js/binder.js')), b = [{ id: 'x', name: 'X', karten: [{ id: 'Z|JTG|97|stempel-play-pokemon', n: 2 }] }];
+    const st = D.stellenIn(b, [{ id: 'Z|PPS9JTG|97', n: 2 }, { id: 'Z|JTG|97|stempel-play-pokemon', n: 2 }]);
+    assert.equal(st.reduce((s, x) => s + x.n, 0), 2);
+    assert.deepEqual(D.gebucht(D.gebucht(b, st, -1), st, 1)[0].karten, b[0].karten);
+});

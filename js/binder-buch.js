@@ -286,8 +286,9 @@ else{bool v=gl_FrontFacing;c=v?texture(V,t):texture(H,vec2(1.-t.x,t.y));float n=
         bb('vor').onclick = () => gehe(pos + 1); bb('zur').onclick = () => gehe(pos - 1);
         const taste = (e) => { if (e.target.matches('input,textarea') || document.querySelector('dialog[open]') || !W.isConnected || (document.activeElement && document.activeElement.closest('.modal-overlay,.abx-dialog,.ks-gross'))) return; if (e.key === 'ArrowRight') gehe(pos + 1); if (e.key === 'ArrowLeft') gehe(pos - 1); if (e.key === 'Escape') { if (zieh) ziehEnde(); else if (o.schliessen) zu(); } };
         document.addEventListener('keydown', taste);
-        // „Zurück“ im Browser schließt das Buch, statt darunter die Seite zu wechseln
-        const fort = () => { if (o.schliessen) zu(); }; window.addEventListener('popstate', fort);
+        // „Zurück“ im Browser schließt das Buch, statt darunter die Seite zu wechseln: das Buch bekommt einen eigenen Verlaufseintrag
+        const fort = () => zu(true);
+        if (o.schliessen) { try { history.pushState({ dsBinder: 1 }, ''); } catch (_) { /* dann ohne */ } window.addEventListener('popstate', fort); }
 
         /* ---------- Suche ---------- */
         let uhr; const frisch = () => { vergiss(); zeige(); };
@@ -365,9 +366,10 @@ else{bool v=gl_FrontFacing;c=v?texture(V,t):texture(H,vec2(1.-t.x,t.y));float n=
         cv.addEventListener('webglcontextlost', (e) => { e.preventDefault(); dreht = null; }); cv.addEventListener('webglcontextrestored', () => { if (!geschlossen) { start(); zeige(); } });
 
         let waechter = null;
-        function zu() {
-            if (geschlossen) return; geschlossen = true; document.removeEventListener('keydown', taste); window.removeEventListener('popstate', fort); if (waechter) waechter.disconnect(); vergiss(); if (ak) ak.close().catch(() => {});
+        function zu(ausVerlauf) {
+            if (geschlossen) return; geschlossen = true; document.querySelectorAll('dialog.bb-d[open]').forEach((x) => x.close()); document.removeEventListener('keydown', taste); window.removeEventListener('popstate', fort); if (waechter) waechter.disconnect(); vergiss(); if (ak) ak.close().catch(() => {});
             if (gl) { const e = gl.getExtension('WEBGL_lose_context'); if (e) e.loseContext(); } W.remove(); if (o.schliessen) o.schliessen();
+            if (o.schliessen && ausVerlauf !== true && history.state && history.state.dsBinder) history.back();
         }
         const stempelLaden = () => Promise.all([...new Set(K.filter((k) => k.st).map((k) => k.st.src))].filter((s) => !stempelBild.has(s)).map(async (s) => stempelBild.set(s, await ladeBild(s))));
         (async () => {

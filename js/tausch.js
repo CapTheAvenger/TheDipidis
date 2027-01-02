@@ -142,11 +142,14 @@
     }
 
     /* ---------- Übersicht und Buchung ---------- */
-    /** Boxen und Binder frisch aus dem Konto: gebucht wird nie auf einen alten Stand (zweites Gerät). Ohne Netz wird nicht gebucht. */
+    /**
+     * Boxen und Binder frisch vom Server, weil sie als ganzes Dokument geschrieben werden (zweites Gerät). Antwortet er nicht, wird
+     * nicht gebucht. Die Listen selbst haben den Stand vom Öffnen der Seite, wie überall sonst im Profil.
+     */
     async function frisch(sets) {
         if (navigator.onLine === false) throw new Error('offline');
-        if (window.Binder) await window.Binder.laden(true);
-        await AB().boxenLaden(true); await AB().variantenLaden(sets);
+        if (window.Binder) await window.Binder.laden(true, true);
+        await AB().boxenLaden(true, true); await AB().variantenLaden(sets);
     }
     const sage = (t, art) => { if (typeof window.showToast === 'function') window.showToast(t, art); };
     async function uebersicht() {

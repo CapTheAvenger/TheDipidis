@@ -2248,22 +2248,24 @@
         }
     }
 
-    async function laden(erzwingen) {
+    /** streng: nur der Stand vom Server zählt. Ohne Antwort wirft es, statt auf den Spiegel zu fallen (js/tausch.js bucht darauf). */
+    async function laden(erzwingen, streng) {
         const u = nutzer();
         if (!u) { boxen = []; boxenStand++; autoBox = null; autoBoxRot = null; autoBoxLegal = null; geladenFuer = null; return boxen; }
         if (geladenFuer === u.uid && !erzwingen) return boxen;
-        if (ladeLauf) return ladeLauf;
+        if (ladeLauf) { if (!streng) return ladeLauf; await ladeLauf; }
         ladeLauf = (async function () {
             const col = sammlung();
             try {
                 if (!col) throw new Error('keine Datenbank');
-                const snap = await col.get();
+                const snap = await (streng ? col.get({ source: 'server' }) : col.get());
                 boxen = snap.docs.map(function (d) { return Object.assign({ id: d.id }, d.data()); });
                 boxenStand++;
                 geladenFuer = u.uid;
                 spiegelSchreiben();
             } catch (e) {
                 console.warn('[ArchetypBox] Boxen nicht ladbar:', e && e.message);
+                if (streng) throw e;
                 boxen = spiegelLesen(u.uid);
                 boxenStand++;
                 geladenFuer = u.uid;

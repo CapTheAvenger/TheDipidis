@@ -37,7 +37,14 @@
     function einheitlich(id) { const t = String(id || '').split('|'), m = /^PPS\d+([A-Z0-9]+)$/i.exec(t[1] || ''); return m ? [t[0], m[1].toUpperCase(), t[2], 'stempel-play-pokemon'].join('|') : t.join('|'); }
     const gleich = (a, b) => einheitlich(a).split('|').slice(1).join('|') === einheitlich(b).split('|').slice(1).join('|');
     /** Wo die Karten eines Tauschs in den Bindern stecken, höchstens in der Anzahl, die weggeht. */
-    function stellenIn(binder, liste) { return liste.flatMap((x) => binder.flatMap((b) => b.karten.filter((k) => gleich(k.id, x.id)).map((k) => ({ binder: b.id, name: b.name, id: k.id, fuer: x.id, n: Math.min(k.n, x.n) })))); }
+    function stellenIn(binder, liste) {
+        const weg = new Map(), aus = [];
+        liste.forEach((x) => binder.forEach((b) => { let soll = x.n; b.karten.filter((k) => gleich(k.id, x.id)).forEach((k) => {
+            const platz = b.id + ' ' + k.id, n = Math.min(k.n - (weg.get(platz) || 0), soll); if (n <= 0) return;
+            weg.set(platz, (weg.get(platz) || 0) + n); soll -= n; aus.push({ binder: b.id, name: b.name, id: k.id, fuer: x.id, n });
+        }); }));
+        return aus;
+    }
     /** Die Binder danach: richtung -1 nimmt heraus, 1 legt zurück. Die übergebenen Binder bleiben, wie sie sind. */
     function gebucht(binder, stellen, richtung) {
         return binder.filter((b) => stellen.some((x) => x.binder === b.id)).map((b) => {
@@ -86,20 +93,25 @@
         await fassungenLaden(b.karten.map((k) => window.KartenStempel.teile(k.id).set.toUpperCase()));
         return b.karten.map((k) => karteAus(k.id, k.n));
     }
-    function tauschliste() { const aus = []; (window.userTradelist || new Set()).forEach((id) => aus.push({ id, n: (window.userTradelistCounts && window.userTradelistCounts.get(id)) || 1 })); return aus; }
+    /** Dieselbe Karte unter zwei Kennungen ist ein Eintrag mit der Summe. */
+    function zusammen(l) { const m = new Map(); l.forEach((k) => { const id = einheitlich(k.id); m.set(id, (m.get(id) || 0) + k.n); }); return [...m].map(([id, n]) => ({ id, n })); }
+    function tauschliste() { const aus = []; (window.userTradelist || new Set()).forEach((id) => aus.push({ id, n: (window.userTradelistCounts && window.userTradelistCounts.get(id)) || 1 })); return zusammen(aus); }
     function sammlung() {
-        const aus = [], nimm = (id, n) => { if (n > 0) aus.push({ id: einheitlich(id), n }); };
+        const aus = [], nimm = (id, n) => { if (n > 0) aus.push({ id, n }); };
         (window.userCollectionCounts || new Map()).forEach((n, id) => nimm(id, n));
         (window.userCollectionReverseCounts || new Map()).forEach((n, id) => nimm(id + '|reverse', n));
         (window.userCollectionVariantCounts || new Map()).forEach((v, id) => Object.keys(v || {}).forEach((k) => nimm(id + '|' + k, v[k])));
-        return aus;
+        return zusammen(aus);
     }
 
     /* ---------- Konto ---------- */
-    async function laden(erzwingen) {
+    /** streng: nur der Stand vom Server zählt, sonst wirft es (js/tausch.js bucht darauf). */
+    async function laden(erzwingen, streng) {
         const u = nutzer(); if (!u) { binder = []; geladenFuer = null; return; }
         if (geladenFuer === u.uid && !erzwingen) return;
-        const s = await ablage().get();
+        const s = await (streng ? ablage().get({ source: 'server' }) : ablage().get());
+        // Tote Leitung: Firestore meldet dann „nichts da“ aus dem leeren Zwischenspeicher
+        if (s.empty && s.metadata && s.metadata.fromCache) { if (geladenFuer === u.uid) return; throw new Error('offline'); }
         binder = s.docs.map((d) => Object.assign({}, d.data(), { id: d.id })).filter((b) => Array.isArray(b.karten)).sort((a, b) => String(a.name).localeCompare(String(b.name)));
         geladenFuer = u.uid;
     }

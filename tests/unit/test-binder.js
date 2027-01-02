@@ -71,3 +71,10 @@ test('fremde Farbe oder fremdes Element wie „constructor“ bleibt ohne Wirkun
 test('jede Karte steht im Plan einmal, auch wenn Doppelte einzeln liegen', () => {
     assert.deepEqual(B.planAus(B.seitenBauen([k('a', 'Fire', 1, 3)], auto({ einzeln: true })), 2), ['a']);
 });
+test('das offene Buch liegt über dem Seitenkopf, sonst sind Schließen und Teilen nicht antippbar', () => {
+    const ohne = (s) => s.replace(/\/\*[\s\S]*?\*\//g, ''), lies = (d) => ohne(fs.readFileSync(path.join(W, d), 'utf8'));
+    const z = (css, waehler) => [...css.matchAll(/([^{}]+)\{([^{}]*)\}/g)].filter((m) => waehler.test(m[1])).map((m) => /z-index:\s*(\d+)/.exec(m[2])).filter(Boolean).map((m) => +m[1]);
+    const buch = z(lies('css/binder.css'), /^\s*\.bb\s*$/), kopf = ['css/styles.css', 'css/pokeball-menu.css', 'css/mobile-responsive.css', 'css/ui-components.css'].flatMap((d) => z(lies(d), /header-flex-row|pokeball-wrapper|bottom-nav|app-header/));
+    assert.equal(buch.length, 1); assert.ok(kopf.length > 0, 'kein Seitenkopf gefunden');
+    assert.ok(buch[0] > Math.max(...kopf), `Buch ${buch[0]}, Kopf ${Math.max(...kopf)}`);
+});
